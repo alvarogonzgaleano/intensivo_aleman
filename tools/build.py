@@ -106,7 +106,8 @@ def parse(plurals, ranks):
                     plural = info[1] or None
                     # nominalised adjectives (der Deutsche) are listed with another genus
                     if article and info[0] in GENDER and GENDER[info[0]] != article and word not in GENDER_OK \
-                            and not (word.endswith("e") and article == "der"):
+                            and not (word.endswith("e") and article == "der") \
+                            and not (article == "die" and info[1] == word):  # plural-only use
                         errors.append(f"{fname}:{n} article {article} {word} but source says {info[0]}")
             wid = make_id(word)
             if wid in ids:
