@@ -1,0 +1,131 @@
+#- online, Onlineshop, sextreffen, Aschaffenburg, Mutti, dr, Fraktionsvorsitzender, Passante, Passiv, Treffen, Eintreffen, Parte, aktuell, pro, Team, Teamkollege, Idee, Video, Musikvideo
+# root=gewinnen | theme=Arte, cultura y ocio
+gewinnen|v|to win; to gain|Wer hat das Spiel **gewonnen**?|Who won the match?|🏆
+der Gewinn|n|profit; prize, win|Die Firma macht viel **Gewinn**.|The company makes a lot of profit.|
+der Gewinner|n|winner|Der **Gewinner** bekommt 1000 Euro.|The winner gets 1,000 euros.|
+das Gewinnspiel|n|competition, prize draw|Ich nehme an einem **Gewinnspiel** teil.|I'm taking part in a prize draw.|
+die Gewinnung|n|extraction, production|Die **Gewinnung** von Öl ist teuer.|Extracting oil is expensive.|
+# root=kaum | theme=Números y cantidades
+kaum|adv|hardly, barely|Ich kann es **kaum** glauben.|I can hardly believe it.|
+# root=tragen | theme=Acciones cotidianas
+tragen|v|to carry; to wear|Sie **trägt** ein rotes Kleid.|She's wearing a red dress.|
+der Träger|n|carrier; sponsor; strap|Der **Träger** des Projekts ist die Stadt.|The city is responsible for the project.|
+der Beitrag|n|contribution; article; fee|Danke für deinen **Beitrag**!|Thanks for your contribution!|
+beitragen|v|to contribute|Jeder kann etwas **beitragen**.|Everyone can contribute something.|
+der Auftrag|n|order, assignment|Wir haben einen großen **Auftrag** bekommen.|We've received a big order.|
+beauftragen|v|to commission, to instruct|Wir haben eine Firma **beauftragt**.|We commissioned a company.|
+der Antrag|n|application; proposal|Ich habe einen **Antrag** gestellt.|I've submitted an application.|
+beantragen|v|to apply for|Ich muss einen neuen Pass **beantragen**.|I have to apply for a new passport.|
+betragen|v|to amount to|Die Kosten **betragen** 50 Euro.|The costs amount to 50 euros.|
+der Betrag|n|amount, sum|Bitte überweisen Sie den **Betrag**.|Please transfer the amount.|
+übertragen|v|to broadcast; to transfer|Das Spiel wird live **übertragen**.|The match is being broadcast live.|
+die Übertragung|n|broadcast; transmission|Die **Übertragung** beginnt um acht.|The broadcast starts at eight.|
+der Vortrag|n|talk, lecture|Sie hält einen **Vortrag** über Klima.|She's giving a talk on climate.|
+vortragen|v|to present, to recite|Das Kind **trägt** ein Gedicht **vor**.|The child recites a poem.|
+der Eintrag|n|entry|Der **Eintrag** im Kalender ist falsch.|The entry in the calendar is wrong.|
+eintragen|v|to enter, to register|**Tragen** Sie sich bitte in die Liste **ein**.|Please put your name on the list.|
+ertragen|v|to bear, to endure|Ich kann den Lärm nicht mehr **ertragen**.|I can't bear the noise any more.|
+erträglich|adj|bearable|Die Hitze ist kaum **erträglich**.|The heat is hardly bearable.|
+der Ertrag|n|yield, return|Der **Ertrag** der Ernte war gut.|The harvest yield was good.|
+verträglich|adj|tolerable, digestible|Das Essen ist leicht **verträglich**.|The food is easily digestible.|
+austragen|v|to deliver; to hold (competition)|Er **trägt** morgens Zeitungen **aus**.|He delivers newspapers in the mornings.|
+vertragen|v|to tolerate; (sich) to get on|Ich **vertrage** keine Milch.|I can't tolerate milk.|
+der Nachtrag|n|supplement, addendum|Hier ein kurzer **Nachtrag** zu meiner Mail.|Here's a short addendum to my email.|
+die Tracht|n|traditional costume|Auf dem Fest tragen alle **Tracht**.|Everyone wears traditional costume at the festival.|
+trächtig|adj|pregnant (animal)|Die Katze ist **trächtig**.|The cat is pregnant.|
+der Trog|n|trough|Die Kühe trinken aus dem **Trog**.|The cows drink from the trough.|
+träge|adj|sluggish, lazy|Nach dem Essen bin ich ganz **träge**.|After eating I feel completely sluggish.|
+# root=Stunde | theme=Tiempo y calendario
+die Stunde|n|hour; lesson|Der Film dauert zwei **Stunden**.|The film lasts two hours.|⏳
+die Überstunde|n|overtime (hour)|Ich habe diese Woche viele **Überstunden** gemacht.|I've done a lot of overtime this week.|
+stündlich|adj|hourly|Der Bus fährt **stündlich**.|The bus runs hourly.|
+die Unterrichtsstunde|n|lesson|Eine **Unterrichtsstunde** dauert 45 Minuten.|A lesson lasts 45 minutes.|
+# root=sitzen | theme=Espacio y posición
+sitzen|v|to sit|Wir **sitzen** im Garten.|We're sitting in the garden.|🪑
+der Sitz|n|seat; headquarters|Die Firma hat ihren **Sitz** in Hamburg.|The company has its headquarters in Hamburg.|
+die Sitzung|n|meeting, session|Die **Sitzung** dauert bis drei.|The meeting lasts until three.|
+besitzen|v|to own, to possess|Er **besitzt** zwei Häuser.|He owns two houses.|
+der Besitz|n|possession, property|Das Bild ist im **Besitz** der Stadt.|The picture is owned by the city.|
+der Besitzer|n|owner|Wer ist der **Besitzer** dieses Hundes?|Who is the owner of this dog?|
+der Vorsitzende|n|chairman, chair|Der **Vorsitzende** eröffnet die Sitzung.|The chairman opens the meeting.|
+der Vorsitz|n|chair, presidency|Sie übernimmt den **Vorsitz**.|She is taking over the chair.|
+der Wohnsitz|n|place of residence|Er hat seinen **Wohnsitz** in Wien.|His place of residence is in Vienna.|
+der Hauptsitz|n|headquarters|Der **Hauptsitz** ist in Berlin.|The headquarters is in Berlin.|
+der Sessel|n|armchair|Opa schläft im **Sessel**.|Grandad is sleeping in the armchair.|🛋️
+# root=passen | theme=Acciones cotidianas
+passen|v|to fit; to suit|Die Hose **passt** mir nicht.|The trousers don't fit me.|
+passend|adj|suitable, matching|Ich suche eine **passende** Tasche.|I'm looking for a matching bag.|
+verpassen|v|to miss|Ich habe den Bus **verpasst**.|I missed the bus.|🚌
+anpassen|v|to adapt, to adjust|Er hat sich schnell **angepasst**.|He adapted quickly.|
+die Anpassung|n|adaptation, adjustment|Die **Anpassung** der Preise ist nötig.|Adjusting prices is necessary.|
+aufpassen|v|to pay attention; to look after|**Pass auf**, das Auto!|Watch out, the car!|
+passieren|v|to happen; to pass|Was ist **passiert**?|What happened?|
+der Pass|n|passport; pass|Vergiss deinen **Pass** nicht!|Don't forget your passport!|🛂
+der Passagier|n|passenger|Alle **Passagiere** bitte einsteigen!|All passengers please board!|
+der Passant|n|passer-by|Ein **Passant** rief die Polizei.|A passer-by called the police.|
+die Passage|n|passage|Lies die **Passage** noch einmal.|Read the passage again.|
+das Passwort|n|password|Ich habe mein **Passwort** vergessen.|I've forgotten my password.|🔑
+passiv|adj|passive|Er ist sehr **passiv**.|He's very passive.|
+der Spaß|n|fun; joke|Das macht viel **Spaß**!|That's a lot of fun!|🎉
+# root=hinter | theme=Espacio y posición
+hinter|prep|behind|Der Garten ist **hinter** dem Haus.|The garden is behind the house.|
+hinten|adv|at the back|Wir sitzen ganz **hinten**.|We're sitting right at the back.|
+dahinter|adv|behind it|Was steckt **dahinter**?|What's behind it?|
+hinterher|adv|afterwards; behind|**Hinterher** ist man immer klüger.|Hindsight is twenty-twenty.|
+hinterlegen|v|to deposit, to leave (with)|Den Schlüssel können Sie an der Rezeption **hinterlegen**.|You can leave the key at reception.|
+der Hinterkopf|n|back of the head|Behalte das im **Hinterkopf**.|Keep that in the back of your mind.|
+der Hinterhof|n|backyard, courtyard|Die Fahrräder stehen im **Hinterhof**.|The bikes are in the backyard.|
+die Hintertür|n|back door|Er ging durch die **Hintertür**.|He went through the back door.|
+das Hinterland|n|hinterland|Im **Hinterland** ist es ruhiger.|It's quieter in the hinterland.|
+die Steuerhinterziehung|n|tax evasion|Er wurde wegen **Steuerhinterziehung** angeklagt.|He was charged with tax evasion.|
+# root=genug | theme=Números y cantidades
+genug|adv|enough|Ich habe **genug** gegessen.|I've eaten enough.|
+genügen|v|to be enough, to suffice|Zwei Stunden **genügen**.|Two hours are enough.|
+genügend|adj|sufficient|Wir haben **genügend** Zeit.|We have sufficient time.|
+vergnügt|adj|cheerful|Die Kinder spielen **vergnügt**.|The children play cheerfully.|
+das Vergnügen|n|pleasure|Viel **Vergnügen**!|Have fun!|
+# root=Staat | theme=Sociedad, política y ley
+der Staat|n|state, country|Der **Staat** muss die Bürger schützen.|The state must protect the citizens.|
+staatlich|adj|state, governmental|Das ist eine **staatliche** Schule.|That's a state school.|
+der Staatsanwalt|n|public prosecutor|Der **Staatsanwalt** erhebt Anklage.|The prosecutor is bringing charges.|
+die Staatsanwaltschaft|n|public prosecutor's office|Die **Staatsanwaltschaft** ermittelt.|The public prosecutor's office is investigating.|
+der Bundesstaat|n|federal state|Texas ist ein großer **Bundesstaat**.|Texas is a big state.|
+der Mitgliedstaat|n|member state|Die EU hat 27 **Mitgliedstaaten**.|The EU has 27 member states.|
+der Staatsbürger|n|citizen|Er ist deutscher **Staatsbürger**.|He's a German citizen.|
+die Staatsangehörigkeit|n|nationality, citizenship|Welche **Staatsangehörigkeit** haben Sie?|What's your nationality?|
+die Staatsbürgerschaft|n|citizenship|Sie hat die **Staatsbürgerschaft** beantragt.|She has applied for citizenship.|
+der Staatssekretär|n|state secretary|Der **Staatssekretär** gab ein Interview.|The state secretary gave an interview.|
+# root=Krieg | theme=Sociedad, política y ley
+der Krieg|n|war|Der **Krieg** dauerte sechs Jahre.|The war lasted six years.|⚔️
+kriegen|v|to get (colloquial)|Was **kriegst** du zum Geburtstag?|What are you getting for your birthday?|
+hinkriegen|v|to manage (colloquial)|Das **kriegen** wir schon **hin**!|We'll manage it!|
+der Bürgerkrieg|n|civil war|Im Land herrscht **Bürgerkrieg**.|There's civil war in the country.|
+der Krieger|n|warrior|Die **Krieger** kämpften mit Schwertern.|The warriors fought with swords.|
+kriegerisch|adj|warlike|Es gab **kriegerische** Auseinandersetzungen.|There were armed conflicts.|
+die Nachkriegszeit|n|post-war period|In der **Nachkriegszeit** war das Leben hart.|Life was hard in the post-war period.|
+das Kriegsende|n|end of the war|Nach dem **Kriegsende** kehrte er zurück.|After the end of the war he returned.|
+das Kriegsverbrechen|n|war crime|Er wurde wegen **Kriegsverbrechen** verurteilt.|He was convicted of war crimes.|
+# root=Schule | theme=Educación y conocimiento
+die Schule|n|school|Die Kinder gehen in die **Schule**.|The children go to school.|🏫
+schulen|v|to train|Die Mitarbeiter werden **geschult**.|The staff are being trained.|
+die Schulung|n|training (course)|Morgen haben wir eine **Schulung**.|We have a training session tomorrow.|
+der Schüler|n|pupil, student (school)|Die **Schüler** schreiben einen Test.|The pupils are writing a test.|
+die Schülerin|n|(female) pupil|Sie ist eine gute **Schülerin**.|She's a good pupil.|
+schulisch|adj|school, academic|Seine **schulischen** Leistungen sind gut.|His school performance is good.|
+die Realschule|n|secondary school (intermediate)|Er geht auf die **Realschule**.|He goes to secondary school.|
+das Schulkind|n|schoolchild|**Schulkinder** haben jetzt Ferien.|Schoolchildren are on holiday now.|
+die Musikschule|n|music school|Sie lernt Klavier an der **Musikschule**.|She learns piano at the music school.|
+# root=Schuld | theme=Sociedad, política y ley
+die Schuld|n|guilt; fault; (pl.) debts|Es war nicht deine **Schuld**.|It wasn't your fault.|
+schuldig|adj|guilty|Das Gericht hat ihn **schuldig** gesprochen.|The court found him guilty.|
+unschuldig|adj|innocent|Sie ist **unschuldig**.|She's innocent.|
+die Unschuld|n|innocence|Er beteuert seine **Unschuld**.|He protests his innocence.|
+schulden|v|to owe|Du **schuldest** mir noch zehn Euro.|You still owe me ten euros.|
+die Schulden|n|debts|Er hat viele **Schulden**.|He has a lot of debts.|
+entschuldigen|v|to excuse; (sich) to apologise|**Entschuldigen** Sie, wo ist der Bahnhof?|Excuse me, where is the station?|
+die Entschuldigung|n|apology; excuse|**Entschuldigung**, das wollte ich nicht.|Sorry, I didn't mean that.|
+beschuldigen|v|to accuse|Man **beschuldigt** ihn des Diebstahls.|He's being accused of theft.|
+verschulden|v|to be to blame for; (sich) to get into debt|Er hat den Unfall **verschuldet**.|He caused the accident.|
+# root=Schulter | theme=Cuerpo y salud
+die Schulter|n|shoulder|Meine **Schulter** tut weh.|My shoulder hurts.|
+schultern|v|to shoulder|Er **schulterte** seinen Rucksack.|He shouldered his rucksack.|

@@ -1,0 +1,142 @@
+#- USA, Münch, Münchener, steam, Schaff, Aschaff, Schreibe, Schulze, Hessen, liessen, Pass, Spass, Treff, Gläubige, aussenbereich
+# root=Europa | theme=Sociedad, política y ley
+Europa|x|Europe|**Europa** hat viele verschiedene Kulturen.|Europe has many different cultures.|🇪🇺
+europäisch|adj|European|Die **Europäische** Union hat 27 Mitglieder.|The European Union has 27 members.|
+der Europäer|n|European (person)|Viele **Europäer** reisen gern.|Many Europeans like to travel.|
+europaweit|adj|Europe-wide|Das Produkt wird **europaweit** verkauft.|The product is sold throughout Europe.|
+Osteuropa|x|Eastern Europe|Sie stammt aus **Osteuropa**.|She comes from Eastern Europe.|
+osteuropäisch|adj|Eastern European|Er spricht mehrere **osteuropäische** Sprachen.|He speaks several Eastern European languages.|
+Westeuropa|x|Western Europe|**Westeuropa** ist dicht besiedelt.|Western Europe is densely populated.|
+Mitteleuropa|x|Central Europe|Deutschland liegt in **Mitteleuropa**.|Germany is in Central Europe.|
+die Europawahl|n|European election|Die **Europawahl** findet im Juni statt.|The European election takes place in June.|
+der Euro|n|euro|Das kostet zwei **Euro**.|That costs two euros.|💶
+# root=Auto | theme=Movimiento y viajes
+das Auto|n|car|Wir fahren mit dem **Auto** in den Urlaub.|We're driving on holiday.|🚗
+die Autobahn|n|motorway|Auf der **Autobahn** gibt es oft Stau.|There's often a traffic jam on the motorway.|🛣️
+der Autofahrer|n|driver, motorist|Die **Autofahrer** mussten lange warten.|The drivers had to wait a long time.|
+das Elektroauto|n|electric car|Er fährt ein **Elektroauto**.|He drives an electric car.|🔌
+das Automobil|n|automobile|Das erste **Automobil** wurde in Deutschland gebaut.|The first automobile was built in Germany.|
+automatisch|adj|automatic|Die Tür öffnet sich **automatisch**.|The door opens automatically.|
+der Automat|n|vending machine|Ich kaufe ein Ticket am **Automaten**.|I'm buying a ticket from the machine.|🎰
+automatisieren|v|to automate|Die Fabrik wurde **automatisiert**.|The factory was automated.|
+autonom|adj|autonomous|Die Region ist **autonom**.|The region is autonomous.|
+# root=Autor | theme=Arte, cultura y ocio
+der Autor|n|author|Der **Autor** liest aus seinem neuen Buch.|The author reads from his new book.|✍️
+die Autorin|n|(female) author|Die **Autorin** hat einen Preis gewonnen.|The author has won a prize.|
+die Autorität|n|authority|Der Lehrer hat keine **Autorität**.|The teacher has no authority.|
+autoritär|adj|authoritarian|Das Land hat eine **autoritäre** Regierung.|The country has an authoritarian government.|
+# root=beginnen | theme=Tiempo y calendario
+beginnen|v|to begin, to start|Der Unterricht **beginnt** um acht.|Lessons begin at eight.|▶️
+der Beginn|n|beginning, start|Zu **Beginn** war alles neu.|At the beginning everything was new.|
+# root=eben | theme=Espacio y posición
+eben|adj|flat, level; just (now)|Er ist **eben** gegangen.|He's just left.|
+die Ebene|n|level; plain|Auf politischer **Ebene** passiert wenig.|Little is happening at the political level.|
+# root=heben | theme=Acciones cotidianas
+heben|v|to lift, to raise|Ich kann die Kiste nicht **heben**.|I can't lift the box.|🏋️
+erheben|v|to raise; to levy|Die Stadt **erhebt** eine neue Steuer.|The city is levying a new tax.|
+die Erhebung|n|survey; elevation; levy|Laut einer **Erhebung** wächst die Bevölkerung.|According to a survey the population is growing.|
+aufheben|v|to pick up; to keep; to cancel|**Heb** das Papier vom Boden **auf**!|Pick the paper up off the floor!|
+beheben|v|to fix, to remedy|Der Fehler wurde **behoben**.|The error has been fixed.|
+hervorheben|v|to emphasise, to highlight|Ich möchte einen Punkt **hervorheben**.|I'd like to emphasise one point.|
+abheben|v|to withdraw (money); to take off; to answer (phone)|Ich muss Geld **abheben**.|I need to withdraw money.|🏧
+anheben|v|to raise (prices)|Die Preise wurden **angehoben**.|Prices have been raised.|
+der Hebel|n|lever|Zieh den **Hebel** nach unten.|Pull the lever down.|
+# root=schieben | theme=Acciones cotidianas
+schieben|v|to push|Wir müssen das Auto **schieben**.|We have to push the car.|
+verschieben|v|to postpone; to move|Wir **verschieben** das Treffen auf Montag.|We're postponing the meeting until Monday.|
+die Verschiebung|n|postponement; shift|Die **Verschiebung** des Termins ist ärgerlich.|Postponing the appointment is annoying.|
+abschieben|v|to deport|Er wurde in sein Heimatland **abgeschoben**.|He was deported to his home country.|
+die Abschiebung|n|deportation|Die **Abschiebung** wurde gestoppt.|The deportation was stopped.|
+# root=schweben | theme=Movimiento y viajes
+schweben|v|to float, to hover|Ein Ballon **schwebt** über der Stadt.|A balloon is floating over the city.|🎈
+# root=streben | theme=Pensamiento y percepción
+streben|v|to strive|Er **strebt** nach Erfolg.|He strives for success.|
+anstreben|v|to aim for|Wir **streben** eine Lösung **an**.|We're aiming for a solution.|
+bestrebt|adj|keen, anxious (to do)|Wir sind **bestrebt**, schnell zu helfen.|We are keen to help quickly.|
+die Bestrebung|n|effort, endeavour|Es gibt **Bestrebungen**, das Gesetz zu ändern.|There are efforts to change the law.|
+# root=beben | theme=Naturaleza y animales
+das Erdbeben|n|earthquake|Das **Erdbeben** zerstörte viele Häuser.|The earthquake destroyed many houses.|
+beben|v|to shake, to tremble|Die Erde **bebte** stundenlang.|The earth shook for hours.|
+# root=scheinen | theme=Pensamiento y percepción
+scheinen|v|to shine; to seem|Die Sonne **scheint**.|The sun is shining.|☀️
+wahrscheinlich|adj|probable; probably|Er kommt **wahrscheinlich** später.|He'll probably come later.|
+die Wahrscheinlichkeit|n|probability|Die **Wahrscheinlichkeit** ist gering.|The probability is low.|
+unwahrscheinlich|adj|unlikely, improbable|Das ist sehr **unwahrscheinlich**.|That's very unlikely.|
+erscheinen|v|to appear; to be published|Das Buch **erscheint** im Herbst.|The book comes out in autumn.|
+die Erscheinung|n|appearance, phenomenon|Das ist eine seltene **Erscheinung**.|That's a rare phenomenon.|
+anscheinend|adv|apparently|**Anscheinend** ist niemand zu Hause.|Apparently nobody is at home.|
+scheinbar|adv|seemingly|Das Problem ist nur **scheinbar** einfach.|The problem is only seemingly simple.|
+der Schein|n|light; appearance; banknote; certificate|Der **Schein** trügt.|Appearances are deceptive.|
+der Gutschein|n|voucher|Ich schenke dir einen **Gutschein**.|I'm giving you a voucher.|🎟️
+der Sonnenschein|n|sunshine|Wir genießen den **Sonnenschein**.|We're enjoying the sunshine.|
+bescheinigen|v|to certify|Der Arzt hat mir die Krankheit **bescheinigt**.|The doctor certified my illness.|
+die Bescheinigung|n|certificate|Ich brauche eine **Bescheinigung** vom Arbeitgeber.|I need a certificate from my employer.|
+augenscheinlich|adv|evidently, apparently|Er war **augenscheinlich** betrunken.|He was evidently drunk.|
+# root=kaufen | theme=Trabajo y economía
+kaufen|v|to buy|Ich möchte ein Brot **kaufen**.|I'd like to buy a loaf of bread.|🛍️
+verkaufen|v|to sell|Wir **verkaufen** unser altes Auto.|We're selling our old car.|
+der Kauf|n|purchase|Der **Kauf** des Hauses war teuer.|The purchase of the house was expensive.|
+der Verkauf|n|sale|Das Haus steht zum **Verkauf**.|The house is for sale.|
+einkaufen|v|to shop|Ich gehe am Samstag **einkaufen**.|I'm going shopping on Saturday.|🛒
+der Einkauf|n|shopping, purchase|Kannst du mir beim **Einkauf** helfen?|Can you help me with the shopping?|
+der Käufer|n|buyer|Wir haben schon einen **Käufer** gefunden.|We've already found a buyer.|
+der Verkäufer|n|salesperson, seller|Der **Verkäufer** war sehr freundlich.|The salesperson was very friendly.|
+ausverkauft|adj|sold out|Das Konzert ist **ausverkauft**.|The concert is sold out.|
+das Einkaufszentrum|n|shopping centre|Das neue **Einkaufszentrum** ist riesig.|The new shopping centre is huge.|
+der Kaufpreis|n|purchase price|Der **Kaufpreis** ist verhandelbar.|The purchase price is negotiable.|
+das Kaufhaus|n|department store|Im **Kaufhaus** gibt es alles.|You can get everything in the department store.|
+# root=je | theme=Básicos y gramática
+je|adv|ever; each; (je ... desto) the ... the|**Je** mehr ich lerne, desto mehr verstehe ich.|The more I learn, the more I understand.|
+desto|adv|(je ... desto) the ... the|Je früher, **desto** besser.|The earlier the better.|
+# root=Auge | theme=Cuerpo y salud
+das Auge|n|eye|Sie hat blaue **Augen**.|She has blue eyes.|👁️
+der Augenblick|n|moment|Einen **Augenblick**, bitte!|One moment, please!|
+augenblicklich|adv|at the moment; immediately|**Augenblicklich** ist er nicht da.|He isn't here at the moment.|
+die Augenhöhe|n|eye level|Wir sprechen auf **Augenhöhe**.|We talk as equals.|
+die Augenbraue|n|eyebrow|Er hob die **Augenbrauen**.|He raised his eyebrows.|
+das Augenmerk|n|attention, focus|Unser **Augenmerk** liegt auf Qualität.|Our focus is on quality.|
+der Augenzeuge|n|eyewitness|Ein **Augenzeuge** hat den Unfall gesehen.|An eyewitness saw the accident.|
+# root=taugen | theme=Cualidades y descripciones
+taugen|v|to be good for, to be of use|Das Messer **taugt** nichts.|The knife is no good.|
+tauglich|adj|suitable, fit|Er ist für den Job nicht **tauglich**.|He isn't suitable for the job.|
+# root=saugen | theme=Casa y hogar
+saugen|v|to suck; to vacuum|Ich muss noch Staub **saugen**.|I still have to vacuum.|
+der Staubsauger|n|vacuum cleaner|Der **Staubsauger** ist kaputt.|The vacuum cleaner is broken.|🧹
+das Säugetier|n|mammal|Der Wal ist ein **Säugetier**.|The whale is a mammal.|🐋
+# root=deshalb | theme=Básicos y gramática
+deshalb|adv|therefore, that's why|Es regnet, **deshalb** bleibe ich zu Hause.|It's raining, so I'm staying at home.|
+halb|adj|half|Es ist **halb** acht.|It's half past seven.|🕢
+die Hälfte|n|half|Die **Hälfte** der Schüler war krank.|Half the pupils were ill.|
+halbieren|v|to halve|**Halbiere** die Tomaten.|Halve the tomatoes.|
+oberhalb|prep|above|Das Dorf liegt **oberhalb** des Sees.|The village lies above the lake.|
+unterhalb|prep|below|**Unterhalb** der Burg fließt ein Fluss.|A river flows below the castle.|
+# root=glauben | theme=Pensamiento y percepción
+glauben|v|to believe, to think|Ich **glaube**, es wird regnen.|I think it's going to rain.|
+der Glaube|n|faith, belief|Der **Glaube** ist ihm sehr wichtig.|Faith is very important to him.|
+unglaublich|adj|unbelievable, incredible|Das ist ja **unglaublich**!|That's unbelievable!|😲
+gläubig|adj|religious, devout|Sie ist sehr **gläubig**.|She's very religious.|
+der Gläubiger|n|creditor|Die **Gläubiger** wollen ihr Geld zurück.|The creditors want their money back.|
+glaubwürdig|adj|credible|Seine Geschichte ist nicht **glaubwürdig**.|His story isn't credible.|
+die Glaubwürdigkeit|n|credibility|Er hat seine **Glaubwürdigkeit** verloren.|He has lost his credibility.|
+ungläubig|adj|incredulous; unbelieving|Sie sah mich **ungläubig** an.|She looked at me incredulously.|
+glaubhaft|adj|plausible, credible|Die Erklärung klingt **glaubhaft**.|The explanation sounds plausible.|
+erlauben|v|to allow, to permit|Rauchen ist hier nicht **erlaubt**.|Smoking isn't allowed here.|
+die Erlaubnis|n|permission|Hast du die **Erlaubnis** deiner Eltern?|Do you have your parents' permission?|
+der Urlaub|n|holiday, vacation|Wir fahren im Juli in **Urlaub**.|We're going on holiday in July.|🏖️
+der Urlauber|n|holidaymaker|Im Sommer kommen viele **Urlauber**.|Lots of holidaymakers come in summer.|
+# root=Gott | theme=Sociedad, política y ley
+der Gott|n|God; god|Mein **Gott**, was ist passiert?|My God, what happened?|🙏
+der Gottesdienst|n|church service|Der **Gottesdienst** beginnt um zehn.|The service begins at ten.|⛪
+die Gottheit|n|deity|Die Griechen hatten viele **Gottheiten**.|The Greeks had many deities.|
+die Göttin|n|goddess|Athene war die **Göttin** der Weisheit.|Athena was the goddess of wisdom.|
+göttlich|adj|divine|Der Kuchen schmeckt **göttlich**!|The cake tastes divine!|
+# root=Nacht | theme=Tiempo y calendario
+die Nacht|n|night|Gute **Nacht**!|Good night!|🌙
+nachts|adv|at night|**Nachts** ist es hier sehr ruhig.|It's very quiet here at night.|
+die Mitternacht|n|midnight|Um **Mitternacht** gibt es ein Feuerwerk.|There are fireworks at midnight.|
+übernachten|v|to stay overnight|Wir **übernachten** im Hotel.|We're staying overnight at the hotel.|
+die Übernachtung|n|overnight stay|Eine **Übernachtung** kostet 80 Euro.|One night costs 80 euros.|🛏️
+Weihnachten|x|Christmas|Frohe **Weihnachten**!|Merry Christmas!|🎄
+weihnachtlich|adj|Christmassy|Die Stadt ist **weihnachtlich** geschmückt.|The town is decorated for Christmas.|
+der Weihnachtsbaum|n|Christmas tree|Der **Weihnachtsbaum** steht im Wohnzimmer.|The Christmas tree is in the living room.|🎄
+nächtlich|adj|nightly, nocturnal|Der **nächtliche** Lärm stört mich.|The noise at night bothers me.|
