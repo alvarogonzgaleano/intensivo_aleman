@@ -78,6 +78,15 @@ final class CardTests: XCTestCase {
         }
     }
 
+    func testShortWordsMatchWholeWordsOnly() {
+        let der = Word(id: "der", word: "der", definitionEn: "the", sentenceDe: "Der Hund schläft.", highlight: ["Der"])
+        XCTAssertTrue(der.appears(in: "Wo ist der Bahnhof?"))
+        XCTAssertFalse(der.appears(in: "Wir sind wieder zu Hause."))   // "wieder", "oder"…
+        let es = Word(id: "es", word: "es", definitionEn: "it", sentenceDe: "Es regnet.")
+        XCTAssertFalse(es.appears(in: "Das Essen ist gut."))
+        XCTAssertTrue(es.appears(in: "Ist es kalt?"))
+    }
+
     func testCorrectAnswerPositionVaries() throws {
         let words = try deck()
         var positions = Set<Int>()
@@ -93,13 +102,13 @@ final class CardTests: XCTestCase {
             .deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent()
             .appendingPathComponent("IntensivoAleman/Resources/words.json")
         let words = try DeckLoader.decode(Data(contentsOf: url))
-        XCTAssertGreaterThan(words.count, 10)
+        XCTAssertGreaterThan(words.count, 1000)
         for w in words {
             XCTAssertEqual(w.highlightRanges(in: w.sentenceDe).count, w.highlightForms.count,
                            "\(w.id): highlight no encontrado en la frase")
             XCTAssertFalse(w.translationsEn.isEmpty, w.id)
             var rng = SeededRNG(state: 1)
-            let card = CardBuilder.makeCard(for: w, in: words, index: 0, using: &rng)
+            let card = CardBuilder.makeCard(for: w, in: words, index: words.firstIndex(of: w), using: &rng)
             XCTAssertEqual(card.options.count, 3, w.id)
         }
     }

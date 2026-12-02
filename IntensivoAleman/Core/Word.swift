@@ -119,10 +119,16 @@ struct Word: Codable, Identifiable, Hashable {
         return nil
     }
 
-    /// ¿Contiene `sentence` la palabra X (o una forma suya)? Comparación generosa,
-    /// sin distinguir mayúsculas: ante la duda, una frase no se usa como distractor.
+    /// ¿Contiene `sentence` la palabra X (o una forma suya)? Sin distinguir mayúsculas.
+    /// Las formas largas se buscan como texto (así "Haus" también excluye "Hausaufgabe"
+    /// o "nach Hause"); las cortas ("in", "es", "der") solo como palabra completa,
+    /// porque si no casi ninguna frase serviría de distractor.
     func appears(in sentence: String) -> Bool {
         let needles = ([word] + highlight).filter { $0.count >= 2 }
-        return needles.contains { sentence.range(of: $0, options: [.caseInsensitive]) != nil }
+        return needles.contains { needle in
+            needle.count <= 3
+                ? Self.wholeWordRange(of: needle, in: sentence, from: sentence.startIndex) != nil
+                : sentence.range(of: needle, options: [.caseInsensitive]) != nil
+        }
     }
 }
