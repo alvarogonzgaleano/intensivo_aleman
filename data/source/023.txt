@@ -80,9 +80,21 @@ kontrollieren|v|to check, to control|Der Schaffner **kontrolliert** die Fahrkart
 zudem|adv|moreover, in addition|**Zudem** ist es zu teuer.|Moreover, it's too expensive.|
 # root=Firma | theme=Trabajo y economía
 die Firma|n|company, firm|Sie arbeitet bei einer großen **Firma**.|She works for a large company.|🏢
-# root=dienen2 | theme=Trabajo y economía
+# root=dienen | theme=Trabajo y economía
 verdienen|v|to earn; to deserve|Er **verdient** gut.|He earns well.|
 der Verdienst|n|earnings, income|Der **Verdienst** ist nicht schlecht.|The pay isn't bad.|
+dienen|v|to serve|Wozu **dient** das?|What's that for?|
+der Dienst|n|service; duty|Ich habe heute **Dienst**.|I'm on duty today.|
+der Diener|n|servant|Der **Diener** öffnet die Tür.|The servant opens the door.|
+bedienen|v|to serve; to operate|Werden Sie schon **bedient**?|Are you being served?|
+die Bedienung|n|service; waiter, waitress; operation|**Bedienung**, bitte!|Waiter, please!|
+die Fernbedienung|n|remote control|Wo ist die **Fernbedienung**?|Where's the remote?|
+die Selbstbedienung|n|self-service|Hier ist **Selbstbedienung**.|It's self-service here.|
+der Geheimdienst|n|secret service|Er arbeitet für den **Geheimdienst**.|He works for the secret service.|🕵️
+der Rettungsdienst|n|ambulance service|Der **Rettungsdienst** ist unterwegs.|The ambulance service is on its way.|
+die Dienststelle|n|office, department|Melden Sie sich bei der **Dienststelle**.|Report to the office.|
+dienstags|adv|on Tuesdays|**Dienstags** gehe ich schwimmen.|On Tuesdays I go swimming.|
+der Kundendienst|n|customer service|Ruf den **Kundendienst** an.|Call customer service.|
 # root=Meter | theme=Números y cantidades
 der Meter|n|metre|Der Baum ist zehn **Meter** hoch.|The tree is ten metres tall.|📏
 der Kilometer|n|kilometre|Es sind noch fünf **Kilometer**.|It's another five kilometres.|

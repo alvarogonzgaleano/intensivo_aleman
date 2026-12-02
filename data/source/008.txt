@@ -190,7 +190,7 @@ dreizehn|num|thirteen|Freitag, der **Dreizehnte**, bringt Unglück.|Friday the t
 das Dreieck|n|triangle|Zeichne ein **Dreieck**.|Draw a triangle.|🔺
 dritte|adj|third|Das ist mein **dritter** Kaffee heute.|That's my third coffee today.|
 das Drittel|n|third (fraction)|Ein **Drittel** der Schüler war krank.|A third of the pupils were ill.|
-dreist|adj|brazen, cheeky|Das ist eine **dreiste** Lüge!|That's a brazen lie!|
+drittens|adv|thirdly|**Drittens** ist es zu teuer.|Thirdly, it's too expensive.|
 # root=leicht | theme=Cualidades y descripciones
 vielleicht|adv|perhaps, maybe|**Vielleicht** komme ich später.|Maybe I'll come later.|🤷
 leicht|adj|light; easy|Der Koffer ist ganz **leicht**.|The suitcase is quite light.|🪶

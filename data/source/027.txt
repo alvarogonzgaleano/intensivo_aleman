@@ -1,0 +1,286 @@
+#- km, TV, Guter, Thomas, la, nen, http, Martin, Martina, Martini, Stuttgart, Stuttgarter, Volker, Volkswagen, Lufthansa, Herzegowina, Bode, Kabinett, Annette, Marionette, Klarinette, bennett, Kaiserin, Leserin, series, Merkel, Punk, Contest, Testament, weitestgehend, Bushaltestelle, Fundament, Südamerika, Madame, Nordamerika, fundamental, Potsdamer, jedweder, prosieben, Siebziger, Gegründete, gegründet, sicherheitsgründen, Grüner, Melde, Drehe, Dreh, verdreht, umgedreht, schlafend, Schütz, Geschützte, beschützt, Herzen, herzen, Solidarität, solidarisch, Bauen, Dritter, dritter, dritt, siebter, Mittel
+# root=Boden | theme=Casa y hogar
+der Boden|n|floor; ground; soil|Das Buch liegt auf dem **Boden**.|The book is lying on the floor.|
+der Fußboden|n|floor|Der **Fußboden** ist aus Holz.|The floor is made of wood.|
+der Dachboden|n|attic, loft|Die alten Sachen sind auf dem **Dachboden**.|The old things are in the attic.|
+der Erdboden|n|ground, earth|Das Haus wurde dem **Erdboden** gleichgemacht.|The house was razed to the ground.|
+der Bodensee|n|Lake Constance|Wir machen Urlaub am **Bodensee**.|We're holidaying on Lake Constance.|
+# root=schlafen | theme=Acciones cotidianas
+schlafen|v|to sleep|Hast du gut **geschlafen**?|Did you sleep well?|😴
+der Schlaf|n|sleep|Ich brauche mehr **Schlaf**.|I need more sleep.|
+das Schlafzimmer|n|bedroom|Das **Schlafzimmer** ist oben.|The bedroom is upstairs.|🛏️
+einschlafen|v|to fall asleep|Ich kann nicht **einschlafen**.|I can't fall asleep.|
+ausschlafen|v|to sleep in|Am Sonntag **schlafe** ich **aus**.|On Sunday I sleep in.|
+verschlafen|v|to oversleep|Ich habe heute **verschlafen**.|I overslept today.|
+schläfrig|adj|sleepy|Nach dem Essen bin ich **schläfrig**.|I'm sleepy after eating.|
+der Schlafsack|n|sleeping bag|Nimm deinen **Schlafsack** mit.|Bring your sleeping bag.|
+# root=fliehen | theme=Sociedad, política y ley
+fliehen|v|to flee|Sie sind vor dem Krieg **geflohen**.|They fled from the war.|
+die Flucht|n|escape, flight|Die **Flucht** war gefährlich.|The escape was dangerous.|
+flüchten|v|to flee|Die Familie **flüchtete** nach Deutschland.|The family fled to Germany.|
+der Flüchtling|n|refugee|Die Stadt nimmt **Flüchtlinge** auf.|The city takes in refugees.|
+die Flüchtlingspolitik|n|refugee policy|Die **Flüchtlingspolitik** ist umstritten.|Refugee policy is controversial.|
+das Flüchtlingslager|n|refugee camp|Im **Flüchtlingslager** leben tausende Menschen.|Thousands of people live in the refugee camp.|
+# root=Linie | theme=Espacio y posición
+die Linie|n|line|Zieh eine gerade **Linie**.|Draw a straight line.|
+die Leitlinie|n|guideline|Die neuen **Leitlinien** gelten ab Januar.|The new guidelines apply from January.|
+in erster Linie|x|primarily, first and foremost|Es geht in erster **Linie** um Geld.|It's primarily about money.|
+# root=Klinik | theme=Cuerpo y salud
+die Klinik|n|clinic, hospital|Sie liegt in der **Klinik**.|She's in hospital.|🏥
+klinisch|adj|clinical|Die **klinische** Studie läuft noch.|The clinical trial is still running.|
+das Klinikum|n|hospital, medical centre|Er arbeitet im **Klinikum**.|He works at the hospital.|
+# root=Bahn | theme=Movimiento y viajes
+die Bahn|n|railway, train; track, lane|Ich fahre mit der **Bahn**.|I'm going by train.|🚆
+der Bahnhof|n|station|Wir treffen uns am **Bahnhof**.|Let's meet at the station.|
+der Hauptbahnhof|n|central station|Wie komme ich zum **Hauptbahnhof**?|How do I get to the central station?|
+der Bahnsteig|n|platform|Der Zug fährt von **Bahnsteig** 3.|The train leaves from platform 3.|
+die Eisenbahn|n|railway|Die **Eisenbahn** wurde 1835 eröffnet.|The railway was opened in 1835.|
+die Straßenbahn|n|tram|Ich nehme die **Straßenbahn**.|I'm taking the tram.|🚋
+die Fahrbahn|n|road, carriageway|Die **Fahrbahn** ist glatt.|The road is slippery.|
+die Laufbahn|n|career|Er beginnt seine **Laufbahn** als Lehrer.|He starts his career as a teacher.|
+die Bahnstrecke|n|railway line|Die **Bahnstrecke** ist gesperrt.|The railway line is closed.|
+die Seilbahn|n|cable car|Wir fahren mit der **Seilbahn** auf den Berg.|We're taking the cable car up the mountain.|🚡
+die Achterbahn|n|roller coaster|Die **Achterbahn** ist sehr schnell.|The roller coaster is very fast.|🎢
+bahnen|v|to clear (a way)|Er **bahnte** sich einen Weg durch die Menge.|He made his way through the crowd.|
+# root=somit | theme=Básicos y gramática
+somit|adv|thus, consequently|Er ist krank und **somit** nicht da.|He's ill and therefore not here.|
+# root=Tor | theme=Arte, cultura y ocio
+das Tor|n|gate; goal|Er hat ein **Tor** geschossen.|He scored a goal.|⚽
+der Torschütze|n|goal scorer|Wer ist der beste **Torschütze**?|Who's the top goal scorer?|
+# root=plötzlich | theme=Tiempo y calendario
+plötzlich|adv|suddenly|**Plötzlich** ging das Licht aus.|Suddenly the light went out.|
+# root=nett | theme=Emociones y carácter
+nett|adj|nice, kind|Das ist sehr **nett** von dir.|That's very kind of you.|
+netto|adv|net|Er verdient 2000 Euro **netto**.|He earns 2,000 euros net.|
+# root=Volk | theme=Sociedad, política y ley
+das Volk|n|people, nation|Das **Volk** hat gewählt.|The people have voted.|
+die Volksschule|n|elementary school (Austria)|Meine Tochter geht in die **Volksschule**.|My daughter goes to elementary school.|
+die Volksabstimmung|n|referendum|Es gab eine **Volksabstimmung**.|There was a referendum.|
+die Volksrepublik|n|people's republic|Die **Volksrepublik** China ist sehr groß.|The People's Republic of China is very large.|
+das Volkslied|n|folk song|Wir singen ein altes **Volkslied**.|We're singing an old folk song.|
+das Volksfest|n|funfair, fair|Im Herbst gibt es ein großes **Volksfest**.|There's a big fair in autumn.|🎡
+die Bevölkerung|n|population|Die **Bevölkerung** wächst.|The population is growing.|
+# root=Luft | theme=Naturaleza y animales
+die Luft|n|air|Die **Luft** ist hier sehr sauber.|The air here is very clean.|
+der Luftangriff|n|air raid|Die Stadt wurde bei einem **Luftangriff** zerstört.|The city was destroyed in an air raid.|
+die Luftwaffe|n|air force|Er ist bei der **Luftwaffe**.|He's in the air force.|
+die Luftfeuchtigkeit|n|humidity|Die **Luftfeuchtigkeit** ist hoch.|Humidity is high.|
+der Luftballon|n|balloon|Das Kind hat einen roten **Luftballon**.|The child has a red balloon.|🎈
+die Luftfahrt|n|aviation|Er arbeitet in der **Luftfahrt**.|He works in aviation.|
+lüften|v|to air, to ventilate|Bitte **lüfte** das Zimmer.|Please air the room.|
+# root=Typ | theme=Personas y relaciones
+der Typ|n|type; guy|Er ist ein netter **Typ**.|He's a nice guy.|
+typisch|adj|typical|Das ist **typisch** deutsch!|That's typically German!|
+# root=Arm | theme=Cuerpo y salud
+der Arm|n|arm|Er hat sich den **Arm** gebrochen.|He broke his arm.|💪
+umarmen|v|to hug|Sie **umarmt** ihre Mutter.|She hugs her mother.|🤗
+die Umarmung|n|hug|Er gab ihr eine **Umarmung**.|He gave her a hug.|
+# root=dumm | theme=Cualidades y descripciones
+dumm|adj|stupid|Das war eine **dumme** Idee.|That was a stupid idea.|
+die Dummheit|n|stupidity; stupid act|Mach keine **Dummheiten**!|Don't do anything stupid!|
+# root=Gast | theme=Comida y bebida
+der Gast|n|guest|Wir haben heute **Gäste**.|We have guests today.|
+die Gastronomie|n|catering, restaurant trade|Sie arbeitet in der **Gastronomie**.|She works in the restaurant trade.|
+die Gaststätte|n|restaurant, inn|Die **Gaststätte** ist geschlossen.|The restaurant is closed.|
+der Gasthof|n|inn|Wir übernachten in einem **Gasthof**.|We're staying at an inn.|
+gastfreundlich|adj|hospitable|Die Menschen sind sehr **gastfreundlich**.|The people are very hospitable.|
+# root=Herz | theme=Cuerpo y salud
+das Herz|n|heart|Mein **Herz** schlägt schnell.|My heart is beating fast.|❤️
+herzlich|adj|warm, cordial|**Herzlichen** Glückwunsch!|Congratulations!|
+der Herzinfarkt|n|heart attack|Er hatte einen **Herzinfarkt**.|He had a heart attack.|
+die Barmherzigkeit|n|mercy, compassion|Sie zeigte große **Barmherzigkeit**.|She showed great compassion.|
+der Herzog|n|duke|Der **Herzog** wohnt im Schloss.|The duke lives in the castle.|
+die Herzogin|n|duchess|Die **Herzogin** trägt eine Krone.|The duchess wears a crown.|
+# root=Scherz | theme=Emociones y carácter
+der Scherz|n|joke|Das war nur ein **Scherz**.|That was only a joke.|
+scherzen|v|to joke|Du **scherzt** wohl!|You must be joking!|
+# root=Sinn | theme=Pensamiento y percepción
+der Sinn|n|sense; meaning|Das macht keinen **Sinn**.|That doesn't make sense.|
+sinnlos|adj|pointless, senseless|Es ist **sinnlos**, weiter zu warten.|It's pointless to wait any longer.|
+der Unsinn|n|nonsense|Red keinen **Unsinn**!|Don't talk nonsense!|
+unsinnig|adj|nonsensical, absurd|Diese Regel ist **unsinnig**.|This rule is absurd.|
+der Wahnsinn|n|madness|Das ist ja **Wahnsinn**!|That's crazy!|
+wahnsinnig|adj|insane; incredibly|Ich bin **wahnsinnig** müde.|I'm incredibly tired.|
+der Blödsinn|n|nonsense, rubbish|So ein **Blödsinn**!|What rubbish!|
+der Schwachsinn|n|nonsense, idiocy|Das ist doch **Schwachsinn**!|That's idiotic!|
+sinnlich|adj|sensual|Sie hat eine **sinnliche** Stimme.|She has a sensual voice.|
+die Gesinnung|n|attitude, conviction|Er hat eine demokratische **Gesinnung**.|He has democratic convictions.|
+besinnen|v|(sich) to reflect, to remember|Er **besann** sich auf seine Stärken.|He reflected on his strengths.|
+sinngemäß|adj|in essence, roughly|Er sagte **sinngemäß**, dass …|He said, in essence, that …|
+# root=grün | theme=Cualidades y descripciones
+grün|adj|green|Das Gras ist **grün**.|The grass is green.|🟢
+das Grün|n|green, greenery|Wir brauchen mehr **Grün** in der Stadt.|We need more greenery in the city.|
+die Grünen|n|the Greens (party)|Die **Grünen** haben gewonnen.|The Greens have won.|
+die Grünfläche|n|green space|Der Park ist die größte **Grünfläche** der Stadt.|The park is the city's largest green space.|
+grünlich|adj|greenish|Das Wasser ist **grünlich**.|The water is greenish.|
+# root=Wesen | theme=Pensamiento y percepción
+das Wesen|n|being, creature; nature|Er hat ein freundliches **Wesen**.|He has a friendly nature.|
+wesentlich|adj|essential, substantial; considerably|Das ist **wesentlich** besser.|That's considerably better.|
+im Wesentlichen|x|essentially, basically|Im **Wesentlichen** stimme ich zu.|Essentially, I agree.|
+# root=Kritik | theme=Comunicación y lenguaje
+die Kritik|n|criticism; review|Er kann keine **Kritik** vertragen.|He can't take criticism.|
+der Kritiker|n|critic|Die **Kritiker** lobten den Film.|The critics praised the film.|
+kritisch|adj|critical|Sie sieht das **kritisch**.|She has a critical view of that.|
+kritisieren|v|to criticise|Er **kritisiert** alles.|He criticises everything.|
+der Kritikpunkt|n|point of criticism|Der wichtigste **Kritikpunkt** ist der Preis.|The main point of criticism is the price.|
+# root=dauern | theme=Tiempo y calendario
+dauern|v|to last, to take (time)|Wie lange **dauert** der Film?|How long is the film?|⏳
+die Dauer|n|duration|Für die **Dauer** des Kurses wohne ich hier.|I'm living here for the duration of the course.|
+dauerhaft|adj|lasting, permanent|Das ist keine **dauerhafte** Lösung.|That's not a lasting solution.|
+dauernd|adv|constantly, all the time|Er ruft **dauernd** an.|He calls all the time.|
+andauern|v|to continue, to persist|Der Regen **dauert** noch **an**.|The rain is continuing.|
+andauernd|adj|continual, constant|Das **andauernde** Gerede nervt.|The constant chatter is annoying.|
+die Ausdauer|n|stamina, endurance|Für einen Marathon braucht man **Ausdauer**.|You need stamina for a marathon.|
+die Lebensdauer|n|life span, service life|Die Batterie hat eine lange **Lebensdauer**.|The battery has a long life.|
+bedauern|v|to regret, to be sorry|Ich **bedauere** das sehr.|I'm very sorry about that.|
+bedauerlich|adj|regrettable|Das ist sehr **bedauerlich**.|That's very regrettable.|
+# root=melden | theme=Comunicación y lenguaje
+melden|v|to report; (sich) to get in touch|**Melde** dich, wenn du da bist!|Get in touch when you're there!|
+die Meldung|n|report, announcement|Ich habe die **Meldung** im Radio gehört.|I heard the report on the radio.|
+anmelden|v|to register, to sign up|Ich **melde** mich für den Kurs **an**.|I'm signing up for the course.|
+die Anmeldung|n|registration; reception|Bitte gehen Sie zur **Anmeldung**.|Please go to reception.|
+abmelden|v|to deregister, to log out|Vergiss nicht, dich **abzumelden**.|Don't forget to log out.|
+die Rückmeldung|n|feedback, reply|Danke für die schnelle **Rückmeldung**.|Thanks for the quick reply.|
+# root=Tür | theme=Casa y hogar
+die Tür|n|door|Mach bitte die **Tür** zu.|Please close the door.|🚪
+# root=Serie | theme=Arte, cultura y ocio
+die Serie|n|series|Ich schaue eine neue **Serie**.|I'm watching a new series.|📺
+seriös|adj|reputable, serious|Die Firma ist **seriös**.|The company is reputable.|
+# root=Bau | theme=Casa y hogar
+bauen|v|to build|Wir **bauen** ein Haus.|We're building a house.|🏗️
+der Bau|n|construction; building|Der **Bau** dauert zwei Jahre.|The construction takes two years.|
+das Gebäude|n|building|Das **Gebäude** ist sehr alt.|The building is very old.|
+das Schulgebäude|n|school building|Das **Schulgebäude** wird renoviert.|The school building is being renovated.|
+aufbauen|v|to build up, to set up|Wir **bauen** das Zelt **auf**.|We're putting up the tent.|
+der Aufbau|n|construction; structure|Der **Aufbau** dauert eine Stunde.|Setting up takes an hour.|
+ausbauen|v|to expand; to remove|Das Netz wird **ausgebaut**.|The network is being expanded.|
+der Ausbau|n|expansion|Der **Ausbau** der Straße kostet Millionen.|Expanding the road costs millions.|
+einbauen|v|to install, to fit|Wir lassen eine neue Küche **einbauen**.|We're having a new kitchen fitted.|
+abbauen|v|to dismantle; to reduce|Die Firma **baut** Stellen **ab**.|The company is cutting jobs.|
+umbauen|v|to convert, to rebuild|Wir **bauen** die Garage **um**.|We're converting the garage.|
+der Umbau|n|conversion, renovation|Wegen **Umbau** geschlossen.|Closed for renovation.|
+anbauen|v|to grow, to cultivate; to add on|Sie **bauen** Gemüse **an**.|They grow vegetables.|
+erbauen|v|to build, to construct|Die Kirche wurde 1450 **erbaut**.|The church was built in 1450.|
+verbauen|v|to obstruct; to use in building|Er hat sich seine Zukunft **verbaut**.|He has ruined his future prospects.|
+der Bauer|n|farmer|Der **Bauer** melkt die Kühe.|The farmer milks the cows.|👨‍🌾
+der Bauernhof|n|farm|Wir verbringen den Urlaub auf dem **Bauernhof**.|We're spending the holiday on a farm.|
+bäuerlich|adj|rural, farming|Die Region ist **bäuerlich** geprägt.|The region has a farming character.|
+die Baustelle|n|building site; roadworks|Vorsicht, **Baustelle**!|Caution, roadworks!|🚧
+# root=erwähnen | theme=Comunicación y lenguaje
+erwähnen|v|to mention|Er hat dich nicht **erwähnt**.|He didn't mention you.|
+die Erwähnung|n|mention|Das ist keine **Erwähnung** wert.|That's not worth mentioning.|
+# root=Hotel | theme=Movimiento y viajes
+das Hotel|n|hotel|Wir übernachten im **Hotel**.|We're staying at a hotel.|🏨
+das Hotelzimmer|n|hotel room|Das **Hotelzimmer** ist klein.|The hotel room is small.|
+# root=Licht | theme=Casa y hogar
+das Licht|n|light|Mach bitte das **Licht** an.|Please turn on the light.|💡
+lichten|v|(sich) to clear, to thin out|Der Nebel **lichtet** sich.|The fog is clearing.|
+die Lichtung|n|clearing|Im Wald ist eine **Lichtung**.|There's a clearing in the forest.|
+belichten|v|to expose (film)|Das Foto ist zu lang **belichtet**.|The photo is overexposed.|
+# root=Produkt | theme=Trabajo y economía
+das Produkt|n|product|Das **Produkt** ist neu auf dem Markt.|The product is new on the market.|
+die Produktion|n|production|Die **Produktion** wurde gestoppt.|Production was stopped.|
+produzieren|v|to produce|Die Fabrik **produziert** Autos.|The factory produces cars.|
+der Produzent|n|producer|Der **Produzent** des Films ist Amerikaner.|The film's producer is American.|
+produktiv|adj|productive|Heute war ich sehr **produktiv**.|I was very productive today.|
+die Produktivität|n|productivity|Die **Produktivität** ist gestiegen.|Productivity has risen.|
+# root=Fußball | theme=Arte, cultura y ocio
+der Fußball|n|football|Wir spielen **Fußball**.|We're playing football.|⚽
+das Fußballspiel|n|football match|Hast du das **Fußballspiel** gesehen?|Did you see the football match?|
+der Fußballfan|n|football fan|Die **Fußballfans** singen laut.|The football fans are singing loudly.|
+# root=Text | theme=Comunicación y lenguaje
+der Text|n|text|Lies den **Text** laut vor.|Read the text aloud.|
+texten|v|to write copy; to text|Sie **textet** für eine Agentur.|She writes copy for an agency.|
+der Kontext|n|context|Das Zitat ist aus dem **Kontext** gerissen.|The quote was taken out of context.|
+die Textilien|n|textiles|Die Firma verkauft **Textilien**.|The company sells textiles.|
+# root=drehen | theme=Movimiento y viajes
+drehen|v|to turn; to shoot (film)|Sie **drehen** einen Film in Berlin.|They're shooting a film in Berlin.|
+umdrehen|v|to turn round|**Dreh** dich nicht **um**!|Don't turn round!|
+die Drehung|n|rotation, turn|Er machte eine halbe **Drehung**.|He made a half turn.|
+die Dreharbeiten|n|filming, shooting|Die **Dreharbeiten** dauern drei Monate.|Filming takes three months.|
+verdrehen|v|to twist; to roll (eyes)|Sie **verdreht** die Augen.|She rolls her eyes.|
+# root=merken | theme=Pensamiento y percepción
+merken|v|to notice; (sich) to remember|Ich kann mir keine Namen **merken**.|I can't remember names.|
+bemerken|v|to notice; to remark|Hast du etwas **bemerkt**?|Did you notice anything?|
+die Bemerkung|n|remark, comment|Das war eine dumme **Bemerkung**.|That was a stupid remark.|
+bemerkbar|adj|noticeable|Der Unterschied ist kaum **bemerkbar**.|The difference is hardly noticeable.|
+aufmerksam|adj|attentive|Hör **aufmerksam** zu!|Listen carefully!|
+die Aufmerksamkeit|n|attention|Danke für Ihre **Aufmerksamkeit**.|Thank you for your attention.|
+das Merkmal|n|feature, characteristic|Was ist das wichtigste **Merkmal**?|What's the most important feature?|
+merkwürdig|adj|strange, odd|Das ist **merkwürdig**.|That's strange.|
+anmerken|v|to remark; to notice in sb|Man **merkt** ihm die Müdigkeit **an**.|You can tell he's tired.|
+die Anmerkung|n|note, comment|Ich habe eine **Anmerkung** dazu.|I have a comment on that.|
+vermerken|v|to note, to record|Das ist in der Akte **vermerkt**.|That's noted in the file.|
+# root=Punkt | theme=Espacio y posición
+der Punkt|n|point; dot; full stop|Am Ende des Satzes steht ein **Punkt**.|There's a full stop at the end of the sentence.|
+pünktlich|adj|punctual, on time|Der Zug ist **pünktlich**.|The train is on time.|⏰
+die Pünktlichkeit|n|punctuality|**Pünktlichkeit** ist ihm wichtig.|Punctuality is important to him.|
+der Standpunkt|n|point of view|Ich verstehe deinen **Standpunkt**.|I understand your point of view.|
+der Treffpunkt|n|meeting point|Der **Treffpunkt** ist am Brunnen.|The meeting point is at the fountain.|
+der Anhaltspunkt|n|clue, indication|Wir haben keinen **Anhaltspunkt**.|We have no clue.|
+der Gesichtspunkt|n|aspect, point of view|Unter diesem **Gesichtspunkt** …|From this point of view …|
+der Brennpunkt|n|focus; hotspot|Der Bahnhof ist ein sozialer **Brennpunkt**.|The station is a social hotspot.|
+der Tiefpunkt|n|low point|Die Stimmung war auf dem **Tiefpunkt**.|The mood was at a low point.|
+der Stützpunkt|n|base|Die Armee hat dort einen **Stützpunkt**.|The army has a base there.|
+# root=Lust | theme=Emociones y carácter
+lustig|adj|funny|Der Film ist sehr **lustig**.|The film is very funny.|😂
+die Lust|n|desire; pleasure|Hast du **Lust** auf Kino?|Do you feel like going to the cinema?|
+die Unlust|n|reluctance, listlessness|Er arbeitet mit **Unlust**.|He works reluctantly.|
+# root=darin | theme=Espacio y posición
+darin|adv|in it, therein|Was ist **darin**?|What's in it?|
+# root=bestätigen | theme=Comunicación y lenguaje
+bestätigen|v|to confirm|Können Sie den Termin **bestätigen**?|Can you confirm the appointment?|
+die Bestätigung|n|confirmation|Sie bekommen eine **Bestätigung** per E-Mail.|You'll get a confirmation by email.|
+# root=Schutz | theme=Sociedad, política y ley
+schützen|v|to protect|Die Creme **schützt** vor der Sonne.|The cream protects against the sun.|
+der Schutz|n|protection|Wir suchen **Schutz** vor dem Regen.|We're looking for shelter from the rain.|
+beschützen|v|to protect|Er will seine Familie **beschützen**.|He wants to protect his family.|
+der Schütze|n|marksman; Sagittarius|Er ist ein guter **Schütze**.|He's a good shot.|
+das Geschütz|n|gun, artillery piece|Schwere **Geschütze** wurden aufgefahren.|Heavy guns were brought up.|
+der Scharfschütze|n|sniper|Ein **Scharfschütze** lag auf dem Dach.|A sniper was lying on the roof.|
+# root=Test | theme=Educación y conocimiento
+der Test|n|test|Morgen schreiben wir einen **Test**.|We're writing a test tomorrow.|📝
+testen|v|to test|Wir **testen** das neue Handy.|We're testing the new phone.|
+das Testspiel|n|friendly match|Das **Testspiel** endete 2:2.|The friendly ended 2-2.|
+# root=Protest | theme=Sociedad, política y ley
+der Protest|n|protest|Es gab laute **Proteste**.|There were loud protests.|
+protestieren|v|to protest|Die Studenten **protestieren** gegen die Gebühren.|The students are protesting against the fees.|
+der Protestant|n|Protestant|Er ist **Protestant**.|He's a Protestant.|
+protestantisch|adj|Protestant|Das ist eine **protestantische** Kirche.|That's a Protestant church.|
+# root=Dame | theme=Personas y relaciones
+die Dame|n|lady|Meine **Damen** und Herren!|Ladies and gentlemen!|
+# root=decken | theme=Casa y hogar
+entdecken|v|to discover|Kolumbus hat Amerika **entdeckt**.|Columbus discovered America.|
+die Entdeckung|n|discovery|Das war eine wichtige **Entdeckung**.|That was an important discovery.|
+decken|v|to cover; to set (table)|Kannst du den Tisch **decken**?|Can you set the table?|
+die Decke|n|blanket; ceiling|Ich brauche eine warme **Decke**.|I need a warm blanket.|
+der Deckel|n|lid|Wo ist der **Deckel** vom Topf?|Where's the lid of the pot?|
+bedecken|v|to cover|Der Himmel ist **bedeckt**.|The sky is overcast.|
+aufdecken|v|to uncover, to reveal|Der Journalist **deckte** den Skandal **auf**.|The journalist uncovered the scandal.|
+verdeckt|adj|hidden, undercover|Er ermittelt **verdeckt**.|He's investigating undercover.|
+# root=treiben | theme=Acciones cotidianas
+treiben|v|to drive; to do (sport)|Sie **treibt** viel Sport.|She does a lot of sport.|
+betreiben|v|to operate, to run|Er **betreibt** ein kleines Hotel.|He runs a small hotel.|
+der Betreiber|n|operator|Der **Betreiber** der Website ist unbekannt.|The operator of the website is unknown.|
+der Betrieb|n|company, business; operation|Der **Betrieb** hat 50 Mitarbeiter.|The company has 50 employees.|
+übertreiben|v|to exaggerate|Du **übertreibst**!|You're exaggerating!|
+die Übertreibung|n|exaggeration|Das ist eine **Übertreibung**.|That's an exaggeration.|
+vertreiben|v|to drive out; to sell|Sie wurden aus ihrer Heimat **vertrieben**.|They were driven from their homeland.|
+antreiben|v|to drive, to power; to urge on|Der Motor **treibt** das Boot **an**.|The engine powers the boat.|
+der Antrieb|n|drive, propulsion; motivation|Das Auto hat einen elektrischen **Antrieb**.|The car has an electric drive.|
+# root=weder | theme=Básicos y gramática
+weder|conj|neither|Ich trinke **weder** Kaffee noch Tee.|I drink neither coffee nor tea.|
+entweder|conj|either|**Entweder** du kommst mit oder du bleibst hier.|Either you come along or you stay here.|
+# root=schreiben2 | theme=Comunicación y lenguaje
+beschreiben|v|to describe|Kannst du den Mann **beschreiben**?|Can you describe the man?|
+die Beschreibung|n|description|Die **Beschreibung** passt genau.|The description fits exactly.|
+# root=sieben | theme=Números y cantidades
+sieben|num|seven|Die Woche hat **sieben** Tage.|The week has seven days.|
+siebt|num|seventh|Ich bin im **siebten** Himmel.|I'm in seventh heaven.|
+siebzehn|num|seventeen|Er ist **siebzehn**.|He's seventeen.|
+siebzig|num|seventy|Meine Oma ist **siebzig**.|My grandma is seventy.|
+# root=Sieb | theme=Comida y bebida
+das Sieb|n|sieve, strainer|Gieß die Nudeln durch das **Sieb**.|Pour the pasta through the strainer.|
+sieben|v|to sieve, to sift|Das Mehl wird **gesiebt**.|The flour is sifted.|
+# root=dreist | theme=Emociones y carácter
+dreist|adj|brazen, cheeky|Das ist eine **dreiste** Lüge!|That's a brazen lie!|

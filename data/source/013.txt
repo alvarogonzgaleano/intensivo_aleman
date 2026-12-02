@@ -147,6 +147,10 @@ der Einspruch|n|objection, appeal|Er hat **Einspruch** eingelegt.|He lodged an a
 die Fremdsprache|n|foreign language|Ich lerne zwei **Fremdsprachen**.|I'm learning two foreign languages.|
 die Muttersprache|n|mother tongue|Meine **Muttersprache** ist Spanisch.|My mother tongue is Spanish.|
 die Sprechstunde|n|consulting hours, office hours|Die **Sprechstunde** ist von acht bis zwölf.|Consulting hours are from eight to twelve.|
+das Gespräch|n|conversation, talk|Wir hatten ein langes **Gespräch**.|We had a long conversation.|💬
+der Gesprächspartner|n|interlocutor, person one talks to|Er ist ein angenehmer **Gesprächspartner**.|He's a pleasant person to talk to.|
+das Vorstellungsgespräch|n|job interview|Morgen habe ich ein **Vorstellungsgespräch**.|I have a job interview tomorrow.|
+gesprächig|adj|talkative|Heute bist du nicht sehr **gesprächig**.|You're not very talkative today.|
 # root=Thema | theme=Educación y conocimiento
 das Thema|n|topic, subject|Lass uns das **Thema** wechseln.|Let's change the subject.|
 die Thematik|n|subject matter, issues|Die **Thematik** ist komplex.|The subject matter is complex.|
