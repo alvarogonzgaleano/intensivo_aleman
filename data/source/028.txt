@@ -26,6 +26,9 @@ die Bürgschaft|n|guarantee, surety|Die Eltern übernehmen die **Bürgschaft**.|
 achten|v|to pay attention; to respect|**Achte** auf den Verkehr!|Watch the traffic!|
 die Achtung|n|attention; respect|**Achtung**, Stufe!|Mind the step!|⚠️
 beachten|v|to observe, to note|Bitte **beachten** Sie die Regeln.|Please observe the rules.|
+die Beachtung|n|attention, notice|Das Projekt fand viel **Beachtung**.|The project attracted a lot of attention.|
+beachtlich|adj|considerable, remarkable|Das ist ein **beachtlicher** Erfolg.|That's a remarkable success.|
+ungeachtet|prep|regardless of, despite|**Ungeachtet** der Kritik machte er weiter.|Despite the criticism he carried on.|
 beobachten|v|to observe, to watch|Ich **beobachte** die Vögel.|I'm watching the birds.|
 die Beobachtung|n|observation|Das ist eine interessante **Beobachtung**.|That's an interesting observation.|
 der Beobachter|n|observer|Internationale **Beobachter** überwachen die Wahl.|International observers are monitoring the election.|
