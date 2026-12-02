@@ -1,0 +1,195 @@
+#- Spreche, Darmstadt, Ingolstadt, grossstadt, Mannheimer, Bertelsmann, manner, Ackermann, Roland, Rheinland, Anhalt, Erlangen, Schöneberg, Polizeigewalt, gezeigt, hinterfragt, hochzeiten, umfragen, gereinigt, Menschliches, Zusammenschluß, einliegen, aufliegen, gerade, wohl, Schönes, Bittere
+# root=jeder | theme=Números y cantidades
+jeder|pron|every, each; everyone|**Jeder** Schüler bekommt ein Buch.|Every pupil gets a book.|
+jederzeit|adv|at any time|Du kannst mich **jederzeit** anrufen.|You can call me at any time.|
+jedenfalls|adv|in any case, at any rate|Ich komme **jedenfalls** etwas später.|In any case I'll be a bit late.|
+jedes Mal|adv|every time|**Jedes Mal**, wenn ich ihn sehe, lacht er.|Every time I see him he laughs.|
+# root=müssen | theme=Básicos y gramática
+müssen|v|to have to, must|Ich **muss** morgen früh aufstehen.|I have to get up early tomorrow.|
+das Muss|n|must, necessity|Ein Besuch im Museum ist ein **Muss**.|A visit to the museum is a must.|
+# root=lassen | theme=Acciones cotidianas
+lassen|v|to let, to leave; to have something done|**Lass** mich in Ruhe!|Leave me alone!|
+verlassen|v|to leave; (sich) to rely on|Er hat das Haus um acht Uhr **verlassen**.|He left the house at eight o'clock.|
+zulassen|v|to allow, to permit; to register|Das kann ich nicht **zulassen**.|I can't allow that.|
+die Zulassung|n|admission, licence; registration|Für das Studium braucht man eine **Zulassung**.|You need admission to study.|
+zulässig|adj|permissible, allowed|Die **zulässige** Höchstgeschwindigkeit ist 50.|The maximum permitted speed is 50.|
+hinterlassen|v|to leave (behind)|Er hat keine Nachricht **hinterlassen**.|He didn't leave a message.|
+überlassen|v|to leave (to someone)|Die Entscheidung **überlasse** ich dir.|I'll leave the decision to you.|
+entlassen|v|to dismiss, to discharge|Sie wurde aus dem Krankenhaus **entlassen**.|She was discharged from hospital.|
+die Entlassung|n|dismissal; discharge|Nach seiner **Entlassung** suchte er einen neuen Job.|After his dismissal he looked for a new job.|
+veranlassen|v|to arrange, to cause|Ich werde alles Nötige **veranlassen**.|I'll arrange everything necessary.|
+der Anlass|n|occasion, reason|Zu welchem **Anlass** gibt es Kuchen?|What's the occasion for the cake?|🎉
+anlässlich|prep|on the occasion of|**Anlässlich** seines Geburtstags gab es ein Fest.|There was a party on the occasion of his birthday.|
+zuverlässig|adj|reliable|Sie ist sehr **zuverlässig**.|She's very reliable.|
+verlässlich|adj|reliable, dependable|Wir brauchen **verlässliche** Daten.|We need reliable data.|
+erlassen|v|to issue (a law); to waive|Die Regierung hat ein neues Gesetz **erlassen**.|The government has issued a new law.|
+einlassen|v|to let in; (sich) to get involved|Lass dich nicht auf ihn **ein**!|Don't get involved with him!|
+auslassen|v|to leave out, to skip; to vent|Du hast ein Wort **ausgelassen**.|You left out a word.|
+loslassen|v|to let go|**Lass** das Seil nicht **los**!|Don't let go of the rope!|
+vernachlässigen|v|to neglect|Er **vernachlässigt** seine Freunde.|He neglects his friends.|
+der Nachlass|n|estate (of deceased); discount|Der **Nachlass** des Dichters liegt im Archiv.|The poet's estate is in the archive.|
+nachlassen|v|to decrease, to ease off|Der Schmerz **lässt** langsam **nach**.|The pain is slowly easing off.|
+niederlassen|v|(sich) to settle|Die Familie hat sich in Bayern **niedergelassen**.|The family settled in Bavaria.|
+die Niederlassung|n|branch office|Die Firma hat eine **Niederlassung** in Wien.|The company has a branch office in Vienna.|
+gelassen|adj|calm, composed|Sie blieb ganz **gelassen**.|She stayed completely calm.|😌
+die Gelassenheit|n|calmness, composure|Mit **Gelassenheit** geht vieles leichter.|Many things are easier with composure.|
+unterlassen|v|to refrain from, to omit|Bitte **unterlassen** Sie das Rauchen.|Please refrain from smoking.|
+# root=erst | theme=Números y cantidades
+erst|adv|only (not until); first|Der Film beginnt **erst** um neun.|The film doesn't start until nine.|
+erster|adj|first|Das ist mein **erster** Tag in Berlin.|This is my first day in Berlin.|🥇
+erstens|adv|firstly|**Erstens** ist es zu teuer, zweitens zu weit.|Firstly it's too expensive, secondly too far.|
+ehe|conj|before (literary)|**Ehe** du gehst, iss noch etwas.|Before you go, eat something.|
+eher|adv|rather; earlier, sooner|Ich trinke **eher** Tee als Kaffee.|I'd rather drink tea than coffee.|
+ehemalig|adj|former|Er ist mein **ehemaliger** Lehrer.|He's my former teacher.|
+# root=sehen | theme=Pensamiento y percepción
+sehen|v|to see|Ich kann ohne Brille nichts **sehen**.|I can't see anything without glasses.|👀
+ansehen|v|to look at; to watch|Wollen wir uns den Film **ansehen**?|Shall we watch the film?|
+das Ansehen|n|reputation, prestige|Der Skandal schadete seinem **Ansehen**.|The scandal damaged his reputation.|
+angesehen|adj|respected, reputable|Sie ist eine **angesehene** Ärztin.|She is a respected doctor.|
+aussehen|v|to look (appear)|Du **siehst** heute müde **aus**.|You look tired today.|
+das Aussehen|n|appearance, looks|Er achtet sehr auf sein **Aussehen**.|He pays a lot of attention to his appearance.|
+die Aussicht|n|view; prospect|Von hier hat man eine tolle **Aussicht**.|You have a great view from here.|🏔️
+absehen|v|to foresee; (von etwas) to disregard|Ein Ende ist nicht **abzusehen**.|There is no end in sight.|
+die Absicht|n|intention|Das war keine **Absicht**!|That wasn't intentional!|
+absichtlich|adj|intentional, on purpose|Er hat das **absichtlich** gemacht.|He did it on purpose.|
+das Fernsehen|n|television|Was kommt heute im **Fernsehen**?|What's on television today?|📺
+der Fernseher|n|television set|Der **Fernseher** ist kaputt.|The TV is broken.|📺
+fernsehen|v|to watch television|Abends **sehen** wir oft **fern**.|We often watch TV in the evening.|
+vorsehen|v|to plan, to provide for|Das Gesetz **sieht** Strafen **vor**.|The law provides for penalties.|
+vorgesehen|adj|planned, intended|Die Eröffnung ist für Mai **vorgesehen**.|The opening is planned for May.|
+die Vorsicht|n|caution, care|**Vorsicht**, der Boden ist nass!|Careful, the floor is wet!|⚠️
+vorsichtig|adj|careful, cautious|Fahr bitte **vorsichtig**!|Please drive carefully!|
+übersehen|v|to overlook|Ich habe den Fehler **übersehen**.|I overlooked the mistake.|
+die Übersicht|n|overview|Hier ist eine **Übersicht** über alle Kurse.|Here's an overview of all the courses.|
+übersichtlich|adj|clear, well-organised|Die Website ist sehr **übersichtlich**.|The website is very clearly laid out.|
+zusehen|v|to watch; to make sure|Ich habe beim Kochen **zugesehen**.|I watched while they cooked.|
+einsehen|v|to realise, to admit; to inspect|Er hat seinen Fehler **eingesehen**.|He admitted his mistake.|
+die Einsicht|n|insight; inspection|Sie zeigte keine **Einsicht**.|She showed no understanding.|
+das Versehen|n|oversight, mistake|Das war ein **Versehen**, entschuldige!|That was an oversight, sorry!|
+versehentlich|adv|accidentally, by mistake|Ich habe die Mail **versehentlich** gelöscht.|I accidentally deleted the email.|
+versehen|v|to provide, to equip|Die Zimmer sind mit Klimaanlage **versehen**.|The rooms are equipped with air conditioning.|
+das Aufsehen|n|sensation, stir|Der Fall erregte großes **Aufsehen**.|The case caused a great stir.|
+umsehen|v|(sich) to look around|Ich **sehe** mich nur ein bisschen **um**.|I'm just looking around a bit.|
+die Sehenswürdigkeit|n|sight, place of interest|Das Tor ist die bekannteste **Sehenswürdigkeit** der Stadt.|The gate is the best-known sight in the city.|🏛️
+sehenswert|adj|worth seeing|Die Ausstellung ist sehr **sehenswert**.|The exhibition is well worth seeing.|
+die Sicht|n|view, visibility; point of view|Bei Nebel ist die **Sicht** schlecht.|Visibility is poor in fog.|🌫️
+sichtbar|adj|visible|Die Narbe ist kaum **sichtbar**.|The scar is barely visible.|
+unsichtbar|adj|invisible|Der Mann im Film war **unsichtbar**.|The man in the film was invisible.|👻
+die Ansicht|n|view, opinion|Meiner **Ansicht** nach ist das falsch.|In my opinion that's wrong.|
+die Hinsicht|n|respect, regard|In dieser **Hinsicht** hast du recht.|In this respect you're right.|
+hinsichtlich|prep|with regard to|**Hinsichtlich** des Preises gibt es keine Fragen.|There are no questions regarding the price.|
+rücksichtslos|adj|inconsiderate, reckless|Er fährt sehr **rücksichtslos**.|He drives very recklessly.|
+die Rücksicht|n|consideration|Nimm bitte **Rücksicht** auf die Nachbarn.|Please be considerate of the neighbours.|
+berücksichtigen|v|to take into account|Wir müssen das Wetter **berücksichtigen**.|We have to take the weather into account.|
+die Berücksichtigung|n|consideration, taking into account|Unter **Berücksichtigung** aller Faktoren ist das gut.|Taking all factors into account, that's good.|
+offensichtlich|adj|obvious, evidently|Er ist **offensichtlich** müde.|He is obviously tired.|
+voraussichtlich|adv|probably, expected|Der Zug kommt **voraussichtlich** um zehn an.|The train is expected to arrive at ten.|
+angesichts|prep|in view of, given|**Angesichts** der Lage bleiben wir zu Hause.|In view of the situation we're staying at home.|
+das Gesicht|n|face|Sie hat ein freundliches **Gesicht**.|She has a friendly face.|🙂
+die Zuversicht|n|confidence, optimism|Wir blicken mit **Zuversicht** in die Zukunft.|We look to the future with confidence.|
+zuversichtlich|adj|confident, optimistic|Ich bin **zuversichtlich**, dass es klappt.|I'm confident it will work.|
+# root=groß | theme=Cualidades y descripciones
+groß|adj|big, large, tall|Unser Haus hat einen **großen** Garten.|Our house has a big garden.|🐘
+großartig|adj|great, magnificent|Das Konzert war **großartig**!|The concert was great!|
+großzügig|adj|generous|Danke, das ist sehr **großzügig** von dir.|Thanks, that's very generous of you.|
+die Größe|n|size, height|Welche **Größe** haben Sie?|What size are you?|📏
+vergrößern|v|to enlarge, to increase|Kannst du das Foto **vergrößern**?|Can you enlarge the photo?|🔎
+größtenteils|adv|for the most part|Die Gäste waren **größtenteils** Studenten.|The guests were mostly students.|
+die Großstadt|n|big city|Ich möchte nicht in einer **Großstadt** leben.|I wouldn't like to live in a big city.|🏙️
+großflächig|adj|large-scale, extensive|Die Straße ist **großflächig** gesperrt.|The road is closed over a large area.|
+mittelgroß|adj|medium-sized|Er ist **mittelgroß** und hat dunkle Haare.|He is of medium height with dark hair.|
+die Großeltern|n|grandparents|Am Sonntag besuchen wir die **Großeltern**.|On Sunday we visit the grandparents.|👴
+die Großmutter|n|grandmother|Meine **Großmutter** ist 90 Jahre alt.|My grandmother is 90 years old.|👵
+der Großvater|n|grandfather|Mein **Großvater** war Bäcker.|My grandfather was a baker.|👴
+# root=sagen | theme=Comunicación y lenguaje
+sagen|v|to say, to tell|Was hast du gerade **gesagt**?|What did you just say?|💬
+die Sage|n|legend, saga|Es gibt eine alte **Sage** über diesen Berg.|There's an old legend about this mountain.|
+die Aussage|n|statement; testimony|Seine **Aussage** war nicht glaubwürdig.|His statement wasn't credible.|
+aussagen|v|to state; to testify|Die Zeugin will vor Gericht **aussagen**.|The witness wants to testify in court.|
+die Zeugenaussage|n|witness statement|Die **Zeugenaussage** half der Polizei.|The witness statement helped the police.|
+absagen|v|to cancel; to decline|Das Spiel wurde wegen Regen **abgesagt**.|The match was cancelled because of rain.|
+die Absage|n|cancellation; rejection|Ich habe eine **Absage** von der Firma bekommen.|I got a rejection from the company.|
+besagen|v|to say, to mean, to state|Die Regel **besagt**, dass man warten muss.|The rule says you have to wait.|
+versagen|v|to fail|Die Bremsen haben **versagt**.|The brakes failed.|
+das Versagen|n|failure|Das war menschliches **Versagen**.|That was human error.|
+der Versager|n|failure, loser|Er fühlt sich wie ein **Versager**.|He feels like a failure.|
+ansagen|v|to announce|Der Pilot **sagte** eine Verspätung **an**.|The pilot announced a delay.|
+die Ansage|n|announcement|Hast du die **Ansage** am Bahnhof verstanden?|Did you understand the announcement at the station?|📢
+zusagen|v|to accept, to promise; to appeal to|Ich habe für die Party **zugesagt**.|I've accepted the invitation to the party.|
+die Zusage|n|acceptance, promise|Sie hat eine **Zusage** für die Stelle bekommen.|She got an offer for the job.|
+untersagen|v|to prohibit, to forbid|Das Rauchen ist hier **untersagt**.|Smoking is prohibited here.|
+vorhersagen|v|to predict, to forecast|Für morgen ist Regen **vorhergesagt**.|Rain is forecast for tomorrow.|
+die Vorhersage|n|forecast, prediction|Die **Vorhersage** für das Wochenende ist gut.|The forecast for the weekend is good.|🌦️
+unsagbar|adj|unspeakable, indescribable|Sie war **unsagbar** glücklich.|She was indescribably happy.|
+# root=Zeit | theme=Tiempo y calendario
+die Zeit|n|time|Ich habe heute keine **Zeit**.|I don't have time today.|⏰
+gleichzeitig|adj|simultaneous, at the same time|Ich kann nicht **gleichzeitig** reden und schreiben.|I can't talk and write at the same time.|
+derzeit|adv|currently, at present|**Derzeit** ist er im Urlaub.|He is currently on holiday.|
+derzeitig|adj|current, present|Die **derzeitige** Lage ist schwierig.|The current situation is difficult.|
+zurzeit|adv|at the moment|**Zurzeit** habe ich viel zu tun.|I have a lot to do at the moment.|
+der Zeitpunkt|n|point in time, moment|Das ist kein guter **Zeitpunkt**.|This isn't a good moment.|
+der Zeitraum|n|period of time|In diesem **Zeitraum** ist das Büro geschlossen.|The office is closed during this period.|
+die Zeitung|n|newspaper|Ich lese jeden Morgen die **Zeitung**.|I read the newspaper every morning.|📰
+die Zeitschrift|n|magazine, journal|Sie liest gern **Zeitschriften** über Mode.|She likes reading fashion magazines.|
+die Hochzeit|n|wedding|Die **Hochzeit** findet im Juni statt.|The wedding takes place in June.|💒
+rechtzeitig|adj|in time, on time|Wir sind **rechtzeitig** angekommen.|We arrived in time.|
+die Freizeit|n|free time, leisure|In meiner **Freizeit** lese ich gern.|In my free time I like to read.|
+zeitlich|adj|temporal, time-wise|**Zeitlich** passt mir das nicht.|Time-wise that doesn't suit me.|
+die Halbzeit|n|half-time; half (of a match)|Zur **Halbzeit** stand es 1:0.|At half-time the score was 1-0.|⚽
+die Spielzeit|n|playing time; season|Die neue **Spielzeit** beginnt im August.|The new season starts in August.|
+zeitweise|adv|at times, temporarily|Die Straße ist **zeitweise** gesperrt.|The road is closed at times.|
+vorzeitig|adj|early, premature|Er ist **vorzeitig** in Rente gegangen.|He took early retirement.|
+frühzeitig|adj|early, in good time|Bitte melden Sie sich **frühzeitig** an.|Please register in good time.|
+die Arbeitszeit|n|working hours|Meine **Arbeitszeit** ist flexibel.|My working hours are flexible.|
+das Zeitalter|n|age, era|Wir leben im digitalen **Zeitalter**.|We live in the digital age.|
+zeitgenössisch|adj|contemporary|Das Museum zeigt **zeitgenössische** Kunst.|The museum shows contemporary art.|
+die Amtszeit|n|term of office|Seine **Amtszeit** endet nächstes Jahr.|His term of office ends next year.|
+die Mahlzeit|n|meal|Frühstück ist die wichtigste **Mahlzeit**.|Breakfast is the most important meal.|🍽️
+die Zwischenzeit|n|meantime|In der **Zwischenzeit** koche ich Kaffee.|In the meantime I'll make coffee.|
+die Uhrzeit|n|time (of day)|Weißt du die genaue **Uhrzeit**?|Do you know the exact time?|🕰️
+die Öffnungszeit|n|opening hours|Wie sind die **Öffnungszeiten** des Museums?|What are the museum's opening hours?|
+die Zeitzone|n|time zone|New York liegt in einer anderen **Zeitzone**.|New York is in a different time zone.|
+zeitgemäß|adj|up to date, modern|Die Technik ist nicht mehr **zeitgemäß**.|The technology is no longer up to date.|
+# root=gegen | theme=Espacio y posición
+gegen|prep|against; towards; around (time)|Wir spielen heute **gegen** Bayern.|We're playing against Bayern today.|
+dagegen|adv|against it; on the other hand|Ich habe nichts **dagegen**.|I don't mind.|
+hingegen|adv|however, on the other hand|Er ist groß, seine Schwester **hingegen** klein.|He's tall; his sister, on the other hand, is short.|
+entgegen|prep|contrary to; towards|**Entgegen** allen Erwartungen hat sie gewonnen.|Contrary to all expectations she won.|
+entgegenkommen|v|to come towards; to accommodate|Uns **kam** ein Auto **entgegen**.|A car came towards us.|
+entgegenwirken|v|to counteract|Wir müssen dem Trend **entgegenwirken**.|We have to counteract the trend.|
+gegenüber|prep|opposite; towards|Die Bank ist **gegenüber** der Post.|The bank is opposite the post office.|
+das Gegenüber|n|person opposite, counterpart|Er lächelte sein **Gegenüber** an.|He smiled at the person opposite him.|
+gegenüberstehen|v|to face, to stand opposite|Wir **stehen** großen Problemen **gegenüber**.|We are facing big problems.|
+der Gegensatz|n|contrast, opposite|Im **Gegensatz** zu dir mag ich Regen.|Unlike you, I like rain.|
+das Gegenteil|n|opposite, contrary|Das **Gegenteil** von „heiß“ ist „kalt“.|The opposite of "hot" is "cold".|
+gegenseitig|adj|mutual, each other|Wir helfen uns **gegenseitig**.|We help each other.|
+der Gegenstand|n|object, item; subject|Auf dem Tisch lagen viele **Gegenstände**.|Many objects lay on the table.|
+die Gegenwart|n|present (time); presence|Wir leben in der **Gegenwart**.|We live in the present.|
+gegenwärtig|adj|current, present|Die **gegenwärtige** Situation ist ernst.|The current situation is serious.|
+die Gegend|n|area, region|In dieser **Gegend** gibt es viele Seen.|There are lots of lakes in this area.|
+der Gegenzug|n|(im Gegenzug) in return|Im **Gegenzug** helfe ich dir beim Umzug.|In return I'll help you move.|
+die Gegenleistung|n|something in return|Er hilft ohne **Gegenleistung**.|He helps without expecting anything in return.|
+der Gegner|n|opponent, adversary|Der **Gegner** war sehr stark.|The opponent was very strong.|
+# root=einfach | theme=Cualidades y descripciones
+einfach|adj|simple, easy; simply|Die Aufgabe ist ganz **einfach**.|The task is quite simple.|
+vereinfachen|v|to simplify|Das neue System **vereinfacht** die Arbeit.|The new system simplifies the work.|
+die Vereinfachung|n|simplification|Das ist eine starke **Vereinfachung**.|That's a big simplification.|
+die Einfachheit|n|simplicity|Der **Einfachheit** halber nehmen wir das Auto.|For the sake of simplicity we'll take the car.|
+dreifach|adj|triple, threefold|Bitte reichen Sie den Antrag in **dreifacher** Ausfertigung ein.|Please submit the application in triplicate.|
+mehrfach|adj|multiple, repeatedly|Er wurde **mehrfach** ausgezeichnet.|He has received several awards.|
+vielfach|adv|in many cases, many times|Das wird **vielfach** falsch verstanden.|That is often misunderstood.|
+das Fach|n|subject; compartment, shelf|Mathe ist mein Lieblings**fach**.|Maths is my favourite subject.|
+# root=ab | theme=Espacio y posición
+ab|prep|from (time/place); off|**Ab** Montag habe ich Urlaub.|I'm on holiday from Monday.|
+abwärts|adv|downwards|Es geht nur noch **abwärts**.|It's only going downhill.|📉
+# root=Mensch | theme=Personas y relaciones
+der Mensch|n|human being, person|Jeder **Mensch** braucht Freunde.|Every person needs friends.|🧑
+menschlich|adj|human; humane|Fehler sind **menschlich**.|Mistakes are human.|
+die Menschheit|n|humanity, mankind|Das war ein großer Schritt für die **Menschheit**.|That was a giant leap for mankind.|
+das Menschenrecht|n|human right|Bildung ist ein **Menschenrecht**.|Education is a human right.|
+die Menschlichkeit|n|humanity, humaneness|Er hat mit großer **Menschlichkeit** gehandelt.|He acted with great humanity.|
+der Mitmensch|n|fellow human being|Wir sollten unsere **Mitmenschen** respektieren.|We should respect our fellow human beings.|
+unmenschlich|adj|inhuman|Die Bedingungen waren **unmenschlich**.|The conditions were inhuman.|
+die Menschenmenge|n|crowd|Eine große **Menschenmenge** wartete vor dem Stadion.|A large crowd waited outside the stadium.|👥
+die Menschenwürde|n|human dignity|Die **Menschenwürde** ist unantastbar.|Human dignity is inviolable.|
+der Menschenverstand|n|(gesunder) common sense|Das sagt doch der gesunde **Menschenverstand**!|That's just common sense!|

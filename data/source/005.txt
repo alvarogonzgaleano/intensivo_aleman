@@ -1,0 +1,167 @@
+# root=stehen | theme=Espacio y posición
+stehen|v|to stand; to be (written)|Warum **stehst** du da an der Tür?|Why are you standing there at the door?|🧍
+verstehen|v|to understand|Ich **verstehe** dich nicht.|I don't understand you.|
+das Verständnis|n|understanding, sympathy|Danke für Ihr **Verständnis**.|Thank you for your understanding.|
+verständlich|adj|understandable, comprehensible|Seine Wut ist **verständlich**.|His anger is understandable.|
+der Verstand|n|mind, reason, intellect|Hast du den **Verstand** verloren?|Have you lost your mind?|🧠
+missverstehen|v|to misunderstand|Bitte **missversteh** mich nicht.|Please don't misunderstand me.|
+das Missverständnis|n|misunderstanding|Das war nur ein **Missverständnis**.|That was just a misunderstanding.|
+bestehen|v|to pass (exam); to exist; (aus) to consist of|Ich habe die Prüfung **bestanden**!|I passed the exam!|🎓
+bestehend|adj|existing|Die **bestehenden** Regeln bleiben gültig.|The existing rules remain valid.|
+der Bestand|n|stock, inventory; existence|Der **Bestand** an Büchern ist groß.|The stock of books is large.|
+der Bestandteil|n|component, part|Obst ist ein wichtiger **Bestandteil** der Ernährung.|Fruit is an important part of the diet.|
+beständig|adj|constant, stable, resistant|Das Wetter bleibt **beständig**.|The weather is staying settled.|
+entstehen|v|to arise, to come into being|Wie ist das Problem **entstanden**?|How did the problem arise?|
+die Entstehung|n|origin, formation|Das Buch erzählt die **Entstehung** der Erde.|The book tells of the formation of the Earth.|
+aufstehen|v|to get up, to stand up|Ich **stehe** jeden Tag um sechs **auf**.|I get up at six every day.|⏰
+der Aufstand|n|uprising, rebellion|Der **Aufstand** wurde niedergeschlagen.|The uprising was crushed.|
+gestehen|v|to confess, to admit|Ich muss dir etwas **gestehen**.|I have to confess something to you.|
+das Geständnis|n|confession|Der Täter legte ein **Geständnis** ab.|The perpetrator made a confession.|
+überstehen|v|to survive, to get through|Wir haben den Winter gut **überstanden**.|We got through the winter well.|
+bevorstehen|v|to be imminent, to lie ahead|Uns **steht** eine schwere Zeit **bevor**.|A difficult time lies ahead of us.|
+anstehen|v|to queue; to be pending|Wir mussten eine Stunde **anstehen**.|We had to queue for an hour.|
+zustehen|v|to be entitled to|Dir **steht** ein Urlaubstag **zu**.|You're entitled to a day off.|
+eingestehen|v|to admit (to oneself)|Er wollte sich die Niederlage nicht **eingestehen**.|He didn't want to admit defeat.|
+zugestehen|v|to concede, to grant|Das muss man ihm **zugestehen**.|You have to grant him that.|
+die Auferstehung|n|resurrection|Ostern feiert man die **Auferstehung**.|At Easter people celebrate the resurrection.|
+der Stand|n|stand, stall; state, level|Am **Stand** gibt es frische Erdbeeren.|There are fresh strawberries at the stall.|
+der Zustand|n|condition, state|Das Auto ist in gutem **Zustand**.|The car is in good condition.|
+zuständig|adj|responsible, in charge|Wer ist hier **zuständig**?|Who is in charge here?|
+der Umstand|n|circumstance|Unter diesen **Umständen** bleibe ich hier.|Under these circumstances I'll stay here.|
+umständlich|adj|complicated, long-winded|Das ist mir zu **umständlich**.|That's too complicated for me.|
+der Abstand|n|distance, gap|Bitte halten Sie **Abstand**.|Please keep your distance.|↔️
+der Anstand|n|decency, manners|Er hat keinen **Anstand**.|He has no decency.|
+anständig|adj|decent, respectable|Sie ist ein **anständiger** Mensch.|She's a decent person.|
+der Vorstand|n|board (of directors)|Der **Vorstand** trifft sich heute.|The board meets today.|
+ständig|adj|constant(ly), permanent|Er kommt **ständig** zu spät.|He's constantly late.|
+vollständig|adj|complete, full|Die Liste ist nicht **vollständig**.|The list is not complete.|
+der Stillstand|n|standstill|Der Verkehr kam zum **Stillstand**.|The traffic came to a standstill.|
+der Wohlstand|n|prosperity, affluence|Das Land lebt in **Wohlstand**.|The country lives in prosperity.|
+die Ausstattung|n|equipment, furnishings|Die **Ausstattung** der Wohnung ist modern.|The flat's furnishings are modern.|
+die Stelle|n|place, spot; position, job|An deiner **Stelle** würde ich warten.|If I were you, I'd wait.|
+# root=stellen | theme=Acciones cotidianas
+stellen|v|to put, to place (upright)|**Stell** die Flasche in den Kühlschrank.|Put the bottle in the fridge.|
+vorstellen|v|to introduce; (sich etwas) to imagine|Darf ich mich **vorstellen**?|May I introduce myself?|🤝
+die Vorstellung|n|idea; performance; introduction|Die **Vorstellung** beginnt um acht.|The performance begins at eight.|🎭
+darstellen|v|to represent, to portray|Das Bild **stellt** eine Landschaft **dar**.|The picture depicts a landscape.|
+die Darstellung|n|depiction, presentation|Die **Darstellung** im Film ist realistisch.|The portrayal in the film is realistic.|
+der Darsteller|n|actor, performer|Der **Darsteller** spielte sehr überzeugend.|The actor performed very convincingly.|
+einstellen|v|to hire; to adjust; to stop|Die Firma **stellt** neue Mitarbeiter **ein**.|The company is hiring new staff.|
+die Einstellung|n|attitude; setting; employment|Er hat eine positive **Einstellung**.|He has a positive attitude.|⚙️
+bestellen|v|to order, to book|Ich möchte eine Pizza **bestellen**.|I'd like to order a pizza.|🍕
+die Bestellung|n|order|Ihre **Bestellung** ist unterwegs.|Your order is on its way.|📦
+feststellen|v|to notice, to establish|Ich habe einen Fehler **festgestellt**.|I've noticed a mistake.|
+die Feststellung|n|observation, finding|Das ist eine interessante **Feststellung**.|That's an interesting observation.|
+herstellen|v|to produce, to manufacture|Die Firma **stellt** Möbel **her**.|The company manufactures furniture.|🏭
+der Hersteller|n|manufacturer|Der **Hersteller** gibt zwei Jahre Garantie.|The manufacturer gives a two-year guarantee.|
+die Herstellung|n|production, manufacturing|Die **Herstellung** ist sehr teuer.|Production is very expensive.|
+erstellen|v|to create, to draw up|Ich muss einen Bericht **erstellen**.|I have to draw up a report.|
+ausstellen|v|to exhibit; to issue|Das Museum **stellt** Bilder von Klimt **aus**.|The museum is exhibiting pictures by Klimt.|
+die Ausstellung|n|exhibition|Die **Ausstellung** ist bis Mai zu sehen.|The exhibition can be seen until May.|🖼️
+aufstellen|v|to put up, to set up|Wir **stellen** den Weihnachtsbaum **auf**.|We're putting up the Christmas tree.|
+anstellen|v|to employ; to switch on; (sich) to queue|Er ist bei der Post **angestellt**.|He is employed at the post office.|
+der Angestellte|n|employee, clerk|Alle **Angestellten** bekommen einen Bonus.|All employees get a bonus.|
+die Stellung|n|position, stance|Die Regierung hat **Stellung** genommen.|The government has taken a position.|
+die Stellungnahme|n|statement, comment|Er gab eine kurze **Stellungnahme** ab.|He gave a short statement.|
+stellvertretend|adj|deputy, acting; on behalf of|Sie ist **stellvertretende** Direktorin.|She's the deputy director.|
+der Stellvertreter|n|deputy, representative|Der **Stellvertreter** übernahm die Sitzung.|The deputy took over the meeting.|
+der Schriftsteller|n|writer, author|Thomas Mann war ein berühmter **Schriftsteller**.|Thomas Mann was a famous writer.|✍️
+sicherstellen|v|to ensure; to confiscate|Wir müssen **sicherstellen**, dass alles funktioniert.|We have to ensure that everything works.|
+umstellen|v|to switch, to rearrange|Wir haben auf Ökostrom **umgestellt**.|We've switched to green electricity.|
+zustellen|v|to deliver|Das Paket wird morgen **zugestellt**.|The parcel will be delivered tomorrow.|
+entstellen|v|to disfigure, to distort|Die Narbe **entstellt** sein Gesicht.|The scar disfigures his face.|
+verstellen|v|to adjust; to block; (sich) to pretend|Wer hat den Sitz **verstellt**?|Who has moved the seat?|
+die Anstalt|n|institution|Er arbeitet in einer öffentlichen **Anstalt**.|He works in a public institution.|
+die Veranstaltung|n|event|Die **Veranstaltung** ist ausverkauft.|The event is sold out.|🎟️
+veranstalten|v|to organise, to hold|Wir **veranstalten** ein Sommerfest.|We're holding a summer party.|
+der Veranstalter|n|organiser|Der **Veranstalter** hat das Konzert abgesagt.|The organiser cancelled the concert.|
+gestalten|v|to design, to shape|Sie hat den Garten selbst **gestaltet**.|She designed the garden herself.|
+die Gestaltung|n|design, layout|Die **Gestaltung** der Website ist modern.|The design of the website is modern.|
+die Gestalt|n|figure, shape|Im Nebel sah ich eine dunkle **Gestalt**.|In the fog I saw a dark figure.|
+# root=ohne | theme=Básicos y gramática
+ohne|prep|without|Ich trinke Kaffee **ohne** Zucker.|I drink coffee without sugar.|
+ohnehin|adv|anyway, in any case|Ich muss **ohnehin** in die Stadt.|I have to go into town anyway.|
+# root=wohnen | theme=Casa y hogar
+wohnen|v|to live, to reside|Wo **wohnst** du?|Where do you live?|🏠
+die Wohnung|n|flat, apartment|Unsere **Wohnung** hat drei Zimmer.|Our flat has three rooms.|🏢
+der Einwohner|n|inhabitant|Die Stadt hat 100.000 **Einwohner**.|The city has 100,000 inhabitants.|
+der Bewohner|n|resident, occupant|Alle **Bewohner** mussten das Haus verlassen.|All residents had to leave the building.|
+bewohnen|v|to inhabit, to occupy|Das Schloss wird noch **bewohnt**.|The castle is still inhabited.|
+der Anwohner|n|local resident|Die **Anwohner** beschweren sich über den Lärm.|The local residents complain about the noise.|
+der Mitbewohner|n|flatmate, roommate|Mein **Mitbewohner** kocht jeden Abend.|My flatmate cooks every evening.|
+gewohnt|adj|usual, accustomed|Ich bin es **gewohnt**, früh aufzustehen.|I'm used to getting up early.|
+gewöhnen|v|(sich) to get used to|Ich habe mich an das Wetter **gewöhnt**.|I've got used to the weather.|
+die Gewohnheit|n|habit|Das ist eine schlechte **Gewohnheit**.|That's a bad habit.|
+gewöhnlich|adj|usual, ordinary|Wie **gewöhnlich** kam er zu spät.|As usual he was late.|
+ungewöhnlich|adj|unusual|Das ist ein **ungewöhnlicher** Name.|That's an unusual name.|
+das Wohnzimmer|n|living room|Wir sitzen im **Wohnzimmer** und sehen fern.|We're sitting in the living room watching TV.|🛋️
+der Wohnort|n|place of residence|Bitte geben Sie Ihren **Wohnort** an.|Please give your place of residence.|
+das Wohnheim|n|hall of residence, dormitory|Er wohnt im Studenten**wohnheim**.|He lives in the student dormitory.|
+die Wohngemeinschaft|n|shared flat (WG)|Ich lebe in einer **Wohngemeinschaft**.|I live in a shared flat.|
+# root=Lohn | theme=Trabajo y economía
+der Lohn|n|wage, pay; reward|Der **Lohn** wird am Monatsende gezahlt.|The wage is paid at the end of the month.|💶
+lohnen|v|(sich) to be worth it|Der Ausflug hat sich **gelohnt**.|The trip was worth it.|
+belohnen|v|to reward|Fleiß wird **belohnt**.|Hard work is rewarded.|
+die Belohnung|n|reward|Wer den Hund findet, bekommt eine **Belohnung**.|Whoever finds the dog will get a reward.|🏆
+der Mindestlohn|n|minimum wage|Der **Mindestlohn** wurde erhöht.|The minimum wage has been raised.|
+# root=weil | theme=Básicos y gramática
+weil|conj|because|Ich bleibe zu Hause, **weil** ich krank bin.|I'm staying at home because I'm ill.|
+die Weile|n|while, time|Das dauert noch eine **Weile**.|That will take a while yet.|
+jeweils|adv|each, each time, respectively|Die Kinder bekamen **jeweils** einen Apfel.|The children each got an apple.|
+jeweilig|adj|respective|Die **jeweiligen** Preise stehen im Katalog.|The respective prices are in the catalogue.|
+mittlerweile|adv|meanwhile, by now|**Mittlerweile** wohne ich in Berlin.|By now I live in Berlin.|
+langweilig|adj|boring|Der Film war echt **langweilig**.|The film was really boring.|🥱
+langweilen|v|to bore; (sich) to be bored|Ich **langweile** mich zu Tode.|I'm bored to death.|
+die Langeweile|n|boredom|Aus **Langeweile** fing er an zu zeichnen.|Out of boredom he started drawing.|
+derweil|adv|meanwhile|**Derweil** wartete sie im Auto.|Meanwhile she waited in the car.|
+bisweilen|adv|at times, sometimes|Er ist **bisweilen** etwas schwierig.|He's somewhat difficult at times.|
+zuweilen|adv|occasionally|**Zuweilen** besucht sie uns.|Occasionally she visits us.|
+verweilen|v|to linger, to stay|Wir **verweilten** eine Stunde am See.|We lingered by the lake for an hour.|
+vorläufig|adj|provisional, for the time being|Das ist nur eine **vorläufige** Lösung.|That's only a provisional solution.|
+einstweilig|adj|temporary, interim|Das Gericht erließ eine **einstweilige** Verfügung.|The court issued an interim injunction.|
+# root=zwei | theme=Números y cantidades
+zwei|num|two|Ich habe **zwei** Katzen.|I have two cats.|2️⃣
+zweit|adj|second|Wir wohnen im **zweiten** Stock.|We live on the second floor.|
+zweitens|adv|secondly|**Zweitens** haben wir kein Geld.|Secondly, we have no money.|
+der Zweifel|n|doubt|Ohne **Zweifel** ist sie die Beste.|Without doubt she's the best.|
+zweifeln|v|to doubt|Ich **zweifle** nicht an deinen Worten.|I don't doubt your words.|
+bezweifeln|v|to doubt, to question|Ich **bezweifle**, dass er kommt.|I doubt that he'll come.|
+zweifellos|adv|undoubtedly|Das ist **zweifellos** richtig.|That is undoubtedly right.|
+zweifelhaft|adj|doubtful, dubious|Das Angebot ist **zweifelhaft**.|The offer is dubious.|
+verzweifelt|adj|desperate|Sie war völlig **verzweifelt**.|She was completely desperate.|
+die Verzweiflung|n|despair, desperation|Aus **Verzweiflung** rief er die Polizei.|Out of desperation he called the police.|
+verzweifeln|v|to despair|Du darfst nicht **verzweifeln**!|You mustn't despair!|
+der Zweig|n|branch, twig|Ein Vogel sitzt auf dem **Zweig**.|A bird is sitting on the branch.|🌿
+zweieinhalb|num|two and a half|Der Flug dauert **zweieinhalb** Stunden.|The flight takes two and a half hours.|
+zweierlei|adj|two kinds of|Das sind **zweierlei** Dinge.|Those are two different things.|
+der Zweikampf|n|duel, one-on-one|Er gewann jeden **Zweikampf**.|He won every one-on-one.|
+zweistellig|adj|two-digit, double-digit|Die Firma wuchs **zweistellig**.|The company grew by double digits.|
+zwölf|num|twelve|Das Kind ist **zwölf** Jahre alt.|The child is twelve years old.|
+zwanzig|num|twenty|Sie ist **zwanzig** geworden.|She has turned twenty.|
+zwar|adv|admittedly; (und zwar) namely|Das Auto ist **zwar** alt, aber zuverlässig.|The car is old, admittedly, but reliable.|
+der Zwilling|n|twin|Meine Schwester und ich sind **Zwillinge**.|My sister and I are twins.|👯
+# root=weit | theme=Espacio y posición
+weit|adj|far; wide|Wie **weit** ist es bis zum Bahnhof?|How far is it to the station?|
+weiter|adv|further; on|Bitte lesen Sie **weiter**.|Please read on.|
+weiterhin|adv|still, furthermore|Wir bleiben **weiterhin** in Kontakt.|We'll continue to stay in touch.|
+weltweit|adj|worldwide|Das Produkt wird **weltweit** verkauft.|The product is sold worldwide.|🌐
+bundesweit|adj|nationwide|Die Regel gilt **bundesweit**.|The rule applies nationwide.|
+erweitern|v|to expand, to extend|Wir wollen unser Angebot **erweitern**.|We want to expand our range.|
+die Erweiterung|n|expansion, extension|Die **Erweiterung** des Flughafens ist umstritten.|The expansion of the airport is controversial.|
+weitgehend|adj|largely, extensive|Die Arbeit ist **weitgehend** fertig.|The work is largely finished.|
+die Weite|n|expanse, width|Die **Weite** des Meeres ist beeindruckend.|The vastness of the sea is impressive.|
+weitaus|adv|by far, far|Das ist **weitaus** besser.|That's far better.|
+weitergehen|v|to go on, to continue|So kann es nicht **weitergehen**.|It can't go on like this.|
+die Weiterbildung|n|further education/training|Die Firma bezahlt meine **Weiterbildung**.|The company pays for my further training.|
+die Reichweite|n|range, reach|Medikamente außer **Reichweite** von Kindern aufbewahren.|Keep medicines out of the reach of children.|
+weiterentwickeln|v|to develop further|Wir **entwickeln** die App ständig **weiter**.|We keep developing the app further.|
+die Weiterentwicklung|n|further development|Das ist eine logische **Weiterentwicklung**.|That's a logical further development.|
+weiterleiten|v|to forward, to pass on|Ich **leite** dir die E-Mail **weiter**.|I'll forward you the email.|📧
+weiterführen|v|to continue, to carry on|Sie **führt** das Geschäft ihres Vaters **weiter**.|She is carrying on her father's business.|
+inwieweit|adv|to what extent|Es ist unklar, **inwieweit** er beteiligt war.|It's unclear to what extent he was involved.|
+# root=wer | theme=Básicos y gramática
+wer|pron|who|**Wer** hat das gemacht?|Who did that?|❓
+wen|pron|whom (accusative)|**Wen** hast du eingeladen?|Who did you invite?|
+wem|pron|to whom (dative)|**Wem** gehört dieser Schlüssel?|Who does this key belong to?|
+wessen|pron|whose|**Wessen** Tasche ist das?|Whose bag is that?|
+irgendwer|pron|someone, anyone|**Irgendwer** hat meinen Kuchen gegessen.|Someone has eaten my cake.|

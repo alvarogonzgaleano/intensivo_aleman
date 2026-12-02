@@ -1,0 +1,65 @@
+# Vocabulario alemán por raíces
+
+`words.json` (y su copia `words.csv`) es la lista de vocabulario que usa la app de tarjetas.
+Objetivo: **10.000+ palabras en 8 semanas** (56 días, unas 179 palabras al día).
+
+## Cómo está ordenada
+
+1. Las palabras se agrupan en **familias etimológicas** (`root`): *fahren → Fahrer, Fahrt, erfahren, Erfahrung…*.
+   Una familia nunca se parte entre días.
+2. Cada familia tiene un **tema** (`theme`), por ejemplo «Movimiento y viajes».
+3. Las familias se ordenan por la frecuencia de su palabra más común y se reparten en **56 días** (`day`).
+   Dentro de cada día se agrupan por tema y luego por familia.
+4. El orden del array `words` ya es el orden de estudio.
+
+## Esquema de cada palabra
+
+| campo | ejemplo | notas |
+|---|---|---|
+| `id` | `"haus"` | único, estable, ASCII |
+| `word` | `"Haus"` | sin artículo |
+| `article` | `"das"` | sólo sustantivos, si no `null` |
+| `plural` | `"Häuser"` | sólo sustantivos (de Wiktionary), si no `null` |
+| `pos` | `"noun"` | noun, verb, adj, adv, prep, conj, pron, num, other |
+| `definition_en` | `"house"` | definición en inglés (parte alta de la tarjeta, Y) |
+| `emoji` | `"🏠"` | dibujo ilustrativo; `null` en palabras abstractas |
+| `sentence_de` | `"Das alte Haus steht am Fluss."` | frase Z que contiene X |
+| `highlight` | `["Haus"]` | forma(s) exacta(s) de X dentro de la frase, para ponerlas en negrita. Verbos separables: `["rufe", "an"]` |
+| `translations_en` | `["The old house stands by the river."]` | 1 o 2 traducciones de Z |
+| `root` | `"Haus"` | familia etimológica |
+| `theme` | `"Casa y hogar"` | tema |
+| `rank` | `305` | posición en la lista de frecuencias (`null` si no aparece en las 20.000 primeras) |
+| `day` | `3` | día de estudio (1–56) |
+| `family_rank` | `120` | orden de la familia |
+
+Las frases distractoras V y W no se guardan: la app las toma de otras tarjetas (mejor del mismo tema y de **otra** raíz) comprobando que no contienen X.
+
+## Cómo editar
+
+La fuente son los ficheros de texto de `data/source/`, una línea por palabra:
+
+```
+# root=fahren | theme=Movimiento y viajes
+fahren|v|to drive, to go (by vehicle)|Wir **fahren** morgen nach Berlin.|We're driving to Berlin tomorrow.|🚗
+die Fahrt|n|journey, ride|Die **Fahrt** dauert zwei Stunden.|The journey takes two hours.|
+```
+
+Después se regeneran los JSON/CSV:
+
+```
+python3 tools/build.py --write
+```
+
+El script valida artículos (contra Wiktionary), marcas `**…**`, temas y duplicados.
+
+## Fuentes y licencias
+
+* Definiciones, frases, traducciones, familias y temas: redactados para este proyecto.
+* Plurales y comprobación de género: [german-nouns](https://github.com/gambolputty/german-nouns)
+  (datos de Wiktionary en alemán, **CC BY-SA 4.0**).
+* Frecuencias (`rank`): [wordfreq](https://github.com/rspeer/wordfreq) (datos **CC BY-SA 4.0**),
+  lematizado con [simplemma](https://github.com/adbar/simplemma) (MIT).
+  Para regenerar la caché: `tools/prepare_cache.py`.
+
+Como el conjunto de datos incorpora información con licencia CC BY-SA 4.0, **los ficheros de `data/`
+y `tools/cache/` se distribuyen bajo CC BY-SA 4.0**. El código (`tools/*.py`) está bajo la licencia MIT del repositorio.
