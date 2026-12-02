@@ -1,0 +1,147 @@
+#- stunden, U, EU, international, hoffenheim, Holding, Wedding, Trading, Offenbach, scheissegal, besoffen, Partikel, Wählen, Erzählen, gewählt, fotografiert, entsorgt, gewünscht, München, Münchner, Schreiben, Inform
+# root=voll | theme=Números y cantidades
+voll|adj|full|Das Glas ist **voll**.|The glass is full.|🥛
+völlig|adv|completely|Ich bin **völlig** fertig.|I'm completely exhausted.|
+voller|adj|full of|Der Garten ist **voller** Blumen.|The garden is full of flowers.|
+vollziehen|v|to carry out; (sich) to take place|Der Wandel **vollzieht** sich langsam.|The change is taking place slowly.|
+nachvollziehen|v|to understand, to follow|Ich kann deine Entscheidung **nachvollziehen**.|I can understand your decision.|
+nachvollziehbar|adj|comprehensible, understandable|Seine Gründe sind **nachvollziehbar**.|His reasons are understandable.|
+die Vollzeit|n|full time|Sie arbeitet in **Vollzeit**.|She works full time.|
+der Vollmond|n|full moon|Heute Nacht ist **Vollmond**.|There's a full moon tonight.|🌕
+sinnvoll|adj|sensible, meaningful|Das ist eine **sinnvolle** Idee.|That's a sensible idea.|
+wertvoll|adj|valuable|Der Ring ist sehr **wertvoll**.|The ring is very valuable.|💎
+wundervoll|adj|wonderful|Wir hatten einen **wundervollen** Abend.|We had a wonderful evening.|
+eindrucksvoll|adj|impressive|Die Show war sehr **eindrucksvoll**.|The show was very impressive.|
+geheimnisvoll|adj|mysterious|Sie lächelte **geheimnisvoll**.|She smiled mysteriously.|
+die Vollmacht|n|power of attorney|Er hat eine **Vollmacht** für das Konto.|He has power of attorney for the account.|
+füllen|v|to fill|**Füll** bitte die Flasche mit Wasser.|Please fill the bottle with water.|
+ausfüllen|v|to fill in (a form)|Bitte **füllen** Sie das Formular **aus**.|Please fill in the form.|📝
+erfüllen|v|to fulfil|Sie hat sich ihren Traum **erfüllt**.|She fulfilled her dream.|
+die Erfüllung|n|fulfilment|Der Job ist für ihn eine **Erfüllung**.|The job is fulfilling for him.|
+# root=essen | theme=Comida y bebida
+essen|v|to eat|Was **essen** wir heute?|What are we eating today?|🍴
+das Essen|n|food; meal|Das **Essen** ist fertig!|Dinner's ready!|
+fressen|v|to eat (animals)|Der Hund **frisst** sein Futter.|The dog is eating its food.|
+das Fressen|n|feed, animal food|Hast du dem Hund sein **Fressen** gegeben?|Have you given the dog its food?|
+essbar|adj|edible|Sind diese Pilze **essbar**?|Are these mushrooms edible?|🍄
+das Esszimmer|n|dining room|Wir essen im **Esszimmer**.|We eat in the dining room.|
+# root=vergessen | theme=Pensamiento y percepción
+vergessen|v|to forget|Ich habe seinen Namen **vergessen**.|I've forgotten his name.|
+vergesslich|adj|forgetful|Mein Opa wird immer **vergesslicher**.|My grandad is getting more and more forgetful.|
+unvergesslich|adj|unforgettable|Das war ein **unvergesslicher** Abend.|That was an unforgettable evening.|
+# root=messen | theme=Ciencia y tecnología
+messen|v|to measure|Der Arzt **misst** das Fieber.|The doctor takes the temperature.|🌡️
+die Messung|n|measurement|Die **Messung** zeigt hohe Werte.|The measurement shows high values.|
+das Maß|n|measure, measurement; extent|In hohem **Maß** ist das richtig.|To a large extent that's correct.|
+angemessen|adj|appropriate, reasonable|Der Preis ist **angemessen**.|The price is reasonable.|
+ermessen|v|to assess, to gauge|Das kann ich nicht **ermessen**.|I can't assess that.|
+vermessen|v|to measure, to survey|Das Grundstück wurde **vermessen**.|The plot was surveyed.|
+die Abmessung|n|dimension|Welche **Abmessungen** hat der Schrank?|What are the dimensions of the wardrobe?|
+gemäß|prep|according to|**Gemäß** den Regeln ist das verboten.|According to the rules that's prohibited.|
+mäßig|adj|moderate, mediocre|Das Essen war nur **mäßig**.|The food was only mediocre.|
+regelmäßig|adj|regular|Ich mache **regelmäßig** Sport.|I do sport regularly.|
+# root=Messer | theme=Casa y hogar
+das Messer|n|knife|Das **Messer** ist sehr scharf.|The knife is very sharp.|🔪
+# root=Messe | theme=Trabajo y economía
+die Messe|n|trade fair; mass (church)|Die **Messe** in Frankfurt ist sehr bekannt.|The trade fair in Frankfurt is very well known.|
+# root=Interesse | theme=Pensamiento y percepción
+das Interesse|n|interest|Ich habe großes **Interesse** an Kunst.|I'm very interested in art.|
+interessant|adj|interesting|Das Buch ist sehr **interessant**.|The book is very interesting.|
+interessieren|v|to interest; (sich) to be interested|Ich **interessiere** mich für Geschichte.|I'm interested in history.|
+uninteressant|adj|uninteresting|Das Thema ist **uninteressant**.|The topic is uninteresting.|
+der Interessent|n|interested party, prospective buyer|Es gibt viele **Interessenten** für die Wohnung.|There are many people interested in the flat.|
+# root=genießen | theme=Emociones y carácter
+genießen|v|to enjoy|Wir **genießen** die Sonne.|We're enjoying the sun.|😌
+der Genuss|n|enjoyment, pleasure|Das Essen war ein **Genuss**.|The meal was a delight.|
+# root=Presse | theme=Comunicación y lenguaje
+die Presse|n|press|Die **Presse** berichtet über den Skandal.|The press is reporting on the scandal.|📰
+pressen|v|to press, to squeeze|Sie **presst** frischen Orangensaft.|She's squeezing fresh orange juice.|
+der Druck|n|pressure; print|Ich stehe unter großem **Druck**.|I'm under a lot of pressure.|
+drücken|v|to press, to push|**Drücken** Sie den grünen Knopf.|Press the green button.|
+der Eindruck|n|impression|Er macht einen guten **Eindruck**.|He makes a good impression.|
+beeindrucken|v|to impress|Die Stadt hat mich sehr **beeindruckt**.|The city really impressed me.|
+beeindruckend|adj|impressive|Die Aussicht ist **beeindruckend**.|The view is impressive.|
+der Ausdruck|n|expression; printout|Das ist ein umgangssprachlicher **Ausdruck**.|That's a colloquial expression.|
+ausdrücken|v|to express|Ich weiß nicht, wie ich das **ausdrücken** soll.|I don't know how to express this.|
+ausdrücklich|adj|explicit, expressly|Ich habe es dir **ausdrücklich** gesagt.|I told you explicitly.|
+drucken|v|to print|Kannst du das Dokument **drucken**?|Can you print the document?|🖨️
+der Drucker|n|printer|Der **Drucker** hat kein Papier mehr.|The printer is out of paper.|
+unterdrücken|v|to suppress, to oppress|Das Volk wurde **unterdrückt**.|The people were oppressed.|
+# root=Adresse | theme=Comunicación y lenguaje
+die Adresse|n|address|Wie ist deine **Adresse**?|What's your address?|🏠
+adressieren|v|to address|Der Brief ist an dich **adressiert**.|The letter is addressed to you.|
+# root=schießen | theme=Sociedad, política y ley
+schießen|v|to shoot|Er hat ein Tor **geschossen**.|He scored a goal.|⚽
+der Schuss|n|shot|Man hörte einen **Schuss**.|A shot was heard.|
+das Geschoss|n|floor, storey; projectile|Das Büro ist im zweiten **Geschoss**.|The office is on the second floor.|
+das Erdgeschoss|n|ground floor|Die Küche ist im **Erdgeschoss**.|The kitchen is on the ground floor.|
+beschließen|v|to decide, to pass (law)|Der Rat hat das Gesetz **beschlossen**.|The council passed the law.|
+der Ausschuss|n|committee|Der **Ausschuss** tagt morgen.|The committee meets tomorrow.|
+der Zuschuss|n|subsidy, grant|Die Stadt gibt einen **Zuschuss**.|The city is giving a grant.|
+# root=fließen | theme=Naturaleza y animales
+fließen|v|to flow|Der Rhein **fließt** durch Köln.|The Rhine flows through Cologne.|🌊
+fließend|adj|fluent; flowing|Sie spricht **fließend** Deutsch.|She speaks fluent German.|
+der Fluss|n|river; flow|Der **Fluss** ist sehr breit.|The river is very wide.|🏞️
+flüssig|adj|liquid; fluent|Die Butter ist **flüssig** geworden.|The butter has melted.|
+die Flüssigkeit|n|liquid, fluid|Trink viel **Flüssigkeit**!|Drink plenty of fluids!|
+der Überfluss|n|abundance, surplus|Wir leben im **Überfluss**.|We live in abundance.|
+überflüssig|adj|superfluous, unnecessary|Das ist völlig **überflüssig**.|That's completely unnecessary.|
+beeinflussen|v|to influence|Lass dich nicht **beeinflussen**.|Don't let yourself be influenced.|
+# root=gießen | theme=Casa y hogar
+gießen|v|to water; to pour|Kannst du die Blumen **gießen**?|Can you water the flowers?|🪴
+der Guss|n|downpour; casting|Ein kräftiger **Guss** überraschte uns.|A heavy downpour surprised us.|
+# root=Wasser | theme=Naturaleza y animales
+das Wasser|n|water|Ein Glas **Wasser**, bitte.|A glass of water, please.|💧
+das Gewässer|n|body of water|Das **Gewässer** ist sehr sauber.|The water is very clean.|
+das Trinkwasser|n|drinking water|Das ist kein **Trinkwasser**.|That isn't drinking water.|
+der Wasserstoff|n|hydrogen|**Wasserstoff** ist ein Gas.|Hydrogen is a gas.|
+der Wasserfall|n|waterfall|Der **Wasserfall** ist 50 Meter hoch.|The waterfall is 50 metres high.|
+die Wasserversorgung|n|water supply|Die **Wasserversorgung** ist unterbrochen.|The water supply has been cut off.|
+das Grundwasser|n|groundwater|Das **Grundwasser** ist verschmutzt.|The groundwater is polluted.|
+das Abwasser|n|sewage, waste water|Das **Abwasser** wird gereinigt.|The waste water is treated.|
+das Mineralwasser|n|mineral water|Ein **Mineralwasser** ohne Kohlensäure, bitte.|A still mineral water, please.|
+die Wasserleitung|n|water pipe|Die **Wasserleitung** ist gefroren.|The water pipe is frozen.|
+nass|adj|wet|Meine Schuhe sind ganz **nass**.|My shoes are soaking wet.|
+# root=reich | theme=Trabajo y economía
+reich|adj|rich|Er ist sehr **reich**.|He's very rich.|🤑
+das Reich|n|empire, realm|Das Römische **Reich** war riesig.|The Roman Empire was huge.|
+der Reichtum|n|wealth, riches|Sein **Reichtum** macht ihn nicht glücklich.|His wealth doesn't make him happy.|
+der Bereich|n|area, field, range|In welchem **Bereich** arbeitest du?|What field do you work in?|
+reichen|v|to be enough; to hand; to reach|Das Geld **reicht** nicht.|The money isn't enough.|
+erreichen|v|to reach, to achieve|Ich kann ihn telefonisch nicht **erreichen**.|I can't reach him by phone.|
+erreichbar|adj|reachable, accessible|Ich bin heute nicht **erreichbar**.|I can't be reached today.|
+ausreichend|adj|sufficient|Wir haben **ausreichend** Zeit.|We have sufficient time.|
+zahlreich|adj|numerous|Wir haben **zahlreiche** Anfragen erhalten.|We have received numerous inquiries.|
+bereichern|v|to enrich|Reisen **bereichert** das Leben.|Travel enriches life.|
+die Bereicherung|n|enrichment|Das Kind ist eine **Bereicherung** für uns.|The child is an enrichment for us.|
+der Fachbereich|n|department, faculty|Sie arbeitet im **Fachbereich** Physik.|She works in the physics department.|
+Österreich|x|Austria|Wien ist die Hauptstadt von **Österreich**.|Vienna is the capital of Austria.|🇦🇹
+Frankreich|x|France|Wir machen Urlaub in **Frankreich**.|We're on holiday in France.|🇫🇷
+# root=Ort | theme=Ciudad y lugares
+der Ort|n|place; village|Das ist ein schöner **Ort**.|That's a beautiful place.|📍
+örtlich|adj|local|Die **örtliche** Polizei ermittelt.|The local police are investigating.|
+vor Ort|adv|on site, on the spot|Wir klären das **vor Ort**.|We'll sort it out on site.|
+der Vorort|n|suburb|Sie wohnen in einem **Vorort** von Paris.|They live in a suburb of Paris.|
+der Standort|n|location, site|Der neue **Standort** ist zentral.|The new location is central.|
+der Ortsteil|n|district, part of town|Der **Ortsteil** hat eine eigene Schule.|The district has its own school.|
+die Ortschaft|n|village, locality|Die nächste **Ortschaft** ist zehn Kilometer entfernt.|The next village is ten kilometres away.|
+# root=offen | theme=Cualidades y descripciones
+offen|adj|open|Die Tür ist **offen**.|The door is open.|🔓
+offenbar|adv|evidently, apparently|Er hat **offenbar** keine Lust.|He evidently doesn't feel like it.|
+offenbaren|v|to reveal|Sie **offenbarte** ihm ein Geheimnis.|She revealed a secret to him.|
+die Offenheit|n|openness|Danke für deine **Offenheit**.|Thanks for your openness.|
+öffentlich|adj|public|Das ist ein **öffentlicher** Park.|That's a public park.|
+die Öffentlichkeit|n|(the) public|Das Thema ist der **Öffentlichkeit** nicht bekannt.|The topic isn't known to the public.|
+veröffentlichen|v|to publish|Sie hat ein Buch **veröffentlicht**.|She has published a book.|
+die Veröffentlichung|n|publication|Die **Veröffentlichung** ist für Mai geplant.|Publication is planned for May.|
+öffnen|v|to open|Kannst du bitte das Fenster **öffnen**?|Can you open the window, please?|
+die Öffnung|n|opening|Die **Öffnung** ist zu klein.|The opening is too small.|
+eröffnen|v|to open (officially)|Das neue Museum wird morgen **eröffnet**.|The new museum opens tomorrow.|
+die Eröffnung|n|opening (ceremony)|Zur **Eröffnung** kamen viele Gäste.|Many guests came to the opening.|
+betroffen|adj|affected; dismayed|Viele Menschen sind von der Flut **betroffen**.|Many people are affected by the flood.|
+# root=Musik | theme=Arte, cultura y ocio
+die Musik|n|music|Ich höre gern **Musik**.|I like listening to music.|🎵
+der Musiker|n|musician|Er ist ein talentierter **Musiker**.|He is a talented musician.|
+musikalisch|adj|musical|Die Familie ist sehr **musikalisch**.|The family is very musical.|
+die Volksmusik|n|folk music|Meine Oma mag **Volksmusik**.|My grandma likes folk music.|
+das Musical|n|musical|Wir sehen uns ein **Musical** an.|We're going to see a musical.|
