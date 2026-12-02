@@ -37,6 +37,8 @@ THEMES = [
 POS = {"n": "noun", "v": "verb", "adj": "adj", "adv": "adv", "prep": "prep", "conj": "conj",
        "pron": "pron", "num": "num", "x": "other", "int": "other"}
 GENDER = {"m": "der", "f": "die", "n": "das"}
+# words whose gender legitimately differs from the first sense listed in the cache
+GENDER_OK = {"Gehalt", "Bedenken", "Lebensmittel"}
 
 
 def load_cache():
@@ -103,7 +105,7 @@ def parse(plurals, ranks):
                 if info:
                     plural = info[1] or None
                     # nominalised adjectives (der Deutsche) are listed with another genus
-                    if article and info[0] in GENDER and GENDER[info[0]] != article \
+                    if article and info[0] in GENDER and GENDER[info[0]] != article and word not in GENDER_OK \
                             and not (word.endswith("e") and article == "der"):
                         errors.append(f"{fname}:{n} article {article} {word} but source says {info[0]}")
             wid = make_id(word)

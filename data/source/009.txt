@@ -1,0 +1,177 @@
+#- Grossbritannien, Grossvater, grossmutter, grosseltern, grossraum, Gros, grossteils, grossstädte, Walter, Oberhausen, Freiburg, Albrecht, letzen, letzte, Letzter, Monaco, Mona, Cherry, verprügelt, geregelt, verblieben, fingern, Anziehen, Ers, Leute, Leutnant, Tun
+# root=lang | theme=Tiempo y calendario
+lang|adj|long|Das war ein **langer** Tag.|That was a long day.|📏
+lange|adv|(for) a long time|Ich habe **lange** auf dich gewartet.|I waited a long time for you.|
+langsam|adj|slow|Bitte sprechen Sie **langsam**.|Please speak slowly.|🐢
+längst|adv|long ago, for a long time|Das weiß ich doch **längst**!|I've known that for ages!|
+die Länge|n|length|Der Fluss hat eine **Länge** von 300 Kilometern.|The river is 300 kilometres long.|
+verlängern|v|to extend, to lengthen|Ich möchte meinen Vertrag **verlängern**.|I'd like to extend my contract.|
+die Verlängerung|n|extension; extra time|Das Spiel geht in die **Verlängerung**.|The match is going into extra time.|
+langfristig|adj|long-term|Das ist eine **langfristige** Lösung.|That's a long-term solution.|
+entlang|prep|along|Wir gehen am Fluss **entlang**.|We're walking along the river.|
+verlangen|v|to demand, to ask for|Er **verlangt** zu viel Geld.|He's asking for too much money.|
+das Verlangen|n|desire, longing|Ich habe ein starkes **Verlangen** nach Schokolade.|I have a strong craving for chocolate.|
+gelangen|v|to reach, to get to|Wie **gelangt** man zum Gipfel?|How do you get to the summit?|
+erlangen|v|to attain, to achieve|Das Land **erlangte** 1960 die Unabhängigkeit.|The country gained independence in 1960.|
+belangen|v|to prosecute; (betreffend) to concern|Er wurde für den Schaden **belangt**.|He was held liable for the damage.|
+der Belang|n|importance, concern|Das ist nicht von **Belang**.|That's of no importance.|
+stundenlang|adj|for hours|Wir haben **stundenlang** geredet.|We talked for hours.|
+monatelang|adj|for months|Die Baustelle dauerte **monatelang**.|The construction work lasted for months.|
+wochenlang|adj|for weeks|Er war **wochenlang** krank.|He was ill for weeks.|
+# root=Klang | theme=Arte, cultura y ocio
+der Klang|n|sound, tone|Ich mag den **Klang** der Gitarre.|I like the sound of the guitar.|🎸
+klingen|v|to sound|Das **klingt** gut!|That sounds good!|
+der Einklang|n|harmony, accord|Das steht nicht im **Einklang** mit den Regeln.|That isn't in keeping with the rules.|
+klingeln|v|to ring|Das Telefon **klingelt**.|The phone is ringing.|🔔
+die Klingel|n|bell, doorbell|Die **Klingel** ist kaputt.|The doorbell is broken.|
+# root=eigen | theme=Personas y relaciones
+eigen|adj|own|Ich hätte gern ein **eigenes** Zimmer.|I'd like my own room.|
+eigentlich|adv|actually, really|Was willst du **eigentlich**?|What do you actually want?|
+die Eigenschaft|n|quality, characteristic|Geduld ist eine gute **Eigenschaft**.|Patience is a good quality.|
+das Eigentum|n|property|Das Haus ist mein **Eigentum**.|The house is my property.|
+der Eigentümer|n|owner|Der **Eigentümer** will das Haus verkaufen.|The owner wants to sell the house.|
+die Eigentumswohnung|n|owner-occupied flat, condo|Sie haben eine **Eigentumswohnung** gekauft.|They bought a flat.|
+eigenständig|adj|independent|Sie arbeitet sehr **eigenständig**.|She works very independently.|
+eigenartig|adj|strange, peculiar|Das ist ein **eigenartiger** Geruch.|That's a peculiar smell.|
+eignen|v|(sich) to be suitable|Das Buch **eignet** sich gut für Anfänger.|The book is well suited to beginners.|
+geeignet|adj|suitable|Die Wohnung ist für Kinder nicht **geeignet**.|The flat isn't suitable for children.|
+ereignen|v|(sich) to happen, to occur|Der Unfall **ereignete** sich um zehn Uhr.|The accident happened at ten o'clock.|
+das Ereignis|n|event, occurrence|Die Hochzeit war ein großes **Ereignis**.|The wedding was a big event.|
+aneignen|v|(sich) to acquire, to appropriate|Er hat sich viel Wissen **angeeignet**.|He acquired a lot of knowledge.|
+# root=steigen | theme=Movimiento y viajes
+steigen|v|to climb; to rise|Die Preise **steigen** jedes Jahr.|Prices rise every year.|📈
+einsteigen|v|to get in/on (vehicle)|Bitte **steigen** Sie jetzt **ein**!|Please get on now!|
+aussteigen|v|to get out/off|Wir müssen an der nächsten Haltestelle **aussteigen**.|We have to get off at the next stop.|
+umsteigen|v|to change (trains etc.)|In Frankfurt müssen Sie **umsteigen**.|You have to change in Frankfurt.|🔁
+aufsteigen|v|to rise; to be promoted|Der Verein ist in die erste Liga **aufgestiegen**.|The club has been promoted to the first division.|
+der Aufstieg|n|ascent; promotion|Der **Aufstieg** auf den Berg war hart.|The climb up the mountain was hard.|
+absteigen|v|to get off; to be relegated|Die Mannschaft ist **abgestiegen**.|The team was relegated.|
+der Einstieg|n|entry, getting on; start|Der **Einstieg** ist hinten.|You get on at the back.|
+der Anstieg|n|rise, increase|Es gibt einen **Anstieg** der Preise.|There's a rise in prices.|
+steigend|adj|rising|Wegen **steigender** Kosten wird es teurer.|It's getting more expensive due to rising costs.|
+steigern|v|to increase, to raise|Wir wollen den Umsatz **steigern**.|We want to increase sales.|
+die Steigerung|n|increase|Das ist eine deutliche **Steigerung**.|That's a significant increase.|
+versteigern|v|to auction|Das Bild wurde **versteigert**.|The picture was auctioned.|
+# root=schweigen | theme=Comunicación y lenguaje
+schweigen|v|to be silent|Er **schwieg** die ganze Zeit.|He was silent the whole time.|🤐
+das Schweigen|n|silence|Nach seiner Frage herrschte **Schweigen**.|After his question there was silence.|
+verschweigen|v|to conceal, to keep quiet about|Du hast mir etwas **verschwiegen**.|You've kept something from me.|
+# root=weigern | theme=Comunicación y lenguaje
+weigern|v|(sich) to refuse|Er **weigert** sich zu zahlen.|He refuses to pay.|
+verweigern|v|to refuse, to deny|Sie **verweigerte** die Aussage.|She refused to testify.|
+die Weigerung|n|refusal|Seine **Weigerung** überraschte alle.|His refusal surprised everyone.|
+# root=neigen | theme=Pensamiento y percepción
+neigen|v|to tend; to tilt|Er **neigt** dazu, zu spät zu kommen.|He tends to be late.|
+die Neigung|n|inclination, tendency; slope|Sie hat eine **Neigung** zur Kunst.|She has an inclination towards art.|
+abgeneigt|adj|averse, disinclined|Ich bin einem Bier nicht **abgeneigt**.|I wouldn't say no to a beer.|
+# root=recht | theme=Sociedad, política y ley
+das Recht|n|right; law|Jeder hat das **Recht** auf Bildung.|Everyone has the right to education.|⚖️
+recht|adj|right; quite|Du hast **recht**.|You're right.|
+rechts|adv|(on the) right|Biegen Sie an der Ampel **rechts** ab.|Turn right at the traffic lights.|➡️
+rechtlich|adj|legal|Das ist **rechtlich** nicht erlaubt.|That's not legally allowed.|
+gerecht|adj|fair, just|Das ist nicht **gerecht**!|That's not fair!|
+die Gerechtigkeit|n|justice, fairness|Sie kämpft für soziale **Gerechtigkeit**.|She fights for social justice.|
+ungerecht|adj|unfair|Der Lehrer war **ungerecht**.|The teacher was unfair.|
+das Unrecht|n|injustice, wrong|Ihm ist **Unrecht** geschehen.|He has been wronged.|
+berechtigen|v|to entitle|Das Ticket **berechtigt** zur freien Fahrt.|The ticket entitles you to free travel.|
+berechtigt|adj|justified, entitled|Die Kritik ist **berechtigt**.|The criticism is justified.|
+die Berechtigung|n|authorisation, entitlement|Sie haben keine **Berechtigung** für diesen Bereich.|You're not authorised for this area.|
+rechtfertigen|v|to justify|Wie willst du das **rechtfertigen**?|How do you intend to justify that?|
+der Rechtsanwalt|n|lawyer, attorney|Ich spreche mit meinem **Rechtsanwalt**.|I'll talk to my lawyer.|👨‍⚖️
+zurecht|adv|rightly; (zurechtkommen) to cope|Er wurde **zurecht** kritisiert.|He was rightly criticised.|
+zurechtkommen|v|to cope, to manage|Ich **komme** gut allein **zurecht**.|I manage well on my own.|
+aufrecht|adj|upright|Sitz bitte **aufrecht**!|Please sit up straight!|
+aufrechterhalten|v|to maintain|Wir müssen den Kontakt **aufrechterhalten**.|We must maintain contact.|
+senkrecht|adj|vertical|Die Wand ist nicht ganz **senkrecht**.|The wall isn't quite vertical.|
+waagerecht|adj|horizontal|Halte das Brett **waagerecht**.|Hold the board horizontally.|
+der Rechtsstaat|n|constitutional state, rule of law|Deutschland ist ein **Rechtsstaat**.|Germany is a state under the rule of law.|
+das Urheberrecht|n|copyright|Das Foto ist durch das **Urheberrecht** geschützt.|The photo is protected by copyright.|
+das Wahlrecht|n|right to vote|Mit 18 bekommt man das **Wahlrecht**.|You get the right to vote at 18.|
+# root=rechnen | theme=Números y cantidades
+rechnen|v|to calculate; (mit) to expect|Ich **rechne** mit 20 Gästen.|I'm expecting 20 guests.|🧮
+die Rechnung|n|bill, invoice; calculation|Die **Rechnung**, bitte!|The bill, please!|🧾
+berechnen|v|to calculate; to charge|Wir **berechnen** keine Lieferkosten.|We don't charge for delivery.|
+die Berechnung|n|calculation|Nach meiner **Berechnung** reicht das Geld.|By my calculation the money is enough.|
+der Rechner|n|computer; calculator|Mein **Rechner** ist abgestürzt.|My computer crashed.|💻
+abrechnen|v|to settle up, to bill|Wir **rechnen** am Ende des Monats **ab**.|We settle up at the end of the month.|
+die Abrechnung|n|statement, settlement of accounts|Die **Abrechnung** kommt per Post.|The statement comes by post.|
+ausrechnen|v|to work out, to calculate|Kannst du das schnell **ausrechnen**?|Can you work that out quickly?|
+verrechnen|v|(sich) to miscalculate|Da hast du dich **verrechnet**.|You've miscalculated there.|
+# root=bitten | theme=Comunicación y lenguaje
+bitten|v|to ask, to request|Darf ich dich um einen Gefallen **bitten**?|May I ask you a favour?|🙏
+bitte|adv|please; you're welcome|Einen Kaffee, **bitte**.|A coffee, please.|
+die Bitte|n|request|Ich habe eine **Bitte** an dich.|I have a request for you.|
+erbitten|v|to request (formal)|Um Antwort wird **gebeten**.|An answer is requested.|
+# root=bitter | theme=Comida y bebida
+bitter|adj|bitter|Der Kaffee ist sehr **bitter**.|The coffee is very bitter.|
+verbittert|adj|embittered|Er ist alt und **verbittert**.|He is old and embittered.|
+# root=fragen | theme=Comunicación y lenguaje
+fragen|v|to ask|Darf ich dich etwas **fragen**?|May I ask you something?|❓
+die Frage|n|question|Ich habe eine **Frage**.|I have a question.|
+die Anfrage|n|inquiry, request|Vielen Dank für Ihre **Anfrage**.|Thank you for your inquiry.|
+die Umfrage|n|survey, poll|Laut einer **Umfrage** sind viele zufrieden.|According to a survey, many are satisfied.|📊
+befragen|v|to question, to survey|Die Polizei **befragte** die Nachbarn.|The police questioned the neighbours.|
+die Befragung|n|questioning, survey|Die **Befragung** dauerte zehn Minuten.|The survey took ten minutes.|
+nachfragen|v|to ask, to inquire|Ich **frage** mal beim Chef **nach**.|I'll ask the boss.|
+fraglich|adj|questionable, doubtful|Es ist **fraglich**, ob er kommt.|It's doubtful whether he'll come.|
+fragwürdig|adj|dubious, questionable|Seine Methoden sind **fragwürdig**.|His methods are questionable.|
+die Fragestellung|n|question, issue|Das ist eine interessante **Fragestellung**.|That's an interesting question.|
+der Fragebogen|n|questionnaire|Bitte füllen Sie den **Fragebogen** aus.|Please fill in the questionnaire.|📋
+hinterfragen|v|to question, to scrutinise|Man sollte alles kritisch **hinterfragen**.|You should question everything critically.|
+infrage|adv|(infrage kommen) to be possible|Das kommt nicht **infrage**!|That's out of the question!|
+das Fragezeichen|n|question mark|Am Ende steht ein **Fragezeichen**.|There's a question mark at the end.|❓
+abfragen|v|to query; to test (orally)|Kannst du mich die Vokabeln **abfragen**?|Can you test me on the vocabulary?|
+# root=hoch | theme=Cualidades y descripciones
+hoch|adj|high, tall|Der Berg ist 3000 Meter **hoch**.|The mountain is 3,000 metres high.|⛰️
+das Hoch|n|high (pressure); cheer|Ein **Hoch** bringt uns sonniges Wetter.|A high is bringing us sunny weather.|
+höchst|adv|highly, extremely|Das ist **höchst** interessant.|That's highly interesting.|
+höchstens|adv|at most|Das dauert **höchstens** eine Stunde.|That'll take an hour at most.|
+die Höhe|n|height, altitude; amount|Das Flugzeug fliegt in großer **Höhe**.|The plane is flying at a high altitude.|
+erhöhen|v|to raise, to increase|Die Miete wurde **erhöht**.|The rent has been increased.|
+die Erhöhung|n|increase, raise|Wir fordern eine **Erhöhung** des Lohns.|We're demanding a pay rise.|
+der Höhepunkt|n|highlight, climax|Das Konzert war der **Höhepunkt** des Abends.|The concert was the highlight of the evening.|
+die Hochschule|n|university, college|Sie studiert an einer **Hochschule** in Köln.|She studies at a university in Cologne.|🎓
+die Fachhochschule|n|university of applied sciences|Er macht seinen Abschluss an der **Fachhochschule**.|He's graduating from the university of applied sciences.|
+die Volkshochschule|n|adult education centre|Ich mache einen Kurs an der **Volkshochschule**.|I'm doing a course at the adult education centre.|
+hochwertig|adj|high-quality|Das Material ist sehr **hochwertig**.|The material is very high-quality.|
+hochladen|v|to upload|Ich **lade** die Fotos **hoch**.|I'm uploading the photos.|⬆️
+das Hochhaus|n|high-rise, tower block|Sie wohnen im zehnten Stock eines **Hochhauses**.|They live on the tenth floor of a high-rise.|🏢
+das Hochwasser|n|flood, high water|Nach dem Regen gab es **Hochwasser**.|After the rain there was flooding.|🌊
+die Hochburg|n|stronghold|Die Stadt ist eine **Hochburg** des Karnevals.|The city is a stronghold of carnival.|
+hochrangig|adj|high-ranking|Ein **hochrangiger** Politiker kam zu Besuch.|A high-ranking politician came to visit.|
+hochnäsig|adj|snooty, arrogant|Sie ist ziemlich **hochnäsig**.|She's rather snooty.|
+der Hügel|n|hill|Das Haus steht auf einem **Hügel**.|The house stands on a hill.|
+# root=wichtig | theme=Cualidades y descripciones
+wichtig|adj|important|Das ist sehr **wichtig** für mich.|That's very important to me.|❗
+unwichtig|adj|unimportant|Das ist doch **unwichtig**.|That's unimportant.|
+die Wichtigkeit|n|importance|Ich verstehe die **Wichtigkeit** des Themas.|I understand the importance of the topic.|
+das Gewicht|n|weight|Mein **Gewicht** ist gleich geblieben.|My weight has stayed the same.|⚖️
+das Übergewicht|n|overweight; excess baggage|**Übergewicht** ist ungesund.|Being overweight is unhealthy.|
+# root=während | theme=Tiempo y calendario
+während|prep|during; while|**Während** des Essens klingelte das Telefon.|The phone rang during the meal.|
+währenddessen|adv|meanwhile|**Währenddessen** kochte er Kaffee.|Meanwhile he made coffee.|
+gewähren|v|to grant|Die Bank **gewährt** ihm einen Kredit.|The bank grants him a loan.|
+gewährleisten|v|to guarantee, to ensure|Wir **gewährleisten** Ihre Sicherheit.|We guarantee your safety.|
+die Währung|n|currency|Die **Währung** in der Schweiz ist der Franken.|The currency in Switzerland is the franc.|💱
+bewähren|v|(sich) to prove oneself/itself|Die Methode hat sich **bewährt**.|The method has proved its worth.|
+die Bewährung|n|probation|Er bekam zwei Jahre auf **Bewährung**.|He got two years' probation.|
+# root=Uhr | theme=Tiempo y calendario
+die Uhr|n|clock, watch; o'clock|Es ist acht **Uhr**.|It's eight o'clock.|⌚
+die Armbanduhr|n|wristwatch|Er trägt eine teure **Armbanduhr**.|He wears an expensive wristwatch.|⌚
+# root=wecken | theme=Tiempo y calendario
+wecken|v|to wake (someone) up|Kannst du mich um sieben **wecken**?|Can you wake me at seven?|
+aufwecken|v|to wake up (someone)|Sei leise, du **weckst** das Baby **auf**!|Be quiet, you'll wake the baby!|
+der Wecker|n|alarm clock|Mein **Wecker** klingelt um sechs.|My alarm goes off at six.|⏰
+# root=Ende | theme=Tiempo y calendario
+das Ende|n|end|Am **Ende** des Films weinte ich.|I cried at the end of the film.|🔚
+enden|v|to end|Der Kurs **endet** im Juni.|The course ends in June.|
+beenden|v|to finish, to end|Ich habe mein Studium **beendet**.|I've finished my studies.|
+das Wochenende|n|weekend|Was machst du am **Wochenende**?|What are you doing at the weekend?|
+vollenden|v|to complete|Er konnte sein Werk nicht mehr **vollenden**.|He was no longer able to complete his work.|
+endlich|adv|finally, at last|**Endlich** ist der Sommer da!|Summer is finally here!|
+unendlich|adj|endless, infinite|Der Weg schien **unendlich** lang.|The path seemed endlessly long.|♾️
+die Endung|n|ending (grammar)|Achte auf die **Endung** des Verbs.|Pay attention to the verb ending.|
+# root=Abend | theme=Tiempo y calendario
+der Abend|n|evening|Guten **Abend**!|Good evening!|🌆
+abends|adv|in the evening|**Abends** lese ich gern.|I like to read in the evenings.|
+das Abendessen|n|dinner, supper|Zum **Abendessen** gibt es Suppe.|There's soup for dinner.|🍽️
