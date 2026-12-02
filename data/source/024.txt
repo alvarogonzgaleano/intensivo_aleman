@@ -1,7 +1,6 @@
 #- Peter, Petersburg, Peters, petersen, Peterson, Michael, Michaela, New, nr, Köln, Kölner, Brahms, Planck, Kaplan, Kleist, Markus, Dänemark, Steiermark, Frankreichs, Kreisliga, Kreistag, Kreisverband, Kreisstadt, Linkspartei, Startelf, Startschuß, technology, Techno, Freiheitsstrafe, Freiherr, freiheitlich, Pressefreiheit, Freihandelsabkommen, Religionsfreiheit, Geplante, Fehl, Leisten, Sex, Bad, Absolutes, stücken, marken, mitteln, sommers, Medium
 # root=Tier | theme=Naturaleza y animales
 das Tier|n|animal|Welches **Tier** magst du am liebsten?|Which animal do you like best?|🐾
-das Haustier|n|pet|Habt ihr ein **Haustier**?|Do you have a pet?|🐶
 der Tierarzt|n|vet|Die Katze muss zum **Tierarzt**.|The cat has to go to the vet.|
 der Tierpark|n|zoo, wildlife park|Am Sonntag gehen wir in den **Tierpark**.|On Sunday we're going to the zoo.|
 # root=Diskussion | theme=Comunicación y lenguaje
@@ -116,14 +115,11 @@ mittler|adj|middle, average|Er ist im **mittleren** Alter.|He's middle-aged.|
 inmitten|prep|amid, in the midst of|Das Haus liegt **inmitten** von Bäumen.|The house is in the middle of trees.|
 der Mittelpunkt|n|centre, focal point|Sie steht gern im **Mittelpunkt**.|She likes being the centre of attention.|
 das Mittelmeer|n|Mediterranean Sea|Wir segeln auf dem **Mittelmeer**.|We're sailing on the Mediterranean.|🌊
-das Mittelalter|n|Middle Ages|Die Burg stammt aus dem **Mittelalter**.|The castle dates from the Middle Ages.|🏰
-mittelalterlich|adj|medieval|Die Altstadt ist **mittelalterlich**.|The old town is medieval.|
 der Mittelstand|n|small and medium-sized businesses; middle class|Der **Mittelstand** ist das Rückgrat der Wirtschaft.|Small businesses are the backbone of the economy.|
 mittelständisch|adj|medium-sized (business)|Er leitet ein **mittelständisches** Unternehmen.|He runs a medium-sized company.|
 das Mittel|n|means; remedy; agent|Hast du ein **Mittel** gegen Kopfschmerzen?|Do you have something for a headache?|
 die Mittel|n|funds, resources|Uns fehlen die finanziellen **Mittel**.|We lack the financial resources.|
 unmittelbar|adj|immediate, direct|Das Hotel liegt in **unmittelbarer** Nähe zum Strand.|The hotel is right next to the beach.|
-mittels|prep|by means of|Die Tür wird **mittels** Karte geöffnet.|The door is opened by means of a card.|
 vermitteln|v|to convey; to mediate; to arrange|Er **vermittelt** zwischen beiden Seiten.|He mediates between the two sides.|
 die Vermittlung|n|mediation; placement|Die Agentur hilft bei der **Vermittlung** von Jobs.|The agency helps with job placement.|
 ermitteln|v|to investigate; to determine|Die Polizei **ermittelt** gegen ihn.|The police are investigating him.|
@@ -131,10 +127,6 @@ die Ermittlung|n|investigation|Die **Ermittlungen** dauern an.|The investigation
 der Ermittler|n|investigator|Die **Ermittler** suchen Zeugen.|The investigators are looking for witnesses.|
 das Verkehrsmittel|n|means of transport|Ich nutze öffentliche **Verkehrsmittel**.|I use public transport.|🚌
 das Arzneimittel|n|medicine, drug|Dieses **Arzneimittel** ist rezeptpflichtig.|This medicine requires a prescription.|
-der Mittwoch|n|Wednesday|Am **Mittwoch** habe ich frei.|I'm off on Wednesday.|
-der Mittag|n|noon, midday|Wir essen zu **Mittag**.|We're having lunch.|
-das Mittagessen|n|lunch|Was gibt es zum **Mittagessen**?|What's for lunch?|🍽️
-die Mitternacht|n|midnight|Um **Mitternacht** schlafen alle.|At midnight everyone's asleep.|🌙
 # root=Präsident | theme=Sociedad, política y ley
 der Präsident|n|president|Der **Präsident** hält eine Rede.|The president is giving a speech.|
 die Präsidentin|n|president (female)|Die **Präsidentin** besucht Japan.|The president is visiting Japan.|

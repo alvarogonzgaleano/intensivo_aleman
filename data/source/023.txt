@@ -18,7 +18,6 @@ im Hinblick auf|x|with regard to|Im **Hinblick** auf die Kosten ist das gut.|Wit
 der Anblick|n|sight|Der **Anblick** war schrecklich.|The sight was terrible.|
 der Ausblick|n|view; outlook|Vom Turm hat man einen tollen **Ausblick**.|From the tower you have a great view.|
 der Rückblick|n|look back, retrospective|Im **Rückblick** war es ein gutes Jahr.|Looking back, it was a good year.|
-der Augenblick|n|moment|Einen **Augenblick**, bitte!|Just a moment, please!|
 der Blickwinkel|n|perspective, angle|Aus diesem **Blickwinkel** sieht es anders aus.|From this angle it looks different.|
 erblicken|v|to catch sight of|Plötzlich **erblickte** er sie.|Suddenly he caught sight of her.|
 # root=Monat | theme=Tiempo y calendario
@@ -59,21 +58,15 @@ wahr|adj|true|Das ist nicht **wahr**!|That's not true!|
 die Wahrheit|n|truth|Sag mir die **Wahrheit**!|Tell me the truth!|
 wahrlich|adv|truly, verily|Das war **wahrlich** kein Spaß.|That was truly no fun.|
 wahrscheinlich|adv|probably|Er kommt **wahrscheinlich** später.|He's probably coming later.|
-die Wahrscheinlichkeit|n|probability|Die **Wahrscheinlichkeit** ist gering.|The probability is low.|
 höchstwahrscheinlich|adv|most probably|Es wird **höchstwahrscheinlich** regnen.|It will most probably rain.|
-wahrnehmen|v|to perceive; to take up|Ich habe nichts **wahrgenommen**.|I didn't notice anything.|
-die Wahrnehmung|n|perception|Unsere **Wahrnehmung** täuscht uns oft.|Our perception often deceives us.|
 das Wahrzeichen|n|landmark, emblem|Das Brandenburger Tor ist ein **Wahrzeichen** Berlins.|The Brandenburg Gate is a landmark of Berlin.|
 # root=bewahren | theme=Acciones cotidianas
 bewahren|v|to keep, to preserve|Bitte **bewahren** Sie Ruhe!|Please keep calm!|
 aufbewahren|v|to store, to keep|Wo **bewahrst** du die Dokumente **auf**?|Where do you keep the documents?|
 wahren|v|to maintain, to protect|Wir müssen den Frieden **wahren**.|We have to keep the peace.|
 die Wahrung|n|preservation, protection|Es geht um die **Wahrung** unserer Rechte.|It's about protecting our rights.|
-gewähren|v|to grant|Die Bank **gewährt** ihm einen Kredit.|The bank grants him a loan.|
-gewährleisten|v|to guarantee, to ensure|Die Sicherheit ist **gewährleistet**.|Safety is guaranteed.|
 der Gewahrsam|n|custody|Er wurde in **Gewahrsam** genommen.|He was taken into custody.|
 währen|v|to last|Ehrlich **währt** am längsten.|Honesty is the best policy.|
-während|prep|during; while|**Während** des Essens spricht er nicht.|He doesn't talk during the meal.|
 # root=Rolle | theme=Arte, cultura y ocio
 die Rolle|n|role; roll|Sie spielt die **Rolle** der Mutter.|She plays the role of the mother.|
 rollen|v|to roll|Der Ball **rollt** unter das Auto.|The ball rolls under the car.|
@@ -105,9 +98,6 @@ vorgestern|adv|the day before yesterday|Er ist **vorgestern** angekommen.|He arr
 gestrig|adj|yesterday's|Hast du die **gestrige** Zeitung?|Do you have yesterday's paper?|
 # root=irgend | theme=Básicos y gramática
 irgendwie|adv|somehow|Wir schaffen das **irgendwie**.|We'll manage somehow.|
-irgendwo|adv|somewhere|Mein Handy ist **irgendwo** hier.|My phone is somewhere here.|
-irgendwann|adv|sometime, at some point|**Irgendwann** fahre ich nach Japan.|At some point I'll go to Japan.|
-irgendwas|pron|something, anything|Hast du **irgendwas** gehört?|Did you hear anything?|
 irgendwelche|pron|any, some|Hast du **irgendwelche** Fragen?|Do you have any questions?|
 # root=fordern | theme=Comunicación y lenguaje
 fordern|v|to demand|Die Arbeiter **fordern** mehr Lohn.|The workers are demanding higher pay.|
@@ -130,8 +120,6 @@ die Zeichnung|n|drawing|Das ist eine schöne **Zeichnung**.|That's a beautiful d
 bezeichnen|v|to describe, to call|Er **bezeichnet** sich als Künstler.|He calls himself an artist.|
 die Bezeichnung|n|term, name|Was ist die genaue **Bezeichnung**?|What's the exact term?|
 bezeichnend|adj|characteristic, telling|Das ist **bezeichnend** für ihn.|That's typical of him.|
-kennzeichnen|v|to mark, to characterise|Bitte **kennzeichnen** Sie Ihr Gepäck.|Please label your luggage.|
-das Kennzeichen|n|number plate; characteristic|Notier dir das **Kennzeichen**!|Write down the number plate!|
 ausgezeichnet|adj|excellent|Das Essen war **ausgezeichnet**.|The food was excellent.|
 auszeichnen|v|to award; to distinguish|Der Film wurde **ausgezeichnet**.|The film won an award.|
 die Auszeichnung|n|award, distinction|Sie bekam eine hohe **Auszeichnung**.|She received a high award.|
@@ -161,7 +149,6 @@ das Königreich|n|kingdom|Das Vereinigte **Königreich** liegt in Europa.|The Un
 wobei|adv|whereby; although|Er hat recht, **wobei** ich nicht alles verstehe.|He's right, although I don't understand everything.|
 # root=gesamt | theme=Números y cantidades
 gesamt|adj|whole, entire, total|Die **gesamte** Familie war da.|The whole family was there.|
-insgesamt|adv|in total, altogether|Das kostet **insgesamt** 50 Euro.|That costs 50 euros in total.|
 die Gesamtheit|n|entirety, totality|Man muss das in seiner **Gesamtheit** sehen.|You have to see it as a whole.|
 die Gesamtschule|n|comprehensive school|Sie geht auf eine **Gesamtschule**.|She goes to a comprehensive school.|
 das Gesamtbild|n|overall picture|Das **Gesamtbild** ist positiv.|The overall picture is positive.|
@@ -170,6 +157,5 @@ sammeln|v|to collect, to gather|Er **sammelt** Briefmarken.|He collects stamps.|
 die Sammlung|n|collection|Das Museum hat eine große **Sammlung**.|The museum has a large collection.|
 versammeln|v|to gather, to assemble|Alle **versammeln** sich auf dem Platz.|Everyone gathers in the square.|
 die Versammlung|n|meeting, assembly|Die **Versammlung** beginnt um acht.|The meeting starts at eight.|
-zusammen|adv|together|Wir gehen **zusammen** ins Kino.|We're going to the cinema together.|
 # root=komplett | theme=Cualidades y descripciones
 komplett|adj|complete, completely|Das ist **komplett** falsch.|That's completely wrong.|

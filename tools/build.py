@@ -64,6 +64,7 @@ def make_id(word):
 
 def parse(plurals, ranks):
     errors, families, ids = [], [], set()
+    seen_pairs = set()
     for path in sorted(glob.glob(os.path.join(SRC, "*.txt"))):
         fname = os.path.basename(path)
         fam = None
@@ -109,6 +110,10 @@ def parse(plurals, ranks):
                             and not (word.endswith("e") and article == "der") \
                             and not (article == "die" and info[1] == word):  # plural-only use
                         errors.append(f"{fname}:{n} article {article} {word} but source says {info[0]}")
+            if (article, word, pos) in seen_pairs:
+                errors.append(f"{fname}:{n} duplicate entry {word} ({pos})")
+                continue
+            seen_pairs.add((article, word, pos))
             wid = make_id(word)
             if wid in ids:
                 wid = f"{wid}-{POS[pos]}"

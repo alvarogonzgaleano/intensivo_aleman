@@ -1,0 +1,141 @@
+#- Plane, Plantage, Leiste, Bleistift, reissen, aufreissen, dreissig, Reis, Kreide, kreieren, blinken, link, Linker, Auftreten, auftreten, Betreten, reisend, Fehlen, fehlend
+# root=Plan | theme=Trabajo y economía
+der Plan|n|plan; map|Hast du einen **Plan**?|Do you have a plan?|🗺️
+planen|v|to plan|Wir **planen** eine Reise.|We're planning a trip.|
+die Planung|n|planning|Die **Planung** dauert noch.|The planning is still going on.|
+geplant|adj|planned|Das war nicht **geplant**.|That wasn't planned.|
+der Zeitplan|n|schedule, timetable|Wir liegen gut im **Zeitplan**.|We're on schedule.|
+planmäßig|adj|scheduled, according to plan|Der Zug fährt **planmäßig** um neun.|The train is scheduled to leave at nine.|
+der Lehrplan|n|curriculum|Das steht nicht im **Lehrplan**.|That's not on the curriculum.|
+einplanen|v|to allow for, to plan in|Wir müssen mehr Zeit **einplanen**.|We need to allow more time.|
+der Spielplan|n|fixture list; programme|Der **Spielplan** wurde geändert.|The fixture list was changed.|
+der Stadtplan|n|city map|Ich brauche einen **Stadtplan**.|I need a city map.|
+der Planet|n|planet|Die Erde ist ein **Planet**.|The Earth is a planet.|🪐
+# root=leisten | theme=Trabajo y economía
+leisten|v|to achieve, to do; (sich) to afford|Das kann ich mir nicht **leisten**.|I can't afford that.|
+die Leistung|n|performance, achievement|Das war eine tolle **Leistung**!|That was a great achievement!|
+leistungsfähig|adj|efficient, capable|Der Computer ist sehr **leistungsfähig**.|The computer is very powerful.|
+die Leistungsfähigkeit|n|performance, capacity|Sport steigert die **Leistungsfähigkeit**.|Sport increases performance.|
+die Dienstleistung|n|service|Wir bieten verschiedene **Dienstleistungen** an.|We offer various services.|
+der Dienstleister|n|service provider|Der **Dienstleister** kümmert sich um die IT.|The service provider takes care of IT.|
+die Sozialleistung|n|social benefit|Er bezieht **Sozialleistungen**.|He receives social benefits.|
+die Gewährleistung|n|warranty|Die **Gewährleistung** gilt zwei Jahre.|The warranty is valid for two years.|
+die Hilfeleistung|n|assistance, aid|Unterlassene **Hilfeleistung** ist strafbar.|Failure to render assistance is a crime.|
+# root=treten | theme=Movimiento y viajes
+treten|v|to step; to kick|Er **tritt** gegen den Ball.|He kicks the ball.|
+der Tritt|n|kick; step|Er gab der Tür einen **Tritt**.|He gave the door a kick.|
+betreten|v|to enter, to step onto|Rasen nicht **betreten**!|Keep off the grass!|
+eintreten|v|to enter; to occur|Bitte **treten** Sie **ein**!|Please come in!|
+der Eintritt|n|entry, admission|Der **Eintritt** ist frei.|Admission is free.|🎟️
+auftreten|v|to appear, to perform; to occur|Die Band **tritt** heute in Berlin **auf**.|The band is performing in Berlin today.|
+der Auftritt|n|appearance, performance|Das war sein letzter **Auftritt**.|That was his last performance.|
+antreten|v|to start, to take up; to compete|Sie **tritt** morgen ihre neue Stelle **an**.|She starts her new job tomorrow.|
+zurücktreten|v|to resign; to step back|Der Minister ist **zurückgetreten**.|The minister has resigned.|
+der Rücktritt|n|resignation|Er hat seinen **Rücktritt** erklärt.|He announced his resignation.|
+beitreten|v|to join|Ich bin dem Verein **beigetreten**.|I joined the club.|
+der Beitritt|n|joining, accession|Der **Beitritt** zur EU war 2004.|Accession to the EU was in 2004.|
+austreten|v|to leave (an organisation)|Er ist aus der Kirche **ausgetreten**.|He left the church.|
+der Austritt|n|withdrawal, exit|Der **Austritt** aus der EU war umstritten.|Leaving the EU was controversial.|
+vertreten|v|to represent; to stand in for|Wer **vertritt** dich im Urlaub?|Who's covering for you on holiday?|
+der Vertreter|n|representative; substitute|Er ist **Vertreter** der Firma.|He's the company's representative.|
+die Vertretung|n|representation; replacement|Frau Meyer ist heute die **Vertretung**.|Ms Meyer is covering today.|
+übertreten|v|to break (a rule)|Er hat das Gesetz **übertreten**.|He broke the law.|
+# root=reisen | theme=Movimiento y viajes
+reisen|v|to travel|Ich **reise** gern.|I like travelling.|✈️
+die Reise|n|trip, journey|Gute **Reise**!|Have a good trip!|
+der Reisende|n|traveller|Die **Reisenden** warten am Gleis.|The travellers are waiting on the platform.|
+die Abreise|n|departure|Am Tag der **Abreise** regnete es.|It rained on the day of departure.|
+die Anreise|n|journey (there), arrival|Die **Anreise** erfolgt mit dem Bus.|The journey there is by bus.|
+anreisen|v|to arrive, to travel there|Wir **reisen** am Freitag **an**.|We're arriving on Friday.|
+das Reisebüro|n|travel agency|Wir haben im **Reisebüro** gebucht.|We booked at the travel agency.|
+der Reisepass|n|passport|Vergiss deinen **Reisepass** nicht!|Don't forget your passport!|🛂
+# root=Technik | theme=Ciencia y tecnología
+die Technik|n|technology; technique|Die **Technik** entwickelt sich schnell.|Technology develops quickly.|
+technisch|adj|technical|Wir haben ein **technisches** Problem.|We have a technical problem.|
+der Techniker|n|technician|Der **Techniker** kommt morgen.|The technician is coming tomorrow.|🔧
+die Technologie|n|technology|Die Firma setzt auf neue **Technologien**.|The company relies on new technologies.|
+technologisch|adj|technological|Das ist ein **technologischer** Fortschritt.|That's technological progress.|
+die Elektrotechnik|n|electrical engineering|Er studiert **Elektrotechnik**.|He's studying electrical engineering.|
+die Gentechnik|n|genetic engineering|Viele sind gegen **Gentechnik**.|Many people are against genetic engineering.|
+# root=Stück | theme=Números y cantidades
+das Stück|n|piece|Möchtest du ein **Stück** Kuchen?|Would you like a piece of cake?|🍰
+das Stückchen|n|little piece|Nur ein kleines **Stückchen**, bitte.|Just a little piece, please.|
+das Theaterstück|n|play|Wir sehen ein **Theaterstück** von Brecht.|We're seeing a play by Brecht.|🎭
+das Kleidungsstück|n|item of clothing|Jedes **Kleidungsstück** kostet zehn Euro.|Every item of clothing costs ten euros.|
+das Schmuckstück|n|piece of jewellery; gem|Der Garten ist ein echtes **Schmuckstück**.|The garden is a real gem.|
+das Gegenstück|n|counterpart|Er ist das **Gegenstück** zu ihr.|He's her counterpart.|
+die Stückzahl|n|number of units|Die **Stückzahl** ist begrenzt.|The number of units is limited.|
+# root=Kunst | theme=Arte, cultura y ocio
+die Kunst|n|art|Sie interessiert sich für moderne **Kunst**.|She's interested in modern art.|🎨
+der Künstler|n|artist|Er ist ein bekannter **Künstler**.|He's a well-known artist.|
+künstlerisch|adj|artistic|Sie ist **künstlerisch** begabt.|She's artistically gifted.|
+künstlich|adj|artificial|Das sind **künstliche** Blumen.|These are artificial flowers.|
+künstliche Intelligenz|x|artificial intelligence|Die **künstliche** Intelligenz verändert die Welt.|Artificial intelligence is changing the world.|🤖
+das Kunstwerk|n|work of art|Das Bild ist ein **Kunstwerk**.|The picture is a work of art.|
+der Kunststoff|n|plastic|Die Flasche ist aus **Kunststoff**.|The bottle is made of plastic.|
+kunstvoll|adj|artistic, elaborate|Der Kuchen ist **kunstvoll** verziert.|The cake is elaborately decorated.|
+die Kunsthalle|n|art gallery|Die **Kunsthalle** zeigt eine neue Ausstellung.|The art gallery is showing a new exhibition.|
+# root=Programm | theme=Ciencia y tecnología
+das Programm|n|programme; program|Was läuft heute im **Programm**?|What's on TV today?|
+programmieren|v|to program|Sie **programmiert** eine App.|She's programming an app.|
+der Programmierer|n|programmer|Er arbeitet als **Programmierer**.|He works as a programmer.|💻
+die Programmierung|n|programming|Die **Programmierung** dauert Monate.|The programming takes months.|
+die Programmiersprache|n|programming language|Welche **Programmiersprache** lernst du?|Which programming language are you learning?|
+das Wahlprogramm|n|election manifesto|Die Partei hat ihr **Wahlprogramm** vorgestellt.|The party presented its manifesto.|
+# root=Kreis | theme=Espacio y posición
+der Kreis|n|circle; district|Wir sitzen im **Kreis**.|We're sitting in a circle.|⭕
+kreisen|v|to circle|Ein Hubschrauber **kreist** über der Stadt.|A helicopter is circling over the town.|
+der Umkreis|n|surroundings, radius|Im **Umkreis** von 5 km gibt es keinen Arzt.|There's no doctor within 5 km.|
+der Kreislauf|n|cycle; circulation|Mir ist schwindelig, mein **Kreislauf** spielt verrückt.|I'm dizzy, my circulation is acting up.|
+der Arbeitskreis|n|working group|Der **Arbeitskreis** trifft sich jeden Montag.|The working group meets every Monday.|
+der Kreisverkehr|n|roundabout|Fahren Sie in den **Kreisverkehr**.|Drive into the roundabout.|
+# root=links | theme=Espacio y posición
+links|adv|left, on the left|Biegen Sie **links** ab.|Turn left.|⬅️
+link|adj|left|Er hat sich den **linken** Arm gebrochen.|He broke his left arm.|
+die Linke|n|left (hand, side; political)|Die **Linke** hat Stimmen verloren.|The Left has lost votes.|
+linksherum|adv|anticlockwise, to the left|Dreh den Deckel **linksherum**.|Turn the lid to the left.|
+der Linkshänder|n|left-handed person|Mein Bruder ist **Linkshänder**.|My brother is left-handed.|
+der Link|n|link (internet)|Schick mir den **Link**!|Send me the link!|🔗
+# root=Reihe | theme=Espacio y posición
+die Reihe|n|row; series; turn|Wer ist an der **Reihe**?|Whose turn is it?|
+reihen|v|to line up, to string|Die Häuser **reihen** sich aneinander.|The houses stand in a row.|
+das Reihenhaus|n|terraced house|Wir wohnen in einem **Reihenhaus**.|We live in a terraced house.|
+die Baureihe|n|model series|Die neue **Baureihe** kommt im Herbst.|The new model series comes out in autumn.|
+# root=fehlen | theme=Acciones cotidianas
+fehlen|v|to be missing; to be absent|Du **fehlst** mir.|I miss you.|
+der Fehler|n|mistake, error|Jeder macht **Fehler**.|Everyone makes mistakes.|❌
+fehlerhaft|adj|faulty, defective|Die Ware ist **fehlerhaft**.|The goods are faulty.|
+fehlerfrei|adj|error-free, flawless|Sein Deutsch ist **fehlerfrei**.|His German is flawless.|
+verfehlen|v|to miss|Er hat das Tor knapp **verfehlt**.|He narrowly missed the goal.|
+das Fehlverhalten|n|misconduct|Sein **Fehlverhalten** hat Folgen.|His misconduct has consequences.|
+# root=befehlen | theme=Comunicación y lenguaje
+empfehlen|v|to recommend|Was **empfehlen** Sie?|What do you recommend?|
+die Empfehlung|n|recommendation|Danke für die **Empfehlung**!|Thanks for the recommendation!|👍
+befehlen|v|to order, to command|Er **befiehlt** gern.|He likes giving orders.|
+der Befehl|n|order, command|Das ist ein **Befehl**!|That's an order!|
+der Haftbefehl|n|arrest warrant|Gegen ihn liegt ein **Haftbefehl** vor.|There's an arrest warrant out for him.|
+# root=Rahmen | theme=Casa y hogar
+der Rahmen|n|frame; framework|Das Bild hat einen goldenen **Rahmen**.|The picture has a gold frame.|🖼️
+die Rahmenbedingungen|n|general conditions, framework|Die **Rahmenbedingungen** müssen stimmen.|The general conditions have to be right.|
+# root=absolut | theme=Cualidades y descripciones
+absolut|adj|absolute; absolutely|Das ist **absolut** richtig.|That's absolutely right.|
+# root=Opfer | theme=Sociedad, política y ley
+das Opfer|n|victim; sacrifice|Er wurde **Opfer** eines Betrugs.|He was the victim of a fraud.|
+opfern|v|to sacrifice|Sie hat alles für ihre Kinder **geopfert**.|She sacrificed everything for her children.|
+das Todesopfer|n|fatality|Der Unfall forderte zwei **Todesopfer**.|The accident claimed two lives.|
+# root=Situation | theme=Pensamiento y percepción
+die Situation|n|situation|Die **Situation** ist schwierig.|The situation is difficult.|
+die Lebenssituation|n|life situation, circumstances|Meine **Lebenssituation** hat sich geändert.|My circumstances have changed.|
+# root=Markt | theme=Trabajo y economía
+der Markt|n|market|Samstags gehe ich auf den **Markt**.|On Saturdays I go to the market.|
+der Weihnachtsmarkt|n|Christmas market|Der **Weihnachtsmarkt** ist sehr schön.|The Christmas market is very nice.|
+der Baumarkt|n|DIY store|Ich kaufe Farbe im **Baumarkt**.|I'm buying paint at the DIY store.|
+der Marktanteil|n|market share|Die Firma hat ihren **Marktanteil** erhöht.|The company increased its market share.|
+die Marktwirtschaft|n|market economy|Deutschland hat eine soziale **Marktwirtschaft**.|Germany has a social market economy.|
+das Marketing|n|marketing|Sie arbeitet im **Marketing**.|She works in marketing.|
+vermarkten|v|to market|Das Produkt wird gut **vermarktet**.|The product is marketed well.|
+# root=Marke | theme=Trabajo y economía
+die Marke|n|brand; stamp|Welche **Marke** ist das?|What brand is that?|
+die Mark|n|mark (former currency)|Früher hat das zehn **Mark** gekostet.|It used to cost ten marks.|
+markieren|v|to mark|Ich habe die wichtigen Stellen **markiert**.|I've marked the important passages.|
+die Markierung|n|marking|Folgen Sie der roten **Markierung**.|Follow the red marking.|
