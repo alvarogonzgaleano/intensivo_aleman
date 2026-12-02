@@ -38,7 +38,7 @@ POS = {"n": "noun", "v": "verb", "adj": "adj", "adv": "adv", "prep": "prep", "co
        "pron": "pron", "num": "num", "x": "other", "int": "other"}
 GENDER = {"m": "der", "f": "die", "n": "das"}
 # words whose gender legitimately differs from the first sense listed in the cache
-GENDER_OK = {"Gehalt", "Bedenken", "Lebensmittel"}
+GENDER_OK = {"Gehalt", "Bedenken", "Lebensmittel", "Teil", "Ersatzteil", "Alter"}
 
 
 def load_cache():

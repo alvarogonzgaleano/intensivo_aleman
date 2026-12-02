@@ -1,0 +1,138 @@
+#- Gottfried, gottschalk, Gotthard, Strass, Strassburg, Strassenverkehr, strassenbahn, hauptstrasse, bundesstrasse, landstrasse, strassenseite, bergstrasse, kreisstrasse, be, polit, Saugen, Beste, Leider, Buchen
+# root=Herr | theme=Sociedad, política y ley
+der Herr|n|gentleman; Mr; lord|Guten Tag, **Herr** Müller!|Good morning, Mr Müller!|🎩
+herrlich|adj|wonderful, glorious|Was für ein **herrliches** Wetter!|What glorious weather!|☀️
+herrschen|v|to rule; to prevail|Im Büro **herrscht** Chaos.|Chaos reigns in the office.|
+die Herrschaft|n|rule, reign|Die **Herrschaft** des Königs dauerte 40 Jahre.|The king's reign lasted 40 years.|
+der Herrscher|n|ruler|Der **Herrscher** war sehr grausam.|The ruler was very cruel.|👑
+beherrschen|v|to master; to control|Sie **beherrscht** fünf Sprachen.|She has mastered five languages.|
+vorherrschend|adj|predominant|Die **vorherrschende** Meinung ist anders.|The predominant opinion is different.|
+die Herrin|n|mistress, lady|Der Hund gehorcht nur seiner **Herrin**.|The dog only obeys its mistress.|
+der Bauherr|n|client (building), developer|Der **Bauherr** ist mit dem Haus zufrieden.|The client is pleased with the house.|
+# root=stimmen | theme=Comunicación y lenguaje
+stimmen|v|to be correct; to vote|Das **stimmt** nicht!|That's not true!|
+die Stimme|n|voice; vote|Sie hat eine schöne **Stimme**.|She has a beautiful voice.|🎤
+die Stimmung|n|mood, atmosphere|Die **Stimmung** auf der Party war toll.|The atmosphere at the party was great.|
+zustimmen|v|to agree|Ich **stimme** dir völlig **zu**.|I completely agree with you.|
+die Zustimmung|n|approval, consent|Wir brauchen die **Zustimmung** der Eltern.|We need the parents' consent.|
+abstimmen|v|to vote; to coordinate|Wir **stimmen** morgen über den Plan **ab**.|We're voting on the plan tomorrow.|
+die Abstimmung|n|vote; coordination|Die **Abstimmung** war geheim.|The vote was secret.|
+einstimmig|adj|unanimous|Der Vorschlag wurde **einstimmig** angenommen.|The proposal was accepted unanimously.|
+übereinstimmen|v|to agree, to match|Die Aussagen **stimmen** nicht **überein**.|The statements don't match.|
+die Übereinstimmung|n|agreement, correspondence|Wir sind in voller **Übereinstimmung**.|We're in complete agreement.|
+bestimmen|v|to determine, to decide|Wer **bestimmt** hier?|Who decides here?|
+bestimmt|adj|certain; definitely|Er kommt **bestimmt** gleich.|He'll definitely be here soon.|
+die Bestimmung|n|regulation; destiny|Die neuen **Bestimmungen** gelten ab Mai.|The new regulations apply from May.|
+unbestimmt|adj|indefinite|„Ein“ ist ein **unbestimmter** Artikel.|"Ein" is an indefinite article.|
+die Selbstbestimmung|n|self-determination|Das Volk fordert **Selbstbestimmung**.|The people demand self-determination.|
+stimmt|int|right, true|**Stimmt**, das hatte ich vergessen.|True, I'd forgotten that.|
+verstimmt|adj|out of tune; upset|Das Klavier ist **verstimmt**.|The piano is out of tune.|
+# root=gelten | theme=Sociedad, política y ley
+gelten|v|to be valid, to apply; to be considered|Das Angebot **gilt** bis Freitag.|The offer is valid until Friday.|
+geltend|adj|current, applicable|Nach **geltendem** Recht ist das verboten.|Under current law that's prohibited.|
+die Geltung|n|validity; prestige|Die Regel hat keine **Geltung** mehr.|The rule is no longer valid.|
+die Vergeltung|n|retaliation, revenge|Er schwor **Vergeltung**.|He swore revenge.|
+unentgeltlich|adj|free of charge|Sie arbeitet **unentgeltlich**.|She works without pay.|
+das Entgelt|n|payment, fee|Gegen ein kleines **Entgelt** können Sie parken.|You can park for a small fee.|
+# root=helfen | theme=Acciones cotidianas
+helfen|v|to help|Kannst du mir **helfen**?|Can you help me?|🆘
+die Hilfe|n|help|Danke für deine **Hilfe**!|Thanks for your help!|
+der Helfer|n|helper|Viele **Helfer** räumen nach dem Sturm auf.|Many helpers are cleaning up after the storm.|
+hilfreich|adj|helpful|Dein Tipp war sehr **hilfreich**.|Your tip was very helpful.|
+hilflos|adj|helpless|Das Baby ist völlig **hilflos**.|The baby is completely helpless.|
+hilfsbereit|adj|helpful, willing to help|Die Nachbarn sind sehr **hilfsbereit**.|The neighbours are very helpful.|
+verhelfen|v|to help (to achieve)|Das Training hat ihr zum Sieg **verholfen**.|The training helped her to victory.|
+weiterhelfen|v|to help further|Kann ich Ihnen **weiterhelfen**?|Can I help you?|
+mithelfen|v|to help (out)|Alle müssen beim Aufräumen **mithelfen**.|Everyone has to help with tidying up.|
+die Aushilfe|n|temporary help, temp|Sie arbeitet als **Aushilfe** im Café.|She works as a temp in the café.|
+# root=gern | theme=Emociones y carácter
+gern|adv|gladly; (+verb) to like doing|Ich lese **gern**.|I like reading.|
+gerne|adv|gladly, with pleasure|Kommst du mit? – **Gerne**!|Are you coming? – I'd love to!|
+ungern|adv|reluctantly|Ich fahre **ungern** im Dunkeln.|I don't like driving in the dark.|
+# root=ärgern | theme=Emociones y carácter
+ärgern|v|to annoy; (sich) to be annoyed|Das **ärgert** mich sehr.|That annoys me a lot.|😠
+der Ärger|n|annoyance; trouble|Mach keinen **Ärger**!|Don't make trouble!|
+ärgerlich|adj|annoying; annoyed|Das ist wirklich **ärgerlich**.|That's really annoying.|
+verärgern|v|to annoy, to anger|Er hat seine Kunden **verärgert**.|He annoyed his customers.|
+arg|adj|bad, severe (dated); very|Das ist **arg** teuer.|That's awfully expensive.|
+# root=Lager | theme=Trabajo y economía
+das Lager|n|warehouse; camp; store|Die Ware ist nicht auf **Lager**.|The goods aren't in stock.|📦
+lagern|v|to store|Kartoffeln sollte man kühl **lagern**.|Potatoes should be stored somewhere cool.|
+verlagern|v|to shift, to relocate|Die Firma **verlagert** die Produktion nach Asien.|The company is relocating production to Asia.|
+# root=gering | theme=Números y cantidades
+gering|adj|small, low, slight|Das Risiko ist **gering**.|The risk is low.|
+geringfügig|adj|minor, slight|Es gab nur **geringfügige** Schäden.|There was only minor damage.|
+verringern|v|to reduce|Wir müssen die Kosten **verringern**.|We have to reduce costs.|
+# root=Hunger | theme=Comida y bebida
+der Hunger|n|hunger|Ich habe großen **Hunger**!|I'm really hungry!|🍽️
+hungern|v|to go hungry, to starve|Viele Menschen **hungern** auf der Welt.|Many people in the world go hungry.|
+hungrig|adj|hungry|Die Kinder sind **hungrig**.|The children are hungry.|
+verhungern|v|to starve to death|Ich **verhungere** gleich!|I'm starving!|
+die Hungersnot|n|famine|Die **Hungersnot** dauerte zwei Jahre.|The famine lasted two years.|
+# root=Finger | theme=Cuerpo y salud
+der Finger|n|finger|Ich habe mir in den **Finger** geschnitten.|I cut my finger.|☝️
+der Fingernagel|n|fingernail|Sie hat lange **Fingernägel**.|She has long fingernails.|💅
+# root=Ring | theme=Ropa y aspecto
+der Ring|n|ring|Er trägt einen goldenen **Ring**.|He wears a gold ring.|💍
+# root=Minute | theme=Tiempo y calendario
+die Minute|n|minute|Ich bin in fünf **Minuten** da.|I'll be there in five minutes.|⏱️
+minutenlang|adj|for minutes|Es herrschte **minutenlang** Stille.|There was silence for minutes.|
+die Sekunde|n|second|Warte eine **Sekunde**!|Wait a second!|
+# root=scheiden | theme=Personas y relaciones
+verschieden|adj|different, various|Wir haben **verschiedene** Meinungen.|We have different opinions.|
+die Meinungsverschiedenheit|n|disagreement|Wir hatten eine kleine **Meinungsverschiedenheit**.|We had a slight disagreement.|
+scheiden|v|to divorce; to separate|Sie haben sich **scheiden** lassen.|They got divorced.|
+die Scheidung|n|divorce|Nach der **Scheidung** zog sie um.|After the divorce she moved.|
+geschieden|adj|divorced|Meine Eltern sind **geschieden**.|My parents are divorced.|
+entscheiden|v|to decide|Ich kann mich nicht **entscheiden**.|I can't decide.|
+die Entscheidung|n|decision|Das ist eine schwere **Entscheidung**.|That's a difficult decision.|
+entscheidend|adj|decisive, crucial|Das ist der **entscheidende** Punkt.|That's the crucial point.|
+der Bescheid|n|notification; (Bescheid sagen) to let know|Sag mir **Bescheid**, wenn du ankommst.|Let me know when you arrive.|
+bescheiden|adj|modest|Er ist trotz seines Erfolgs **bescheiden**.|Despite his success he's modest.|
+ausscheiden|v|to be eliminated; to leave|Die Mannschaft ist im Viertelfinale **ausgeschieden**.|The team was eliminated in the quarter-finals.|
+der Abschied|n|farewell, goodbye|Der **Abschied** fiel uns schwer.|Saying goodbye was hard for us.|👋
+verabschieden|v|to say goodbye; to pass (law)|Ich muss mich jetzt **verabschieden**.|I have to say goodbye now.|
+# root=heißen | theme=Comunicación y lenguaje
+heißen|v|to be called; to mean|Wie **heißt** du?|What's your name?|
+verheißen|v|to promise, to herald|Die Wolken **verheißen** nichts Gutes.|The clouds bode ill.|
+# root=besonder | theme=Cualidades y descripciones
+besonders|adv|especially, particularly|Das Essen war **besonders** gut.|The food was particularly good.|
+besonder|adj|special, particular|Das ist ein **besonderer** Tag.|It's a special day.|
+insbesondere|adv|in particular, especially|Ich mag Obst, **insbesondere** Erdbeeren.|I like fruit, especially strawberries.|
+die Besonderheit|n|special feature, peculiarity|Die **Besonderheit** dieses Hotels ist der Pool.|The special feature of this hotel is the pool.|
+# root=Sache | theme=Pensamiento y percepción
+die Sache|n|thing, matter; (pl.) stuff|Pack deine **Sachen** ein!|Pack your things!|
+sachlich|adj|objective, factual|Bleib bitte **sachlich**.|Please stay objective.|
+der Sachverhalt|n|facts (of the case)|Der **Sachverhalt** ist noch unklar.|The facts of the case are still unclear.|
+sachverständig|adj|expert|Er hat ein **sachverständiges** Urteil abgegeben.|He gave an expert opinion.|
+die Ursache|n|cause|Die **Ursache** des Feuers ist unbekannt.|The cause of the fire is unknown.|
+verursachen|v|to cause|Der Sturm hat große Schäden **verursacht**.|The storm caused great damage.|
+die Tatsache|n|fact|Das ist eine **Tatsache**.|That's a fact.|
+tatsächlich|adj|actual; actually, really|Hat er das **tatsächlich** gesagt?|Did he really say that?|
+die Hauptsache|n|main thing|**Hauptsache**, du bist gesund!|The main thing is that you're healthy!|
+hauptsächlich|adv|mainly|Ich esse **hauptsächlich** Gemüse.|I mainly eat vegetables.|
+missachten|v|to disregard|Er hat die Regeln **missachtet**.|He disregarded the rules.|
+# root=liegen | theme=Pensamiento y percepción
+die Angelegenheit|n|matter, affair|Das ist meine **Angelegenheit**.|That's my business.|
+# root=Hand | theme=Cuerpo y salud
+die Hand|n|hand|Gib mir deine **Hand**.|Give me your hand.|✋
+handeln|v|to act; to trade; (es handelt sich um) to be about|Wir müssen schnell **handeln**.|We have to act quickly.|
+die Handlung|n|plot; action|Die **Handlung** des Films ist spannend.|The plot of the film is exciting.|
+der Handel|n|trade, commerce|Der **Handel** mit China wächst.|Trade with China is growing.|
+der Händler|n|dealer, trader|Der **Händler** gibt uns Rabatt.|The dealer gives us a discount.|
+behandeln|v|to treat|Der Arzt **behandelt** die Wunde.|The doctor treats the wound.|
+die Behandlung|n|treatment|Die **Behandlung** dauert eine Woche.|The treatment takes a week.|
+verhandeln|v|to negotiate|Wir **verhandeln** über den Preis.|We're negotiating the price.|
+die Verhandlung|n|negotiation; trial, hearing|Die **Verhandlungen** dauern an.|The negotiations are continuing.|
+vorhanden|adj|available, present, existing|Ist noch Brot **vorhanden**?|Is there any bread left?|
+anhand|prep|by means of, on the basis of|**Anhand** dieser Zahlen sieht man den Trend.|The trend can be seen from these figures.|
+das Handy|n|mobile phone|Mein **Handy** ist leer.|My phone's battery is dead.|📱
+das Handbuch|n|manual, handbook|Lies das **Handbuch**!|Read the manual!|📘
+der Handschuh|n|glove|Zieh deine **Handschuhe** an, es ist kalt.|Put your gloves on, it's cold.|🧤
+die Handtasche|n|handbag|Sie sucht etwas in ihrer **Handtasche**.|She's looking for something in her handbag.|👜
+das Handtuch|n|towel|Hast du ein **Handtuch** für mich?|Do you have a towel for me?|
+die Handschrift|n|handwriting|Deine **Handschrift** ist schwer zu lesen.|Your handwriting is hard to read.|✍️
+handlich|adj|handy, compact|Das Gerät ist klein und **handlich**.|The device is small and handy.|
+der Einzelhandel|n|retail trade|Der **Einzelhandel** leidet unter dem Online-Shopping.|The retail trade suffers from online shopping.|
+die Handelskammer|n|chamber of commerce|Die **Handelskammer** berät Unternehmen.|The chamber of commerce advises companies.|
+vorderhand|adv|for the time being|**Vorderhand** ändert sich nichts.|For the time being nothing changes.|

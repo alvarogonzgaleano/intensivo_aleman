@@ -1,0 +1,167 @@
+#- Morgan, political, aussenpolitik, Europas, Europe, European, sach, bzw, Gemein, gemeinden, Schwarz, Handeln, hin
+# root=Haus | theme=Casa y hogar
+das Haus|n|house|Das **Haus** hat einen großen Garten.|The house has a big garden.|🏠
+zu Hause|adv|at home|Ich bin heute Abend **zu Hause**.|I'm at home this evening.|
+nach Hause|adv|home (direction)|Wann kommst du **nach Hause**?|When are you coming home?|
+das Zuhause|n|home|Hier ist mein neues **Zuhause**.|This is my new home.|
+hausen|v|to live (in poor conditions)|Sie **hausen** in einer alten Hütte.|They live in an old hut.|
+das Krankenhaus|n|hospital|Er liegt im **Krankenhaus**.|He's in hospital.|🏥
+das Rathaus|n|town hall|Das **Rathaus** steht am Marktplatz.|The town hall is on the market square.|🏛️
+das Wohnhaus|n|residential building|In der Straße stehen alte **Wohnhäuser**.|There are old residential buildings on the street.|
+die Hausaufgabe|n|homework|Hast du deine **Hausaufgaben** gemacht?|Have you done your homework?|📝
+die Haustür|n|front door|Die **Haustür** ist abgeschlossen.|The front door is locked.|🚪
+das Haustier|n|pet|Habt ihr ein **Haustier**?|Do you have a pet?|🐈
+das Gehäuse|n|case, casing; shell|Das **Gehäuse** des Handys ist kaputt.|The phone's case is broken.|
+häuslich|adj|domestic, home-loving|Er ist ein sehr **häuslicher** Typ.|He's a real homebody.|
+das Gasthaus|n|inn, pub|Wir essen im **Gasthaus** am See.|We're eating at the inn by the lake.|🍺
+das Einfamilienhaus|n|detached house|Sie wohnen in einem **Einfamilienhaus**.|They live in a detached house.|
+der Hausmeister|n|caretaker, janitor|Der **Hausmeister** repariert die Heizung.|The caretaker is repairing the heating.|
+der Hausherr|n|host, head of the house|Der **Hausherr** begrüßte die Gäste.|The host greeted the guests.|
+haushalten|v|to economise, to budget|Wir müssen mit dem Geld **haushalten**.|We have to be careful with money.|
+# root=echt | theme=Cualidades y descripciones
+echt|adj|genuine, real; really|Ist das **echtes** Gold?|Is that real gold?|
+# root=schlecht | theme=Cualidades y descripciones
+schlecht|adj|bad|Das Wetter ist heute **schlecht**.|The weather is bad today.|👎
+verschlechtern|v|to worsen|Seine Gesundheit hat sich **verschlechtert**.|His health has worsened.|
+die Verschlechterung|n|deterioration|Es gibt eine **Verschlechterung** der Lage.|There's a deterioration in the situation.|
+schlechthin|adv|par excellence, quintessential|Er ist der Romantiker **schlechthin**.|He is the quintessential romantic.|
+das Geschlecht|n|sex, gender; family line|Bitte geben Sie Ihr **Geschlecht** an.|Please state your gender.|
+gleichgeschlechtlich|adj|same-sex|Die **gleichgeschlechtliche** Ehe ist erlaubt.|Same-sex marriage is allowed.|
+# root=recht | theme=Sociedad, política y ley
+das Grundrecht|n|fundamental right|Freiheit ist ein **Grundrecht**.|Freedom is a fundamental right.|
+rechtsextrem|adj|far-right|Die Partei gilt als **rechtsextrem**.|The party is regarded as far-right.|
+regelrecht|adv|downright, absolutely|Er war **regelrecht** schockiert.|He was downright shocked.|
+die Rechtsprechung|n|jurisdiction, case law|Die **Rechtsprechung** hat sich geändert.|Case law has changed.|
+strafrechtlich|adj|criminal (law)|Er wird **strafrechtlich** verfolgt.|He is being prosecuted.|
+rechtmäßig|adj|lawful, legitimate|Er ist der **rechtmäßige** Besitzer.|He's the rightful owner.|
+die Rechtfertigung|n|justification|Dafür gibt es keine **Rechtfertigung**.|There's no justification for that.|
+# root=letzt | theme=Tiempo y calendario
+letzt|adj|last|Der **letzte** Zug fährt um elf.|The last train leaves at eleven.|
+letztlich|adv|ultimately, in the end|**Letztlich** ist das deine Entscheidung.|Ultimately it's your decision.|
+letztendlich|adv|in the end, finally|**Letztendlich** hat alles geklappt.|In the end everything worked out.|
+letztens|adv|recently, the other day|Ich habe **letztens** von dir geträumt.|I dreamed about you the other day.|
+vorletzt|adj|penultimate, last but one|Das war das **vorletzte** Spiel.|That was the penultimate match.|
+# root=verletzen | theme=Cuerpo y salud
+verletzen|v|to injure, to hurt|Ich habe mich am Knie **verletzt**.|I hurt my knee.|🤕
+verletzt|adj|injured, hurt|Zwei Personen wurden schwer **verletzt**.|Two people were seriously injured.|
+die Verletzung|n|injury; violation|Er fällt wegen einer **Verletzung** aus.|He's out because of an injury.|
+die Körperverletzung|n|bodily harm, assault|Er wurde wegen **Körperverletzung** verurteilt.|He was convicted of assault.|
+unverletzt|adj|unhurt|Der Fahrer blieb **unverletzt**.|The driver was unhurt.|
+# root=oft | theme=Tiempo y calendario
+oft|adv|often|Wie **oft** gehst du ins Fitnessstudio?|How often do you go to the gym?|
+öfter|adv|more often; quite often|Wir sollten uns **öfter** sehen.|We should see each other more often.|
+# root=nein | theme=Básicos y gramática
+nein|adv|no|**Nein**, danke.|No, thank you.|🙅
+verneinen|v|to deny, to answer in the negative|Er **verneinte** die Frage.|He answered the question in the negative.|
+ja|adv|yes; (particle) indeed|**Ja**, das stimmt.|Yes, that's right.|👍
+jawohl|adv|yes indeed, certainly|**Jawohl**, Herr Kommissar!|Yes, sir, inspector!|
+# root=Meister | theme=Trabajo y economía
+der Meister|n|master; champion|Er ist **Meister** im Schach.|He's a chess champion.|🏅
+meistern|v|to master|Sie hat die Situation gut **gemeistert**.|She mastered the situation well.|
+die Meisterschaft|n|championship|Die Mannschaft hat die **Meisterschaft** gewonnen.|The team won the championship.|
+der Bürgermeister|n|mayor|Der **Bürgermeister** eröffnet das Fest.|The mayor opens the festival.|
+der Oberbürgermeister|n|lord mayor|Der **Oberbürgermeister** hielt eine Rede.|The lord mayor gave a speech.|
+das Meisterwerk|n|masterpiece|Der Roman ist ein **Meisterwerk**.|The novel is a masterpiece.|
+die Europameisterschaft|n|European Championship|Die **Europameisterschaft** beginnt im Juni.|The European Championship starts in June.|
+# root=meist | theme=Números y cantidades
+meist|adv|mostly, usually|Ich fahre **meist** mit dem Bus.|I usually take the bus.|
+meistens|adv|mostly, usually|**Meistens** frühstücke ich zu Hause.|I usually have breakfast at home.|
+zumeist|adv|mostly|Die Gäste waren **zumeist** junge Leute.|The guests were mostly young people.|
+# root=lieb | theme=Emociones y carácter
+lieb|adj|dear, kind, sweet|Das ist sehr **lieb** von dir.|That's very sweet of you.|
+die Liebe|n|love|**Liebe** auf den ersten Blick!|Love at first sight!|❤️
+lieben|v|to love|Ich **liebe** dich.|I love you.|
+lieber|adv|rather, preferably|Ich trinke **lieber** Tee.|I'd rather drink tea.|
+am liebsten|adv|most of all, best|**Am liebsten** esse ich Pasta.|I like pasta best of all.|
+verliebt|adj|in love|Sie ist total **verliebt**.|She's totally in love.|😍
+verlieben|v|(sich) to fall in love|Er hat sich in seine Kollegin **verliebt**.|He fell in love with his colleague.|
+der Liebling|n|darling; favourite|Das ist mein **Lieblings**buch.|That's my favourite book.|
+liebevoll|adj|loving, affectionate|Sie kümmert sich **liebevoll** um ihre Katze.|She lovingly looks after her cat.|
+der Liebhaber|n|lover; enthusiast|Er ist ein **Liebhaber** klassischer Musik.|He's a lover of classical music.|
+die Vorliebe|n|preference, fondness|Sie hat eine **Vorliebe** für Schokolade.|She has a fondness for chocolate.|
+beliebt|adj|popular|Das Café ist bei Studenten sehr **beliebt**.|The café is very popular with students.|
+die Beliebtheit|n|popularity|Die **Beliebtheit** des Präsidenten sinkt.|The president's popularity is falling.|
+beliebig|adj|any, arbitrary|Du kannst eine **beliebige** Zahl wählen.|You can choose any number.|
+das Belieben|n|discretion, will|Das liegt in Ihrem **Belieben**.|That's at your discretion.|
+die Liebesgeschichte|n|love story|Der Film ist eine **Liebesgeschichte**.|The film is a love story.|
+# root=folgen | theme=Movimiento y viajes
+folgen|v|to follow|Bitte **folgen** Sie mir.|Please follow me.|
+folgend|adj|following|Lesen Sie den **folgenden** Text.|Read the following text.|
+die Folge|n|consequence; episode|Das hat schlimme **Folgen**.|That has serious consequences.|
+folglich|adv|consequently|Er war krank, **folglich** blieb er zu Hause.|He was ill; consequently he stayed at home.|
+zufolge|prep|according to|Dem Bericht **zufolge** ist niemand verletzt.|According to the report no one is injured.|
+infolge|prep|as a result of|**Infolge** des Sturms fielen Bäume um.|As a result of the storm, trees fell down.|
+der Erfolg|n|success|Viel **Erfolg** bei der Prüfung!|Good luck with the exam!|🏆
+erfolgreich|adj|successful|Das Projekt war sehr **erfolgreich**.|The project was very successful.|
+erfolglos|adj|unsuccessful|Die Suche blieb **erfolglos**.|The search was unsuccessful.|
+erfolgen|v|to take place, to ensue|Die Zahlung **erfolgt** per Überweisung.|Payment is made by bank transfer.|
+verfolgen|v|to pursue, to follow; to persecute|Die Polizei **verfolgt** den Wagen.|The police are pursuing the car.|
+die Verfolgung|n|pursuit; persecution|Sie flohen vor politischer **Verfolgung**.|They fled political persecution.|
+die Reihenfolge|n|order, sequence|Bitte in der richtigen **Reihenfolge**!|In the right order, please!|
+die Nachfolge|n|succession|Wer übernimmt die **Nachfolge**?|Who will succeed?|
+die Schlussfolgerung|n|conclusion|Welche **Schlussfolgerung** ziehst du daraus?|What conclusion do you draw from that?|
+befolgen|v|to follow, to obey (advice, rules)|Bitte **befolgen** Sie die Anweisungen.|Please follow the instructions.|
+# root=Geschichte | theme=Educación y conocimiento
+die Geschichte|n|history; story|Erzähl mir eine **Geschichte**!|Tell me a story!|📖
+geschichtlich|adj|historical|Das ist **geschichtlich** interessant.|That's historically interesting.|
+die Vorgeschichte|n|prehistory; background|Der Fall hat eine lange **Vorgeschichte**.|The case has a long background.|
+die Kunstgeschichte|n|art history|Sie studiert **Kunstgeschichte**.|She studies art history.|
+die Lebensgeschichte|n|life story|Er erzählte uns seine **Lebensgeschichte**.|He told us his life story.|
+die Zeitgeschichte|n|contemporary history|Das Museum zeigt **Zeitgeschichte**.|The museum shows contemporary history.|
+die Weltgeschichte|n|world history|Das war ein Wendepunkt der **Weltgeschichte**.|That was a turning point in world history.|
+geschehen|v|to happen|Was ist **geschehen**?|What happened?|
+das Geschehen|n|events, happenings|Er verfolgt das **Geschehen** genau.|He follows events closely.|
+# root=Art | theme=Cualidades y descripciones
+die Art|n|kind, type; manner; species|Welche **Art** von Musik magst du?|What kind of music do you like?|
+die Artenvielfalt|n|biodiversity|Die **Artenvielfalt** ist bedroht.|Biodiversity is under threat.|
+artig|adj|well-behaved|Die Kinder waren sehr **artig**.|The children were very well-behaved.|
+derartig|adj|such, of this kind|Eine **derartige** Frechheit habe ich nie erlebt.|I've never experienced such cheek.|
+die Abart|n|variety, variant|Das ist eine **Abart** der Krankheit.|That's a variant of the disease.|
+die Mundart|n|dialect|Er spricht schwäbische **Mundart**.|He speaks Swabian dialect.|
+die Sportart|n|(type of) sport|Welche **Sportart** machst du?|What sport do you do?|
+# root=sprechen | theme=Comunicación y lenguaje
+sprechen|v|to speak, to talk|**Sprichst** du Deutsch?|Do you speak German?|🗣️
+die Sprache|n|language|Deutsch ist eine schöne **Sprache**.|German is a beautiful language.|
+sprachlich|adj|linguistic|Der Text ist **sprachlich** schwierig.|The text is linguistically difficult.|
+sprachlos|adj|speechless|Ich bin **sprachlos**!|I'm speechless!|😶
+der Spruch|n|saying, slogan|Das ist ein bekannter **Spruch**.|That's a well-known saying.|
+entsprechen|v|to correspond to, to match|Das **entspricht** nicht der Wahrheit.|That doesn't correspond to the truth.|
+entsprechend|adj|corresponding, appropriate|Wir haben **entsprechend** reagiert.|We reacted accordingly.|
+dementsprechend|adv|accordingly|Er war müde und **dementsprechend** schlecht gelaunt.|He was tired and accordingly in a bad mood.|
+versprechen|v|to promise|Ich **verspreche** dir, dass ich komme.|I promise you I'll come.|
+das Versprechen|n|promise|Er hat sein **Versprechen** gehalten.|He kept his promise.|
+vielversprechend|adj|promising|Das klingt **vielversprechend**.|That sounds promising.|
+aussprechen|v|to pronounce; to express|Wie **spricht** man dieses Wort **aus**?|How do you pronounce this word?|
+die Aussprache|n|pronunciation; discussion|Deine **Aussprache** ist sehr gut.|Your pronunciation is very good.|
+ansprechen|v|to address, to speak to; to appeal to|Er hat mich auf der Straße **angesprochen**.|He spoke to me in the street.|
+der Ansprechpartner|n|contact person|Wer ist Ihr **Ansprechpartner**?|Who is your contact person?|
+besprechen|v|to discuss|Das müssen wir noch **besprechen**.|We still have to discuss that.|
+die Besprechung|n|meeting, discussion|Er ist gerade in einer **Besprechung**.|He's in a meeting at the moment.|
+absprechen|v|to agree on, to arrange|Wir haben das vorher **abgesprochen**.|We agreed on it beforehand.|
+die Absprache|n|agreement, arrangement|Nach **Absprache** mit dem Chef ist das okay.|After consultation with the boss, it's okay.|
+der Sprecher|n|speaker, spokesperson|Ein **Sprecher** der Polizei sagte...|A police spokesperson said...|
+der Lautsprecher|n|loudspeaker|Die Musik kommt aus dem **Lautsprecher**.|The music comes out of the loudspeaker.|🔊
+der Anspruch|n|claim, entitlement; standard|Sie hat **Anspruch** auf Urlaub.|She's entitled to holiday.|
+anspruchsvoll|adj|demanding, sophisticated|Die Arbeit ist sehr **anspruchsvoll**.|The work is very demanding.|
+der Einspruch|n|objection, appeal|Er hat **Einspruch** eingelegt.|He lodged an appeal.|
+die Fremdsprache|n|foreign language|Ich lerne zwei **Fremdsprachen**.|I'm learning two foreign languages.|
+die Muttersprache|n|mother tongue|Meine **Muttersprache** ist Spanisch.|My mother tongue is Spanish.|
+die Sprechstunde|n|consulting hours, office hours|Die **Sprechstunde** ist von acht bis zwölf.|Consulting hours are from eight to twelve.|
+# root=Thema | theme=Educación y conocimiento
+das Thema|n|topic, subject|Lass uns das **Thema** wechseln.|Let's change the subject.|
+die Thematik|n|subject matter, issues|Die **Thematik** ist komplex.|The subject matter is complex.|
+thematisieren|v|to address, to make a topic of|Der Film **thematisiert** Armut.|The film addresses poverty.|
+thematisch|adj|thematic|Die Bücher sind **thematisch** geordnet.|The books are arranged by topic.|
+# root=Mathematik | theme=Educación y conocimiento
+die Mathematik|n|mathematics|**Mathematik** war nie mein Lieblingsfach.|Mathematics was never my favourite subject.|➗
+mathematisch|adj|mathematical|Das ist **mathematisch** bewiesen.|That's mathematically proven.|
+der Mathematiker|n|mathematician|Gauß war ein berühmter **Mathematiker**.|Gauss was a famous mathematician.|
+# root=Monat | theme=Tiempo y calendario
+der Monat|n|month|Der **Monat** Mai ist sehr schön.|The month of May is very lovely.|🗓️
+monatlich|adj|monthly|Die Miete wird **monatlich** gezahlt.|The rent is paid monthly.|
+der Mond|n|moon|Der **Mond** ist heute Nacht sehr hell.|The moon is bright.|🌕
+# root=Familie | theme=Personas y relaciones
+die Familie|n|family|Meine **Familie** wohnt in Sevilla.|My family lives in Seville.|👨‍👩‍👧‍👦
+familiär|adj|family; familiar, informal|Die Atmosphäre ist sehr **familiär**.|The atmosphere is very informal.|
+das Familienmitglied|n|family member|Jedes **Familienmitglied** hat eine Aufgabe.|Every family member has a task.|
+das Familienunternehmen|n|family business|Das Hotel ist ein **Familienunternehmen**.|The hotel is a family business.|
