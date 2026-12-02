@@ -1,0 +1,628 @@
+{
+ "version": 1,
+ "words": [
+  {
+   "id": "haus",
+   "word": "Haus",
+   "article": "das",
+   "plural": "Häuser",
+   "pos": "noun",
+   "definition_en": "house; a building where people live",
+   "emoji": "🏠",
+   "sentence_de": "Unser Haus hat einen großen Garten.",
+   "highlight": [
+    "Haus"
+   ],
+   "translations_en": [
+    "Our house has a big garden.",
+    "Our home has a large garden."
+   ],
+   "root": "haus",
+   "theme": "Casa y hogar",
+   "day": 1
+  },
+  {
+   "id": "zu_hause",
+   "word": "zu Hause",
+   "article": null,
+   "plural": null,
+   "pos": "adv",
+   "definition_en": "at home",
+   "emoji": "🏡",
+   "sentence_de": "Heute Abend bleibe ich zu Hause.",
+   "highlight": [
+    "zu Hause"
+   ],
+   "translations_en": [
+    "I'm staying at home tonight.",
+    "This evening I'll stay home."
+   ],
+   "root": "haus",
+   "theme": "Casa y hogar",
+   "day": 1
+  },
+  {
+   "id": "haushalt",
+   "word": "Haushalt",
+   "article": "der",
+   "plural": "Haushalte",
+   "pos": "noun",
+   "definition_en": "household; housework",
+   "emoji": "🧺",
+   "sentence_de": "Im Haushalt hilft mein Bruder nie.",
+   "highlight": [
+    "Haushalt"
+   ],
+   "translations_en": [
+    "My brother never helps with the housework.",
+    "My brother never helps around the house."
+   ],
+   "root": "haus",
+   "theme": "Casa y hogar",
+   "day": 1
+  },
+  {
+   "id": "hausaufgabe",
+   "word": "Hausaufgabe",
+   "article": "die",
+   "plural": "Hausaufgaben",
+   "pos": "noun",
+   "definition_en": "homework; a task to do at home",
+   "emoji": "📚",
+   "sentence_de": "Hast du deine Hausaufgaben schon gemacht?",
+   "highlight": [
+    "Hausaufgaben"
+   ],
+   "translations_en": [
+    "Have you already done your homework?"
+   ],
+   "root": "haus",
+   "theme": "Casa y hogar",
+   "day": 1
+  },
+  {
+   "id": "wohnen",
+   "word": "wohnen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "definition_en": "to live, to reside (somewhere)",
+   "emoji": "🏘️",
+   "sentence_de": "Wir wohnen seit drei Jahren in Berlin.",
+   "highlight": [
+    "wohnen"
+   ],
+   "translations_en": [
+    "We have been living in Berlin for three years.",
+    "We've lived in Berlin for three years."
+   ],
+   "root": "wohn",
+   "theme": "Casa y hogar",
+   "day": 1
+  },
+  {
+   "id": "wohnung",
+   "word": "Wohnung",
+   "article": "die",
+   "plural": "Wohnungen",
+   "pos": "noun",
+   "definition_en": "apartment, flat",
+   "emoji": "🏢",
+   "sentence_de": "Die Wohnung liegt im dritten Stock.",
+   "highlight": [
+    "Wohnung"
+   ],
+   "translations_en": [
+    "The flat is on the third floor."
+   ],
+   "root": "wohn",
+   "theme": "Casa y hogar",
+   "day": 1
+  },
+  {
+   "id": "wohnzimmer",
+   "word": "Wohnzimmer",
+   "article": "das",
+   "plural": "Wohnzimmer",
+   "pos": "noun",
+   "definition_en": "living room",
+   "emoji": "🛋️",
+   "sentence_de": "Abends sitzen wir im Wohnzimmer.",
+   "highlight": [
+    "Wohnzimmer"
+   ],
+   "translations_en": [
+    "In the evenings we sit in the living room."
+   ],
+   "root": "wohn",
+   "theme": "Casa y hogar",
+   "day": 1
+  },
+  {
+   "id": "bewohner",
+   "word": "Bewohner",
+   "article": "der",
+   "plural": "Bewohner",
+   "pos": "noun",
+   "definition_en": "inhabitant, resident",
+   "emoji": "🧑‍🤝‍🧑",
+   "sentence_de": "Das Dorf hat nur zweihundert Bewohner.",
+   "highlight": [
+    "Bewohner"
+   ],
+   "translations_en": [
+    "The village has only two hundred inhabitants.",
+    "Only two hundred people live in the village."
+   ],
+   "root": "wohn",
+   "theme": "Casa y hogar",
+   "day": 1
+  },
+  {
+   "id": "zimmer",
+   "word": "Zimmer",
+   "article": "das",
+   "plural": "Zimmer",
+   "pos": "noun",
+   "definition_en": "room",
+   "emoji": "🚪",
+   "sentence_de": "Mein Zimmer ist klein, aber hell.",
+   "highlight": [
+    "Zimmer"
+   ],
+   "translations_en": [
+    "My room is small but bright."
+   ],
+   "root": "zimmer",
+   "theme": "Casa y hogar",
+   "day": 1
+  },
+  {
+   "id": "schlafen",
+   "word": "schlafen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "definition_en": "to sleep",
+   "emoji": "😴",
+   "sentence_de": "Das Baby schläft schon seit zwei Stunden.",
+   "highlight": [
+    "schläft"
+   ],
+   "translations_en": [
+    "The baby has been sleeping for two hours.",
+    "The baby has already been asleep for two hours."
+   ],
+   "root": "schlaf",
+   "theme": "Casa y hogar",
+   "day": 1
+  },
+  {
+   "id": "schlafzimmer",
+   "word": "Schlafzimmer",
+   "article": "das",
+   "plural": "Schlafzimmer",
+   "pos": "noun",
+   "definition_en": "bedroom",
+   "emoji": "🛏️",
+   "sentence_de": "Das Schlafzimmer hat ein großes Fenster.",
+   "highlight": [
+    "Schlafzimmer"
+   ],
+   "translations_en": [
+    "The bedroom has a large window."
+   ],
+   "root": "schlaf",
+   "theme": "Casa y hogar",
+   "day": 1
+  },
+  {
+   "id": "muede",
+   "word": "müde",
+   "article": null,
+   "plural": null,
+   "pos": "adj",
+   "definition_en": "tired, sleepy",
+   "emoji": "🥱",
+   "sentence_de": "Nach der Arbeit bin ich immer müde.",
+   "highlight": [
+    "müde"
+   ],
+   "translations_en": [
+    "After work I'm always tired."
+   ],
+   "root": "müd",
+   "theme": "Casa y hogar",
+   "day": 1
+  },
+  {
+   "id": "kochen",
+   "word": "kochen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "definition_en": "to cook; to boil",
+   "emoji": "🍳",
+   "sentence_de": "Am Sonntag kocht mein Vater für die ganze Familie.",
+   "highlight": [
+    "kocht"
+   ],
+   "translations_en": [
+    "On Sunday my father cooks for the whole family."
+   ],
+   "root": "koch",
+   "theme": "Comida y bebida",
+   "day": 1
+  },
+  {
+   "id": "koch",
+   "word": "Koch",
+   "article": "der",
+   "plural": "Köche",
+   "pos": "noun",
+   "definition_en": "cook, chef",
+   "emoji": "👨‍🍳",
+   "sentence_de": "Der Koch probiert die Suppe.",
+   "highlight": [
+    "Koch"
+   ],
+   "translations_en": [
+    "The chef tastes the soup.",
+    "The cook tries the soup."
+   ],
+   "root": "koch",
+   "theme": "Comida y bebida",
+   "day": 1
+  },
+  {
+   "id": "kueche",
+   "word": "Küche",
+   "article": "die",
+   "plural": "Küchen",
+   "pos": "noun",
+   "definition_en": "kitchen; cuisine",
+   "emoji": "🍽️",
+   "sentence_de": "Die Küche ist der wärmste Raum der Wohnung.",
+   "highlight": [
+    "Küche"
+   ],
+   "translations_en": [
+    "The kitchen is the warmest room in the flat."
+   ],
+   "root": "koch",
+   "theme": "Comida y bebida",
+   "day": 1
+  },
+  {
+   "id": "kochbuch",
+   "word": "Kochbuch",
+   "article": "das",
+   "plural": "Kochbücher",
+   "pos": "noun",
+   "definition_en": "cookbook",
+   "emoji": "📖",
+   "sentence_de": "Dieses Kochbuch hat viele einfache Rezepte.",
+   "highlight": [
+    "Kochbuch"
+   ],
+   "translations_en": [
+    "This cookbook has lots of simple recipes."
+   ],
+   "root": "koch",
+   "theme": "Comida y bebida",
+   "day": 1
+  },
+  {
+   "id": "essen",
+   "word": "essen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "definition_en": "to eat",
+   "emoji": "🥨",
+   "sentence_de": "Wir essen um sieben Uhr zu Abend.",
+   "highlight": [
+    "essen"
+   ],
+   "translations_en": [
+    "We have dinner at seven o'clock.",
+    "We eat dinner at seven."
+   ],
+   "root": "ess",
+   "theme": "Comida y bebida",
+   "day": 1
+  },
+  {
+   "id": "essen_n",
+   "word": "Essen",
+   "article": "das",
+   "plural": null,
+   "pos": "noun",
+   "definition_en": "food; meal",
+   "emoji": "🍲",
+   "sentence_de": "Das Essen in diesem Restaurant ist ausgezeichnet.",
+   "highlight": [
+    "Essen"
+   ],
+   "translations_en": [
+    "The food in this restaurant is excellent."
+   ],
+   "root": "ess",
+   "theme": "Comida y bebida",
+   "day": 1
+  },
+  {
+   "id": "trinken",
+   "word": "trinken",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "definition_en": "to drink",
+   "emoji": "🥤",
+   "sentence_de": "Morgens trinke ich immer einen Kaffee.",
+   "highlight": [
+    "trinke"
+   ],
+   "translations_en": [
+    "In the morning I always drink a coffee.",
+    "I always have a coffee in the morning."
+   ],
+   "root": "trink",
+   "theme": "Comida y bebida",
+   "day": 1
+  },
+  {
+   "id": "getraenk",
+   "word": "Getränk",
+   "article": "das",
+   "plural": "Getränke",
+   "pos": "noun",
+   "definition_en": "drink, beverage",
+   "emoji": "🧃",
+   "sentence_de": "Welches Getränk möchten Sie?",
+   "highlight": [
+    "Getränk"
+   ],
+   "translations_en": [
+    "Which drink would you like?",
+    "What would you like to drink?"
+   ],
+   "root": "trink",
+   "theme": "Comida y bebida",
+   "day": 1
+  },
+  {
+   "id": "trinkgeld",
+   "word": "Trinkgeld",
+   "article": "das",
+   "plural": "Trinkgelder",
+   "pos": "noun",
+   "definition_en": "tip (money for good service)",
+   "emoji": "💶",
+   "sentence_de": "Wir geben dem Kellner ein gutes Trinkgeld.",
+   "highlight": [
+    "Trinkgeld"
+   ],
+   "translations_en": [
+    "We give the waiter a good tip."
+   ],
+   "root": "trink",
+   "theme": "Comida y bebida",
+   "day": 1
+  },
+  {
+   "id": "anrufen",
+   "word": "anrufen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "definition_en": "to call (on the phone)",
+   "emoji": "📞",
+   "sentence_de": "Ich rufe dich morgen an.",
+   "highlight": [
+    "rufe",
+    "an"
+   ],
+   "translations_en": [
+    "I'll call you tomorrow."
+   ],
+   "root": "ruf",
+   "theme": "Comunicación",
+   "day": 1
+  },
+  {
+   "id": "fahren",
+   "word": "fahren",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "definition_en": "to drive; to go (by vehicle)",
+   "emoji": "🚗",
+   "sentence_de": "Morgen fahren wir mit dem Zug nach München.",
+   "highlight": [
+    "fahren"
+   ],
+   "translations_en": [
+    "Tomorrow we're going to Munich by train.",
+    "Tomorrow we'll take the train to Munich."
+   ],
+   "root": "fahr",
+   "theme": "Viajes y transporte",
+   "day": 1
+  },
+  {
+   "id": "fahrrad",
+   "word": "Fahrrad",
+   "article": "das",
+   "plural": "Fahrräder",
+   "pos": "noun",
+   "definition_en": "bicycle",
+   "emoji": "🚲",
+   "sentence_de": "Ich fahre jeden Tag mit dem Fahrrad zur Arbeit.",
+   "highlight": [
+    "Fahrrad"
+   ],
+   "translations_en": [
+    "I ride my bike to work every day.",
+    "Every day I cycle to work."
+   ],
+   "root": "fahr",
+   "theme": "Viajes y transporte",
+   "day": 1
+  },
+  {
+   "id": "fahrer",
+   "word": "Fahrer",
+   "article": "der",
+   "plural": "Fahrer",
+   "pos": "noun",
+   "definition_en": "driver",
+   "emoji": "🚕",
+   "sentence_de": "Der Fahrer wartet vor dem Hotel.",
+   "highlight": [
+    "Fahrer"
+   ],
+   "translations_en": [
+    "The driver is waiting in front of the hotel."
+   ],
+   "root": "fahr",
+   "theme": "Viajes y transporte",
+   "day": 1
+  },
+  {
+   "id": "fahrkarte",
+   "word": "Fahrkarte",
+   "article": "die",
+   "plural": "Fahrkarten",
+   "pos": "noun",
+   "definition_en": "ticket (for a journey)",
+   "emoji": "🎫",
+   "sentence_de": "Die Fahrkarte kostet zwölf Euro.",
+   "highlight": [
+    "Fahrkarte"
+   ],
+   "translations_en": [
+    "The ticket costs twelve euros."
+   ],
+   "root": "fahr",
+   "theme": "Viajes y transporte",
+   "day": 1
+  },
+  {
+   "id": "erfahrung",
+   "word": "Erfahrung",
+   "article": "die",
+   "plural": "Erfahrungen",
+   "pos": "noun",
+   "definition_en": "experience (literally: what you gain by travelling)",
+   "emoji": "🧭",
+   "sentence_de": "Sie hat viel Erfahrung mit Kindern.",
+   "highlight": [
+    "Erfahrung"
+   ],
+   "translations_en": [
+    "She has a lot of experience with children."
+   ],
+   "root": "fahr",
+   "theme": "Viajes y transporte",
+   "day": 1
+  },
+  {
+   "id": "ziehen",
+   "word": "ziehen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "definition_en": "to pull; to move (to a new home)",
+   "emoji": "🪢",
+   "sentence_de": "Im Sommer ziehen wir in eine größere Stadt.",
+   "highlight": [
+    "ziehen"
+   ],
+   "translations_en": [
+    "In the summer we're moving to a bigger city."
+   ],
+   "root": "zieh",
+   "theme": "Viajes y transporte",
+   "day": 1
+  },
+  {
+   "id": "zug",
+   "word": "Zug",
+   "article": "der",
+   "plural": "Züge",
+   "pos": "noun",
+   "definition_en": "train (literally: something that is pulled)",
+   "emoji": "🚆",
+   "sentence_de": "Der Zug hat zehn Minuten Verspätung.",
+   "highlight": [
+    "Zug"
+   ],
+   "translations_en": [
+    "The train is ten minutes late.",
+    "The train is delayed by ten minutes."
+   ],
+   "root": "zieh",
+   "theme": "Viajes y transporte",
+   "day": 1
+  },
+  {
+   "id": "reisen",
+   "word": "reisen",
+   "article": null,
+   "plural": null,
+   "pos": "verb",
+   "definition_en": "to travel",
+   "emoji": "✈️",
+   "sentence_de": "Im Urlaub reisen wir gern ans Meer.",
+   "highlight": [
+    "reisen"
+   ],
+   "translations_en": [
+    "On holiday we like to travel to the sea.",
+    "We like travelling to the coast on vacation."
+   ],
+   "root": "reis",
+   "theme": "Viajes y transporte",
+   "day": 1
+  },
+  {
+   "id": "reise",
+   "word": "Reise",
+   "article": "die",
+   "plural": "Reisen",
+   "pos": "noun",
+   "definition_en": "trip, journey",
+   "emoji": "🧳",
+   "sentence_de": "Die Reise nach Italien war wunderschön.",
+   "highlight": [
+    "Reise"
+   ],
+   "translations_en": [
+    "The trip to Italy was wonderful."
+   ],
+   "root": "reis",
+   "theme": "Viajes y transporte",
+   "day": 1
+  },
+  {
+   "id": "bahnhof",
+   "word": "Bahnhof",
+   "article": "der",
+   "plural": "Bahnhöfe",
+   "pos": "noun",
+   "definition_en": "train station",
+   "emoji": "🚉",
+   "sentence_de": "Wir treffen uns um acht am Bahnhof.",
+   "highlight": [
+    "Bahnhof"
+   ],
+   "translations_en": [
+    "We'll meet at the station at eight."
+   ],
+   "root": "bahn",
+   "theme": "Viajes y transporte",
+   "day": 1
+  }
+ ]
+}
