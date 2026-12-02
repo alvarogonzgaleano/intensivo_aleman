@@ -40,7 +40,23 @@ Una aclaración: en tu último ejemplo `a` aparecía en la posición 9 (`[c, b, 
 
 El progreso se guarda en el propio iPhone (`progress.json`) después de cada respuesta. Si se actualiza la lista de palabras, las que ya has empezado conservan su sitio y las nuevas siguen el orden del archivo nuevo.
 
-## Instalarla en tu iPhone gratis
+## Usarla en el iPhone sin Mac (versión web)
+
+Hay una versión web con las mismas tarjetas, la misma cola y la misma lista de palabras, publicada gratis en GitHub Pages:
+
+**https://alvarogonzgaleano.github.io/intensivo_aleman/**
+
+1. Abre ese enlace en **Safari** en el iPhone.
+2. Pulsa el botón **Compartir** (el cuadrado con la flecha hacia arriba) → **Añadir a pantalla de inicio** → **Añadir**.
+3. Ábrela desde el icono "Intensivo". Se ve a pantalla completa, como una app, y funciona **sin conexión** después de la primera vez.
+
+El progreso se guarda en el propio iPhone. En 📊 puedes **guardar una copia del progreso** (un archivo) y cargarla después, por ejemplo en otro dispositivo o si borras los datos de Safari. Cada vez que se amplía la lista de palabras en el repositorio, la web se actualiza sola al abrirla con conexión, sin perder lo aprendido.
+
+Para que la web se publique, en el repositorio tiene que estar activado **Settings → Pages → Build and deployment → Source: GitHub Actions** (solo una vez). Cada cambio en `main` la vuelve a publicar.
+
+En el ordenador (Ubuntu, Windows o Mac) se puede usar igual desde el navegador; las teclas 1, 2 y 3 eligen la frase e Intro pasa a la siguiente.
+
+## Instalarla en tu iPhone gratis (app nativa, necesita Mac)
 
 Necesitas **un Mac con Xcode 16 o posterior** y tu **Apple ID normal**. No hace falta pagar la cuenta de desarrollador.
 
@@ -106,6 +122,9 @@ IntensivoAleman/            código de la app (SwiftUI, iOS 17+)
   Resources/words.json      la lista de palabras
 Tests/FlashcardCoreTests/   tests de la lógica
 Package.swift               para ejecutar esos tests con `swift test` (Mac o Linux)
+web/                        versión web (PWA): misma lógica en web/core.js
+  tests/                    tests de la lógica web (`cd web && npm test`)
+  build.sh                  prepara la web con la lista de palabras en _site/
 ```
 
 `swift test` ejecuta los tests de la lógica. GitHub Actions ejecuta esos tests y además compila la app para el simulador en cada pull request.

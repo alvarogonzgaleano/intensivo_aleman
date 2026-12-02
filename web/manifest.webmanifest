@@ -1,0 +1,16 @@
+{
+  "name": "Intensivo Alemán",
+  "short_name": "Intensivo",
+  "description": "Tarjetas para aprender vocabulario alemán por temas y raíces.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#18181c",
+  "theme_color": "#18181c",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

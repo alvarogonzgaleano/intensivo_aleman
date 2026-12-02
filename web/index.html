@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Intensivo Alemán</title>
+  <meta name="theme-color" content="#18181c">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Intensivo">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="bar"><div class="bar-fill" id="goal-fill"></div></div>
+    <div class="counters">
+      <span id="new-today">Nuevas hoy: 0/179</span>
+      <button id="open-stats" class="icon-btn" aria-label="Progreso">📊</button>
+      <span id="total">0/0 palabras</span>
+    </div>
+  </header>
+
+  <main id="main">
+    <p class="loading">Cargando palabras…</p>
+  </main>
+
+  <footer id="next-bar" hidden>
+    <button id="next" class="primary">Siguiente</button>
+  </footer>
+
+  <dialog id="stats">
+    <h2>Progreso</h2>
+    <dl id="stats-list"></dl>
+    <div class="stats-actions">
+      <button id="export">Guardar copia del progreso</button>
+      <label class="file-btn">Cargar copia<input id="import" type="file" accept="application/json,.json"></label>
+      <button id="reset" class="danger">Borrar todo el progreso</button>
+      <button id="close-stats" class="primary">Cerrar</button>
+    </div>
+  </dialog>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
