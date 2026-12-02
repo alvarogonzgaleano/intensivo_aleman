@@ -1,0 +1,175 @@
+#- weiss, weissen, heiss, heissen, heise, Atheist, St, per, herford, Gestapo, Augustin, Augustus, Frankfurt, Frankfurter, regio, Controlling, Groll, gefesselt, Verbandsliga, Proband, Regionalliga, Ökostrom, Geste, gestatten, Gestein, Umgestaltung, Ausgestaltung, umgestalten, ungestört, Ausgangspunkt, zwangsläufig, eingangs, verlangsamen, Eingangsbereich, längs, Zwangsarbeit, verlegen, verlinken, Verlag, Verleger, Verlegung, Gesammelte, Gesamtwertung, Kostüm
+# root=kosten | theme=Trabajo y economía
+kosten|v|to cost|Wie viel **kostet** das?|How much does that cost?|💶
+die Kosten|n|costs|Die **Kosten** sind zu hoch.|The costs are too high.|
+kostenlos|adj|free (of charge)|Der Eintritt ist **kostenlos**.|Admission is free.|
+kostbar|adj|precious, valuable|Zeit ist **kostbar**.|Time is precious.|💎
+die Nebenkosten|n|additional costs, utilities|Die Miete ist ohne **Nebenkosten**.|The rent doesn't include utilities.|
+die Betriebskosten|n|operating costs|Die **Betriebskosten** sind gestiegen.|Operating costs have risen.|
+kostengünstig|adj|cost-effective, inexpensive|Das ist eine **kostengünstige** Lösung.|That's an inexpensive solution.|
+kostspielig|adj|costly, expensive|Der Umbau war **kostspielig**.|The renovation was costly.|
+die Kost|n|food, fare|Sie achtet auf gesunde **Kost**.|She pays attention to healthy food.|
+# root=Blick | theme=Pensamiento y percepción
+der Blick|n|look, glance; view|Was für ein schöner **Blick**!|What a beautiful view!|👀
+blicken|v|to look, to glance|Sie **blickte** aus dem Fenster.|She looked out of the window.|
+der Überblick|n|overview|Ich habe den **Überblick** verloren.|I've lost track.|
+der Einblick|n|insight|Das gibt uns einen **Einblick** in ihr Leben.|That gives us an insight into her life.|
+im Hinblick auf|x|with regard to|Im **Hinblick** auf die Kosten ist das gut.|With regard to costs, that's good.|
+der Anblick|n|sight|Der **Anblick** war schrecklich.|The sight was terrible.|
+der Ausblick|n|view; outlook|Vom Turm hat man einen tollen **Ausblick**.|From the tower you have a great view.|
+der Rückblick|n|look back, retrospective|Im **Rückblick** war es ein gutes Jahr.|Looking back, it was a good year.|
+der Augenblick|n|moment|Einen **Augenblick**, bitte!|Just a moment, please!|
+der Blickwinkel|n|perspective, angle|Aus diesem **Blickwinkel** sieht es anders aus.|From this angle it looks different.|
+erblicken|v|to catch sight of|Plötzlich **erblickte** er sie.|Suddenly he caught sight of her.|
+# root=Monat | theme=Tiempo y calendario
+der Januar|n|January|Im **Januar** ist es kalt.|It's cold in January.|
+der Februar|n|February|Der **Februar** hat 28 Tage.|February has 28 days.|
+der März|n|March|Im **März** beginnt der Frühling.|Spring begins in March.|
+der April|n|April|Im **April** regnet es oft.|It often rains in April.|
+der Mai|n|May|Ich habe im **Mai** Geburtstag.|My birthday is in May.|🌷
+der Juni|n|June|Im **Juni** fahren wir ans Meer.|In June we're going to the seaside.|
+der Juli|n|July|Der **Juli** war sehr heiß.|July was very hot.|
+der August|n|August|Im **August** machen viele Urlaub.|Many people go on holiday in August.|
+der September|n|September|Die Schule beginnt im **September**.|School starts in September.|
+der Oktober|n|October|Im **Oktober** fallen die Blätter.|In October the leaves fall.|🍂
+der November|n|November|Der **November** ist oft grau.|November is often grey.|
+der Dezember|n|December|Im **Dezember** ist Weihnachten.|Christmas is in December.|🎄
+# root=Angst | theme=Emociones y carácter
+die Angst|n|fear, anxiety|Ich habe **Angst** vor Hunden.|I'm afraid of dogs.|😨
+ängstlich|adj|fearful, anxious|Das Kind ist sehr **ängstlich**.|The child is very anxious.|
+beängstigend|adj|frightening|Die Situation ist **beängstigend**.|The situation is frightening.|
+# root=lieren | theme=Acciones cotidianas
+verlieren|v|to lose|Ich habe meinen Schlüssel **verloren**.|I've lost my key.|
+verloren|adj|lost|Ich fühle mich hier **verloren**.|I feel lost here.|
+der Verlust|n|loss|Das ist ein großer **Verlust**.|That's a great loss.|
+der Verlierer|n|loser|Niemand will der **Verlierer** sein.|Nobody wants to be the loser.|
+# root=laufen2 | theme=Movimiento y viajes
+verlaufen|v|to go, to proceed; (sich) to get lost|Wir haben uns im Wald **verlaufen**.|We got lost in the forest.|
+der Verlauf|n|course, progress|Im **Verlauf** des Tages wird es wärmer.|In the course of the day it gets warmer.|
+# root=leihen | theme=Trabajo y economía
+leihen|v|to lend; to borrow|Kannst du mir dein Fahrrad **leihen**?|Can you lend me your bike?|
+verleihen|v|to lend out; to award|Ihr wurde ein Preis **verliehen**.|She was awarded a prize.|
+die Verleihung|n|award ceremony|Die **Verleihung** findet morgen statt.|The award ceremony takes place tomorrow.|
+ausleihen|v|to borrow; to lend|Ich **leihe** mir ein Buch **aus**.|I'm borrowing a book.|
+# root=gelingen | theme=Acciones cotidianas
+gelingen|v|to succeed, to work out|Der Kuchen ist gut **gelungen**.|The cake turned out well.|
+misslingen|v|to fail|Der Versuch ist **misslungen**.|The attempt failed.|
+# root=wahr | theme=Pensamiento y percepción
+wahr|adj|true|Das ist nicht **wahr**!|That's not true!|
+die Wahrheit|n|truth|Sag mir die **Wahrheit**!|Tell me the truth!|
+wahrlich|adv|truly, verily|Das war **wahrlich** kein Spaß.|That was truly no fun.|
+wahrscheinlich|adv|probably|Er kommt **wahrscheinlich** später.|He's probably coming later.|
+die Wahrscheinlichkeit|n|probability|Die **Wahrscheinlichkeit** ist gering.|The probability is low.|
+höchstwahrscheinlich|adv|most probably|Es wird **höchstwahrscheinlich** regnen.|It will most probably rain.|
+wahrnehmen|v|to perceive; to take up|Ich habe nichts **wahrgenommen**.|I didn't notice anything.|
+die Wahrnehmung|n|perception|Unsere **Wahrnehmung** täuscht uns oft.|Our perception often deceives us.|
+das Wahrzeichen|n|landmark, emblem|Das Brandenburger Tor ist ein **Wahrzeichen** Berlins.|The Brandenburg Gate is a landmark of Berlin.|
+# root=bewahren | theme=Acciones cotidianas
+bewahren|v|to keep, to preserve|Bitte **bewahren** Sie Ruhe!|Please keep calm!|
+aufbewahren|v|to store, to keep|Wo **bewahrst** du die Dokumente **auf**?|Where do you keep the documents?|
+wahren|v|to maintain, to protect|Wir müssen den Frieden **wahren**.|We have to keep the peace.|
+die Wahrung|n|preservation, protection|Es geht um die **Wahrung** unserer Rechte.|It's about protecting our rights.|
+gewähren|v|to grant|Die Bank **gewährt** ihm einen Kredit.|The bank grants him a loan.|
+gewährleisten|v|to guarantee, to ensure|Die Sicherheit ist **gewährleistet**.|Safety is guaranteed.|
+der Gewahrsam|n|custody|Er wurde in **Gewahrsam** genommen.|He was taken into custody.|
+währen|v|to last|Ehrlich **währt** am längsten.|Honesty is the best policy.|
+während|prep|during; while|**Während** des Essens spricht er nicht.|He doesn't talk during the meal.|
+# root=Rolle | theme=Arte, cultura y ocio
+die Rolle|n|role; roll|Sie spielt die **Rolle** der Mutter.|She plays the role of the mother.|
+rollen|v|to roll|Der Ball **rollt** unter das Auto.|The ball rolls under the car.|
+der Roller|n|scooter|Mein Sohn fährt gern **Roller**.|My son likes riding his scooter.|🛴
+die Hauptrolle|n|leading role|Wer spielt die **Hauptrolle**?|Who plays the leading role?|
+der Rollstuhl|n|wheelchair|Er sitzt im **Rollstuhl**.|He uses a wheelchair.|♿
+das Rollenspiel|n|role play|Im Kurs machen wir ein **Rollenspiel**.|We're doing a role play in class.|
+die Kontrolle|n|control; check|Er hat die **Kontrolle** verloren.|He lost control.|
+kontrollieren|v|to check, to control|Der Schaffner **kontrolliert** die Fahrkarten.|The conductor checks the tickets.|
+# root=zudem | theme=Básicos y gramática
+zudem|adv|moreover, in addition|**Zudem** ist es zu teuer.|Moreover, it's too expensive.|
+# root=Firma | theme=Trabajo y economía
+die Firma|n|company, firm|Sie arbeitet bei einer großen **Firma**.|She works for a large company.|🏢
+# root=dienen2 | theme=Trabajo y economía
+verdienen|v|to earn; to deserve|Er **verdient** gut.|He earns well.|
+der Verdienst|n|earnings, income|Der **Verdienst** ist nicht schlecht.|The pay isn't bad.|
+# root=Meter | theme=Números y cantidades
+der Meter|n|metre|Der Baum ist zehn **Meter** hoch.|The tree is ten metres tall.|📏
+der Kilometer|n|kilometre|Es sind noch fünf **Kilometer**.|It's another five kilometres.|
+der Zentimeter|n|centimetre|Sie ist 1,70 Meter, also 170 **Zentimeter** groß.|She's 1.70 m, so 170 centimetres tall.|
+der Millimeter|n|millimetre|Es fehlt nur ein **Millimeter**.|Only a millimetre is missing.|
+der Quadratmeter|n|square metre|Die Wohnung hat 60 **Quadratmeter**.|The flat is 60 square metres.|
+der Kubikmeter|n|cubic metre|Wir verbrauchen viele **Kubikmeter** Wasser.|We use a lot of cubic metres of water.|
+der Parameter|n|parameter|Wir ändern einen **Parameter**.|We're changing a parameter.|
+der Elfmeter|n|penalty (football)|Er hat den **Elfmeter** verschossen.|He missed the penalty.|⚽
+# root=gestern | theme=Tiempo y calendario
+gestern|adv|yesterday|**Gestern** war ich im Kino.|Yesterday I was at the cinema.|
+vorgestern|adv|the day before yesterday|Er ist **vorgestern** angekommen.|He arrived the day before yesterday.|
+gestrig|adj|yesterday's|Hast du die **gestrige** Zeitung?|Do you have yesterday's paper?|
+# root=irgend | theme=Básicos y gramática
+irgendwie|adv|somehow|Wir schaffen das **irgendwie**.|We'll manage somehow.|
+irgendwo|adv|somewhere|Mein Handy ist **irgendwo** hier.|My phone is somewhere here.|
+irgendwann|adv|sometime, at some point|**Irgendwann** fahre ich nach Japan.|At some point I'll go to Japan.|
+irgendwas|pron|something, anything|Hast du **irgendwas** gehört?|Did you hear anything?|
+irgendwelche|pron|any, some|Hast du **irgendwelche** Fragen?|Do you have any questions?|
+# root=fordern | theme=Comunicación y lenguaje
+fordern|v|to demand|Die Arbeiter **fordern** mehr Lohn.|The workers are demanding higher pay.|
+die Forderung|n|demand|Wir haben klare **Forderungen**.|We have clear demands.|
+erfordern|v|to require|Das **erfordert** viel Geduld.|That requires a lot of patience.|
+erforderlich|adj|necessary, required|Ein Visum ist nicht **erforderlich**.|A visa isn't required.|
+die Anforderung|n|requirement|Er erfüllt alle **Anforderungen**.|He meets all the requirements.|
+anfordern|v|to request, to order|Ich habe einen Katalog **angefordert**.|I've requested a catalogue.|
+auffordern|v|to ask, to invite, to call on|Er **forderte** sie zum Tanz **auf**.|He asked her to dance.|
+die Aufforderung|n|request, demand|Er folgte der **Aufforderung** nicht.|He didn't comply with the request.|
+überfordern|v|to overtax, to overwhelm|Ich bin total **überfordert**.|I'm completely overwhelmed.|
+herausfordern|v|to challenge|Er **forderte** den Champion **heraus**.|He challenged the champion.|
+einfordern|v|to demand, to call in|Sie **fordert** ihr Geld **ein**.|She's demanding her money back.|
+fördern|v|to promote, to support|Der Staat **fördert** junge Künstler.|The state supports young artists.|
+die Förderung|n|support, funding|Die **Förderung** läuft drei Jahre.|The funding runs for three years.|
+# root=Zeichen | theme=Comunicación y lenguaje
+das Zeichen|n|sign, signal; character|Das ist ein gutes **Zeichen**.|That's a good sign.|
+zeichnen|v|to draw|Mein Kind **zeichnet** gern.|My child likes drawing.|✏️
+die Zeichnung|n|drawing|Das ist eine schöne **Zeichnung**.|That's a beautiful drawing.|
+bezeichnen|v|to describe, to call|Er **bezeichnet** sich als Künstler.|He calls himself an artist.|
+die Bezeichnung|n|term, name|Was ist die genaue **Bezeichnung**?|What's the exact term?|
+bezeichnend|adj|characteristic, telling|Das ist **bezeichnend** für ihn.|That's typical of him.|
+kennzeichnen|v|to mark, to characterise|Bitte **kennzeichnen** Sie Ihr Gepäck.|Please label your luggage.|
+das Kennzeichen|n|number plate; characteristic|Notier dir das **Kennzeichen**!|Write down the number plate!|
+ausgezeichnet|adj|excellent|Das Essen war **ausgezeichnet**.|The food was excellent.|
+auszeichnen|v|to award; to distinguish|Der Film wurde **ausgezeichnet**.|The film won an award.|
+die Auszeichnung|n|award, distinction|Sie bekam eine hohe **Auszeichnung**.|She received a high award.|
+unterzeichnen|v|to sign|Beide Seiten haben den Vertrag **unterzeichnet**.|Both sides signed the treaty.|
+verzeichnen|v|to record, to register|Wir **verzeichnen** einen Anstieg.|We're recording an increase.|
+das Verzeichnis|n|directory, index, list|Das steht im **Verzeichnis**.|It's in the index.|
+aufzeichnen|v|to record|Das Gespräch wurde **aufgezeichnet**.|The conversation was recorded.|
+abzeichnen|v|(sich) to emerge, to become apparent|Eine Lösung **zeichnet** sich **ab**.|A solution is emerging.|
+der Zeichentrickfilm|n|cartoon|Die Kinder schauen einen **Zeichentrickfilm**.|The children are watching a cartoon.|
+# root=nutzen | theme=Acciones cotidianas
+nutzen|v|to use, to make use of|Wir **nutzen** die Gelegenheit.|We're using the opportunity.|
+der Nutzen|n|benefit, use|Das hat keinen **Nutzen**.|That's of no use.|
+nützlich|adj|useful|Das ist ein **nützlicher** Tipp.|That's a useful tip.|
+nutzlos|adj|useless|Das Gerät ist **nutzlos**.|The device is useless.|
+benutzen|v|to use|Darf ich dein Handy **benutzen**?|May I use your phone?|
+der Benutzer|n|user|Der **Benutzer** muss sich anmelden.|The user has to log in.|
+die Benutzung|n|use|Die **Benutzung** ist kostenlos.|Use is free of charge.|
+der Nutzer|n|user|Die App hat Millionen **Nutzer**.|The app has millions of users.|
+die Nutzung|n|use, usage|Die **Nutzung** des Parkplatzes ist erlaubt.|Use of the car park is allowed.|
+ausnutzen|v|to exploit, to take advantage of|Er **nutzt** sie nur **aus**.|He's just taking advantage of her.|
+# root=König | theme=Sociedad, política y ley
+der König|n|king|Der **König** lebt im Schloss.|The king lives in the castle.|👑
+die Königin|n|queen|Die **Königin** winkt.|The queen waves.|
+königlich|adj|royal|Wir wurden **königlich** bewirtet.|We were treated like royalty.|
+das Königreich|n|kingdom|Das Vereinigte **Königreich** liegt in Europa.|The United Kingdom is in Europe.|
+# root=wo2 | theme=Básicos y gramática
+wobei|adv|whereby; although|Er hat recht, **wobei** ich nicht alles verstehe.|He's right, although I don't understand everything.|
+# root=gesamt | theme=Números y cantidades
+gesamt|adj|whole, entire, total|Die **gesamte** Familie war da.|The whole family was there.|
+insgesamt|adv|in total, altogether|Das kostet **insgesamt** 50 Euro.|That costs 50 euros in total.|
+die Gesamtheit|n|entirety, totality|Man muss das in seiner **Gesamtheit** sehen.|You have to see it as a whole.|
+die Gesamtschule|n|comprehensive school|Sie geht auf eine **Gesamtschule**.|She goes to a comprehensive school.|
+das Gesamtbild|n|overall picture|Das **Gesamtbild** ist positiv.|The overall picture is positive.|
+die Gesamtzahl|n|total number|Die **Gesamtzahl** der Besucher stieg.|The total number of visitors rose.|
+sammeln|v|to collect, to gather|Er **sammelt** Briefmarken.|He collects stamps.|
+die Sammlung|n|collection|Das Museum hat eine große **Sammlung**.|The museum has a large collection.|
+versammeln|v|to gather, to assemble|Alle **versammeln** sich auf dem Platz.|Everyone gathers in the square.|
+die Versammlung|n|meeting, assembly|Die **Versammlung** beginnt um acht.|The meeting starts at eight.|
+zusammen|adv|together|Wir gehen **zusammen** ins Kino.|We're going to the cinema together.|
+# root=komplett | theme=Cualidades y descripciones
+komplett|adj|complete, completely|Das ist **komplett** falsch.|That's completely wrong.|
