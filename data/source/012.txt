@@ -5,6 +5,7 @@ ins|prep|into the (in das)|Wir gehen heute Abend **ins** Kino.|We're going to th
 # root=Teil | theme=Números y cantidades
 der Teil|n|part, portion|Der erste **Teil** des Films war besser.|The first part of the film was better.|🧩
 teilen|v|to share; to divide|Wir **teilen** uns eine Pizza.|We're sharing a pizza.|
+die Pressemitteilung|n|press release|Die Firma hat eine **Pressemitteilung** veröffentlicht.|The company has published a press release.|
 teilweise|adv|partly, in part|Das stimmt nur **teilweise**.|That's only partly true.|
 teils|adv|partly|Das Wetter war **teils** sonnig, teils bewölkt.|The weather was partly sunny, partly cloudy.|
 der Anteil|n|share, proportion|Der **Anteil** der Frauen ist gestiegen.|The proportion of women has risen.|

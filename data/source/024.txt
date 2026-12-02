@@ -1,0 +1,163 @@
+#- Peter, Petersburg, Peters, petersen, Peterson, Michael, Michaela, New, nr, Köln, Kölner, Brahms, Planck, Kaplan, Kleist, Markus, Dänemark, Steiermark, Frankreichs, Kreisliga, Kreistag, Kreisverband, Kreisstadt, Linkspartei, Startelf, Startschuß, technology, Techno, Freiheitsstrafe, Freiherr, freiheitlich, Pressefreiheit, Freihandelsabkommen, Religionsfreiheit, Geplante, Fehl, Leisten, Sex, Bad, Absolutes, stücken, marken, mitteln, sommers, Medium
+# root=Tier | theme=Naturaleza y animales
+das Tier|n|animal|Welches **Tier** magst du am liebsten?|Which animal do you like best?|🐾
+das Haustier|n|pet|Habt ihr ein **Haustier**?|Do you have a pet?|🐶
+der Tierarzt|n|vet|Die Katze muss zum **Tierarzt**.|The cat has to go to the vet.|
+der Tierpark|n|zoo, wildlife park|Am Sonntag gehen wir in den **Tierpark**.|On Sunday we're going to the zoo.|
+# root=Diskussion | theme=Comunicación y lenguaje
+diskutieren|v|to discuss|Wir **diskutieren** über Politik.|We're discussing politics.|
+die Diskussion|n|discussion|Die **Diskussion** war lebhaft.|The discussion was lively.|
+# root=Präsentation | theme=Trabajo y economía
+präsentieren|v|to present|Sie **präsentiert** das neue Produkt.|She's presenting the new product.|
+die Präsentation|n|presentation|Meine **Präsentation** dauert zehn Minuten.|My presentation lasts ten minutes.|
+# root=Existenz | theme=Pensamiento y percepción
+existieren|v|to exist|Glaubst du, dass Geister **existieren**?|Do you think ghosts exist?|
+die Existenz|n|existence|Er kämpft um seine **Existenz**.|He's fighting for his livelihood.|
+# root=akzeptieren | theme=Pensamiento y percepción
+akzeptieren|v|to accept|Ich **akzeptiere** deine Entscheidung.|I accept your decision.|
+die Akzeptanz|n|acceptance|Die **Akzeptanz** in der Bevölkerung ist hoch.|Acceptance among the population is high.|
+# root=investieren | theme=Trabajo y economía
+investieren|v|to invest|Er **investiert** in Aktien.|He invests in shares.|
+die Investition|n|investment|Das ist eine gute **Investition**.|That's a good investment.|
+der Investor|n|investor|Wir suchen einen **Investor**.|We're looking for an investor.|
+# root=Garantie | theme=Trabajo y economía
+garantieren|v|to guarantee|Ich **garantiere** dir, es klappt.|I guarantee you it'll work.|
+die Garantie|n|guarantee, warranty|Das Gerät hat zwei Jahre **Garantie**.|The device has a two-year warranty.|
+# root=Profit | theme=Trabajo y economía
+profitieren|v|to profit, to benefit|Alle **profitieren** davon.|Everyone benefits from it.|
+der Profit|n|profit|Die Firma macht großen **Profit**.|The company makes a big profit.|
+# root=Zitat | theme=Comunicación y lenguaje
+zitieren|v|to quote|Er **zitiert** gern Goethe.|He likes quoting Goethe.|
+das Zitat|n|quotation|Das ist ein berühmtes **Zitat**.|That's a famous quotation.|
+# root=Orient | theme=Espacio y posición
+orientieren|v|(sich) to orient oneself|In der fremden Stadt kann ich mich schlecht **orientieren**.|I find it hard to get my bearings in the strange city.|
+die Orientierung|n|orientation, sense of direction|Ich habe keine **Orientierung** mehr.|I've lost my bearings.|
+# root=Kommentar | theme=Comunicación y lenguaje
+kommentieren|v|to comment on|Er **kommentiert** jedes Foto.|He comments on every photo.|
+der Kommentar|n|comment, commentary|Kein **Kommentar**!|No comment!|💬
+# root=Dokument | theme=Trabajo y economía
+das Dokument|n|document|Bitte unterschreiben Sie das **Dokument**.|Please sign the document.|📄
+dokumentieren|v|to document|Alles wird genau **dokumentiert**.|Everything is carefully documented.|
+die Dokumentation|n|documentation; documentary|Ich habe eine **Dokumentation** über Wale gesehen.|I watched a documentary about whales.|
+# root=rufen | theme=Comunicación y lenguaje
+rufen|v|to call, to shout|**Ruf** ein Taxi!|Call a taxi!|
+der Ruf|n|call; reputation|Er hat einen guten **Ruf**.|He has a good reputation.|
+anrufen|v|to call (on the phone)|Ich **rufe** dich morgen **an**.|I'll call you tomorrow.|📞
+der Anruf|n|phone call|Ich warte auf einen **Anruf**.|I'm waiting for a phone call.|
+der Anrufer|n|caller|Der **Anrufer** wollte seinen Namen nicht nennen.|The caller didn't want to give his name.|
+aufrufen|v|to call up; to call on|Bitte warten Sie, bis Sie **aufgerufen** werden.|Please wait until you're called.|
+der Aufruf|n|call, appeal|Die Polizei startet einen **Aufruf**.|The police are launching an appeal.|
+abrufen|v|to retrieve, to call up|Sie können Ihre E-Mails online **abrufen**.|You can check your emails online.|
+hervorrufen|v|to cause, to evoke|Das kann Allergien **hervorrufen**.|That can cause allergies.|
+ausrufen|v|to exclaim; to proclaim|Die Regierung hat den Notstand **ausgerufen**.|The government declared a state of emergency.|
+das Ausrufezeichen|n|exclamation mark|Am Ende steht ein **Ausrufezeichen**.|There's an exclamation mark at the end.|❗
+einberufen|v|to convene; to call up|Eine Sitzung wurde **einberufen**.|A meeting was called.|
+berufen|v|to appoint; (sich) to refer to|Er **beruft** sich auf das Gesetz.|He refers to the law.|
+der Beruf|n|job, profession|Was sind Sie von **Beruf**?|What do you do for a living?|
+beruflich|adj|professional, work-related|Ich bin **beruflich** in Berlin.|I'm in Berlin for work.|
+die Berufung|n|vocation; appeal (law)|Er hat **Berufung** eingelegt.|He has lodged an appeal.|
+widerrufen|v|to revoke, to withdraw|Sie können den Vertrag **widerrufen**.|You can withdraw from the contract.|
+# root=binden | theme=Acciones cotidianas
+binden|v|to tie, to bind|Er **bindet** sich die Schuhe.|He's tying his shoes.|
+verbinden|v|to connect, to link; to bandage|Die Brücke **verbindet** beide Ufer.|The bridge connects both banks.|
+die Verbindung|n|connection|Die **Verbindung** ist schlecht.|The connection is bad.|
+verbindlich|adj|binding; friendly|Die Anmeldung ist **verbindlich**.|The registration is binding.|
+unverbindlich|adj|non-binding, without obligation|Das Angebot ist **unverbindlich**.|The offer is without obligation.|
+die Verbindlichkeit|n|liability, obligation|Die Firma hat hohe **Verbindlichkeiten**.|The company has high liabilities.|
+die Bindung|n|bond, attachment|Sie hat eine enge **Bindung** zu ihrer Oma.|She has a close bond with her grandma.|
+das Band|n|ribbon, band; tape|Sie trägt ein rotes **Band** im Haar.|She's wearing a red ribbon in her hair.|🎀
+die Band|n|band (music)|Die **Band** spielt heute Abend.|The band is playing tonight.|🎸
+die Bande|n|gang|Eine **Bande** hat die Bank überfallen.|A gang robbed the bank.|
+der Verband|n|association; bandage|Er ist Mitglied in einem **Verband**.|He's a member of an association.|
+das Armband|n|bracelet; watch strap|Sie trägt ein goldenes **Armband**.|She's wearing a gold bracelet.|
+die Bandbreite|n|range; bandwidth|Es gibt eine große **Bandbreite** an Meinungen.|There's a wide range of opinions.|
+der Bundesverband|n|federal association|Der **Bundesverband** kritisiert das Gesetz.|The federal association criticises the law.|
+der Landesverband|n|regional association|Der **Landesverband** wählt einen neuen Chef.|The regional association elects a new head.|
+# root=lösen | theme=Pensamiento y percepción
+lösen|v|to solve; to loosen; to buy (ticket)|Wir müssen das Problem **lösen**.|We have to solve the problem.|
+die Lösung|n|solution|Ich habe eine **Lösung** gefunden.|I've found a solution.|💡
+auflösen|v|to dissolve; to break up|Die Tablette **löst** sich im Wasser **auf**.|The tablet dissolves in water.|
+die Auflösung|n|resolution; dissolution|Das Foto hat eine hohe **Auflösung**.|The photo has a high resolution.|
+ablösen|v|to replace, to take over from; to peel off|Um sechs **löst** mich meine Kollegin **ab**.|My colleague takes over from me at six.|
+die Ablösung|n|replacement; relief|Die **Ablösung** kommt um Mitternacht.|The relief comes at midnight.|
+erlösen|v|to release, to redeem|Endlich bin ich **erlöst**!|Finally I'm released!|
+die Erlösung|n|release, redemption|Das war eine **Erlösung**.|That was a relief.|
+auslösen|v|to trigger, to set off|Der Rauch hat den Alarm **ausgelöst**.|The smoke set off the alarm.|
+der Auslöser|n|trigger|Was war der **Auslöser**?|What was the trigger?|
+# root=sechs | theme=Números y cantidades
+sechs|num|six|Ich stehe um **sechs** auf.|I get up at six.|
+sechst|num|sixth|Wir wohnen im **sechsten** Stock.|We live on the sixth floor.|
+sechzehn|num|sixteen|Sie ist **sechzehn** Jahre alt.|She's sixteen years old.|
+sechzig|num|sixty|Mein Vater wird **sechzig**.|My father is turning sixty.|
+# root=Kraft | theme=Ciencia y tecnología
+die Kraft|n|strength, power, force|Ich habe keine **Kraft** mehr.|I have no strength left.|💪
+kräftig|adj|strong, powerful|Er ist groß und **kräftig**.|He's tall and strong.|
+die Fachkraft|n|skilled worker, specialist|Wir suchen **Fachkräfte**.|We're looking for skilled workers.|
+das Kraftwerk|n|power station|Das **Kraftwerk** wird abgeschaltet.|The power station is being shut down.|
+die Arbeitskraft|n|worker; manpower|Es fehlen **Arbeitskräfte**.|There's a shortage of workers.|
+die Streitkräfte|n|armed forces|Die **Streitkräfte** sind in Alarmbereitschaft.|The armed forces are on alert.|
+die Führungskraft|n|executive, manager|Sie ist eine erfahrene **Führungskraft**.|She's an experienced manager.|
+die Lehrkraft|n|teacher|An der Schule fehlen **Lehrkräfte**.|The school is short of teachers.|
+bekräftigen|v|to confirm, to reaffirm|Er **bekräftigte** seine Aussage.|He reaffirmed his statement.|
+kraftvoll|adj|powerful|Sie hat eine **kraftvolle** Stimme.|She has a powerful voice.|
+rechtskräftig|adj|legally binding, final|Das Urteil ist **rechtskräftig**.|The judgement is final.|
+das Kraftfahrzeug|n|motor vehicle|Das **Kraftfahrzeug** muss angemeldet werden.|The motor vehicle must be registered.|
+# root=Funktion | theme=Ciencia y tecnología
+funktionieren|v|to work, to function|Der Drucker **funktioniert** nicht.|The printer isn't working.|
+die Funktion|n|function|Welche **Funktion** hat dieser Knopf?|What does this button do?|
+der Funktionär|n|official, functionary|Er ist **Funktionär** in der Partei.|He's a party official.|
+funktional|adj|functional|Die Möbel sind schlicht und **funktional**.|The furniture is simple and functional.|
+die Funktionalität|n|functionality|Die neue Version hat mehr **Funktionalität**.|The new version has more functionality.|
+die Funktionsweise|n|mode of operation|Er erklärt die **Funktionsweise** des Motors.|He explains how the engine works.|
+# root=Mitte | theme=Espacio y posición
+die Mitte|n|middle, centre|Er steht in der **Mitte**.|He's standing in the middle.|
+mitten|adv|in the middle of|Wir sind **mitten** in der Stadt.|We're right in the middle of the city.|
+mittler|adj|middle, average|Er ist im **mittleren** Alter.|He's middle-aged.|
+inmitten|prep|amid, in the midst of|Das Haus liegt **inmitten** von Bäumen.|The house is in the middle of trees.|
+der Mittelpunkt|n|centre, focal point|Sie steht gern im **Mittelpunkt**.|She likes being the centre of attention.|
+das Mittelmeer|n|Mediterranean Sea|Wir segeln auf dem **Mittelmeer**.|We're sailing on the Mediterranean.|🌊
+das Mittelalter|n|Middle Ages|Die Burg stammt aus dem **Mittelalter**.|The castle dates from the Middle Ages.|🏰
+mittelalterlich|adj|medieval|Die Altstadt ist **mittelalterlich**.|The old town is medieval.|
+der Mittelstand|n|small and medium-sized businesses; middle class|Der **Mittelstand** ist das Rückgrat der Wirtschaft.|Small businesses are the backbone of the economy.|
+mittelständisch|adj|medium-sized (business)|Er leitet ein **mittelständisches** Unternehmen.|He runs a medium-sized company.|
+das Mittel|n|means; remedy; agent|Hast du ein **Mittel** gegen Kopfschmerzen?|Do you have something for a headache?|
+die Mittel|n|funds, resources|Uns fehlen die finanziellen **Mittel**.|We lack the financial resources.|
+unmittelbar|adj|immediate, direct|Das Hotel liegt in **unmittelbarer** Nähe zum Strand.|The hotel is right next to the beach.|
+mittels|prep|by means of|Die Tür wird **mittels** Karte geöffnet.|The door is opened by means of a card.|
+vermitteln|v|to convey; to mediate; to arrange|Er **vermittelt** zwischen beiden Seiten.|He mediates between the two sides.|
+die Vermittlung|n|mediation; placement|Die Agentur hilft bei der **Vermittlung** von Jobs.|The agency helps with job placement.|
+ermitteln|v|to investigate; to determine|Die Polizei **ermittelt** gegen ihn.|The police are investigating him.|
+die Ermittlung|n|investigation|Die **Ermittlungen** dauern an.|The investigations are ongoing.|
+der Ermittler|n|investigator|Die **Ermittler** suchen Zeugen.|The investigators are looking for witnesses.|
+das Verkehrsmittel|n|means of transport|Ich nutze öffentliche **Verkehrsmittel**.|I use public transport.|🚌
+das Arzneimittel|n|medicine, drug|Dieses **Arzneimittel** ist rezeptpflichtig.|This medicine requires a prescription.|
+der Mittwoch|n|Wednesday|Am **Mittwoch** habe ich frei.|I'm off on Wednesday.|
+der Mittag|n|noon, midday|Wir essen zu **Mittag**.|We're having lunch.|
+das Mittagessen|n|lunch|Was gibt es zum **Mittagessen**?|What's for lunch?|🍽️
+die Mitternacht|n|midnight|Um **Mitternacht** schlafen alle.|At midnight everyone's asleep.|🌙
+# root=Präsident | theme=Sociedad, política y ley
+der Präsident|n|president|Der **Präsident** hält eine Rede.|The president is giving a speech.|
+die Präsidentin|n|president (female)|Die **Präsidentin** besucht Japan.|The president is visiting Japan.|
+der Ministerpräsident|n|minister-president, state premier|Der **Ministerpräsident** von Bayern ist hier.|The premier of Bavaria is here.|
+der Bundespräsident|n|Federal President|Der **Bundespräsident** unterschreibt das Gesetz.|The Federal President signs the law.|
+der Vizepräsident|n|vice president|Der **Vizepräsident** vertritt ihn.|The vice president stands in for him.|
+die Präsidentschaft|n|presidency|Während seiner **Präsidentschaft** gab es viele Reformen.|There were many reforms during his presidency.|
+die Präsidentschaftswahl|n|presidential election|Die **Präsidentschaftswahl** ist im November.|The presidential election is in November.|
+# root=privat | theme=Sociedad, política y ley
+privat|adj|private|Das ist meine **private** Nummer.|That's my private number.|
+die Privatsphäre|n|privacy|Bitte respektiere meine **Privatsphäre**.|Please respect my privacy.|
+die Privatisierung|n|privatisation|Die **Privatisierung** der Bahn war umstritten.|The privatisation of the railway was controversial.|
+die Privatschule|n|private school|Die Kinder gehen auf eine **Privatschule**.|The children go to a private school.|
+# root=selten | theme=Tiempo y calendario
+selten|adj|rare; rarely|Wir gehen **selten** aus.|We rarely go out.|
+die Seltenheit|n|rarity|Schnee ist hier eine **Seltenheit**.|Snow is a rarity here.|
+seltsam|adj|strange, odd|Das ist **seltsam**.|That's strange.|
+# root=Region | theme=Ciudad y lugares
+die Region|n|region|Die **Region** ist bekannt für ihren Wein.|The region is known for its wine.|
+regional|adj|regional|Wir kaufen **regionale** Produkte.|We buy regional products.|
+überregional|adj|national, supraregional|Die Zeitung ist **überregional** bekannt.|The newspaper is known nationally.|
+# root=Datum | theme=Tiempo y calendario
+das Datum|n|date|Welches **Datum** ist heute?|What's the date today?|📅
+die Daten|n|data|Wir sammeln keine **Daten**.|We don't collect any data.|
+der Datenschutz|n|data protection|Der **Datenschutz** ist wichtig.|Data protection is important.|
+die Datenbank|n|database|Die **Datenbank** ist abgestürzt.|The database has crashed.|
