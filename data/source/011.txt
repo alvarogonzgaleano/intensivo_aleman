@@ -62,6 +62,9 @@ die Problematik|n|problems, issues|Die **Problematik** ist bekannt.|The issues a
 nah|adj|near, close|Der Bahnhof ist ganz **nah**.|The station is very close.|
 nahe|prep|near (to)|Das Dorf liegt **nahe** der Grenze.|The village is near the border.|
 die Nähe|n|proximity, vicinity|Gibt es hier in der **Nähe** eine Apotheke?|Is there a pharmacy near here?|
+die Annäherung|n|rapprochement, approach|Es gibt eine **Annäherung** zwischen beiden Ländern.|There's a rapprochement between the two countries.|
+annähern|v|(sich) to approach, to get closer|Die Positionen haben sich **angenähert**.|The positions have moved closer.|
+näher|adj|closer, nearer; more detailed|Komm ein bisschen **näher**!|Come a little closer!|
 nächster|adj|next; nearest|Wann fährt der **nächste** Bus?|When does the next bus leave?|
 nähern|v|(sich) to approach|Der Sturm **nähert** sich der Küste.|The storm is approaching the coast.|
 annähernd|adv|approximately, nearly|Das Stadion war **annähernd** voll.|The stadium was nearly full.|

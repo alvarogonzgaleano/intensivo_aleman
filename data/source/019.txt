@@ -12,6 +12,12 @@ beschaffen|v|to obtain, to procure|Kannst du Karten **beschaffen**?|Can you get 
 die Beschaffung|n|procurement|Die **Beschaffung** der Materialien dauert.|Procuring the materials takes time.|
 die Beschaffenheit|n|nature, quality, condition|Die **Beschaffenheit** des Bodens ist wichtig.|The nature of the soil is important.|
 der Schaffner|n|conductor (train)|Der **Schaffner** kontrolliert die Fahrkarten.|The conductor checks the tickets.|
+das Geschäft|n|shop; business|Das **Geschäft** schließt um acht.|The shop closes at eight.|
+geschäftlich|adj|on business, commercial|Ich bin **geschäftlich** in Wien.|I'm in Vienna on business.|
+die Geschäftsführung|n|management|Die **Geschäftsführung** informiert die Mitarbeiter.|The management informs the staff.|
+die Geschäftsstelle|n|office, branch|Die **Geschäftsstelle** ist montags geöffnet.|The office is open on Mondays.|
+der Geschäftsbereich|n|division, business area|Der **Geschäftsbereich** wächst.|The division is growing.|
+die Geschäftsreise|n|business trip|Er ist auf **Geschäftsreise**.|He's on a business trip.|
 # root=Vater | theme=Personas y relaciones
 der Vater|n|father|Mein **Vater** ist Ingenieur.|My father is an engineer.|👨
 das Vaterland|n|fatherland|Er kämpfte für sein **Vaterland**.|He fought for his fatherland.|
