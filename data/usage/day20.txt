@@ -1,0 +1,753 @@
+# Day 20 usage notes
+@ zudem
+u: Adverb "moreover, in addition, besides" (formal; = außerdem). Usually at the start of a clause, followed by the verb.
+e: Das Hotel ist laut und zudem schmutzig. | The hotel is noisy and dirty too.
+e: Zudem fehlt uns die Zeit. | Moreover, we don't have the time.
+@ irgendwie
+u: Adverb "somehow, in some way; kind of (colloquial)".
+e: Irgendwie mag ich ihn. | Somehow I like him.
+e: Das ist irgendwie komisch. | That's kind of weird.
+@ irgendjemand
+u: Pronoun "anyone, someone, anybody (at all)".
+e: Irgendjemand wird schon helfen. | Someone will help.
+e: Weiß irgendjemand die Antwort? | Does anyone know the answer?
+@ irgendwelche
+u: Plural pronoun/determiner "any, some (or other)".
+e: Gibt es irgendwelche Probleme? | Are there any problems?
+e: Er erzählt irgendwelche Geschichten. | He's telling some stories or other.
+@ wobei
+u: Conjunction (verb at the end) "whereby, in doing so; although, mind you (colloquial)". Also a question word "in doing what?".
+e: Wobei kann ich Ihnen helfen? | What can I help you with?
+e: Sie fiel hin, wobei sie sich das Bein brach. | She fell, breaking her leg.
+@ rein
+u: Adjective "pure, clean, sheer"; colloquially also = herein/hinein ("in"). "Ins Reine schreiben" = to make a fair copy.
+e: Das war reiner Zufall. | That was pure chance.
+e: Komm rein! | Come in!
+@ reinigen
+u: Regular verb "to clean (thoroughly), to purify; to dry-clean".
+e: Die Wunde muss gereinigt werden. | The wound needs to be cleaned.
+e: Die Anlage reinigt das Abwasser. | The plant purifies the waste water.
+@ reinigung
+u: Feminine noun "cleaning; dry cleaner's".
+e: Die Reinigung der Fenster kostet extra. | Cleaning the windows costs extra.
+e: Die Reinigung hat samstags geschlossen. | The dry cleaner's is closed on Saturdays.
+@ bereinigen
+u: Inseparable verb "to settle, to clear up (dispute, problem); to clean up (data)".
+e: Das Missverständnis wurde bereinigt. | The misunderstanding was cleared up.
+e: Wir müssen die Daten bereinigen. | We need to clean up the data.
+@ verunreinigung
+u: Feminine noun "contamination, pollution, impurity".
+e: Die Verunreinigung des Bodens ist gefährlich. | The soil contamination is dangerous.
+e: Die Fabrik verursacht Verunreinigungen im Fluss. | The factory causes pollution in the river.
+@ raum
+u: Masculine noun "room, space; area, region". "Im Raum Berlin" = in the Berlin area. Raum is more formal than Zimmer.
+e: Wir brauchen mehr Raum für die Kinder. | We need more space for the children.
+e: Im Raum München regnet es. | It's raining in the Munich area.
+@ raeumlich
+u: Adjective/adverb "spatial(ly), in terms of space; three-dimensional".
+e: Die Firma will sich räumlich vergrößern. | The company wants to expand its premises.
+e: Er kann gut räumlich denken. | He has good spatial awareness.
+@ wohnraum
+u: Masculine noun "living space, housing".
+e: In der Stadt ist Wohnraum knapp. | Housing is scarce in the city.
+e: Der Keller wurde zu Wohnraum umgebaut. | The basement was converted into living space.
+@ raeumen
+u: Regular verb "to clear (away), to vacate, to evacuate".
+e: Die Polizei räumte das Gebäude. | The police evacuated the building.
+e: Räum deine Sachen vom Tisch! | Clear your things off the table!
+@ aufraeumen
+u: Separable verb "to tidy up, to clear up".
+e: Nach der Party haben wir aufgeräumt. | We tidied up after the party.
+e: Er räumt nie auf. | He never tidies up.
+@ einraeumen
+u: Separable verb "to put away (into a cupboard); to admit, to concede; to grant".
+e: Er räumte ein, einen Fehler gemacht zu haben. | He admitted he had made a mistake.
+e: Wir räumen den Schrank ein. | We're putting things in the cupboard.
+@ ausraeumen
+u: Separable verb "to clear out, to empty; to dispel (doubts)".
+e: Die Zweifel wurden ausgeräumt. | The doubts were dispelled.
+e: Räum bitte die Spülmaschine aus. | Please empty the dishwasher.
+@ weltraum
+u: Masculine noun "(outer) space".
+e: Die Rakete fliegt in den Weltraum. | The rocket is flying into space.
+e: Aus dem Weltraum sieht die Erde blau aus. | From space the Earth looks blue.
+@ geraeumig
+u: Adjective "spacious, roomy".
+e: Wir suchen eine geräumige Wohnung. | We're looking for a spacious flat.
+e: Das Auto ist innen geräumig. | The car is roomy inside.
+@ spielraum
+u: Masculine noun "room for manoeuvre, scope, leeway".
+e: Das Gesetz lässt wenig Spielraum. | The law leaves little leeway.
+e: Wir brauchen mehr Spielraum für Entscheidungen. | We need more scope for decisions.
+@ innenraum
+u: Masculine noun "interior (of a car, building)".
+e: Der Innenraum der Kirche ist beeindruckend. | The interior of the church is impressive.
+e: Im Innenraum ist Rauchen verboten. | Smoking is prohibited inside.
+@ gestern
+u: Adverb "yesterday". "Gestern Abend" = last night; "von gestern sein" = to be old-fashioned.
+e: Gestern Abend haben wir gekocht. | We cooked last night.
+e: Ich bin doch nicht von gestern! | I wasn't born yesterday!
+@ vorgestern
+u: Adverb "the day before yesterday".
+e: Vorgestern war Montag. | The day before yesterday was Monday.
+e: Wir haben uns vorgestern gesehen. | We saw each other the day before yesterday.
+@ gestrig
+u: Adjective (attributive only) "yesterday's".
+e: In der gestrigen Sitzung wurde abgestimmt. | A vote was taken in yesterday's meeting.
+e: Das gestrige Spiel war spannend. | Yesterday's match was exciting.
+@ meter
+u: Masculine (also neuter) noun "metre". Measurements don't take plural endings after numbers: zwei Meter.
+e: Das Zimmer ist vier Meter breit. | The room is four metres wide.
+e: Bis zum Strand sind es nur hundert Meter. | It's only a hundred metres to the beach.
+@ kilometer
+u: Masculine noun "kilometre" (abbreviation km). "Kilometer pro Stunde" = km/h.
+e: Ich fahre jeden Tag 30 Kilometer. | I drive 30 kilometres every day.
+e: Hier darf man nur 50 Kilometer pro Stunde fahren. | The speed limit here is 50 km/h.
+@ zentimeter
+u: Masculine noun "centimetre".
+e: Das Bild ist 30 Zentimeter breit. | The picture is 30 centimetres wide.
+e: Der Schnee liegt zehn Zentimeter hoch. | The snow is ten centimetres deep.
+@ millimeter
+u: Masculine noun "millimetre".
+e: Es hat 20 Millimeter geregnet. | There was 20 mm of rain.
+e: Die Schraube ist acht Millimeter dick. | The screw is eight millimetres thick.
+@ quadratmeter
+u: Masculine noun "square metre" (m²).
+e: Die Miete beträgt zehn Euro pro Quadratmeter. | The rent is ten euros per square metre.
+e: Der Garten hat 200 Quadratmeter. | The garden is 200 square metres.
+@ kubikmeter
+u: Masculine noun "cubic metre" (m³).
+e: Der Tank fasst zwei Kubikmeter. | The tank holds two cubic metres.
+e: Ein Kubikmeter Wasser wiegt eine Tonne. | A cubic metre of water weighs a tonne.
+@ parameter
+u: Masculine noun "parameter" (stress on the second syllable: paRAmeter).
+e: Alle Parameter sind im grünen Bereich. | All parameters are within the normal range.
+e: Das Programm hat viele Parameter. | The program has many parameters.
+@ elfmeter
+u: Masculine noun "penalty (kick)" in football (from the eleven-metre distance).
+e: Der Schiedsrichter gab einen Elfmeter. | The referee awarded a penalty.
+e: Das Spiel wurde im Elfmeterschießen entschieden. | The match was decided on penalties.
+@ gesamt
+u: Adjective "entire, whole, total" (attributive); as adverb "in total".
+e: Die gesamten Kosten trägt die Firma. | The company bears the entire costs.
+e: Der gesamte Betrag ist sofort fällig. | The full amount is due immediately.
+@ gesamtheit
+u: Feminine noun "totality, entirety, whole".
+e: Die Gesamtheit der Bürger ist betroffen. | All citizens are affected.
+e: In ihrer Gesamtheit ist die Arbeit gut. | Taken as a whole, the work is good.
+@ gesamtschule
+u: Feminine noun "comprehensive school" (combines the German school tracks).
+e: An der Gesamtschule kann man Abitur machen. | You can do your A levels at the comprehensive school.
+e: Die Gesamtschule hat 1.200 Schüler. | The comprehensive school has 1,200 pupils.
+@ gesamtbild
+u: Neuter noun "overall picture, general impression".
+e: Wir brauchen ein Gesamtbild der Lage. | We need an overall picture of the situation.
+e: Die Details passen nicht ins Gesamtbild. | The details don't fit the overall picture.
+@ gesamtzahl
+u: Feminine noun "total number".
+e: Die Gesamtzahl der Arbeitslosen sinkt. | The total number of unemployed is falling.
+e: Die Gesamtzahl der Teilnehmer ist begrenzt. | The total number of participants is limited.
+@ sammeln
+u: Regular verb "to collect, to gather"; sich sammeln = to gather; to compose oneself.
+e: Wir sammeln Geld für das Tierheim. | We're collecting money for the animal shelter.
+e: Sie sammelt Erfahrungen im Ausland. | She's gaining experience abroad.
+@ sammler
+u: Masculine noun "collector" (feminine Sammlerin).
+e: Der Sammler kaufte das Bild für eine Million. | The collector bought the painting for a million.
+e: Pilzsammler sind im Herbst im Wald. | Mushroom pickers are in the woods in autumn.
+@ sammlung
+u: Feminine noun "collection".
+e: Er hat eine Sammlung alter Münzen. | He has a collection of old coins.
+e: Die Sammlung für das Rote Kreuz war erfolgreich. | The collection for the Red Cross was a success.
+@ versammeln
+u: Inseparable verb "to gather, to assemble"; usually reflexive: sich versammeln.
+e: Die Familie versammelt sich zu Weihnachten. | The family gathers at Christmas.
+e: Er versammelte seine Mitarbeiter um sich. | He gathered his staff around him.
+@ versammlung
+u: Feminine noun "meeting, assembly".
+e: Auf der Versammlung wurde abgestimmt. | A vote was taken at the meeting.
+e: Die Versammlung wurde von der Polizei aufgelöst. | The assembly was broken up by the police.
+@ tier
+u: Neuter noun "animal". "Ein hohes Tier" = a big shot.
+e: Haustiere sind in der Wohnung verboten. | Pets are not allowed in the flat.
+e: Er ist ein hohes Tier in der Firma. | He's a big shot in the company.
+@ tierisch
+u: Adjective "animal (-based); bestial"; colloquial adverb "terribly, awfully".
+e: Das war tierisch anstrengend. | That was terribly exhausting.
+e: Sie isst keine tierischen Produkte. | She doesn't eat animal products.
+@ tierarzt
+u: Masculine noun "vet, veterinarian" (feminine Tierärztin).
+e: Die Tierärztin hat den Hund geimpft. | The vet vaccinated the dog.
+e: Er will Tierarzt werden. | He wants to become a vet.
+@ tierpark
+u: Masculine noun "zoo, wildlife park".
+e: Im Tierpark gibt es Elefanten. | There are elephants in the zoo.
+e: Der Tierpark ist im Winter geschlossen. | The wildlife park is closed in winter.
+@ firma
+u: Feminine noun "firm, company"; plural Firmen.
+e: Die Firma hat 200 Mitarbeiter. | The company has 200 employees.
+e: Er hat seine eigene Firma gegründet. | He started his own company.
+@ verdienen
+u: Inseparable verb "to earn; to deserve".
+e: Das hast du dir verdient! | You've earned it!
+e: Sie verdient 3.000 Euro im Monat. | She earns 3,000 euros a month.
+@ verdienst
+u: Masculine noun "earnings, income" (der Verdienst); neuter noun "merit, achievement" (das Verdienst).
+e: Es ist sein Verdienst, dass wir gewonnen haben. | It's thanks to him that we won.
+e: Ihr monatlicher Verdienst ist gestiegen. | Her monthly income has risen.
+@ dienen
+u: Regular verb "to serve (+ dative); to be used for (zu + dative)". "Womit kann ich dienen?" = how can I help you?
+e: Der Raum dient als Büro. | The room serves as an office.
+e: Das dient der Sicherheit. | That's for safety reasons.
+@ dienst
+u: Masculine noun "service, duty, shift". "Dienst haben" = to be on duty; "außer Dienst" = retired, off duty.
+e: Kannst du mir einen Dienst erweisen? | Can you do me a favour?
+e: Der Arzt hat Nachtdienst. | The doctor is on night duty.
+@ diener
+u: Masculine noun "servant" (feminine Dienerin).
+e: Der König hatte viele Diener. | The king had many servants.
+e: Er ist ein treuer Diener seines Herrn. | He's a faithful servant to his master.
+@ bedienen
+u: Inseparable verb "to serve (customers); to operate (machine)"; sich bedienen = to help oneself.
+e: Bitte bedienen Sie sich! | Please help yourself!
+e: Kannst du die Maschine bedienen? | Can you operate the machine?
+@ bedienung
+u: Feminine noun "service; waiter/waitress; operation (of a machine)".
+e: Die Bedienung war sehr freundlich. | The service was very friendly.
+e: Die Bedienung des Geräts ist einfach. | The device is easy to operate.
+@ fernbedienung
+u: Feminine noun "remote control".
+e: Gib mir mal die Fernbedienung. | Pass me the remote.
+e: Die Fernbedienung braucht neue Batterien. | The remote control needs new batteries.
+@ selbstbedienung
+u: Feminine noun "self-service".
+e: Das Restaurant hat Selbstbedienung. | The restaurant is self-service.
+e: An der Tankstelle gibt es nur Selbstbedienung. | The petrol station is self-service only.
+@ geheimdienst
+u: Masculine noun "secret service, intelligence service".
+e: Der Geheimdienst hat Telefone abgehört. | The secret service tapped phones.
+e: Der Film handelt von einem Geheimdienst. | The film is about an intelligence service.
+@ rettungsdienst
+u: Masculine noun "ambulance service, emergency services".
+e: Ruf sofort den Rettungsdienst! | Call the ambulance service immediately!
+e: Er arbeitet beim Rettungsdienst. | He works for the ambulance service.
+@ dienststelle
+u: Feminine noun "office, department, agency (official)".
+e: Die Dienststelle ist heute geschlossen. | The office is closed today.
+e: Er wurde an eine andere Dienststelle versetzt. | He was transferred to another department.
+@ dienstags
+u: Adverb "on Tuesdays, every Tuesday" (lower case).
+e: Der Markt ist dienstags und freitags. | The market is on Tuesdays and Fridays.
+e: Dienstags habe ich frei. | I'm off on Tuesdays.
+@ kundendienst
+u: Masculine noun "customer service; after-sales service".
+e: Der Kundendienst ist rund um die Uhr erreichbar. | Customer service is available around the clock.
+e: Der Kundendienst repariert die Waschmaschine. | The service engineer is repairing the washing machine.
+@ lernen
+u: Regular verb "to learn; to study". "Kennenlernen" = to get to know, to meet.
+e: Ich muss für die Prüfung lernen. | I have to study for the exam.
+e: Aus Fehlern lernt man. | You learn from your mistakes.
+@ erlernen
+u: Inseparable verb "to learn, to acquire (a skill, trade, language)" (more formal than lernen).
+e: Eine Sprache zu erlernen braucht Zeit. | Learning a language takes time.
+e: Sie erlernt den Beruf der Köchin. | She's training as a cook.
+@ lerner
+u: Masculine noun "learner" (feminine Lernerin), used mostly in language teaching.
+e: Viele Lerner finden die Artikel schwer. | Many learners find the articles difficult.
+e: Die App hilft Lernern beim Wortschatz. | The app helps learners with vocabulary.
+@ verlernen
+u: Inseparable verb "to forget (how to do something), to unlearn".
+e: Radfahren verlernt man nicht. | You never forget how to ride a bike.
+e: Er hat das Lachen verlernt. | He has forgotten how to laugh.
+@ lernfaehig
+u: Adjective "able to learn, teachable".
+e: Das System ist lernfähig. | The system is capable of learning.
+e: Hunde sind sehr lernfähig. | Dogs learn very easily.
+@ fordern
+u: Regular verb "to demand, to call for; to challenge (someone)".
+e: Die Opposition fordert seinen Rücktritt. | The opposition is calling for his resignation.
+e: Die Arbeit fordert mich sehr. | The work is very demanding for me.
+@ forderung
+u: Feminine noun "demand, claim".
+e: Die Gewerkschaft stellt hohe Forderungen. | The union is making big demands.
+e: Die Firma hat offene Forderungen. | The company has outstanding claims.
+@ erfordern
+u: Inseparable verb "to require, to call for".
+e: Die Lage erfordert schnelles Handeln. | The situation calls for quick action.
+e: Der Job erfordert gute Englischkenntnisse. | The job requires good English.
+@ erforderlich
+u: Adjective "necessary, required" (formal).
+e: Für die Reise ist ein Pass erforderlich. | A passport is required for the trip.
+e: Falls erforderlich, rufen Sie uns an. | If necessary, give us a call.
+@ anforderung
+u: Feminine noun "requirement, demand; request".
+e: Die Anforderungen an Bewerber sind hoch. | The requirements for applicants are high.
+e: Auf Anforderung schicken wir Ihnen Infos. | We'll send you information on request.
+@ anfordern
+u: Separable verb "to request, to ask for, to order (formally)".
+e: Die Polizei forderte Verstärkung an. | The police requested backup.
+e: Sie können Unterlagen per E-Mail anfordern. | You can request documents by email.
+@ auffordern
+u: Separable verb "to ask, to request, to call upon (zu + dative)"; "zum Tanz auffordern" = to ask to dance.
+e: Die Polizei forderte die Leute auf, das Haus zu verlassen. | The police asked people to leave the building.
+e: Sie wurde aufgefordert, ihren Ausweis zu zeigen. | She was asked to show her ID.
+@ aufforderung
+u: Feminine noun "request, demand, invitation (to do something)".
+e: Ich habe eine Aufforderung zur Zahlung bekommen. | I've received a demand for payment.
+e: Auf Aufforderung des Lehrers stand er auf. | He stood up at the teacher's request.
+@ ueberfordern
+u: Inseparable verb "to overtax, to ask too much of"; "überfordert sein" = to be overwhelmed.
+e: Die Aufgabe überfordert die Kinder. | The task is too much for the children.
+e: Überfordere dich nicht! | Don't overdo it!
+@ herausfordern
+u: Separable verb "to challenge, to provoke".
+e: Fordere dein Glück nicht heraus! | Don't push your luck!
+e: Die Aufgabe fordert mich heraus. | The task challenges me.
+@ einfordern
+u: Separable verb "to demand, to call in (what one is owed)".
+e: Die Bürger fordern ihre Rechte ein. | Citizens are demanding their rights.
+e: Die Bank hat den Kredit eingefordert. | The bank has called in the loan.
+@ foerdern
+u: Regular verb "to promote, to support, to fund, to encourage; to extract (mining)".
+e: Das Projekt wird von der Stadt gefördert. | The project is funded by the city.
+e: In der Region wird Kohle gefördert. | Coal is mined in the region.
+@ befoerdern
+u: Inseparable verb "to promote (in rank); to transport, to carry".
+e: Der Zug befördert täglich 1.000 Menschen. | The train carries 1,000 people a day.
+e: Er wurde zum Direktor befördert. | He was promoted to director.
+@ befoerderung
+u: Feminine noun "promotion; transport, carriage".
+e: Sie feiert ihre Beförderung. | She's celebrating her promotion.
+e: Die Beförderung von Tieren ist nicht erlaubt. | Transporting animals is not allowed.
+@ foerderung
+u: Feminine noun "funding, support, promotion; extraction (mining)".
+e: Die Förderung von Kindern ist wichtig. | Supporting children is important.
+e: Sie hat eine Förderung für ihr Start-up bekommen. | She got funding for her start-up.
+@ zeichen
+u: Neuter noun "sign, signal, symbol, character". "Ein Zeichen setzen" = to send a signal.
+e: Er gab mir ein Zeichen. | He gave me a signal.
+e: Der Text hat 500 Zeichen. | The text has 500 characters.
+@ anzeichen
+u: Neuter noun "sign, indication, symptom".
+e: Das sind Anzeichen einer Grippe. | Those are signs of flu.
+e: Es gibt keine Anzeichen für einen Unfall. | There are no signs of an accident.
+@ zeichnen
+u: Regular verb "to draw; to mark; to sign (formal)".
+e: Kannst du ein Pferd zeichnen? | Can you draw a horse?
+e: Die Krankheit hat ihn gezeichnet. | The illness has left its mark on him.
+@ aufzeichnen
+u: Separable verb "to record; to draw, to sketch".
+e: Die Sendung wird aufgezeichnet. | The programme is being recorded.
+e: Er zeichnete den Weg auf einen Zettel auf. | He drew the way on a piece of paper.
+@ aufzeichnung
+u: Feminine noun "recording; notes (plural)".
+e: Ich habe meine Aufzeichnungen verloren. | I've lost my notes.
+e: Das ist eine Aufzeichnung vom Sonntag. | That's a recording from Sunday.
+@ zeichnung
+u: Feminine noun "drawing, sketch".
+e: Der Architekt zeigt uns die Zeichnungen. | The architect shows us the drawings.
+e: Die Zeichnung hängt im Flur. | The drawing hangs in the hall.
+@ bezeichnen
+u: Inseparable verb "to call, to describe (als = as); to denote".
+e: Man kann ihn als Genie bezeichnen. | You could call him a genius.
+e: Wie bezeichnet man das auf Deutsch? | What do you call that in German?
+@ bezeichnung
+u: Feminine noun "name, term, designation".
+e: Dafür gibt es keine deutsche Bezeichnung. | There's no German term for that.
+e: Die Bezeichnung auf der Packung ist falsch. | The label on the packet is wrong.
+@ bezeichnend
+u: Adjective "characteristic, typical, revealing (für = of)".
+e: Es ist bezeichnend, dass niemand kam. | It's telling that nobody came.
+e: Die Antwort war bezeichnend für die Firma. | The answer was typical of the company.
+@ ausgezeichnet
+u: Adjective "excellent, outstanding"; also the participle of auszeichnen ("awarded").
+e: Sie spricht ausgezeichnet Englisch. | She speaks excellent English.
+e: Ausgezeichnet, weiter so! | Excellent, keep it up!
+@ auszeichnen
+u: Separable verb "to award, to honour (mit = with); to distinguish; to price (goods)"; sich auszeichnen = to stand out.
+e: Sie wurde mit dem Nobelpreis ausgezeichnet. | She was awarded the Nobel Prize.
+e: Das Hotel zeichnet sich durch Ruhe aus. | The hotel stands out for its peace and quiet.
+@ auszeichnung
+u: Feminine noun "award, honour, distinction".
+e: Er hat die Prüfung mit Auszeichnung bestanden. | He passed the exam with distinction.
+e: Der Film erhielt mehrere Auszeichnungen. | The film received several awards.
+@ unterzeichnen
+u: Inseparable verb "to sign (formal: contracts, treaties)".
+e: Bitte unterzeichnen Sie hier. | Please sign here.
+e: Der Vertrag wurde 1990 unterzeichnet. | The treaty was signed in 1990.
+@ verzeichnen
+u: Inseparable verb "to record, to register, to note; to see (an increase/decrease)" (formal).
+e: Die Firma verzeichnet Rekordgewinne. | The company is posting record profits.
+e: Der Ort ist auf keiner Karte verzeichnet. | The place isn't marked on any map.
+@ verzeichnis
+u: Neuter noun "list, index, directory, register".
+e: Das Inhaltsverzeichnis steht am Anfang. | The table of contents is at the beginning.
+e: Die Datei ist im falschen Verzeichnis. | The file is in the wrong directory.
+@ abzeichnen
+u: Separable verb "to copy (a drawing); to initial"; sich abzeichnen = to emerge, to become apparent.
+e: Eine Krise zeichnet sich ab. | A crisis is looming.
+e: Der Chef muss das Formular abzeichnen. | The boss has to initial the form.
+@ zeichentrickfilm
+u: Masculine noun "cartoon, animated film".
+e: Der Zeichentrickfilm ist von Disney. | The cartoon is by Disney.
+e: Früher habe ich gern Zeichentrickfilme geschaut. | I used to love watching cartoons.
+@ rufen
+u: Irregular verb (rief, gerufen) "to call, to shout; to call for (a doctor, police)".
+e: Hast du mich gerufen? | Did you call me?
+e: Wir müssen die Polizei rufen. | We have to call the police.
+@ ruf
+u: Masculine noun "call, cry, shout; reputation".
+e: Das Hotel hat einen schlechten Ruf. | The hotel has a bad reputation.
+e: Man hörte einen Ruf um Hilfe. | A cry for help was heard.
+@ anrufen
+u: Separable irregular verb "to call, to phone, to ring" (+ accusative: Ich rufe dich an).
+e: Ruf mich an, wenn du ankommst. | Call me when you arrive.
+e: Hat jemand angerufen? | Did anyone call?
+@ anruf
+u: Masculine noun "(phone) call".
+e: Danke für Ihren Anruf. | Thank you for your call.
+e: Ich hatte drei Anrufe in Abwesenheit. | I had three missed calls.
+@ anrufer
+u: Masculine noun "caller" (feminine Anruferin).
+e: Der Anrufer hat aufgelegt. | The caller hung up.
+e: Die Anruferin war sehr freundlich. | The caller was very friendly.
+@ aufrufen
+u: Separable irregular verb "to call (a name, a patient); to call upon (zu = to); to open (website, file)".
+e: Rufen Sie die Webseite auf. | Open the website.
+e: Die Gewerkschaft ruft zum Streik auf. | The union is calling for a strike.
+@ aufruf
+u: Masculine noun "appeal, call; calling up (of a file, webpage)".
+e: Der Aufruf zur Spende war erfolgreich. | The appeal for donations was successful.
+e: Letzter Aufruf für Flug LH 123! | Last call for flight LH 123!
+@ abrufen
+u: Separable irregular verb "to call up, to retrieve (data); to call away".
+e: Die Daten können jederzeit abgerufen werden. | The data can be retrieved at any time.
+e: Er hat seine Bestleistung abgerufen. | He delivered his best performance.
+@ hervorrufen
+u: Separable irregular verb "to cause, to provoke, to evoke".
+e: Die Nachricht rief große Freude hervor. | The news caused great joy.
+e: Das Virus ruft Fieber hervor. | The virus causes fever.
+@ ausrufen
+u: Separable irregular verb "to exclaim, to cry out; to proclaim, to declare; to page (a person)".
+e: Die Republik wurde 1918 ausgerufen. | The republic was proclaimed in 1918.
+e: „Endlich!“, rief sie aus. | "Finally!" she exclaimed.
+@ ausrufezeichen
+u: Neuter noun "exclamation mark".
+e: Benutze nicht so viele Ausrufezeichen! | Don't use so many exclamation marks!
+e: Nach „Hallo“ kommt oft ein Ausrufezeichen. | "Hallo" is often followed by an exclamation mark.
+@ einberufen
+u: Separable irregular verb "to convene, to call (a meeting); to call up (for military service)".
+e: Er wurde zur Armee einberufen. | He was called up to the army.
+e: Der Chef hat eine Krisensitzung einberufen. | The boss called a crisis meeting.
+@ berufen
+u: Inseparable irregular verb "to appoint (zu = as)"; "sich berufen auf" + accusative = to refer to, to cite. Adjective "berufen" = qualified, called.
+e: Sie wurde zur Richterin berufen. | She was appointed a judge.
+e: Ich berufe mich auf unser Gespräch. | I'm referring to our conversation.
+@ beruf
+u: Masculine noun "occupation, profession, job". "Von Beruf" = by profession.
+e: Sie ist Ärztin von Beruf. | She's a doctor by profession.
+e: Ich liebe meinen Beruf. | I love my job.
+@ berufsschule
+u: Feminine noun "vocational school" (part of the German dual training system).
+e: Die Berufsschule ist Teil der Ausbildung. | Vocational school is part of the apprenticeship.
+e: In der Berufsschule lernt sie Buchhaltung. | She learns bookkeeping at vocational school.
+@ beruflich
+u: Adjective/adverb "professional(ly), work-related; on business".
+e: Wie geht es dir beruflich? | How are things at work?
+e: Er hat sich beruflich verändert. | He's changed jobs.
+@ berufung
+u: Feminine noun "appeal (legal); vocation, calling; appointment".
+e: Lehrerin ist für sie eine Berufung. | Teaching is her vocation.
+e: Die Berufung wurde abgelehnt. | The appeal was rejected.
+@ widerrufen
+u: Inseparable irregular verb "to revoke, to withdraw, to retract".
+e: Er hat sein Geständnis widerrufen. | He retracted his confession.
+e: Die Erlaubnis kann jederzeit widerrufen werden. | The permission can be revoked at any time.
+@ wahr
+u: Adjective "true, real". "Nicht wahr?" = isn't it?, right?; "wahr werden" = to come true.
+e: Du kommst doch, nicht wahr? | You're coming, aren't you?
+e: Sein Traum ist wahr geworden. | His dream came true.
+@ wahrheit
+u: Feminine noun "truth". "In Wahrheit" = in reality.
+e: In Wahrheit hatte er keine Ahnung. | In reality he had no idea.
+e: Die Wahrheit kommt immer ans Licht. | The truth always comes out.
+@ wahrlich
+u: Adverb "truly, really, indeed" (literary/emphatic).
+e: Das ist wahrlich ein Meisterwerk. | That's truly a masterpiece.
+e: Es war wahrlich nicht leicht. | It really wasn't easy.
+@ wahrscheinlich-adv
+u: Adverb "probably, likely".
+e: Wahrscheinlich hast du recht. | You're probably right.
+e: Morgen regnet es wahrscheinlich. | It'll probably rain tomorrow.
+@ hoechstwahrscheinlich
+u: Adverb "most probably, in all likelihood".
+e: Er hat höchstwahrscheinlich den Zug verpasst. | He's most likely missed the train.
+e: Das Spiel wird höchstwahrscheinlich abgesagt. | The match will most probably be cancelled.
+@ wahrzeichen
+u: Neuter noun "landmark, emblem, symbol (of a city)".
+e: Der Kölner Dom ist das Wahrzeichen der Stadt. | Cologne Cathedral is the city's landmark.
+e: Der Eiffelturm ist ein bekanntes Wahrzeichen. | The Eiffel Tower is a famous landmark.
+@ vergessen
+u: Irregular verb (vergaß, vergessen; vergisst) "to forget; to leave behind". "Vergiss es!" = forget it!
+e: Vergiss nicht, Milch zu kaufen! | Don't forget to buy milk!
+e: Ich habe meinen Schirm im Bus vergessen. | I left my umbrella on the bus.
+@ vergesslich
+u: Adjective "forgetful".
+e: Im Alter wird man vergesslich. | You get forgetful as you get older.
+e: Sei nicht so vergesslich! | Don't be so forgetful!
+@ unvergesslich
+u: Adjective "unforgettable".
+e: Die Reise war unvergesslich. | The trip was unforgettable.
+e: Es war ein unvergesslicher Moment. | It was an unforgettable moment.
+@ angst
+u: Feminine noun "fear, anxiety". "Angst haben vor" + dative = to be afraid of; "Angst um" + accusative = worried about.
+e: Keine Angst, ich helfe dir. | Don't worry, I'll help you.
+e: Sie hat Angst um ihren Sohn. | She's worried about her son.
+@ aengstlich
+u: Adjective "anxious, fearful, timid".
+e: Er schaute sich ängstlich um. | He looked around anxiously.
+e: Ängstliche Hunde beißen manchmal. | Fearful dogs sometimes bite.
+@ beaengstigend
+u: Adjective "frightening, alarming".
+e: Die Zahlen sind beängstigend hoch. | The figures are alarmingly high.
+e: Das Geräusch war beängstigend. | The noise was frightening.
+@ verlieren
+u: Irregular verb (verlor, verloren) "to lose".
+e: Wir haben das Spiel verloren. | We lost the match.
+e: Du hast nichts zu verlieren. | You've got nothing to lose.
+@ verloren
+u: Adjective/participle "lost". "Verloren gehen" = to get lost (of things).
+e: Der Brief ist verloren gegangen. | The letter got lost.
+e: Alles ist verloren. | All is lost.
+@ verlust
+u: Masculine noun "loss".
+e: Die Firma macht Verluste. | The company is making losses.
+e: Der Verlust seiner Frau hat ihn verändert. | Losing his wife changed him.
+@ verlierer
+u: Masculine noun "loser" (feminine Verliererin).
+e: Er ist ein schlechter Verlierer. | He's a bad loser.
+e: Die Verlierer der Krise sind die Armen. | The poor are the losers of the crisis.
+@ gelingen
+u: Irregular verb with sein (gelang, gelungen) "to succeed, to work out"; impersonal with dative: "Es gelingt mir" = I manage to.
+e: Es ist mir gelungen, ihn zu überzeugen. | I managed to convince him.
+e: Das Experiment ist gelungen. | The experiment was a success.
+@ misslingen
+u: Irregular verb with sein (misslang, misslungen) "to fail, to go wrong" (opposite of gelingen).
+e: Der Fluchtversuch misslang. | The escape attempt failed.
+e: Der Kuchen ist mir misslungen. | My cake didn't turn out well.
+@ nutzen
+u: Regular verb "to use, to make use of; to be of use (dative)". In the south also nützen.
+e: Nutze deine Chance! | Make the most of your chance!
+e: Wir nutzen die Sonne für Strom. | We use the sun to make electricity.
+@ nuetzen
+u: Regular verb "to be of use, to help (+ dative)"; "Was nützt das?" = what's the use?
+e: Es nützt nichts, sich zu ärgern. | There's no point getting angry.
+e: Die Tipps haben mir viel genützt. | The tips were very useful to me.
+@ unnuetz
+u: Adjective "useless, pointless, needless".
+e: Mach dir keine unnützen Sorgen. | Don't worry needlessly.
+e: Er fühlt sich unnütz. | He feels useless.
+@ nutzen-noun
+u: Masculine noun "benefit, use, advantage". "Von Nutzen sein" = to be of use.
+e: Das ist für uns von großem Nutzen. | That's of great benefit to us.
+e: Er zieht Nutzen aus der Situation. | He benefits from the situation.
+@ nuetzlich
+u: Adjective "useful, helpful".
+e: Das Wörterbuch ist sehr nützlich. | The dictionary is very useful.
+e: Kann ich mich nützlich machen? | Can I make myself useful?
+@ nutzlos
+u: Adjective "useless, futile".
+e: Es ist nutzlos, mit ihm zu streiten. | It's pointless arguing with him.
+e: Ohne Akku ist das Handy nutzlos. | Without a battery the phone is useless.
+@ benutzen
+u: Inseparable verb "to use" (in the south also benützen).
+e: Benutz bitte ein Messer. | Please use a knife.
+e: Er benutzt sie nur. | He's just using her.
+@ benutzer
+u: Masculine noun "user" (feminine Benutzerin).
+e: Geben Sie Ihren Benutzernamen ein. | Enter your username.
+e: Die Software ist benutzerfreundlich. | The software is user-friendly.
+@ benutzung
+u: Feminine noun "use, usage".
+e: Vor der Benutzung bitte schütteln. | Shake before use.
+e: Die Benutzung der Toilette kostet 50 Cent. | Use of the toilet costs 50 cents.
+@ nutzer
+u: Masculine noun "user" (feminine Nutzerin; common for internet and services).
+e: Die Nutzer beschweren sich über Werbung. | The users are complaining about ads.
+e: Neue Nutzer bekommen einen Rabatt. | New users get a discount.
+@ nutzung
+u: Feminine noun "use, utilisation".
+e: Die private Nutzung des Dienstwagens ist erlaubt. | Private use of the company car is permitted.
+e: Die Nutzung erneuerbarer Energie steigt. | The use of renewable energy is rising.
+@ ausnutzen
+u: Separable verb "to take advantage of, to exploit; to make the most of".
+e: Wir sollten das gute Wetter ausnutzen. | We should make the most of the good weather.
+e: Er hat ihre Gutmütigkeit ausgenutzt. | He took advantage of her good nature.
+@ binden
+u: Irregular verb (band, gebunden) "to tie, to bind"; sich binden = to commit oneself.
+e: Sie bindet sich die Haare zusammen. | She ties her hair back.
+e: Er will sich noch nicht binden. | He doesn't want to commit yet.
+@ unterbinden
+u: Inseparable irregular verb "to stop, to prevent, to put a stop to".
+e: Der Lehrer hat den Streit sofort unterbunden. | The teacher put a stop to the fight at once.
+e: Spam soll unterbunden werden. | Spam is to be prevented.
+@ einbinden
+u: Separable irregular verb "to involve, to integrate, to include; to bind (book)".
+e: Die Eltern werden in die Entscheidung eingebunden. | The parents are involved in the decision.
+e: Das Video ist in die Webseite eingebunden. | The video is embedded in the website.
+@ verbinden
+u: Inseparable irregular verb "to connect, to link, to combine; to bandage; to put through (phone)".
+e: Ich verbinde Sie mit Frau Schmidt. | I'll put you through to Ms Schmidt.
+e: Der Arzt verbindet die Wunde. | The doctor bandages the wound.
+@ verbindung
+u: Feminine noun "connection, link; combination; (chemical) compound". "In Verbindung bleiben" = to stay in touch.
+e: Lass uns in Verbindung bleiben. | Let's stay in touch.
+e: Es gibt eine direkte Verbindung nach Paris. | There's a direct connection to Paris.
+@ verbindlich
+u: Adjective "binding, obligatory; friendly, obliging".
+e: Die Regeln sind für alle verbindlich. | The rules are binding on everyone.
+e: Er hat eine sehr verbindliche Art. | He has a very obliging manner.
+@ unverbindlich
+u: Adjective "non-binding, without obligation; noncommittal".
+e: Fragen Sie unverbindlich an! | Enquire without obligation!
+e: Seine Antwort war unverbindlich. | His answer was noncommittal.
+@ verbindlichkeit
+u: Feminine noun "obligation, liability (plural: debts); binding nature".
+e: Er kann seine Verbindlichkeiten nicht bezahlen. | He can't pay his debts.
+e: Die Verbindlichkeit des Vertrags ist umstritten. | Whether the contract is binding is disputed.
+@ bindung
+u: Feminine noun "bond, tie, relationship; commitment; (ski) binding".
+e: Er hat Angst vor einer festen Bindung. | He's afraid of commitment.
+e: Die Bindung am Ski ist kaputt. | The ski binding is broken.
+@ bund
+u: Masculine noun "federation, the federal government; union, alliance; waistband". Neuter "das Bund" = bunch.
+e: Der Bund und die Länder streiten über Geld. | The federal government and the states are arguing about money.
+e: Ein Bund Petersilie, bitte. | A bunch of parsley, please.
+@ verbuenden
+u: Inseparable verb "sich verbünden" = to form an alliance, to team up (mit = with).
+e: Die Kinder verbündeten sich gegen den Lehrer. | The kids teamed up against the teacher.
+e: Er hat sich mit seinem Rivalen verbündet. | He's joined forces with his rival.
+@ verbuendete
+u: Masculine noun declined like an adjective "ally" (ein Verbündeter, die Verbündete).
+e: Die Verbündeten haben den Krieg gewonnen. | The Allies won the war.
+e: Sie ist meine engste Verbündete. | She's my closest ally.
+@ buendnis
+u: Neuter noun "alliance, coalition, pact".
+e: Die NATO ist ein militärisches Bündnis. | NATO is a military alliance.
+e: Die Parteien bilden ein Bündnis. | The parties are forming a coalition.
+@ verbunden
+u: Adjective/participle "connected, linked; attached (emotionally); obliged". "Falsch verbunden" = wrong number.
+e: Entschuldigung, falsch verbunden. | Sorry, wrong number.
+e: Das ist mit hohen Kosten verbunden. | That involves high costs.
+@ bundesrepublik
+u: Feminine noun "federal republic"; "die Bundesrepublik (Deutschland)" = the Federal Republic of Germany, BRD.
+e: Die Bundesrepublik hat 16 Bundesländer. | The Federal Republic has 16 states.
+e: Er lebt seit 1990 in der Bundesrepublik. | He has lived in Germany since 1990.
+@ bundeskanzler
+u: Masculine noun "Federal Chancellor (head of government in Germany and Austria)"; feminine Bundeskanzlerin.
+e: Die Bundeskanzlerin hielt eine Rede. | The Chancellor gave a speech.
+e: Der Bundeskanzler wird vom Bundestag gewählt. | The Chancellor is elected by the Bundestag.
+@ bundeswehr
+u: Feminine noun "the German armed forces".
+e: Die Bundeswehr hilft beim Hochwasser. | The army is helping with the floods.
+e: Seine Tochter ist Soldatin bei der Bundeswehr. | His daughter is a soldier in the German army.
+@ bundesrat
+u: Masculine noun "Bundesrat (the chamber representing the federal states)".
+e: Im Bundesrat sitzen Vertreter der Länder. | Representatives of the states sit in the Bundesrat.
+e: Der Bundesrat hat das Gesetz gestoppt. | The Bundesrat blocked the law.
+@ bundesliga
+u: Feminine noun "Bundesliga (German national league, especially football)".
+e: Bayern München ist Tabellenführer der Bundesliga. | Bayern Munich are top of the Bundesliga.
+e: Am Samstag läuft die Bundesliga im Radio. | On Saturday the Bundesliga is on the radio.
+@ bundesamt
+u: Neuter noun "federal office/agency".
+e: Das Bundesamt für Migration prüft den Antrag. | The Federal Office for Migration is reviewing the application.
+e: Er arbeitet bei einem Bundesamt in Bonn. | He works at a federal agency in Bonn.
+@ bundesministerium
+u: Neuter noun "federal ministry".
+e: Das Bundesministerium für Gesundheit warnt vor dem Virus. | The Federal Ministry of Health is warning about the virus.
+e: Sie arbeitet im Bundesministerium der Finanzen. | She works at the Federal Ministry of Finance.
+@ band
+u: Neuter noun "ribbon, band, tape; (figurative) bond, tie"; plural Bänder. "Am laufenden Band" = continuously. Der Band = volume (book).
+e: Er macht am laufenden Band Fehler. | He makes one mistake after another.
+e: Das Buch hat drei Bände. | The book has three volumes.
+@ band-noun
+u: Feminine noun "band (music group)", pronounced as in English; plural Bands.
+e: Er spielt Gitarre in einer Band. | He plays guitar in a band.
+e: Die Band hat ein neues Album. | The band has a new album.
+@ bande
+u: Feminine noun "gang; (colloquial, affectionate) bunch, lot; (sport) boards, cushion".
+e: Die Bande wurde endlich gefasst. | The gang was finally caught.
+e: Ihr seid eine lustige Bande! | You're a funny bunch!
+@ verband
+u: Masculine noun "association, federation; bandage, dressing".
+e: Die Krankenschwester wechselt den Verband. | The nurse changes the dressing.
+e: Der Verband vertritt die Interessen der Ärzte. | The association represents doctors' interests.
+@ armband
+u: Neuter noun "bracelet; watch strap".
+e: Das Armband meiner Uhr ist gerissen. | My watch strap snapped.
+e: Er schenkte ihr ein Armband. | He gave her a bracelet.
+@ bandbreite
+u: Feminine noun "range, spectrum; bandwidth".
+e: Das Programm bietet eine breite Bandbreite an Kursen. | The programme offers a wide range of courses.
+e: Für Videos braucht man viel Bandbreite. | Video needs a lot of bandwidth.
+@ bundesverband
+u: Masculine noun "federal association (national umbrella organisation)".
+e: Der Bundesverband der Verbraucherzentralen warnt. | The Federation of Consumer Organisations is issuing a warning.
+e: Der Bundesverband hat 50.000 Mitglieder. | The federal association has 50,000 members.
+@ landesverband
+u: Masculine noun "regional/state association (branch at federal-state level)".
+e: Der Landesverband Bayern hat abgestimmt. | The Bavarian state branch has voted.
+e: Sie ist Vorsitzende des Landesverbands. | She's chair of the state association.
+@ koenig
+u: Masculine noun "king". "Der Kunde ist König" = the customer is always right.
+e: Der Kunde ist König. | The customer is king.
+e: Im Schach muss man den König schützen. | In chess you have to protect the king.
+@ koenigin
+u: Feminine noun "queen".
+e: Die Königin regierte 70 Jahre. | The queen reigned for 70 years.
+e: Sie ist die Königin des Balls. | She's the belle of the ball.
+@ koeniglich
+u: Adjective/adverb "royal, regal; (colloquial) royally, hugely".
+e: Wir haben uns königlich amüsiert. | We had a fantastic time.
+e: Die königliche Familie zeigt sich auf dem Balkon. | The royal family appears on the balcony.
+@ koenigreich
+u: Neuter noun "kingdom".
+e: Schweden ist ein Königreich. | Sweden is a kingdom.
+e: Er herrschte über ein großes Königreich. | He ruled over a large kingdom.
+@ rolle
+u: Feminine noun "role, part; roll". "Eine Rolle spielen" = to matter, to play a part.
+e: Das spielt keine Rolle. | That doesn't matter.
+e: Eine Rolle Klopapier, bitte. | A roll of toilet paper, please.
+@ rollen
+u: Regular verb with sein (movement) "to roll"; with haben "to roll something".
+e: Die Tränen rollten ihr über die Wangen. | Tears rolled down her cheeks.
+e: Er rollte das Fass in den Keller. | He rolled the barrel into the cellar.
+@ roller
+u: Masculine noun "scooter (kick scooter or motor scooter)".
+e: Sie fährt mit dem Roller zur Arbeit. | She rides her scooter to work.
+e: E-Roller stehen überall in der Stadt. | E-scooters are everywhere in the city.
+@ hauptrolle
+u: Feminine noun "leading role, lead; main part".
+e: Sie spielt die Hauptrolle im neuen Film. | She plays the lead in the new film.
+e: Geld spielt dabei die Hauptrolle. | Money plays the main part in this.
+@ rollstuhl
+u: Masculine noun "wheelchair".
+e: Der Bahnhof ist rollstuhlgerecht. | The station is wheelchair-accessible.
+e: Nach dem Unfall braucht sie einen Rollstuhl. | Since the accident she needs a wheelchair.
+@ rollenspiel
+u: Neuter noun "role play; role-playing game".
+e: Wir üben das Gespräch im Rollenspiel. | We practise the conversation in a role play.
+e: Er spielt gern Rollenspiele am Computer. | He likes playing role-playing games on the computer.
+@ kontrolle
+u: Feminine noun "control; check, inspection". "Unter Kontrolle" = under control.
+e: Die Feuerwehr hat den Brand unter Kontrolle. | The fire brigade has the fire under control.
+e: An der Grenze gibt es Kontrollen. | There are checks at the border.
+@ kontrollieren
+u: Regular verb "to check, to inspect; to control". Careful: usually means "to check", not "to control".
+e: Kontrollier bitte meine Rechnung. | Please check my calculation.
+e: Die Polizei kontrolliert die Ausweise. | The police are checking IDs.
+@ komplett
+u: Adjective/adverb "complete(ly), total(ly)".
+e: Ich habe es komplett vergessen. | I completely forgot.
+e: Die Sammlung ist jetzt komplett. | The collection is now complete.
