@@ -625,7 +625,7 @@ e: Der Drucker hat einen eingebauten Scanner. | The printer has a built-in scann
 e: Am Flughafen geht man durch einen Körperscanner. | At the airport you go through a body scanner.
 @ thermisch
 u: Adjective "thermal".
-e: Das Kraftwerk erzeugt thermische Energie. | The power station generates thermal energy.
+e: Die Anlage nutzt thermische Solarenergie. | The system uses solar thermal energy.
 e: Das Material hat eine gute thermische Isolierung. | The material has good thermal insulation.
 @ therme
 u: Feminine noun "thermal baths, spa".
