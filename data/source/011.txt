@@ -1,6 +1,7 @@
 #- Berlin, ins, Sachsen, Niedersachsen, sächsisch, Liechtenstein, Rechter, Gerechter, Junges, Besonderes, Laufen, plätzen, Camp, Fingerna, Verhungern, bürgern, Beliebt, Geliebter, schmeissen
 # root=Arbeit | theme=Trabajo y economía
 die Arbeit|n|work, job|Ich fahre mit dem Rad zur **Arbeit**.|I cycle to work.|💼
+ausarbeiten|v|to work out, to draw up|Wir **arbeiten** einen Plan **aus**.|We're drawing up a plan.|
 die Mitarbeit|n|cooperation, collaboration|Vielen Dank für Ihre **Mitarbeit**.|Thank you for your cooperation.|
 der Arbeitstag|n|working day|Das war ein langer **Arbeitstag**.|That was a long working day.|
 arbeiten|v|to work|Sie **arbeitet** als Krankenschwester.|She works as a nurse.|
@@ -75,6 +76,7 @@ naheliegend|adj|obvious|Die Lösung ist **naheliegend**.|The solution is obvious
 beinahe|adv|almost, nearly|Ich hätte **beinahe** den Zug verpasst.|I nearly missed the train.|
 # root=sicher | theme=Sociedad, política y ley
 sicher|adj|safe; sure, certain|Bist du dir **sicher**?|Are you sure?|🔒
+verunsichern|v|to unsettle|Die Nachricht hat viele **verunsichert**.|The news unsettled many people.|
 absichern|v|to safeguard, to secure|Wir müssen uns finanziell **absichern**.|We need to protect ourselves financially.|
 die Sicherheit|n|safety, security|Ihre **Sicherheit** ist uns wichtig.|Your safety is important to us.|
 sicherlich|adv|certainly, surely|Das ist **sicherlich** richtig.|That's certainly right.|
@@ -129,6 +131,8 @@ das Kennwort|n|password|Bitte geben Sie Ihr **Kennwort** ein.|Please enter your 
 solcher|pron|such|Mit **solchen** Leuten rede ich nicht.|I don't talk to people like that.|
 # root=setzen | theme=Acciones cotidianas
 setzen|v|to put, to set; (sich) to sit down|Bitte **setzen** Sie sich!|Please sit down!|🪑
+die Durchsetzung|n|enforcement|Die **Durchsetzung** der Regeln ist schwierig.|Enforcing the rules is difficult.|
+festsetzen|v|to fix, to set|Der Preis wurde **festgesetzt**.|The price was fixed.|
 der Vorgesetzte|n|superior, boss|Er ist mein **Vorgesetzter**.|He's my superior.|
 aufsetzen|v|to put on; to draft|**Setz** deine Mütze **auf**!|Put your hat on!|
 ansetzen|v|to schedule; to start|Der Termin wurde für Montag **angesetzt**.|The appointment was scheduled for Monday.|

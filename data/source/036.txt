@@ -239,6 +239,7 @@ respektlos|adj|disrespectful|Das war **respektlos**.|That was disrespectful.|
 # root=streiten | theme=Personas y relaciones
 streiten|v|to argue, to quarrel|Die Kinder **streiten** sich ständig.|The children are always arguing.|
 der Streit|n|argument, quarrel|Sie hatten einen großen **Streit**.|They had a big argument.|
+die Streitigkeit|n|dispute|Es gab **Streitigkeiten** unter den Erben.|There were disputes among the heirs.|
 bestreiten|v|to deny; to pay for|Er **bestreitet** die Vorwürfe.|He denies the accusations.|
 umstritten|adj|controversial|Das Thema ist sehr **umstritten**.|The topic is very controversial.|
 unbestritten|adj|undisputed|Er ist der **unbestrittene** Star.|He's the undisputed star.|

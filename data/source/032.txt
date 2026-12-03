@@ -99,10 +99,12 @@ mehrheitlich|adv|by a majority|Der Vorschlag wurde **mehrheitlich** angenommen.|
 nimmermehr|adv|nevermore|Das tue ich **nimmermehr**!|I'll never do that again!|
 # root=schreiben | theme=Comunicación y lenguaje
 schreiben|v|to write|Ich **schreibe** einen Brief.|I'm writing a letter.|✍️
+die Schreibweise|n|spelling|Die **Schreibweise** ist falsch.|The spelling is wrong.|
 verschreiben|v|to prescribe|Der Arzt hat mir Tabletten **verschrieben**.|The doctor prescribed me tablets.|
 das Schreiben|n|letter; writing|Wir haben Ihr **Schreiben** erhalten.|We've received your letter.|
 der Schreibtisch|n|desk|Das Buch liegt auf dem **Schreibtisch**.|The book is on the desk.|
 die Schrift|n|writing, script; font|Ich kann deine **Schrift** nicht lesen.|I can't read your writing.|
+die Aufschrift|n|inscription, label|Was steht auf der **Aufschrift**?|What does the label say?|
 schriftlich|adj|written, in writing|Bitte antworten Sie **schriftlich**.|Please reply in writing.|
 die Unterschrift|n|signature|Hier fehlt Ihre **Unterschrift**.|Your signature is missing here.|
 unterschreiben|v|to sign|Bitte **unterschreiben** Sie hier.|Please sign here.|
@@ -140,6 +142,7 @@ unsterblich|adj|immortal|Er hat sich **unsterblich** verliebt.|He fell madly in 
 versterben|v|to pass away|Sie ist im Alter von 90 Jahren **verstorben**.|She passed away at the age of 90.|
 # root=wenden | theme=Acciones cotidianas
 wenden|v|to turn; (sich) to turn to|Bitte **wenden** Sie sich an die Information.|Please contact the information desk.|
+die Zuwendung|n|attention, affection; grant|Kinder brauchen viel **Zuwendung**.|Children need a lot of affection.|
 zuwenden|v|to turn towards|Sie **wandte** sich dem Kind **zu**.|She turned to the child.|
 verwenden|v|to use|Welches Programm **verwendest** du?|Which program do you use?|
 die Verwendung|n|use|Die **Verwendung** ist einfach.|It's easy to use.|

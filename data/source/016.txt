@@ -33,6 +33,7 @@ eben|adj|flat, level; just (now)|Er ist **eben** gegangen.|He's just left.|
 die Ebene|n|level; plain|Auf politischer **Ebene** passiert wenig.|Little is happening at the political level.|
 # root=heben | theme=Acciones cotidianas
 heben|v|to lift, to raise|Ich kann die Kiste nicht **heben**.|I can't lift the box.|🏋️
+die Aufhebung|n|lifting, abolition|Die **Aufhebung** der Maßnahmen wurde beschlossen.|The lifting of the measures was decided.|
 erheben|v|to raise; to levy|Die Stadt **erhebt** eine neue Steuer.|The city is levying a new tax.|
 die Erhebung|n|survey; elevation; levy|Laut einer **Erhebung** wächst die Bevölkerung.|According to a survey the population is growing.|
 aufheben|v|to pick up; to keep; to cancel|**Heb** das Papier vom Boden **auf**!|Pick the paper up off the floor!|
@@ -67,6 +68,7 @@ die Erscheinung|n|appearance, phenomenon|Das ist eine seltene **Erscheinung**.|T
 anscheinend|adv|apparently|**Anscheinend** ist niemand zu Hause.|Apparently nobody is at home.|
 scheinbar|adv|seemingly|Das Problem ist nur **scheinbar** einfach.|The problem is only seemingly simple.|
 der Schein|n|light; appearance; banknote; certificate|Der **Schein** trügt.|Appearances are deceptive.|
+der Anschein|n|appearance|Es hat den **Anschein**, als ob er schläft.|It looks as if he's asleep.|
 der Gutschein|n|voucher|Ich schenke dir einen **Gutschein**.|I'm giving you a voucher.|🎟️
 der Sonnenschein|n|sunshine|Wir genießen den **Sonnenschein**.|We're enjoying the sunshine.|
 bescheinigen|v|to certify|Der Arzt hat mir die Krankheit **bescheinigt**.|The doctor certified my illness.|

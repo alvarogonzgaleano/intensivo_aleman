@@ -17,6 +17,7 @@ der Schlafsack|n|sleeping bag|Nimm deinen **Schlafsack** mit.|Bring your sleepin
 # root=fliehen | theme=Sociedad, política y ley
 fliehen|v|to flee|Sie sind vor dem Krieg **geflohen**.|They fled from the war.|
 die Flucht|n|escape, flight|Die **Flucht** war gefährlich.|The escape was dangerous.|
+geflüchtet|adj|fled, refugee|Die **geflüchteten** Familien brauchen Hilfe.|The families who fled need help.|
 flüchten|v|to flee|Die Familie **flüchtete** nach Deutschland.|The family fled to Germany.|
 der Flüchtling|n|refugee|Die Stadt nimmt **Flüchtlinge** auf.|The city takes in refugees.|
 die Flüchtlingspolitik|n|refugee policy|Die **Flüchtlingspolitik** ist umstritten.|Refugee policy is controversial.|

@@ -25,6 +25,7 @@ die Bürgermeisterin|n|mayor (female)|Die **Bürgermeisterin** hält eine Rede.|
 die Bürgschaft|n|guarantee, surety|Die Eltern übernehmen die **Bürgschaft**.|The parents are acting as guarantors.|
 # root=achten | theme=Pensamiento y percepción
 achten|v|to pay attention; to respect|**Achte** auf den Verkehr!|Watch the traffic!|
+erachten|v|to consider|Ich **erachte** das als notwendig.|I consider that necessary.|
 die Achtung|n|attention; respect|**Achtung**, Stufe!|Mind the step!|⚠️
 beachten|v|to observe, to note|Bitte **beachten** Sie die Regeln.|Please observe the rules.|
 die Beachtung|n|attention, notice|Das Projekt fand viel **Beachtung**.|The project attracted a lot of attention.|
@@ -152,6 +153,7 @@ die Einstufung|n|classification; placement|Die **Einstufung** erfolgt nach einem
 stufenweise|adv|gradually, in stages|Die Regeln werden **stufenweise** gelockert.|The rules are being relaxed in stages.|
 # root=sperren | theme=Acciones cotidianas
 sperren|v|to block, to close|Die Straße ist **gesperrt**.|The road is closed.|🚫
+die Sperrung|n|closure|Die **Sperrung** der Brücke dauert bis Mai.|The bridge closure lasts until May.|
 einsperren|v|to lock up|Der Hund wurde **eingesperrt**.|The dog was locked up.|
 die Sperre|n|barrier; ban|Der Spieler bekommt eine **Sperre**.|The player gets a ban.|
 absperren|v|to cordon off; to lock|Die Polizei hat den Platz **abgesperrt**.|The police cordoned off the square.|
@@ -190,6 +192,7 @@ das Wagnis|n|venture, risk|Das ist ein großes **Wagnis**.|That's a big risk.|
 gewagt|adj|daring, risky|Das ist eine **gewagte** These.|That's a daring thesis.|
 # root=wägen | theme=Pensamiento y percepción
 erwägen|v|to consider|Wir **erwägen** einen Umzug.|We're considering a move.|
+die Erwägung|n|consideration|Wir ziehen es in **Erwägung**.|We're considering it.|
 abwägen|v|to weigh up|Man muss Vor- und Nachteile **abwägen**.|You have to weigh up the pros and cons.|
 die Waage|n|scales|Ich stelle mich auf die **Waage**.|I'm getting on the scales.|⚖️
 # root=Wagen | theme=Movimiento y viajes

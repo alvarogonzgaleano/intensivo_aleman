@@ -81,6 +81,7 @@ bar|adv|in cash|Zahlen Sie **bar** oder mit Karte?|Are you paying cash or by car
 eifersüchtig|adj|jealous|Er ist **eifersüchtig** auf seinen Bruder.|He's jealous of his brother.|
 die Eifersucht|n|jealousy|Die **Eifersucht** macht ihn krank.|Jealousy is making him ill.|
 der Eifer|n|zeal, eagerness|Er arbeitet mit großem **Eifer**.|He works with great zeal.|
+eifrig|adj|eager, keen|Sie ist eine **eifrige** Schülerin.|She's a keen pupil.|
 # root=Neid | theme=Emociones y carácter
 der Neid|n|envy|Das ist nur **Neid**.|That's just envy.|
 neidisch|adj|envious|Ich bin **neidisch** auf dich.|I'm envious of you.|
@@ -95,6 +96,7 @@ faul|adj|lazy; rotten|Sei nicht so **faul**!|Don't be so lazy!|🦥
 die Faulheit|n|laziness|Seine **Faulheit** ärgert mich.|His laziness annoys me.|
 # root=frech | theme=Emociones y carácter
 frech|adj|cheeky|Sei nicht **frech**!|Don't be cheeky!|😜
+die Frechheit|n|cheek, impudence|So eine **Frechheit**!|What a cheek!|
 # root=niesen | theme=Cuerpo y salud
 niesen|v|to sneeze|Ich muss ständig **niesen**.|I keep sneezing.|🤧
 # root=schwitzen | theme=Cuerpo y salud

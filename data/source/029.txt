@@ -83,6 +83,7 @@ die Norm|n|norm, standard|Das entspricht nicht der **Norm**.|That doesn't meet t
 enorm|adj|enormous|Der Druck ist **enorm**.|The pressure is enormous.|
 # root=Amt | theme=Sociedad, política y ley
 das Amt|n|office; authority|Er muss aufs **Amt**.|He has to go to the authorities.|
+amtierend|adj|incumbent, reigning|Sie ist die **amtierende** Weltmeisterin.|She's the reigning world champion.|
 amtlich|adj|official|Das ist jetzt **amtlich**.|That's official now.|
 der Beamte|n|civil servant, official|Mein Vater ist **Beamter**.|My father is a civil servant.|
 die Beamtin|n|civil servant (female)|Die **Beamtin** prüft den Pass.|The official checks the passport.|
@@ -145,6 +146,7 @@ der Arbeitskollege|n|colleague, workmate|Ich gehe mit meinen **Arbeitskollegen**
 das Kollegium|n|staff (of teachers)|Das **Kollegium** trifft sich montags.|The staff meet on Mondays.|
 # root=Organisation | theme=Sociedad, política y ley
 die Organisation|n|organisation|Sie arbeitet für eine internationale **Organisation**.|She works for an international organisation.|
+organisatorisch|adj|organisational|Es gab **organisatorische** Probleme.|There were organisational problems.|
 organisch|adj|organic|Das ist **organischer** Abfall.|That's organic waste.|
 der Organismus|n|organism|Der menschliche **Organismus** ist komplex.|The human organism is complex.|
 organisieren|v|to organise|Wer **organisiert** die Party?|Who's organising the party?|

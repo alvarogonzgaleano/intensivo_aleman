@@ -40,10 +40,13 @@ schnellstmöglich|adv|as quickly as possible|Bitte antworten Sie **schnellstmög
 der Schnellzug|n|express train|Wir nehmen den **Schnellzug** nach Hamburg.|We're taking the express train to Hamburg.|
 # root=fallen | theme=Movimiento y viajes
 fallen|v|to fall|Das Glas ist auf den Boden **gefallen**.|The glass fell on the floor.|🍂
+auffallend|adj|striking|Sie ist **auffallend** schön.|She's strikingly beautiful.|
+dergleichen|pron|such things, the like|Ich habe nie **dergleichen** gesehen.|I've never seen anything like it.|
 durchfallen|v|to fail (an exam)|Er ist durch die Prüfung **durchgefallen**.|He failed the exam.|
 wegfallen|v|to be dropped, to cease|Die Gebühr **fällt** ab Januar **weg**.|The fee will be dropped from January.|
 der Fall|n|case; fall|In diesem **Fall** hast du recht.|In this case you're right.|
 falls|conj|in case, if|**Falls** es regnet, bleiben wir zu Hause.|If it rains, we'll stay home.|
+andernfalls|adv|otherwise|Beeil dich, **andernfalls** verpassen wir den Zug.|Hurry up, otherwise we'll miss the train.|
 ebenfalls|adv|likewise, also|Er war **ebenfalls** eingeladen.|He was also invited.|
 gefallen|v|to please (gefällt mir = I like)|Das Kleid **gefällt** mir.|I like the dress.|👗
 der Gefallen|n|favour|Kannst du mir einen **Gefallen** tun?|Can you do me a favour?|
@@ -70,6 +73,9 @@ fällen|v|to fell; to make (a decision)|Wir müssen eine Entscheidung **fällen*
 die Falle|n|trap|Die Maus ist in die **Falle** gegangen.|The mouse walked into the trap.|🪤
 # root=führen | theme=Trabajo y economía
 führen|v|to lead; to run (business)|Sie **führt** ein kleines Hotel.|She runs a small hotel.|
+durchgeführt|adj|carried out|Die **durchgeführten** Tests waren negativ.|The tests carried out were negative.|
+zuführen|v|to supply, to feed|Dem Körper Wasser **zuführen**.|Supply the body with water.|
+überführen|v|to convict; to transfer|Der Täter wurde **überführt**.|The culprit was convicted.|
 die Führung|n|leadership; guided tour; lead|Um zwei gibt es eine **Führung** durchs Museum.|There's a guided tour of the museum at two.|
 der Führer|n|leader; guide|Der **Führer** zeigte uns die Burg.|The guide showed us the castle.|
 führend|adj|leading|Die Firma ist **führend** im Bereich Solar.|The company is a leader in solar.|
@@ -90,6 +96,7 @@ die Entführung|n|kidnapping, hijacking|Die **Entführung** endete glücklich.|T
 vorführen|v|to demonstrate, to show|Der Verkäufer **führt** das Gerät **vor**.|The salesperson is demonstrating the device.|
 # root=denken | theme=Pensamiento y percepción
 denken|v|to think|Was **denkst** du darüber?|What do you think about it?|💭
+die Gedenkstätte|n|memorial site|Wir besuchen die **Gedenkstätte**.|We're visiting the memorial site.|
 der Gedanke|n|thought, idea|Das ist ein guter **Gedanke**.|That's a good thought.|
 gedanklich|adj|mental, intellectual|Ich bin **gedanklich** schon im Urlaub.|Mentally I'm already on holiday.|
 der Gedankengang|n|train of thought|Ich verstehe deinen **Gedankengang**.|I follow your train of thought.|

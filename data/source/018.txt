@@ -1,6 +1,7 @@
 #- stunden, U, EU, international, hoffenheim, Holding, Wedding, Trading, Offenbach, scheissegal, besoffen, Partikel, Wählen, Erzählen, gewählt, fotografiert, entsorgt, gewünscht, München, Münchner, Schreiben, Inform
 # root=voll | theme=Números y cantidades
 voll|adj|full|Das Glas ist **voll**.|The glass is full.|🥛
+unvollständig|adj|incomplete|Die Liste ist **unvollständig**.|The list is incomplete.|
 die Fülle|n|abundance, wealth|Es gibt eine **Fülle** an Informationen.|There's a wealth of information.|
 völlig|adv|completely|Ich bin **völlig** fertig.|I'm completely exhausted.|
 voller|adj|full of|Der Garten ist **voller** Blumen.|The garden is full of flowers.|
@@ -34,6 +35,7 @@ unvergesslich|adj|unforgettable|Das war ein **unvergesslicher** Abend.|That was 
 messen|v|to measure|Der Arzt **misst** das Fieber.|The doctor takes the temperature.|🌡️
 die Messung|n|measurement|Die **Messung** zeigt hohe Werte.|The measurement shows high values.|
 das Maß|n|measure, measurement; extent|In hohem **Maß** ist das richtig.|To a large extent that's correct.|
+übermäßig|adj|excessive|**Übermäßiger** Alkoholkonsum schadet.|Excessive drinking is harmful.|
 angemessen|adj|appropriate, reasonable|Der Preis ist **angemessen**.|The price is reasonable.|
 ermessen|v|to assess, to gauge|Das kann ich nicht **ermessen**.|I can't assess that.|
 vermessen|v|to measure, to survey|Das Grundstück wurde **vermessen**.|The plot was surveyed.|
@@ -120,6 +122,8 @@ das Reich|n|empire, realm|Das Römische **Reich** war riesig.|The Roman Empire w
 der Reichtum|n|wealth, riches|Sein **Reichtum** macht ihn nicht glücklich.|His wealth doesn't make him happy.|
 der Bereich|n|area, field, range|In welchem **Bereich** arbeitest du?|What field do you work in?|
 reichen|v|to be enough; to hand; to reach|Das Geld **reicht** nicht.|The money isn't enough.|
+überreichen|v|to present, to hand over|Er **überreicht** ihr die Blumen.|He presents her with the flowers.|
+weitreichend|adj|far-reaching|Die Entscheidung hat **weitreichende** Folgen.|The decision has far-reaching consequences.|
 erreichen|v|to reach, to achieve|Ich kann ihn telefonisch nicht **erreichen**.|I can't reach him by phone.|
 reichlich|adj|plenty, ample|Es gibt **reichlich** zu essen.|There's plenty to eat.|
 ausreichen|v|to be sufficient|Das Geld **reicht** nicht **aus**.|The money isn't enough.|

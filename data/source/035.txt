@@ -308,8 +308,10 @@ der Bergbau|n|mining|Die Region lebte vom **Bergbau**.|The region lived off mini
 das Gebirge|n|mountains, mountain range|Die Alpen sind ein großes **Gebirge**.|The Alps are a big mountain range.|
 # root=bergen | theme=Acciones cotidianas
 bergen|v|to rescue, to recover; to contain|Die Opfer wurden **geborgen**.|The victims were recovered.|
+verborgen|adj|hidden|Der Schatz ist **verborgen**.|The treasure is hidden.|
 verbergen|v|to hide, to conceal|Was **verbirgst** du vor mir?|What are you hiding from me?|
 die Herberge|n|hostel|Wir übernachten in einer **Herberge**.|We're staying at a hostel.|
+beherbergen|v|to house, to accommodate|Das Hotel **beherbergt** 300 Gäste.|The hotel accommodates 300 guests.|
 geborgen|adj|safe, secure|Bei ihr fühle ich mich **geborgen**.|I feel safe with her.|
 # root=Medizin | theme=Cuerpo y salud
 die Medizin|n|medicine|Sie studiert **Medizin**.|She's studying medicine.|💊
@@ -351,6 +353,7 @@ die Verwandlung|n|transformation|Die **Verwandlung** war erstaunlich.|The transf
 der Klimawandel|n|climate change|Der **Klimawandel** ist real.|Climate change is real.|🌡️
 wandern|v|to hike|Wir **wandern** in den Bergen.|We hike in the mountains.|🥾
 der Wanderer|n|hiker|Die **Wanderer** machen eine Pause.|The hikers take a break.|
+die Zuwanderung|n|immigration|Die **Zuwanderung** ist gestiegen.|Immigration has risen.|
 die Wanderung|n|hike|Die **Wanderung** dauert vier Stunden.|The hike takes four hours.|
 auswandern|v|to emigrate|Sie sind nach Kanada **ausgewandert**.|They emigrated to Canada.|
 einwandern|v|to immigrate|Viele Menschen **wandern** nach Deutschland **ein**.|Many people immigrate to Germany.|

@@ -54,11 +54,13 @@ das Ausrufezeichen|n|exclamation mark|Am Ende steht ein **Ausrufezeichen**.|Ther
 einberufen|v|to convene; to call up|Eine Sitzung wurde **einberufen**.|A meeting was called.|
 berufen|v|to appoint; (sich) to refer to|Er **beruft** sich auf das Gesetz.|He refers to the law.|
 der Beruf|n|job, profession|Was sind Sie von **Beruf**?|What do you do for a living?|
+die Berufsschule|n|vocational school|Er geht zweimal pro Woche in die **Berufsschule**.|He goes to vocational school twice a week.|
 beruflich|adj|professional, work-related|Ich bin **beruflich** in Berlin.|I'm in Berlin for work.|
 die Berufung|n|vocation; appeal (law)|Er hat **Berufung** eingelegt.|He has lodged an appeal.|
 widerrufen|v|to revoke, to withdraw|Sie können den Vertrag **widerrufen**.|You can withdraw from the contract.|
 # root=binden | theme=Acciones cotidianas
 binden|v|to tie, to bind|Er **bindet** sich die Schuhe.|He's tying his shoes.|
+unterbinden|v|to stop, to prevent|Die Regierung will den Handel **unterbinden**.|The government wants to stop the trade.|
 einbinden|v|to involve, to integrate|Wir wollen alle Mitarbeiter **einbinden**.|We want to involve all employees.|
 verbinden|v|to connect, to link; to bandage|Die Brücke **verbindet** beide Ufer.|The bridge connects both banks.|
 die Verbindung|n|connection|Die **Verbindung** ist schlecht.|The connection is bad.|
@@ -145,6 +147,7 @@ das Verkehrsmittel|n|means of transport|Ich nutze öffentliche **Verkehrsmittel*
 das Arzneimittel|n|medicine, drug|Dieses **Arzneimittel** ist rezeptpflichtig.|This medicine requires a prescription.|
 # root=Präsident | theme=Sociedad, política y ley
 der Präsident|n|president|Der **Präsident** hält eine Rede.|The president is giving a speech.|
+das Präsidium|n|presidium; police HQ|Er wurde ins **Präsidium** gebracht.|He was taken to police headquarters.|
 die Präsidentin|n|president (female)|Die **Präsidentin** besucht Japan.|The president is visiting Japan.|
 der Ministerpräsident|n|minister-president, state premier|Der **Ministerpräsident** von Bayern ist hier.|The premier of Bavaria is here.|
 der Bundespräsident|n|Federal President|Der **Bundespräsident** unterschreibt das Gesetz.|The Federal President signs the law.|

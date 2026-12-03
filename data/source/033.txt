@@ -1,6 +1,7 @@
 #- Abschluß, fürs, iii, massnahmen, massnahme, Ex, usw, David, Csu, Ddr, Friedrich, Friedrichs, Friedrichshafen, Friedrichshain, Müller, Dresden, Dresdner, Bielefeld, Krefeld, Mittelfelds, Masturbieren, bieren, Konfiguration, Wärmer, basic, Mailand, Sinfonie, infolgedessen, Informant, vereinzeln, Gemachte, Yacht, Gelächter, Stiefel, vertieft, kraus, Kranker, erkrankt, Schwarm, Prächtig, Erachten
 # root=werben | theme=Trabajo y economía
 werben|v|to advertise; to recruit|Die Firma **wirbt** im Fernsehen.|The company advertises on TV.|
+erworben|adj|acquired|Das ist eine **erworbene** Fähigkeit.|That's an acquired skill.|
 die Werbung|n|advertising; advert|Ich hasse **Werbung**.|I hate adverts.|
 bewerben|v|(sich) to apply|Ich **bewerbe** mich um die Stelle.|I'm applying for the job.|
 die Bewerbung|n|application|Schicken Sie Ihre **Bewerbung** per E-Mail.|Send your application by email.|
@@ -128,6 +129,8 @@ der Maschinenbau|n|mechanical engineering|Er studiert **Maschinenbau**.|He's stu
 das Maschinengewehr|n|machine gun|Die Soldaten hatten **Maschinengewehre**.|The soldiers had machine guns.|
 # root=leiten | theme=Trabajo y economía
 leiten|v|to lead, to manage|Sie **leitet** die Abteilung.|She heads the department.|
+leitend|adj|leading, managerial|Sie ist **leitende** Angestellte.|She's a senior employee.|
+die Leiterin|n|head, manager (female)|Die **Leiterin** der Schule ist streng.|The head of the school is strict.|
 der Leiter|n|head, manager|Er ist der **Leiter** der Schule.|He's the head of the school.|
 die Leiter|n|ladder|Er steigt auf die **Leiter**.|He's climbing the ladder.|🪜
 die Leitung|n|management; line, pipe|Die **Leitung** ist besetzt.|The line is busy.|

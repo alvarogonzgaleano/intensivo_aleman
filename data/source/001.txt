@@ -42,6 +42,7 @@ er|pron|he, it (masculine)|**Er** arbeitet in einer Bank.|He works in a bank.|�
 sie|pron|she; they; (Sie) you (formal)|**Sie** wohnt seit zwei Jahren in Köln.|She has been living in Cologne for two years.|👩
 es|pron|it|**Es** regnet schon den ganzen Tag.|It has been raining all day.|
 sein|pron|his, its|Er sucht **seine** Brille.|He's looking for his glasses.|
+das Dasein|n|existence|Er fristet ein trauriges **Dasein**.|He leads a sad existence.|
 ihr|pron|you (plural informal); her; their|Habt **ihr** schon gegessen?|Have you (all) eaten yet?|
 siezen|v|to address someone with "Sie"|Den Chef **siezt** man in Deutschland meistens.|In Germany you usually address the boss formally.|
 seinerseits|adv|for his part|Er hat **seinerseits** nichts dazu gesagt.|For his part, he said nothing about it.|
@@ -178,9 +179,11 @@ nachträglich|adj|belated, subsequent|**Nachträglich** alles Gute zum Geburtsta
 nachhaltig|adj|sustainable, lasting|Wir wollen **nachhaltig** einkaufen.|We want to shop sustainably.|♻️
 die Nachhaltigkeit|n|sustainability|**Nachhaltigkeit** ist ein großes Thema.|Sustainability is a big topic.|
 der Nachbar|n|neighbour|Unser **Nachbar** hat einen großen Hund.|Our neighbour has a big dog.|🏘️
+das Nachbarland|n|neighbouring country|Österreich ist ein **Nachbarland**.|Austria is a neighbouring country.|
 die Nachbarin|n|neighbour (female)|Meine **Nachbarin** gießt die Blumen.|My neighbour waters the plants.|
 die Nachbarschaft|n|neighbourhood|In der **Nachbarschaft** gibt es einen Bäcker.|There's a bakery in the neighbourhood.|
 nachdenken|v|to think about, to reflect|Ich muss darüber **nachdenken**.|I have to think about it.|🤔
+nachdenklich|adj|thoughtful, pensive|Er wirkt **nachdenklich**.|He seems pensive.|
 die Nachfrage|n|demand; inquiry|Die **Nachfrage** nach Elektroautos steigt.|Demand for electric cars is rising.|
 der Nachfolger|n|successor|Wer wird sein **Nachfolger**?|Who will be his successor?|
 nachfolgend|adj|following, subsequent|Die **nachfolgenden** Seiten sind leer.|The following pages are blank.|

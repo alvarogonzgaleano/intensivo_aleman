@@ -105,6 +105,7 @@ das Knie|n|knee|Mein **Knie** tut weh.|My knee hurts.|🦵
 knien|v|to kneel|Er **kniet** vor ihr.|He kneels before her.|
 # root=Haft | theme=Sociedad, política y ley
 die Haft|n|custody, imprisonment|Er sitzt in **Haft**.|He's in custody.|
+die Haftstrafe|n|prison sentence|Er bekam eine **Haftstrafe** von drei Jahren.|He got a three-year prison sentence.|
 verhaften|v|to arrest|Die Polizei hat ihn **verhaftet**.|The police have arrested him.|
 die Verhaftung|n|arrest|Nach der **Verhaftung** schwieg er.|After the arrest he remained silent.|
 der Häftling|n|prisoner|Der **Häftling** ist geflohen.|The prisoner has escaped.|

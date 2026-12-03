@@ -26,6 +26,7 @@ das Plätzchen|n|biscuit, cookie; little spot|Zu Weihnachten backen wir **Plätz
 jung|adj|young|Sie ist noch sehr **jung**.|She's still very young.|
 der Junge|n|boy|Der **Junge** spielt Fußball.|The boy is playing football.|👦
 die Jugend|n|youth|In meiner **Jugend** habe ich viel Sport gemacht.|In my youth I did a lot of sport.|
+das Jugendamt|n|youth welfare office|Das **Jugendamt** wurde eingeschaltet.|The youth welfare office was called in.|
 der Jugendliche|n|young person, teenager|Viele **Jugendliche** nutzen das Jugendzentrum.|Many young people use the youth centre.|
 jugendlich|adj|youthful, juvenile|Sie sieht sehr **jugendlich** aus.|She looks very youthful.|
 die Jugendherberge|n|youth hostel|Wir übernachten in der **Jugendherberge**.|We're staying at the youth hostel.|
@@ -132,6 +133,7 @@ das Grundgesetz|n|Basic Law (German constitution)|Das **Grundgesetz** wurde 1949
 der Migrationshintergrund|n|migrant background|Viele Schüler haben einen **Migrationshintergrund**.|Many pupils have a migrant background.|
 # root=Buch | theme=Educación y conocimiento
 das Buch|n|book|Ich lese gerade ein spannendes **Buch**.|I'm reading an exciting book right now.|📚
+die Bücherei|n|library|Ich leihe Bücher in der **Bücherei** aus.|I borrow books from the library.|
 buchen|v|to book|Wir haben einen Flug **gebucht**.|We've booked a flight.|
 die Buchung|n|booking|Ihre **Buchung** ist bestätigt.|Your booking is confirmed.|
 der Buchstabe|n|letter (of alphabet)|Das Wort hat fünf **Buchstaben**.|The word has five letters.|🔤

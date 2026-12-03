@@ -288,9 +288,10 @@ auslachen|v|to laugh at|Die anderen haben ihn **ausgelacht**.|The others laughed
 das Gelächter|n|laughter|Lautes **Gelächter** war zu hören.|Loud laughter could be heard.|
 # root=trinken | theme=Comida y bebida
 trinken|v|to drink|Was möchtest du **trinken**?|What would you like to drink?|🥤
+der Betrunkene|n|drunk person|Ein **Betrunkener** schläft auf der Bank.|A drunk is sleeping on the bench.|
+betrunken|adj|drunk|Er war **betrunken**.|He was drunk.|🥴
 das Getränk|n|drink, beverage|Die **Getränke** sind im Kühlschrank.|The drinks are in the fridge.|
 ertrinken|v|to drown|Er wäre fast **ertrunken**.|He almost drowned.|
-betrunken|adj|drunk|Er war total **betrunken**.|He was totally drunk.|
 austrinken|v|to drink up|**Trink** deinen Tee **aus**!|Drink up your tea!|
 die Tränke|n|watering place|Die Kühe gehen zur **Tränke**.|The cows go to the watering place.|
 # root=Mund | theme=Cuerpo y salud

@@ -4,6 +4,9 @@ fahren|v|to go, to drive, to ride|Wir **fahren** morgen nach Berlin.|We're going
 fortfahren|v|to continue|Bitte **fahren** Sie **fort**.|Please continue.|
 vorfahren|v|to drive up; to drive ahead|Das Taxi **fährt** vor dem Hotel **vor**.|The taxi pulls up in front of the hotel.|
 die Fahrt|n|journey, drive, ride|Die **Fahrt** dauert zwei Stunden.|The journey takes two hours.|
+anfahren|v|to start (moving); to hit|Ein Auto hat den Radfahrer **angefahren**.|A car hit the cyclist.|
+befahren|v|to drive on, to use|Die Straße ist stark **befahren**.|The road is very busy.|
+einfahren|v|to pull in|Der Zug **fährt** auf Gleis 2 **ein**.|The train is arriving at platform 2.|
 die Hinfahrt|n|outward journey|Die **Hinfahrt** dauert drei Stunden.|The outward journey takes three hours.|
 der Fahrer|n|driver|Der **Fahrer** hat sich verfahren.|The driver got lost.|
 das Fahrzeug|n|vehicle|Das **Fahrzeug** wurde abgeschleppt.|The vehicle was towed away.|
@@ -53,6 +56,12 @@ erinnern|v|to remind; (sich) to remember|Ich **erinnere** mich an unseren ersten
 die Erinnerung|n|memory; reminder|Ich habe schöne **Erinnerungen** an Paris.|I have lovely memories of Paris.|
 # root=schlagen | theme=Acciones cotidianas
 schlagen|v|to hit, to beat|Er hat den Gegner klar **geschlagen**.|He clearly beat his opponent.|
+die Schlägerei|n|brawl|Vor der Disco gab es eine **Schlägerei**.|There was a brawl outside the disco.|
+zerschlagen|v|to smash; to break up|Die Polizei hat die Bande **zerschlagen**.|The police broke up the gang.|
+aufschlagen|v|to open (a book); to hit|**Schlagt** die Bücher auf Seite 20 **auf**.|Open your books at page 20.|
+der Schlaganfall|n|stroke|Er hatte einen **Schlaganfall**.|He had a stroke.|
+niederschlagen|v|to knock down; to suppress|Der Aufstand wurde **niedergeschlagen**.|The uprising was suppressed.|
+anschlagen|v|to post; to strike|Der Hund **schlägt** **an**, wenn jemand kommt.|The dog barks when someone comes.|
 der Schläger|n|racket, bat; thug|Ich brauche einen neuen **Schläger**.|I need a new racket.|
 der Schlag|n|blow, hit; stroke|Das war ein schwerer **Schlag** für ihn.|That was a heavy blow for him.|
 vorschlagen|v|to suggest, to propose|Ich **schlage** vor, wir gehen essen.|I suggest we go out to eat.|

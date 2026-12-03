@@ -2,6 +2,9 @@
 # root=spielen | theme=Arte, cultura y ocio
 spielen|v|to play|Die Kinder **spielen** im Park.|The children are playing in the park.|🎲
 das Spiel|n|game, match|Das **Spiel** endete unentschieden.|The match ended in a draw.|⚽
+ausspielen|v|to play off|Er **spielt** die beiden gegeneinander **aus**.|He plays the two off against each other.|
+die Spielerin|n|player (female)|Die **Spielerin** schießt ein Tor.|The player scores a goal.|
+das Endspiel|n|final (match)|Wir stehen im **Endspiel**!|We're in the final!|
 der Spieler|n|player|Er ist der beste **Spieler** im Team.|He's the best player on the team.|
 das Beispiel|n|example|Kannst du mir ein **Beispiel** geben?|Can you give me an example?|
 beispielsweise|adv|for example|Wir könnten **beispielsweise** ins Kino gehen.|We could go to the cinema, for example.|
@@ -58,6 +61,8 @@ benachrichtigen|v|to notify, to inform|Wir **benachrichtigen** Sie per E-Mail.|W
 die Benachrichtigung|n|notification|Du hast eine neue **Benachrichtigung**.|You have a new notification.|🔔
 die Nachricht|n|message; (pl.) news|Ich habe dir eine **Nachricht** geschickt.|I sent you a message.|✉️
 richten|v|to direct, to aim; to prepare|Die Frage **richtet** sich an alle.|The question is directed at everyone.|
+die Hinrichtung|n|execution|Die **Hinrichtung** wurde verschoben.|The execution was postponed.|
+hinrichten|v|to execute|Der Gefangene wurde **hingerichtet**.|The prisoner was executed.|
 die Errichtung|n|construction, establishment|Die **Errichtung** des Denkmals kostete viel.|Building the monument cost a lot.|
 anrichten|v|to cause (damage); to prepare (food)|Der Sturm hat großen Schaden **angerichtet**.|The storm caused great damage.|
 die Richtung|n|direction|In welche **Richtung** müssen wir gehen?|Which direction do we have to go?|🧭
@@ -80,6 +85,8 @@ gerichtlich|adj|judicial, legal|Sie gingen **gerichtlich** gegen ihn vor.|They t
 die Richtlinie|n|guideline|Die EU hat neue **Richtlinien** erlassen.|The EU has issued new guidelines.|
 # root=halten | theme=Acciones cotidianas
 halten|v|to hold; to stop; to keep|Der Bus **hält** direkt vor dem Haus.|The bus stops right outside the house.|✋
+vorhalten|v|to reproach; to hold up|Er **hält** mir meine Fehler **vor**.|He reproaches me for my mistakes.|
+mithalten|v|to keep up|Ich kann mit ihm nicht **mithalten**.|I can't keep up with him.|
 die Einhaltung|n|compliance, observance|Die **Einhaltung** der Regeln wird kontrolliert.|Compliance with the rules is checked.|
 die Erhaltung|n|preservation|Die **Erhaltung** der Natur ist wichtig.|The preservation of nature is important.|
 unterhaltsam|adj|entertaining|Der Film war sehr **unterhaltsam**.|The film was very entertaining.|
@@ -95,6 +102,7 @@ inhaltlich|adj|in terms of content|**Inhaltlich** ist der Text gut.|In terms of 
 beinhalten|v|to include, to contain|Der Preis **beinhaltet** das Frühstück.|The price includes breakfast.|
 das Verhalten|n|behaviour|Sein **Verhalten** war seltsam.|His behaviour was strange.|
 verhalten|v|(sich) to behave|Wie soll ich mich **verhalten**?|How should I behave?|
+die Verhaltensweise|n|behaviour|Diese **Verhaltensweise** ist typisch.|This behaviour is typical.|
 das Verhältnis|n|relationship; ratio|Ich habe ein gutes **Verhältnis** zu meinen Eltern.|I have a good relationship with my parents.|
 verhältnismäßig|adv|relatively, proportionate|Das ist **verhältnismäßig** billig.|That's relatively cheap.|
 behalten|v|to keep; to remember|Du kannst das Buch **behalten**.|You can keep the book.|
@@ -188,6 +196,7 @@ weg|adv|away, gone|Meine Schlüssel sind **weg**!|My keys are gone!|
 wegen|prep|because of|**Wegen** des Regens bleiben wir drinnen.|Because of the rain we're staying inside.|
 deswegen|adv|that's why, therefore|Ich war krank, **deswegen** war ich nicht da.|I was ill, that's why I wasn't there.|
 bewegen|v|to move|Ich kann meinen Arm nicht **bewegen**.|I can't move my arm.|
+beweglich|adj|mobile, flexible|Er ist nach der Operation wieder **beweglich**.|He's mobile again after the operation.|
 bewegt|adj|eventful; moved|Sie hatte ein **bewegtes** Leben.|She had an eventful life.|
 die Bewegung|n|movement; exercise|Du brauchst mehr **Bewegung**.|You need more exercise.|🏃
 bewegend|adj|moving, touching|Das war eine **bewegende** Rede.|That was a moving speech.|
@@ -210,6 +219,7 @@ drittens|adv|thirdly|**Drittens** ist es zu teuer.|Thirdly, it's too expensive.|
 # root=leicht | theme=Cualidades y descripciones
 vielleicht|adv|perhaps, maybe|**Vielleicht** komme ich später.|Maybe I'll come later.|🤷
 leicht|adj|light; easy|Der Koffer ist ganz **leicht**.|The suitcase is quite light.|🪶
+die Leichtigkeit|n|ease, lightness|Sie löst die Aufgabe mit **Leichtigkeit**.|She solves the task with ease.|
 erleichtern|v|to make easier; to relieve|Das neue Programm **erleichtert** die Arbeit.|The new program makes the work easier.|
 erleichtert|adj|relieved|Ich bin so **erleichtert**!|I'm so relieved!|😮‍💨
 die Erleichterung|n|relief|Das war eine große **Erleichterung**.|That was a great relief.|

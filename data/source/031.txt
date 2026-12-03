@@ -96,6 +96,7 @@ die Show|n|show|Die **Show** beginnt um acht.|The show starts at eight.|
 die Talkshow|n|talk show|Sie war Gast in einer **Talkshow**.|She was a guest on a talk show.|
 # root=brechen | theme=Acciones cotidianas
 brechen|v|to break|Er hat sich den Arm **gebrochen**.|He broke his arm.|
+zusammenbrechen|v|to collapse|Das System ist **zusammengebrochen**.|The system has collapsed.|
 das Verbrechen|n|crime|Das ist ein schweres **Verbrechen**.|That's a serious crime.|
 der Verbrecher|n|criminal|Der **Verbrecher** wurde gefasst.|The criminal was caught.|
 abbrechen|v|to break off; to cancel|Sie hat das Studium **abgebrochen**.|She dropped out of university.|

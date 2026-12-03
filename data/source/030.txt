@@ -222,6 +222,7 @@ die Erkältung|n|cold (illness)|Ich habe eine **Erkältung**.|I have a cold.|�
 erkältet|adj|having a cold|Ich bin **erkältet**.|I have a cold.|
 # root=springen | theme=Movimiento y viajes
 springen|v|to jump|Der Hund **springt** über den Zaun.|The dog jumps over the fence.|
+entspringen|v|to rise (river); to originate|Der Rhein **entspringt** in der Schweiz.|The Rhine rises in Switzerland.|
 der Sprung|n|jump|Das war ein großer **Sprung**.|That was a big jump.|
 der Ursprung|n|origin|Der **Ursprung** des Wortes ist lateinisch.|The origin of the word is Latin.|
 ursprünglich|adj|original; originally|**Ursprünglich** wollte ich Arzt werden.|Originally I wanted to be a doctor.|

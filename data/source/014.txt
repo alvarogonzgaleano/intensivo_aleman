@@ -58,6 +58,7 @@ verärgern|v|to annoy, to anger|Er hat seine Kunden **verärgert**.|He annoyed h
 arg|adj|bad, severe (dated); very|Das ist **arg** teuer.|That's awfully expensive.|
 # root=Lager | theme=Trabajo y economía
 das Lager|n|warehouse; camp; store|Die Ware ist nicht auf **Lager**.|The goods aren't in stock.|📦
+die Lagerung|n|storage|Die **Lagerung** muss kühl sein.|Storage must be cool.|
 lagern|v|to store|Kartoffeln sollte man kühl **lagern**.|Potatoes should be stored somewhere cool.|
 verlagern|v|to shift, to relocate|Die Firma **verlagert** die Produktion nach Asien.|The company is relocating production to Asia.|
 # root=gering | theme=Números y cantidades
@@ -72,6 +73,7 @@ verhungern|v|to starve to death|Ich **verhungere** gleich!|I'm starving!|
 die Hungersnot|n|famine|Die **Hungersnot** dauerte zwei Jahre.|The famine lasted two years.|
 # root=Finger | theme=Cuerpo y salud
 der Finger|n|finger|Ich habe mir in den **Finger** geschnitten.|I cut my finger.|☝️
+der Fingerabdruck|n|fingerprint|Die Polizei nimmt **Fingerabdrücke**.|The police take fingerprints.|
 der Fingernagel|n|fingernail|Sie hat lange **Fingernägel**.|She has long fingernails.|💅
 # root=Ring | theme=Ropa y aspecto
 der Ring|n|ring|Er trägt einen goldenen **Ring**.|He wears a gold ring.|💍
@@ -117,6 +119,8 @@ missachten|v|to disregard|Er hat die Regeln **missachtet**.|He disregarded the r
 die Angelegenheit|n|matter, affair|Das ist meine **Angelegenheit**.|That's my business.|
 # root=Hand | theme=Cuerpo y salud
 die Hand|n|hand|Gib mir deine **Hand**.|Give me your hand.|✋
+die Handvoll|n|handful|Nur eine **Handvoll** Leute kam.|Only a handful of people came.|
+handhaben|v|to handle|Das ist leicht zu **handhaben**.|That's easy to handle.|
 handeln|v|to act; to trade; (es handelt sich um) to be about|Wir müssen schnell **handeln**.|We have to act quickly.|
 die Handlung|n|plot; action|Die **Handlung** des Films ist spannend.|The plot of the film is exciting.|
 der Handel|n|trade, commerce|Der **Handel** mit China wächst.|Trade with China is growing.|

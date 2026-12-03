@@ -10,6 +10,7 @@ norddeutsch|adj|northern German|Er spricht mit **norddeutschem** Akzent.|He spea
 ostdeutsch|adj|east German|Leipzig ist eine **ostdeutsche** Stadt.|Leipzig is an east German city.|
 westdeutsch|adj|west German|Köln ist eine große **westdeutsche** Stadt.|Cologne is a large west German city.|
 deuten|v|to interpret; to point|Er **deutete** auf das Schild.|He pointed at the sign.|👉
+angedeutet|adj|hinted|Er hat es nur **angedeutet**.|He only hinted at it.|
 deutlich|adj|clear, distinct|Bitte sprechen Sie **deutlich**.|Please speak clearly.|
 verdeutlichen|v|to make clear, to illustrate|Ein Beispiel **verdeutlicht** das Problem.|An example illustrates the problem.|
 bedeuten|v|to mean|Was **bedeutet** dieses Wort?|What does this word mean?|
@@ -39,9 +40,12 @@ die Grundlage|n|basis, foundation|Vertrauen ist die **Grundlage** jeder Freundsc
 die Anlage|n|facility, plant; system; attachment|Die **Anlage** produziert Strom.|The plant produces electricity.|
 die Niederlage|n|defeat|Die Mannschaft erlitt eine **Niederlage**.|The team suffered a defeat.|
 die Auflage|n|edition, print run; condition|Das Buch hat eine hohe **Auflage**.|The book has a large print run.|
+die Neuauflage|n|new edition; rerun|Die **Neuauflage** erscheint im Herbst.|The new edition comes out in autumn.|
 die Vorlage|n|template, model; draft|Ich nutze eine **Vorlage** für den Brief.|I'm using a template for the letter.|
 die Beilage|n|side dish; supplement|Als **Beilage** gibt es Reis.|There's rice as a side dish.|🍚
 legen|v|to lay, to put (flat)|**Leg** das Handy auf den Tisch.|Put the phone on the table.|
+festgelegt|adj|fixed, determined|Der Termin ist **festgelegt**.|The date is fixed.|
+die Festlegung|n|determination, setting|Die **Festlegung** der Preise dauert.|Setting the prices takes time.|
 zurücklegen|v|to cover (distance); to put back|Wir haben 20 Kilometer **zurückgelegt**.|We covered 20 kilometres.|
 hinlegen|v|to lie down; to put down|Ich **lege** mich kurz **hin**.|I'm going to lie down for a bit.|
 darlegen|v|to set out, to explain|Er **legte** seine Gründe **dar**.|He set out his reasons.|
@@ -76,6 +80,7 @@ zwischenzeitlich|adv|in the meantime|Die Preise sind **zwischenzeitlich** gestie
 der Zwischenfall|n|incident|Die Reise verlief ohne **Zwischenfälle**.|The journey went without incident.|
 # root=bleiben | theme=Acciones cotidianas
 bleiben|v|to stay, to remain|Ich **bleibe** heute zu Hause.|I'm staying at home today.|
+verbleibend|adj|remaining|Die **verbleibende** Zeit ist knapp.|The remaining time is short.|
 die Bleibe|n|place to stay|Sie suchen eine **Bleibe** für die Nacht.|They're looking for a place to stay for the night.|
 verbleiben|v|to remain; to agree|Wie **verbleiben** wir?|What shall we agree on?|
 der Verbleib|n|whereabouts|Der **Verbleib** des Geldes ist unklar.|The whereabouts of the money is unclear.|
@@ -89,6 +94,10 @@ beide|pron|both|**Beide** Brüder spielen Fußball.|Both brothers play football.
 beidseitig|adj|on both sides, mutual|Das Papier ist **beidseitig** bedruckt.|The paper is printed on both sides.|
 # root=gleich | theme=Cualidades y descripciones
 gleich|adj|same, equal; right away|Wir haben das **gleiche** Auto.|We have the same car.|🟰
+die Ungleichheit|n|inequality|Die soziale **Ungleichheit** wächst.|Social inequality is growing.|
+gleichsetzen|v|to equate|Man kann das nicht **gleichsetzen**.|You can't equate the two.|
+gleichwertig|adj|equivalent|Die Abschlüsse sind **gleichwertig**.|The qualifications are equivalent.|
+die Gleichstellung|n|equality|Die **Gleichstellung** von Frauen ist ein Ziel.|Equality for women is a goal.|
 zugleich|adv|at the same time|Sie ist Mutter und Ärztin **zugleich**.|She's a mother and a doctor at the same time.|
 der Vergleich|n|comparison|Im **Vergleich** zu gestern ist es warm.|Compared to yesterday it's warm.|
 vergleichen|v|to compare|Du darfst dich nicht immer mit anderen **vergleichen**.|You mustn't always compare yourself with others.|

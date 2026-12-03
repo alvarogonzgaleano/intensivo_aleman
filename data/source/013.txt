@@ -124,6 +124,9 @@ die Mundart|n|dialect|Er spricht schwäbische **Mundart**.|He speaks Swabian dia
 die Sportart|n|(type of) sport|Welche **Sportart** machst du?|What sport do you do?|
 # root=sprechen | theme=Comunicación y lenguaje
 sprechen|v|to speak, to talk|**Sprichst** du Deutsch?|Do you speak German?|🗣️
+ansprechend|adj|attractive, appealing|Das Design ist sehr **ansprechend**.|The design is very appealing.|
+die Ansprache|n|speech, address|Der Präsident hält eine **Ansprache**.|The president gives an address.|
+die Sprecherin|n|spokeswoman|Die **Sprecherin** der Regierung äußerte sich.|The government spokeswoman commented.|
 die Sprache|n|language|Deutsch ist eine schöne **Sprache**.|German is a beautiful language.|
 sprachlich|adj|linguistic|Der Text ist **sprachlich** schwierig.|The text is linguistically difficult.|
 sprachlos|adj|speechless|Ich bin **sprachlos**!|I'm speechless!|😶

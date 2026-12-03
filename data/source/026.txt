@@ -40,6 +40,8 @@ die Sommerzeit|n|summertime; daylight saving time|Am Sonntag beginnt die **Somme
 die Sommerpause|n|summer break|Das Parlament ist in der **Sommerpause**.|Parliament is in its summer recess.|
 # root=weisen | theme=Comunicación y lenguaje
 weisen|v|to point, to show|Der Pfeil **weist** nach Norden.|The arrow points north.|
+vorweisen|v|to show, to produce|Er kann gute Noten **vorweisen**.|He can show good grades.|
+zurückweisen|v|to reject|Er **weist** die Vorwürfe **zurück**.|He rejects the accusations.|
 die Weise|n|way, manner|Auf diese **Weise** geht es schneller.|It's quicker this way.|
 normalerweise|adv|normally, usually|**Normalerweise** stehe ich um sieben auf.|I usually get up at seven.|
 weise|adj|wise|Sie ist eine **weise** Frau.|She's a wise woman.|🦉

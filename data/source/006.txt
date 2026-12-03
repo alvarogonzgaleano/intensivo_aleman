@@ -48,6 +48,7 @@ das Leben|n|life|Das **Leben** ist schön.|Life is beautiful.|🌱
 erleben|v|to experience|Wir haben im Urlaub viel **erlebt**.|We experienced a lot on holiday.|
 das Erlebnis|n|experience, adventure|Das Konzert war ein tolles **Erlebnis**.|The concert was a great experience.|
 überleben|v|to survive|Alle Passagiere haben **überlebt**.|All the passengers survived.|
+überlebend|adj|surviving|Die **überlebenden** Passagiere wurden gerettet.|The surviving passengers were rescued.|
 der Überlebende|n|survivor|Es gab nur wenige **Überlebende**.|There were only a few survivors.|
 das Überleben|n|survival|Wasser ist wichtig fürs **Überleben**.|Water is important for survival.|
 lebend|adj|living, alive|Man fand ihn **lebend** unter den Trümmern.|He was found alive under the rubble.|
@@ -112,6 +113,7 @@ wovon|adv|of what, from what|**Wovon** träumst du?|What do you dream about?|
 wozu|adv|what for|**Wozu** brauchst du das?|What do you need that for?|
 # root=nehmen | theme=Acciones cotidianas
 nehmen|v|to take|Ich **nehme** den Bus.|I'm taking the bus.|✋
+zurücknehmen|v|to take back|Ich **nehme** alles **zurück**.|I take it all back.|
 hinnehmen|v|to accept, to put up with|Das kann ich nicht **hinnehmen**.|I can't accept that.|
 wegnehmen|v|to take away|Er hat mir das Handy **weggenommen**.|He took my phone away.|
 übernehmen|v|to take over, to assume|Wer **übernimmt** die Kosten?|Who will cover the costs?|

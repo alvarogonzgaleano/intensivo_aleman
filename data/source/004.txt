@@ -9,6 +9,9 @@ müssen|v|to have to, must|Ich **muss** morgen früh aufstehen.|I have to get up
 das Muss|n|must, necessity|Ein Besuch im Museum ist ein **Muss**.|A visit to the museum is a must.|
 # root=lassen | theme=Acciones cotidianas
 lassen|v|to let, to leave; to have something done|**Lass** mich in Ruhe!|Leave me alone!|
+weglassen|v|to leave out|Du kannst das letzte Wort **weglassen**.|You can leave out the last word.|
+zurücklassen|v|to leave behind|Sie mussten alles **zurücklassen**.|They had to leave everything behind.|
+belassen|v|to leave (as is)|Wir **belassen** es dabei.|We'll leave it at that.|
 verlassen|v|to leave; (sich) to rely on|Er hat das Haus um acht Uhr **verlassen**.|He left the house at eight o'clock.|
 zulassen|v|to allow, to permit; to register|Das kann ich nicht **zulassen**.|I can't allow that.|
 die Zulassung|n|admission, licence; registration|Für das Studium braucht man eine **Zulassung**.|You need admission to study.|
@@ -179,6 +182,7 @@ die Gegend|n|area, region|In dieser **Gegend** gibt es viele Seen.|There are lot
 der Gegenzug|n|(im Gegenzug) in return|Im **Gegenzug** helfe ich dir beim Umzug.|In return I'll help you move.|
 die Gegenleistung|n|something in return|Er hilft ohne **Gegenleistung**.|He helps without expecting anything in return.|
 der Gegner|n|opponent, adversary|Der **Gegner** war sehr stark.|The opponent was very strong.|
+gegnerisch|adj|opposing|Er schoss ins **gegnerische** Tor.|He shot into the opposing goal.|
 # root=einfach | theme=Cualidades y descripciones
 einfach|adj|simple, easy; simply|Die Aufgabe ist ganz **einfach**.|The task is quite simple.|
 vereinfachen|v|to simplify|Das neue System **vereinfacht** die Arbeit.|The new system simplifies the work.|
@@ -194,6 +198,7 @@ ab|prep|from (time/place); off|**Ab** Montag habe ich Urlaub.|I'm on holiday fro
 abwärts|adv|downwards|Es geht nur noch **abwärts**.|It's only going downhill.|📉
 # root=Mensch | theme=Personas y relaciones
 der Mensch|n|human being, person|Jeder **Mensch** braucht Freunde.|Every person needs friends.|🧑
+das Menschenleben|n|human life|Der Unfall kostete drei **Menschenleben**.|The accident cost three lives.|
 menschlich|adj|human; humane|Fehler sind **menschlich**.|Mistakes are human.|
 die Menschheit|n|humanity, mankind|Das war ein großer Schritt für die **Menschheit**.|That was a giant leap for mankind.|
 das Menschenrecht|n|human right|Bildung ist ein **Menschenrecht**.|Education is a human right.|

@@ -11,6 +11,7 @@ bedingungslos|adj|unconditional|Sie liebt ihn **bedingungslos**.|She loves him u
 # root=Zahl | theme=Números y cantidades
 die Zahl|n|number|Nenn mir eine **Zahl** zwischen eins und zehn.|Name a number between one and ten.|🔢
 zahlen|v|to pay|Kann ich mit Karte **zahlen**?|Can I pay by card?|💳
+zurückzahlen|v|to pay back|Ich **zahle** dir das Geld morgen **zurück**.|I'll pay you the money back tomorrow.|
 einzahlen|v|to pay in|Ich **zahle** Geld auf mein Konto **ein**.|I'm paying money into my account.|
 bezahlen|v|to pay (for)|Ich **bezahle** die Rechnung.|I'll pay the bill.|
 die Bezahlung|n|payment; pay|Die **Bezahlung** ist schlecht.|The pay is bad.|
@@ -33,6 +34,8 @@ fünfzig|num|fifty|Das Hemd kostet **fünfzig** Euro.|The shirt costs fifty euro
 das Fünftel|n|fifth (fraction)|Ein **Fünftel** der Bevölkerung ist über 65.|A fifth of the population is over 65.|
 # root=Form | theme=Cualidades y descripciones
 die Form|n|form, shape|Der Tisch hat eine runde **Form**.|The table has a round shape.|
+geformt|adj|shaped|Die Vase ist schön **geformt**.|The vase is beautifully shaped.|
+formell|adj|formal|Das ist eine **formelle** Einladung.|That's a formal invitation.|
 förmlich|adj|formal|Er ist immer sehr **förmlich**.|He's always very formal.|
 die Information|n|information|Danke für die **Information**.|Thanks for the information.|ℹ️
 informieren|v|to inform|Bitte **informieren** Sie mich.|Please inform me.|
@@ -122,6 +125,7 @@ der Tod|n|death|Der **Tod** seines Vaters traf ihn schwer.|His father's death hi
 der Todesfall|n|death|Wegen eines **Todesfalls** ist das Geschäft geschlossen.|The shop is closed due to a death.|
 tot|adj|dead|Die Pflanze ist **tot**.|The plant is dead.|
 töten|v|to kill|Der Löwe **tötet** eine Gazelle.|The lion kills a gazelle.|
+die Tötung|n|killing|Er wurde wegen fahrlässiger **Tötung** verurteilt.|He was convicted of negligent homicide.|
 tödlich|adj|fatal, deadly|Der Unfall war **tödlich**.|The accident was fatal.|
 die Todesstrafe|n|death penalty|Die **Todesstrafe** ist abgeschafft.|The death penalty has been abolished.|
 der Tote|n|dead person; (pl.) the dead|Bei dem Unfall gab es zwei **Tote**.|There were two deaths in the accident.|

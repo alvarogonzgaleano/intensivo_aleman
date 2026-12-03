@@ -40,6 +40,8 @@ das Ereignis|n|event, occurrence|Die Hochzeit war ein großes **Ereignis**.|The 
 aneignen|v|(sich) to acquire, to appropriate|Er hat sich viel Wissen **angeeignet**.|He acquired a lot of knowledge.|
 # root=steigen | theme=Movimiento y viajes
 steigen|v|to climb; to rise|Die Preise **steigen** jedes Jahr.|Prices rise every year.|📈
+der Ausstieg|n|exit; withdrawal|Der **Ausstieg** aus der Kohle ist beschlossen.|The coal phase-out has been decided.|
+der Aufsteiger|n|promoted team; social climber|Der **Aufsteiger** spielt stark.|The promoted team is playing well.|
 ansteigen|v|to rise|Die Temperaturen **steigen** weiter **an**.|Temperatures continue to rise.|
 einsteigen|v|to get in/on (vehicle)|Bitte **steigen** Sie jetzt **ein**!|Please get on now!|
 aussteigen|v|to get out/off|Wir müssen an der nächsten Haltestelle **aussteigen**.|We have to get off at the next stop.|
@@ -68,6 +70,8 @@ die Neigung|n|inclination, tendency; slope|Sie hat eine **Neigung** zur Kunst.|S
 abgeneigt|adj|averse, disinclined|Ich bin einem Bier nicht **abgeneigt**.|I wouldn't say no to a beer.|
 # root=recht | theme=Sociedad, política y ley
 das Recht|n|right; law|Jeder hat das **Recht** auf Bildung.|Everyone has the right to education.|⚖️
+die Ungerechtigkeit|n|injustice|Das ist eine große **Ungerechtigkeit**.|That's a great injustice.|
+rechtswidrig|adj|unlawful|Die Kündigung war **rechtswidrig**.|The dismissal was unlawful.|
 die Gesetzgebung|n|legislation|Die **Gesetzgebung** ist Sache des Parlaments.|Legislation is a matter for parliament.|
 die Menschenrechte|n|human rights|Die **Menschenrechte** gelten für alle.|Human rights apply to everyone.|
 recht|adj|right; quite|Du hast **recht**.|You're right.|
@@ -93,6 +97,7 @@ das Urheberrecht|n|copyright|Das Foto ist durch das **Urheberrecht** geschützt.
 das Wahlrecht|n|right to vote|Mit 18 bekommt man das **Wahlrecht**.|You get the right to vote at 18.|
 # root=rechnen | theme=Números y cantidades
 rechnen|v|to calculate; (mit) to expect|Ich **rechne** mit 20 Gästen.|I'm expecting 20 guests.|🧮
+errechnen|v|to calculate|Wir haben die Kosten **errechnet**.|We've calculated the costs.|
 die Rechnung|n|bill, invoice; calculation|Die **Rechnung**, bitte!|The bill, please!|🧾
 berechnen|v|to calculate; to charge|Wir **berechnen** keine Lieferkosten.|We don't charge for delivery.|
 die Berechnung|n|calculation|Nach meiner **Berechnung** reicht das Geld.|By my calculation the money is enough.|
@@ -150,6 +155,7 @@ wichtig|adj|important|Das ist sehr **wichtig** für mich.|That's very important 
 unwichtig|adj|unimportant|Das ist doch **unwichtig**.|That's unimportant.|
 die Wichtigkeit|n|importance|Ich verstehe die **Wichtigkeit** des Themas.|I understand the importance of the topic.|
 das Gewicht|n|weight|Mein **Gewicht** ist gleich geblieben.|My weight has stayed the same.|⚖️
+gewichten|v|to weight, to prioritise|Wir müssen die Faktoren neu **gewichten**.|We need to reweight the factors.|
 wiegen|v|to weigh|Wie viel **wiegst** du?|How much do you weigh?|⚖️
 schwerwiegend|adj|serious, grave|Das ist ein **schwerwiegender** Fehler.|That's a serious mistake.|
 das Übergewicht|n|overweight; excess baggage|**Übergewicht** ist ungesund.|Being overweight is unhealthy.|
@@ -166,6 +172,7 @@ die Uhr|n|clock, watch; o'clock|Es ist acht **Uhr**.|It's eight o'clock.|⌚
 die Armbanduhr|n|wristwatch|Er trägt eine teure **Armbanduhr**.|He wears an expensive wristwatch.|⌚
 # root=wecken | theme=Tiempo y calendario
 wecken|v|to wake (someone) up|Kannst du mich um sieben **wecken**?|Can you wake me at seven?|
+erwecken|v|to awaken, to arouse|Das **erweckt** den Eindruck, dass er lügt.|That gives the impression that he's lying.|
 aufwecken|v|to wake up (someone)|Sei leise, du **weckst** das Baby **auf**!|Be quiet, you'll wake the baby!|
 der Wecker|n|alarm clock|Mein **Wecker** klingelt um sechs.|My alarm goes off at six.|⏰
 # root=Ende | theme=Tiempo y calendario

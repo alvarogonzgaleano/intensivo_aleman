@@ -88,6 +88,7 @@ abkühlen|v|to cool down|Lass die Suppe **abkühlen**.|Let the soup cool down.|
 kühlen|v|to cool, to chill|Den Wein bitte **kühlen**.|Please chill the wine.|
 # root=ringen | theme=Arte, cultura y ocio
 ringen|v|to wrestle; to struggle|Er **ringt** nach Luft.|He's gasping for air.|
+die Errungenschaft|n|achievement|Das ist eine große **Errungenschaft**.|That's a great achievement.|
 erringen|v|to win, to gain|Sie hat den Sieg **errungen**.|She won the victory.|
 # root=Heer | theme=Sociedad, política y ley
 das Heer|n|army|Das **Heer** marschiert.|The army is marching.|
@@ -277,6 +278,7 @@ die Filiale|n|branch|Die Bank schließt drei **Filialen**.|The bank is closing t
 # root=Bogen | theme=Espacio y posición
 der Bogen|n|arch; bow; sheet|Er macht einen großen **Bogen** um mich.|He gives me a wide berth.|
 biegen|v|to bend; to turn|Das Auto **biegt** um die Ecke.|The car turns the corner.|
+geradebiegen|v|to straighten out|Das werden wir schon **geradebiegen**.|We'll sort that out.|
 abbiegen|v|to turn (off)|An der Ampel links **abbiegen**.|Turn left at the traffic lights.|
 der Ellbogen|n|elbow|Ich habe mir den **Ellbogen** gestoßen.|I've banged my elbow.|
 # root=Haupt | theme=Básicos y gramática

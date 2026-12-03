@@ -87,6 +87,7 @@ die Glatze|n|bald head|Mein Vater hat eine **Glatze**.|My father is bald.|
 tanzen|v|to dance|Wollen wir **tanzen**?|Shall we dance?|💃
 der Tanz|n|dance|Darf ich um diesen **Tanz** bitten?|May I have this dance?|
 der Tänzer|n|dancer|Der **Tänzer** ist sehr elegant.|The dancer is very elegant.|
+die Tänzerin|n|dancer (female)|Die **Tänzerin** tritt im Ballett auf.|The dancer performs in the ballet.|
 die Tanzschule|n|dance school|Wir gehen in die **Tanzschule**.|We're going to dance school.|
 # root=Distanz | theme=Espacio y posición
 die Distanz|n|distance|Halten Sie **Distanz**!|Keep your distance!|
@@ -104,6 +105,7 @@ die Provinz|n|province|Er lebt in der **Provinz**.|He lives in the provinces.|
 der Kredit|n|loan, credit|Wir haben einen **Kredit** aufgenommen.|We took out a loan.|
 # root=Indien | theme=Sociedad, política y ley
 Indien|x|India|Sie reist nach **Indien**.|She's travelling to India.|🇮🇳
+der Inder|n|Indian (person)|Der **Inder** kocht sehr scharf.|The Indian man cooks very spicy food.|
 indisch|adj|Indian|Ich koche heute **indisch**.|I'm cooking Indian food today.|
 der Indianer|n|Native American|Die Kinder spielen **Indianer**.|The children are playing at Native Americans.|
 # root=Indiz | theme=Sociedad, política y ley
@@ -161,6 +163,7 @@ der Kuss|n|kiss|Gib mir einen **Kuss**!|Give me a kiss!|
 die Zone|n|zone|Das ist eine verbotene **Zone**.|That's a prohibited zone.|
 # root=mischen | theme=Comida y bebida
 mischen|v|to mix|**Misch** die Farben!|Mix the colours!|
+vermischt|adj|mixed|Wir sahen **vermischte** Reaktionen.|We saw mixed reactions.|
 die Mischung|n|mixture, mix|Das ist eine gute **Mischung**.|That's a good mix.|
 einmischen|v|(sich) to interfere|**Misch** dich nicht **ein**!|Don't interfere!|
 vermischen|v|to mix, to blend|Man darf das nicht **vermischen**.|You mustn't mix those up.|
@@ -172,6 +175,7 @@ der Chemiker|n|chemist|Er ist **Chemiker**.|He's a chemist.|
 # root=Ökonomie | theme=Trabajo y economía
 ökonomisch|adj|economic|Das ist **ökonomisch** sinnvoll.|That makes economic sense.|
 die Ökonomie|n|economy, economics|Er studiert **Ökonomie**.|He's studying economics.|
+der Ökonom|n|economist|Der **Ökonom** warnt vor einer Rezession.|The economist warns of a recession.|
 # root=heimisch | theme=Ciudad y lugares
 heimisch|adj|native, at home|Ich fühle mich hier **heimisch**.|I feel at home here.|
 einheimisch|adj|local, native|Wir kaufen **einheimische** Produkte.|We buy local products.|

@@ -112,6 +112,7 @@ die Schule|n|school|Die Kinder gehen in die **Schule**.|The children go to schoo
 schulen|v|to train|Die Mitarbeiter werden **geschult**.|The staff are being trained.|
 die Schulung|n|training (course)|Morgen haben wir eine **Schulung**.|We have a training session tomorrow.|
 der Schüler|n|pupil, student (school)|Die **Schüler** schreiben einen Test.|The pupils are writing a test.|
+der Mitschüler|n|classmate|Seine **Mitschüler** mögen ihn.|His classmates like him.|
 die Schülerin|n|(female) pupil|Sie ist eine gute **Schülerin**.|She's a good pupil.|
 schulisch|adj|school, academic|Seine **schulischen** Leistungen sind gut.|His school performance is good.|
 die Realschule|n|secondary school (intermediate)|Er geht auf die **Realschule**.|He goes to secondary school.|
@@ -119,8 +120,10 @@ das Schulkind|n|schoolchild|**Schulkinder** haben jetzt Ferien.|Schoolchildren a
 die Musikschule|n|music school|Sie lernt Klavier an der **Musikschule**.|She learns piano at the music school.|
 # root=Schuld | theme=Sociedad, política y ley
 die Schuld|n|guilt; fault; (pl.) debts|Es war nicht deine **Schuld**.|It wasn't your fault.|
+die Anschuldigung|n|accusation|Die **Anschuldigungen** sind falsch.|The accusations are false.|
 schuldig|adj|guilty|Das Gericht hat ihn **schuldig** gesprochen.|The court found him guilty.|
 unschuldig|adj|innocent|Sie ist **unschuldig**.|She's innocent.|
+der Unschuldige|n|innocent person|Viele **Unschuldige** starben.|Many innocent people died.|
 die Unschuld|n|innocence|Er beteuert seine **Unschuld**.|He protests his innocence.|
 schulden|v|to owe|Du **schuldest** mir noch zehn Euro.|You still owe me ten euros.|
 die Schulden|n|debts|Er hat viele **Schulden**.|He has a lot of debts.|

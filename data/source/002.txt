@@ -46,6 +46,7 @@ wann|adv|when (question)|**Wann** fährt der nächste Zug?|When does the next tr
 irgendwann|adv|sometime, at some point|**Irgendwann** fahre ich nach Japan.|Someday I'll go to Japan.|
 # root=geben | theme=Acciones cotidianas
 geben|v|to give; (es gibt) there is/are|Kannst du mir bitte das Salz **geben**?|Can you give me the salt, please?|🤲
+vorgegeben|adj|given, predetermined|Die Zeit ist **vorgegeben**.|The time is set.|
 angeben|v|to state, to indicate; to show off|Bitte **geben** Sie Ihre Adresse **an**.|Please state your address.|
 die Angabe|n|statement, information, detail|Alle **Angaben** sind ohne Gewähr.|All information is without guarantee.|
 aufgeben|v|to give up; to post (a letter)|Gib nicht **auf**, du schaffst das!|Don't give up, you can do it!|
@@ -122,6 +123,7 @@ das Neujahr|n|New Year's Day|An **Neujahr** sind alle Geschäfte zu.|All the sho
 kommen|v|to come|Wann **kommst** du nach Hause?|When are you coming home?|🚶
 herkömmlich|adj|conventional|Das ist günstiger als die **herkömmliche** Methode.|That's cheaper than the conventional method.|
 bekommen|v|to get, to receive|Ich habe einen Brief **bekommen**.|I received a letter.|📬
+hinbekommen|v|to manage|Das **bekommen** wir schon **hin**.|We'll manage that.|
 ankommen|v|to arrive; (auf etwas) to depend on|Wann **kommt** der Zug in Berlin **an**?|When does the train arrive in Berlin?|
 die Ankunft|n|arrival|Die **Ankunft** ist um 14 Uhr geplant.|Arrival is scheduled for 2 p.m.|🛬
 willkommen|adj|welcome|Herzlich **willkommen** in Hamburg!|A warm welcome to Hamburg!|👋
@@ -154,6 +156,7 @@ die Auskunft|n|information; information desk|Können Sie mir eine **Auskunft** g
 die Zusammenkunft|n|meeting, gathering|Die nächste **Zusammenkunft** ist im Mai.|The next meeting is in May.|
 kommend|adj|coming, next|In der **kommenden** Woche habe ich Urlaub.|I'm on holiday in the coming week.|
 bequem|adj|comfortable|Das Sofa ist sehr **bequem**.|The sofa is very comfortable.|🛋️
+unbequem|adj|uncomfortable|Der Stuhl ist **unbequem**.|The chair is uncomfortable.|
 # root=vor | theme=Espacio y posición
 vor|prep|in front of; before; ago|Ich warte **vor** dem Kino.|I'll wait in front of the cinema.|
 vorher|adv|before, beforehand|Ruf bitte **vorher** an.|Please call beforehand.|

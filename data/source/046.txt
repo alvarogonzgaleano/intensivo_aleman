@@ -32,6 +32,7 @@ Hongkong|x|Hong Kong|Er arbeitet in **Hongkong**.|He works in Hong Kong.|
 Böhmen|x|Bohemia|Prag liegt in **Böhmen**.|Prague is in Bohemia.|
 # root=schimpfen | theme=Comunicación y lenguaje
 schimpfen|v|to scold; to grumble|Die Mutter **schimpft** mit dem Kind.|The mother scolds the child.|
+beschimpfen|v|to insult, to abuse|Er hat den Schiedsrichter **beschimpft**.|He insulted the referee.|
 das Schimpfwort|n|swear word|Sag keine **Schimpfwörter**!|Don't use swear words!|
 # root=Trost | theme=Emociones y carácter
 trösten|v|to comfort|Sie **tröstet** ihre Freundin.|She comforts her friend.|

@@ -71,6 +71,7 @@ durchhalten|v|to hold out, to persevere|Noch zehn Minuten, **halte durch**!|Ten 
 durchsichtig|adj|transparent, see-through|Die Bluse ist ziemlich **durchsichtig**.|The blouse is quite see-through.|
 # root=hier | theme=Espacio y posición
 hier|adv|here|Ich wohne **hier** seit drei Jahren.|I've lived here for three years.|📍
+hierdurch|adv|hereby, through this|**Hierdurch** wird alles einfacher.|This makes everything easier.|
 hierbei|adv|in this, in doing so|**Hierbei** handelt es sich um einen Fehler.|This is a mistake.|
 hierzu|adv|to this, on this|**Hierzu** habe ich eine Frage.|I have a question about this.|
 hierfür|adv|for this|**Hierfür** brauchen wir mehr Zeit.|We need more time for this.|
@@ -114,6 +115,7 @@ ganzheitlich|adj|holistic|Der Arzt arbeitet **ganzheitlich**.|The doctor works h
 ganzjährig|adj|all year round|Das Freibad ist nicht **ganzjährig** geöffnet.|The outdoor pool isn't open all year round.|
 # root=gut | theme=Cualidades y descripciones
 gut|adj|good; well|Das Essen schmeckt sehr **gut**.|The food tastes very good.|👍
+zugute|adv|to one's benefit|Das kommt allen **zugute**.|That benefits everyone.|
 besser|adj|better|Heute geht es mir **besser**.|I'm feeling better today.|
 die Besserung|n|improvement, recovery|Gute **Besserung**!|Get well soon!|
 best|adj|best|Sie ist meine **beste** Freundin.|She's my best friend.|🥇
@@ -125,6 +127,7 @@ das Guthaben|n|credit, balance|Ich habe kein **Guthaben** mehr auf dem Handy.|I 
 gütig|adj|kind, benevolent|Sie war eine **gütige** alte Dame.|She was a kind old lady.|
 die Güte|n|quality; kindness|Ach du meine **Güte**!|Oh my goodness!|
 gültig|adj|valid|Ihr Pass ist nicht mehr **gültig**.|Your passport is no longer valid.|
+ungültig|adj|invalid|Der Pass ist **ungültig**.|The passport is invalid.|
 endgültig|adj|final, definitive|Das ist meine **endgültige** Entscheidung.|That's my final decision.|
 gleichgültig|adj|indifferent|Das ist mir völlig **gleichgültig**.|I'm completely indifferent to that.|
 die Gültigkeit|n|validity|Das Ticket hat eine **Gültigkeit** von drei Tagen.|The ticket is valid for three days.|

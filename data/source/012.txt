@@ -4,9 +4,13 @@ im|prep|in the (in dem)|Wir sitzen **im** Wohnzimmer.|We're sitting in the livin
 ins|prep|into the (in das)|Wir gehen heute Abend **ins** Kino.|We're going to the cinema tonight.|🎬
 # root=Teil | theme=Números y cantidades
 der Teil|n|part, portion|Der erste **Teil** des Films war besser.|The first part of the film was better.|🧩
+die Teilung|n|division|Die **Teilung** Deutschlands endete 1990.|The division of Germany ended in 1990.|
+unterteilen|v|to subdivide|Das Buch ist in drei Teile **unterteilt**.|The book is divided into three parts.|
+der Beteiligte|n|person involved|Alle **Beteiligten** sind zufrieden.|Everyone involved is satisfied.|
 aufteilen|v|to divide up, to split|Wir **teilen** die Kosten **auf**.|We split the costs.|
 die Teilzeit|n|part-time|Sie arbeitet in **Teilzeit**.|She works part-time.|
 teilen|v|to share; to divide|Wir **teilen** uns eine Pizza.|We're sharing a pizza.|
+die Einteilung|n|division, arrangement|Die **Einteilung** der Gruppen ist fertig.|The division into groups is done.|
 die Pressemitteilung|n|press release|Die Firma hat eine **Pressemitteilung** veröffentlicht.|The company has published a press release.|
 teilweise|adv|partly, in part|Das stimmt nur **teilweise**.|That's only partly true.|
 teils|adv|partly|Das Wetter war **teils** sonnig, teils bewölkt.|The weather was partly sunny, partly cloudy.|
@@ -35,6 +39,7 @@ einteilen|v|to divide up, to plan|Ich muss mir die Zeit gut **einteilen**.|I hav
 fast|adv|almost, nearly|Ich bin **fast** fertig.|I'm almost finished.|
 fasten|v|to fast|Im Ramadan **fasten** viele Muslime.|Many Muslims fast during Ramadan.|
 fest|adj|firm, solid, fixed|Halt das Seil **fest**!|Hold the rope tight!|
+festigen|v|to consolidate, to strengthen|Die Partei will ihre Position **festigen**.|The party wants to strengthen its position.|
 festlegen|v|to set, to fix, to determine|Wir müssen einen Termin **festlegen**.|We have to set a date.|
 die Festung|n|fortress|Die **Festung** liegt auf dem Berg.|The fortress is on the mountain.|🏰
 befestigen|v|to fasten, to attach|Das Regal ist gut **befestigt**.|The shelf is firmly attached.|
@@ -157,6 +162,7 @@ unfreundlich|adj|unfriendly|Der Kellner war **unfreundlich**.|The waiter was unf
 die Freundschaft|n|friendship|Unsere **Freundschaft** ist mir wichtig.|Our friendship is important to me.|
 die Freude|n|joy, pleasure|Es war mir eine **Freude**.|It was a pleasure.|
 freuen|v|(sich) to be glad; (auf) to look forward|Ich **freue** mich auf den Urlaub.|I'm looking forward to the holiday.|😄
+die Vorfreude|n|anticipation|Die **Vorfreude** ist die schönste Freude.|Anticipation is the greatest joy.|
 erfreuen|v|to delight, to please|Die Blumen **erfreuen** die Gäste.|The flowers delight the guests.|
 erfreut|adj|pleased|Ich bin sehr **erfreut**, Sie kennenzulernen.|I'm very pleased to meet you.|
 erfreulich|adj|pleasing, welcome|Das ist eine **erfreuliche** Nachricht.|That's welcome news.|

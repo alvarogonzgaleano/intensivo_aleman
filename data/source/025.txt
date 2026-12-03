@@ -23,7 +23,9 @@ die Gewährleistung|n|warranty|Die **Gewährleistung** gilt zwei Jahre.|The warr
 die Hilfeleistung|n|assistance, aid|Unterlassene **Hilfeleistung** ist strafbar.|Failure to render assistance is a crime.|
 # root=treten | theme=Movimiento y viajes
 treten|v|to step; to kick|Er **tritt** gegen den Ball.|He kicks the ball.|
+auftretend|adj|occurring|Die **auftretenden** Probleme werden gelöst.|The problems that arise are being solved.|
 der Tritt|n|kick; step|Er gab der Tür einen **Tritt**.|He gave the door a kick.|
+der Zutritt|n|access, admission|**Zutritt** verboten!|No admittance!|
 betreten|v|to enter, to step onto|Rasen nicht **betreten**!|Keep off the grass!|
 eintreten|v|to enter; to occur|Bitte **treten** Sie **ein**!|Please come in!|
 der Eintritt|n|entry, admission|Der **Eintritt** ist frei.|Admission is free.|🎟️
