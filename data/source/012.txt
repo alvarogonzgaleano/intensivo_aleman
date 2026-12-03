@@ -15,9 +15,11 @@ verteilen|v|to distribute, to hand out|Der Lehrer **verteilt** die Tests.|The te
 die Verteilung|n|distribution|Die **Verteilung** des Reichtums ist ungleich.|The distribution of wealth is unequal.|
 das Urteil|n|verdict, judgement|Das **Urteil** fällt nächste Woche.|The verdict will be given next week.|
 verurteilen|v|to sentence, to condemn|Er wurde zu drei Jahren Haft **verurteilt**.|He was sentenced to three years in prison.|
-beurteilen|v|to judge, to assess|Das kann ich nicht **beurteilen**.|I can't judge that.|
-die Beurteilung|n|assessment, appraisal|Die **Beurteilung** war sehr positiv.|The assessment was very positive.|
-das Vorurteil|n|prejudice|Wir müssen gegen **Vorurteile** kämpfen.|We have to fight against prejudice.|
+urteilen|v|to judge|Man soll nicht zu schnell **urteilen**.|One shouldn't judge too quickly.|
+die Verurteilung|n|conviction, condemnation|Die **Verurteilung** war gerecht.|The conviction was fair.|
+das Vorurteil|n|prejudice|Wir müssen **Vorurteile** abbauen.|We must break down prejudices.|
+beurteilen|v|to assess, to judge|Das kann ich nicht **beurteilen**.|I can't judge that.|
+die Beurteilung|n|assessment, evaluation|Die **Beurteilung** fiel gut aus.|The assessment was good.|
 die Abteilung|n|department|Sie arbeitet in der **Abteilung** für Marketing.|She works in the marketing department.|
 mitteilen|v|to inform, to notify|Bitte **teilen** Sie uns Ihre Adresse **mit**.|Please let us know your address.|
 die Mitteilung|n|message, notice|Wir haben eine **Mitteilung** von der Bank erhalten.|We received a notice from the bank.|

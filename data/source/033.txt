@@ -46,6 +46,8 @@ das Bier|n|beer|Ein **Bier**, bitte!|A beer, please!|🍺
 probieren|v|to try, to taste|**Probier** mal den Kuchen!|Try the cake!|
 ausprobieren|v|to try out|Ich will das neue Spiel **ausprobieren**.|I want to try out the new game.|
 die Probe|n|test; rehearsal; sample|Die **Probe** beginnt um sieben.|The rehearsal starts at seven.|
+proben|v|to rehearse|Die Band **probt** jeden Montag.|The band rehearses every Monday.|
+die Stichprobe|n|random sample, spot check|Die Polizei macht **Stichproben**.|The police do spot checks.|
 die Probezeit|n|probationary period|Die **Probezeit** dauert sechs Monate.|The probation period lasts six months.|
 erproben|v|to test|Das Medikament wurde **erprobt**.|The drug has been tested.|
 # root=fassen | theme=Acciones cotidianas

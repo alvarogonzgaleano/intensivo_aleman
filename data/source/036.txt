@@ -13,7 +13,6 @@ das Computerspiel|n|computer game|Er spielt gern **Computerspiele**.|He likes pl
 warnen|v|to warn|Ich habe dich **gewarnt**!|I warned you!|
 die Warnung|n|warning|Das ist meine letzte **Warnung**.|That's my last warning.|
 die Unwetterwarnung|n|severe weather warning|Es gibt eine **Unwetterwarnung**.|There's a severe weather warning.|
-# root=jung | theme=Personas y relaciones
 # root=Fleisch | theme=Comida y bebida
 das Fleisch|n|meat|Ich esse kein **Fleisch**.|I don't eat meat.|🥩
 der Fleischer|n|butcher|Der **Fleischer** verkauft Wurst.|The butcher sells sausage.|

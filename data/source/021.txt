@@ -124,8 +124,9 @@ der Hörer|n|listener; receiver (phone)|Er nahm den **Hörer** ab.|He picked up 
 das Gehör|n|hearing|Sie hat ein gutes **Gehör**.|She has good hearing.|
 angehören|v|to belong to, to be a member|Er **gehört** der Partei **an**.|He's a member of the party.|
 der Angehörige|n|relative|Die **Angehörigen** wurden informiert.|The relatives were informed.|
+angehörig|adj|belonging to|Die der Gruppe **angehörigen** Personen wurden befragt.|The people belonging to the group were questioned.|
+die Zugehörigkeit|n|belonging, membership|Die **Zugehörigkeit** zur Familie ist ihm wichtig.|Belonging to the family matters to him.|
 zugehörig|adj|associated, belonging|Das Haus und der **zugehörige** Garten.|The house and the garden that belongs to it.|
-die Zugehörigkeit|n|membership, affiliation|Das Gefühl der **Zugehörigkeit** ist wichtig.|The sense of belonging is important.|
 gehörig|adj|proper, good (thorough)|Er bekam eine **gehörige** Strafe.|He got a proper punishment.|
 abhören|v|to tap, to eavesdrop|Das Telefon wurde **abgehört**.|The phone was tapped.|
 verhören|v|to interrogate; (sich) to mishear|Die Polizei **verhört** den Zeugen.|The police are interrogating the witness.|

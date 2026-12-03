@@ -299,6 +299,11 @@ das Fenster|n|window|Mach bitte das **Fenster** auf.|Please open the window.|�
 # root=legen | theme=Acciones cotidianas
 überlegen|v|to think about, to consider|Ich muss es mir **überlegen**.|I have to think about it.|
 überlegen|adj|superior|Sie ist ihm geistig **überlegen**.|She's intellectually superior to him.|
+vorlegen|v|to present, to submit|Er muss ein Attest **vorlegen**.|He has to present a doctor's note.|
+ablegen|v|to put down; to take (an exam)|Sie hat die Prüfung **abgelegt**.|She has taken the exam.|
+verlegen|v|to move; to mislay; to publish|Ich habe meine Brille **verlegt**.|I've mislaid my glasses.|
+verlegen|adj|embarrassed|Er lächelte **verlegen**.|He smiled sheepishly.|
+der Verlag|n|publishing house|Das Buch erscheint im **Verlag** Rowohlt.|The book is published by Rowohlt.|
 die Überlegung|n|consideration, thought|Nach langer **Überlegung** …|After long consideration …|
 die Überlegenheit|n|superiority|Die **Überlegenheit** des Teams war deutlich.|The team's superiority was clear.|
 # root=Sonne | theme=Naturaleza y animales

@@ -266,7 +266,6 @@ der Ritt|n|ride (on horseback)|Der **Ritt** dauerte zwei Stunden.|The ride laste
 reiten|v|to ride (a horse)|Sie **reitet** jeden Tag.|She rides every day.|🐎
 # root=Kriterium | theme=Pensamiento y percepción
 das Kriterium|n|criterion|Welche **Kriterien** sind wichtig?|Which criteria are important?|
-# root=Polizei2 | theme=Sociedad, política y ley
 # root=Play | theme=Arte, cultura y ocio
 der Player|n|player (device; gamer)|Der **Player** spielt die Datei ab.|The player plays the file.|
 das Display|n|display, screen|Das **Display** ist kaputt.|The display is broken.|

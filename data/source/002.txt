@@ -34,6 +34,7 @@ das Obergeschoss|n|upper floor|Im **Obergeschoss** sind zwei Bäder.|There are t
 # root=da | theme=Básicos y gramática
 da|adv|there; then; since (because)|Ist jemand **da**?|Is anybody there?|
 dort|adv|there|**Dort** drüben ist der Bahnhof.|The station is over there.|👉
+dortig|adj|there, local|Die **dortige** Polizei ermittelt.|The local police are investigating.|
 dorthin|adv|(to) there|Wie komme ich **dorthin**?|How do I get there?|
 daher|adv|therefore; from there|Ich war krank, **daher** konnte ich nicht kommen.|I was ill, so I couldn't come.|
 dahin|adv|there, to that place|Bis **dahin** ist noch viel Zeit.|There's still plenty of time until then.|

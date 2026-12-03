@@ -110,6 +110,7 @@ vorgestern|adv|the day before yesterday|Er ist **vorgestern** angekommen.|He arr
 gestrig|adj|yesterday's|Hast du die **gestrige** Zeitung?|Do you have yesterday's paper?|
 # root=irgend | theme=Básicos y gramática
 irgendwie|adv|somehow|Wir schaffen das **irgendwie**.|We'll manage somehow.|
+irgendjemand|pron|anybody, somebody|Hat **irgendjemand** meinen Schlüssel gesehen?|Has anybody seen my key?|
 irgendwelche|pron|any, some|Hast du **irgendwelche** Fragen?|Do you have any questions?|
 # root=fordern | theme=Comunicación y lenguaje
 fordern|v|to demand|Die Arbeiter **fordern** mehr Lohn.|The workers are demanding higher pay.|

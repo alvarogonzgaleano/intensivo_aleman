@@ -224,7 +224,6 @@ die Sparkasse|n|savings bank|Ich habe ein Konto bei der **Sparkasse**.|I have an
 # root=transparent | theme=Cualidades y descripciones
 transparent|adj|transparent|Der Prozess muss **transparent** sein.|The process has to be transparent.|
 die Transparenz|n|transparency|Wir fordern mehr **Transparenz**.|We demand more transparency.|
-# root=außer | theme=Espacio y posición
 # root=perfekt | theme=Cualidades y descripciones
 perfekt|adj|perfect|Dein Deutsch ist **perfekt**!|Your German is perfect!|
 die Perfektion|n|perfection|Sie strebt nach **Perfektion**.|She strives for perfection.|
