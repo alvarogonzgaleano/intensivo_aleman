@@ -64,6 +64,16 @@ verbindlich|adj|binding; friendly|Die Anmeldung ist **verbindlich**.|The registr
 unverbindlich|adj|non-binding, without obligation|Das Angebot ist **unverbindlich**.|The offer is without obligation.|
 die Verbindlichkeit|n|liability, obligation|Die Firma hat hohe **Verbindlichkeiten**.|The company has high liabilities.|
 die Bindung|n|bond, attachment|Sie hat eine enge **Bindung** zu ihrer Oma.|She has a close bond with her grandma.|
+der Bund|n|federation; federal government; bunch|Der **Bund** zahlt die Hälfte.|The federal government pays half.|
+das Bündnis|n|alliance|Die Länder schließen ein **Bündnis**.|The countries form an alliance.|
+verbunden|adj|connected; obliged|Ich fühle mich mit ihr **verbunden**.|I feel connected to her.|
+die Bundesrepublik|n|Federal Republic|Die **Bundesrepublik** wurde 1949 gegründet.|The Federal Republic was founded in 1949.|
+der Bundeskanzler|n|Federal Chancellor|Der **Bundeskanzler** besucht Paris.|The Federal Chancellor is visiting Paris.|
+die Bundeswehr|n|German armed forces|Er war zwei Jahre bei der **Bundeswehr**.|He was in the army for two years.|
+der Bundesrat|n|Bundesrat (federal council)|Der **Bundesrat** muss zustimmen.|The Bundesrat has to approve.|
+die Bundesliga|n|Bundesliga (football league)|Er spielt in der **Bundesliga**.|He plays in the Bundesliga.|
+das Bundesamt|n|federal office|Das **Bundesamt** für Statistik veröffentlicht neue Zahlen.|The Federal Statistical Office publishes new figures.|
+das Bundesministerium|n|federal ministry|Das **Bundesministerium** hat reagiert.|The federal ministry has responded.|
 das Band|n|ribbon, band; tape|Sie trägt ein rotes **Band** im Haar.|She's wearing a red ribbon in her hair.|🎀
 die Band|n|band (music)|Die **Band** spielt heute Abend.|The band is playing tonight.|🎸
 die Bande|n|gang|Eine **Bande** hat die Bank überfallen.|A gang robbed the bank.|

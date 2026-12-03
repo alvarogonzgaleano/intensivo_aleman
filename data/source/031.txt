@@ -1,0 +1,279 @@
+#- Version, for, Hannover, Bastard, Starter, Christian, Christiane, Digitalisierung, Kapitalismus, Italia, being, Song, Website, Einfluß, Schloß, en, mm, derjenige, Arsch, Arschloch, verarschen, verarscht, Warschauer, Wiesbaden, Paul, Pauli, Paulus, paula, Paulo, Pauline, fussen, Fussgänger, fussgängerzone, fussboden, fussweg, barfuss, grösse, grösstenteils, grössen, vergrössern, vergrössert, grössenordnung, vergrösserung, grösstmöglich, Frank, franklin, Party, Hassan, sexkontakte, Marshall, Haller, London, Londoner, al, ausserhalb, you, Quell, ag, naja, Junior, Maria, Marianne, Marian, Album, Koffein, geniessen, gebären, Kart, karten, stolz, Stecken, steck, schiffen, Erachten, erwacht, Train, winters, winterthur, zwecken, kontakten, Perfekt, Italienisch, Österreicher, Prächtig, prächtig, Bundesliga, Bundesrepublik, Bundeswehr, Bundesrat, Bundesamt, Bundeskanzler, Bundesministerium, verbunden, Baden
+# root=Version | theme=Ciencia y tecnología
+die Version|n|version|Lade die neueste **Version** herunter.|Download the latest version.|
+# root=See | theme=Naturaleza y animales
+der See|n|lake|Wir schwimmen im **See**.|We're swimming in the lake.|🏞️
+die See|n|sea|Wir fahren an die **See**.|We're going to the seaside.|
+die Nordsee|n|North Sea|Die **Nordsee** ist kalt.|The North Sea is cold.|
+die Ostsee|n|Baltic Sea|Wir machen Urlaub an der **Ostsee**.|We're holidaying on the Baltic.|
+seekrank|adj|seasick|Auf dem Schiff wurde ich **seekrank**.|I got seasick on the ship.|
+# root=dringen | theme=Movimiento y viajes
+drin|adv|inside, in it (colloquial)|Was ist da **drin**?|What's in there?|
+mittendrin|adv|right in the middle|Wir sind **mittendrin** im Umzug.|We're right in the middle of moving.|
+dringen|v|to penetrate, to get through|Wasser **dringt** durch die Decke.|Water is coming through the ceiling.|
+eindringlich|adj|urgent, insistent|Er warnte **eindringlich** davor.|He warned urgently against it.|
+aufdringlich|adj|pushy, intrusive|Der Verkäufer ist sehr **aufdringlich**.|The salesman is very pushy.|
+vordringen|v|to advance, to penetrate|Die Truppen **dringen** weiter **vor**.|The troops are advancing further.|
+durchdringen|v|to penetrate, to get through|Kein Licht **dringt** durch die Wolken.|No light gets through the clouds.|
+# root=Stolz | theme=Emociones y carácter
+stolz|adj|proud|Ich bin **stolz** auf dich.|I'm proud of you.|
+der Stolz|n|pride|Sein **Stolz** verbietet es ihm.|His pride won't let him.|
+# root=Star | theme=Arte, cultura y ocio
+der Star|n|star (celebrity)|Sie ist ein großer **Star**.|She's a big star.|⭐
+der Rockstar|n|rock star|Er lebt wie ein **Rockstar**.|He lives like a rock star.|
+# root=starr | theme=Cualidades y descripciones
+starr|adj|rigid, stiff; fixed|Er blieb **starr** vor Schreck.|He was rigid with fear.|
+starren|v|to stare|Warum **starrst** du mich so an?|Why are you staring at me like that?|
+# root=Soldat | theme=Sociedad, política y ley
+der Soldat|n|soldier|Der **Soldat** kehrt nach Hause zurück.|The soldier returns home.|🪖
+die Soldatin|n|soldier (female)|Sie ist **Soldatin** bei der Bundeswehr.|She's a soldier in the German army.|
+# root=gesund | theme=Cuerpo y salud
+gesund|adj|healthy|Obst ist **gesund**.|Fruit is healthy.|🍎
+die Gesundheit|n|health|**Gesundheit**!|Bless you!|
+gesundheitlich|adj|health-related|Er hat **gesundheitliche** Probleme.|He has health problems.|
+ungesund|adj|unhealthy|Fast Food ist **ungesund**.|Fast food is unhealthy.|
+das Gesundheitswesen|n|healthcare system|Das **Gesundheitswesen** ist teuer.|The healthcare system is expensive.|
+der Gesundheitszustand|n|state of health|Sein **Gesundheitszustand** ist stabil.|His state of health is stable.|
+# root=Schiff | theme=Movimiento y viajes
+das Schiff|n|ship|Das **Schiff** fährt nach Norwegen.|The ship sails to Norway.|🚢
+die Schifffahrt|n|shipping, navigation|Die **Schifffahrt** auf dem Rhein ist eingestellt.|Shipping on the Rhine has been suspended.|
+das Raumschiff|n|spaceship|Das **Raumschiff** landet auf dem Mars.|The spaceship lands on Mars.|
+das Kriegsschiff|n|warship|Ein **Kriegsschiff** liegt im Hafen.|A warship is in the harbour.|
+# root=froh | theme=Emociones y carácter
+froh|adj|glad, happy|Ich bin **froh**, dass du da bist.|I'm glad you're here.|
+fröhlich|adj|cheerful, merry|**Fröhliche** Weihnachten!|Merry Christmas!|
+die Fröhlichkeit|n|cheerfulness|Ihre **Fröhlichkeit** steckt an.|Her cheerfulness is infectious.|
+# root=trennen | theme=Personas y relaciones
+trennen|v|to separate; (sich) to split up|Sie haben sich **getrennt**.|They've split up.|
+die Trennung|n|separation; break-up|Nach der **Trennung** zog er aus.|After the break-up he moved out.|
+getrennt|adj|separate|Wir zahlen **getrennt**.|We're paying separately.|
+abtrennen|v|to detach, to separate|Bitte den Abschnitt **abtrennen**.|Please detach the slip.|
+# root=Italien | theme=Sociedad, política y ley
+Italien|x|Italy|Wir fahren nach **Italien**.|We're going to Italy.|🇮🇹
+italienisch|adj|Italian|Ich koche gern **italienisch**.|I like cooking Italian food.|
+der Italiener|n|Italian (person); Italian restaurant|Wir gehen heute zum **Italiener**.|We're going to an Italian restaurant today.|
+# root=wechseln | theme=Acciones cotidianas
+wechseln|v|to change, to switch|Ich muss Geld **wechseln**.|I need to change money.|
+der Wechsel|n|change, switch|Der **Wechsel** fiel ihm schwer.|The change was hard for him.|
+verwechseln|v|to confuse, to mix up|Ich **verwechsle** immer die Zwillinge.|I always mix up the twins.|
+die Abwechslung|n|variety, change|Zur **Abwechslung** kochen wir heute.|For a change, we're cooking today.|
+abwechslungsreich|adj|varied|Das Programm ist **abwechslungsreich**.|The programme is varied.|
+abwechselnd|adv|alternately, by turns|Wir fahren **abwechselnd**.|We take turns driving.|
+auswechseln|v|to replace, to substitute|Der Spieler wurde **ausgewechselt**.|The player was substituted.|
+der Stoffwechsel|n|metabolism|Sport regt den **Stoffwechsel** an.|Sport stimulates the metabolism.|
+der Wechselkurs|n|exchange rate|Der **Wechselkurs** ist gut.|The exchange rate is good.|
+# root=behaupten | theme=Comunicación y lenguaje
+behaupten|v|to claim, to assert|Er **behauptet**, er war zu Hause.|He claims he was at home.|
+die Behauptung|n|claim, assertion|Das ist eine falsche **Behauptung**.|That's a false claim.|
+# root=Partner | theme=Personas y relaciones
+der Partner|n|partner|Sie lebt mit ihrem **Partner** zusammen.|She lives with her partner.|
+die Partnerin|n|partner (female)|Er stellt uns seine **Partnerin** vor.|He introduces his partner to us.|
+die Partnerschaft|n|partnership, relationship|Die **Partnerschaft** hält seit zehn Jahren.|The relationship has lasted ten years.|
+der Geschäftspartner|n|business partner|Er trifft seinen **Geschäftspartner**.|He's meeting his business partner.|
+# root=Konzept | theme=Pensamiento y percepción
+das Konzept|n|concept, plan; draft|Das **Konzept** ist überzeugend.|The concept is convincing.|
+die Konzeption|n|conception, design|Die **Konzeption** dauerte ein Jahr.|The design took a year.|
+# root=Bein | theme=Cuerpo y salud
+das Bein|n|leg|Er hat sich das **Bein** gebrochen.|He broke his leg.|🦵
+# root=Institut | theme=Educación y conocimiento
+das Institut|n|institute|Sie arbeitet an einem **Institut** für Physik.|She works at a physics institute.|
+die Institution|n|institution|Die Kirche ist eine alte **Institution**.|The church is an old institution.|
+institutionell|adj|institutional|Es gibt **institutionelle** Probleme.|There are institutional problems.|
+das Kreditinstitut|n|credit institution, bank|Wenden Sie sich an Ihr **Kreditinstitut**.|Contact your bank.|
+# root=stecken | theme=Acciones cotidianas
+stecken|v|to put, to stick; to be stuck|Der Schlüssel **steckt** in der Tür.|The key is in the door.|
+verstecken|v|to hide|Wo hast du das Geschenk **versteckt**?|Where did you hide the present?|
+das Versteck|n|hiding place|Das ist ein gutes **Versteck**.|That's a good hiding place.|
+anstecken|v|to infect; to pin on|Er hat mich **angesteckt**.|He infected me.|
+ansteckend|adj|infectious|Die Krankheit ist **ansteckend**.|The disease is infectious.|
+einstecken|v|to pocket; to plug in|Hast du dein Handy **eingesteckt**?|Have you got your phone with you?|
+die Steckdose|n|socket|Wo ist die nächste **Steckdose**?|Where's the nearest socket?|🔌
+der Stecker|n|plug|Zieh den **Stecker**!|Pull the plug!|
+# root=Show | theme=Arte, cultura y ocio
+die Show|n|show|Die **Show** beginnt um acht.|The show starts at eight.|
+die Talkshow|n|talk show|Sie war Gast in einer **Talkshow**.|She was a guest on a talk show.|
+# root=brechen | theme=Acciones cotidianas
+brechen|v|to break|Er hat sich den Arm **gebrochen**.|He broke his arm.|
+das Verbrechen|n|crime|Das ist ein schweres **Verbrechen**.|That's a serious crime.|
+der Verbrecher|n|criminal|Der **Verbrecher** wurde gefasst.|The criminal was caught.|
+abbrechen|v|to break off; to cancel|Sie hat das Studium **abgebrochen**.|She dropped out of university.|
+ausbrechen|v|to break out|Ein Feuer ist **ausgebrochen**.|A fire has broken out.|
+der Ausbruch|n|outbreak; eruption|Der **Ausbruch** des Vulkans war gewaltig.|The volcano's eruption was enormous.|
+zerbrechen|v|to break, to shatter|Die Vase ist **zerbrochen**.|The vase has broken.|
+einbrechen|v|to break in|Jemand ist bei uns **eingebrochen**.|Someone broke into our house.|
+der Einbruch|n|burglary|Der **Einbruch** geschah nachts.|The burglary happened at night.|
+der Einbrecher|n|burglar|Der **Einbrecher** floh durchs Fenster.|The burglar escaped through the window.|
+durchbrechen|v|to break through|Das Auto **durchbrach** die Absperrung.|The car broke through the barrier.|
+aufbrechen|v|to break open; to set off|Wir **brechen** früh **auf**.|We're setting off early.|
+der Aufbruch|n|departure; new beginning|Es herrscht Stimmung des **Aufbruchs**.|There's a mood of new beginnings.|
+der Bruch|n|break; fracture; fraction|Er hat einen **Bruch** am Bein.|He has a fracture in his leg.|
+der Zusammenbruch|n|collapse, breakdown|Er hatte einen **Zusammenbruch**.|He had a breakdown.|
+der Abbruch|n|demolition; termination|Das Haus ist reif für den **Abbruch**.|The house is ready for demolition.|
+der Vertragsbruch|n|breach of contract|Das ist ein klarer **Vertragsbruch**.|That's a clear breach of contract.|
+zerbrechlich|adj|fragile|Vorsicht, **zerbrechlich**!|Careful, fragile!|
+# root=Museum | theme=Arte, cultura y ocio
+das Museum|n|museum|Am Sonntag gehen wir ins **Museum**.|On Sunday we're going to the museum.|🏛️
+# root=relativ | theme=Cualidades y descripciones
+relativ|adv|relatively|Das ist **relativ** einfach.|That's relatively easy.|
+relativieren|v|to put into perspective|Er **relativierte** seine Aussage.|He qualified his statement.|
+# root=Himmel | theme=Naturaleza y animales
+der Himmel|n|sky; heaven|Der **Himmel** ist blau.|The sky is blue.|
+die Himmelfahrt|n|Ascension Day|An **Himmelfahrt** haben wir frei.|We're off on Ascension Day.|
+himmlisch|adj|heavenly|Der Kuchen schmeckt **himmlisch**.|The cake tastes heavenly.|
+# root=Interview | theme=Comunicación y lenguaje
+das Interview|n|interview|Sie gab ein **Interview** im Fernsehen.|She gave an interview on TV.|🎤
+interviewen|v|to interview|Der Journalist **interviewt** den Minister.|The journalist interviews the minister.|
+# root=Kamera | theme=Ciencia y tecnología
+die Kamera|n|camera|Ich habe eine neue **Kamera**.|I have a new camera.|📷
+die Überwachungskamera|n|security camera|Eine **Überwachungskamera** hat alles gefilmt.|A security camera filmed everything.|
+# root=Kamerad | theme=Personas y relaciones
+der Kamerad|n|comrade, mate|Er war mein **Kamerad** in der Armee.|He was my comrade in the army.|
+die Kameradschaft|n|camaraderie|Im Team herrscht gute **Kameradschaft**.|There's good camaraderie in the team.|
+# root=Tipp | theme=Comunicación y lenguaje
+der Tipp|n|tip, hint|Danke für den **Tipp**!|Thanks for the tip!|
+tippen|v|to type; to tap; to guess|Ich **tippe** eine Nachricht.|I'm typing a message.|
+der Geheimtipp|n|insider tip|Das Restaurant ist ein **Geheimtipp**.|The restaurant is an insider tip.|
+# root=Marsch | theme=Movimiento y viajes
+der Marsch|n|march|Der **Marsch** dauerte drei Stunden.|The march lasted three hours.|
+marschieren|v|to march|Die Soldaten **marschieren** durch die Stadt.|The soldiers march through the town.|
+der Vormarsch|n|advance|Die Rechten sind auf dem **Vormarsch**.|The right is on the rise.|
+der Einmarsch|n|invasion, entry|Der **Einmarsch** begann im Morgengrauen.|The invasion began at dawn.|
+# root=Material | theme=Ciencia y tecnología
+das Material|n|material|Das **Material** ist sehr stabil.|The material is very sturdy.|
+materiell|adj|material|Sie haben **materielle** Sorgen.|They have financial worries.|
+# root=Bad | theme=Casa y hogar
+das Bad|n|bath; bathroom|Das **Bad** ist besetzt.|The bathroom is occupied.|
+baden|v|to bathe, to have a bath|Die Kinder **baden** im See.|The children are bathing in the lake.|
+die Badewanne|n|bathtub|Ich liege in der **Badewanne**.|I'm lying in the bath.|🛁
+die Badehose|n|swimming trunks|Vergiss deine **Badehose** nicht!|Don't forget your swimming trunks!|
+# root=Österreich | theme=Sociedad, política y ley
+österreichisch|adj|Austrian|Ich mag die **österreichische** Küche.|I like Austrian cuisine.|🇦🇹
+der Österreicher|n|Austrian (person)|Er ist **Österreicher**.|He's Austrian.|
+Oberösterreich|x|Upper Austria|Linz liegt in **Oberösterreich**.|Linz is in Upper Austria.|
+Niederösterreich|x|Lower Austria|Sie wohnt in **Niederösterreich**.|She lives in Lower Austria.|
+# root=Karte | theme=Comunicación y lenguaje
+die Karte|n|card; map; ticket; menu|Kann ich bitte die **Karte** haben?|Can I have the menu, please?|
+die Kreditkarte|n|credit card|Kann ich mit **Kreditkarte** zahlen?|Can I pay by credit card?|💳
+die Landkarte|n|map|Such den Ort auf der **Landkarte**.|Look for the place on the map.|
+die Eintrittskarte|n|(admission) ticket|Ich habe zwei **Eintrittskarten** fürs Konzert.|I have two tickets for the concert.|
+die Visitenkarte|n|business card|Hier ist meine **Visitenkarte**.|Here's my business card.|
+die Speisekarte|n|menu|Die **Speisekarte** ist auf Englisch.|The menu is in English.|
+die Grafikkarte|n|graphics card|Der Computer hat eine gute **Grafikkarte**.|The computer has a good graphics card.|
+der Karton|n|cardboard box; cardboard|Die Bücher sind im **Karton**.|The books are in the box.|📦
+# root=Kartoffel | theme=Comida y bebida
+die Kartoffel|n|potato|Es gibt **Kartoffeln** mit Gemüse.|There are potatoes with vegetables.|🥔
+# root=Qualität | theme=Cualidades y descripciones
+die Qualität|n|quality|Die **Qualität** ist sehr gut.|The quality is very good.|
+qualitativ|adj|qualitative|Das Produkt ist **qualitativ** hochwertig.|The product is of high quality.|
+# root=Franken | theme=Ciudad y lugares
+Franken|x|Franconia|Nürnberg liegt in **Franken**.|Nuremberg is in Franconia.|
+fränkisch|adj|Franconian|Ich mag die **fränkische** Küche.|I like Franconian food.|
+der Franken|n|franc (Swiss)|Das kostet zwanzig **Franken**.|That costs twenty francs.|
+# root=Party | theme=Arte, cultura y ocio
+die Party|n|party|Kommst du zu meiner **Party**?|Are you coming to my party?|🥳
+# root=Stern | theme=Naturaleza y animales
+der Stern|n|star|Am Himmel leuchten die **Sterne**.|The stars are shining in the sky.|⭐
+das Sternzeichen|n|star sign|Was ist dein **Sternzeichen**?|What's your star sign?|
+# root=Minister | theme=Sociedad, política y ley
+der Minister|n|minister|Der **Minister** ist zurückgetreten.|The minister has resigned.|
+die Ministerin|n|minister (female)|Die **Ministerin** besucht die Schule.|The minister visits the school.|
+das Ministerium|n|ministry|Das **Ministerium** prüft den Fall.|The ministry is examining the case.|
+# root=Kloster | theme=Arte, cultura y ocio
+das Kloster|n|monastery, convent|Das **Kloster** liegt auf einem Berg.|The monastery is on a mountain.|
+# root=Priester | theme=Arte, cultura y ocio
+der Priester|n|priest|Der **Priester** hält die Messe.|The priest says Mass.|
+# root=Master | theme=Educación y conocimiento
+der Master|n|master's degree|Sie macht ihren **Master** in Wien.|She's doing her master's in Vienna.|
+# root=Muster | theme=Arte, cultura y ocio
+das Muster|n|pattern; sample|Das Kleid hat ein schönes **Muster**.|The dress has a nice pattern.|
+mustern|v|to scrutinise, to look over|Er **musterte** mich von oben bis unten.|He looked me up and down.|
+# root=Geist | theme=Pensamiento y percepción
+begeistert|adj|enthusiastic, thrilled|Ich bin **begeistert**!|I'm thrilled!|
+begeistern|v|to inspire, to fill with enthusiasm|Der Film hat alle **begeistert**.|The film enthused everyone.|
+die Begeisterung|n|enthusiasm|Die **Begeisterung** war groß.|The enthusiasm was great.|
+der Geist|n|mind; spirit; ghost|Er hat einen wachen **Geist**.|He has an alert mind.|👻
+geistig|adj|mental, intellectual|Er ist **geistig** noch fit.|He's still mentally fit.|
+geistlich|adj|spiritual, religious|Er singt **geistliche** Lieder.|He sings religious songs.|
+# root=Kaffee | theme=Comida y bebida
+der Kaffee|n|coffee|Möchtest du einen **Kaffee**?|Would you like a coffee?|☕
+die Kaffeemaschine|n|coffee machine|Die **Kaffeemaschine** ist kaputt.|The coffee machine is broken.|
+das Café|n|café|Wir treffen uns im **Café**.|Let's meet at the café.|
+# root=hassen | theme=Emociones y carácter
+hassen|v|to hate|Ich **hasse** Montage.|I hate Mondays.|
+der Hass|n|hatred|**Hass** ist keine Lösung.|Hatred is no solution.|
+hässlich|adj|ugly|Das Gebäude ist **hässlich**.|The building is ugly.|
+# root=Kontakt | theme=Comunicación y lenguaje
+der Kontakt|n|contact|Wir bleiben in **Kontakt**!|Let's stay in touch!|
+kontaktieren|v|to contact|Bitte **kontaktieren** Sie uns.|Please contact us.|
+die Kontaktanzeige|n|personal ad|Er hat eine **Kontaktanzeige** aufgegeben.|He placed a personal ad.|
+# root=Halle | theme=Ciudad y lugares
+die Halle|n|hall|Das Konzert findet in einer großen **Halle** statt.|The concert takes place in a large hall.|
+die Turnhalle|n|gym, sports hall|Die Kinder spielen in der **Turnhalle**.|The children play in the gym.|
+die Stadthalle|n|town hall, civic hall|Die Feier ist in der **Stadthalle**.|The celebration is in the civic hall.|
+# root=Schall | theme=Ciencia y tecnología
+der Schall|n|sound|Der **Schall** breitet sich in der Luft aus.|Sound travels through the air.|
+die Schallplatte|n|record (vinyl)|Er sammelt alte **Schallplatten**.|He collects old records.|
+# root=sparen | theme=Trabajo y economía
+sparen|v|to save|Ich **spare** für ein Auto.|I'm saving for a car.|🐷
+sparsam|adj|thrifty, economical|Sie ist sehr **sparsam**.|She's very thrifty.|
+ersparen|v|to spare, to save|Das **erspart** uns viel Arbeit.|That saves us a lot of work.|
+die Ersparnisse|n|savings|Er hat alle **Ersparnisse** verloren.|He lost all his savings.|
+einsparen|v|to save, to cut|Wir müssen Kosten **einsparen**.|We have to cut costs.|
+die Einsparung|n|saving, cut|Die **Einsparungen** treffen die Schulen.|The cuts affect the schools.|
+die Sparkasse|n|savings bank|Ich habe ein Konto bei der **Sparkasse**.|I have an account at the savings bank.|
+# root=transparent | theme=Cualidades y descripciones
+transparent|adj|transparent|Der Prozess muss **transparent** sein.|The process has to be transparent.|
+die Transparenz|n|transparency|Wir fordern mehr **Transparenz**.|We demand more transparency.|
+# root=außer | theme=Espacio y posición
+# root=perfekt | theme=Cualidades y descripciones
+perfekt|adj|perfect|Dein Deutsch ist **perfekt**!|Your German is perfect!|
+die Perfektion|n|perfection|Sie strebt nach **Perfektion**.|She strives for perfection.|
+# root=Winter | theme=Tiempo y calendario
+der Winter|n|winter|Im **Winter** fahren wir Ski.|In winter we go skiing.|❄️
+winterlich|adj|wintry|Es ist **winterlich** kalt.|It's wintry cold.|
+die Winterspiele|n|Winter Olympics|Die **Winterspiele** finden in Italien statt.|The Winter Olympics take place in Italy.|
+das Wintersemester|n|winter semester|Das **Wintersemester** beginnt im Oktober.|The winter semester begins in October.|
+die Winterpause|n|winter break|Die Liga ist in der **Winterpause**.|The league is on its winter break.|
+# root=Quelle | theme=Naturaleza y animales
+die Quelle|n|source; spring|Was ist deine **Quelle**?|What's your source?|
+quellen|v|to well up; to swell|Die Bohnen **quellen** im Wasser.|The beans swell in water.|
+# root=Training | theme=Arte, cultura y ocio
+das Training|n|training|Das **Training** beginnt um fünf.|Training starts at five.|
+trainieren|v|to train|Er **trainiert** jeden Tag.|He trains every day.|🏋️
+der Trainer|n|coach, trainer|Der **Trainer** ist unzufrieden.|The coach is dissatisfied.|
+die Trainerin|n|coach (female)|Die **Trainerin** lobt das Team.|The coach praises the team.|
+das Trainingslager|n|training camp|Die Mannschaft ist im **Trainingslager**.|The team is at a training camp.|
+# root=konkret | theme=Cualidades y descripciones
+konkret|adj|concrete, specific|Kannst du das **konkret** sagen?|Can you be specific?|
+# root=Zweck | theme=Pensamiento y percepción
+der Zweck|n|purpose|Zu welchem **Zweck**?|For what purpose?|
+zwecks|prep|for the purpose of|Er kam **zwecks** einer Besprechung.|He came for a meeting.|
+zwecklos|adj|pointless|Es ist **zwecklos**.|It's pointless.|
+# root=Nazi | theme=Sociedad, política y ley
+der Nazi|n|Nazi|Die **Nazis** kamen 1933 an die Macht.|The Nazis came to power in 1933.|
+der Neonazi|n|neo-Nazi|Eine Gruppe **Neonazis** marschierte durch die Stadt.|A group of neo-Nazis marched through the town.|
+# root=Union | theme=Sociedad, política y ley
+die Union|n|union|Die Europäische **Union** hat 27 Mitglieder.|The European Union has 27 members.|
+die Sowjetunion|n|Soviet Union|Die **Sowjetunion** zerfiel 1991.|The Soviet Union collapsed in 1991.|
+# root=Garten | theme=Casa y hogar
+der Garten|n|garden|Die Kinder spielen im **Garten**.|The children are playing in the garden.|🌻
+der Gärtner|n|gardener|Der **Gärtner** schneidet die Hecke.|The gardener cuts the hedge.|
+gärtnern|v|to garden|Am Wochenende **gärtnere** ich gern.|At the weekend I like gardening.|
+der Biergarten|n|beer garden|Wir sitzen im **Biergarten**.|We're sitting in the beer garden.|🍺
+der Tiergarten|n|zoo|Wir gehen in den **Tiergarten**.|We're going to the zoo.|
+# root=gebären | theme=Personas y relaciones
+gebären|v|to give birth to|Sie hat Zwillinge **geboren**.|She gave birth to twins.|
+geboren|adj|born|Ich bin 1990 **geboren**.|I was born in 1990.|
+die Geburt|n|birth|Herzlichen Glückwunsch zur **Geburt**!|Congratulations on the birth!|👶
+der Geburtsort|n|place of birth|Was ist Ihr **Geburtsort**?|What's your place of birth?|
+# root=Album | theme=Arte, cultura y ocio
+das Album|n|album|Die Band hat ein neues **Album** herausgebracht.|The band has released a new album.|
+# root=Feind | theme=Personas y relaciones
+der Feind|n|enemy|Er hat viele **Feinde**.|He has many enemies.|
+feindlich|adj|hostile|Die Stimmung war **feindlich**.|The mood was hostile.|
+die Feindschaft|n|hostility, enmity|Die **Feindschaft** dauert schon Jahre.|The enmity has lasted for years.|
+anfeinden|v|to be hostile to|Er wird im Netz **angefeindet**.|He's being attacked online.|
+# root=fein | theme=Cualidades y descripciones
+fein|adj|fine; delicate|Das Mehl ist sehr **fein**.|The flour is very fine.|
+der Feinstaub|n|fine dust, particulate matter|Die **Feinstaub**-Werte sind zu hoch.|Particulate levels are too high.|
+verfeinern|v|to refine|Er **verfeinert** die Soße mit Sahne.|He refines the sauce with cream.|

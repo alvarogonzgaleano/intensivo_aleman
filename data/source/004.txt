@@ -93,12 +93,14 @@ groß|adj|big, large, tall|Unser Haus hat einen **großen** Garten.|Our house ha
 großartig|adj|great, magnificent|Das Konzert war **großartig**!|The concert was great!|
 großzügig|adj|generous|Danke, das ist sehr **großzügig** von dir.|Thanks, that's very generous of you.|
 die Größe|n|size, height|Welche **Größe** haben Sie?|What size are you?|📏
-vergrößern|v|to enlarge, to increase|Kannst du das Foto **vergrößern**?|Can you enlarge the photo?|🔎
-größtenteils|adv|for the most part|Die Gäste waren **größtenteils** Studenten.|The guests were mostly students.|
-die Großstadt|n|big city|Ich möchte nicht in einer **Großstadt** leben.|I wouldn't like to live in a big city.|🏙️
+größtenteils|adv|for the most part, mostly|Das Publikum war **größtenteils** jung.|The audience was mostly young.|
+vergrößern|v|to enlarge, to increase|Kannst du das Foto **vergrößern**?|Can you enlarge the photo?|
+die Vergrößerung|n|enlargement|Ich hätte gern eine **Vergrößerung** von diesem Bild.|I'd like an enlargement of this picture.|
+die Größenordnung|n|order of magnitude, scale|Das ist eine Summe in dieser **Größenordnung**.|It's a sum of that order of magnitude.|
+die Großstadt|n|big city|Ich lebe gern in der **Großstadt**.|I like living in the big city.|
+die Großeltern|n|grandparents|Meine **Großeltern** wohnen auf dem Land.|My grandparents live in the country.|
 großflächig|adj|large-scale, extensive|Die Straße ist **großflächig** gesperrt.|The road is closed over a large area.|
 mittelgroß|adj|medium-sized|Er ist **mittelgroß** und hat dunkle Haare.|He is of medium height with dark hair.|
-die Großeltern|n|grandparents|Am Sonntag besuchen wir die **Großeltern**.|On Sunday we visit the grandparents.|👴
 die Großmutter|n|grandmother|Meine **Großmutter** ist 90 Jahre alt.|My grandmother is 90 years old.|👵
 der Großvater|n|grandfather|Mein **Großvater** war Bäcker.|My grandfather was a baker.|👴
 # root=sagen | theme=Comunicación y lenguaje

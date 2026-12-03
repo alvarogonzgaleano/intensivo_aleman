@@ -184,7 +184,13 @@ produzieren|v|to produce|Die Fabrik **produziert** Autos.|The factory produces c
 der Produzent|n|producer|Der **Produzent** des Films ist Amerikaner.|The film's producer is American.|
 produktiv|adj|productive|Heute war ich sehr **produktiv**.|I was very productive today.|
 die Produktivität|n|productivity|Die **Produktivität** ist gestiegen.|Productivity has risen.|
-# root=Fußball | theme=Arte, cultura y ocio
+# root=Fuß | theme=Arte, cultura y ocio
+der Fuß|n|foot|Mir tut der **Fuß** weh.|My foot hurts.|🦶
+zu Fuß|x|on foot|Ich gehe zu **Fuß**.|I'm walking.|
+der Fußgänger|n|pedestrian|Der **Fußgänger** wartet an der Ampel.|The pedestrian waits at the traffic light.|🚶
+die Fußgängerzone|n|pedestrian zone|In der **Fußgängerzone** gibt es viele Geschäfte.|There are many shops in the pedestrian zone.|
+der Fußweg|n|footpath; walk|Es sind zehn Minuten **Fußweg**.|It's a ten-minute walk.|
+barfuß|adv|barefoot|Die Kinder laufen **barfuß**.|The children are running barefoot.|
 der Fußball|n|football|Wir spielen **Fußball**.|We're playing football.|⚽
 das Fußballspiel|n|football match|Hast du das **Fußballspiel** gesehen?|Did you see the football match?|
 der Fußballfan|n|football fan|Die **Fußballfans** singen laut.|The football fans are singing loudly.|
