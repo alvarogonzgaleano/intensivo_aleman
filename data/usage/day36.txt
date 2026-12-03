@@ -1,0 +1,729 @@
+# Day 36 usage notes
+@ vielmehr
+u: Adverb "rather, on the contrary"; often after a negative ("nicht A, vielmehr B").
+e: Er ist nicht faul, vielmehr fehlt ihm die Motivation. | He isn't lazy; rather, he lacks motivation.
+e: Vielmehr sollten wir fragen, warum das passiert ist. | Rather, we should ask why it happened.
+@ sofern
+u: Conjunction (verb at the end) "provided that, as long as, if".
+e: Sofern nichts dazwischenkommt, bin ich um acht da. | Provided nothing comes up, I'll be there at eight.
+e: Ich helfe dir, sofern ich Zeit habe. | I'll help you as long as I have time.
+@ insofern
+u: Adverb "in that respect, to that extent"; "insofern, als ..." = insofar as.
+e: Das Treffen war insofern nützlich, als wir uns kennengelernt haben. | The meeting was useful insofar as we got to know each other.
+e: Insofern ist das kein Problem. | To that extent it's not a problem.
+@ quasi
+u: Adverb (colloquial) "virtually, more or less, as it were".
+e: Wir sind quasi fertig. | We're more or less finished.
+e: Er ist quasi mein Bruder. | He's practically my brother.
+@ pflegen
+u: Regular verb "to care for, to look after, to nurse; to cultivate; to be in the habit of (+ zu)".
+e: Er pflegt jeden Morgen zu joggen. | He's in the habit of jogging every morning.
+e: Wir pflegen gute Kontakte zu der Firma. | We maintain good contacts with the company.
+@ pflege
+u: Feminine noun "care, nursing; maintenance, upkeep".
+e: Seine Mutter ist ein Pflegefall. | His mother needs full-time care.
+e: Lederschuhe brauchen regelmäßige Pflege. | Leather shoes need regular care.
+@ pfleger
+u: Masculine noun "(male) nurse, carer; keeper (zoo)" (feminine Pflegerin).
+e: Die Pflegerin kommt zweimal am Tag. | The carer comes twice a day.
+e: Der Tierpfleger füttert die Elefanten. | The zookeeper is feeding the elephants.
+@ pflegekraft
+u: Feminine noun "nurse, care worker" (gender-neutral; plural Pflegekräfte).
+e: Pflegekräfte verdienen zu wenig. | Care workers earn too little.
+e: Das Krankenhaus sucht Pflegekräfte aus dem Ausland. | The hospital is recruiting nurses from abroad.
+@ gepflegt
+u: Adjective "well-kept, well-groomed; refined, cultivated".
+e: Er sieht immer sehr gepflegt aus. | He always looks very well-groomed.
+e: Wir hatten ein gepflegtes Gespräch. | We had a civilised conversation.
+@ verpflegung
+u: Feminine noun "food, catering, board".
+e: Für Verpflegung ist gesorgt. | Food will be provided.
+e: Die Verpflegung im Krankenhaus war schlecht. | The hospital food was bad.
+@ therapie
+u: Feminine noun "therapy, treatment".
+e: Die Therapie schlägt gut an. | The treatment is working well.
+e: Sie geht seit einem Jahr zur Therapie. | She's been in therapy for a year.
+@ therapeut
+u: Masculine n-noun "therapist" (feminine Therapeutin).
+e: Meine Therapeutin hat mir sehr geholfen. | My therapist has helped me a lot.
+e: Er arbeitet als Physiotherapeut. | He works as a physiotherapist.
+@ psychotherapie
+u: Feminine noun "psychotherapy".
+e: Die Krankenkasse zahlt die Psychotherapie. | Health insurance pays for the psychotherapy.
+e: Auf einen Platz für Psychotherapie wartet man lange. | You wait a long time for a psychotherapy place.
+@ psychisch
+u: Adjective/adverb "psychological(ly), mental(ly)".
+e: Psychische Krankheiten sind oft unsichtbar. | Mental illnesses are often invisible.
+e: Sie ist psychisch am Ende. | She's mentally exhausted.
+@ psyche
+u: Feminine noun "psyche, mind".
+e: Mobbing schadet der Psyche. | Bullying damages your mental health.
+e: Die menschliche Psyche ist kompliziert. | The human psyche is complicated.
+@ psychologie
+u: Feminine noun "psychology".
+e: Er hat Psychologie studiert. | He studied psychology.
+e: Das ist reine Psychologie. | That's pure psychology.
+@ psychologisch
+u: Adjective/adverb "psychological(ly)".
+e: Er wird psychologisch betreut. | He's receiving psychological support.
+e: Das hat psychologische Gründe. | That has psychological reasons.
+@ psychologe
+u: Masculine n-noun "psychologist" (feminine Psychologin).
+e: Die Psychologin hört genau zu. | The psychologist listens carefully.
+e: Psychologen untersuchen das Verhalten. | Psychologists study behaviour.
+@ psychiatrie
+u: Feminine noun "psychiatry; psychiatric hospital/ward".
+e: Sie arbeitet als Ärztin in der Psychiatrie. | She works as a doctor in psychiatry.
+e: Er wurde in die Psychiatrie eingewiesen. | He was admitted to a psychiatric hospital.
+@ psychiater
+u: Masculine noun "psychiatrist" (feminine Psychiaterin).
+e: Ein Psychiater ist ein Arzt. | A psychiatrist is a medical doctor.
+e: Der Psychiater stellte eine Depression fest. | The psychiatrist diagnosed depression.
+@ hals
+u: Masculine noun "neck; throat". "Hals über Kopf" = head over heels, in a rush; "zum Hals heraushängen" = to be sick of.
+e: Sie verliebte sich Hals über Kopf. | She fell head over heels in love.
+e: Das hängt mir zum Hals heraus! | I'm sick to death of it!
+@ halskette
+u: Feminine noun "necklace".
+e: Die Halskette ist ein Geschenk von meiner Mutter. | The necklace is a present from my mother.
+e: Sie trägt eine Halskette aus Perlen. | She's wearing a pearl necklace.
+@ wach
+u: Adjective "awake; alert". "Wach bleiben" = to stay awake.
+e: Kaffee hält mich wach. | Coffee keeps me awake.
+e: Sie hat einen wachen Verstand. | She has an alert mind.
+@ aufwachen
+u: Separable verb with sein "to wake up".
+e: Wach auf, wir müssen los! | Wake up, we have to go!
+e: Ich bin mitten in der Nacht aufgewacht. | I woke up in the middle of the night.
+@ wachen
+u: Regular verb "to keep watch, to stay awake (bei = with); to watch over (über)".
+e: Die Polizei wacht über die Sicherheit. | The police watch over security.
+e: Er wachte die ganze Nacht bei seiner Frau. | He sat up all night with his wife.
+@ ueberwachen
+u: Inseparable verb "to monitor, to supervise, to keep under surveillance".
+e: Der Patient wird rund um die Uhr überwacht. | The patient is monitored around the clock.
+e: Er fühlt sich überwacht. | He feels he's being watched.
+@ ueberwachung
+u: Feminine noun "surveillance, monitoring".
+e: Die Überwachung mit Kameras nimmt zu. | Camera surveillance is increasing.
+e: Er steht unter ärztlicher Überwachung. | He's under medical supervision.
+@ wache
+u: Feminine noun "guard, watch; police station". "Wache halten" = to keep watch.
+e: Zwei Soldaten halten Wache. | Two soldiers are keeping watch.
+e: Vor dem Palast steht eine Wache. | There's a guard in front of the palace.
+@ waechter
+u: Masculine noun "guard, watchman, guardian".
+e: Der Nachtwächter macht seine Runde. | The night watchman is doing his rounds.
+e: Die Wächter ließen niemanden hinein. | The guards didn't let anyone in.
+@ erwachen
+u: Inseparable verb with sein (formal) "to awaken, to wake (up); to be aroused (feelings)".
+e: In ihm erwachte die Neugier. | His curiosity was aroused.
+e: Er erwachte aus einem tiefen Schlaf. | He awoke from a deep sleep.
+@ ausstatten
+u: Separable verb "to equip, to furnish (mit = with)".
+e: Alle Klassenzimmer werden mit Tablets ausgestattet. | All classrooms are being equipped with tablets.
+e: Das Hotel ist modern ausgestattet. | The hotel is modernly furnished.
+@ platte
+u: Feminine noun "plate, slab, board; record (vinyl); platter; hotplate".
+e: Er legt eine alte Platte auf. | He's putting on an old record.
+e: Wir bestellen eine Käseplatte. | We're ordering a cheese platter.
+@ festplatte
+u: Feminine noun "hard drive, hard disk".
+e: Ich speichere die Fotos auf einer externen Festplatte. | I save the photos on an external hard drive.
+e: Die Festplatte ist kaputt. | The hard drive is broken.
+@ stuhl
+u: Masculine noun "chair"; plural Stühle. "Zwischen zwei Stühlen sitzen" = to be caught between two sides.
+e: Ich sitze zwischen zwei Stühlen. | I'm caught between two sides.
+e: Stell die Stühle auf den Tisch. | Put the chairs on the table.
+@ fahrstuhl
+u: Masculine noun "lift, elevator" (also Aufzug).
+e: Der Fahrstuhl ist außer Betrieb. | The lift is out of order.
+e: Er ist im Fahrstuhl stecken geblieben. | He got stuck in the lift.
+@ kuchen
+u: Masculine noun "cake" (Torte = layered cream cake). "Kaffee und Kuchen" = afternoon coffee and cake.
+e: Sonntags gibt es bei uns Kaffee und Kuchen. | On Sundays we have coffee and cake.
+e: Der Kuchen ist noch im Ofen. | The cake is still in the oven.
+@ pfannkuchen
+u: Masculine noun "pancake"; in Berlin also "doughnut".
+e: Die Pfannkuchen sind mit Marmelade gefüllt. | The pancakes are filled with jam.
+e: Er wirft den Pfannkuchen in die Luft. | He's tossing the pancake.
+@ tee
+u: Masculine noun "tea". "Abwarten und Tee trinken" = wait and see.
+e: Abwarten und Tee trinken. | Let's wait and see.
+e: Bei Erkältung hilft heißer Tee. | Hot tea helps with a cold.
+@ oel
+u: Neuter noun "oil". "Öl ins Feuer gießen" = to add fuel to the fire.
+e: Gieß nicht noch Öl ins Feuer! | Don't add fuel to the fire!
+e: Der Ölpreis ist gestiegen. | The price of oil has risen.
+@ hunger
+u: Masculine noun "hunger; famine". "Hunger haben" = to be hungry.
+e: Hunger ist der beste Koch. | Hunger is the best sauce.
+e: Millionen leiden an Hunger. | Millions suffer from hunger.
+@ hungern
+u: Regular verb "to starve, to go hungry; to crave (nach = for)".
+e: Im Krieg mussten viele hungern. | Many people went hungry during the war.
+e: Sie hungern nach Anerkennung. | They crave recognition.
+@ hungrig
+u: Adjective "hungry (nach = for)".
+e: Nach dem Sport bin ich immer hungrig. | I'm always hungry after sport.
+e: Er ist hungrig nach Erfolg. | He's hungry for success.
+@ verhungern
+u: Inseparable verb with sein "to starve (to death)".
+e: Die Pflanzen sind fast verdurstet und die Tiere verhungert. | The plants almost died of thirst and the animals starved.
+e: Wann gibt's Essen? Ich bin am Verhungern! | When's dinner? I'm starving!
+@ hungersnot
+u: Feminine noun "famine".
+e: Die Hungersnot forderte Tausende Opfer. | The famine claimed thousands of lives.
+e: Hilfsorganisationen warnen vor einer Hungersnot. | Aid organisations are warning of a famine.
+@ duenn
+u: Adjective "thin, slim; weak (coffee); sparse".
+e: Der Kaffee ist zu dünn. | The coffee is too weak.
+e: Die Gegend ist dünn besiedelt. | The area is sparsely populated.
+@ shirt
+u: Neuter noun "shirt, top (casual)".
+e: Das Shirt ist beim Waschen eingelaufen. | The top shrank in the wash.
+e: Er trägt ein Shirt seiner Lieblingsband. | He's wearing a top of his favourite band.
+@ t-shirt
+u: Neuter noun "T-shirt".
+e: Im Sommer trage ich nur T-Shirts. | In summer I only wear T-shirts.
+e: Das T-Shirt gibt es in allen Größen. | The T-shirt comes in all sizes.
+@ elf
+u: Number "eleven"; also der Elf (elf, fairy creature).
+e: Mein Sohn ist elf Jahre alt. | My son is eleven years old.
+e: Im Märchen wohnen Elfen im Wald. | In the fairy tale elves live in the forest.
+@ elf-noun
+u: Feminine noun "eleven; (football) team, the eleven".
+e: Der Trainer stellt seine Elf vor. | The coach announces his starting eleven.
+e: Die Elf aus München spielt heute. | The Munich side is playing today.
+@ tonne
+u: Feminine noun "tonne (1,000 kg); bin, barrel".
+e: Bring den Müll in die Tonne. | Take the rubbish out to the bin.
+e: Die Ernte betrug drei Tonnen. | The harvest came to three tonnes.
+@ mangel
+u: Masculine noun "lack, shortage (an + dative = of); defect, flaw".
+e: Aus Mangel an Zeit habe ich abgesagt. | I cancelled for lack of time.
+e: Das Auto hat mehrere Mängel. | The car has several defects.
+@ mangelnd
+u: Participle/adjective "lacking, insufficient, inadequate".
+e: Mangelnde Bewegung macht krank. | A lack of exercise makes you ill.
+e: Er hat mangelnde Deutschkenntnisse. | He has insufficient knowledge of German.
+@ mangeln
+u: Regular verb, mostly impersonal "es mangelt an (+ dative)" = there is a lack of; "jemandem mangelt es an" = someone lacks.
+e: Ihm mangelt es an Selbstvertrauen. | He lacks self-confidence.
+e: Es mangelt uns an nichts. | We don't lack anything.
+@ mangelhaft
+u: Adjective "deficient, inadequate, poor; 'unsatisfactory' (school grade 5)".
+e: Die Arbeit wurde mangelhaft ausgeführt. | The work was poorly done.
+e: Seine Englischkenntnisse sind mangelhaft. | His English is poor.
+@ mangels
+u: Preposition + genitive (formal) "for lack of, in the absence of".
+e: Mangels Interesse fiel der Kurs aus. | The course was cancelled for lack of interest.
+e: Das Projekt scheiterte mangels Geld. | The project failed for lack of money.
+@ fachkraeftemangel
+u: Masculine noun "shortage of skilled workers".
+e: In der Pflege herrscht Fachkräftemangel. | There's a shortage of skilled staff in care.
+e: Der Fachkräftemangel bremst die Wirtschaft. | The skills shortage is slowing the economy.
+@ liter
+u: Masculine (also neuter) noun "litre".
+e: Das Auto braucht sechs Liter auf 100 Kilometer. | The car uses six litres per 100 kilometres.
+e: Trink mindestens zwei Liter Wasser am Tag. | Drink at least two litres of water a day.
+@ pkw
+u: Masculine noun "car" (abbreviation of Personenkraftwagen; official/formal language).
+e: Die Zahl der Pkw steigt jedes Jahr. | The number of cars rises every year.
+e: Der Fahrer des Pkw wurde leicht verletzt. | The driver of the car was slightly injured.
+@ lkw
+u: Masculine noun "lorry, truck" (abbreviation of Lastkraftwagen).
+e: Am Sonntag dürfen Lkw nicht fahren. | Lorries aren't allowed to drive on Sundays.
+e: Er fährt seit 20 Jahren Lkw. | He's been driving trucks for 20 years.
+@ pilot
+u: Masculine n-noun "pilot" (feminine Pilotin); also "pilot (project)".
+e: Sie arbeitet als Pilotin bei der Lufthansa. | She works as a pilot for Lufthansa.
+e: Das ist erst ein Pilotprojekt. | It's only a pilot project.
+@ hafen
+u: Masculine noun "port, harbour"; plural Häfen. "In den Hafen der Ehe einlaufen" = to get married.
+e: Hamburg hat einen der größten Häfen Europas. | Hamburg has one of Europe's largest ports.
+e: Das Schiff läuft aus dem Hafen aus. | The ship is leaving the harbour.
+@ schatten
+u: Masculine noun "shadow, shade". "In den Schatten stellen" = to put in the shade, to outshine.
+e: Er stellt alle anderen in den Schatten. | He outshines everyone else.
+e: Im Schatten sind es 35 Grad. | It's 35 degrees in the shade.
+@ strand
+u: Masculine noun "beach". "Am Strand" = on the beach.
+e: Der Strand ist voller Touristen. | The beach is full of tourists.
+e: Wir gehen am Strand spazieren. | We're going for a walk on the beach.
+@ stranden
+u: Regular verb with sein "to be stranded; to run aground; to fail".
+e: Ein Wal ist am Strand gestrandet. | A whale has been stranded on the beach.
+e: Wegen des Streiks strandeten Tausende Passagiere. | Thousands of passengers were stranded because of the strike.
+@ klima
+u: Neuter noun "climate; atmosphere (at work etc.)".
+e: Das Betriebsklima ist sehr gut. | The working atmosphere is very good.
+e: Spanien hat ein mildes Klima. | Spain has a mild climate.
+@ klimaschutz
+u: Masculine noun "climate protection, climate action".
+e: Die Regierung investiert in Klimaschutz. | The government is investing in climate protection.
+e: Jeder kann etwas für den Klimaschutz tun. | Everyone can do something for the climate.
+@ klimaanlage
+u: Feminine noun "air conditioning".
+e: Mach bitte die Klimaanlage an. | Please turn the air conditioning on.
+e: Im Zug ist die Klimaanlage ausgefallen. | The air conditioning on the train has broken down.
+@ loewe
+u: Masculine n-noun "lion" (dative/accusative dem/den Löwen); "Löwe" = Leo (zodiac).
+e: Sie kämpfte wie eine Löwin. | She fought like a lioness.
+e: Im Zoo schlafen die Löwen. | The lions are sleeping at the zoo.
+@ schnee
+u: Masculine noun "snow". "Schnee von gestern" = old news, water under the bridge.
+e: Das ist Schnee von gestern. | That's old news.
+e: Die Straßen sind voller Schnee. | The streets are full of snow.
+@ schneien
+u: Regular impersonal verb "es schneit" = it's snowing.
+e: Hat es in der Nacht geschneit? | Did it snow during the night?
+e: An Weihnachten schneit es hier selten. | It rarely snows here at Christmas.
+@ schneemann
+u: Masculine noun "snowman".
+e: Der Schneemann hat eine Karotte als Nase. | The snowman has a carrot for a nose.
+e: In der Sonne schmilzt der Schneemann. | The snowman is melting in the sun.
+@ intern
+u: Adjective/adverb "internal(ly), in-house".
+e: Das klären wir intern. | We'll sort that out internally.
+e: Die Stelle wird intern besetzt. | The position will be filled internally.
+@ internat
+u: Neuter noun "boarding school".
+e: Mit zwölf kam sie aufs Internat. | She went to boarding school at twelve.
+e: Das Internat liegt in den Bergen. | The boarding school is in the mountains.
+@ qualifizieren
+u: Regular verb "to qualify"; sich qualifizieren (für) = to qualify (for).
+e: Die Ausbildung qualifiziert dich für viele Berufe. | The training qualifies you for many jobs.
+e: Spanien hat sich für die WM qualifiziert. | Spain has qualified for the World Cup.
+@ qualifikation
+u: Feminine noun "qualification; qualifying round".
+e: Ihr fehlt die nötige Qualifikation. | She lacks the necessary qualification.
+e: Die Qualifikation für die EM beginnt im März. | Qualifying for the Euros begins in March.
+@ qualifiziert
+u: Adjective "qualified, skilled".
+e: Wir suchen qualifizierte Mitarbeiter. | We're looking for qualified staff.
+e: Er ist für die Stelle überqualifiziert. | He's overqualified for the job.
+@ branche
+u: Feminine noun "industry, sector, line of business".
+e: Die Branche boomt. | The industry is booming.
+e: Sie kennt sich in der Modebranche aus. | She knows the fashion industry well.
+@ rente
+u: Feminine noun "pension; retirement". "In Rente gehen" = to retire.
+e: Mit 67 geht man in Deutschland in Rente. | In Germany you retire at 67.
+e: Ihre Rente reicht kaum zum Leben. | Her pension is barely enough to live on.
+@ rentner
+u: Masculine noun "pensioner, retiree" (feminine Rentnerin).
+e: Als Rentner hat er viel Zeit für den Garten. | As a pensioner he has plenty of time for the garden.
+e: Die Rentnerin reist gern. | The retiree likes to travel.
+@ rentenversicherung
+u: Feminine noun "pension insurance (state pension fund)".
+e: Ein Teil des Lohns geht an die Rentenversicherung. | Part of the wage goes to the pension fund.
+e: Die Rentenversicherung hat zu wenig Geld. | The pension system is underfunded.
+@ rentabel
+u: Adjective "profitable, cost-effective" (declined: rentabler, ein rentables ...).
+e: Solaranlagen sind heute rentabel. | Solar systems are profitable today.
+e: Das ist eine rentable Investition. | That's a profitable investment.
+@ deal
+u: Masculine noun (colloquial) "deal".
+e: Okay, abgemacht – Deal! | OK, agreed – it's a deal!
+e: Die beiden Firmen haben einen Deal gemacht. | The two companies struck a deal.
+@ dealer
+u: Masculine noun "drug dealer; dealer (cars, art)".
+e: Der Dealer verkaufte Drogen am Bahnhof. | The dealer sold drugs at the station.
+e: Er hat das Auto beim Dealer gekauft. | He bought the car from a dealer.
+@ bibliothek
+u: Feminine noun "library".
+e: In der Bibliothek muss man leise sein. | You have to be quiet in the library.
+e: Er hat eine große Bibliothek zu Hause. | He has a large library at home.
+@ stadtbibliothek
+u: Feminine noun "city library, public library".
+e: Mit dem Ausweis der Stadtbibliothek kann man auch E-Books leihen. | With a city library card you can also borrow e-books.
+e: Die neue Stadtbibliothek hat ein Café. | The new public library has a café.
+@ symbol
+u: Neuter noun "symbol".
+e: Der Bär ist das Symbol Berlins. | The bear is the symbol of Berlin.
+e: Klick auf das Symbol oben rechts. | Click the icon in the top right.
+@ symbolisch
+u: Adjective/adverb "symbolic(ally), token".
+e: Er zahlte einen symbolischen Euro. | He paid a token euro.
+e: Das Treffen war vor allem symbolisch. | The meeting was mainly symbolic.
+@ symbolisieren
+u: Regular verb "to symbolise".
+e: Der Ring symbolisiert ewige Liebe. | The ring symbolises eternal love.
+e: Was symbolisiert die Taube? | What does the dove symbolise?
+@ signal
+u: Neuter noun "signal".
+e: Hier habe ich kein Signal. | I've got no signal here.
+e: Auf mein Signal laufen alle los. | On my signal everyone starts running.
+@ signalisieren
+u: Regular verb "to signal, to indicate".
+e: Die Partei signalisiert Gesprächsbereitschaft. | The party is signalling its willingness to talk.
+e: Er signalisierte mir, still zu sein. | He signalled to me to be quiet.
+@ vernuenftig
+u: Adjective/adverb "sensible, reasonable; (colloquial) proper, decent".
+e: Ich brauche endlich mal ein vernünftiges Essen. | I finally need a decent meal.
+e: Lass uns vernünftig darüber reden. | Let's talk about it sensibly.
+@ vernunft
+u: Feminine noun "reason, good sense". "Zur Vernunft kommen" = to come to one's senses.
+e: Endlich ist er zur Vernunft gekommen. | He finally came to his senses.
+e: Die Stimme der Vernunft wurde ignoriert. | The voice of reason was ignored.
+@ unvernuenftig
+u: Adjective/adverb "unreasonable, foolish, irresponsible".
+e: Es wäre unvernünftig, jetzt zu kündigen. | It would be foolish to quit now.
+e: Er fährt sehr unvernünftig. | He drives very irresponsibly.
+@ bevorzugen
+u: Inseparable verb (prefix bevor- is inseparable here) "to prefer; to favour".
+e: Die meisten Kunden bevorzugen Kartenzahlung. | Most customers prefer to pay by card.
+e: Der Lehrer bevorzugt manche Schüler. | The teacher favours some pupils.
+@ identifizieren
+u: Regular verb "to identify"; sich identifizieren mit = to identify with.
+e: Ich kann mich mit der Figur identifizieren. | I can identify with the character.
+e: Das Opfer wurde noch nicht identifiziert. | The victim hasn't been identified yet.
+@ identitaet
+u: Feminine noun "identity".
+e: Die Polizei prüft seine Identität. | The police are checking his identity.
+e: Sprache ist Teil der kulturellen Identität. | Language is part of cultural identity.
+@ identisch
+u: Adjective "identical".
+e: Die Zwillinge sind eineiig, also genetisch identisch. | The twins are identical, so genetically the same.
+e: Die Texte sind fast identisch. | The texts are almost identical.
+@ angelegenheit
+u: Feminine noun "matter, affair, concern".
+e: Das ist eine private Angelegenheit. | That's a private matter.
+e: Ich komme in einer dringenden Angelegenheit. | I've come about an urgent matter.
+@ humor
+u: Masculine noun "humour, sense of humour".
+e: Nimm's mit Humor! | Don't take it too seriously!
+e: Sie hat einen schwarzen Humor. | She has a dark sense of humour.
+@ humorvoll
+u: Adjective/adverb "humorous, funny, with humour".
+e: Er hielt eine humorvolle Rede. | He gave a humorous speech.
+e: Sie hat die Panne humorvoll genommen. | She took the mishap with humour.
+@ erschrecken
+u: Verb "to frighten, to scare (regular, haben + object); to get a fright (irregular: erschrak, ist erschrocken)".
+e: Ich bin furchtbar erschrocken. | I got a terrible fright.
+e: Der Hund hat das Kind erschreckt. | The dog frightened the child.
+@ schreck
+u: Masculine noun "fright, scare". "Auf den Schreck" = to get over the shock.
+e: Auf den Schreck brauche ich einen Schnaps. | I need a schnapps after that shock.
+e: Vor Schreck ließ sie die Tasse fallen. | She dropped the cup in fright.
+@ schrecklich
+u: Adjective/adverb "terrible, awful; (colloquial) terribly".
+e: Es war ein schrecklicher Unfall. | It was a terrible accident.
+e: Ich bin schrecklich müde. | I'm terribly tired.
+@ schrecken
+u: Masculine noun "terror, horror, fright". "Mit dem Schrecken davonkommen" = to escape with nothing worse than a fright.
+e: Wir sind mit dem Schrecken davongekommen. | We got off with nothing worse than a fright.
+e: Er war der Schrecken der Nachbarschaft. | He was the terror of the neighbourhood.
+@ stress
+u: Masculine noun "stress, pressure". "Im Stress sein" = to be stressed out.
+e: Ich bin gerade total im Stress. | I'm really stressed out right now.
+e: Mach keinen Stress! | Don't make a fuss!
+@ stressig
+u: Adjective (colloquial) "stressful".
+e: Der Umzug war ziemlich stressig. | The move was pretty stressful.
+e: Sie hat einen stressigen Job. | She has a stressful job.
+@ stressen
+u: Regular verb (colloquial) "to stress (someone) out"; gestresst = stressed.
+e: Ich bin total gestresst. | I'm totally stressed.
+e: Stress mich nicht! | Don't stress me out!
+@ spontan
+u: Adjective/adverb "spontaneous(ly), on the spur of the moment".
+e: Ich hatte eine spontane Idee. | I had a spontaneous idea.
+e: Komm einfach spontan vorbei! | Just drop by whenever!
+@ idiot
+u: Masculine n-noun "idiot" (feminine Idiotin).
+e: Ich Idiot habe den Schlüssel vergessen! | Idiot that I am, I forgot the key!
+e: Hör auf, dich wie ein Idiot zu benehmen. | Stop behaving like an idiot.
+@ vollidiot
+u: Masculine n-noun (colloquial, rude) "complete idiot".
+e: Der Vollidiot hat mich fast überfahren! | That complete idiot almost ran me over!
+e: Ich kam mir vor wie ein Vollidiot. | I felt like a complete idiot.
+@ peinlich
+u: Adjective/adverb "embarrassing, awkward; (adverb) painfully, meticulously".
+e: Das ist ja peinlich! | How embarrassing!
+e: Die Küche war peinlich sauber. | The kitchen was spotlessly clean.
+@ erstaunlich
+u: Adjective/adverb "astonishing(ly), amazing(ly)".
+e: Er ist erstaunlich gut in Form. | He's in amazingly good shape.
+e: Es ist erstaunlich, wie schnell Kinder lernen. | It's astonishing how fast children learn.
+@ erstaunt
+u: Adjective "astonished, surprised (über = at)".
+e: Sie sah mich erstaunt an. | She looked at me in astonishment.
+e: Wir waren über das Ergebnis erstaunt. | We were surprised at the result.
+@ staunen
+u: Regular verb "to be amazed, to marvel (über = at)". "Da staunst du, was?" = surprised, aren't you?
+e: Da staunst du, was? | Bet you didn't expect that!
+e: Ich habe nicht schlecht gestaunt. | I was pretty amazed.
+@ bock
+u: Masculine noun "billy goat, buck"; (slang) "Bock haben auf" = to feel like; "keinen Bock" = can't be bothered.
+e: Hast du Bock auf Kino? | Do you fancy the cinema?
+e: Er hat einen Bock geschossen. | He made a blunder.
+@ talent
+u: Neuter noun "talent (für = for); talented person".
+e: Er hat kein Talent für Musik. | He has no talent for music.
+e: Der Verein fördert junge Talente. | The club supports young talent.
+@ talentiert
+u: Adjective "talented".
+e: Sie ist eine talentierte Malerin. | She's a talented painter.
+e: Der Junge ist sehr musikalisch talentiert. | The boy is very musically talented.
+@ erwischen
+u: Inseparable verb (colloquial) "to catch, to get; to catch (someone doing something)". "Es hat ihn erwischt" = he's got it (illness, love).
+e: Ich habe den letzten Bus gerade noch erwischt. | I just caught the last bus.
+e: Jetzt hat es mich auch erwischt – ich bin erkältet. | Now I've caught it too – I've got a cold.
+@ wischen
+u: Regular verb "to wipe, to mop; to swipe (phone)".
+e: Er wischt sich den Schweiß von der Stirn. | He wipes the sweat from his forehead.
+e: Wisch nach links, um das Foto zu löschen. | Swipe left to delete the photo.
+@ wandeln
+u: Regular verb (formal) "to change, to transform"; sich wandeln = to change.
+e: Das Bild der Familie hat sich stark gewandelt. | The image of the family has changed a lot.
+e: Sie wandelte die Fabrik in ein Museum um. | She converted the factory into a museum.
+@ wandel
+u: Masculine noun "change, transformation".
+e: Der digitale Wandel betrifft alle Branchen. | The digital transformation affects all industries.
+e: Die Stadt ist im Wandel. | The city is changing.
+@ verwandeln
+u: Inseparable verb "to transform, to turn (in + accusative = into); to convert (penalty)"; sich verwandeln = to turn into.
+e: Die Hexe verwandelte den Prinzen in einen Frosch. | The witch turned the prince into a frog.
+e: Der Regen verwandelte den Weg in Schlamm. | The rain turned the path into mud.
+@ verwandlung
+u: Feminine noun "transformation, metamorphosis". "Die Verwandlung" = Kafka's "The Metamorphosis".
+e: Wir lesen „Die Verwandlung“ von Kafka. | We're reading Kafka's "The Metamorphosis".
+e: Nach dem Umbau ist die Verwandlung des Hauses komplett. | After the renovation, the house's transformation is complete.
+@ klimawandel
+u: Masculine noun "climate change".
+e: Der Klimawandel verursacht mehr Dürren. | Climate change is causing more droughts.
+e: Wir müssen den Klimawandel bremsen. | We have to slow down climate change.
+@ wandern
+u: Regular verb with sein "to hike, to walk; to wander; to migrate".
+e: Am Wochenende gehen wir wandern. | We're going hiking at the weekend.
+e: Der Brief ist direkt in den Papierkorb gewandert. | The letter went straight into the bin.
+@ wanderer
+u: Masculine noun "hiker, walker, wanderer" (feminine Wanderin).
+e: Die Hütte bietet Wanderern Schutz. | The hut gives shelter to hikers.
+e: Ein Wanderer hat den Fund gemeldet. | A hiker reported the find.
+@ zuwanderung
+u: Feminine noun "immigration, influx".
+e: Deutschland braucht Zuwanderung von Fachkräften. | Germany needs immigration of skilled workers.
+e: Die Zuwanderung in die Städte nimmt zu. | Migration into the cities is increasing.
+@ wanderung
+u: Feminine noun "hike, walk; migration".
+e: Wir haben eine Wanderung zum Gipfel gemacht. | We did a hike to the summit.
+e: Die Wanderung der Vögel beginnt im Herbst. | Bird migration begins in autumn.
+@ auswandern
+u: Separable verb with sein "to emigrate (nach = to)".
+e: Viele Deutsche wanderten im 19. Jahrhundert nach Amerika aus. | Many Germans emigrated to America in the 19th century.
+e: Er träumt davon auszuwandern. | He dreams of emigrating.
+@ einwandern
+u: Separable verb with sein "to immigrate (in + accusative / nach = to)".
+e: Ihre Eltern sind in den 60er Jahren eingewandert. | Her parents immigrated in the 1960s.
+e: Er ist aus der Türkei eingewandert. | He immigrated from Turkey.
+@ einwanderer
+u: Masculine noun "immigrant" (feminine Einwanderin).
+e: Die Stadt wurde von Einwanderern geprägt. | The city was shaped by immigrants.
+e: Als Einwanderin musste sie neu anfangen. | As an immigrant she had to start again.
+@ einwanderung
+u: Feminine noun "immigration".
+e: Das Land hat strenge Regeln für die Einwanderung. | The country has strict immigration rules.
+e: Die Einwanderung hat die Kultur bereichert. | Immigration has enriched the culture.
+@ klagen
+u: Regular verb "to complain (über = about); to sue, to take legal action (gegen = against)".
+e: Ich kann nicht klagen. | I can't complain.
+e: Die Nachbarn klagen gegen den Bau. | The neighbours are taking legal action against the construction.
+@ klage
+u: Feminine noun "lawsuit, action; complaint, lament".
+e: Die Klage wurde abgewiesen. | The lawsuit was dismissed.
+e: Es gab viele Klagen über den Lärm. | There were many complaints about the noise.
+@ beklagen
+u: Inseparable verb "to lament, to deplore"; sich beklagen über = to complain about.
+e: Der Unfall forderte drei Todesopfer, die wir beklagen. | The accident claimed three lives, which we mourn.
+e: Du kannst dich nicht beklagen. | You can't complain.
+@ anklage
+u: Feminine noun "charge, indictment; prosecution". "Unter Anklage stehen" = to be on trial.
+e: Er steht wegen Betrugs unter Anklage. | He's on trial for fraud.
+e: Die Anklage fordert fünf Jahre Haft. | The prosecution is calling for five years in prison.
+@ anklagen
+u: Separable verb "to charge, to accuse (wegen + genitive/dative = of)".
+e: Sie wurde wegen Diebstahls angeklagt. | She was charged with theft.
+e: Der Film klagt die Gesellschaft an. | The film is an indictment of society.
+@ angeklagte
+u: Masculine/feminine noun declined like an adjective "defendant, accused" (der/die Angeklagte, ein Angeklagter).
+e: Die Angeklagte wurde freigesprochen. | The defendant was acquitted.
+e: Ein Angeklagter hat gestanden. | One of the accused confessed.
+@ klaeger
+u: Masculine noun "plaintiff, claimant" (feminine Klägerin).
+e: Die Klägerin hat den Prozess gewonnen. | The plaintiff won the case.
+e: Der Anwalt des Klägers sprach zuerst. | The plaintiff's lawyer spoke first.
+@ verklagen
+u: Inseparable verb "to sue (auf/wegen = for)".
+e: Sie hat ihren Arbeitgeber verklagt. | She sued her employer.
+e: Er wurde auf Schadenersatz verklagt. | He was sued for damages.
+@ liberal
+u: Adjective "liberal".
+e: Die Partei vertritt liberale Werte. | The party represents liberal values.
+e: Seine Eltern waren sehr liberal. | His parents were very liberal.
+@ liberalismus
+u: Masculine noun "liberalism".
+e: Der Liberalismus entstand im 18. Jahrhundert. | Liberalism emerged in the 18th century.
+e: Wirtschaftlicher Liberalismus setzt auf den freien Markt. | Economic liberalism relies on the free market.
+@ betrug
+u: Masculine noun "fraud, deception, swindle; cheating".
+e: Er wurde wegen Betrugs verurteilt. | He was convicted of fraud.
+e: Das Gewinnspiel war ein Betrug. | The competition was a scam.
+@ betruegen
+u: Inseparable irregular verb (betrog, betrogen) "to cheat, to deceive, to defraud; to cheat on (partner)".
+e: Beim Spielen betrügt er immer. | He always cheats when playing.
+e: Ich fühle mich betrogen. | I feel cheated.
+@ betrueger
+u: Masculine noun "fraudster, swindler, con man" (feminine Betrügerin).
+e: Ein Betrüger gab sich als Polizist aus. | A con man posed as a police officer.
+e: Die Betrügerin hat Rentner um ihr Geld gebracht. | The swindler cheated pensioners out of their money.
+@ truegen
+u: Irregular verb (trog, getrogen) "to deceive, to be deceptive". Mainly in "der Schein trügt" (appearances are deceptive).
+e: Wenn mich nicht alles trügt, ist das mein alter Lehrer. | Unless I'm very much mistaken, that's my old teacher.
+e: Meine Erinnerung trügt mich nicht. | My memory isn't deceiving me.
+@ brasilien
+u: Neuter proper noun "Brazil" (no article).
+e: In Brasilien spricht man Portugiesisch. | They speak Portuguese in Brazil.
+e: Brasilien hat fünfmal die WM gewonnen. | Brazil has won the World Cup five times.
+@ brasilianisch
+u: Adjective "Brazilian"; der Brasilianer / die Brasilianerin = Brazilian (person).
+e: Der brasilianische Kaffee ist berühmt. | Brazilian coffee is famous.
+e: Sie tanzt gern brasilianischen Samba. | She likes dancing Brazilian samba.
+@ etablieren
+u: Regular verb "to establish"; sich etablieren = to become established.
+e: Die Partei hat sich im Parlament etabliert. | The party has established itself in parliament.
+e: Der Begriff hat sich etabliert. | The term has become established.
+@ krone
+u: Feminine noun "crown; crown (dental); krone (currency)". "Das setzt allem die Krone auf!" = that beats everything!
+e: Das setzt allem die Krone auf! | That takes the biscuit!
+e: Der Zahnarzt setzt mir eine Krone ein. | The dentist is fitting me with a crown.
+@ kroenen
+u: Regular verb "to crown"; gekrönt = crowned.
+e: Der Abend wurde von einem Feuerwerk gekrönt. | The evening was crowned with fireworks.
+e: Sie wurde zur Siegerin gekrönt. | She was crowned the winner.
+@ stehlen
+u: Irregular verb (stiehlt, stahl, gestohlen) "to steal". "Jemandem die Zeit stehlen" = to waste someone's time.
+e: Ich will Ihnen nicht die Zeit stehlen. | I don't want to waste your time.
+e: Mir wurde im Urlaub die Kamera gestohlen. | My camera was stolen on holiday.
+@ diebstahl
+u: Masculine noun "theft".
+e: Ich möchte einen Diebstahl melden. | I'd like to report a theft.
+e: Die Versicherung zahlt bei Diebstahl. | The insurance pays out in case of theft.
+@ dieb
+u: Masculine noun "thief" (feminine Diebin). "Haltet den Dieb!" = Stop thief!
+e: Haltet den Dieb! | Stop thief!
+e: Die Diebe kamen durch das Fenster. | The thieves came in through the window.
+@ iran
+u: Masculine proper noun "Iran" — usually with article: der Iran, im Iran, aus dem Iran.
+e: Im Iran spricht man Persisch. | Persian is spoken in Iran.
+e: Teheran ist die Hauptstadt des Iran. | Tehran is the capital of Iran.
+@ iranisch
+u: Adjective "Iranian".
+e: Die iranische Regierung hat reagiert. | The Iranian government has responded.
+e: Sie hat iranische Wurzeln. | She has Iranian roots.
+@ partie
+u: Feminine noun "game, match (chess, cards); part, section; batch". "Mit von der Partie sein" = to be in on it, to join in.
+e: Bist du mit von der Partie? | Are you in?
+e: Er hat eine Partie Tennis verloren. | He lost a game of tennis.
+@ turnier
+u: Neuter noun "tournament".
+e: Sie hat das Turnier ohne Niederlage gewonnen. | She won the tournament undefeated.
+e: Das Schachturnier dauert eine Woche. | The chess tournament lasts a week.
+@ kloster
+u: Neuter noun "monastery, convent"; plural Klöster. "Ins Kloster gehen" = to become a monk/nun.
+e: Die Mönche im Kloster brauen Bier. | The monks in the monastery brew beer.
+e: Sie ging mit 20 ins Kloster. | She became a nun at 20.
+@ hoelle
+u: Feminine noun "hell". "Jemandem die Hölle heiß machen" = to give someone hell.
+e: Der Chef hat ihm die Hölle heiß gemacht. | The boss gave him hell.
+e: Hier ist die Hölle los! | All hell has broken loose here!
+@ hoellisch
+u: Adjective/adverb "hellish, infernal; (colloquial) terribly, like hell".
+e: Man muss höllisch aufpassen. | You have to be extremely careful.
+e: Es war ein höllischer Lärm. | It was a hellish noise.
+@ kapitel
+u: Neuter noun "chapter". "Ein Kapitel für sich" = a story in itself.
+e: Das ist ein Kapitel für sich. | That's another story altogether.
+e: Ein neues Kapitel in seinem Leben beginnt. | A new chapter in his life begins.
+@ kreativ
+u: Adjective/adverb "creative(ly)".
+e: Wir brauchen eine kreative Lösung. | We need a creative solution.
+e: Kinder sind von Natur aus kreativ. | Children are naturally creative.
+@ kreativitaet
+u: Feminine noun "creativity".
+e: Lass deiner Kreativität freien Lauf! | Let your creativity run free!
+e: In der Schule wird Kreativität zu wenig gefördert. | Creativity isn't encouraged enough at school.
+@ kreieren
+u: Regular verb "to create (fashion, dishes, products)".
+e: Die Designerin kreiert eine neue Kollektion. | The designer is creating a new collection.
+e: Der Barkeeper kreierte einen eigenen Cocktail. | The bartender created his own cocktail.
+@ zelle
+u: Feminine noun "cell (prison, biology); (terrorist) cell".
+e: Der Häftling sitzt in einer Einzelzelle. | The prisoner is in a single cell.
+e: Krebszellen teilen sich schnell. | Cancer cells divide quickly.
+@ gelb
+u: Adjective "yellow". "Die Gelbe Karte" = yellow card; "gelb vor Neid" = green with envy.
+e: Er sah die Gelbe Karte. | He got a yellow card.
+e: Die Ampel ist gelb. | The traffic light is amber.
+@ stabil
+u: Adjective/adverb "stable, sturdy, robust".
+e: Der Zustand des Patienten ist stabil. | The patient's condition is stable.
+e: Die Preise bleiben stabil. | Prices remain stable.
+@ stabilitaet
+u: Feminine noun "stability".
+e: Die Zentralbank sorgt für Stabilität der Preise. | The central bank ensures price stability.
+e: Kinder brauchen emotionale Stabilität. | Children need emotional stability.
+@ stabilisieren
+u: Regular verb "to stabilise"; sich stabilisieren = to stabilise.
+e: Der Euro hat sich stabilisiert. | The euro has stabilised.
+e: Ein Stock stabilisiert die junge Pflanze. | A stick stabilises the young plant.
+@ instabil
+u: Adjective "unstable".
+e: Die Wetterlage bleibt instabil. | The weather remains unsettled.
+e: Die Brücke ist instabil und wird gesperrt. | The bridge is unstable and is being closed.
+@ klug
+u: Adjective "clever, intelligent, wise". "Aus etwas nicht klug werden" = not to be able to make sense of something.
+e: Aus ihm werde ich nicht klug. | I can't figure him out.
+e: Das war eine kluge Entscheidung. | That was a wise decision.
+@ klugheit
+u: Feminine noun "cleverness, intelligence, wisdom, prudence".
+e: Sie handelte mit großer Klugheit. | She acted with great prudence.
+e: Seine Klugheit beeindruckt alle. | His intelligence impresses everyone.
+@ dicht
+u: Adjective/adverb "dense, thick; tight, sealed; close (dicht an/bei)". "Nicht ganz dicht sein" = to be crazy.
+e: Du bist wohl nicht ganz dicht! | You must be crazy!
+e: Er stand dicht hinter mir. | He stood right behind me.
+@ dichte
+u: Feminine noun "density; thickness".
+e: Monaco hat die höchste Bevölkerungsdichte. | Monaco has the highest population density.
+e: Die Dichte des Verkehrs nimmt zu. | Traffic density is increasing.
+@ verdichten
+u: Inseparable verb "to compress, to condense"; sich verdichten = to thicken, to grow stronger (evidence, rumours).
+e: Die Gerüchte verdichten sich. | The rumours are growing stronger.
+e: Der Boden wurde vor dem Bau verdichtet. | The ground was compacted before construction.
+@ komplex
+u: Adjective "complex, complicated".
+e: Die Lage ist komplexer als gedacht. | The situation is more complex than expected.
+e: Das Gehirn ist ein komplexes Organ. | The brain is a complex organ.
+@ komplex-noun
+u: Masculine noun "complex (psychological; buildings)".
+e: Sie hat Komplexe wegen ihrer Nase. | She's got a complex about her nose.
+e: Der neue Wohnkomplex hat 300 Wohnungen. | The new housing complex has 300 flats.
+@ komplexitaet
+u: Feminine noun "complexity".
+e: Die Komplexität des Systems ist ein Problem. | The complexity of the system is a problem.
+e: Man darf die Komplexität nicht unterschätzen. | You shouldn't underestimate the complexity.
+@ grob
+u: Adjective/adverb "coarse, rough; rude; rough(ly), approximate(ly)". "Im Groben" = roughly, broadly.
+e: Sei nicht so grob zu ihm! | Don't be so rude to him!
+e: Grob gesagt sind es 100 Leute. | Roughly speaking there are 100 people.
+@ orientieren
+u: Regular verb "sich orientieren" = to find one's way; "sich orientieren an" = to be guided by, to follow.
+e: Die Preise orientieren sich an der Nachfrage. | Prices are based on demand.
+e: Ich orientiere mich an der Karte. | I'm finding my way with the map.
+@ orientierung
+u: Feminine noun "orientation, sense of direction; guidance".
+e: Er hat einen guten Orientierungssinn. | He has a good sense of direction.
+e: Die Liste dient nur zur Orientierung. | The list is for guidance only.
