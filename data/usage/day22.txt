@@ -1,0 +1,745 @@
+# Day 22 usage notes
+@ arzt
+u: Masculine noun "doctor" (plural Ärzte). "Zum Arzt gehen" = to go to the doctor.
+e: Du solltest zum Arzt gehen. | You should see a doctor.
+e: Der Arzt hat mir Tabletten verschrieben. | The doctor prescribed me tablets.
+@ aerztin
+u: Feminine noun "(female) doctor".
+e: Meine Schwester ist Ärztin im Krankenhaus. | My sister is a doctor at the hospital.
+e: Die Ärztin hat mich krankgeschrieben. | The doctor signed me off sick.
+@ aerztlich
+u: Adjective "medical, doctor's".
+e: Er ist in ärztlicher Behandlung. | He's receiving medical treatment.
+e: Die ärztliche Versorgung auf dem Land ist schlecht. | Medical care in rural areas is poor.
+@ zahnarzt
+u: Masculine noun "dentist" (feminine Zahnärztin).
+e: Ich habe Angst vor dem Zahnarzt. | I'm scared of the dentist.
+e: Die Zahnärztin hat ein Loch gefunden. | The dentist found a cavity.
+@ hausarzt
+u: Masculine noun "family doctor, GP" (feminine Hausärztin).
+e: Gehen Sie zuerst zu Ihrem Hausarzt. | First go to your GP.
+e: Unsere Hausärztin kennt die ganze Familie. | Our GP knows the whole family.
+@ facharzt
+u: Masculine noun "specialist (doctor)"; "Facharzt für ..." = specialist in ...
+e: Er ist Facharzt für Kinderheilkunde. | He's a specialist in paediatrics.
+e: Beim Facharzt wartet man lange auf einen Termin. | You wait a long time for an appointment with a specialist.
+@ notarzt
+u: Masculine noun "emergency doctor".
+e: Ruf sofort den Notarzt! | Call the emergency doctor immediately!
+e: Der Notarzt kam mit dem Hubschrauber. | The emergency doctor came by helicopter.
+@ arztpraxis
+u: Feminine noun "doctor's surgery/practice".
+e: In der Arztpraxis ist das Wartezimmer voll. | The waiting room at the surgery is full.
+e: Sie hat eine eigene Arztpraxis eröffnet. | She opened her own practice.
+@ rahmen
+u: Masculine noun "frame; framework, scope". "Im Rahmen von/des" = as part of, within; "aus dem Rahmen fallen" = to be out of the ordinary.
+e: Im Rahmen des Projekts reisen wir nach Polen. | As part of the project we're travelling to Poland.
+e: Das fällt aus dem Rahmen. | That's out of the ordinary.
+@ rahmenbedingungen
+u: Plural noun "general conditions, framework, basic conditions".
+e: Die Politik muss bessere Rahmenbedingungen schaffen. | Politicians must create better conditions.
+e: Unter diesen Rahmenbedingungen ist das unmöglich. | Under these conditions it's impossible.
+@ bad
+u: Neuter noun "bathroom; bath; swimming pool (Schwimmbad)". "Ein Bad nehmen" = to take a bath.
+e: Ich nehme ein heißes Bad. | I'm taking a hot bath.
+e: Die Wohnung hat zwei Bäder. | The flat has two bathrooms.
+@ baden
+u: Regular verb "to bathe, to have a bath; to swim (outdoors)". "Baden gehen" = to go for a swim; (colloquial) to fail.
+e: Ich bade lieber als zu duschen. | I prefer having a bath to a shower.
+e: Mit dem Plan sind wir baden gegangen. | The plan was a flop.
+@ badewanne
+u: Feminine noun "bathtub".
+e: Die Badewanne läuft gleich über! | The bath is about to overflow!
+e: Das Bad hat eine Dusche, aber keine Badewanne. | The bathroom has a shower but no bathtub.
+@ badehose
+u: Feminine noun "swimming trunks" (singular in German).
+e: Er hat eine neue Badehose gekauft. | He bought new swimming trunks.
+e: Die Badehose ist noch nass. | The swimming trunks are still wet.
+@ sommer
+u: Masculine noun "summer". "Im Sommer" = in summer.
+e: Der Sommer war sehr heiß. | The summer was very hot.
+e: Letzten Sommer waren wir in Italien. | Last summer we were in Italy.
+@ sommerlich
+u: Adjective/adverb "summery, summer-like".
+e: Sie ist sommerlich gekleidet. | She's dressed for summer.
+e: Am Wochenende wird es sommerlich. | It'll be summery at the weekend.
+@ sommerferien
+u: Plural noun "summer holidays (school)".
+e: In den Sommerferien fahren wir ans Meer. | In the summer holidays we're going to the seaside.
+e: Die Sommerferien dauern sechs Wochen. | The summer holidays last six weeks.
+@ sommerzeit
+u: Feminine noun "daylight saving time, summer time; summertime".
+e: Bei der Sommerzeit stellt man die Uhr vor. | When summer time starts, you put the clocks forward.
+e: Die EU wollte die Sommerzeit abschaffen. | The EU wanted to abolish daylight saving time.
+@ sommerpause
+u: Feminine noun "summer break, summer recess".
+e: Nach der Sommerpause geht die Serie weiter. | The series continues after the summer break.
+e: Die Bundesliga ist in der Sommerpause. | The Bundesliga is on its summer break.
+@ stunde
+u: Feminine noun "hour; lesson". "Eine halbe Stunde" = half an hour; "Stunden nehmen" = to take lessons.
+e: Ich warte seit einer Stunde. | I've been waiting for an hour.
+e: Sie nimmt Stunden in Klavier. | She takes piano lessons.
+@ ueberstunde
+u: Feminine noun "overtime hour" (usually plural: Überstunden machen).
+e: Die Überstunden werden bezahlt. | The overtime is paid.
+e: Er macht ständig Überstunden. | He's always working overtime.
+@ stuendlich
+u: Adjective/adverb "hourly, every hour".
+e: Die Nachrichten kommen stündlich. | The news is on every hour.
+e: Die Lage ändert sich stündlich. | The situation is changing by the hour.
+@ unterrichtsstunde
+u: Feminine noun "lesson, class period".
+e: Die erste Unterrichtsstunde beginnt um acht. | The first lesson begins at eight.
+e: Heute fallen zwei Unterrichtsstunden aus. | Two lessons are cancelled today.
+@ zehn
+u: Number "ten"; die Zehn = number ten.
+e: Wir haben zehn Minuten Pause. | We have a ten-minute break.
+e: Zähl bis zehn! | Count to ten!
+@ zehnt
+u: Ordinal number "tenth" (takes adjective endings: der zehnte, zum zehnten Mal).
+e: Ich sage es dir zum zehnten Mal! | I'm telling you for the tenth time!
+e: Er wohnt im zehnten Stock. | He lives on the tenth floor.
+@ zehntel
+u: Neuter noun "tenth (fraction)".
+e: Ein Zehntel der Bevölkerung ist arm. | A tenth of the population is poor.
+e: Sie gewann mit drei Zehntelsekunden Vorsprung. | She won by three tenths of a second.
+@ zehntausend
+u: Number "ten thousand"; "Zehntausende" = tens of thousands.
+e: Zehntausende demonstrierten in Berlin. | Tens of thousands demonstrated in Berlin.
+e: Das Auto kostet zehntausend Euro. | The car costs ten thousand euros.
+@ zehnmal
+u: Adverb "ten times".
+e: Das ist zehnmal besser. | That's ten times better.
+e: Ich war schon zehnmal in Paris. | I've been to Paris ten times.
+@ zumindest
+u: Adverb "at least" (= wenigstens; mindestens is used with numbers).
+e: Zumindest regnet es nicht. | At least it's not raining.
+e: Das glaube ich zumindest. | At least that's what I think.
+@ mindern
+u: Regular verb "to reduce, to lessen, to diminish" (formal).
+e: Die Mieter dürfen die Miete mindern. | The tenants are allowed to reduce the rent.
+e: Die Medizin mindert die Schmerzen. | The medicine relieves the pain.
+@ menge
+u: Feminine noun "amount, quantity; crowd". "Eine Menge" = a lot of.
+e: Er verschwand in der Menge. | He disappeared into the crowd.
+e: Ich habe eine Menge gelernt. | I've learned a lot.
+@ unmenge
+u: Feminine noun "huge amount, masses".
+e: Sie besitzt eine Unmenge an Schuhen. | She owns masses of shoes.
+e: Es gab Unmengen zu essen. | There was loads to eat.
+@ mengenangabe
+u: Feminine noun "quantity specification, (stated) amount".
+e: Achte auf die Mengenangaben im Rezept. | Pay attention to the quantities in the recipe.
+e: Die Mengenangabe steht auf der Packung. | The quantity is stated on the packet.
+@ starten
+u: Regular verb "to start (a car, program, campaign); to take off (plane, sein); to compete".
+e: Das Auto startet nicht. | The car won't start.
+e: Wir starten eine neue Kampagne. | We're launching a new campaign.
+@ start
+u: Masculine noun "start; take-off; launch".
+e: Der Start ins neue Jahr war gut. | It was a good start to the new year.
+e: Der Start der Rakete wurde verschoben. | The rocket launch was postponed.
+@ neustart
+u: Masculine noun "restart, reboot; fresh start".
+e: Nach der Trennung wagte sie einen Neustart. | After the separation she made a fresh start.
+e: Der Computer braucht einen Neustart. | The computer needs a restart.
+@ startup
+u: Neuter noun "start-up (company)"; also spelled Start-up.
+e: Er arbeitet für ein Berliner Startup. | He works for a Berlin start-up.
+e: Viele Startups scheitern im ersten Jahr. | Many start-ups fail in the first year.
+@ hund
+u: Masculine noun "dog". "Vor die Hunde gehen" = to go to the dogs.
+e: Wir gehen mit dem Hund spazieren. | We're taking the dog for a walk.
+e: Hunde, die bellen, beißen nicht. | His bark is worse than his bite.
+@ markt
+u: Masculine noun "market, marketplace". "Auf den Markt bringen" = to launch (product).
+e: Das Handy kommt im Herbst auf den Markt. | The phone goes on sale in autumn.
+e: Der Markt für E-Autos wächst. | The market for e-cars is growing.
+@ weihnachtsmarkt
+u: Masculine noun "Christmas market".
+e: Auf dem Weihnachtsmarkt trinken wir Glühwein. | We drink mulled wine at the Christmas market.
+e: Der Weihnachtsmarkt öffnet Ende November. | The Christmas market opens at the end of November.
+@ baumarkt
+u: Masculine noun "DIY store, hardware store".
+e: Im Baumarkt gibt es alles für den Garten. | The DIY store has everything for the garden.
+e: Samstags ist der Baumarkt voll. | The DIY store is packed on Saturdays.
+@ marktanteil
+u: Masculine noun "market share".
+e: Der Marktanteil von E-Autos steigt. | The market share of e-cars is rising.
+e: Die Firma hat einen Marktanteil von 20 Prozent. | The company has a 20 per cent market share.
+@ marktwirtschaft
+u: Feminine noun "market economy". "Soziale Marktwirtschaft" = Germany's social market economy.
+e: Nach 1990 wurde die Marktwirtschaft eingeführt. | The market economy was introduced after 1990.
+e: Die freie Marktwirtschaft hat Vor- und Nachteile. | The free market has pros and cons.
+@ marketing
+u: Neuter noun "marketing".
+e: Für das Marketing gibt die Firma Millionen aus. | The company spends millions on marketing.
+e: Er ist Leiter des Marketings. | He's head of marketing.
+@ vermarkten
+u: Inseparable verb "to market, to sell, to commercialise".
+e: Sie vermarktet sich geschickt in den sozialen Medien. | She markets herself cleverly on social media.
+e: Die Bauern vermarkten ihre Produkte selbst. | The farmers sell their produce themselves.
+@ job
+u: Masculine noun "job" (colloquial; formal: Stelle, Arbeitsplatz).
+e: Er hat seinen Job verloren. | He lost his job.
+e: Sie macht einen guten Job. | She's doing a good job.
+@ jobben
+u: Regular verb "to do casual work, to have a temporary job" (colloquial).
+e: Er jobbt neben dem Studium als Kellner. | He works as a waiter alongside his studies.
+e: Viele Schüler jobben in den Ferien. | Many pupils have holiday jobs.
+@ kunde
+u: Masculine n-noun "customer, client" (den Kunden). Feminine Kundin.
+e: Wir haben viele Kunden aus dem Ausland. | We have many customers from abroad.
+e: Ich bin seit Jahren Kunde bei dieser Bank. | I've been a customer of this bank for years.
+@ kundin
+u: Feminine noun "(female) customer, client".
+e: Die Kundin hat sich beschwert. | The customer complained.
+e: Sie ist Stammkundin in der Bäckerei. | She's a regular customer at the bakery.
+@ kundschaft
+u: Feminine noun "clientele, customers (collective)".
+e: Der Laden hat eine junge Kundschaft. | The shop has a young clientele.
+e: Die Kundschaft bleibt aus. | The customers are staying away.
+@ kundenservice
+u: Masculine noun "customer service" (= Kundendienst).
+e: Der Kundenservice ist kaum erreichbar. | Customer service is hard to reach.
+e: Der Kundenservice hat mir schnell geholfen. | Customer service helped me quickly.
+@ urkunde
+u: Feminine noun "certificate, document, deed".
+e: Bringen Sie die Geburtsurkunde mit. | Bring your birth certificate.
+e: Die Urkunde ist von 1250. | The document dates from 1250.
+@ erkunden
+u: Inseparable verb "to explore, to scout out".
+e: Mit dem Fahrrad kann man die Gegend erkunden. | You can explore the area by bike.
+e: Die Kinder erkunden den Wald. | The children are exploring the woods.
+@ erkundigen
+u: Inseparable reflexive verb "sich erkundigen nach" + dative = to enquire about, to ask about.
+e: Er erkundigte sich nach deiner Gesundheit. | He asked after your health.
+e: Erkundige dich vorher nach den Preisen. | Ask about the prices beforehand.
+@ bekunden
+u: Inseparable verb "to express, to show, to declare" (formal).
+e: Viele Firmen haben Interesse bekundet. | Many companies have expressed interest.
+e: Er bekundete sein Beileid. | He expressed his condolences.
+@ kundgebung
+u: Feminine noun "rally, demonstration".
+e: Die Kundgebung verlief friedlich. | The rally was peaceful.
+e: Die Gewerkschaft ruft zu einer Kundgebung auf. | The union is calling for a rally.
+@ offenkundig
+u: Adjective/adverb "obvious(ly), evident(ly), manifest".
+e: Er hatte offenkundig keine Lust. | He obviously didn't feel like it.
+e: Die Probleme sind offenkundig. | The problems are evident.
+@ kuendigen
+u: Regular verb "to give notice, to quit; to cancel (contract)"; with dative person: "Ihm wurde gekündigt" = he was fired.
+e: Ich habe das Abo gekündigt. | I've cancelled the subscription.
+e: Der Vermieter hat uns gekündigt. | The landlord gave us notice.
+@ kuendigung
+u: Feminine noun "notice (of termination), dismissal; cancellation". "Kündigungsfrist" = notice period.
+e: Die Kündigungsfrist beträgt drei Monate. | The notice period is three months.
+e: Sie hat ihre Kündigung eingereicht. | She handed in her notice.
+@ ankuendigen
+u: Separable verb "to announce"; sich ankündigen = to announce one's arrival; to be in the offing.
+e: Ein Gewitter kündigt sich an. | A storm is on its way.
+e: Er hat seinen Besuch angekündigt. | He's announced he's coming.
+@ ankuendigung
+u: Feminine noun "announcement, notice".
+e: Ohne Ankündigung stand er vor der Tür. | He turned up at the door unannounced.
+e: Die Firma machte eine wichtige Ankündigung. | The company made an important announcement.
+@ verkuenden
+u: Inseparable verb "to announce, to proclaim (formally); to pronounce (a verdict)".
+e: Sie verkündeten stolz ihre Verlobung. | They proudly announced their engagement.
+e: Das Wahlergebnis wurde verkündet. | The election result was announced.
+@ bank
+u: Feminine noun "bank (plural Banken)"; also "bench" (plural Bänke). "Auf die lange Bank schieben" = to put off.
+e: Wir sitzen auf einer Bank im Park. | We're sitting on a bench in the park.
+e: Schieb das nicht auf die lange Bank! | Don't put it off!
+@ banker
+u: Masculine noun "banker" (feminine Bankerin).
+e: Banker verdienen oft sehr gut. | Bankers often earn very well.
+e: Die Banker wurden für die Krise verantwortlich gemacht. | The bankers were blamed for the crisis.
+@ zentralbank
+u: Feminine noun "central bank". "Die Europäische Zentralbank (EZB)" = the European Central Bank.
+e: Die Europäische Zentralbank sitzt in Frankfurt. | The European Central Bank is based in Frankfurt.
+e: Die Zentralbank bekämpft die Inflation. | The central bank is fighting inflation.
+@ bundesbank
+u: Feminine noun "Bundesbank (German central bank)".
+e: Die Bundesbank sitzt in Frankfurt. | The Bundesbank is based in Frankfurt.
+e: Laut Bundesbank wächst die Wirtschaft. | According to the Bundesbank the economy is growing.
+@ notenbank
+u: Feminine noun "central bank, bank of issue (= Zentralbank)".
+e: Die Notenbank druckt das Geld. | The central bank prints the money.
+e: Die amerikanische Notenbank heißt Fed. | The American central bank is called the Fed.
+@ bankrott
+u: Adjective "bankrupt"; noun der Bankrott = bankruptcy. "Bankrott gehen" = to go bankrupt.
+e: Der Laden ging bankrott. | The shop went bankrupt.
+e: Er stand kurz vor dem Bankrott. | He was on the verge of bankruptcy.
+@ wirt
+u: Masculine noun "landlord, innkeeper, publican" (feminine Wirtin).
+e: Der Wirt kennt alle Stammgäste. | The landlord knows all the regulars.
+e: Die Wirtin kocht selbst. | The landlady does the cooking herself.
+@ wirtschaft
+u: Feminine noun "economy; pub, inn (colloquial)".
+e: Die deutsche Wirtschaft exportiert viel. | The German economy exports a lot.
+e: Er studiert Wirtschaft. | He studies economics.
+@ wirtschaftlich
+u: Adjective/adverb "economic(ally); economical, efficient".
+e: Das Auto ist sehr wirtschaftlich. | The car is very economical.
+e: Wirtschaftlich geht es dem Land gut. | The country is doing well economically.
+@ wirtschaften
+u: Regular verb "to manage (money), to run (a household/business); to keep house".
+e: Die Firma hat schlecht gewirtschaftet. | The company was badly managed.
+e: Mit wenig Geld muss man gut wirtschaften. | With little money you have to manage carefully.
+@ erwirtschaften
+u: Inseparable verb "to generate, to make (profit) through business".
+e: Das Unternehmen erwirtschaftete einen Rekordumsatz. | The company generated record sales.
+e: Der Hof erwirtschaftet kaum Gewinn. | The farm makes hardly any profit.
+@ volkswirtschaft
+u: Feminine noun "national economy; economics (as a subject)".
+e: Deutschland ist die größte Volkswirtschaft Europas. | Germany is Europe's largest economy.
+e: In Volkswirtschaft lernt man über Märkte. | In economics you learn about markets.
+@ wirtschaftskrise
+u: Feminine noun "economic crisis".
+e: Während der Wirtschaftskrise verloren viele ihren Job. | Many people lost their jobs during the economic crisis.
+e: Die Wirtschaftskrise von 1929 war schlimm. | The economic crisis of 1929 was severe.
+@ wirtschaftswachstum
+u: Neuter noun "economic growth".
+e: Für nächstes Jahr wird ein Wirtschaftswachstum von 2 % erwartet. | Economic growth of 2% is expected next year.
+e: China hat ein hohes Wirtschaftswachstum. | China has high economic growth.
+@ gastwirtschaft
+u: Feminine noun "inn, pub, restaurant (traditional)".
+e: Die Gastwirtschaft hat einen Biergarten. | The inn has a beer garden.
+e: Im Dorf gibt es nur eine Gastwirtschaft. | There's only one pub in the village.
+@ landwirt
+u: Masculine noun "farmer" (feminine Landwirtin; = Bauer, more formal).
+e: Die Landwirte protestieren gegen die Preise. | Farmers are protesting about prices.
+e: Sie ist Landwirtin in dritter Generation. | She's a third-generation farmer.
+@ studium
+u: Neuter noun "(university) studies, degree course"; plural Studien.
+e: Das Studium dauert fünf Jahre. | The degree takes five years.
+e: Er hat sein Studium abgebrochen. | He dropped out of university.
+@ studieren
+u: Regular verb "to study (at university); to study, to scrutinise". For school learning use lernen.
+e: Wo hast du studiert? | Where did you go to university?
+e: Er studierte die Speisekarte. | He studied the menu.
+@ student
+u: Masculine n-noun "(university) student" (den Studenten). School pupils are Schüler.
+e: Als Student hatte ich wenig Geld. | As a student I had little money.
+e: Studenten bekommen Rabatt. | Students get a discount.
+@ studentin
+u: Feminine noun "(female) student".
+e: Sie ist Studentin an der Uni Wien. | She's a student at the University of Vienna.
+e: Die Studentin jobbt im Supermarkt. | The student has a job at the supermarket.
+@ studie
+u: Feminine noun "study (scientific)"; plural Studien.
+e: Laut einer Studie schlafen wir zu wenig. | According to a study we don't sleep enough.
+e: Die Studie wurde in Harvard durchgeführt. | The study was carried out at Harvard.
+@ studiengang
+u: Masculine noun "degree programme, course of study".
+e: Der Studiengang ist sehr beliebt. | The degree programme is very popular.
+e: Sie wechselt den Studiengang. | She's changing courses.
+@ studio
+u: Neuter noun "studio (recording, TV, art; also small flat)".
+e: Die Sendung wird live aus dem Studio übertragen. | The show is broadcast live from the studio.
+e: Sie wohnt in einem kleinen Studio. | She lives in a small studio flat.
+@ fitnessstudio
+u: Neuter noun "gym, fitness centre".
+e: Das Fitnessstudio kostet 30 Euro im Monat. | The gym costs 30 euros a month.
+e: Im Januar sind die Fitnessstudios voll. | In January the gyms are full.
+@ weisen
+u: Irregular verb (wies, gewiesen) "to point (auf + accusative = to); to show (the way)".
+e: Sie wies auf das Schild. | She pointed to the sign.
+e: Er wies uns den Weg. | He showed us the way.
+@ vorweisen
+u: Separable irregular verb "to show, to produce (documents); to have (to show)".
+e: Sie kann viel Erfahrung vorweisen. | She has a lot of experience to show.
+e: Bitte weisen Sie Ihr Ticket vor. | Please show your ticket.
+@ zurueckweisen
+u: Separable irregular verb "to reject, to refuse, to deny; to turn back".
+e: Die Klage wurde zurückgewiesen. | The lawsuit was dismissed.
+e: Er wurde an der Grenze zurückgewiesen. | He was turned back at the border.
+@ weise
+u: Feminine noun "way, manner". "Auf diese Weise" = in this way; "in gewisser Weise" = in a way. The suffix -weise forms adverbs (glücklicherweise).
+e: In gewisser Weise hast du recht. | In a way you're right.
+e: Auf welche Weise hast du das geschafft? | How did you manage that?
+@ normalerweise
+u: Adverb "normally, usually".
+e: Normalerweise ist er pünktlich. | He's normally on time.
+e: Was machst du normalerweise am Wochenende? | What do you usually do at the weekend?
+@ weise-adj
+u: Adjective "wise".
+e: Das war eine weise Entscheidung. | That was a wise decision.
+e: Der alte Mann gab weise Ratschläge. | The old man gave wise advice.
+@ weisheit
+u: Feminine noun "wisdom; saying". "Mit seiner Weisheit am Ende sein" = to be at one's wits' end.
+e: Das ist eine alte Weisheit. | That's an old saying.
+e: Sie hat die Weisheit nicht mit Löffeln gegessen. | She's not the brightest.
+@ weisheitszahn
+u: Masculine noun "wisdom tooth".
+e: Meine Weisheitszähne tun weh. | My wisdom teeth hurt.
+e: Nicht jeder hat Weisheitszähne. | Not everyone has wisdom teeth.
+@ beweisen
+u: Inseparable irregular verb (bewies, bewiesen) "to prove; to show, to demonstrate".
+e: Sie hat viel Mut bewiesen. | She showed great courage.
+e: Das beweist gar nichts. | That proves nothing.
+@ beweis
+u: Masculine noun "proof, evidence"; "unter Beweis stellen" = to demonstrate.
+e: Als Beweis zeigte er ein Foto. | As proof he showed a photo.
+e: Sie stellte ihr Talent unter Beweis. | She demonstrated her talent.
+@ hinweisen
+u: Separable irregular verb "hinweisen auf" + accusative = to point out, to indicate, to refer to.
+e: Alles weist darauf hin, dass er schuldig ist. | Everything indicates that he's guilty.
+e: Sie wies mich auf einen Fehler hin. | She pointed out a mistake to me.
+@ hinweis
+u: Masculine noun "tip, hint, clue; note, notice".
+e: Die Polizei bittet um Hinweise. | The police are appealing for information.
+e: Beachten Sie die Hinweise zur Sicherheit. | Note the safety instructions.
+@ verweisen
+u: Inseparable irregular verb "to refer (auf + accusative = to); to expel (von = from)".
+e: Der Arzt verwies mich an einen Spezialisten. | The doctor referred me to a specialist.
+e: Er wurde von der Schule verwiesen. | He was expelled from school.
+@ verweis
+u: Masculine noun "reference, cross-reference; reprimand".
+e: Er bekam einen Verweis vom Direktor. | He got a reprimand from the head.
+e: Der Verweis führt zu einer anderen Seite. | The reference leads to another page.
+@ aufweisen
+u: Separable irregular verb "to show, to have, to exhibit (features, faults)" (formal).
+e: Der Patient weist keine Symptome auf. | The patient shows no symptoms.
+e: Die Studie weist Schwächen auf. | The study has weaknesses.
+@ anweisen
+u: Separable irregular verb "to instruct, to order; to transfer (money)".
+e: Der Chef wies uns an, früher zu kommen. | The boss instructed us to come earlier.
+e: Das Gehalt wird monatlich angewiesen. | The salary is transferred monthly.
+@ anweisung
+u: Feminine noun "instruction, order; transfer (money)".
+e: Er handelte auf Anweisung seines Chefs. | He acted on his boss's instructions.
+e: Die Anweisungen sind auf Englisch. | The instructions are in English.
+@ erweisen
+u: Inseparable irregular verb "to do, to render (a service, favour)"; sich erweisen als = to prove to be.
+e: Er erwies sich als guter Freund. | He proved to be a good friend.
+e: Kannst du mir einen Gefallen erweisen? | Can you do me a favour?
+@ ausweisen
+u: Separable irregular verb "to expel, to deport; to show (in figures)"; sich ausweisen = to prove one's identity.
+e: Der Spion wurde ausgewiesen. | The spy was expelled.
+e: Bitte weisen Sie sich aus. | Please show some identification.
+@ ausweis
+u: Masculine noun "identity card, ID; pass, card". "Personalausweis" = national ID card.
+e: Ich habe meinen Ausweis vergessen. | I've forgotten my ID.
+e: Mit dem Studentenausweis bekommt man Rabatt. | You get a discount with a student card.
+@ einweisen
+u: Separable irregular verb "to admit (to hospital); to instruct, to brief, to introduce (in + accusative = to)".
+e: Der neue Kollege wird in die Arbeit eingewiesen. | The new colleague is being shown the ropes.
+e: Sie wurde in eine Klinik eingewiesen. | She was admitted to a clinic.
+@ ueberweisen
+u: Inseparable irregular verb "to transfer (money); to refer (patient)".
+e: Ich habe die Miete schon überwiesen. | I've already transferred the rent.
+e: Die Ärztin überweist mich zum Facharzt. | The doctor is referring me to a specialist.
+@ ueberweisung
+u: Feminine noun "(bank) transfer; referral (medical)".
+e: Bezahlen Sie per Überweisung. | Pay by bank transfer.
+e: Für den Facharzt brauchen Sie eine Überweisung. | You need a referral for the specialist.
+@ hallo
+u: Interjection "hello, hi" (informal); "Hallo?" = hello? (on the phone, or to get attention).
+e: Hallo? Ist da jemand? | Hello? Is anyone there?
+e: Sag mal Hallo zu Oma! | Say hello to Grandma!
+@ situation
+u: Feminine noun "situation".
+e: In dieser Situation muss man ruhig bleiben. | In this situation you have to keep calm.
+e: Die Situation hat sich verbessert. | The situation has improved.
+@ lebenssituation
+u: Feminine noun "life situation, circumstances".
+e: Jeder hat eine andere Lebenssituation. | Everyone's circumstances are different.
+e: Die Lebenssituation der Flüchtlinge ist schwer. | The refugees' living conditions are difficult.
+@ fehlen
+u: Regular verb "to be missing, to be absent; to be lacking". With dative: "Du fehlst mir" = I miss you; "Was fehlt dir?" = what's wrong?
+e: Was fehlt Ihnen? | What seems to be the problem?
+e: Er fehlt heute in der Schule. | He's absent from school today.
+@ fehler
+u: Masculine noun "mistake, error; fault, flaw".
+e: Das war ein großer Fehler. | That was a big mistake.
+e: Der Text hat viele Fehler. | The text has lots of mistakes.
+@ fehlerhaft
+u: Adjective "faulty, defective, incorrect".
+e: Die Übersetzung ist fehlerhaft. | The translation is full of errors.
+e: Fehlerhafte Produkte werden zurückgerufen. | Faulty products are being recalled.
+@ fehlerfrei
+u: Adjective/adverb "error-free, flawless".
+e: Sie hat den Test fehlerfrei geschrieben. | She did the test without a single mistake.
+e: Die Software läuft fehlerfrei. | The software runs flawlessly.
+@ verfehlen
+u: Inseparable verb "to miss (target, person)"; "Thema verfehlt" = off-topic.
+e: Wir haben uns am Bahnhof verfehlt. | We missed each other at the station.
+e: Die Maßnahme hat ihr Ziel verfehlt. | The measure missed its target.
+@ fehlverhalten
+u: Neuter noun "misconduct, inappropriate behaviour".
+e: Der Mitarbeiter wurde wegen Fehlverhaltens entlassen. | The employee was dismissed for misconduct.
+e: Das Fehlverhalten der Polizei wird untersucht. | Police misconduct is being investigated.
+@ werfen
+u: Irregular verb (warf, geworfen; wirft) "to throw; to cast (shadow, a glance)".
+e: Wer hat den Stein geworfen? | Who threw the stone?
+e: Wirf einen Blick auf die Karte. | Take a look at the map.
+@ einwerfen
+u: Separable irregular verb "to post (letter); to insert (coin); to smash (window); to interject".
+e: Bitte zwei Euro einwerfen. | Please insert two euros.
+e: Jemand hat die Scheibe eingeworfen. | Someone smashed the window.
+@ wurf
+u: Masculine noun "throw; litter (animals)".
+e: Mit diesem Film ist ihm ein großer Wurf gelungen. | This film is a big hit for him.
+e: Die Katze hatte einen Wurf von fünf Jungen. | The cat had a litter of five kittens.
+@ entwerfen
+u: Inseparable irregular verb "to design, to draft, to sketch".
+e: Der Architekt hat das Museum entworfen. | The architect designed the museum.
+e: Wir entwerfen einen Plan. | We're drawing up a plan.
+@ entwurf
+u: Masculine noun "draft, design, sketch".
+e: Der Gesetzentwurf wurde vorgelegt. | The bill was presented.
+e: Schick mir den Entwurf bis Freitag. | Send me the draft by Friday.
+@ vorwerfen
+u: Separable irregular verb "to accuse (dative person + accusative thing), to reproach".
+e: Man wirft ihm Betrug vor. | He's accused of fraud.
+e: Ich habe mir nichts vorzuwerfen. | I have nothing to reproach myself for.
+@ vorwurf
+u: Masculine noun "reproach, accusation". "Jemandem Vorwürfe machen" = to reproach someone.
+e: Er weist alle Vorwürfe zurück. | He denies all the accusations.
+e: Mach dir keine Vorwürfe! | Don't blame yourself!
+@ verwerfen
+u: Inseparable irregular verb "to reject, to discard, to dismiss".
+e: Das Gericht hat die Berufung verworfen. | The court dismissed the appeal.
+e: Er verwarf den Gedanken sofort. | He dismissed the thought at once.
+@ abwerfen
+u: Separable irregular verb "to drop (bombs), to throw off; to yield (profit)".
+e: Das Flugzeug warf Hilfsgüter ab. | The plane dropped relief supplies.
+e: Das Pferd hat den Reiter abgeworfen. | The horse threw its rider.
+@ rauswerfen
+u: Separable irregular verb (colloquial) "to throw out, to kick out; to fire".
+e: Sein Chef hat ihn rausgeworfen. | His boss fired him.
+e: Das ist rausgeworfenes Geld. | That's money down the drain.
+@ scheinwerfer
+u: Masculine noun "headlight; spotlight, floodlight".
+e: Mach die Scheinwerfer an, es wird dunkel. | Put the headlights on, it's getting dark.
+e: Sie stand im Licht der Scheinwerfer. | She stood in the spotlight.
+@ fertig
+u: Adjective "finished, ready; exhausted (colloquial)". "Fertig sein mit" = to be done with; "fix und fertig" = completely shattered.
+e: Das Essen ist fertig! | Dinner's ready!
+e: Ich bin fix und fertig. | I'm completely shattered.
+@ fertigen
+u: Regular verb "to manufacture, to make, to produce" (formal).
+e: Die Möbel sind von Hand gefertigt. | The furniture is handmade.
+e: Das Werk fertigt 500 Autos am Tag. | The plant produces 500 cars a day.
+@ anfertigen
+u: Separable verb "to make, to produce, to prepare (a copy, a list, a custom item)".
+e: Fertigen Sie eine Kopie an. | Make a copy.
+e: Der Schneider fertigt Maßanzüge an. | The tailor makes made-to-measure suits.
+@ fertigung
+u: Feminine noun "production, manufacturing".
+e: Die Fertigung wurde nach Asien verlagert. | Production was moved to Asia.
+e: Er arbeitet in der Fertigung. | He works in manufacturing.
+@ fertigstellen
+u: Separable verb "to complete, to finish (building, project)".
+e: Die Brücke soll bis Juni fertiggestellt werden. | The bridge is to be completed by June.
+e: Ich muss den Bericht heute fertigstellen. | I have to finish the report today.
+@ fertigstellung
+u: Feminine noun "completion".
+e: Nach der Fertigstellung ziehen wir ein. | We'll move in once it's completed.
+e: Die Fertigstellung ist für Herbst geplant. | Completion is planned for autumn.
+@ fertigkeit
+u: Feminine noun "skill, proficiency".
+e: Für den Job braucht man technische Fertigkeiten. | You need technical skills for the job.
+e: Lesen und Schreiben sind grundlegende Fertigkeiten. | Reading and writing are basic skills.
+@ opfer
+u: Neuter noun "victim; sacrifice". "Zum Opfer fallen" + dative = to fall victim to.
+e: Die Opfer des Unfalls wurden ins Krankenhaus gebracht. | The accident victims were taken to hospital.
+e: Das Haus fiel dem Feuer zum Opfer. | The house was destroyed by fire.
+@ opfern
+u: Regular verb "to sacrifice"; sich opfern = to sacrifice oneself; (colloquial) to volunteer.
+e: Er opferte seine Freizeit für den Verein. | He sacrificed his free time for the club.
+e: Wer opfert sich und fährt? | Who'll be a martyr and drive?
+@ todesopfer
+u: Neuter noun "fatality, death, casualty (killed)".
+e: Die Zahl der Todesopfer steigt. | The death toll is rising.
+e: Bei dem Erdbeben gab es keine Todesopfer. | There were no fatalities in the earthquake.
+@ schweiz
+u: Feminine noun "Switzerland" (always with article: die Schweiz, in der Schweiz, in die Schweiz).
+e: In der Schweiz spricht man vier Sprachen. | Four languages are spoken in Switzerland.
+e: Die Schweiz ist nicht in der EU. | Switzerland isn't in the EU.
+@ schweizer
+u: Masculine noun "Swiss (man)"; also indeclinable adjective: Schweizer Käse, Schweizer Franken.
+e: Ich liebe Schweizer Schokolade. | I love Swiss chocolate.
+e: Die Schweizer stimmen oft ab. | The Swiss vote often.
+@ schweizerisch
+u: Adjective "Swiss" (more formal than Schweizer).
+e: Das ist ein typisch schweizerisches Gericht. | That's a typical Swiss dish.
+e: Die schweizerische Regierung hat entschieden. | The Swiss government has decided.
+@ kaempfen
+u: Regular verb "to fight, to struggle (für = for, gegen = against, um = for)".
+e: Er kämpft gegen den Krebs. | He's fighting cancer.
+e: Sie kämpften um jeden Punkt. | They fought for every point.
+@ kampf
+u: Masculine noun "fight, struggle, battle; contest".
+e: Der Kampf gegen den Klimawandel betrifft alle. | The fight against climate change concerns everyone.
+e: Er hat den Kampf gewonnen. | He won the fight.
+@ kaempfer
+u: Masculine noun "fighter, warrior" (feminine Kämpferin).
+e: Die Kämpfer legten die Waffen nieder. | The fighters laid down their arms.
+e: Sie ist eine Kämpferin für die Menschenrechte. | She's a fighter for human rights.
+@ bekaempfen
+u: Inseparable verb "to fight, to combat, to tackle".
+e: Die Regierung bekämpft die Korruption. | The government is fighting corruption.
+e: Das Feuer wurde aus der Luft bekämpft. | The fire was fought from the air.
+@ bekaempfung
+u: Feminine noun "fight (against), combating, control".
+e: Die Bekämpfung der Armut hat Priorität. | Fighting poverty is a priority.
+e: Sie forschen zur Bekämpfung von Krebs. | They're researching ways to combat cancer.
+@ erkaempfen
+u: Inseparable verb "to win (by fighting), to gain through struggle".
+e: Die Arbeiter haben bessere Löhne erkämpft. | The workers fought for and won better wages.
+e: Das Team erkämpfte sich ein Unentschieden. | The team battled to a draw.
+@ titel
+u: Masculine noun "title; heading; championship title".
+e: Der Film trägt den Titel „Heimat“. | The film is called "Heimat".
+e: Bayern hat den Titel verteidigt. | Bayern defended the title.
+@ titeln
+u: Regular verb "to headline, to run the headline" (of newspapers).
+e: Die Bild titelte mit einem großen Foto. | Bild ran a big photo as its headline.
+e: Viele Zeitungen titelten über den Skandal. | Many papers led with the scandal.
+@ betiteln
+u: Inseparable verb "to title, to entitle; to call (someone a name)".
+e: Wie willst du dein Buch betiteln? | What do you want to call your book?
+e: Er betitelte ihn als Lügner. | He called him a liar.
+@ titelseite
+u: Feminine noun "front page, cover".
+e: Die Nachricht stand auf allen Titelseiten. | The news was on every front page.
+e: Sie war auf der Titelseite der Vogue. | She was on the cover of Vogue.
+@ titelverteidiger
+u: Masculine noun "defending champion, title holder".
+e: Der Titelverteidiger ist früh ausgeschieden. | The defending champion went out early.
+e: Spanien tritt als Titelverteidiger an. | Spain are competing as defending champions.
+@ kultur
+u: Feminine noun "culture; cultivation".
+e: Die Stadt hat viel Kultur zu bieten. | The city has a lot of culture to offer.
+e: Die Römer brachten die Kultur des Weines nach Deutschland. | The Romans brought wine culture to Germany.
+@ kulturell
+u: Adjective/adverb "cultural(ly)".
+e: Es gibt kulturelle Unterschiede. | There are cultural differences.
+e: Sie ist kulturell sehr interessiert. | She's very interested in culture.
+@ interkulturell
+u: Adjective "intercultural, cross-cultural".
+e: Der Kurs ist interkulturelles Training. | The course is intercultural training.
+e: Interkulturelle Missverständnisse sind häufig. | Cross-cultural misunderstandings are common.
+@ kulturgut
+u: Neuter noun "cultural asset, cultural heritage".
+e: Das Bier ist bayerisches Kulturgut. | Beer is part of Bavarian cultural heritage.
+e: Im Krieg wurde viel Kulturgut zerstört. | A lot of cultural heritage was destroyed in the war.
+@ weltkulturerbe
+u: Neuter noun "World (Cultural) Heritage (UNESCO)".
+e: Der Kölner Dom ist Weltkulturerbe. | Cologne Cathedral is a World Heritage Site.
+e: Die UNESCO hat neue Stätten zum Weltkulturerbe erklärt. | UNESCO has declared new sites World Heritage.
+@ fan
+u: Masculine noun "fan, supporter"; plural Fans.
+e: Die Fans singen im Stadion. | The fans are singing in the stadium.
+e: Ich bin kein Fan von Horrorfilmen. | I'm not a fan of horror films.
+@ absolut
+u: Adjective/adverb "absolute(ly), totally".
+e: Ich habe absolut keine Ahnung. | I have absolutely no idea.
+e: Sie hat die absolute Mehrheit. | She has an absolute majority.
+@ schwarz
+u: Adjective "black; illegal (schwarzarbeiten, schwarzfahren)". "Schwarz auf weiß" = in black and white.
+e: Ich trinke meinen Kaffee schwarz. | I drink my coffee black.
+e: Ich will es schwarz auf weiß haben. | I want it in black and white.
+@ schwarz-noun
+u: Neuter noun "black (the colour)". "In Schwarz" = in black.
+e: Zur Beerdigung kamen alle in Schwarz. | Everyone came to the funeral in black.
+e: Schwarz ist ihre Lieblingsfarbe. | Black is her favourite colour.
+@ schwaerzen
+u: Regular verb "to blacken; to black out, to redact (text)".
+e: Der Rauch hat die Wände geschwärzt. | The smoke blackened the walls.
+e: In den Akten sind viele Stellen geschwärzt. | Many passages in the files are redacted.
+@ schwarzfahren
+u: Separable irregular verb with sein "to ride without a ticket, to fare-dodge".
+e: Schwarzfahren kostet 60 Euro Strafe. | Fare-dodging costs a 60 euro fine.
+e: Er ist noch nie schwarzgefahren. | He's never ridden without a ticket.
+@ schwarzbrot
+u: Neuter noun "dark rye bread, black bread".
+e: Zum Abendbrot gibt es Schwarzbrot mit Käse. | For supper there's rye bread with cheese.
+e: Im Ausland vermisse ich deutsches Schwarzbrot. | I miss German black bread when I'm abroad.
+@ rot
+u: Adjective "red". "Rot werden" = to blush; "rote Zahlen schreiben" = to be in the red.
+e: Sie wurde rot vor Scham. | She went red with embarrassment.
+e: Die Firma schreibt rote Zahlen. | The company is in the red.
+@ roeten
+u: Regular verb "to redden"; usually reflexive: sich röten = to turn red.
+e: Die Haut ist gerötet. | The skin is red.
+e: Der Himmel rötete sich bei Sonnenuntergang. | The sky turned red at sunset.
+@ roetlich
+u: Adjective "reddish".
+e: Der Stein hat eine rötliche Farbe. | The stone has a reddish colour.
+e: Am Abend war der Himmel rötlich. | In the evening the sky was reddish.
+@ rotwein
+u: Masculine noun "red wine".
+e: Zum Fleisch passt Rotwein. | Red wine goes well with meat.
+e: Ich habe Rotwein auf das Hemd geschüttet. | I spilled red wine on my shirt.
+@ reihe
+u: Feminine noun "row, line; series; turn". "An der Reihe sein" = to be someone's turn; "der Reihe nach" = one after the other.
+e: Ich bin jetzt an der Reihe. | It's my turn now.
+e: Wir sitzen in der ersten Reihe. | We're sitting in the front row.
+@ reihen
+u: Regular verb "to line up, to string (together)"; sich reihen = to follow one after another.
+e: Ein Erfolg reiht sich an den anderen. | One success follows another.
+e: Sie reiht Perlen auf eine Schnur. | She's threading beads on a string.
+@ reihenhaus
+u: Neuter noun "terraced house, row house".
+e: Ein Reihenhaus ist günstiger als ein freistehendes Haus. | A terraced house is cheaper than a detached one.
+e: Sie haben ein Reihenhaus am Stadtrand gekauft. | They bought a terraced house on the edge of town.
+@ baureihe
+u: Feminine noun "model series, product line (cars, trains, machines)".
+e: Die Baureihe wird nicht mehr produziert. | The model series is no longer produced.
+e: Diese Lok gehört zur Baureihe 101. | This locomotive belongs to the class 101 series.
+@ haengen
+u: Verb "to hang". Intransitive is irregular (hing, gehangen: something hangs somewhere, dative); transitive is regular (hängte, gehängt: to hang something, accusative). "Hängen an" = to be attached to.
+e: Er hängt sehr an seiner Heimat. | He's very attached to his homeland.
+e: Ich habe den Mantel an den Haken gehängt. | I hung the coat on the hook.
+@ abhaengen
+u: Separable verb "abhängen von" + dative = to depend on (irregular); also "to unhook, to shake off (pursuers); to chill (colloquial)".
+e: Es hängt davon ab, wie viel es kostet. | It depends on how much it costs.
+e: Am Wochenende hängen wir nur ab. | At the weekend we're just chilling.
+@ abhaengig
+u: Adjective "dependent (von = on); addicted".
+e: Er ist von Drogen abhängig. | He's addicted to drugs.
+e: Das ist abhängig vom Preis. | That depends on the price.
+@ abhaengigkeit
+u: Feminine noun "dependence, dependency; addiction".
+e: Die Abhängigkeit vom Handy wächst. | Dependence on mobile phones is growing.
+e: Die Klinik behandelt Abhängigkeiten. | The clinic treats addictions.
+@ unabhaengig
+u: Adjective/adverb "independent(ly)"; "unabhängig von" = regardless of, irrespective of.
+e: Unabhängig vom Wetter gehen wir raus. | We're going out regardless of the weather.
+e: Die Zeitung ist politisch unabhängig. | The newspaper is politically independent.
+@ unabhaengigkeit
+u: Feminine noun "independence".
+e: Indien erlangte 1947 die Unabhängigkeit. | India gained independence in 1947.
+e: Junge Leute wollen Unabhängigkeit. | Young people want independence.
+@ zusammenhaengen
+u: Separable irregular verb "to be connected/related (mit = to)"; "Wie hängt das zusammen?" = how is that connected?
+e: Die beiden Probleme hängen eng zusammen. | The two problems are closely linked.
+e: Wie hängt das alles zusammen? | How does it all fit together?
+@ aufhaengen
+u: Separable verb "to hang up (clothes, picture, phone)"; sich aufhängen = to hang oneself.
+e: Sie hat einfach aufgehängt. | She just hung up.
+e: Häng den Mantel an der Garderobe auf. | Hang your coat in the cloakroom.
+@ anhaengen
+u: Separable verb "to attach, to add (on); to hitch (trailer)"; colloquially "to pin (blame) on".
+e: Bitte hängen Sie Ihren Lebenslauf an die Mail an. | Please attach your CV to the email.
+e: Man will ihm den Mord anhängen. | They want to pin the murder on him.
+@ anhang
+u: Masculine noun "attachment (email); appendix; following, supporters".
+e: Die Tabelle finden Sie im Anhang. | You'll find the table in the appendix.
+e: Der Anhang ist zu groß zum Senden. | The attachment is too big to send.
+@ anhaenger
+u: Masculine noun "supporter, follower, fan; trailer; pendant".
+e: Das Auto zieht einen Anhänger. | The car is pulling a trailer.
+e: Sie trägt einen Anhänger an der Kette. | She wears a pendant on her necklace.
+@ verhaengen
+u: Inseparable verb "to impose (fine, sentence, ban); to cover (a window)".
+e: Der Schiedsrichter verhängte einen Elfmeter. | The referee awarded a penalty.
+e: Gegen das Land wurden Sanktionen verhängt. | Sanctions were imposed on the country.
+@ vorhang
+u: Masculine noun "curtain (heavy, theatre)". "Der Eiserne Vorhang" = the Iron Curtain.
+e: Der Vorhang fällt. | The curtain falls.
+e: Der Eiserne Vorhang teilte Europa. | The Iron Curtain divided Europe.
