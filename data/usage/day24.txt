@@ -1,0 +1,789 @@
+# Day 24 usage notes
+@ weder
+u: Conjunction "weder ... noch" = neither ... nor.
+e: Er hat weder Zeit noch Geld. | He has neither time nor money.
+e: Weder sie noch ich wussten Bescheid. | Neither she nor I knew.
+@ entweder
+u: Conjunction "entweder ... oder" = either ... or. After "entweder" at the start, the verb can come straight after it or after the subject.
+e: Wir fahren entweder heute oder morgen. | We're going either today or tomorrow.
+e: Entweder oder! | Make up your mind!
+@ dame
+u: Feminine noun "lady; queen (chess); draughts/checkers (game)". "Damen" on a door = ladies' toilet.
+e: Die Damentoilette ist links. | The ladies' toilet is on the left.
+e: Eine ältere Dame fragte nach dem Weg. | An elderly lady asked for directions.
+@ entdecken
+u: Inseparable verb "to discover, to find, to spot".
+e: Ich habe ein tolles Café entdeckt. | I've discovered a great café.
+e: Sie hat einen Fehler im Text entdeckt. | She spotted a mistake in the text.
+@ entdeckung
+u: Feminine noun "discovery".
+e: Die Entdeckung des Penicillins rettete Millionen. | The discovery of penicillin saved millions.
+e: Die Band ist meine neue Entdeckung. | The band is my new discovery.
+@ decken
+u: Regular verb "to cover; to set (the table); to meet (needs, costs); to cover for (someone)".
+e: Er hat seinen Kollegen gedeckt. | He covered for his colleague.
+e: Die Einnahmen decken die Kosten nicht. | The income doesn't cover the costs.
+@ decke
+u: Feminine noun "blanket; ceiling; (table)cloth". "Unter einer Decke stecken" = to be in cahoots; "an die Decke gehen" = to hit the roof.
+e: Die beiden stecken unter einer Decke. | Those two are in cahoots.
+e: Die Decke im Altbau ist sehr hoch. | The ceiling in the old building is very high.
+@ abdecken
+u: Separable verb "to cover (up); to cover (a range, costs); to clear (table); to take off (roof)".
+e: Das Programm deckt alle Themen ab. | The programme covers all topics.
+e: Der Sturm hat das Dach abgedeckt. | The storm blew the roof off.
+@ deckel
+u: Masculine noun "lid, cover, top".
+e: Mach den Deckel auf die Dose. | Put the lid on the tin.
+e: Der Deckel geht nicht auf. | The lid won't open.
+@ bedecken
+u: Inseparable verb "to cover"; "bedeckt" = overcast (sky).
+e: Schnee bedeckte die Felder. | Snow covered the fields.
+e: Sie bedeckte ihr Gesicht mit den Händen. | She covered her face with her hands.
+@ aufdecken
+u: Separable verb "to uncover, to expose, to reveal; to turn over (cards)".
+e: Die Polizei hat ein Verbrechen aufgedeckt. | The police uncovered a crime.
+e: Deck deine Karten auf! | Show your cards!
+@ verdeckt
+u: Adjective/participle "covered, hidden; undercover, concealed".
+e: Das Gesicht war von einer Maske verdeckt. | The face was hidden by a mask.
+e: Sie arbeitet als verdeckte Ermittlerin. | She works as an undercover investigator.
+@ zimmer
+u: Neuter noun "room". "Ein Zimmer frei haben" = to have a vacancy.
+e: Haben Sie noch ein Zimmer frei? | Do you have any rooms available?
+e: Die Wohnung hat drei Zimmer. | The flat has three rooms.
+@ einzelzimmer
+u: Neuter noun "single room".
+e: Das Einzelzimmer kostet 80 Euro pro Nacht. | The single room costs 80 euros a night.
+e: Im Krankenhaus lag er im Einzelzimmer. | In hospital he had a room to himself.
+@ badezimmer
+u: Neuter noun "bathroom".
+e: Das Badezimmer hat ein Fenster. | The bathroom has a window.
+e: Wer ist im Badezimmer? | Who's in the bathroom?
+@ arbeitszimmer
+u: Neuter noun "study, home office".
+e: Das Arbeitszimmer kann man von der Steuer absetzen. | You can deduct a home office from your taxes.
+e: Ich brauche ein eigenes Arbeitszimmer. | I need a study of my own.
+@ zimmermann
+u: Masculine noun "carpenter (structural, roofs and timber frames)"; plural Zimmerleute.
+e: Die Zimmerleute arbeiten auf dem Dach. | The carpenters are working on the roof.
+e: Er ist von Beruf Zimmermann. | He's a carpenter by trade.
+@ sieb
+u: Neuter noun "sieve, strainer, colander". "Ein Gedächtnis wie ein Sieb" = a memory like a sieve.
+e: Ich habe ein Gedächtnis wie ein Sieb. | I have a memory like a sieve.
+e: Das Sieb hängt an der Wand. | The colander hangs on the wall.
+@ sieben-verb
+u: Regular verb "to sieve, to sift; to screen, to weed out (candidates)". Not to be confused with the number sieben.
+e: Bei 200 Bewerbern muss man stark sieben. | With 200 applicants you have to be very selective.
+e: Sieb den Puderzucker über den Kuchen. | Sift the icing sugar over the cake.
+@ knapp
+u: Adjective/adverb "scarce, tight, short; barely, just under; narrow". "Knapp bei Kasse" = short of money.
+e: Wir haben knapp gewonnen. | We won narrowly.
+e: Ich warte seit knapp einer Stunde. | I've been waiting for just under an hour.
+@ knappheit
+u: Feminine noun "shortage, scarcity".
+e: Die Knappheit an Chips stoppt die Produktion. | The chip shortage is halting production.
+e: Wegen der Knappheit steigen die Preise. | Prices are rising because of the shortage.
+@ acht
+u: Number "eight"; also feminine noun die Acht = (number) eight; "Acht geben" / "achtgeben" = to pay attention.
+e: Gib Acht! | Watch out!
+e: Wir sind acht Personen. | There are eight of us.
+@ achtzehn
+u: Number "eighteen".
+e: Sie wird nächste Woche achtzehn. | She turns eighteen next week.
+e: Der Film ist ab achtzehn. | The film is rated 18.
+@ achtzig
+u: Number "eighty". "Die Achtziger" = the eighties.
+e: Ich liebe die Musik der Achtziger. | I love eighties music.
+e: Auf der Landstraße fuhr er achtzig. | He was doing eighty on the country road.
+@ drehen
+u: Regular verb "to turn, to rotate; to shoot (a film); to roll (cigarette)"; "sich drehen um" = to be about.
+e: Worum dreht es sich? | What's it about?
+e: Dreh die Musik leiser! | Turn the music down!
+@ umdrehen
+u: Separable verb "to turn over/round"; sich umdrehen = to turn round, to look back.
+e: Er drehte sich nach ihr um. | He turned round to look at her.
+e: Dreh das Blatt um. | Turn the page over.
+@ drehung
+u: Feminine noun "turn, rotation, spin".
+e: Die Erde macht eine Drehung pro Tag. | The Earth makes one rotation a day.
+e: Mit einer Drehung öffnet man den Deckel. | You open the lid with a twist.
+@ dreharbeiten
+u: Plural noun "filming, shooting (film/TV)".
+e: Bei den Dreharbeiten gab es einen Unfall. | There was an accident during filming.
+e: Die Dreharbeiten finden in Prag statt. | Filming takes place in Prague.
+@ verdrehen
+u: Inseparable verb "to twist; to distort (facts)"; "jemandem den Kopf verdrehen" = to turn someone's head.
+e: Er verdreht immer die Tatsachen. | He always twists the facts.
+e: Sie hat ihm völlig den Kopf verdreht. | She's completely turned his head.
+@ liefern
+u: Regular verb "to deliver, to supply; to provide (evidence, results)".
+e: Die Studie liefert neue Erkenntnisse. | The study provides new findings.
+e: Wann wird das Sofa geliefert? | When will the sofa be delivered?
+@ lieferung
+u: Feminine noun "delivery, shipment, supply".
+e: Die Lieferung ist kostenlos. | Delivery is free.
+e: Wir warten auf eine Lieferung aus China. | We're waiting for a shipment from China.
+@ lieferant
+u: Masculine n-noun "supplier; delivery man" (feminine Lieferantin).
+e: Der Lieferant hat die Preise erhöht. | The supplier has raised prices.
+e: Der Pizzalieferant klingelt. | The pizza delivery man is ringing.
+@ ausliefern
+u: Separable verb "to deliver, to distribute; to extradite, to hand over"; "ausgeliefert sein" + dative = to be at the mercy of.
+e: Die Bücher werden nächste Woche ausgeliefert. | The books will be delivered next week.
+e: Wir waren dem Sturm ausgeliefert. | We were at the mercy of the storm.
+@ auslieferung
+u: Feminine noun "delivery, distribution; extradition".
+e: Die Auslieferung des Verdächtigen wurde beantragt. | The suspect's extradition was requested.
+e: Die Auslieferung der Pakete dauert länger. | Parcel delivery is taking longer.
+@ abliefern
+u: Separable verb "to deliver, to hand in, to drop off".
+e: Ich liefere die Kinder bei Oma ab. | I'm dropping the kids off at Grandma's.
+e: Er hat gute Arbeit abgeliefert. | He delivered good work.
+@ ueberliefern
+u: Inseparable verb "to hand down, to pass on (tradition)".
+e: Das Rezept ist seit Generationen überliefert. | The recipe has been handed down for generations.
+e: Davon ist nichts überliefert. | No record of it has survived.
+@ ueberlieferung
+u: Feminine noun "tradition, legend; handing down".
+e: Laut Überlieferung lebte hier ein Riese. | According to legend a giant lived here.
+e: Die mündliche Überlieferung ist wichtig. | Oral tradition is important.
+@ zulieferer
+u: Masculine noun "supplier (of parts to a manufacturer)".
+e: Viele Zulieferer kommen aus Osteuropa. | Many suppliers come from Eastern Europe.
+e: Der Zulieferer kann nicht liefern. | The supplier can't deliver.
+@ beliefern
+u: Inseparable verb "to supply (someone, with + mit)".
+e: Die Bäckerei beliefert Hotels mit Brot. | The bakery supplies hotels with bread.
+e: Wir werden direkt vom Hersteller beliefert. | We're supplied directly by the manufacturer.
+@ test
+u: Masculine noun "test"; plural Tests.
+e: Der Test war positiv. | The test was positive.
+e: Ich habe den Test bestanden. | I passed the test.
+@ testen
+u: Regular verb "to test, to try out".
+e: Willst du das Auto testen? | Do you want to test-drive the car?
+e: Neue Medikamente werden lange getestet. | New drugs are tested for a long time.
+@ testspiel
+u: Neuter noun "friendly (match), warm-up game".
+e: Im Testspiel spielen viele junge Spieler. | Lots of young players are playing in the friendly.
+e: Das Team verlor das Testspiel gegen Italien. | The team lost the friendly against Italy.
+@ lehrer
+u: Masculine noun "teacher" (feminine Lehrerin).
+e: Er ist Lehrer für Deutsch und Geschichte. | He teaches German and history.
+e: Die Lehrer streiken. | The teachers are on strike.
+@ lehrerin
+u: Feminine noun "(female) teacher".
+e: Meine Mutter ist Lehrerin. | My mother is a teacher.
+e: Die Lehrerin hat die Tests korrigiert. | The teacher marked the tests.
+@ lehren
+u: Regular verb "to teach (formal, academic; usually unterrichten or beibringen in everyday speech)".
+e: Die Geschichte lehrt uns, vorsichtig zu sein. | History teaches us to be careful.
+e: Er lehrt Philosophie in Heidelberg. | He teaches philosophy in Heidelberg.
+@ lehre
+u: Feminine noun "apprenticeship; teaching, doctrine; lesson". "Das soll dir eine Lehre sein" = let that be a lesson to you.
+e: Das soll dir eine Lehre sein! | Let that be a lesson to you!
+e: Nach der Lehre arbeitet sie als Friseurin. | After her apprenticeship she works as a hairdresser.
+@ lehrling
+u: Masculine noun "apprentice, trainee" (now often Auszubildender / Azubi).
+e: Die Werkstatt sucht einen Lehrling. | The workshop is looking for an apprentice.
+e: Als Lehrling verdient man wenig. | Apprentices earn little.
+@ lehrgang
+u: Masculine noun "course, training course".
+e: Der Lehrgang dauert vier Wochen. | The course lasts four weeks.
+e: Die Firma schickt ihn auf einen Lehrgang. | The company is sending him on a training course.
+@ belehren
+u: Inseparable verb "to instruct, to inform; to lecture (someone)".
+e: Ich lasse mich gern eines Besseren belehren. | I'm happy to be proven wrong.
+e: Die Polizei belehrte ihn über seine Rechte. | The police informed him of his rights.
+@ gelehrte
+u: Masculine/feminine noun declined like an adjective "scholar, learned person".
+e: Die Gelehrten sind sich nicht einig. | The scholars disagree.
+e: Sie war eine bekannte Gelehrte. | She was a renowned scholar.
+@ lehrstuhl
+u: Masculine noun "(professorial) chair".
+e: Er bekam einen Lehrstuhl in Berlin. | He was given a chair in Berlin.
+e: Der Lehrstuhl für Geschichte ist frei. | The chair of history is vacant.
+@ lehramt
+u: Neuter noun "teaching (as a profession/degree); teaching post".
+e: Sie studiert Lehramt für Grundschulen. | She's studying primary teaching.
+e: Nach dem Lehramtsstudium kommt das Referendariat. | After the teaching degree comes the teacher-training placement.
+@ universitaet
+u: Feminine noun "university".
+e: Die Universität Heidelberg ist die älteste in Deutschland. | Heidelberg University is the oldest in Germany.
+e: Er hat an der Universität studiert. | He studied at university.
+@ uni
+u: Feminine noun "uni" (colloquial for Universität); plural Unis.
+e: Nach der Uni gehen wir einen Kaffee trinken. | After uni we're going for a coffee.
+e: Sie ist mit der Uni fertig. | She's finished uni.
+@ universal
+u: Adjective "universal, all-purpose" (also universell).
+e: Englisch ist fast eine universale Sprache. | English is almost a universal language.
+e: Das Ladekabel ist universal. | The charging cable is universal.
+@ universum
+u: Neuter noun "universe".
+e: Gibt es Leben im Universum? | Is there life in the universe?
+e: Das Universum ist etwa 14 Milliarden Jahre alt. | The universe is about 14 billion years old.
+@ text
+u: Masculine noun "text; lyrics; script".
+e: Ich kenne den Text des Liedes nicht. | I don't know the lyrics of the song.
+e: Der Text ist zu lang. | The text is too long.
+@ texten
+u: Regular verb "to write copy/lyrics; to text (colloquial)".
+e: Er textet Werbung für Autos. | He writes ads for cars.
+e: Sie hat das Lied selbst getextet. | She wrote the lyrics herself.
+@ kontext
+u: Masculine noun "context".
+e: Im Kontext versteht man das Wort besser. | You understand the word better in context.
+e: Man muss das im historischen Kontext sehen. | You have to see it in its historical context.
+@ textilien
+u: Plural noun "textiles, fabrics, clothing".
+e: Viele Textilien kommen aus Bangladesch. | Many textiles come from Bangladesh.
+e: Alte Textilien kann man recyceln. | Old textiles can be recycled.
+@ bestaetigen
+u: Inseparable verb "to confirm, to verify; to acknowledge (receipt)".
+e: Die Polizei hat den Unfall bestätigt. | The police confirmed the accident.
+e: Das bestätigt meine Vermutung. | That confirms my suspicion.
+@ bestaetigung
+u: Feminine noun "confirmation".
+e: Ich habe noch keine Bestätigung erhalten. | I haven't received confirmation yet.
+e: Die Bestätigung kam per Post. | The confirmation came by post.
+@ empfehlen
+u: Irregular verb (empfahl, empfohlen; empfiehlt) "to recommend"; dative person + accusative thing.
+e: Kannst du mir ein gutes Buch empfehlen? | Can you recommend me a good book?
+e: Ich empfehle Ihnen, früh zu kommen. | I recommend you come early.
+@ empfehlung
+u: Feminine noun "recommendation; reference".
+e: Auf Empfehlung meines Arztes mache ich Yoga. | I do yoga on my doctor's recommendation.
+e: Er hat eine Empfehlung von seinem Chef. | He has a reference from his boss.
+@ befehlen
+u: Irregular verb (befahl, befohlen; befiehlt) "to order, to command" (dative person).
+e: Der General befahl den Angriff. | The general ordered the attack.
+e: Du hast mir gar nichts zu befehlen! | You can't tell me what to do!
+@ befehl
+u: Masculine noun "order, command; (computer) command".
+e: Er hat nur Befehle befolgt. | He was only following orders.
+e: Gib den Befehl in die Konsole ein. | Enter the command in the console.
+@ haftbefehl
+u: Masculine noun "arrest warrant".
+e: Der Richter hat einen Haftbefehl erlassen. | The judge issued an arrest warrant.
+e: Es gibt einen internationalen Haftbefehl gegen ihn. | There's an international arrest warrant for him.
+@ beschreiben
+u: Inseparable irregular verb "to describe".
+e: Beschreib mir den Weg. | Tell me how to get there.
+e: Das ist schwer zu beschreiben. | That's hard to describe.
+@ beschreibung
+u: Feminine noun "description".
+e: Lies die Beschreibung vor dem Kauf. | Read the description before buying.
+e: Das ist jenseits jeder Beschreibung. | That's beyond description.
+@ schicken
+u: Regular verb "to send"; sich schicken = to hurry (regional); to be proper.
+e: Schick mir die Fotos per WhatsApp. | Send me the photos on WhatsApp.
+e: Sie haben das Kind zum Bäcker geschickt. | They sent the child to the baker's.
+@ verschicken
+u: Inseparable verb "to send out, to dispatch".
+e: Die Ware wird morgen verschickt. | The goods will be dispatched tomorrow.
+e: Er verschickt jedes Jahr Weihnachtskarten. | He sends out Christmas cards every year.
+@ abschicken
+u: Separable verb "to send off, to post, to submit".
+e: Ich habe die Bewerbung abgeschickt. | I've sent off the application.
+e: Vergiss nicht, das Formular abzuschicken. | Don't forget to submit the form.
+@ zuschicken
+u: Separable verb "to send (to someone)" (dative person).
+e: Ich schicke Ihnen die Rechnung zu. | I'll send you the invoice.
+e: Sie hat mir ein Paket zugeschickt. | She sent me a parcel.
+@ zurueckschicken
+u: Separable verb "to send back, to return".
+e: Die Schuhe passen nicht, ich schicke sie zurück. | The shoes don't fit, I'm sending them back.
+e: Der Brief wurde zurückgeschickt. | The letter was returned.
+@ schicksal
+u: Neuter noun "fate, destiny".
+e: Das Schicksal hat uns zusammengeführt. | Fate brought us together.
+e: Man kann seinem Schicksal nicht entkommen. | You can't escape your destiny.
+@ schick
+u: Adjective "chic, smart, stylish".
+e: Wir gehen schick essen. | We're going out for a fancy dinner.
+e: Das Kleid ist sehr schick. | The dress is very stylish.
+@ geschickt
+u: Adjective "skilful, clever, deft"; also participle of schicken (sent).
+e: Er hat das Problem geschickt gelöst. | He solved the problem cleverly.
+e: Sie ist handwerklich geschickt. | She's good with her hands.
+@ geschick
+u: Neuter noun "skill, aptitude; (literary) fate".
+e: Für diese Arbeit braucht man viel Geschick. | You need a lot of skill for this work.
+e: Sie hat ein Geschick für Verhandlungen. | She has a knack for negotiation.
+@ ungeschickt
+u: Adjective "clumsy, awkward, inept".
+e: Das war ungeschickt formuliert. | That was badly phrased.
+e: Er ist beim Tanzen etwas ungeschickt. | He's a bit clumsy when he dances.
+@ presse
+u: Feminine noun "press (media; also juicer, printing press)".
+e: Der Minister gab der Presse ein Interview. | The minister gave the press an interview.
+e: Die Pressefreiheit ist wichtig. | Press freedom is important.
+@ pressen
+u: Regular verb "to press, to squeeze".
+e: Sie presste das Kind an sich. | She held the child tightly to her.
+e: Die Blumen werden im Buch gepresst. | The flowers are pressed in a book.
+@ druck
+u: Masculine noun "pressure; printing; print". "Unter Druck setzen" = to put under pressure.
+e: Er hat mich unter Druck gesetzt. | He put me under pressure.
+e: Das Buch ist im Druck. | The book is being printed.
+@ druecken
+u: Regular verb "to press, to push; to pinch (shoes); to squeeze, to hug"; "die Daumen drücken" = to keep one's fingers crossed.
+e: Ich drücke dir die Daumen! | I'll keep my fingers crossed for you!
+e: Die Schuhe drücken. | The shoes are pinching.
+@ nachdruck
+u: Masculine noun "emphasis, insistence; reprint".
+e: Sie verlangt mit Nachdruck eine Antwort. | She insists on an answer.
+e: Ein Nachdruck des Buches erscheint im Herbst. | A reprint of the book comes out in the autumn.
+@ eindruecken
+u: Separable verb "to push in, to dent, to break in".
+e: Bei dem Unfall wurde die Tür eingedrückt. | The door was dented in the accident.
+e: Er hat das Fenster eingedrückt. | He pushed the window in.
+@ eindruck
+u: Masculine noun "impression". "Ich habe den Eindruck, dass ..." = I get the impression that ...
+e: Ich habe den Eindruck, dass er lügt. | I get the impression he's lying.
+e: Der erste Eindruck zählt. | First impressions count.
+@ beeindrucken
+u: Inseparable verb "to impress".
+e: Sie hat die Jury beeindruckt. | She impressed the jury.
+e: Davon lasse ich mich nicht beeindrucken. | I'm not impressed by that.
+@ beeindruckt
+u: Adjective/participle "impressed (von = by)".
+e: Er war von ihrem Mut beeindruckt. | He was impressed by her courage.
+e: Die Gäste waren sichtlich beeindruckt. | The guests were visibly impressed.
+@ beeindruckend
+u: Adjective/adverb "impressive(ly)".
+e: Das war eine beeindruckende Leistung. | That was an impressive performance.
+e: Er spielt beeindruckend gut. | He plays impressively well.
+@ ausdruck
+u: Masculine noun "expression (word, face); printout". "Zum Ausdruck bringen" = to express.
+e: Sie brachte ihre Freude zum Ausdruck. | She expressed her joy.
+e: Der Ausdruck ist schlecht lesbar. | The printout is hard to read.
+@ ausdruecken
+u: Separable verb "to express; to squeeze (out); to stub out (cigarette)"; sich ausdrücken = to express oneself.
+e: Er kann sich gut ausdrücken. | He expresses himself well.
+e: Drück die Zigarette aus! | Put out your cigarette!
+@ ausdruecklich
+u: Adjective/adverb "express(ly), explicit(ly)".
+e: Rauchen ist ausdrücklich verboten. | Smoking is expressly forbidden.
+e: Sie hat es auf seinen ausdrücklichen Wunsch getan. | She did it at his express request.
+@ drucken
+u: Regular verb "to print". Compare drücken (to press).
+e: Die Zeitung wird nachts gedruckt. | The newspaper is printed at night.
+e: Sie lässt Visitenkarten drucken. | She's having business cards printed.
+@ ausdrucken
+u: Separable verb "to print out".
+e: Ich habe das Ticket ausgedruckt. | I've printed out the ticket.
+e: Muss ich die Bestätigung ausdrucken? | Do I need to print out the confirmation?
+@ drucker
+u: Masculine noun "printer (device; also person)".
+e: Der Drucker druckt nur schwarz-weiß. | The printer only prints in black and white.
+e: Der Drucker hat einen Papierstau. | The printer has a paper jam.
+@ unterdruecken
+u: Inseparable verb "to suppress, to oppress; to hold back (tears, laughter)".
+e: Sie konnte ein Lachen nicht unterdrücken. | She couldn't suppress a laugh.
+e: Die Regierung unterdrückt die Opposition. | The government suppresses the opposition.
+@ merken
+u: Regular verb "to notice, to realise"; "sich etwas merken" = to remember, to make a mental note of.
+e: Merk dir das! | Remember that!
+e: Er hat nicht gemerkt, dass er beobachtet wurde. | He didn't notice he was being watched.
+@ bemerken
+u: Inseparable verb "to notice; to remark, to comment".
+e: Niemand bemerkte den Fehler. | Nobody noticed the mistake.
+e: Am Rande bemerkt: Das war teuer. | Incidentally, that was expensive.
+@ bemerkung
+u: Feminine noun "remark, comment".
+e: Spar dir deine Bemerkungen! | Keep your comments to yourself!
+e: Er machte eine witzige Bemerkung. | He made a funny remark.
+@ bemerkbar
+u: Adjective "noticeable"; "sich bemerkbar machen" = to make oneself noticed; to become noticeable.
+e: Die Krise macht sich überall bemerkbar. | The crisis is making itself felt everywhere.
+e: Er machte sich durch Rufen bemerkbar. | He drew attention to himself by shouting.
+@ aufmerksam
+u: Adjective/adverb "attentive(ly); thoughtful". "Jemanden aufmerksam machen auf" = to draw someone's attention to.
+e: Sie machte mich auf den Fehler aufmerksam. | She drew my attention to the mistake.
+e: Wie aufmerksam von dir! | How thoughtful of you!
+@ aufmerksamkeit
+u: Feminine noun "attention; small gift, token".
+e: Das Kind braucht viel Aufmerksamkeit. | The child needs a lot of attention.
+e: Das ist nur eine kleine Aufmerksamkeit. | It's just a small token.
+@ merkmal
+u: Neuter noun "feature, characteristic, mark".
+e: Das Auto hat besondere Merkmale. | The car has special features.
+e: Besondere Merkmale: eine Narbe am Kinn. | Distinguishing marks: a scar on the chin.
+@ merkwuerdig
+u: Adjective/adverb "strange, odd, peculiar".
+e: Er benimmt sich in letzter Zeit merkwürdig. | He's been behaving oddly lately.
+e: Ein merkwürdiger Geruch kommt aus der Küche. | There's a strange smell coming from the kitchen.
+@ anmerken
+u: Separable verb "to note, to remark; to notice (in someone)": "Man merkt es ihm an" = you can tell by looking at him.
+e: Sie ließ sich nichts anmerken. | She didn't let it show.
+e: Ich möchte noch etwas anmerken. | I'd like to add a comment.
+@ anmerkung
+u: Feminine noun "note, comment, remark; footnote".
+e: Die Anmerkungen stehen am Ende des Buches. | The notes are at the end of the book.
+e: Danke für Ihre Anmerkungen zum Text. | Thank you for your comments on the text.
+@ vermerken
+u: Inseparable verb "to note (down), to record, to make a note of".
+e: Bitte vermerken Sie das im Kalender. | Please note that in the calendar.
+e: Der Termin ist im Pass vermerkt. | The date is recorded in the passport.
+@ ding
+u: Neuter noun "thing, object; matter". "Guter Dinge sein" = to be in good spirits; "vor allen Dingen" = above all.
+e: Vor allen Dingen brauchen wir Zeit. | Above all we need time.
+e: Das ist nicht mein Ding. | That's not my thing.
+@ unbedingt
+u: Adverb "absolutely, definitely, at all costs"; "nicht unbedingt" = not necessarily.
+e: Das ist nicht unbedingt nötig. | That's not necessarily needed.
+e: Ich muss unbedingt mit dir reden. | I really need to talk to you.
+@ bedingung
+u: Feminine noun "condition, requirement; terms".
+e: Ich komme nur unter einer Bedingung. | I'll only come on one condition.
+e: Die Bedingungen im Vertrag sind fair. | The terms of the contract are fair.
+@ bedingt
+u: Adjective/adverb "limited(ly), partly, conditional"; "bedingt durch" = due to.
+e: Bedingt durch das Wetter fällt das Fest aus. | Due to the weather the festival is cancelled.
+e: Das Gerät ist nur bedingt geeignet. | The device is only suitable to a limited extent.
+@ bedingen
+u: Inseparable verb "to cause, to determine, to entail" (formal).
+e: Der Erfolg ist durch harte Arbeit bedingt. | The success is the result of hard work.
+e: Die Krankheit ist genetisch bedingt. | The disease is genetic.
+@ rahmenbedingung
+u: Feminine noun "general condition, basic condition" (mostly used in the plural).
+e: Eine wichtige Rahmenbedingung ist die Finanzierung. | Funding is an important precondition.
+e: Die politischen Rahmenbedingungen haben sich geändert. | The political framework has changed.
+@ arbeitsbedingung
+u: Feminine noun "working condition" (mostly plural).
+e: Die Pfleger fordern bessere Arbeitsbedingungen. | Care workers are demanding better working conditions.
+e: Die Arbeitsbedingungen in der Fabrik sind hart. | Working conditions in the factory are harsh.
+@ bedingungslos
+u: Adjective/adverb "unconditional(ly)". "Bedingungsloses Grundeinkommen" = universal basic income.
+e: Sie fordern ein bedingungsloses Grundeinkommen. | They're calling for a universal basic income.
+e: Er vertraut ihr bedingungslos. | He trusts her unconditionally.
+@ lustig
+u: Adjective "funny, amusing; cheerful, jolly". "Sich lustig machen über" = to make fun of.
+e: Mach dich nicht über mich lustig! | Don't make fun of me!
+e: Wir hatten einen lustigen Abend. | We had a fun evening.
+@ lust
+u: Feminine noun "desire, inclination, mood; lust". "Lust haben (auf/zu)" = to feel like.
+e: Ich habe keine Lust, heute zu kochen. | I don't feel like cooking today.
+e: Hast du Lust auf ein Eis? | Do you fancy an ice cream?
+@ unlust
+u: Feminine noun "reluctance, unwillingness, listlessness".
+e: Die Schüler zeigen Unlust beim Lernen. | The pupils are reluctant to study.
+e: Trotz Unlust ging er zur Arbeit. | Despite not feeling like it, he went to work.
+@ ehrlich
+u: Adjective/adverb "honest(ly), sincere(ly)". "Ehrlich gesagt" = to be honest.
+e: Ehrlich gesagt habe ich keine Lust. | To be honest, I don't feel like it.
+e: Er ist ein ehrlicher Mensch. | He's an honest person.
+@ ehrlichkeit
+u: Feminine noun "honesty".
+e: Danke für deine Ehrlichkeit. | Thanks for your honesty.
+e: Seine Ehrlichkeit wird geschätzt. | His honesty is appreciated.
+@ ehre
+u: Feminine noun "honour". "Zu Ehren von" = in honour of; "Ehre, wem Ehre gebührt" = credit where credit is due.
+e: Zu Ehren des Gastes gab es ein Fest. | There was a party in honour of the guest.
+e: Ehre, wem Ehre gebührt. | Credit where credit is due.
+@ geehrt
+u: Participle/adjective "honoured"; "Sehr geehrte/r ..." = Dear ... (formal letter opening).
+e: Ich fühle mich geehrt. | I feel honoured.
+e: Sehr geehrter Herr Müller, | Dear Mr Müller,
+@ ehrung
+u: Feminine noun "honour, tribute, award ceremony".
+e: Die Ehrung der Sieger findet um 18 Uhr statt. | The winners' ceremony takes place at 6 pm.
+e: Er erhielt viele Ehrungen. | He received many honours.
+@ ehren
+u: Regular verb "to honour, to respect".
+e: Die Stadt ehrt ihre Helden. | The city honours its heroes.
+e: Dein Angebot ehrt mich. | I'm honoured by your offer.
+@ ehrenamtlich
+u: Adjective/adverb "voluntary, unpaid, honorary".
+e: Ehrenamtliche Helfer verteilen Essen. | Volunteers hand out food.
+e: Er ist ehrenamtlich Trainer der Jugendmannschaft. | He's the voluntary coach of the youth team.
+@ ehrenamt
+u: Neuter noun "voluntary work, honorary post".
+e: Viele Rentner übernehmen ein Ehrenamt. | Many pensioners do voluntary work.
+e: Ohne Ehrenamt würde der Verein nicht funktionieren. | The club wouldn't work without volunteers.
+@ verehren
+u: Inseparable verb "to admire, to revere, to worship".
+e: Die Fans verehren ihren Star. | The fans adore their star.
+e: Die alten Griechen verehrten viele Götter. | The ancient Greeks worshipped many gods.
+@ sehr-geehrte
+u: Formula "Sehr geehrte/r ..." = "Dear ..." (formal letter opening). Use "Sehr geehrter Herr ..." / "Sehr geehrte Frau ..."; the next line starts with a lower-case letter.
+e: Sehr geehrte Frau Schmidt, vielen Dank für Ihre Nachricht. | Dear Ms Schmidt, thank you for your message.
+e: Sehr geehrter Herr Doktor, | Dear Doctor,
+@ treiben
+u: Irregular verb (trieb, getrieben) "to drive, to push; to drift (sein); to do (sport, business)". "Es zu weit treiben" = to go too far.
+e: Jetzt treibst du es zu weit! | Now you're going too far!
+e: Das Boot treibt aufs Meer hinaus. | The boat is drifting out to sea.
+@ vertrieb
+u: Masculine noun "sales, distribution; sales department".
+e: Der Vertrieb der Bücher läuft über Amazon. | The books are distributed via Amazon.
+e: Er wechselt in den Vertrieb. | He's moving into sales.
+@ treibhaus
+u: Neuter noun "greenhouse, hothouse". "Treibhauseffekt" = greenhouse effect.
+e: Der Treibhauseffekt erwärmt die Erde. | The greenhouse effect warms the Earth.
+e: Im Treibhaus ist es feucht und warm. | It's humid and warm in the greenhouse.
+@ betreiben
+u: Inseparable irregular verb "to run, to operate (business, machine); to pursue, to practise".
+e: Sie betreibt einen Online-Shop. | She runs an online shop.
+e: Das Kraftwerk wird mit Gas betrieben. | The power station runs on gas.
+@ betreiber
+u: Masculine noun "operator (of a business, facility)".
+e: Der Betreiber des Kraftwerks ist ein Konzern. | The power station's operator is a corporation.
+e: Die Betreiber des Festivals sagten ab. | The festival organisers cancelled.
+@ betrieb
+u: Masculine noun "company, firm, business; operation; bustle". "In Betrieb" = in operation; "außer Betrieb" = out of order.
+e: Der Aufzug ist außer Betrieb. | The lift is out of order.
+e: Am Samstag ist viel Betrieb in der Stadt. | It's very busy in town on Saturdays.
+@ betrieblich
+u: Adjective "company, operational, in-house".
+e: Es gibt eine betriebliche Kita. | There's a company nursery.
+e: Aus betrieblichen Gründen bleibt der Laden zu. | The shop is closed for operational reasons.
+@ betriebsrat
+u: Masculine noun "works council; works council member".
+e: Der Betriebsrat muss Entlassungen zustimmen. | The works council has to agree to dismissals.
+e: Sie wurde in den Betriebsrat gewählt. | She was elected to the works council.
+@ uebertreiben
+u: Inseparable irregular verb "to exaggerate; to overdo".
+e: Übertreib es nicht mit dem Sport. | Don't overdo the exercise.
+e: Er übertreibt gern ein bisschen. | He likes to exaggerate a bit.
+@ uebertreibung
+u: Feminine noun "exaggeration".
+e: Ohne Übertreibung: Es war der beste Tag meines Lebens. | No exaggeration: it was the best day of my life.
+e: Seine Geschichten sind voller Übertreibungen. | His stories are full of exaggerations.
+@ vertreiben
+u: Inseparable irregular verb "to drive out, to expel; to sell, to distribute; to pass (time)".
+e: Wir vertreiben uns die Zeit mit Kartenspielen. | We pass the time playing cards.
+e: Die Firma vertreibt ihre Produkte weltweit. | The company sells its products worldwide.
+@ antreiben
+u: Separable irregular verb "to drive, to power; to urge on, to spur".
+e: Die Angst trieb ihn an. | Fear drove him on.
+e: Der Trainer treibt die Spieler an. | The coach urges the players on.
+@ antrieb
+u: Masculine noun "drive, propulsion; motivation, impetus".
+e: Ihm fehlt jeder Antrieb. | He lacks any motivation.
+e: Aus eigenem Antrieb hat er geholfen. | He helped of his own accord.
+@ hindern
+u: Regular verb "to prevent, to stop (an + dative = from); to hinder".
+e: Der Regen hinderte uns am Spazierengehen. | The rain stopped us from going for a walk.
+e: Niemand hindert dich daran zu gehen. | Nobody's stopping you from going.
+@ verhindern
+u: Inseparable verb "to prevent, to avert"; "verhindert sein" = to be unable to attend.
+e: Leider bin ich morgen verhindert. | Unfortunately I can't make it tomorrow.
+e: Impfungen verhindern Krankheiten. | Vaccinations prevent diseases.
+@ verhinderung
+u: Feminine noun "prevention".
+e: Die Verhinderung von Unfällen hat Priorität. | Preventing accidents is a priority.
+e: Sie arbeiten an der Verhinderung von Waldbränden. | They're working to prevent forest fires.
+@ hindernis
+u: Neuter noun "obstacle, hurdle".
+e: Das Alter ist kein Hindernis. | Age is no obstacle.
+e: Das Pferd sprang über das Hindernis. | The horse jumped the obstacle.
+@ behindert
+u: Adjective "disabled" (the noun phrase "Menschen mit Behinderung" is preferred). As slang insult it's offensive.
+e: Der Eingang ist behindertengerecht. | The entrance is accessible for disabled people.
+e: Sie unterrichtet behinderte Kinder. | She teaches disabled children.
+@ behinderung
+u: Feminine noun "disability; obstruction, hindrance".
+e: Menschen mit Behinderung haben gleiche Rechte. | People with disabilities have equal rights.
+e: Es kommt zu Behinderungen im Verkehr. | There are traffic delays.
+@ schuetzen
+u: Regular verb "to protect (vor + dative = from, against)".
+e: Wie kann ich mich vor dem Virus schützen? | How can I protect myself from the virus?
+e: Das Gesetz schützt die Verbraucher. | The law protects consumers.
+@ schutz
+u: Masculine noun "protection, shelter". "In Schutz nehmen" = to defend.
+e: Sie nahm ihren Bruder in Schutz. | She stood up for her brother.
+e: Die Hütte bietet Schutz vor dem Sturm. | The hut offers shelter from the storm.
+@ naturschutz
+u: Masculine noun "nature conservation". "Naturschutzgebiet" = nature reserve.
+e: Im Naturschutzgebiet darf man nicht zelten. | Camping isn't allowed in the nature reserve.
+e: Naturschutz ist auch Klimaschutz. | Nature conservation is also climate protection.
+@ tierschutz
+u: Masculine noun "animal protection, animal welfare".
+e: Der Tierschutz kritisiert die Haltung der Hühner. | Animal welfare groups criticise how the chickens are kept.
+e: Das Gesetz zum Tierschutz wurde verschärft. | The animal welfare law was tightened.
+@ beschuetzen
+u: Inseparable verb "to protect, to shield (personally, someone vulnerable)".
+e: Der große Bruder beschützt die Kleine. | The big brother protects the little one.
+e: Wer beschützt uns vor den Beschützern? | Who protects us from the protectors?
+@ schuetze
+u: Masculine n-noun "marksman, shooter; Sagittarius (zodiac); scorer".
+e: Sie ist Schütze, im Dezember geboren. | She's a Sagittarius, born in December.
+e: Der Schütze traf ins Schwarze. | The marksman hit the bull's-eye.
+@ geschuetz
+u: Neuter noun "gun, cannon, piece of artillery". "Schweres Geschütz auffahren" = to bring out the big guns.
+e: Die Opposition fährt schweres Geschütz auf. | The opposition is bringing out the big guns.
+e: Die Geschütze feuerten die ganze Nacht. | The guns fired all night.
+@ scharfschuetze
+u: Masculine n-noun "sniper, sharpshooter".
+e: Die Polizei setzte Scharfschützen ein. | The police deployed snipers.
+e: Der Scharfschütze wartete stundenlang. | The sniper waited for hours.
+@ russisch
+u: Adjective "Russian"; das Russische / Russisch = the Russian language.
+e: Russisch ist eine schwere Sprache. | Russian is a difficult language.
+e: Ich mag die russische Literatur. | I like Russian literature.
+@ russe
+u: Masculine n-noun "Russian (man)" (den Russen).
+e: Die Russen feiern Neujahr groß. | Russians celebrate New Year in a big way.
+e: Mein Nachbar ist ein Russe aus Moskau. | My neighbour is a Russian from Moscow.
+@ russin
+u: Feminine noun "Russian (woman)".
+e: Die Russin gewann die Goldmedaille. | The Russian won the gold medal.
+e: Seine Frau ist Russin. | His wife is Russian.
+@ russland
+u: Neuter proper noun "Russia" (used without an article: in Russland, nach Russland).
+e: Sie reist nach Russland. | She's travelling to Russia.
+e: In Russland ist der Winter sehr kalt. | Winter in Russia is very cold.
+@ buerger
+u: Masculine noun "citizen; resident (of a town)" (feminine Bürgerin).
+e: Die Bürger sind wütend über die Steuer. | The citizens are angry about the tax.
+e: Er ist deutscher Bürger. | He's a German citizen.
+@ buergerin
+u: Feminine noun "(female) citizen".
+e: Jede Bürgerin hat das Recht zu wählen. | Every citizen has the right to vote.
+e: Sie ist Bürgerin der Stadt Wien. | She's a citizen of Vienna.
+@ buergerlich
+u: Adjective "civil, civic; middle-class, bourgeois; conservative (politics)".
+e: Das Bürgerliche Gesetzbuch regelt das Zivilrecht. | The Civil Code governs civil law.
+e: Das Restaurant bietet gutbürgerliche Küche. | The restaurant serves good plain cooking.
+@ mitbuerger
+u: Masculine noun "fellow citizen".
+e: Wir müssen unseren Mitbürgern helfen. | We must help our fellow citizens.
+e: Liebe Mitbürgerinnen und Mitbürger, | Dear fellow citizens,
+@ buergerinitiative
+u: Feminine noun "citizens' action group, local campaign group".
+e: Die Bürgerinitiative sammelt Unterschriften. | The action group is collecting signatures.
+e: Er hat eine Bürgerinitiative gegründet. | He founded a citizens' group.
+@ buergerrecht
+u: Neuter noun "civil right; citizenship (Swiss)" (usually plural).
+e: Die Bürgerrechtsbewegung in den USA war wichtig. | The civil rights movement in the USA was important.
+e: Bürgerrechte müssen geschützt werden. | Civil rights must be protected.
+@ buergermeisterin
+u: Feminine noun "(female) mayor".
+e: Die Bürgermeisterin eröffnet das Fest. | The mayor opens the festival.
+e: Sie wurde zur Bürgermeisterin gewählt. | She was elected mayor.
+@ buergschaft
+u: Feminine noun "guarantee, surety, bail".
+e: Für die Wohnung braucht er eine Bürgschaft. | He needs a guarantor for the flat.
+e: Die Bank verlangt eine Bürgschaft. | The bank requires a guarantee.
+@ autor
+u: Masculine noun "author, writer" (stress on the first syllable; plural AuTOren).
+e: Wer ist der Autor des Buches? | Who's the author of the book?
+e: Der Autor signiert seine Bücher. | The author is signing his books.
+@ autorin
+u: Feminine noun "(female) author".
+e: Die Autorin schreibt Krimis. | The author writes crime novels.
+e: Sie ist eine bekannte Kinderbuchautorin. | She's a well-known children's author.
+@ autoritaet
+u: Feminine noun "authority".
+e: Er ist eine Autorität auf seinem Gebiet. | He's an authority in his field.
+e: Die Eltern verlieren an Autorität. | The parents are losing authority.
+@ autoritaer
+u: Adjective "authoritarian".
+e: Sein Vater war sehr autoritär. | His father was very authoritarian.
+e: Autoritäre Staaten unterdrücken die Presse. | Authoritarian states suppress the press.
+@ messen
+u: Irregular verb (maß, gemessen; misst) "to measure; to take (temperature)"; "sich messen mit" = to compete with.
+e: Mit ihm kann sich keiner messen. | No one can compete with him.
+e: Wie misst man die Geschwindigkeit? | How do you measure speed?
+@ messung
+u: Feminine noun "measurement, reading".
+e: Die Messungen ergaben zu viel Feinstaub. | The measurements showed too much particulate matter.
+e: Seit Beginn der Messungen war es nie so heiß. | It's never been so hot since records began.
+@ mass
+u: Neuter noun "measure, measurement, degree; moderation"; feminine "die Maß" = a litre of beer (Bavaria). "In Maßen" = in moderation; "nach Maß" = made to measure.
+e: Alkohol nur in Maßen! | Alcohol only in moderation!
+e: Er trägt einen Anzug nach Maß. | He wears a made-to-measure suit.
+@ uebermaessig
+u: Adjective/adverb "excessive(ly)".
+e: Er trinkt übermäßig viel Kaffee. | He drinks far too much coffee.
+e: Übermäßige Hitze ist gefährlich. | Excessive heat is dangerous.
+@ angemessen
+u: Adjective "appropriate, adequate, reasonable".
+e: Ist meine Kleidung angemessen? | Is my outfit appropriate?
+e: Wir zahlen ein angemessenes Gehalt. | We pay a reasonable salary.
+@ ermessen
+u: Irregular verb "to gauge, to assess, to appreciate"; noun das Ermessen = discretion ("nach eigenem Ermessen" = at one's own discretion).
+e: Das liegt im Ermessen des Richters. | That's at the judge's discretion.
+e: Man kann kaum ermessen, wie schwer das war. | You can hardly imagine how hard that was.
+@ vermessen
+u: Inseparable irregular verb "to survey, to measure"; sich vermessen = to measure wrongly; adjective "presumptuous".
+e: Es wäre vermessen, den Sieg zu erwarten. | It would be presumptuous to expect to win.
+e: Der Raum wird für neue Möbel vermessen. | The room is being measured for new furniture.
+@ abmessung
+u: Feminine noun "dimension, measurement" (usually plural).
+e: Notieren Sie die genauen Abmessungen. | Note the exact dimensions.
+e: Die Abmessungen des Geräts sind klein. | The device's dimensions are small.
+@ gemaess
+u: Preposition with the dative "according to, in accordance with" (formal; often after the noun).
+e: Der Plan wurde gemäß den Vorgaben umgesetzt. | The plan was implemented as specified.
+e: Dem Vertrag gemäß muss er zahlen. | Under the contract he has to pay.
+@ massgeblich
+u: Adjective/adverb "decisive, significant, authoritative; considerably".
+e: Er hat maßgeblich zum Erfolg beigetragen. | He contributed significantly to the success.
+e: Maßgeblich ist die deutsche Version. | The German version is authoritative.
+@ mutmasslich
+u: Adjective/adverb "suspected, alleged, presumed".
+e: Der mutmaßliche Mörder schweigt. | The alleged murderer is staying silent.
+e: Das Feuer wurde mutmaßlich gelegt. | The fire was presumably started deliberately.
+@ maessig
+u: Adjective/adverb "moderate(ly); mediocre". As a suffix -mäßig = "in terms of, according to" (colloquial: zeitmäßig).
+e: Er trinkt nur mäßig. | He drinks only moderately.
+e: Die Stimmung war mäßig. | The mood was so-so.
+@ regelmaessig
+u: Adjective/adverb "regular(ly)".
+e: Nimm die Tabletten regelmäßig. | Take the tablets regularly.
+e: Das ist ein regelmäßiges Verb. | That's a regular verb.
+@ schwierig
+u: Adjective "difficult, hard, tricky".
+e: Er ist ein schwieriger Mensch. | He's a difficult person.
+e: Es ist schwierig, eine Wohnung zu finden. | It's difficult to find a flat.
+@ schwierigkeit
+u: Feminine noun "difficulty, trouble". "In Schwierigkeiten geraten" = to get into trouble.
+e: Er ist in Schwierigkeiten geraten. | He's got into trouble.
+e: Ohne Schwierigkeiten lief alles glatt. | Everything went smoothly without any difficulty.
+@ punkt
+u: Masculine noun "point, dot, full stop; item". "Punkt acht Uhr" = at eight o'clock sharp.
+e: Wir treffen uns Punkt acht. | We'll meet at eight sharp.
+e: In diesem Punkt hast du recht. | On this point you're right.
+@ puenktlich
+u: Adjective/adverb "punctual(ly), on time".
+e: Bitte seid pünktlich! | Please be on time!
+e: Sie kommt immer pünktlich zur Arbeit. | She always arrives at work on time.
+@ puenktlichkeit
+u: Feminine noun "punctuality".
+e: Die Bahn ist nicht für ihre Pünktlichkeit bekannt. | The railway isn't known for punctuality.
+e: Pünktlichkeit gilt als deutsche Tugend. | Punctuality is considered a German virtue.
+@ standpunkt
+u: Masculine noun "point of view, standpoint, position".
+e: Von meinem Standpunkt aus ist das falsch. | From my point of view that's wrong.
+e: Er vertritt den Standpunkt, dass ... | He takes the position that ...
+@ treffpunkt
+u: Masculine noun "meeting point, rendezvous; hangout".
+e: Das Café ist ein Treffpunkt für Künstler. | The café is a hangout for artists.
+e: Wo ist der Treffpunkt? | Where's the meeting point?
+@ anhaltspunkt
+u: Masculine noun "clue, indication, lead".
+e: Gibt es Anhaltspunkte für ein Verbrechen? | Are there any indications of a crime?
+e: Die Zahl ist nur ein Anhaltspunkt. | The figure is only a rough guide.
+@ gesichtspunkt
+u: Masculine noun "aspect, point of view, consideration".
+e: Unter finanziellen Gesichtspunkten lohnt es sich nicht. | From a financial point of view it's not worth it.
+e: Das ist ein wichtiger Gesichtspunkt. | That's an important consideration.
+@ brennpunkt
+u: Masculine noun "focus, focal point; hotspot (trouble area)".
+e: Das Thema steht im Brennpunkt der Diskussion. | The topic is the focus of the debate.
+e: Die Stadt ist ein Brennpunkt der Kriminalität. | The city is a crime hotspot.
+@ tiefpunkt
+u: Masculine noun "low point, all-time low".
+e: Die Beziehung hat ihren Tiefpunkt erreicht. | The relationship has hit rock bottom.
+e: Die Aktie fiel auf einen neuen Tiefpunkt. | The share fell to a new low.
+@ stuetzpunkt
+u: Masculine noun "base (military), foothold, branch".
+e: Die USA haben Stützpunkte in Deutschland. | The USA has bases in Germany.
+e: Die Firma hat Stützpunkte in ganz Europa. | The company has branches all over Europe.
+@ darin
+u: Adverb "in it/that, therein". "Darin liegt das Problem" = that's where the problem lies.
+e: Darin liegt das Problem. | That's where the problem lies.
+e: Ich sehe darin keinen Sinn. | I don't see the point of it.
