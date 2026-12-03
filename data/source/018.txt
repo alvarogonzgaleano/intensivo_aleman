@@ -38,6 +38,8 @@ ermessen|v|to assess, to gauge|Das kann ich nicht **ermessen**.|I can't assess t
 vermessen|v|to measure, to survey|Das Grundstück wurde **vermessen**.|The plot was surveyed.|
 die Abmessung|n|dimension|Welche **Abmessungen** hat der Schrank?|What are the dimensions of the wardrobe?|
 gemäß|prep|according to|**Gemäß** den Regeln ist das verboten.|According to the rules that's prohibited.|
+maßgeblich|adj|decisive, significant|Sie war **maßgeblich** am Erfolg beteiligt.|She played a decisive role in the success.|
+mutmaßlich|adj|suspected, alleged|Der **mutmaßliche** Täter wurde gefasst.|The suspected offender was caught.|
 mäßig|adj|moderate, mediocre|Das Essen war nur **mäßig**.|The food was only mediocre.|
 regelmäßig|adj|regular|Ich mache **regelmäßig** Sport.|I do sport regularly.|
 # root=Messer | theme=Casa y hogar
@@ -73,6 +75,9 @@ adressieren|v|to address|Der Brief ist an dich **adressiert**.|The letter is add
 # root=schießen | theme=Sociedad, política y ley
 schießen|v|to shoot|Er hat ein Tor **geschossen**.|He scored a goal.|⚽
 der Schuss|n|shot|Man hörte einen **Schuss**.|A shot was heard.|
+erschießen|v|to shoot dead|Der Räuber wurde **erschossen**.|The robber was shot dead.|
+die Schießerei|n|shoot-out|Bei der **Schießerei** gab es Verletzte.|There were injuries in the shoot-out.|
+beschießen|v|to fire at, to shell|Die Stadt wurde **beschossen**.|The city was shelled.|
 das Geschoss|n|floor, storey; projectile|Das Büro ist im zweiten **Geschoss**.|The office is on the second floor.|
 das Erdgeschoss|n|ground floor|Die Küche ist im **Erdgeschoss**.|The kitchen is on the ground floor.|
 beschließen|v|to decide, to pass (law)|Der Rat hat das Gesetz **beschlossen**.|The council passed the law.|

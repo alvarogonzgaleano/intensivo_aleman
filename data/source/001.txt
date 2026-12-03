@@ -153,7 +153,8 @@ außerhalb|prep|outside (of)|Wir wohnen **außerhalb** der Stadt.|We live outsid
 äußern|v|to express, to voice|Er wollte sich dazu nicht **äußern**.|He didn't want to comment on it.|
 die Äußerung|n|remark, statement|Seine **Äußerung** hat viele geärgert.|His remark annoyed many people.|
 äußerst|adv|extremely|Das ist **äußerst** wichtig.|That's extremely important.|
-äußerlich|adj|external, outward|**Äußerlich** wirkte er ganz ruhig.|Outwardly he seemed quite calm.|
+äußerlich|adj|external, outward|**Äußerlich** sah er ruhig aus.|Outwardly he looked calm.|
+äußere|adj|outer, external|Die **äußere** Schicht ist hart.|The outer layer is hard.|
 außergewöhnlich|adj|extraordinary, unusual|Sie hat ein **außergewöhnliches** Talent.|She has an extraordinary talent.|
 das Ausland|n|foreign countries, abroad|Sie hat ein Jahr im **Ausland** studiert.|She studied abroad for a year.|🌍
 der Ausländer|n|foreigner|Viele **Ausländer** leben in dieser Stadt.|Many foreigners live in this city.|
