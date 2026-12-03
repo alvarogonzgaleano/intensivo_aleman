@@ -1,0 +1,737 @@
+# Day 12 usage notes
+@ name
+u: Masculine n-noun "name" (genitive des Namens, dative/accusative dem/den Namen). "Im Namen von" = on behalf of.
+e: Ich spreche im Namen aller Kollegen. | I'm speaking on behalf of all my colleagues.
+e: Mein Name ist Hase, ich weiß von nichts. | Don't ask me, I know nothing about it.
+@ namens
+u: Adverb "called, by the name of"; also preposition + genitive "on behalf of" (formal).
+e: Sie hat einen Hund namens Bello. | She has a dog called Bello.
+e: Namens der Firma danke ich Ihnen. | On behalf of the company I thank you.
+@ namentlich
+u: Adjective/adverb "by name; in particular, especially".
+e: Die Gewinner werden namentlich genannt. | The winners are named.
+e: Viele Länder, namentlich in Asien, sind betroffen. | Many countries, particularly in Asia, are affected.
+@ vorname
+u: Masculine n-noun "first name, given name".
+e: Wir duzen uns und sagen den Vornamen. | We use "du" and first names.
+e: Wie ist Ihr Vorname? | What's your first name?
+@ nachname
+u: Masculine n-noun "surname, family name" (= Familienname).
+e: Nach der Hochzeit hat sie ihren Nachnamen behalten. | After the wedding she kept her surname.
+e: Bitte buchstabieren Sie Ihren Nachnamen. | Please spell your surname.
+@ spitzname
+u: Masculine n-noun "nickname".
+e: Sein Spitzname ist „Bär“. | His nickname is "Bear".
+e: Woher kommt dein Spitzname? | Where does your nickname come from?
+@ naemlich
+u: Adverb "because, you see (explaining a reason, never first in the sentence); namely, that is".
+e: Er ist müde, er hat nämlich nicht geschlafen. | He's tired; you see, he didn't sleep.
+e: Zwei kamen zu spät, nämlich Tom und Lisa. | Two were late, namely Tom and Lisa.
+@ person
+u: Feminine noun "person" (always feminine, even for men). "In Person" = in person; "pro Person" = per person.
+e: Der Eintritt kostet zehn Euro pro Person. | Admission is ten euros per person.
+e: Er ist die Freundlichkeit in Person. | He's kindness personified.
+@ persoenlich
+u: Adjective/adverb "personal(ly), in person". "Persönlich nehmen" = to take personally.
+e: Nimm das nicht persönlich! | Don't take it personally!
+e: Das ist meine persönliche Meinung. | That's my personal opinion.
+@ persoenlichkeit
+u: Feminine noun "personality; (important) figure".
+e: Viele Persönlichkeiten kamen zur Feier. | Many prominent figures came to the celebration.
+e: Er hat keine Persönlichkeit. | He has no personality.
+@ personal
+u: Neuter noun "staff, personnel" (singular, collective). False friend: "personal" in English = persönlich.
+e: Das Krankenhaus sucht Personal. | The hospital is looking for staff.
+e: Das Personal streikt. | The staff are on strike.
+@ personell
+u: Adjective "relating to staff, personnel".
+e: Die Firma hat personelle Probleme. | The company has staffing problems.
+e: Personell sind wir gut aufgestellt. | We're well staffed.
+@ personalausweis
+u: Masculine noun "identity card" (abbreviation Perso, colloquial).
+e: Mein Personalausweis läuft ab. | My ID card is expiring.
+e: In der EU reicht der Personalausweis. | In the EU an ID card is enough.
+@ privatperson
+u: Feminine noun "private individual".
+e: Hier spreche ich als Privatperson. | I'm speaking here as a private individual.
+e: Der Verkauf an Privatpersonen ist erlaubt. | Sales to private individuals are allowed.
+@ paar
+u: Neuter noun "pair; couple". "Ein Paar Schuhe" = a pair of shoes. Compare "ein paar" (lower case) = a few.
+e: Ich brauche ein neues Paar Schuhe. | I need a new pair of shoes.
+e: Das Paar hat letztes Jahr geheiratet. | The couple got married last year.
+@ ein-paar
+u: Indefinite "a few, a couple of" (lower case, not declined).
+e: Warte ein paar Minuten. | Wait a few minutes.
+e: Ich war vor ein paar Tagen in Berlin. | I was in Berlin a few days ago.
+@ paaren
+u: Regular verb "to pair, to match"; sich paaren = to mate.
+e: Gepaart mit Humor wirkt das sympathisch. | Coupled with humour that comes across as likeable.
+e: Wann paaren sich Frösche? | When do frogs mate?
+@ haus
+u: Neuter noun "house, building; home". "Nach Hause" = (going) home; "zu Hause" = at home; "außer Haus" = out (of the office).
+e: Frau Meier ist heute außer Haus. | Ms Meier is out of the office today.
+e: Das geht aufs Haus. | It's on the house.
+@ zu-hause
+u: Adverbial phrase "at home" (location, with sein, bleiben). Also written zuhause.
+e: Bleib heute zu Hause! | Stay at home today!
+e: Fühl dich wie zu Hause! | Make yourself at home!
+@ nach-hause
+u: Adverbial phrase "home" (direction, with gehen, kommen, fahren).
+e: Ich gehe jetzt nach Hause. | I'm going home now.
+e: Darf ich dich nach Hause bringen? | May I take you home?
+@ zuhause
+u: Neuter noun "home" (the place where one belongs).
+e: Die Katze sucht ein neues Zuhause. | The cat is looking for a new home.
+e: Berlin ist mein Zuhause geworden. | Berlin has become my home.
+@ hausen
+u: Regular verb "to live (in poor conditions), to dwell; to wreak havoc" (pejorative).
+e: Der Sturm hat schlimm gehaust. | The storm wreaked havoc.
+e: Er haust in einem Zelt. | He's living in a tent.
+@ krankenhaus
+u: Neuter noun "hospital" (= Klinik). "Ins Krankenhaus kommen/müssen" = to go into hospital.
+e: Er musste ins Krankenhaus. | He had to go into hospital.
+e: Sie arbeitet als Ärztin im Krankenhaus. | She works as a doctor in a hospital.
+@ rathaus
+u: Neuter noun "town hall, city hall" (seat of local government).
+e: Die Hochzeit findet im Rathaus statt. | The wedding takes place at the town hall.
+e: Im Rathaus kann man sich anmelden. | You can register at the town hall.
+@ wohnhaus
+u: Neuter noun "residential building, house".
+e: Das Wohnhaus hat zwölf Wohnungen. | The residential building has twelve flats.
+e: In dem Wohnhaus brannte es. | There was a fire in the residential building.
+@ hausaufgabe
+u: Feminine noun "homework" (usually plural Hausaufgaben); figuratively "seine Hausaufgaben machen" = to do one's homework.
+e: Die Regierung hat ihre Hausaufgaben nicht gemacht. | The government hasn't done its homework.
+e: Wir haben heute keine Hausaufgaben. | We don't have any homework today.
+@ haustuer
+u: Feminine noun "front door".
+e: Jemand klingelt an der Haustür. | Someone's ringing at the front door.
+e: Mach bitte die Haustür zu. | Please shut the front door.
+@ haustier
+u: Neuter noun "pet; domestic animal".
+e: Haustiere sind in der Wohnung nicht erlaubt. | Pets aren't allowed in the flat.
+e: Ein Hund ist ein beliebtes Haustier. | A dog is a popular pet.
+@ gehaeuse
+u: Neuter noun "case, casing, housing; shell (snail)".
+e: Die Schnecke zieht sich in ihr Gehäuse zurück. | The snail withdraws into its shell.
+e: Das Gehäuse der Uhr ist aus Gold. | The watch case is made of gold.
+@ haeuslich
+u: Adjective "domestic, home-loving; household".
+e: Häusliche Gewalt ist ein großes Problem. | Domestic violence is a big problem.
+e: Sie hat sich häuslich eingerichtet. | She has made herself at home.
+@ gasthaus
+u: Neuter noun "inn, restaurant (traditional)".
+e: Das Gasthaus hat auch Zimmer. | The inn also has rooms.
+e: Im Gasthaus gibt es bayerisches Essen. | The inn serves Bavarian food.
+@ einfamilienhaus
+u: Neuter noun "detached house, single-family home".
+e: Ein Einfamilienhaus ist hier kaum bezahlbar. | A detached house is barely affordable here.
+e: Sie bauen ein Einfamilienhaus am Stadtrand. | They're building a house on the outskirts.
+@ hausmeister
+u: Masculine noun "caretaker, janitor".
+e: Ruf den Hausmeister, das Licht ist kaputt. | Call the caretaker, the light's broken.
+e: Der Hausmeister wohnt im Erdgeschoss. | The caretaker lives on the ground floor.
+@ hausherr
+u: Masculine noun "head of the household, host; landlord" (feminine Hausherrin).
+e: Die Hausherrin hat das Essen gekocht. | The hostess cooked the meal.
+e: Der Hausherr bat um Ruhe. | The host asked for quiet.
+@ haushalten
+u: Separable verb "to be economical, to budget, to manage carefully" (mit + dative).
+e: Du musst mit deinen Kräften haushalten. | You need to conserve your energy.
+e: Sie kann gut haushalten. | She's good at managing money.
+@ letzt
+u: Adjective "last, final; latest": der letzte, die letzte ... "Letzte Woche" = last week; "zum letzten Mal" = for the last time; "in letzter Zeit" = lately.
+e: In letzter Zeit bin ich oft müde. | I've often been tired lately.
+e: Ich sage es zum letzten Mal! | I'm saying this for the last time!
+@ letztlich
+u: Adverb "ultimately, in the end".
+e: Letztlich zählt nur das Ergebnis. | In the end only the result counts.
+e: Es ging letztlich um Geld. | Ultimately it was about money.
+@ letztendlich
+u: Adverb "in the end, finally, ultimately" (= letztlich, slightly more emphatic).
+e: Letztendlich haben wir uns geeinigt. | In the end we reached an agreement.
+e: Wer bezahlt das letztendlich? | Who ultimately pays for that?
+@ letztens
+u: Adverb "recently, the other day; lastly" (colloquial).
+e: Letztens habe ich ihn im Supermarkt getroffen. | I bumped into him at the supermarket the other day.
+e: Und letztens: Vergesst eure Jacken nicht! | And lastly: don't forget your jackets!
+@ vorletzt
+u: Adjective "penultimate, last but one": vorletzte Woche = the week before last.
+e: Vorletzte Woche war ich in Paris. | I was in Paris the week before last.
+e: Wir sind auf dem vorletzten Platz. | We're second from bottom.
+@ oft
+u: Adverb "often". Comparative öfter, superlative am öftesten (rare; usually am häufigsten).
+e: Ich denke oft an dich. | I often think of you.
+e: Wie oft fährt der Bus? | How often does the bus run?
+@ oefter
+u: Adverb "more often; quite often, now and then".
+e: Ich bin öfter hier. | I come here quite often.
+e: Du solltest öfter Pause machen. | You should take breaks more often.
+@ meist
+u: Adverb "mostly, usually"; also "most" in "die meisten" = most (people).
+e: Die meisten Leute arbeiten von neun bis fünf. | Most people work nine to five.
+e: Er ist meist gut gelaunt. | He's usually in a good mood.
+@ meistens
+u: Adverb "mostly, usually, most of the time".
+e: Meistens habe ich recht. | I'm usually right.
+e: Im Winter ist es hier meistens grau. | In winter it's mostly grey here.
+@ zumeist
+u: Adverb "mostly, for the most part" (formal).
+e: Die Kunden zahlen zumeist mit Karte. | Customers mostly pay by card.
+e: Die Häuser sind zumeist alt. | The houses are mostly old.
+@ ziehen
+u: Irregular verb (zog, gezogen) "to pull, to draw; to move (with sein: to move house/to go)". "Es zieht" = there's a draught.
+e: Es zieht, mach das Fenster zu! | There's a draught, close the window!
+e: Sie ist nach Köln gezogen. | She has moved to Cologne.
+@ heranziehen
+u: Separable irregular verb "to consult, to call in; to use, to draw on (as evidence)".
+e: Für die Studie wurden Daten aus 20 Ländern herangezogen. | Data from 20 countries was used for the study.
+e: Zum Vergleich ziehe ich das Jahr 2020 heran. | For comparison I'll draw on the year 2020.
+@ aufziehen
+u: Separable irregular verb "to raise, to bring up (children, animals); to wind up (clock); to tease (mit = about); to draw up".
+e: Sie ziehen ihn mit seiner Frisur auf. | They tease him about his haircut.
+e: Ein Gewitter zieht auf. | A storm is brewing.
+@ ueberziehen
+u: Inseparable irregular verb "to overdraw (account); to overrun (time); to overdo". Separable überziehen = to put on (over).
+e: Der Redner hat seine Zeit überzogen. | The speaker overran his time.
+e: Zieh dir eine Jacke über! | Put a jacket on!
+@ unterziehen
+u: Inseparable irregular verb "sich etwas (dative) unterziehen" = to undergo; "etwas einer Prüfung unterziehen" = to subject to.
+e: Die Autos werden einem Test unterzogen. | The cars are subjected to a test.
+e: Sie muss sich einer Therapie unterziehen. | She has to undergo therapy.
+@ einzug
+u: Masculine noun "moving in; entry; collection (payment)".
+e: Zum Einzug haben wir eine Party gemacht. | We had a housewarming party.
+e: Der Einzug der Sportler ins Stadion war feierlich. | The athletes' entry into the stadium was solemn.
+@ zug
+u: Masculine noun "train; procession; move (game); feature, trait; draught; gulp". "Im Zug" = on the train; "in einem Zug" = in one go.
+e: Er trank das Glas in einem Zug aus. | He emptied the glass in one go.
+e: Du bist am Zug. | It's your move.
+@ beziehen
+u: Inseparable irregular verb "to cover (bed); to move into; to receive (salary, newspaper); sich beziehen auf = to refer to".
+e: Ich beziehe das Bett frisch. | I'm putting fresh sheets on the bed.
+e: Sie bezieht eine kleine Rente. | She receives a small pension.
+@ beziehung
+u: Feminine noun "relationship; connection; respect". "In dieser Beziehung" = in this respect; "Beziehungen haben" = to have connections.
+e: Er hat die Stelle über Beziehungen bekommen. | He got the job through connections.
+e: In dieser Beziehung hast du recht. | In this respect you're right.
+@ beziehungsweise
+u: Conjunction (bzw.) "or, or rather, respectively".
+e: Ich komme mit dem Zug beziehungsweise mit dem Bus. | I'll come by train, or rather by bus.
+e: Die Preise betragen 10 bzw. 15 Euro. | The prices are 10 and 15 euros respectively.
+@ bezug
+u: Masculine noun "reference, relation; cover (pillow, cushion); receipt". "In Bezug auf" = with regard to; "Bezug nehmen auf" = to refer to.
+e: Ich nehme Bezug auf unser Gespräch. | I refer to our conversation.
+e: Das hat keinen Bezug zum Thema. | That has no relation to the topic.
+@ einbeziehen
+u: Separable irregular verb "to include, to involve" (in + accusative).
+e: Die Kosten für den Transport sind nicht einbezogen. | Transport costs aren't included.
+e: Wir beziehen alle Mitarbeiter in die Planung ein. | We involve all employees in the planning.
+@ umziehen
+u: Separable irregular verb "to move (house)" (with sein); sich umziehen = to get changed (with haben).
+e: Ich ziehe mich schnell um. | I'll just get changed.
+e: Sie sind nach Spanien umgezogen. | They've moved to Spain.
+@ umzug
+u: Masculine noun "move, removal; parade, procession".
+e: Kannst du mir beim Umzug helfen? | Can you help me with the move?
+e: Am Rosenmontag gibt es einen großen Umzug. | There's a big parade on Carnival Monday.
+@ einziehen
+u: Separable irregular verb "to move in (with sein); to collect (money); to conscript; to pull in".
+e: Wann zieht ihr in die neue Wohnung ein? | When are you moving into the new flat?
+e: Die Miete wird automatisch eingezogen. | The rent is collected by direct debit.
+@ ausziehen
+u: Separable irregular verb "to take off (clothes); to move out (with sein)"; sich ausziehen = to get undressed.
+e: Er ist bei seinen Eltern ausgezogen. | He moved out of his parents' place.
+e: Zieh dich aus und geh ins Bett! | Get undressed and go to bed!
+@ anziehen
+u: Separable irregular verb "to put on (clothes); to attract; to tighten"; sich anziehen = to get dressed.
+e: Was soll ich zur Party anziehen? | What should I wear to the party?
+e: Die Stadt zieht viele Touristen an. | The city attracts many tourists.
+@ anziehend
+u: Adjective "attractive, appealing".
+e: Ich finde sein Lächeln anziehend. | I find his smile attractive.
+e: Die Gegend ist für Familien anziehend. | The area is appealing to families.
+@ entziehen
+u: Inseparable irregular verb "to withdraw, to take away (dative person + accusative)"; sich entziehen = to evade, to escape.
+e: Er hat sich der Verantwortung entzogen. | He evaded responsibility.
+e: Das entzieht sich meiner Kenntnis. | I have no knowledge of that.
+@ zurueckziehen
+u: Separable irregular verb "to pull back, to withdraw (offer, complaint)"; sich zurückziehen = to retire, to withdraw.
+e: Sie hat ihre Bewerbung zurückgezogen. | She withdrew her application.
+e: Nach dem Essen zog er sich zurück. | After the meal he withdrew.
+@ abziehen
+u: Separable irregular verb "to deduct, to subtract; to pull off, to strip (bed); to withdraw (troops); to rip off (slang)".
+e: Zieh bitte die Betten ab. | Please strip the beds.
+e: Die Truppen werden abgezogen. | The troops are being withdrawn.
+@ abzug
+u: Masculine noun "deduction; withdrawal (troops); print (photo); trigger; extractor fan".
+e: Er drückte auf den Abzug. | He pulled the trigger.
+e: Der Abzug der Truppen beginnt im Mai. | The withdrawal of troops begins in May.
+@ erziehen
+u: Inseparable irregular verb "to bring up, to raise, to educate" (zu = to be).
+e: Er wurde streng erzogen. | He had a strict upbringing.
+e: Wir erziehen unsere Kinder zu Ehrlichkeit. | We bring up our children to be honest.
+@ erziehung
+u: Feminine noun "upbringing, education (moral, social)".
+e: Gute Erziehung zeigt sich am Tisch. | Good manners show at the table.
+e: Die Eltern sind für die Erziehung verantwortlich. | Parents are responsible for upbringing.
+@ erzieher
+u: Masculine noun "nursery teacher, educator" (feminine Erzieherin; in a Kita).
+e: Sie arbeitet als Erzieherin in einer Kita. | She works as a nursery teacher.
+e: Es fehlen viele Erzieher. | There's a shortage of nursery teachers.
+@ vorziehen
+u: Separable irregular verb "to prefer (accusative + dative); to bring forward (date); to pull forward".
+e: Wir ziehen den Termin auf Montag vor. | We're bringing the appointment forward to Monday.
+e: Sie zieht ihren Sohn der Tochter vor. | She prefers her son to her daughter.
+@ durchziehen
+u: Separable irregular verb "to go through with, to see through (colloquial); to pull through".
+e: Wenn er etwas anfängt, zieht er es durch. | When he starts something, he sees it through.
+e: Das Thema zieht sich durch das ganze Buch. | The theme runs through the whole book.
+@ anzug
+u: Masculine noun "suit (clothing)". "Im Anzug sein" = to be approaching (storm).
+e: Zur Hochzeit trägt er einen Anzug. | He's wearing a suit to the wedding.
+e: Der Anzug sitzt perfekt. | The suit fits perfectly.
+@ auszug
+u: Masculine noun "extract, excerpt; statement (bank); moving out".
+e: Hier ist ein Auszug aus dem Buch. | Here's an extract from the book.
+e: Nach dem Auszug der Kinder ist es ruhig. | It's quiet since the children moved out.
+@ aufzug
+u: Masculine noun "lift, elevator; act (play); get-up (outfit)".
+e: Der Aufzug ist außer Betrieb. | The lift is out of order.
+e: In diesem Aufzug kannst du nicht gehen! | You can't go dressed like that!
+@ vorzug
+u: Masculine noun "advantage, merit; preference". "Den Vorzug geben" = to give preference to.
+e: Wir geben jüngeren Bewerbern den Vorzug. | We give preference to younger applicants.
+e: Ein Vorzug der Wohnung ist die Lage. | One advantage of the flat is its location.
+@ vorzueglich
+u: Adjective "excellent, exquisite, superb" (formal).
+e: Der Wein ist vorzüglich. | The wine is excellent.
+e: Er spricht vorzüglich Französisch. | He speaks excellent French.
+@ bezueglich
+u: Preposition with the genitive "regarding, concerning" (formal, business letters).
+e: Bezüglich des Termins schreibe ich Ihnen morgen. | I'll write to you tomorrow regarding the appointment.
+e: Haben Sie Fragen bezüglich der Rechnung? | Do you have any questions regarding the invoice?
+@ zuegel
+u: Masculine noun "rein" (usually plural). "Die Zügel in der Hand haben" = to be in control; "die Zügel lockern" = to slacken the reins.
+e: Der Reiter zog an den Zügeln. | The rider pulled on the reins.
+e: Die Eltern lockern die Zügel. | The parents are loosening the reins.
+@ zoegern
+u: Regular verb "to hesitate"; "ohne zu zögern" = without hesitation.
+e: Ohne zu zögern sprang sie ins Wasser. | Without hesitation she jumped into the water.
+e: Zögern Sie nicht, mich anzurufen. | Don't hesitate to call me.
+@ verzoegern
+u: Inseparable verb "to delay"; sich verzögern = to be delayed.
+e: Die Lieferung verzögert sich um eine Woche. | The delivery is delayed by a week.
+e: Der Streik verzögerte die Abfahrt. | The strike delayed the departure.
+@ verzoegerung
+u: Feminine noun "delay".
+e: Wir bitten die Verzögerung zu entschuldigen. | We apologise for the delay.
+e: Die Verzögerung kostet viel Geld. | The delay is costing a lot of money.
+@ folgen
+u: Regular verb with sein "to follow" + dative; with haben "to obey" (+ dative). "Daraus folgt, dass" = it follows that.
+e: Daraus folgt, dass er lügt. | It follows that he's lying.
+e: Der Hund folgt ihm überallhin. | The dog follows him everywhere.
+@ folgend
+u: Adjective "following": im Folgenden = below, in what follows; am folgenden Tag = the next day.
+e: Am folgenden Tag reisten wir ab. | We left the following day.
+e: Im Folgenden erkläre ich die Regeln. | Below I'll explain the rules.
+@ folge
+u: Feminine noun "consequence, result; episode (TV series); sequence". "Zur Folge haben" = to result in.
+e: Die nächste Folge kommt am Montag. | The next episode is on Monday.
+e: Der Streit hatte eine Trennung zur Folge. | The argument resulted in a separation.
+@ folglich
+u: Adverb "consequently, therefore".
+e: Es regnet, folglich fällt das Spiel aus. | It's raining, so the match is off.
+e: Er hat nicht gelernt und ist folglich durchgefallen. | He didn't study and consequently failed.
+@ zufolge
+u: Preposition (after a dative noun) "according to" (formal).
+e: Den Experten zufolge wird es teurer. | According to the experts it will get more expensive.
+e: Einer Studie zufolge schlafen wir zu wenig. | According to a study we don't sleep enough.
+@ infolge
+u: Preposition with the genitive "as a result of, owing to" (formal).
+e: Infolge des Unfalls war die Straße gesperrt. | As a result of the accident the road was closed.
+e: Infolge der Krise stiegen die Preise. | Prices rose as a result of the crisis.
+@ erfolg
+u: Masculine noun "success". "Viel Erfolg!" = good luck!; "Erfolg haben" = to be successful.
+e: Der Film war ein großer Erfolg. | The film was a big success.
+e: Sie hat Erfolg im Beruf. | She's successful in her career.
+@ misserfolg
+u: Masculine noun "failure, flop".
+e: Aus Misserfolgen lernt man. | You learn from failures.
+e: Das Album war ein Misserfolg. | The album was a flop.
+@ erfolgreich
+u: Adjective/adverb "successful(ly)".
+e: Sie hat das Studium erfolgreich abgeschlossen. | She successfully completed her degree.
+e: Er ist ein erfolgreicher Unternehmer. | He's a successful entrepreneur.
+@ erfolglos
+u: Adjective/adverb "unsuccessful(ly)".
+e: Er versuchte erfolglos, sie anzurufen. | He tried unsuccessfully to call her.
+e: Das war ein erfolgloser Versuch. | That was an unsuccessful attempt.
+@ erfolgen
+u: Inseparable verb with sein "to take place, to occur, to be carried out" (formal, official style).
+e: Die Lieferung erfolgt innerhalb von drei Tagen. | Delivery takes place within three days.
+e: Eine Antwort ist bisher nicht erfolgt. | No reply has been received so far.
+@ verfolgen
+u: Inseparable verb "to pursue, to follow, to chase; to persecute; to keep up with (news)".
+e: Ich verfolge die Nachrichten täglich. | I follow the news daily.
+e: Sie verfolgt ein klares Ziel. | She's pursuing a clear goal.
+@ verfolgung
+u: Feminine noun "pursuit, chase; persecution; prosecution".
+e: Die Polizei nahm die Verfolgung auf. | The police gave chase.
+e: Die Verfolgung von Minderheiten ist ein Verbrechen. | The persecution of minorities is a crime.
+@ reihenfolge
+u: Feminine noun "order, sequence". "In alphabetischer Reihenfolge" = in alphabetical order.
+e: Die Namen stehen in alphabetischer Reihenfolge. | The names are in alphabetical order.
+e: Die Reihenfolge ist egal. | The order doesn't matter.
+@ nachfolge
+u: Feminine noun "succession".
+e: Sie tritt die Nachfolge ihres Vaters an. | She's succeeding her father.
+e: Die Nachfolge des Papstes ist ungeklärt. | The pope's succession is unresolved.
+@ schlussfolgerung
+u: Feminine noun "conclusion (inference)". "Eine Schlussfolgerung ziehen" = to draw a conclusion.
+e: Das ist eine falsche Schlussfolgerung. | That's a wrong conclusion.
+e: Die Studie kommt zu einer klaren Schlussfolgerung. | The study reaches a clear conclusion.
+@ befolgen
+u: Inseparable verb "to follow, to obey, to comply with (advice, rules)".
+e: Er hat meinen Rat befolgt. | He followed my advice.
+e: Die Regeln müssen befolgt werden. | The rules must be followed.
+@ geschichte
+u: Feminine noun "history; story; affair, business (colloquial)". "Was ist das für eine Geschichte?" = what's this all about?
+e: Geschichte war mein Lieblingsfach. | History was my favourite subject.
+e: Das ist eine lange Geschichte. | It's a long story.
+@ geschichtlich
+u: Adjective "historical" (= historisch).
+e: Der Ort hat eine große geschichtliche Bedeutung. | The place has great historical significance.
+e: Geschichtlich gesehen ist das neu. | Historically speaking, that's new.
+@ vorgeschichte
+u: Feminine noun "prehistory; background, (previous) history".
+e: Der Patient hat eine lange Vorgeschichte. | The patient has a long medical history.
+e: Das Museum zeigt Funde aus der Vorgeschichte. | The museum shows prehistoric finds.
+@ kunstgeschichte
+u: Feminine noun "art history".
+e: Ein Buch über Kunstgeschichte liegt auf dem Tisch. | A book on art history is lying on the table.
+e: Er ist Professor für Kunstgeschichte. | He's a professor of art history.
+@ lebensgeschichte
+u: Feminine noun "life story".
+e: Ihre Lebensgeschichte wurde verfilmt. | Her life story was made into a film.
+e: Jeder hat seine eigene Lebensgeschichte. | Everyone has their own life story.
+@ zeitgeschichte
+u: Feminine noun "contemporary history".
+e: Er ist Experte für Zeitgeschichte. | He's an expert on contemporary history.
+e: Der Mauerfall ist ein Stück Zeitgeschichte. | The fall of the Wall is a piece of contemporary history.
+@ weltgeschichte
+u: Feminine noun "world history"; colloquially "in der Weltgeschichte herumfahren" = to travel all over the place.
+e: Er fährt gern in der Weltgeschichte herum. | He likes travelling all over the place.
+e: Das Buch erzählt die Weltgeschichte in 100 Objekten. | The book tells world history in 100 objects.
+@ geschehen
+u: Irregular verb with sein (geschah, geschehen) "to happen, to occur" (more formal than passieren). "Das geschieht dir recht!" = serves you right!
+e: Das geschieht dir recht! | Serves you right!
+e: Es ist ein Unglück geschehen. | There's been an accident.
+@ geschehen-noun
+u: Neuter noun "events, happenings, action".
+e: Das Geschehen auf dem Platz war spannend. | The action on the pitch was exciting.
+e: Sie beobachtet das politische Geschehen. | She follows political events.
+@ lieb
+u: Adjective "dear; kind, nice; good (child)". "Lieber Peter" = dear Peter (letter); "lieb haben" = to love, to be fond of.
+e: Ich hab dich lieb. | I love you (affectionate).
+e: Sei lieb zu deiner Schwester! | Be nice to your sister!
+@ liebe
+u: Feminine noun "love". "Aus Liebe" = out of love; "Liebe Grüße" = love/best wishes (email sign-off).
+e: Liebe Grüße, Anna | Love, Anna
+e: Sie hat aus Liebe geheiratet. | She married for love.
+@ lieben
+u: Regular verb "to love" (strong; for friends and family "lieb haben" is softer). "Ich liebe es, zu ..." = I love ...ing.
+e: Ich liebe es, am Meer zu sein. | I love being by the sea.
+e: Sie lieben sich seit zwanzig Jahren. | They've loved each other for twenty years.
+@ lieber
+u: Comparative of gern: "rather, preferably". "Etwas lieber tun" = to prefer doing; also comparative of lieb (dearer).
+e: Ich bleibe lieber zu Hause. | I'd rather stay at home.
+e: Geh lieber zum Arzt. | You'd better see a doctor.
+@ am-liebsten
+u: Superlative of gern "most of all, best": am liebsten + verb = what one likes doing most.
+e: Am liebsten würde ich schlafen. | What I'd like most is to sleep.
+e: Was isst du am liebsten? | What's your favourite food?
+@ verliebt
+u: Adjective "in love" (in + accusative).
+e: Er ist in seine Nachbarin verliebt. | He's in love with his neighbour.
+e: Die beiden sind frisch verliebt. | The two of them are newly in love.
+@ verlieben
+u: Inseparable reflexive verb "sich verlieben in + accusative" = to fall in love with.
+e: Ich habe mich in die Stadt verliebt. | I've fallen in love with the city.
+e: Wann hast du dich in ihn verliebt? | When did you fall in love with him?
+@ liebling
+u: Masculine noun "darling, favourite"; as prefix Lieblings- = favourite (Lieblingsfarbe).
+e: Was ist deine Lieblingsfarbe? | What's your favourite colour?
+e: Komm her, Liebling! | Come here, darling!
+@ liebevoll
+u: Adjective/adverb "loving(ly), affectionate(ly), with care".
+e: Das Zimmer ist liebevoll eingerichtet. | The room is lovingly furnished.
+e: Er ist ein liebevoller Vater. | He's an affectionate father.
+@ liebhaber
+u: Masculine noun "lover; enthusiast, fan".
+e: Sie hat einen Liebhaber. | She has a lover.
+e: Für Liebhaber alter Autos ist das ein Paradies. | It's a paradise for vintage car enthusiasts.
+@ vorliebe
+u: Feminine noun "preference, liking, fondness" (für + accusative).
+e: Er hat eine Vorliebe für schnelle Autos. | He has a liking for fast cars.
+e: Jeder hat seine Vorlieben. | Everyone has their preferences.
+@ beliebt
+u: Adjective "popular" (bei + dative).
+e: Er ist bei seinen Kollegen beliebt. | He's popular with his colleagues.
+e: Das ist ein beliebtes Reiseziel. | That's a popular destination.
+@ beliebtheit
+u: Feminine noun "popularity".
+e: Der Sport erfreut sich großer Beliebtheit. | The sport is very popular.
+e: Ihre Beliebtheit wächst. | Her popularity is growing.
+@ beliebig
+u: Adjective/adverb "any (at all), arbitrary; as you like".
+e: Sie können beliebig oft wiederholen. | You can repeat as often as you like.
+e: Die Reihenfolge ist beliebig. | The order is arbitrary.
+@ belieben
+u: Neuter noun "discretion, will" (formal). "Nach Belieben" = as you like.
+e: Nach Belieben mit Salz würzen. | Season with salt to taste.
+e: Du kannst nach Belieben kommen und gehen. | You can come and go as you please.
+@ liebesgeschichte
+u: Feminine noun "love story".
+e: Ihre Liebesgeschichte begann in Paris. | Their love story began in Paris.
+e: Ich lese gern Liebesgeschichten. | I like reading love stories.
+@ suchen
+u: Regular verb "to look for, to search for"; "suchen nach" = to search for; "Gesucht: ..." = wanted: ...
+e: Wir suchen nach einer Lösung. | We're looking for a solution.
+e: Was suchst du hier? | What are you doing here?
+@ aufsuchen
+u: Separable verb "to visit, to go to see, to consult" (formal: a doctor, a place).
+e: Bei Fieber sollten Sie einen Arzt aufsuchen. | If you have a fever you should see a doctor.
+e: Er suchte die Toilette auf. | He went to the toilet.
+@ versuchen
+u: Inseparable verb "to try, to attempt; to taste".
+e: Versuch mal den Kuchen! | Try the cake!
+e: Ich versuche, pünktlich zu sein. | I'll try to be on time.
+@ versuch
+u: Masculine noun "attempt, try; experiment". "Einen Versuch wert" = worth a try.
+e: Es ist einen Versuch wert. | It's worth a try.
+e: Im Labor machen wir Versuche. | We do experiments in the lab.
+@ versuchung
+u: Feminine noun "temptation". "In Versuchung kommen/führen" = to be/lead into temptation.
+e: Ich komme in Versuchung, noch ein Stück zu essen. | I'm tempted to have another piece.
+e: Führe uns nicht in Versuchung. | Lead us not into temptation.
+@ besuchen
+u: Inseparable verb "to visit (people, places); to attend (school, course)". Not "to visit a doctor" (zum Arzt gehen).
+e: Er besucht einen Deutschkurs. | He's attending a German course.
+e: Besuch mich mal! | Come and see me sometime!
+@ besuch
+u: Masculine noun "visit; visitor(s), company". "Zu Besuch sein" = to be visiting; "Besuch haben" = to have visitors.
+e: Meine Schwester ist zu Besuch. | My sister is visiting.
+e: Danke für Ihren Besuch! | Thank you for your visit!
+@ besucher
+u: Masculine noun "visitor" (feminine Besucherin).
+e: Besucher müssen sich anmelden. | Visitors must sign in.
+e: Die Ausstellung lockt viele Besucher. | The exhibition attracts many visitors.
+@ suche
+u: Feminine noun "search". "Auf der Suche nach" = in search of, looking for.
+e: Ich bin auf der Suche nach einer Wohnung. | I'm looking for a flat.
+e: Die Suche wurde eingestellt. | The search was called off.
+@ aussuchen
+u: Separable verb "to choose, to pick (out), to select" (often sich etwas aussuchen).
+e: Du darfst dir ein Geschenk aussuchen. | You can choose a present.
+e: Ich habe mir den Job nicht ausgesucht. | I didn't choose this job.
+@ suchmaschine
+u: Feminine noun "search engine".
+e: Gib den Namen in die Suchmaschine ein. | Type the name into the search engine.
+e: Die Seite ist in Suchmaschinen gut sichtbar. | The site ranks well in search engines.
+@ ersuchen
+u: Inseparable verb "to request (formally)" (jemanden um etwas ersuchen).
+e: Er ersuchte um Asyl. | He requested asylum.
+e: Die Gäste werden ersucht, nicht zu rauchen. | Guests are requested not to smoke.
+@ sucht
+u: Feminine noun "addiction" (nach + dative). Not related to suchen etymologically (from siech = sick).
+e: Spielsucht ist eine Krankheit. | Gambling addiction is an illness.
+e: Er kämpft gegen seine Sucht. | He's fighting his addiction.
+@ sehnsucht
+u: Feminine noun "longing, yearning" (nach + dative). "Sehnsucht haben nach" = to long for, to miss.
+e: Sie hat Sehnsucht nach ihrer Heimat. | She longs for her homeland.
+e: Die Sehnsucht nach dem Meer ist groß. | The longing for the sea is strong.
+@ suechtig
+u: Adjective "addicted" (nach + dative).
+e: Das Spiel macht süchtig. | The game is addictive.
+e: Sie ist süchtig nach Kaffee. | She's addicted to coffee.
+@ frei
+u: Adjective "free; vacant; available; off (work); free of charge". "Frei haben" = to be off; "im Freien" = outdoors.
+e: Morgen habe ich frei. | I'm off tomorrow.
+e: Wir essen heute im Freien. | We're eating outdoors today.
+@ freiheit
+u: Feminine noun "freedom, liberty".
+e: Die Kinder genießen ihre Freiheit. | The children enjoy their freedom.
+e: Er wurde nach zehn Jahren in die Freiheit entlassen. | He was released after ten years.
+@ befreien
+u: Inseparable verb "to free, to liberate, to release; to exempt (von = from)".
+e: Er wurde vom Sport befreit. | He was excused from PE.
+e: Sie befreite sich aus dem Auto. | She freed herself from the car.
+@ befreiung
+u: Feminine noun "liberation; release; exemption".
+e: Für die Befreiung von der Gebühr braucht man ein Formular. | You need a form for exemption from the fee.
+e: Das Ende der Prüfungen war eine Befreiung. | The end of exams was a liberation.
+@ freilich
+u: Adverb "of course, admittedly, to be sure" (S. Germ. "freilich!" = sure!).
+e: Das ist freilich nur meine Meinung. | That's only my opinion, of course.
+e: Kommst du mit? – Freilich! | Are you coming? – Sure!
+@ meinungsfreiheit
+u: Feminine noun "freedom of speech/expression".
+e: Die Meinungsfreiheit hat Grenzen. | Freedom of speech has limits.
+e: In vielen Ländern gibt es keine Meinungsfreiheit. | In many countries there's no freedom of expression.
+@ freistaat
+u: Masculine noun "free state" (official title of Bavaria, Saxony and Thuringia).
+e: Sachsen ist ebenfalls ein Freistaat. | Saxony is also a free state.
+e: Der Freistaat investiert in Schulen. | The state is investing in schools.
+@ kostenfrei
+u: Adjective "free of charge" (= kostenlos, gratis).
+e: Parken ist hier kostenfrei. | Parking here is free of charge.
+e: Rufen Sie kostenfrei an. | Call free of charge.
+@ einwandfrei
+u: Adjective/adverb "perfect, flawless; beyond doubt".
+e: Die Maschine funktioniert einwandfrei. | The machine works perfectly.
+e: Es ist einwandfrei bewiesen. | It's been proven beyond doubt.
+@ freibad
+u: Neuter noun "open-air swimming pool, lido". Compare Hallenbad (indoor pool).
+e: Das Freibad öffnet im Mai. | The open-air pool opens in May.
+e: Im Freibad ist es heute voll. | The lido is packed today.
+@ freilassen
+u: Separable irregular verb "to release, to set free".
+e: Der Vogel wurde wieder freigelassen. | The bird was released again.
+e: Er wurde gegen Kaution freigelassen. | He was released on bail.
+@ freitags
+u: Adverb "on Fridays".
+e: Freitags gibt es in der Kantine Fisch. | There's fish in the canteen on Fridays.
+e: Ich arbeite freitags von zu Hause. | I work from home on Fridays.
+@ befreundet
+u: Adjective "friends (with)": mit jemandem befreundet sein = to be friends with someone.
+e: Ich bin mit ihr befreundet. | I'm friends with her.
+e: Die beiden Familien sind eng befreundet. | The two families are close friends.
+@ freund
+u: Masculine noun "friend; boyfriend". "Mein Freund" often means boyfriend; for a male friend: ein Freund von mir.
+e: Ein Freund von mir wohnt in Wien. | A friend of mine lives in Vienna.
+e: Hast du einen Freund? | Do you have a boyfriend?
+@ freundin
+u: Feminine noun "(female) friend; girlfriend". "Meine Freundin" often means girlfriend; for a friend: eine Freundin von mir.
+e: Eine Freundin von mir ist Ärztin. | A friend of mine is a doctor.
+e: Er stellt uns seine neue Freundin vor. | He's introducing his new girlfriend to us.
+@ freundlich
+u: Adjective "friendly, kind; pleasant (weather)". "Mit freundlichen Grüßen" = yours sincerely.
+e: Mit freundlichen Grüßen, Peter Müller | Yours sincerely, Peter Müller
+e: Das ist sehr freundlich von Ihnen. | That's very kind of you.
+@ unfreundlich
+u: Adjective "unfriendly, rude; unpleasant (weather)".
+e: Warum bist du so unfreundlich zu mir? | Why are you so unfriendly to me?
+e: Das Wetter ist heute unfreundlich. | The weather is unpleasant today.
+@ freundschaft
+u: Feminine noun "friendship". "Freundschaft schließen" = to make friends.
+e: Die Kinder haben schnell Freundschaft geschlossen. | The children quickly made friends.
+e: Aus Freundschaft wurde Liebe. | Friendship turned into love.
+@ freude
+u: Feminine noun "joy, pleasure". "Freude machen/bereiten" = to give pleasure; "vor Freude" = for joy.
+e: Sie weinte vor Freude. | She cried for joy.
+e: Das Geschenk hat ihm große Freude gemacht. | The present gave him great pleasure.
+@ freuen
+u: Regular reflexive verb: "sich freuen auf" + accusative = to look forward to; "sich freuen über" + accusative = to be pleased about. "Freut mich!" = pleased to meet you.
+e: Ich freue mich über dein Geschenk. | I'm pleased with your present.
+e: Freut mich, Sie kennenzulernen. | Pleased to meet you.
+@ vorfreude
+u: Feminine noun "anticipation, looking forward".
+e: Die Kinder sind voller Vorfreude auf Weihnachten. | The children are full of anticipation for Christmas.
+e: Die Vorfreude steigt! | The excitement is building!
+@ erfreuen
+u: Inseparable verb "to delight, to please"; "sich erfreuen an" = to enjoy; "sich großer Beliebtheit erfreuen" = to enjoy great popularity.
+e: Er erfreut sich bester Gesundheit. | He's in the best of health.
+e: Die Musik erfreut das Herz. | The music gladdens the heart.
+@ erfreut
+u: Adjective "pleased, delighted" (über + accusative).
+e: Sie war über den Besuch sehr erfreut. | She was delighted by the visit.
+e: Er sah nicht gerade erfreut aus. | He didn't look exactly pleased.
+@ erfreulich
+u: Adjective "pleasing, gratifying, welcome".
+e: Die Zahlen sind erfreulich. | The figures are encouraging.
+e: Erfreulicherweise kamen alle pünktlich. | Happily, everyone arrived on time.
+@ friede
+u: Masculine noun "peace" (older/literary form of Frieden; genitive des Friedens). "Friede sei mit dir" = peace be with you.
+e: Friede sei mit euch. | Peace be with you.
+e: Lass mich in Frieden! | Leave me alone!
+@ friedlich
+u: Adjective/adverb "peaceful(ly)".
+e: Das Baby schläft friedlich. | The baby is sleeping peacefully.
+e: Wir suchen eine friedliche Lösung. | We're looking for a peaceful solution.
+@ zufrieden
+u: Adjective "satisfied, content, happy" (mit + dative).
+e: Bist du mit deinem neuen Job zufrieden? | Are you happy with your new job?
+e: Lass ihn zufrieden! | Leave him alone!
+@ zufriedenheit
+u: Feminine noun "satisfaction, contentment".
+e: Zur vollsten Zufriedenheit erledigt. | Completed to our complete satisfaction.
+e: Er strahlt Zufriedenheit aus. | He radiates contentment.
+@ unzufrieden
+u: Adjective "dissatisfied, unhappy" (mit + dative).
+e: Die Kunden sind unzufrieden mit dem Service. | The customers are unhappy with the service.
+e: Sie wirkt in letzter Zeit unzufrieden. | She's seemed dissatisfied lately.
+@ unzufriedenheit
+u: Feminine noun "dissatisfaction, discontent".
+e: Die Unzufriedenheit mit der Regierung ist groß. | Dissatisfaction with the government is high.
+e: Er äußerte seine Unzufriedenheit. | He expressed his discontent.
+@ frieden
+u: Masculine noun "peace" (genitive des Friedens). "Frieden schließen" = to make peace.
+e: Die Länder haben Frieden geschlossen. | The countries have made peace.
+e: Nach dem Streit herrscht wieder Frieden. | After the argument there's peace again.
+@ befriedigen
+u: Inseparable verb "to satisfy (needs, demands, curiosity)".
+e: Die Antwort befriedigte seine Neugier nicht. | The answer didn't satisfy his curiosity.
+e: Wir können die Nachfrage kaum befriedigen. | We can hardly meet the demand.
+@ befriedigend
+u: Adjective "satisfactory"; also the German school grade 3 ("befriedigend").
+e: Er bekam die Note „befriedigend“. | He got a "satisfactory" grade.
+e: Die Lösung ist nicht befriedigend. | The solution isn't satisfactory.
+@ befriedigung
+u: Feminine noun "satisfaction, gratification".
+e: Es gibt mir Befriedigung, anderen zu helfen. | Helping others gives me satisfaction.
+e: Er fand keine Befriedigung in seinem Job. | He found no satisfaction in his job.
+@ friedhof
+u: Masculine noun "cemetery, graveyard".
+e: Wir gehen zum Friedhof, Blumen aufs Grab legen. | We're going to the cemetery to lay flowers on the grave.
+e: Der alte Friedhof ist sehr ruhig. | The old cemetery is very quiet.
+@ echt
+u: Adjective "real, genuine, authentic"; adverb (colloquial) "really": Echt? = Really?
+e: Echt? Das wusste ich nicht. | Really? I didn't know that.
+e: Das war echt lecker. | That was really tasty.
+@ art
+u: Feminine noun "kind, type, sort; way, manner; species". "Auf diese Art" = in this way; "Das ist nicht meine Art" = that's not like me.
+e: Auf diese Art geht es schneller. | It's quicker this way.
+e: Das ist nicht seine Art. | That's not like him.
+@ artensterben
+u: Neuter noun "extinction of species, loss of species".
+e: Das Artensterben betrifft vor allem Insekten. | The extinction of species particularly affects insects.
+e: Forscher warnen vor dem Artensterben. | Researchers are warning about species loss.
+@ derart
+u: Adverb "so (much), to such an extent" (often with dass).
+e: Es hat derart geregnet, dass die Straße überflutet war. | It rained so much that the road was flooded.
+e: Ich habe mich derart gefreut! | I was so happy!
+@ derartig
+u: Adjective "such, of this kind".
+e: Derartige Fehler dürfen nicht passieren. | Mistakes like that mustn't happen.
+e: Etwas Derartiges habe ich noch nie gesehen. | I've never seen anything like it.
+@ artenvielfalt
+u: Feminine noun "biodiversity, variety of species".
+e: Der Regenwald hat eine enorme Artenvielfalt. | The rainforest has enormous biodiversity.
+e: Wir müssen die Artenvielfalt schützen. | We must protect biodiversity.
+@ artig
+u: Adjective "well-behaved, good (children)" (somewhat old-fashioned; = brav).
+e: Sei schön artig bei Oma! | Be good at Grandma's!
+e: Der Hund saß artig neben ihm. | The dog sat obediently beside him.
+@ abart
+u: Feminine noun "variety, variant; (pejorative) perversion".
+e: Diese Rose ist eine seltene Abart. | This rose is a rare variety.
+e: Das ist eine Abart des Virus. | That's a variant of the virus.
+@ mundart
+u: Feminine noun "dialect" (= Dialekt).
+e: In Bayern spricht man viel Mundart. | Lots of dialect is spoken in Bavaria.
+e: Das Theater spielt Stücke in Mundart. | The theatre performs plays in dialect.
+@ sportart
+u: Feminine noun "sport, type of sport".
+e: Fußball ist die beliebteste Sportart in Deutschland. | Football is the most popular sport in Germany.
+e: Sie probiert jedes Jahr eine neue Sportart aus. | She tries a new sport every year.

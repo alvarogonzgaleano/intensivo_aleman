@@ -1,0 +1,729 @@
+# Day 16 usage notes
+@ treffen
+u: Irregular verb (traf, getroffen; trifft) "to meet (arranged); to hit; to make (decision)". "Sich treffen mit" = to meet up with; compare begegnen (to meet by chance).
+e: Ich treffe mich heute mit Anna. | I'm meeting Anna today.
+e: Der Ball hat ihn am Kopf getroffen. | The ball hit him on the head.
+@ treffen-noun
+u: Neuter noun "meeting, gathering, get-together".
+e: Das nächste Treffen ist im Juni. | The next meeting is in June.
+e: Es gibt ein Treffen aller Mitglieder. | There's a gathering of all members.
+@ betreffen
+u: Inseparable irregular verb "to concern, to affect". "Was mich betrifft" = as far as I'm concerned.
+e: Was mich betrifft, bin ich einverstanden. | As far as I'm concerned, I agree.
+e: Die Änderung betrifft nur neue Kunden. | The change only affects new customers.
+@ betreffend
+u: Adjective "relevant, in question, concerned".
+e: Bitte füllen Sie das betreffende Formular aus. | Please fill in the relevant form.
+e: Der betreffende Artikel ist ausverkauft. | The item in question is sold out.
+@ betreff
+u: Masculine noun "subject (line), re:" (letters, emails).
+e: Betreff: Ihre Bewerbung vom 3. Mai | Re: your application of 3 May
+e: Die Mail hatte keinen Betreff. | The email had no subject line.
+@ uebertreffen
+u: Inseparable irregular verb "to surpass, to exceed, to outdo"; sich selbst übertreffen = to surpass oneself.
+e: Du hast dich selbst übertroffen! | You've outdone yourself!
+e: Die Zahlen übertreffen das Vorjahr. | The figures exceed last year's.
+@ zutreffen
+u: Separable irregular verb "to be true, to be correct; zutreffen auf = to apply to".
+e: Das trifft nicht immer zu. | That isn't always true.
+e: Die Regel trifft auf alle Schüler zu. | The rule applies to all pupils.
+@ zutreffend
+u: Adjective "accurate, correct, applicable". On forms: "Zutreffendes ankreuzen" = tick as applicable.
+e: Zutreffendes bitte ankreuzen. | Please tick as applicable.
+e: Seine Einschätzung war zutreffend. | His assessment was accurate.
+@ eintreffen
+u: Separable irregular verb with sein "to arrive (formal); to come true".
+e: Die Gäste treffen ab 19 Uhr ein. | Guests will arrive from 7 pm.
+e: Seine Prognose ist eingetroffen. | His prediction came true.
+@ treffer
+u: Masculine noun "hit; goal (sport); match (search result)".
+e: Die Suche ergab 200 Treffer. | The search produced 200 results.
+e: Der zweite Treffer fiel in der 80. Minute. | The second goal came in the 80th minute.
+@ vortrefflich
+u: Adjective "excellent, splendid" (formal, slightly old-fashioned).
+e: Er ist ein vortrefflicher Redner. | He's an excellent speaker.
+e: Das hast du vortrefflich gemacht. | You did that splendidly.
+@ vater
+u: Masculine noun "father" (plural Väter). "Vater werden" = to become a father.
+e: Er ist letztes Jahr Vater geworden. | He became a father last year.
+e: Ganz der Vater! | Just like his father!
+@ vaterland
+u: Neuter noun "fatherland, native country" (now sounds old-fashioned or nationalist).
+e: Das Wort „Vaterland“ klingt heute altmodisch. | The word "Vaterland" sounds old-fashioned today.
+e: Sie sangen ein Lied über das Vaterland. | They sang a song about the fatherland.
+@ schwiegervater
+u: Masculine noun "father-in-law".
+e: Mein Schwiegervater ist Arzt. | My father-in-law is a doctor.
+e: Wir besuchen meinen Schwiegervater. | We're visiting my father-in-law.
+@ vaeterlich
+u: Adjective "paternal, fatherly".
+e: Er übernahm den väterlichen Betrieb. | He took over his father's business.
+e: Er klopfte ihm väterlich auf die Schulter. | He patted him on the shoulder in a fatherly way.
+@ vetter
+u: Masculine noun "(male) cousin" (old-fashioned; today usually Cousin).
+e: Mein Vetter kommt zur Hochzeit. | My cousin is coming to the wedding.
+e: Er ist ein entfernter Vetter. | He's a distant cousin.
+@ mutter
+u: Feminine noun "mother" (plural Mütter); also "nut" (for a bolt, plural Muttern).
+e: Sie ist Mutter von drei Kindern. | She's a mother of three.
+e: Die Mutter für die Schraube fehlt. | The nut for the screw is missing.
+@ schwiegermutter
+u: Feminine noun "mother-in-law".
+e: Meine Schwiegermutter passt auf die Kinder auf. | My mother-in-law looks after the children.
+e: Er versteht sich gut mit seiner Schwiegermutter. | He gets on well with his mother-in-law.
+@ muetterlich
+u: Adjective "maternal, motherly".
+e: Sie kümmert sich mütterlich um die Neuen. | She looks after the new people in a motherly way.
+e: Das Haus ist ein mütterliches Erbe. | The house is an inheritance from her mother.
+@ mutterschutz
+u: Masculine noun "maternity leave/protection" (statutory, 6 weeks before and 8 after birth).
+e: Im Mutterschutz bekommt sie ihr volles Gehalt. | She gets her full salary during maternity leave.
+e: Der Mutterschutz beginnt sechs Wochen vor der Geburt. | Maternity protection starts six weeks before the birth.
+@ kopf
+u: Masculine noun "head". "Den Kopf verlieren" = to lose one's head; "im Kopf rechnen" = to do mental arithmetic; "pro Kopf" = per head.
+e: Er rechnet alles im Kopf. | He does all the sums in his head.
+e: Verlier nicht den Kopf! | Don't lose your head!
+@ koepfen
+u: Regular verb "to head (a ball); to behead".
+e: Der Stürmer köpfte zum 1:0. | The striker headed in the opening goal.
+e: Der König wurde geköpft. | The king was beheaded.
+@ kopftuch
+u: Neuter noun "headscarf".
+e: Das Kopftuch ist aus Seide. | The headscarf is made of silk.
+e: Die Debatte um das Kopftuch dauert an. | The headscarf debate continues.
+@ kopfhoerer
+u: Masculine noun "headphones" (usually plural).
+e: Setz bitte Kopfhörer auf! | Please put headphones on!
+e: Meine Kopfhörer sind kabellos. | My headphones are wireless.
+@ kopfschmerzen
+u: Plural noun "headache". "Kopfschmerzen haben" = to have a headache; "Kopfschmerzen bereiten" = to cause worry.
+e: Hast du eine Tablette gegen Kopfschmerzen? | Have you got a tablet for a headache?
+e: Das Projekt bereitet mir Kopfschmerzen. | The project is giving me a headache.
+@ kopfsalat
+u: Masculine noun "(head of) lettuce".
+e: Der Kopfsalat kommt aus dem Garten. | The lettuce comes from the garden.
+e: Wasch den Kopfsalat gut. | Wash the lettuce well.
+@ essen
+u: Irregular verb (aß, gegessen; isst) "to eat" (people). "Essen gehen" = to eat out; "zu Mittag/Abend essen" = to have lunch/dinner.
+e: Lass uns heute essen gehen. | Let's eat out today.
+e: Ich esse kein Fleisch. | I don't eat meat.
+@ essen-noun
+u: Neuter noun "food; meal". "Beim Essen" = during the meal.
+e: Beim Essen spricht man nicht mit vollem Mund. | You don't talk with your mouth full at the table.
+e: Das Essen hier ist sehr gut. | The food here is very good.
+@ fressen
+u: Irregular verb (fraß, gefressen; frisst) "to eat (animals); to devour, to scoff (people, rude)".
+e: Was fressen Pandas? | What do pandas eat?
+e: Friss nicht so viel! | Stop stuffing yourself!
+@ fressen-noun
+u: Neuter noun "food (for animals), fodder; grub (rude for human food)".
+e: Die Katze wartet auf ihr Fressen. | The cat is waiting for its food.
+e: Erst kommt das Fressen, dann die Moral. | Food comes first, then morals.
+@ essbar
+u: Adjective "edible".
+e: Diese Beeren sind nicht essbar. | These berries aren't edible.
+e: Die Schale ist essbar. | The skin is edible.
+@ esszimmer
+u: Neuter noun "dining room".
+e: Im Esszimmer steht ein großer Tisch. | There's a big table in the dining room.
+e: Die Gäste warten im Esszimmer. | The guests are waiting in the dining room.
+@ abend
+u: Masculine noun "evening". "Am Abend" = in the evening; "heute Abend" = tonight; "zu Abend essen" = to have dinner.
+e: Was machst du heute Abend? | What are you doing tonight?
+e: Am Abend wird es kühl. | It gets cool in the evening.
+@ abends
+u: Adverb "in the evening(s)".
+e: Um acht Uhr abends schließt der Laden. | The shop closes at eight in the evening.
+e: Abends sehen wir oft fern. | We often watch TV in the evenings.
+@ abendessen
+u: Neuter noun "dinner, supper, evening meal" (often cold: Abendbrot).
+e: Was gibt es zum Abendessen? | What's for dinner?
+e: Ich lade dich zum Abendessen ein. | I'm inviting you to dinner.
+@ bald
+u: Adverb "soon". "Bis bald!" = see you soon; "so bald wie möglich" = as soon as possible.
+e: Ich komme bald zurück. | I'll be back soon.
+e: Antworten Sie so bald wie möglich. | Reply as soon as possible.
+@ baldig
+u: Adjective "speedy, early, forthcoming" (only before nouns).
+e: Wir hoffen auf eine baldige Antwort. | We hope for a speedy reply.
+e: Ich wünsche dir eine baldige Besserung. | I wish you a speedy recovery.
+@ million
+u: Feminine noun "million" (plural Millionen). "Millionen von" = millions of.
+e: Millionen von Menschen sahen das Spiel. | Millions of people watched the match.
+e: Er hat eine Million Euro gewonnen. | He won a million euros.
+@ millionaer
+u: Masculine noun "millionaire" (feminine Millionärin).
+e: Sie ist mit 30 Millionärin geworden. | She became a millionaire at 30.
+e: Wer wird Millionär? | Who Wants to Be a Millionaire?
+@ milliarde
+u: Feminine noun "billion" (10⁹). False friend: German Billion = 10¹² (English trillion).
+e: Die Erde hat acht Milliarden Menschen. | The earth has eight billion people.
+e: Der Staat investiert Milliarden. | The state is investing billions.
+@ tausend
+u: Number "thousand"; "Tausende von" = thousands of.
+e: Tausende von Fans warteten vor dem Hotel. | Thousands of fans waited outside the hotel.
+e: Ich habe es dir tausendmal gesagt! | I've told you a thousand times!
+@ hundert
+u: Number "hundred"; "Hunderte von" = hundreds of; "hundert Prozent" = one hundred percent.
+e: Ich bin mir hundert Prozent sicher. | I'm one hundred percent sure.
+e: Hunderte von Vögeln saßen auf dem Dach. | Hundreds of birds were sitting on the roof.
+@ ort
+u: Masculine noun "place, location, spot; village, town". "Vor Ort" = on site, locally.
+e: Sie wohnt in einem kleinen Ort an der Küste. | She lives in a small town on the coast.
+e: Das ist nicht der richtige Ort dafür. | This isn't the right place for that.
+@ oertlich
+u: Adjective "local".
+e: Der Arzt gab ihm eine örtliche Betäubung. | The doctor gave him a local anaesthetic.
+e: Örtlich kann es Gewitter geben. | There may be local thunderstorms.
+@ vor-ort
+u: Adverbial phrase "on site, on the spot, locally".
+e: Ein Techniker ist vor Ort. | A technician is on site.
+e: Die Reporterin berichtet vor Ort. | The reporter is reporting from the scene.
+@ vorort
+u: Masculine noun "suburb".
+e: Viele Familien ziehen in die Vororte. | Many families move to the suburbs.
+e: Die S-Bahn fährt in die Vororte. | The S-Bahn runs to the suburbs.
+@ standort
+u: Masculine noun "location, site (business, plant)".
+e: Die Firma schließt zwei Standorte. | The company is closing two sites.
+e: Teilen Sie mir Ihren Standort mit. | Send me your location.
+@ ortsteil
+u: Masculine noun "district, part of a town/village".
+e: In unserem Ortsteil gibt es keinen Supermarkt. | There's no supermarket in our part of town.
+e: Der Ortsteil liegt am Fluss. | The district lies by the river.
+@ ortschaft
+u: Feminine noun "village, locality, town".
+e: Innerhalb geschlossener Ortschaften gilt Tempo 50. | The speed limit in built-up areas is 50.
+e: Wir fuhren durch kleine Ortschaften. | We drove through small villages.
+@ wasser
+u: Neuter noun "water" (plural Wasser or Gewässer). "Ins Wasser fallen" = to fall through (plans).
+e: Das Picknick ist ins Wasser gefallen. | The picnic was called off.
+e: Das Wasser ist zu kalt zum Schwimmen. | The water's too cold for swimming.
+@ gewaesser
+u: Neuter noun "body of water, waters" (lakes, rivers, sea).
+e: Baden in diesem Gewässer ist verboten. | Swimming in these waters is prohibited.
+e: Das Schiff fährt in internationalen Gewässern. | The ship is sailing in international waters.
+@ trinkwasser
+u: Neuter noun "drinking water". In Germany tap water is Trinkwasser.
+e: Das Leitungswasser hier ist gutes Trinkwasser. | The tap water here is good drinking water.
+e: In vielen Ländern fehlt sauberes Trinkwasser. | Many countries lack clean drinking water.
+@ wasserstoff
+u: Masculine noun "hydrogen".
+e: Autos mit Wasserstoff fahren sauber. | Hydrogen cars run cleanly.
+e: Wasser besteht aus Wasserstoff und Sauerstoff. | Water consists of hydrogen and oxygen.
+@ wasserfall
+u: Masculine noun "waterfall". "Reden wie ein Wasserfall" = to talk nineteen to the dozen.
+e: Sie redet wie ein Wasserfall. | She talks nineteen to the dozen.
+e: Wir wanderten zum Wasserfall. | We hiked to the waterfall.
+@ wasserversorgung
+u: Feminine noun "water supply".
+e: Die Wasserversorgung der Stadt ist gesichert. | The city's water supply is secure.
+e: Nach dem Erdbeben brach die Wasserversorgung zusammen. | The water supply collapsed after the earthquake.
+@ grundwasser
+u: Neuter noun "groundwater".
+e: Der Grundwasserspiegel sinkt. | The groundwater level is falling.
+e: Dünger gelangt ins Grundwasser. | Fertiliser gets into the groundwater.
+@ abwasser
+u: Neuter noun "waste water, sewage".
+e: Das Abwasser fließt in die Kläranlage. | The waste water flows into the treatment plant.
+e: Die Fabrik leitet Abwasser in den Fluss. | The factory discharges sewage into the river.
+@ mineralwasser
+u: Neuter noun "mineral water" (often sparkling by default in Germany: mit/ohne Kohlensäure).
+e: Ich hätte gern ein Mineralwasser. | I'd like a mineral water.
+e: Mineralwasser mit Kohlensäure ist hier normal. | Sparkling mineral water is the norm here.
+@ wasserleitung
+u: Feminine noun "water pipe, water main".
+e: Die Wasserleitung ist geplatzt. | The water pipe has burst.
+e: Das Haus hat keine Wasserleitung. | The house has no running water.
+@ nass
+u: Adjective "wet". Comparative nässer or nasser. "Nass werden" = to get wet.
+e: Ich bin im Regen nass geworden. | I got wet in the rain.
+e: Vorsicht, der Boden ist nass! | Careful, the floor is wet!
+@ reich
+u: Adjective "rich, wealthy" (an + dative = rich in).
+e: Das Land ist reich an Bodenschätzen. | The country is rich in natural resources.
+e: Er will schnell reich werden. | He wants to get rich quick.
+@ reich-noun
+u: Neuter noun "empire, realm, kingdom". "Das Dritte Reich" = the Third Reich.
+e: Das Reich zerfiel nach dem Tod des Kaisers. | The empire fell apart after the emperor's death.
+e: Die Küche ist ihr Reich. | The kitchen is her domain.
+@ reichtum
+u: Masculine noun "wealth, riches; abundance".
+e: Der Reichtum ist ungleich verteilt. | Wealth is unequally distributed.
+e: Die Region hat einen Reichtum an Kultur. | The region has a wealth of culture.
+@ bereich
+u: Masculine noun "area, field, sector, range, department".
+e: Das fällt nicht in meinen Bereich. | That's not my area.
+e: Der Eingangsbereich wird renoviert. | The entrance area is being renovated.
+@ reichen
+u: Regular verb "to be enough, to suffice; to hand, to pass (dative + accusative); to reach, to extend". "Mir reicht's!" = I've had enough!
+e: Mir reicht's! | I've had enough!
+e: Kannst du mir das Salz reichen? | Can you pass me the salt?
+@ ueberreichen
+u: Inseparable verb "to hand over, to present (formally)".
+e: Der Bürgermeister überreichte den Preis. | The mayor presented the prize.
+e: Sie überreichte ihm einen Brief. | She handed him a letter.
+@ weitreichend
+u: Adjective "far-reaching".
+e: Die Reform bringt weitreichende Änderungen. | The reform brings far-reaching changes.
+e: Er hat weitreichende Befugnisse. | He has wide-ranging powers.
+@ erreichen
+u: Inseparable verb "to reach, to get to; to achieve; to contact (by phone)".
+e: Wir haben unser Ziel erreicht. | We've achieved our goal.
+e: Ich habe den Zug gerade noch erreicht. | I just caught the train.
+@ reichlich
+u: Adjective/adverb "plenty of, ample; rather, quite (colloquial)".
+e: Wir haben reichlich Platz. | We have plenty of room.
+e: Das ist reichlich spät. | That's rather late.
+@ ausreichen
+u: Separable verb "to be sufficient, to be enough".
+e: Die Zeit reicht nicht aus. | There isn't enough time.
+e: Zwei Kilo Mehl reichen aus. | Two kilos of flour will be enough.
+@ ausreichend
+u: Adjective/adverb "sufficient, adequate"; also the German school grade 4 ("pass").
+e: Er bekam die Note „ausreichend“. | He got a "pass" grade.
+e: Schlaf ausreichend vor der Prüfung! | Get enough sleep before the exam!
+@ unzureichend
+u: Adjective "insufficient, inadequate".
+e: Die Versorgung der Patienten ist unzureichend. | Patient care is inadequate.
+e: Er hat unzureichende Kenntnisse. | He has insufficient knowledge.
+@ einreichen
+u: Separable verb "to submit, to hand in, to file".
+e: Die Arbeit muss bis Montag eingereicht werden. | The paper must be submitted by Monday.
+e: Sie hat die Scheidung eingereicht. | She filed for divorce.
+@ reichstag
+u: Masculine noun "Reichstag" (historic building, seat of the Bundestag; also the former parliament).
+e: Die Kuppel des Reichstags ist offen für Besucher. | The Reichstag dome is open to visitors.
+e: 1933 brannte der Reichstag. | In 1933 the Reichstag burned.
+@ erreichbar
+u: Adjective "reachable, accessible, contactable; attainable".
+e: Der Strand ist zu Fuß erreichbar. | The beach can be reached on foot.
+e: Im Urlaub bin ich nicht erreichbar. | I'm not contactable on holiday.
+@ zahlreich
+u: Adjective "numerous, many".
+e: Die Gäste kamen zahlreich. | The guests came in large numbers.
+e: Er hat zahlreiche Preise gewonnen. | He has won numerous prizes.
+@ bereichern
+u: Inseparable verb "to enrich"; sich bereichern = to enrich oneself, to line one's pockets.
+e: Der Politiker hat sich bereichert. | The politician lined his own pockets.
+e: Neue Freunde bereichern das Leben. | New friends enrich your life.
+@ bereicherung
+u: Feminine noun "enrichment, asset; self-enrichment".
+e: Sie ist eine Bereicherung für das Team. | She's an asset to the team.
+e: Er wurde wegen Bereicherung angeklagt. | He was charged with self-enrichment.
+@ fachbereich
+u: Masculine noun "department, faculty (university); field of expertise".
+e: Der Fachbereich Chemie zieht um. | The chemistry department is moving.
+e: Das ist nicht mein Fachbereich. | That's not my field.
+@ oesterreich
+u: Neuter proper noun "Austria" (no article: in Österreich, nach Österreich).
+e: Wir fahren nach Österreich zum Skifahren. | We're going skiing in Austria.
+e: In Österreich sagt man „Servus“. | In Austria people say "Servus".
+@ frankreich
+u: Neuter proper noun "France" (no article: in/nach Frankreich).
+e: Frankreich ist berühmt für seinen Käse. | France is famous for its cheese.
+e: Sie studiert ein Jahr in Frankreich. | She's studying in France for a year.
+@ schaffen
+u: Regular verb "to manage, to achieve, to make it; (S. Germ.) to work"; irregular (schuf, geschaffen) "to create".
+e: Hast du die Prüfung geschafft? | Did you pass the exam?
+e: Die Firma hat 100 neue Stellen geschaffen. | The company has created 100 new jobs.
+@ verschaffen
+u: Inseparable verb "to get, to obtain, to provide (dative + accusative)".
+e: Er verschaffte sich Zugang zum Gebäude. | He gained access to the building.
+e: Sie hat sich Respekt verschafft. | She earned respect.
+@ abschaffen
+u: Separable verb "to abolish, to get rid of".
+e: Wir haben unser Auto abgeschafft. | We've got rid of our car.
+e: Die Gebühr soll abgeschafft werden. | The fee is to be abolished.
+@ abschaffung
+u: Feminine noun "abolition".
+e: Die Abschaffung der Sklaverei war ein Meilenstein. | The abolition of slavery was a milestone.
+e: Viele fordern die Abschaffung der Zeitumstellung. | Many are calling for the clock change to be abolished.
+@ erschaffen
+u: Inseparable irregular verb (erschuf, erschaffen) "to create (from nothing)".
+e: Gott erschuf die Welt in sieben Tagen. | God created the world in seven days.
+e: Sie hat eine eigene Modemarke erschaffen. | She created her own fashion brand.
+@ schaffung
+u: Feminine noun "creation, establishment".
+e: Die Schaffung von Wohnraum ist ein Ziel. | Creating housing is a goal.
+e: Er setzt sich für die Schaffung eines Parks ein. | He's campaigning for a park to be created.
+@ anschaffen
+u: Separable verb "to buy, to acquire (something durable)"; sich (dative) etwas anschaffen.
+e: Wir müssen eine neue Waschmaschine anschaffen. | We need to buy a new washing machine.
+e: Die Schule hat Tablets angeschafft. | The school has acquired tablets.
+@ anschaffung
+u: Feminine noun "purchase, acquisition".
+e: Die Anschaffung hat sich gelohnt. | The purchase was worth it.
+e: Ein Haus ist eine große Anschaffung. | A house is a big purchase.
+@ beschaffen
+u: Inseparable verb "to obtain, to get hold of, to procure".
+e: Die Ersatzteile sind schwer zu beschaffen. | The spare parts are hard to get hold of.
+e: Er hat das Geld beschafft. | He got hold of the money.
+@ beschaffung
+u: Feminine noun "procurement, acquisition".
+e: Die Beschaffung von Impfstoff war schwierig. | Procuring the vaccine was difficult.
+e: Sie arbeitet in der Beschaffung. | She works in procurement.
+@ beschaffenheit
+u: Feminine noun "nature, condition, quality, texture".
+e: Die Beschaffenheit des Stoffes ist weich. | The texture of the fabric is soft.
+e: Je nach Beschaffenheit der Haut wirkt die Creme anders. | The cream works differently depending on your skin type.
+@ schaffner
+u: Masculine noun "conductor, ticket inspector (train)".
+e: Der Schaffner pfiff und der Zug fuhr ab. | The conductor blew the whistle and the train left.
+e: Frag den Schaffner nach dem Anschluss. | Ask the conductor about the connection.
+@ geschaeft
+u: Neuter noun "shop, store; business; deal". "Ein gutes Geschäft machen" = to get a good deal.
+e: Das Geschäft läuft gut. | Business is good.
+e: Mit dem Auto hast du ein gutes Geschäft gemacht. | You got a good deal on the car.
+@ geschaeftlich
+u: Adjective/adverb "business, on business".
+e: Er telefoniert geschäftlich. | He's on a business call.
+e: Wir haben geschäftliche Kontakte in Asien. | We have business contacts in Asia.
+@ geschaeftsfuehrung
+u: Feminine noun "management, executive board".
+e: Die Geschäftsführung hat die Pläne genehmigt. | Management approved the plans.
+e: Er ist Mitglied der Geschäftsführung. | He's a member of the executive board.
+@ geschaeftsstelle
+u: Feminine noun "office, branch office".
+e: Bitte wenden Sie sich an unsere Geschäftsstelle. | Please contact our office.
+e: Die Geschäftsstelle des Vereins ist im Rathaus. | The association's office is in the town hall.
+@ geschaeftsbereich
+u: Masculine noun "business unit, division, area of responsibility".
+e: Sie leitet den Geschäftsbereich Export. | She heads the export division.
+e: Der Geschäftsbereich wurde verkauft. | The business unit was sold.
+@ geschaeftsreise
+u: Feminine noun "business trip".
+e: Nächste Woche mache ich eine Geschäftsreise nach Japan. | Next week I'm going on a business trip to Japan.
+e: Die Kosten der Geschäftsreise zahlt die Firma. | The company pays for the business trip.
+@ preis
+u: Masculine noun "price; prize, award". "Um jeden Preis" = at any price.
+e: Sie hat den ersten Preis gewonnen. | She won first prize.
+e: Er will um jeden Preis gewinnen. | He wants to win at any price.
+@ preiswert
+u: Adjective "inexpensive, good value" (= günstig).
+e: Das Hotel ist sauber und preiswert. | The hotel is clean and good value.
+e: Wo kann man hier preiswert essen? | Where can you eat cheaply here?
+@ preisen
+u: Irregular verb (pries, gepriesen) "to praise" (literary).
+e: Die Kritiker priesen den Film. | The critics praised the film.
+e: Gepriesen sei der Herr. | Praise be to the Lord.
+@ preistraeger
+u: Masculine noun "prizewinner, award winner" (feminine Preisträgerin).
+e: Der Preisträger bekommt 5000 Euro. | The prizewinner gets 5,000 euros.
+e: Die Preisträger werden im Mai geehrt. | The award winners will be honoured in May.
+@ preisgeben
+u: Separable irregular verb "to reveal, to disclose; to abandon (to)".
+e: Er gab keine Details preis. | He didn't reveal any details.
+e: Sie gibt nicht viel von sich preis. | She doesn't give much away about herself.
+@ preisverleihung
+u: Feminine noun "award ceremony, prize-giving".
+e: Bei der Preisverleihung weinte sie vor Freude. | She cried with joy at the award ceremony.
+e: Die Preisverleihung wird im Fernsehen gezeigt. | The award ceremony is shown on TV.
+@ nobelpreis
+u: Masculine noun "Nobel Prize".
+e: Einstein bekam 1921 den Nobelpreis. | Einstein received the Nobel Prize in 1921.
+e: Sie ist eine Kandidatin für den Nobelpreis. | She's a candidate for the Nobel Prize.
+@ mietpreis
+u: Masculine noun "rent (price)".
+e: Die Mietpreise steigen jedes Jahr. | Rents go up every year.
+e: Es gibt eine Mietpreisbremse. | There's a rent cap.
+@ preisgeld
+u: Neuter noun "prize money".
+e: Sie spendet ihr Preisgeld. | She's donating her prize money.
+e: Beim Turnier gibt es hohes Preisgeld. | There's high prize money at the tournament.
+@ schreiben
+u: Irregular verb (schrieb, geschrieben) "to write; to spell". "Schreiben an" + accusative = to write to; "Wie schreibt man das?" = how do you spell that?
+e: Wie schreibt man Ihren Namen? | How do you spell your name?
+e: Schreib mir, wenn du angekommen bist. | Write to me when you've arrived.
+@ schreibweise
+u: Feminine noun "spelling, way of writing".
+e: Es gibt zwei Schreibweisen für das Wort. | There are two spellings of the word.
+e: Die neue Schreibweise ist ungewohnt. | The new spelling is unfamiliar.
+@ verschreiben
+u: Inseparable irregular verb "to prescribe"; sich verschreiben = to make a writing mistake; "sich einer Sache verschreiben" = to devote oneself to.
+e: Ich habe mich verschrieben. | I've made a spelling mistake.
+e: Das Medikament ist verschreibungspflichtig. | The medicine is prescription-only.
+@ schreiben-noun
+u: Neuter noun "letter (formal), document; writing".
+e: In Ihrem Schreiben vom 5. Mai fragen Sie ... | In your letter of 5 May you ask ...
+e: Lesen und Schreiben lernt man in der Schule. | You learn reading and writing at school.
+@ schreibtisch
+u: Masculine noun "desk".
+e: Ich sitze den ganzen Tag am Schreibtisch. | I sit at my desk all day.
+e: Räum deinen Schreibtisch auf! | Tidy your desk!
+@ schrift
+u: Feminine noun "handwriting; script, typeface, font"; plural Schriften = writings.
+e: Die Schrift ist zu klein. | The font is too small.
+e: Er hat Freuds Schriften gelesen. | He has read Freud's writings.
+@ aufschrift
+u: Feminine noun "inscription, label, writing (on something)".
+e: Auf der Flasche ist keine Aufschrift. | There's no label on the bottle.
+e: Die Aufschrift auf dem T-Shirt ist witzig. | The writing on the T-shirt is funny.
+@ schriftlich
+u: Adjective/adverb "written, in writing".
+e: Die schriftliche Prüfung ist am Montag. | The written exam is on Monday.
+e: Ich hätte das gern schriftlich. | I'd like that in writing.
+@ unterschrift
+u: Feminine noun "signature".
+e: Die Unterschrift ist gefälscht. | The signature is forged.
+e: Sie sammeln Unterschriften gegen das Projekt. | They're collecting signatures against the project.
+@ unterschreiben
+u: Inseparable irregular verb "to sign".
+e: Hast du den Vertrag schon unterschrieben? | Have you signed the contract yet?
+e: Das kann ich nur unterschreiben! | I couldn't agree more!
+@ vorschreiben
+u: Separable irregular verb "to prescribe, to dictate, to stipulate"; "jemandem etwas vorschreiben" = to tell someone what to do.
+e: Du kannst mir nicht vorschreiben, was ich anziehe. | You can't tell me what to wear.
+e: Helme sind auf der Baustelle vorgeschrieben. | Helmets are compulsory on the building site.
+@ vorschrift
+u: Feminine noun "regulation, rule, instruction".
+e: Ich halte mich an die Vorschriften. | I follow the regulations.
+e: Laut Vorschrift muss die Tür zu sein. | According to regulations the door must be closed.
+@ aufschreiben
+u: Separable irregular verb "to write down, to note down".
+e: Ich schreibe mir das auf, sonst vergesse ich es. | I'll write it down or I'll forget.
+e: Die Polizei schrieb seine Daten auf. | The police took down his details.
+@ ueberschrift
+u: Feminine noun "heading, headline, title".
+e: Die Überschrift ist zu lang. | The headline is too long.
+e: Lies zuerst die Überschriften. | Read the headings first.
+@ anschrift
+u: Feminine noun "address (postal, formal)" (= Adresse).
+e: Ihre Anschrift ist nicht vollständig. | Your address isn't complete.
+e: Bitte teilen Sie uns Ihre neue Anschrift mit. | Please let us know your new address.
+@ abschreiben
+u: Separable irregular verb "to copy (out); to crib, to cheat (in school); to write off".
+e: Den kannst du abschreiben, der kommt nicht mehr. | You can write him off, he's not coming.
+e: Schreib die Wörter von der Tafel ab. | Copy the words from the board.
+@ ausschreiben
+u: Separable irregular verb "to write out (in full); to advertise (a job); to put out to tender".
+e: Bitte schreiben Sie den Vornamen aus. | Please write your first name in full.
+e: Das Projekt wird öffentlich ausgeschrieben. | The project is being put out to public tender.
+@ ausschreibung
+u: Feminine noun "call for tenders; job advertisement; competition".
+e: An der Ausschreibung nehmen fünf Firmen teil. | Five companies are taking part in the tender.
+e: Die Ausschreibung der Stelle endet morgen. | The job advertisement closes tomorrow.
+@ umschreiben
+u: Separable irregular verb "to rewrite"; inseparable umschreiben = to paraphrase, to describe.
+e: Ich musste den ganzen Text umschreiben. | I had to rewrite the whole text.
+e: Wie würdest du das Wort umschreiben? | How would you paraphrase the word?
+@ rechtschreibung
+u: Feminine noun "spelling, orthography".
+e: Seine Rechtschreibung ist katastrophal. | His spelling is atrocious.
+e: Die Rechtschreibung wurde 1996 reformiert. | German spelling was reformed in 1996.
+@ kugelschreiber
+u: Masculine noun "ballpoint pen" (colloquially Kuli).
+e: Kann ich deinen Kugelschreiber leihen? | Can I borrow your pen?
+e: Unterschreiben Sie bitte mit Kugelschreiber. | Please sign in ballpoint pen.
+@ wort
+u: Neuter noun "word". Plural Wörter (individual words) or Worte (connected words, sayings). "Sein Wort halten" = to keep one's word; "zu Wort kommen" = to get a word in.
+e: Ich halte mein Wort. | I keep my word.
+e: Er ließ mich nicht zu Wort kommen. | He didn't let me get a word in.
+@ antwort
+u: Feminine noun "answer, reply" (auf + accusative).
+e: Ich habe keine Antwort auf meine Frage bekommen. | I didn't get an answer to my question.
+e: Die richtige Antwort ist B. | The right answer is B.
+@ antworten
+u: Regular verb "to answer, to reply"; jemandem antworten (dative); "antworten auf" + accusative.
+e: Er hat nicht auf meine Nachricht geantwortet. | He didn't reply to my message.
+e: Antworte mir! | Answer me!
+@ beantworten
+u: Inseparable verb "to answer (something)" (transitive, no auf).
+e: Bitte beantworten Sie alle Fragen. | Please answer all the questions.
+e: Ich habe die Mail sofort beantwortet. | I answered the email immediately.
+@ verantwortlich
+u: Adjective "responsible (für = for)".
+e: Wer ist hier verantwortlich? | Who's in charge here?
+e: Du bist nicht für alles verantwortlich. | You're not responsible for everything.
+@ verantwortliche
+u: Noun declined like an adjective "person responsible, person in charge": der/die Verantwortliche, ein Verantwortlicher.
+e: Der Verantwortliche wurde entlassen. | The person responsible was dismissed.
+e: Ich möchte mit der Verantwortlichen sprechen. | I'd like to speak to the person in charge.
+@ verantwortung
+u: Feminine noun "responsibility". "Die Verantwortung übernehmen" = to take responsibility; "zur Verantwortung ziehen" = to hold accountable.
+e: Ich übernehme die volle Verantwortung. | I take full responsibility.
+e: Die Täter werden zur Verantwortung gezogen. | The perpetrators will be held accountable.
+@ verantworten
+u: Inseparable verb "to take responsibility for, to answer for"; sich verantworten = to answer (to someone, for something).
+e: Das kann ich nicht verantworten. | I can't take responsibility for that.
+e: Er muss sich vor seinem Chef verantworten. | He has to answer to his boss.
+@ stichwort
+u: Neuter noun "keyword, cue; headword (dictionary)". Plural Stichworte = notes, key points.
+e: Ich mache mir Stichworte für die Rede. | I'm making notes for the speech.
+e: Das ist mein Stichwort, ich muss los. | That's my cue, I have to go.
+@ befuerworten
+u: Inseparable verb "to support, to advocate, to be in favour of".
+e: Die Mehrheit befürwortet das Projekt. | The majority supports the project.
+e: Er befürwortet ein Tempolimit. | He's in favour of a speed limit.
+@ vorwort
+u: Neuter noun "foreword, preface" (plural Vorworte); also Austrian for "preposition".
+e: Im Vorwort dankt der Autor seiner Frau. | In the foreword the author thanks his wife.
+e: Das Vorwort hat ein berühmter Kollege geschrieben. | A famous colleague wrote the preface.
+@ woertlich
+u: Adjective/adverb "literal(ly), word for word; verbatim".
+e: Das ist ein wörtliches Zitat. | That's a verbatim quote.
+e: Nimm nicht alles so wörtlich! | Don't take everything so literally!
+@ wortschatz
+u: Masculine noun "vocabulary".
+e: Lesen erweitert den Wortschatz. | Reading expands your vocabulary.
+e: Sein Wortschatz ist beeindruckend. | His vocabulary is impressive.
+@ wortlaut
+u: Masculine noun "wording, exact words".
+e: Der Wortlaut des Vertrags ist eindeutig. | The wording of the contract is clear.
+e: Ich zitiere den Brief im Wortlaut. | I'll quote the letter word for word.
+@ usa
+u: Plural proper noun "the USA" (always with article: die USA, in den USA).
+e: Die USA haben 50 Bundesstaaten. | The USA has 50 states.
+e: Sie macht ein Austauschjahr in den USA. | She's doing an exchange year in the USA.
+@ gesellschaft
+u: Feminine noun "society; company (business; also social company)". "Jemandem Gesellschaft leisten" = to keep someone company; GmbH = Gesellschaft mit beschränkter Haftung (Ltd).
+e: Darf ich dir Gesellschaft leisten? | May I keep you company?
+e: Die Gesellschaft verändert sich. | Society is changing.
+@ gesellschaftlich
+u: Adjective/adverb "social, societal".
+e: Sie ist gesellschaftlich engagiert. | She's socially engaged.
+e: Das hat große gesellschaftliche Bedeutung. | It has great social significance.
+@ gesellschafter
+u: Masculine noun "partner, shareholder (of a company)".
+e: Die Gesellschafter treffen sich einmal im Jahr. | The partners meet once a year.
+e: Sie ist Gesellschafterin einer GmbH. | She's a shareholder in a limited company.
+@ fluggesellschaft
+u: Feminine noun "airline".
+e: Die Fluggesellschaft hat den Flug gestrichen. | The airline cancelled the flight.
+e: Lufthansa ist die größte deutsche Fluggesellschaft. | Lufthansa is the biggest German airline.
+@ aktiengesellschaft
+u: Feminine noun "public limited company, corporation" (abbreviation AG).
+e: Die Aktiengesellschaft ist an der Börse. | The corporation is listed on the stock exchange.
+e: Siemens ist eine Aktiengesellschaft. | Siemens is a public limited company.
+@ zivilgesellschaft
+u: Feminine noun "civil society".
+e: Die Zivilgesellschaft protestiert gegen das Gesetz. | Civil society is protesting against the law.
+e: Ohne Zivilgesellschaft keine Demokratie. | No democracy without civil society.
+@ geselle
+u: Masculine n-noun "journeyman, skilled craftsman (after apprenticeship); fellow (colloquial)".
+e: Nach drei Jahren ist er Geselle. | After three years he's a journeyman.
+e: Er ist ein lustiger Geselle. | He's a funny fellow.
+@ gesellig
+u: Adjective "sociable, convivial".
+e: Wir hatten einen geselligen Abend. | We had a convivial evening.
+e: Sie ist nicht sehr gesellig. | She's not very sociable.
+@ partei
+u: Feminine noun "party (political, legal); tenant/household (in a building)". "Partei ergreifen für" = to take sides with.
+e: Im Haus wohnen sechs Parteien. | Six households live in the building.
+e: Sie ergriff Partei für ihren Bruder. | She took her brother's side.
+@ parteitag
+u: Masculine noun "party conference/convention".
+e: Auf dem Parteitag wird der Vorstand gewählt. | The executive is elected at the party conference.
+e: Der Parteitag dauert zwei Tage. | The party conference lasts two days.
+@ volkspartei
+u: Feminine noun "people's party, big-tent party" (mainstream party appealing to all classes).
+e: Die CDU versteht sich als Volkspartei. | The CDU sees itself as a big-tent party.
+e: Die Zeit der Volksparteien ist vorbei. | The era of the big-tent parties is over.
+@ regierungspartei
+u: Feminine noun "governing party, party in power".
+e: Die Regierungspartei verlor die Wahl. | The governing party lost the election.
+e: Die Regierungsparteien sind sich nicht einig. | The coalition parties disagree.
+@ parteivorsitzende
+u: Noun declined like an adjective "party leader/chair": der/die Parteivorsitzende.
+e: Die Parteivorsitzende gab eine Pressekonferenz. | The party leader held a press conference.
+e: Er wurde zum Parteivorsitzenden gewählt. | He was elected party leader.
+@ parteimitglied
+u: Neuter noun "party member".
+e: Die Parteimitglieder stimmen ab. | The party members are voting.
+e: Er ist kein Parteimitglied. | He's not a party member.
+@ oppositionspartei
+u: Feminine noun "opposition party".
+e: Die Oppositionsparteien fordern Neuwahlen. | The opposition parties are calling for new elections.
+e: Die größte Oppositionspartei hat einen neuen Chef. | The largest opposition party has a new leader.
+@ parteiisch
+u: Adjective "biased, partial". Opposite: unparteiisch (impartial).
+e: Die Berichterstattung ist parteiisch. | The reporting is biased.
+e: Ein Richter darf nicht parteiisch sein. | A judge mustn't be biased.
+@ musik
+u: Feminine noun "music". "Musik machen" = to make music, to play.
+e: Machst du auch Musik? | Do you play music too?
+e: Welche Musik hörst du am liebsten? | What music do you like listening to best?
+@ musiker
+u: Masculine noun "musician" (feminine Musikerin).
+e: Die Musiker stimmen ihre Instrumente. | The musicians are tuning their instruments.
+e: Sie ist Musikerin im Orchester. | She's a musician in the orchestra.
+@ musikalisch
+u: Adjective/adverb "musical(ly)".
+e: Ich bin leider nicht musikalisch. | Unfortunately I'm not musical.
+e: Der Abend wurde musikalisch begleitet. | The evening had musical accompaniment.
+@ volksmusik
+u: Feminine noun "folk music" (traditional; in Germany often Alpine-style).
+e: Im Fernsehen läuft Volksmusik. | There's folk music on TV.
+e: Die Band mischt Volksmusik und Rock. | The band mixes folk music and rock.
+@ musical
+u: Neuter noun "musical".
+e: Das Musical läuft seit zehn Jahren in Hamburg. | The musical has been running in Hamburg for ten years.
+e: Sie singt im Musical die Hauptrolle. | She's singing the lead role in the musical.
+@ offen
+u: Adjective "open; frank; unresolved; outstanding (bill)". "Offen gesagt" = frankly.
+e: Offen gesagt, gefällt mir das nicht. | Frankly, I don't like it.
+e: Die Rechnung ist noch offen. | The bill is still outstanding.
+@ offenbar
+u: Adverb "apparently, evidently, obviously".
+e: Sie hat offenbar den Zug verpasst. | She's evidently missed the train.
+e: Offenbar gibt es ein Problem. | Apparently there's a problem.
+@ offenbaren
+u: Inseparable verb "to reveal, to disclose"; sich offenbaren = to reveal oneself, to confide in.
+e: Sie hat sich ihrer Freundin offenbart. | She confided in her friend.
+e: Die Krise offenbarte viele Schwächen. | The crisis revealed many weaknesses.
+@ offenheit
+u: Feminine noun "openness, frankness".
+e: Ich schätze seine Offenheit. | I value his frankness.
+e: Kinder begegnen der Welt mit Offenheit. | Children approach the world with openness.
+@ oeffentlich
+u: Adjective/adverb "public(ly)". "Öffentliche Verkehrsmittel" = public transport.
+e: Ich fahre mit öffentlichen Verkehrsmitteln. | I use public transport.
+e: Er hat sich öffentlich entschuldigt. | He apologised publicly.
+@ oeffentlichkeit
+u: Feminine noun "the public; publicity". "In der Öffentlichkeit" = in public.
+e: In der Öffentlichkeit trägt sie eine Sonnenbrille. | In public she wears sunglasses.
+e: Die Öffentlichkeit hat ein Recht auf Information. | The public has a right to information.
+@ veroeffentlichen
+u: Inseparable verb "to publish, to release".
+e: Die Ergebnisse werden morgen veröffentlicht. | The results will be published tomorrow.
+e: Er veröffentlicht Fotos im Internet. | He posts photos online.
+@ veroeffentlichung
+u: Feminine noun "publication, release".
+e: Die Veröffentlichung der Daten ist verboten. | Publishing the data is prohibited.
+e: Sie hat zahlreiche Veröffentlichungen. | She has numerous publications.
+@ oeffnen
+u: Regular verb "to open"; sich öffnen = to open (by itself).
+e: Die Tür öffnet sich automatisch. | The door opens automatically.
+e: Der Laden öffnet um neun. | The shop opens at nine.
+@ oeffnung
+u: Feminine noun "opening, aperture".
+e: Die Öffnung der Grenzen kam 1989. | The opening of the borders came in 1989.
+e: Durch eine Öffnung in der Wand kommt Licht. | Light comes through an opening in the wall.
+@ eroeffnen
+u: Inseparable verb "to open (officially), to inaugurate; to open (account); to disclose (to someone)".
+e: Ich möchte ein Konto eröffnen. | I'd like to open an account.
+e: Er eröffnete mir, dass er kündigt. | He told me he was quitting.
+@ eroeffnung
+u: Feminine noun "opening, inauguration".
+e: Die Eröffnung des Flughafens wurde verschoben. | The airport's opening was postponed.
+e: Zur Eröffnung gibt es zehn Prozent Rabatt. | There's ten percent off for the opening.
+@ betroffen
+u: Adjective "affected (von = by); dismayed, upset". Die Betroffenen = those affected.
+e: Die Betroffenen bekommen eine Entschädigung. | Those affected will receive compensation.
+e: Wir waren alle sehr betroffen. | We were all deeply shaken.
+@ falsch
+u: Adjective/adverb "wrong, incorrect; false, fake". "Falsch verbunden" = wrong number.
+e: Sie sind falsch verbunden. | You've got the wrong number.
+e: Das Geld ist falsch. | The money is fake.
+@ faelschen
+u: Regular verb "to forge, to fake, to falsify".
+e: Der Pass war gefälscht. | The passport was forged.
+e: Er hat die Ergebnisse gefälscht. | He falsified the results.
+@ faelschung
+u: Feminine noun "forgery, fake, counterfeit".
+e: Die Uhr ist eine billige Fälschung. | The watch is a cheap fake.
+e: Fälschung von Dokumenten ist strafbar. | Forging documents is a criminal offence.
+@ faelschlicherweise
+u: Adverb "mistakenly, wrongly, erroneously".
+e: Das Paket wurde fälschlicherweise zurückgeschickt. | The parcel was mistakenly returned.
+e: Viele glauben fälschlicherweise, dass das gesund ist. | Many wrongly believe that's healthy.

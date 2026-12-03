@@ -1,0 +1,170 @@
+# root=haben | theme=Básicos y gramática
+haben|v|to have|Ich **habe** zwei Geschwister.|I have two siblings.|
+vorhaben|v|to plan, to intend|Was **hast** du heute Abend **vor**?|What are you planning tonight?|
+das Vorhaben|n|plan, project|Das ist ein ehrgeiziges **Vorhaben**.|That's an ambitious project.|
+die Habe|n|belongings, possessions|Sie verloren ihre ganze **Habe**.|They lost all their belongings.|
+das Haben|n|credit (accounting)|Soll und **Haben** müssen stimmen.|Debit and credit have to balance.|
+# root=können | theme=Básicos y gramática
+können|v|can, to be able to|**Kannst** du mir helfen?|Can you help me?|
+das Können|n|ability, skill|Das erfordert großes **Können**.|That requires great skill.|
+der Könner|n|expert, master|Er ist ein echter **Könner**.|He's a real expert.|
+# root=gehen | theme=Movimiento y viajes
+gehen|v|to go, to walk|Wir **gehen** ins Kino.|We're going to the cinema.|🚶
+losgehen|v|to start; to set off|Wann **geht** es **los**?|When does it start?|
+nachgehen|v|to pursue; to be slow (clock)|Die Uhr **geht** fünf Minuten **nach**.|The clock is five minutes slow.|
+abgehen|v|to come off; to leave|Mir ist ein Knopf **abgegangen**.|A button has come off.|
+der Vorgänger|n|predecessor|Er ist besser als sein **Vorgänger**.|He's better than his predecessor.|
+durchgehen|v|to go through|Lass uns den Text noch einmal **durchgehen**.|Let's go through the text once more.|
+durchgehend|adj|continuous; non-stop|Das Geschäft ist **durchgehend** geöffnet.|The shop is open all day.|
+der Gang|n|corridor; gear; course (meal)|Das Klo ist am Ende des **Ganges**.|The toilet is at the end of the corridor.|
+der Durchgang|n|passage; round|**Durchgang** verboten!|No through way!|
+der Abgang|n|exit, departure|Er hatte einen starken **Abgang**.|He made a strong exit.|
+gängig|adj|common, current|Das ist eine **gängige** Methode.|That's a common method.|
+ausgehen|v|to go out; to run out|Wir **gehen** heute Abend **aus**.|We're going out tonight.|
+der Ausgang|n|exit; outcome|Wo ist der **Ausgang**?|Where's the exit?|🚪
+der Eingang|n|entrance|Wir treffen uns am **Eingang**.|Let's meet at the entrance.|
+eingehen|v|to come in, to arrive; to go into|Ihre Bestellung ist **eingegangen**.|Your order has been received.|
+der Zugang|n|access|Alle haben **Zugang** zum Internet.|Everyone has access to the internet.|
+zugehen|v|to go towards; to happen|Wie **geht** es hier **zu**?|What's going on here?|
+umgehen|v|to handle, to deal with; to avoid|Er kann gut mit Kindern **umgehen**.|He's good with children.|
+der Umgang|n|dealing with, contact|Der **Umgang** mit Geld ist wichtig.|Handling money is important.|
+angehen|v|to concern; to tackle; to come on|Das **geht** dich nichts **an**.|That's none of your business.|
+aufgehen|v|to rise; to open|Die Sonne **geht** um sechs **auf**.|The sun rises at six.|
+der Aufgang|n|stairway; rise|Der **Aufgang** ist rechts.|The stairs are on the right.|
+vergehen|v|to pass (time)|Die Zeit **vergeht** so schnell.|Time passes so quickly.|
+vergangen|adj|past, last|Die **vergangene** Woche war anstrengend.|The past week was exhausting.|
+die Vergangenheit|n|past|Das gehört der **Vergangenheit** an.|That's a thing of the past.|
+das Vergehen|n|offence|Das ist ein schweres **Vergehen**.|That's a serious offence.|
+begehen|v|to commit; to celebrate|Er hat einen Fehler **begangen**.|He made a mistake.|
+entgehen|v|to escape, to miss|Diese Chance lasse ich mir nicht **entgehen**.|I won't miss this chance.|
+vorgehen|v|to proceed; to be fast (clock)|Wie sollen wir **vorgehen**?|How should we proceed?|
+der Vorgang|n|process, procedure|Der **Vorgang** dauert eine Minute.|The process takes a minute.|
+das Vorgehen|n|approach, action|Das **Vorgehen** der Polizei war richtig.|The police's action was correct.|
+der Übergang|n|transition; crossing|Der **Übergang** war schwierig.|The transition was difficult.|
+übergehen|v|to pass over; to move on to|Wir **gehen** zum nächsten Punkt **über**.|We're moving on to the next point.|
+der Rückgang|n|decline, drop|Es gibt einen **Rückgang** der Arbeitslosigkeit.|There's a drop in unemployment.|
+zurückgehen|v|to go back; to decrease|Die Zahlen **gehen** **zurück**.|The figures are going down.|
+hinausgehen|v|to go out|Er ist kurz **hinausgegangen**.|He's gone out for a moment.|
+rausgehen|v|to go out (colloquial)|Lass uns **rausgehen**!|Let's go outside!|
+ausgehend|adj|outgoing, starting|**Ausgehend** von diesen Zahlen …|Based on these figures …|
+der Spaziergang|n|walk, stroll|Wir machen einen **Spaziergang**.|We're going for a walk.|
+der Gehweg|n|pavement|Fahr nicht auf dem **Gehweg**!|Don't ride on the pavement!|
+# root=viel | theme=Números y cantidades
+viel|adj|much, a lot|Ich habe **viel** Arbeit.|I have a lot of work.|
+viele|pron|many|**Viele** Menschen kommen.|Many people are coming.|
+die Vielfalt|n|variety, diversity|Die **Vielfalt** der Kulturen ist groß.|The diversity of cultures is great.|
+vielfältig|adj|diverse, varied|Das Angebot ist **vielfältig**.|The range is diverse.|
+vielmals|adv|many times|Danke **vielmals**!|Many thanks!|
+# root=jetzt | theme=Tiempo y calendario
+jetzt|adv|now|Ich muss **jetzt** gehen.|I have to go now.|
+jetzig|adj|current, present|Die **jetzige** Situation ist schwierig.|The current situation is difficult.|
+# root=wohl | theme=Básicos y gramática
+wohl|adv|probably; well|Er ist **wohl** krank.|He's probably ill.|
+das Wohl|n|wellbeing, welfare|Zum **Wohl**!|Cheers!|🥂
+wohlhabend|adj|wealthy, well-off|Seine Familie ist **wohlhabend**.|His family is well-off.|
+# root=klein | theme=Cualidades y descripciones
+klein|adj|small, little|Die Wohnung ist **klein**.|The flat is small.|
+der Kleine|n|little one (boy)|Der **Kleine** schläft schon.|The little one is already asleep.|
+kleinlich|adj|petty, small-minded|Sei nicht so **kleinlich**!|Don't be so petty!|
+verkleinern|v|to reduce, to make smaller|Die Firma **verkleinert** sich.|The company is downsizing.|
+# root=tun | theme=Acciones cotidianas
+tun|v|to do|Was kann ich für Sie **tun**?|What can I do for you?|
+antun|v|to do (something to someone)|Wie konntest du mir das **antun**?|How could you do this to me?|
+das Tun|n|doing, actions|Er ist für sein **Tun** verantwortlich.|He's responsible for his actions.|
+# root=laufen | theme=Movimiento y viajes
+laufen|v|to run; to walk; to be on|Was **läuft** im Kino?|What's on at the cinema?|🏃
+durchlaufen|v|to go through|Das Produkt **durchläuft** viele Tests.|The product goes through many tests.|
+die Laufzeit|n|term, duration; running time|Der Vertrag hat eine **Laufzeit** von zwei Jahren.|The contract runs for two years.|
+der Lauf|n|run; course|Im **Lauf** der Zeit …|In the course of time …|
+der Läufer|n|runner|Die **Läufer** stehen am Start.|The runners are at the start.|
+ablaufen|v|to expire; to go, to proceed|Mein Pass ist **abgelaufen**.|My passport has expired.|
+der Ablauf|n|procedure, sequence; drain|Der **Ablauf** ist ganz einfach.|The procedure is quite simple.|
+auslaufen|v|to leak; to run out; to set sail|Das Öl **läuft** **aus**.|The oil is leaking.|
+einlaufen|v|to shrink; to come in|Der Pulli ist **eingelaufen**.|The jumper has shrunk.|
+umlaufen|v|to circulate|Viele Gerüchte **laufen** **um**.|Many rumours are circulating.|
+der Umlauf|n|circulation|Die Münze ist nicht mehr im **Umlauf**.|The coin is no longer in circulation.|
+weglaufen|v|to run away|Der Hund ist **weggelaufen**.|The dog ran away.|
+geläufig|adj|common, familiar|Der Begriff ist mir nicht **geläufig**.|I'm not familiar with the term.|
+der Anlauf|n|run-up; attempt|Er schaffte es im zweiten **Anlauf**.|He made it at the second attempt.|
+die Anlaufstelle|n|point of contact|Das Amt ist die erste **Anlaufstelle**.|The office is the first point of contact.|
+der Auflauf|n|bake, casserole; crowd|Heute gibt es einen **Auflauf**.|Today there's a bake.|
+der Wettlauf|n|race|Es ist ein **Wettlauf** gegen die Zeit.|It's a race against time.|
+# root=mehr | theme=Números y cantidades
+mehr|adv|more|Ich möchte **mehr** Zeit.|I'd like more time.|
+mehrere|pron|several|Ich habe **mehrere** Fragen.|I have several questions.|
+die Mehrheit|n|majority|Die **Mehrheit** ist dafür.|The majority is in favour.|
+vermehren|v|to increase; (sich) to multiply|Die Bakterien **vermehren** sich schnell.|The bacteria multiply quickly.|
+vermehrt|adv|increasingly|Es gibt **vermehrt** Beschwerden.|There are increasingly complaints.|
+mehrheitlich|adv|by a majority|Der Vorschlag wurde **mehrheitlich** angenommen.|The proposal was adopted by a majority.|
+nimmermehr|adv|nevermore|Das tue ich **nimmermehr**!|I'll never do that again!|
+# root=schreiben | theme=Comunicación y lenguaje
+schreiben|v|to write|Ich **schreibe** einen Brief.|I'm writing a letter.|✍️
+die Schreibweise|n|spelling|Die **Schreibweise** ist falsch.|The spelling is wrong.|
+verschreiben|v|to prescribe|Der Arzt hat mir Tabletten **verschrieben**.|The doctor prescribed me tablets.|
+das Schreiben|n|letter; writing|Wir haben Ihr **Schreiben** erhalten.|We've received your letter.|
+der Schreibtisch|n|desk|Das Buch liegt auf dem **Schreibtisch**.|The book is on the desk.|
+die Schrift|n|writing, script; font|Ich kann deine **Schrift** nicht lesen.|I can't read your writing.|
+die Aufschrift|n|inscription, label|Was steht auf der **Aufschrift**?|What does the label say?|
+schriftlich|adj|written, in writing|Bitte antworten Sie **schriftlich**.|Please reply in writing.|
+die Unterschrift|n|signature|Hier fehlt Ihre **Unterschrift**.|Your signature is missing here.|
+unterschreiben|v|to sign|Bitte **unterschreiben** Sie hier.|Please sign here.|
+vorschreiben|v|to prescribe, to dictate|Das Gesetz **schreibt** das **vor**.|The law prescribes it.|
+die Vorschrift|n|regulation, rule|Das ist gegen die **Vorschrift**.|That's against regulations.|
+aufschreiben|v|to write down|**Schreib** dir die Nummer **auf**!|Write down the number!|
+die Überschrift|n|heading, headline|Wie lautet die **Überschrift**?|What's the heading?|
+die Anschrift|n|address|Bitte geben Sie Ihre **Anschrift** an.|Please give your address.|
+abschreiben|v|to copy; to write off|Er hat von mir **abgeschrieben**.|He copied from me.|
+ausschreiben|v|to advertise (job); to write out|Die Stelle wird bald **ausgeschrieben**.|The job will soon be advertised.|
+die Ausschreibung|n|tender; job advertisement|Die Firma gewann die **Ausschreibung**.|The company won the tender.|
+umschreiben|v|to rewrite; to paraphrase|Kannst du den Satz **umschreiben**?|Can you rewrite the sentence?|
+die Rechtschreibung|n|spelling|Achte auf die **Rechtschreibung**!|Mind your spelling!|
+der Kugelschreiber|n|ballpoint pen|Hast du einen **Kugelschreiber**?|Do you have a pen?|🖊️
+# root=lesen | theme=Educación y conocimiento
+lesen|v|to read|Ich **lese** gern Krimis.|I like reading crime novels.|📖
+ablesen|v|to read (off)|Er **liest** den Zählerstand **ab**.|He reads the meter.|
+die Vorlesung|n|lecture|Die **Vorlesung** beginnt um zehn.|The lecture starts at ten.|
+vorlesen|v|to read aloud|Papa **liest** uns eine Geschichte **vor**.|Dad reads us a story.|
+der Leser|n|reader|Die **Leser** lieben das Buch.|Readers love the book.|
+die Leserin|n|reader (female)|Eine **Leserin** hat uns geschrieben.|A reader wrote to us.|
+die Lesung|n|reading (event)|Die Autorin gibt heute eine **Lesung**.|The author is giving a reading today.|
+leserlich|adj|legible|Bitte schreiben Sie **leserlich**.|Please write legibly.|
+auslesen|v|to finish reading; to select|Hast du das Buch schon **ausgelesen**?|Have you finished the book yet?|
+nachlesen|v|to look up, to read up on|Das kannst du im Internet **nachlesen**.|You can read up on it online.|
+verlesen|v|to read out|Die Namen wurden **verlesen**.|The names were read out.|
+die Auslese|n|selection|Das ist eine **Auslese** der besten Texte.|This is a selection of the best texts.|
+die Weinlese|n|grape harvest|Im Herbst ist **Weinlese**.|The grape harvest is in autumn.|🍇
+# root=sterben | theme=Cuerpo y salud
+sterben|v|to die|Er ist letztes Jahr **gestorben**.|He died last year.|
+sterblich|adj|mortal|Alle Menschen sind **sterblich**.|All humans are mortal.|
+das Sterben|n|dying, death|Das **Sterben** der Bienen ist ein Problem.|The dying-off of bees is a problem.|
+aussterben|v|to die out, to become extinct|Die Dinosaurier sind **ausgestorben**.|The dinosaurs died out.|
+unsterblich|adj|immortal|Er hat sich **unsterblich** verliebt.|He fell madly in love.|
+versterben|v|to pass away|Sie ist im Alter von 90 Jahren **verstorben**.|She passed away at the age of 90.|
+# root=wenden | theme=Acciones cotidianas
+wenden|v|to turn; (sich) to turn to|Bitte **wenden** Sie sich an die Information.|Please contact the information desk.|
+die Zuwendung|n|attention, affection; grant|Kinder brauchen viel **Zuwendung**.|Children need a lot of affection.|
+zuwenden|v|to turn towards|Sie **wandte** sich dem Kind **zu**.|She turned to the child.|
+verwenden|v|to use|Welches Programm **verwendest** du?|Which program do you use?|
+die Verwendung|n|use|Die **Verwendung** ist einfach.|It's easy to use.|
+anwenden|v|to apply, to use|Wie **wendet** man diese Regel **an**?|How do you apply this rule?|
+die Anwendung|n|application, use|Die **Anwendung** ist kostenlos.|The application is free.|
+die Wende|n|turn, turning point; the fall of the Wall|Nach der **Wende** zog er nach Berlin.|After the fall of the Wall he moved to Berlin.|
+die Wendung|n|turn; phrase|Die Geschichte nimmt eine neue **Wendung**.|The story takes a new turn.|
+aufwenden|v|to spend, to expend|Er hat viel Zeit dafür **aufgewendet**.|He spent a lot of time on it.|
+der Aufwand|n|effort, expense|Der **Aufwand** lohnt sich nicht.|It's not worth the effort.|
+aufwendig|adj|elaborate, costly|Die Renovierung war sehr **aufwendig**.|The renovation was very costly.|
+einwenden|v|to object|Dagegen ist nichts **einzuwenden**.|There's nothing to object to that.|
+der Einwand|n|objection|Hast du einen **Einwand**?|Do you have an objection?|
+abwenden|v|to turn away; to avert|Sie konnten die Katastrophe **abwenden**.|They were able to avert the disaster.|
+# root=schwarz | theme=Cualidades y descripciones
+schwarz|adj|black|Er trägt einen **schwarzen** Anzug.|He's wearing a black suit.|⚫
+das Schwarz|n|black (colour)|**Schwarz** steht dir gut.|Black suits you.|
+schwärzen|v|to blacken|Die Namen wurden **geschwärzt**.|The names were blacked out.|
+schwarzfahren|v|to dodge the fare|Er wurde beim **Schwarzfahren** erwischt.|He was caught dodging the fare.|
+das Schwarzbrot|n|black bread, rye bread|Ich esse gern **Schwarzbrot**.|I like rye bread.|
+# root=lernen | theme=Educación y conocimiento
+lernen|v|to learn; to study|Ich **lerne** Deutsch.|I'm learning German.|
+erlernen|v|to learn, to acquire|Er hat den Beruf **erlernt**.|He learned the trade.|
+der Lerner|n|learner|Das Buch ist für **Lerner** auf Niveau B1.|The book is for learners at B1 level.|
+verlernen|v|to forget (how to do)|Ich habe mein Französisch **verlernt**.|I've forgotten my French.|
+lernfähig|adj|able to learn|Er ist noch **lernfähig**.|He's still able to learn.|

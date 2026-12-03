@@ -1,0 +1,757 @@
+# Day 6 usage notes
+@ wo
+u: Question word "where" (location). For direction use wohin (where to) and woher (where from). Also a relative adverb: die Stadt, wo ich wohne.
+e: Wo wohnst du? | Where do you live?
+e: Das ist das Café, wo wir uns kennengelernt haben. | That's the café where we met.
+@ woher
+u: Question word "where from"; often split in speech: Wo kommst du her? Also "how (do you know)": Woher weißt du das?
+e: Woher weißt du das? | How do you know that?
+e: Woher hast du das Kleid? | Where did you get the dress?
+@ wohin
+u: Question word "where (to)" for movement; often split: Wo gehst du hin?
+e: Wohin gehst du? | Where are you going?
+e: Wohin mit den Koffern? | Where should the suitcases go?
+@ irgendwo
+u: Adverb "somewhere, anywhere".
+e: Irgendwo habe ich ihn schon gesehen. | I've seen him somewhere before.
+e: Lass uns irgendwo etwas essen. | Let's eat something somewhere.
+@ nirgendwo
+u: Adverb "nowhere, not anywhere" (= nirgends).
+e: Nirgendwo ist es so schön wie zu Hause. | There's no place like home.
+e: Das Buch ist nirgendwo zu finden. | The book can't be found anywhere.
+@ nirgends
+u: Adverb "nowhere" (= nirgendwo).
+e: Ich habe ihn nirgends gesehen. | I didn't see him anywhere.
+e: Nirgends gibt es so gutes Brot. | Nowhere is there such good bread.
+@ ueberallhin
+u: Adverb "everywhere (to)" for movement.
+e: Ich nehme mein Handy überallhin mit. | I take my phone everywhere.
+e: Die Zeitung wird überallhin geliefert. | The newspaper is delivered everywhere.
+@ womit
+u: Question word / relative adverb "with what" (replaces mit + was).
+e: Womit fährst du zur Arbeit? | How do you get to work?
+e: Das ist es, womit ich nicht gerechnet habe. | That's what I didn't expect.
+@ worueber
+u: Question word / relative adverb "about what" (replaces über + was).
+e: Worüber hast du dich so gefreut? | What were you so happy about?
+e: Es gibt nichts, worüber ich mich beschweren kann. | There's nothing I can complain about.
+@ woran
+u: Question word / relative adverb "of what, on what" (replaces an + was).
+e: Woran erkennst du ihn? | How do you recognise him?
+e: Woran liegt das? | What's the reason for that?
+@ worauf
+u: Question word / relative adverb "on what, for what" (replaces auf + was).
+e: Worauf freust du dich am meisten? | What are you looking forward to most?
+e: Das ist alles, worauf es ankommt. | That's all that matters.
+@ wovon
+u: Question word / relative adverb "of what, from what" (replaces von + was).
+e: Wovon lebt er? | What does he live on?
+e: Wovon sprichst du? | What are you talking about?
+@ wozu
+u: Question word "what for, why" (purpose); relative "for which".
+e: Wozu soll das gut sein? | What's that supposed to be good for?
+e: Wozu die Eile? | Why the hurry?
+@ welcher
+u: Question word "which", declined like dieser (welcher, welche, welches). Also colloquially "some" (Hast du Geld? – Ja, ich habe welches).
+e: Welche Farbe magst du? | Which colour do you like?
+e: Brauchst du Eier? Ich habe noch welche. | Do you need eggs? I've still got some.
+@ irgendwelcher
+u: "Some, any (at all)", declined like welcher, mostly plural: irgendwelche Probleme.
+e: Gibt es irgendwelche Probleme? | Are there any problems?
+e: Er erzählt irgendwelche Geschichten. | He's telling some stories or other.
+@ manch
+u: "Some, many a", declined like dieser (mancher, manche, manches). Plural manche = some (people/things).
+e: Mancher hat es schon versucht. | Many a person has tried.
+e: Manche Tage sind schwer. | Some days are hard.
+@ leben
+u: Regular verb "to live, to be alive". "Leben in" = to live in (a country, city); for one's address wohnen is more usual. "Von etwas leben" = to live on/off.
+e: Lebt dein Großvater noch? | Is your grandfather still alive?
+e: Wir leben von meinem Gehalt. | We live on my salary.
+@ leben-noun
+u: Neuter noun "life" (plural Leben). "Ums Leben kommen" = to die; "am Leben" = alive.
+e: Er kam bei einem Unfall ums Leben. | He died in an accident.
+e: So ist das Leben. | That's life.
+@ erleben
+u: Inseparable verb "to experience, to live to see".
+e: So etwas habe ich noch nie erlebt. | I've never experienced anything like it.
+e: Er hat den Krieg erlebt. | He lived through the war.
+@ erlebnis
+u: Neuter noun "experience, adventure" (plural Erlebnisse). For professional experience use Erfahrung.
+e: Die Reise war ein unvergessliches Erlebnis. | The trip was an unforgettable experience.
+e: Erzähl mir von deinen Erlebnissen! | Tell me about your adventures!
+@ ueberleben
+u: Inseparable verb "to survive".
+e: Nur zwei Menschen überlebten den Absturz. | Only two people survived the crash.
+e: Die Pflanze hat den Winter überlebt. | The plant survived the winter.
+@ ueberlebend
+u: Participle/adjective "surviving".
+e: Die überlebenden Tiere wurden versorgt. | The surviving animals were taken care of.
+e: Er ist das einzige überlebende Kind. | He's the only surviving child.
+@ ueberlebende
+u: Noun (declined like an adjective) "survivor": der/die Überlebende, ein Überlebender.
+e: Die Überlebenden erzählten von der Katastrophe. | The survivors told of the disaster.
+e: Sie ist eine Überlebende des Holocaust. | She's a Holocaust survivor.
+@ ueberleben-noun
+u: Neuter noun "survival".
+e: Es geht ums Überleben. | It's a matter of survival.
+e: Das Überleben der Firma ist gesichert. | The company's survival is secured.
+@ lebend
+u: Adjective "living, alive" (only attributive or adverbial).
+e: Das ist die größte lebende Spinne. | That's the largest living spider.
+e: Der Hund wurde lebend gefunden. | The dog was found alive.
+@ lebendig
+u: Adjective "alive; lively, vivid".
+e: Ist der Fisch noch lebendig? | Is the fish still alive?
+e: Sie erzählt sehr lebendig. | She tells stories very vividly.
+@ lebensmittel
+u: Neuter noun "food(stuff), groceries", mostly plural (die Lebensmittel).
+e: Im Supermarkt kaufe ich Lebensmittel. | I buy groceries at the supermarket.
+e: Werft keine Lebensmittel weg! | Don't throw food away!
+@ lebenslauf
+u: Masculine noun "CV, résumé".
+e: Mein Lebenslauf ist zwei Seiten lang. | My CV is two pages long.
+e: Bitte aktualisieren Sie Ihren Lebenslauf. | Please update your CV.
+@ lebenslang
+u: Adjective/adverb "lifelong, for life". "Lebenslänglich" = life sentence.
+e: Sie sind lebenslang befreundet. | They've been friends for life.
+e: Lernen ist ein lebenslanger Prozess. | Learning is a lifelong process.
+@ lebensraum
+u: Masculine noun "habitat; living space".
+e: Der Eisbär verliert seinen Lebensraum. | The polar bear is losing its habitat.
+e: In der Stadt ist Lebensraum knapp. | Living space is scarce in the city.
+@ lebensqualitaet
+u: Feminine noun "quality of life".
+e: Ein Garten erhöht die Lebensqualität. | A garden improves the quality of life.
+e: Lärm mindert die Lebensqualität. | Noise lowers the quality of life.
+@ lebensweise
+u: Feminine noun "way of life, lifestyle".
+e: Die Lebensweise auf dem Land ist anders. | The way of life in the country is different.
+e: Eine vegane Lebensweise ist im Trend. | A vegan lifestyle is in fashion.
+@ lebewesen
+u: Neuter noun "living being, creature, organism".
+e: Der Mensch ist ein soziales Lebewesen. | Humans are social beings.
+e: Auf dem Mars gibt es keine Lebewesen. | There are no living things on Mars.
+@ zusammenleben
+u: Neuter noun "living together, coexistence"; the verb zusammenleben (separable) = to live together.
+e: Seit zwei Jahren leben wir zusammen. | We've been living together for two years.
+e: Das Zusammenleben der Kulturen ist nicht immer leicht. | Coexistence of cultures isn't always easy.
+@ privatleben
+u: Neuter noun "private life".
+e: Sie trennt Beruf und Privatleben. | She keeps her work and private life separate.
+e: Die Presse interessiert sich für sein Privatleben. | The press is interested in his private life.
+@ lebensstil
+u: Masculine noun "lifestyle".
+e: Sein Lebensstil ist sehr teuer. | His lifestyle is very expensive.
+e: Ein gesunder Lebensstil schützt das Herz. | A healthy lifestyle protects the heart.
+@ lebensunterhalt
+u: Masculine noun "living, livelihood". "Den Lebensunterhalt verdienen" = to earn a living.
+e: Sie verdient ihren Lebensunterhalt als Kellnerin. | She earns her living as a waitress.
+e: Der Lebensunterhalt in München ist teuer. | The cost of living in Munich is high.
+@ lebensgefahr
+u: Feminine noun "mortal danger, danger to life". "Außer Lebensgefahr" = out of danger.
+e: Achtung, Lebensgefahr! | Danger of death!
+e: Er schwebt in Lebensgefahr. | His life is in danger.
+@ lebensgefaehrlich
+u: Adjective "life-threatening, extremely dangerous".
+e: Er wurde lebensgefährlich verletzt. | He was critically injured.
+e: Das Eis ist lebensgefährlich dünn. | The ice is dangerously thin.
+@ lebenserwartung
+u: Feminine noun "life expectancy".
+e: Frauen haben eine höhere Lebenserwartung. | Women have a higher life expectancy.
+e: Die Lebenserwartung liegt bei 81 Jahren. | Life expectancy is 81 years.
+@ beleben
+u: Inseparable verb "to liven up, to revive, to stimulate".
+e: Die Musik belebt die Party. | The music livens up the party.
+e: Der Tourismus belebt die Wirtschaft. | Tourism stimulates the economy.
+@ frau
+u: Feminine noun "woman; wife; Mrs/Ms" (Frau Müller). "Meine Frau" = my wife.
+e: Guten Tag, Frau Schmidt! | Good morning, Ms Schmidt!
+e: Meine Frau ist Ärztin. | My wife is a doctor.
+@ ehefrau
+u: Feminine noun "wife" (formal; in speech: meine Frau).
+e: Er lebt mit seiner Ehefrau in Bonn. | He lives with his wife in Bonn.
+e: Die Ehefrau des Präsidenten war auch da. | The president's wife was there too.
+@ hausfrau
+u: Feminine noun "housewife". Male: Hausmann.
+e: Sie ist Hausfrau und Mutter. | She's a housewife and mother.
+e: Er ist seit einem Jahr Hausmann. | He's been a house husband for a year.
+@ fraeulein
+u: Neuter noun "Miss, young lady" (dated; today considered old-fashioned or condescending). Grammatically neuter because of -lein.
+e: Früher sagte man „Fräulein“ zur Kellnerin. | People used to call the waitress "Fräulein".
+e: Na, mein Fräulein, was willst du? | Well, young lady, what do you want?
+@ jungfrau
+u: Feminine noun "virgin; Virgo (zodiac)". The Jungfrau is also a famous Swiss mountain.
+e: Wir fahren auf das Jungfraujoch. | We're going up to the Jungfraujoch.
+e: Mein Sternzeichen ist Jungfrau. | My star sign is Virgo.
+@ putzfrau
+u: Feminine noun "cleaning lady". Today often Reinigungskraft.
+e: Wir haben eine Putzfrau. | We have a cleaner.
+e: Die Putzfrau hat den Boden gewischt. | The cleaning lady mopped the floor.
+@ frauenquote
+u: Feminine noun "quota for women".
+e: Die Partei hat eine Frauenquote von 50 Prozent. | The party has a 50 percent quota for women.
+e: Die Frauenquote ist umstritten. | The women's quota is controversial.
+@ kind
+u: Neuter noun "child" (plural Kinder). "Von Kind an" = since childhood; "Kinder!" as an exclamation.
+e: Wie viele Kinder haben Sie? | How many children do you have?
+e: Ich kenne sie von Kind an. | I've known her since childhood.
+@ kindheit
+u: Feminine noun "childhood".
+e: In meiner Kindheit wohnten wir auf dem Land. | In my childhood we lived in the country.
+e: Er spricht oft von seiner Kindheit. | He often talks about his childhood.
+@ kindergarten
+u: Masculine noun "nursery school, kindergarten" (age 3–6 in Germany).
+e: Im Kindergarten lernen die Kinder singen. | At nursery the children learn to sing.
+e: Sie arbeitet als Erzieherin im Kindergarten. | She works as a nursery teacher.
+@ kleinkind
+u: Neuter noun "toddler, small child".
+e: Kleinkinder brauchen viel Schlaf. | Toddlers need a lot of sleep.
+e: Für Kleinkinder ist der Eintritt frei. | Admission is free for small children.
+@ kinderwagen
+u: Masculine noun "pram, pushchair".
+e: Darf ich mit dem Kinderwagen in den Bus? | Can I get on the bus with the pram?
+e: Das Baby schläft im Kinderwagen. | The baby is sleeping in the pram.
+@ kindisch
+u: Adjective "childish" (negative). For positive "childlike" use kindlich.
+e: Das ist doch kindisch! | That's childish!
+e: Er benimmt sich kindisch. | He's behaving childishly.
+@ kindlich
+u: Adjective "childlike; child's" (neutral or positive).
+e: Sie hat ein kindliches Gesicht. | She has a childlike face.
+e: Er hat sich seine kindliche Neugier bewahrt. | He has kept his childlike curiosity.
+@ kindergeld
+u: Neuter noun "child benefit" (state payment to parents).
+e: Wir beantragen Kindergeld. | We're applying for child benefit.
+e: Das Kindergeld wird monatlich gezahlt. | Child benefit is paid monthly.
+@ kita
+u: Feminine noun "day nursery, daycare" (short for Kindertagesstätte).
+e: Die Kita schließt um 17 Uhr. | The daycare closes at 5 pm.
+e: Wir haben keinen Kitaplatz bekommen. | We didn't get a place at the daycare.
+@ kinderbetreuung
+u: Feminine noun "childcare".
+e: Die Firma bietet Kinderbetreuung an. | The company offers childcare.
+e: Die Kinderbetreuung kostet 300 Euro im Monat. | Childcare costs 300 euros a month.
+@ kinderzimmer
+u: Neuter noun "children's room, nursery".
+e: Räum dein Kinderzimmer auf! | Tidy your room!
+e: Das Kinderzimmer ist blau gestrichen. | The children's room is painted blue.
+@ kinderlos
+u: Adjective "childless".
+e: Viele Paare bleiben kinderlos. | Many couples remain childless.
+e: Sie ist verheiratet und kinderlos. | She's married with no children.
+@ enkelkind
+u: Neuter noun "grandchild".
+e: Die Großeltern lieben ihre Enkelkinder. | The grandparents love their grandchildren.
+e: Sie hat ihr erstes Enkelkind bekommen. | She's had her first grandchild.
+@ enkel
+u: Masculine noun "grandson; grandchild" (plural Enkel).
+e: Opa spielt mit seinem Enkel Fußball. | Grandpa plays football with his grandson.
+e: Wie viele Enkel hast du? | How many grandchildren do you have?
+@ enkelin
+u: Feminine noun "granddaughter".
+e: Meine Enkelin ist drei Jahre alt. | My granddaughter is three.
+e: Die Enkelin hat Oma ein Bild gemalt. | The granddaughter painted Grandma a picture.
+@ heute
+u: Adverb "today; nowadays". "Heute Abend" = this evening; "bis heute" = to this day.
+e: Was machst du heute Abend? | What are you doing this evening?
+e: Das gilt bis heute. | That still applies today.
+@ heutig
+u: Adjective "today's, present-day", only before nouns.
+e: Die heutige Sitzung fällt aus. | Today's meeting is cancelled.
+e: Bis zum heutigen Tag ist das ein Rätsel. | To this day it's a mystery.
+@ heutzutage
+u: Adverb "nowadays, these days".
+e: Heutzutage kauft man viel online. | Nowadays people buy a lot online.
+e: Das ist heutzutage nicht mehr üblich. | That's no longer common these days.
+@ nun
+u: Adverb "now; well" (slightly more formal than jetzt). At the start of a sentence: "Nun, ..." = well, ...; "von nun an" = from now on.
+e: Von nun an wird alles anders. | From now on everything will be different.
+e: Nun, was sagst du dazu? | Well, what do you say to that?
+@ nunmehr
+u: Formal adverb "now, henceforth".
+e: Die Firma hat nunmehr 500 Mitarbeiter. | The company now has 500 employees.
+e: Das Gesetz gilt nunmehr für alle. | The law now applies to everyone.
+@ wenig
+u: "Little, not much" (wenig Zeit); plural wenige = few. "Ein wenig" = a little; "zu wenig" = too little.
+e: Ich habe zu wenig geschlafen. | I didn't sleep enough.
+e: Nur wenige Leute kamen. | Only a few people came.
+@ wenigstens
+u: Adverb "at least" (= mindestens for numbers, but also "at least" in the sense of consolation).
+e: Wenigstens regnet es nicht. | At least it's not raining.
+e: Iss wenigstens etwas! | At least eat something!
+@ weniger
+u: Comparative of wenig: "less, fewer"; in maths "minus". "Mehr oder weniger" = more or less.
+e: Das ist mehr oder weniger richtig. | That's more or less right.
+e: Zehn weniger drei ist sieben. | Ten minus three is seven.
+@ mindestens
+u: Adverb "at least" (with numbers and amounts).
+e: Ich habe mindestens zehnmal angerufen. | I called at least ten times.
+e: Man muss mindestens 18 sein. | You have to be at least 18.
+@ mindest
+u: Adjective "least, slightest", mostly in "das Mindeste" and "nicht im Mindesten" (not in the least).
+e: Das interessiert mich nicht im Mindesten. | That doesn't interest me in the least.
+e: Der Mindestlohn ist gestiegen. | The minimum wage has risen.
+@ minder
+u: Adjective "lesser, inferior" (formal), and adverb "less" in "mehr oder minder".
+e: Das ist eine Ware minderer Qualität. | That's an inferior product.
+e: Alle waren mehr oder minder zufrieden. | Everyone was more or less satisfied.
+@ minderheit
+u: Feminine noun "minority".
+e: Die Partei schützt die Rechte von Minderheiten. | The party protects the rights of minorities.
+e: Wir sind in der Minderheit. | We're in the minority.
+@ vermindern
+u: Regular verb "to reduce, to lessen" (formal; = verringern).
+e: Der Helm vermindert das Risiko. | The helmet reduces the risk.
+e: Die Sicht war stark vermindert. | Visibility was greatly reduced.
+@ wissen
+u: Irregular verb "to know (a fact)": weiß, weißt, weiß; wusste, gewusst. For knowing people or places use kennen. Often followed by a clause: Ich weiß, dass ...
+e: Weißt du, wie spät es ist? | Do you know what time it is?
+e: Ich wusste das nicht. | I didn't know that.
+@ wissen-noun
+u: Neuter noun "knowledge". "Meines Wissens" = to my knowledge; "nach bestem Wissen" = to the best of one's knowledge.
+e: Meines Wissens ist er verheiratet. | As far as I know, he's married.
+e: Wissen ist Macht. | Knowledge is power.
+@ wissenschaft
+u: Feminine noun "science, scholarship" (includes humanities). "Wissenschaft und Forschung" = science and research.
+e: Sie hat ihr Leben der Wissenschaft gewidmet. | She devoted her life to science.
+e: Das ist eine Wissenschaft für sich. | That's a science in itself.
+@ wissenschaftlich
+u: Adjective "scientific, academic".
+e: Er ist wissenschaftlicher Mitarbeiter an der Uni. | He's a research assistant at the university.
+e: Gibt es dafür wissenschaftliche Beweise? | Is there scientific evidence for that?
+@ wissenschaftler
+u: Masculine noun "scientist, academic, researcher" (feminine Wissenschaftlerin).
+e: Die Wissenschaftlerin hat einen Preis gewonnen. | The scientist won a prize.
+e: Wissenschaftler warnen vor dem Klimawandel. | Scientists warn of climate change.
+@ naturwissenschaft
+u: Feminine noun "natural science" (physics, chemistry, biology).
+e: In Naturwissenschaften war ich immer gut. | I was always good at science.
+e: Sie unterrichtet Naturwissenschaften. | She teaches science.
+@ naturwissenschaftlich
+u: Adjective "scientific (natural sciences)".
+e: Er hat einen naturwissenschaftlichen Hintergrund. | He has a science background.
+e: Das ist naturwissenschaftlich nicht erklärbar. | That can't be explained scientifically.
+@ sozialwissenschaft
+u: Feminine noun "social science" (usually plural).
+e: Soziologie ist eine Sozialwissenschaft. | Sociology is a social science.
+e: Sie forscht in den Sozialwissenschaften. | She does research in the social sciences.
+@ geisteswissenschaft
+u: Feminine noun "humanities" (usually plural).
+e: Er hat Geisteswissenschaften studiert. | He studied humanities.
+e: Philosophie ist eine Geisteswissenschaft. | Philosophy is one of the humanities.
+@ wirtschaftswissenschaft
+u: Feminine noun "economics" (usually plural).
+e: Sie ist Professorin für Wirtschaftswissenschaften. | She's a professor of economics.
+e: Wirtschaftswissenschaften sind ein beliebtes Fach. | Economics is a popular subject.
+@ fachwissen
+u: Neuter noun "specialist knowledge, expertise".
+e: Ihm fehlt das nötige Fachwissen. | He lacks the necessary expertise.
+e: Sie teilt ihr Fachwissen gern. | She likes sharing her expertise.
+@ gewiss
+u: Adjective/adverb "certain, sure; certainly". "Ein gewisser Herr Müller" = a certain Mr Müller.
+e: Ein gewisser Herr Weber hat angerufen. | A certain Mr Weber called.
+e: Er kommt gewiss. | He's sure to come.
+@ gewissheit
+u: Feminine noun "certainty".
+e: Ich will Gewissheit haben. | I want to be certain.
+e: Mit Gewissheit kann man das nicht sagen. | You can't say that with certainty.
+@ ungewiss
+u: Adjective "uncertain".
+e: Es ist ungewiss, ob das Konzert stattfindet. | It's uncertain whether the concert will take place.
+e: Er lebt in ungewissen Verhältnissen. | He lives in uncertain circumstances.
+@ gewissermassen
+u: Adverb "so to speak, to some extent".
+e: Er ist gewissermaßen mein Mentor. | He's my mentor, so to speak.
+e: Das war gewissermaßen meine Schuld. | That was my fault to some extent.
+@ gewissen
+u: Neuter noun "conscience". "Ein schlechtes/gutes Gewissen haben" = to have a guilty/clear conscience.
+e: Ich habe ein reines Gewissen. | My conscience is clear.
+e: Er hat kein Gewissen. | He has no conscience.
+@ gewissenhaft
+u: Adjective "conscientious, meticulous".
+e: Er ist ein gewissenhafter Arbeiter. | He's a conscientious worker.
+e: Die Daten wurden gewissenhaft geprüft. | The data was carefully checked.
+@ unwissend
+u: Adjective "ignorant, unknowing".
+e: Er tat so, als wäre er unwissend. | He acted as if he didn't know anything.
+e: Unwissende Kunden werden oft betrogen. | Ignorant customers are often cheated.
+@ unwissenheit
+u: Feminine noun "ignorance".
+e: Das war reine Unwissenheit. | That was sheer ignorance.
+e: Aus Unwissenheit hat er falsch gehandelt. | He acted wrongly out of ignorance.
+@ bewusst
+u: Adjective "conscious, deliberate; aware". "Sich (dat.) einer Sache bewusst sein" = to be aware of something.
+e: Ich bin mir des Risikos bewusst. | I'm aware of the risk.
+e: Sie ernährt sich sehr bewusst. | She eats very consciously.
+@ bewusstsein
+u: Neuter noun "consciousness; awareness".
+e: Er kam wieder zu Bewusstsein. | He regained consciousness.
+e: Das Bewusstsein für Umwelt wächst. | Environmental awareness is growing.
+@ unbewusst
+u: Adjective/adverb "unconscious(ly), subconscious".
+e: Er hat sie unbewusst gekränkt. | He hurt her feelings without realising.
+e: Das ist ein unbewusster Prozess. | That's an unconscious process.
+@ witz
+u: Masculine noun "joke; wit". "Das ist doch ein Witz!" = you've got to be joking!; "Der Witz an der Sache ist ..." = the funny thing is ...
+e: Das ist doch ein Witz! | You've got to be kidding!
+e: Er erzählt gern Witze. | He likes telling jokes.
+@ witzig
+u: Adjective "funny, witty".
+e: Was ist daran so witzig? | What's so funny about that?
+e: Sie ist sehr witzig. | She's very witty.
+@ moegen
+u: Modal/irregular verb "to like": mag, magst, mag; mochte, gemocht. The subjunctive möchte = would like (polite request).
+e: Ich möchte einen Kaffee, bitte. | I'd like a coffee, please.
+e: Magst du Hunde? | Do you like dogs?
+@ moeglich
+u: Adjective "possible". "So bald wie möglich" = as soon as possible; "alles Mögliche" = all sorts of things.
+e: Komm so schnell wie möglich! | Come as quickly as possible!
+e: Wir haben alles Mögliche versucht. | We tried all sorts of things.
+@ unmoeglich
+u: Adjective "impossible; outrageous".
+e: Er hat sich unmöglich benommen. | He behaved outrageously.
+e: Es ist unmöglich, alles zu wissen. | It's impossible to know everything.
+@ moeglichkeit
+u: Feminine noun "possibility, opportunity, option".
+e: Hast du die Möglichkeit, früher zu kommen? | Is it possible for you to come earlier?
+e: Nach Möglichkeit bitte bar zahlen. | Please pay in cash if possible.
+@ moeglicherweise
+u: Adverb "possibly, perhaps".
+e: Möglicherweise komme ich später. | I might come later.
+e: Das ist möglicherweise ein Fehler. | That may be a mistake.
+@ moeglichst
+u: Adverb "as ... as possible" (möglichst bald) or "if possible".
+e: Bitte antworten Sie möglichst bald. | Please reply as soon as possible.
+e: Wir suchen eine möglichst große Wohnung. | We're looking for as big a flat as possible.
+@ ermoeglichen
+u: Inseparable verb "to make possible, to enable" (dative person + accusative).
+e: Das Internet ermöglicht Arbeit von zu Hause. | The internet makes working from home possible.
+e: Seine Eltern ermöglichten ihm ein Studium. | His parents enabled him to go to university.
+@ vermoegen
+u: Neuter noun "fortune, wealth, assets". "Ein Vermögen kosten" = to cost a fortune.
+e: Das Auto hat ein Vermögen gekostet. | The car cost a fortune.
+e: Sie hat ihr Vermögen gespendet. | She donated her fortune.
+@ vermoegen-verb
+u: Irregular verb "to be able to" (formal, literary; vermag, vermochte) + zu-infinitive.
+e: Ich vermag es nicht zu sagen. | I can't say.
+e: Nur wenige vermögen das. | Only a few are capable of that.
+@ nehmen
+u: Irregular verb "to take": nimmt, nahm, genommen. In shops/restaurants "Ich nehme ..." = I'll have ...; "den Bus nehmen" = to take the bus.
+e: Ich nehme die Suppe. | I'll have the soup.
+e: Nimm dir ruhig noch ein Stück! | Go on, have another piece!
+@ zuruecknehmen
+u: Separable verb "to take back; to withdraw".
+e: Der Laden nimmt die Ware zurück. | The shop takes the goods back.
+e: Nimm das sofort zurück! | Take that back right now!
+@ hinnehmen
+u: Separable verb "to accept, to put up with, to tolerate".
+e: Das nehme ich nicht einfach so hin. | I won't just accept that.
+e: Wir müssen die Niederlage hinnehmen. | We have to accept the defeat.
+@ wegnehmen
+u: Separable verb "to take away" (dative person + accusative).
+e: Nimm ihm nicht das Spielzeug weg! | Don't take his toy away from him!
+e: Das Regal nimmt viel Platz weg. | The shelf takes up a lot of space.
+@ uebernehmen
+u: Inseparable irregular verb "to take over, to take on, to assume"; sich übernehmen = to overdo it.
+e: Ich übernehme die Verantwortung. | I'll take responsibility.
+e: Übernimm dich nicht! | Don't overdo it!
+@ uebernahme
+u: Feminine noun "takeover, acceptance (of costs, responsibility)".
+e: Die Übernahme der Kosten ist geklärt. | It's been agreed who will cover the costs.
+e: Die feindliche Übernahme scheiterte. | The hostile takeover failed.
+@ aufnehmen
+u: Separable verb "to record; to take in, to admit; to take up (contact, work)".
+e: Wir nehmen Kontakt mit Ihnen auf. | We'll get in touch with you.
+e: Die Familie hat den Flüchtling aufgenommen. | The family took in the refugee.
+@ aufnahme
+u: Feminine noun "recording; photo; admission; reception".
+e: Die Aufnahme in den Verein kostet nichts. | Joining the club is free.
+e: Das ist eine Aufnahme von 1960. | That's a recording from 1960.
+@ annehmen
+u: Separable verb "to accept; to assume"; sich (+ genitive) annehmen = to take care of.
+e: Ich nehme an, du hast Hunger. | I assume you're hungry.
+e: Sie hat die Einladung angenommen. | She accepted the invitation.
+@ annahme
+u: Feminine noun "assumption; acceptance".
+e: Ich gehe von der Annahme aus, dass er kommt. | I'm working on the assumption that he'll come.
+e: Die Annahme des Pakets wurde verweigert. | Acceptance of the parcel was refused.
+@ einnehmen
+u: Separable verb "to take (medicine); to earn, to take in (money); to occupy (a position, place)".
+e: Die Stadt nimmt viel durch Steuern ein. | The city takes in a lot through taxes.
+e: Bitte nehmen Sie Ihre Plätze ein. | Please take your seats.
+@ einnahme
+u: Feminine noun "income, revenue (usually plural); taking (medicine)".
+e: Die Einnahme der Tabletten ist wichtig. | Taking the tablets is important.
+e: Einnahmen und Ausgaben müssen stimmen. | Income and expenditure must balance.
+@ zunehmen
+u: Separable verb "to increase; to put on weight". Opposite: abnehmen.
+e: Der Verkehr nimmt ständig zu. | The traffic keeps increasing.
+e: Im Winter nehme ich immer zu. | I always put on weight in winter.
+@ zunehmend
+u: Adjective/adverb "increasing(ly)".
+e: Er wird zunehmend nervös. | He's getting increasingly nervous.
+e: Es gibt zunehmende Kritik. | There's growing criticism.
+@ zunahme
+u: Feminine noun "increase" (an + dative).
+e: Wir sehen eine Zunahme der Kosten. | We're seeing an increase in costs.
+e: Die Zunahme an Touristen ist enorm. | The increase in tourists is enormous.
+@ abnehmen
+u: Separable verb "to lose weight; to decrease; to take off/down; to answer (phone)"; "jemandem etwas abnehmen" = to take something off someone's hands, to believe someone.
+e: Kannst du bitte abnehmen? | Can you answer the phone, please?
+e: Das nehme ich dir nicht ab. | I don't buy that.
+@ abnahme
+u: Feminine noun "decrease, loss; acceptance (of work), inspection".
+e: Die Abnahme der Wohnung ist morgen. | The flat handover inspection is tomorrow.
+e: Es gibt eine deutliche Abnahme der Besucher. | There's a clear decrease in visitors.
+@ teilnehmen
+u: Separable irregular verb "to take part, to participate" (an + dative).
+e: Wie viele Leute nehmen teil? | How many people are taking part?
+e: Er hat an der Konferenz teilgenommen. | He attended the conference.
+@ teilnehmend
+u: Participle/adjective "participating".
+e: Die teilnehmenden Schulen bekommen Geld. | The participating schools receive money.
+e: Alle teilnehmenden Personen müssen sich anmelden. | All participants must register.
+@ teilnehmer
+u: Masculine noun "participant" (feminine Teilnehmerin).
+e: Die Teilnehmer stellen sich vor. | The participants introduce themselves.
+e: Die Zahl der Teilnehmer ist begrenzt. | The number of participants is limited.
+@ teilnahme
+u: Feminine noun "participation, attendance; sympathy".
+e: Die Teilnahme ist Pflicht. | Attendance is compulsory.
+e: Herzliche Teilnahme zum Tod Ihrer Mutter. | Deepest sympathy on the death of your mother.
+@ mitnehmen
+u: Separable verb "to take along, to give a lift; to take away (food)". "Zum Mitnehmen" = to take away.
+e: Zum Mitnehmen, bitte. | To take away, please.
+e: Die Nachricht hat ihn sehr mitgenommen. | The news really affected him.
+@ angenehm
+u: Adjective "pleasant, agreeable". "Angenehm!" = pleased to meet you (old-fashioned).
+e: Angenehme Reise! | Have a pleasant journey!
+e: Das Wasser hat eine angenehme Temperatur. | The water is at a pleasant temperature.
+@ unangenehm
+u: Adjective "unpleasant; embarrassing". "Das ist mir unangenehm" = that embarrasses me.
+e: Ein unangenehmer Geruch kommt aus der Küche. | An unpleasant smell is coming from the kitchen.
+e: Die Frage war ihm unangenehm. | The question embarrassed him.
+@ wahrnehmen
+u: Separable irregular verb "to perceive, to notice; to take (an opportunity), to keep (an appointment)".
+e: Ich nehme den Termin wahr. | I'll keep the appointment.
+e: Er nimmt seine Umwelt kaum wahr. | He hardly notices his surroundings.
+@ wahrnehmung
+u: Feminine noun "perception; exercise (of rights, interests)".
+e: Unsere Wahrnehmung kann uns täuschen. | Our perception can deceive us.
+e: Er kümmert sich um die Wahrnehmung ihrer Interessen. | He looks after their interests.
+@ ausnehmen
+u: Separable verb "to except, to exclude; to gut (fish); to fleece (coll.)".
+e: Alle müssen helfen, niemand ist ausgenommen. | Everyone has to help; nobody is exempt.
+e: Er hat den Fisch ausgenommen. | He gutted the fish.
+@ ausnahme
+u: Feminine noun "exception". "Mit Ausnahme von" = with the exception of.
+e: Mit Ausnahme von Montag ist das Museum geöffnet. | The museum is open except on Mondays.
+e: Das ist die Ausnahme, nicht die Regel. | That's the exception, not the rule.
+@ ausnahmsweise
+u: Adverb "as an exception, just this once".
+e: Ausnahmsweise darfst du heute fernsehen. | Just this once you can watch TV today.
+e: Er war ausnahmsweise pünktlich. | For once he was on time.
+@ vornehmen
+u: Separable verb "sich (dat.) etwas vornehmen" = to resolve, to plan; also "to carry out" (formal: eine Änderung vornehmen).
+e: Für das neue Jahr habe ich mir vorgenommen, mehr zu lesen. | I've resolved to read more in the new year.
+e: Wir nehmen einige Änderungen vor. | We're making some changes.
+@ vornehm
+u: Adjective "elegant, posh, distinguished".
+e: Er spricht sehr vornehm. | He speaks very posh.
+e: Das ist ein vornehmes Hotel. | That's an elegant hotel.
+@ unternehmen
+u: Neuter noun "company, business, enterprise".
+e: Er hat ein eigenes Unternehmen gegründet. | He founded his own company.
+e: Das Unternehmen beschäftigt 300 Leute. | The business employs 300 people.
+@ unternehmen-verb
+u: Inseparable irregular verb "to do, to undertake; to take (action)". "Etwas unternehmen gegen" = to do something about.
+e: Wir müssen etwas dagegen unternehmen. | We must do something about it.
+e: Lass uns heute etwas unternehmen! | Let's do something today!
+@ unternehmer
+u: Masculine noun "entrepreneur, business owner" (feminine Unternehmerin).
+e: Sie ist eine erfolgreiche Unternehmerin. | She's a successful entrepreneur.
+e: Viele Unternehmer klagen über Bürokratie. | Many business owners complain about bureaucracy.
+@ arbeitnehmer
+u: Masculine noun "employee" (feminine Arbeitnehmerin). Opposite: Arbeitgeber.
+e: Arbeitnehmer haben ein Recht auf Urlaub. | Employees have a right to holidays.
+e: Die Arbeitnehmerin hat gekündigt. | The employee resigned.
+@ festnehmen
+u: Separable irregular verb "to arrest, to detain".
+e: Zwei Verdächtige wurden festgenommen. | Two suspects were arrested.
+e: Die Polizei nahm ihn am Flughafen fest. | The police arrested him at the airport.
+@ festnahme
+u: Feminine noun "arrest".
+e: Bei der Festnahme leistete er Widerstand. | He resisted arrest.
+e: Die Polizei meldet drei Festnahmen. | The police report three arrests.
+@ entnehmen
+u: Inseparable irregular verb "to take from; to gather (from a text)" + dative.
+e: Bitte entnehmen Sie die Details dem Anhang. | Please find the details in the attachment.
+e: Der Arzt entnahm eine Blutprobe. | The doctor took a blood sample.
+@ massnahme
+u: Feminine noun "measure, step" (actions taken). "Maßnahmen ergreifen" = to take measures.
+e: Wir müssen Maßnahmen ergreifen. | We must take measures.
+e: Die Maßnahmen gegen das Virus wirken. | The measures against the virus are working.
+@ genehmigen
+u: Inseparable verb "to approve, to authorise, to permit". "Sich (dat.) etwas genehmigen" = to treat oneself.
+e: Ich genehmige mir ein Bier. | I'm treating myself to a beer.
+e: Der Urlaub wurde genehmigt. | The leave was approved.
+@ genehmigung
+u: Feminine noun "permit, approval, licence".
+e: Er hat keine Arbeitsgenehmigung. | He doesn't have a work permit.
+e: Wir warten auf die Genehmigung. | We're waiting for approval.
+@ benehmen
+u: Inseparable reflexive verb "sich benehmen" = to behave.
+e: Die Kinder haben sich gut benommen. | The children behaved well.
+e: Er benimmt sich wie ein Kind. | He's behaving like a child.
+@ benehmen-noun
+u: Neuter noun "behaviour, manners".
+e: Er hat kein Benehmen. | He has no manners.
+e: Gutes Benehmen ist wichtig. | Good manners are important.
+@ vernehmen
+u: Inseparable irregular verb "to question, to interrogate (police, court); to hear (literary)".
+e: Die Polizei vernahm den Verdächtigen. | The police questioned the suspect.
+e: Wie wir vernommen haben, ziehen Sie um. | We hear you're moving.
+@ vernehmung
+u: Feminine noun "questioning, interrogation, examination (of witnesses)".
+e: Bei der Vernehmung schwieg er. | He remained silent during questioning.
+e: Die Vernehmung der Zeugen beginnt morgen. | The examination of witnesses begins tomorrow.
+@ ruecknahme
+u: Feminine noun "taking back, return; withdrawal".
+e: Die Rücknahme ist nur mit Kassenbon möglich. | Returns are only possible with a receipt.
+e: Sie forderten die Rücknahme des Gesetzes. | They demanded the withdrawal of the law.
+@ wuerde
+u: Feminine noun "dignity". Not the verb form würde (would).
+e: Er hat seine Würde verloren. | He has lost his dignity.
+e: Jeder Mensch hat eine Würde. | Every human being has dignity.
+@ wuerdigen
+u: Regular verb "to acknowledge, to appreciate, to pay tribute to".
+e: Niemand würdigt ihre Arbeit. | Nobody appreciates her work.
+e: Er würdigte mich keines Blickes. | He didn't deign to look at me.
+@ wuerdig
+u: Adjective "worthy, dignified" (+ genitive: einer Sache würdig = worthy of).
+e: Das ist eines Königs würdig. | That's fit for a king.
+e: Der Abschied war sehr würdig. | The farewell was very dignified.
+@ wuerdigung
+u: Feminine noun "tribute, recognition, appreciation".
+e: In Würdigung seiner Verdienste erhält er einen Preis. | In recognition of his services he receives a prize.
+e: Die Zeitung brachte eine Würdigung der Autorin. | The newspaper ran a tribute to the author.
+@ unwuerdig
+u: Adjective "unworthy; degrading".
+e: Die Wohnverhältnisse sind menschenunwürdig. | The living conditions are degrading.
+e: Er ist ihres Vertrauens unwürdig. | He's unworthy of her trust.
+@ macht
+u: Feminine noun "power, might" (plural Mächte = powers, states). "An der Macht" = in power; "an die Macht kommen" = to come to power.
+e: Ich tue alles, was in meiner Macht steht. | I'll do everything in my power.
+e: Die Macht der Gewohnheit ist groß. | The force of habit is strong.
+@ maechtig
+u: Adjective "powerful, mighty"; colloquially "enormous(ly)".
+e: Das ist ein mächtiges Land. | That's a powerful country.
+e: Er hat sich mächtig gefreut. | He was mightily pleased.
+@ machtlos
+u: Adjective "powerless, helpless" (gegen = against).
+e: Ich fühle mich machtlos. | I feel powerless.
+e: Die Polizei war machtlos. | The police were helpless.
+@ allmaechtig
+u: Adjective "almighty, omnipotent".
+e: Der Allmächtige möge uns helfen. | May the Almighty help us.
+e: Niemand ist allmächtig. | Nobody is all-powerful.
+@ machthaber
+u: Masculine noun "ruler, those in power" (often negative).
+e: Die Machthaber fürchten das Volk. | Those in power fear the people.
+e: Der Machthaber floh ins Ausland. | The ruler fled abroad.
+@ machtkampf
+u: Masculine noun "power struggle".
+e: Es ist ein Machtkampf zwischen zwei Rivalen. | It's a power struggle between two rivals.
+e: Der Machtkampf ist entschieden. | The power struggle is decided.
+@ ohnmacht
+u: Feminine noun "faint, unconsciousness; powerlessness". "In Ohnmacht fallen" = to faint.
+e: Sie fiel in Ohnmacht. | She fainted.
+e: Er spürte seine Ohnmacht gegenüber dem System. | He felt powerless against the system.
+@ ohnmaechtig
+u: Adjective "unconscious; powerless". "Ohnmächtig werden" = to faint.
+e: Bei der Hitze wurde er ohnmächtig. | He fainted in the heat.
+e: Wir sahen ohnmächtig zu. | We watched helplessly.
+@ vermaechtnis
+u: Neuter noun "legacy, bequest".
+e: Sein Vermächtnis lebt in seinen Büchern weiter. | His legacy lives on in his books.
+e: Das Haus war ihr Vermächtnis an die Stadt. | The house was her bequest to the city.
+@ deutsch
+u: Adjective "German" (lower case); the language is das Deutsch / das Deutsche (capitalised). "Auf Deutsch" = in German.
+e: Wie heißt das auf Deutsch? | What's that called in German?
+e: Sie spricht fließend Deutsch. | She speaks fluent German.
+@ deutsche
+u: Noun declined like an adjective: der Deutsche / ein Deutscher (German man), die Deutsche (German woman), die Deutschen (Germans).
+e: Er ist Deutscher. | He's German.
+e: Die Deutschen lieben Brot. | Germans love bread.
+@ deutschland
+u: Proper noun "Germany" (neuter, used without article). "In Deutschland" = in Germany; "nach Deutschland" = to Germany.
+e: Ich ziehe nach Deutschland. | I'm moving to Germany.
+e: In Deutschland fährt man rechts. | In Germany you drive on the right.
+@ deutschsprachig
+u: Adjective "German-speaking, German-language".
+e: Er liest deutschsprachige Literatur. | He reads German-language literature.
+e: In der Schweiz gibt es deutschsprachige Kantone. | In Switzerland there are German-speaking cantons.
+@ deutschlandweit
+u: Adjective/adverb "nationwide (in Germany)" (= bundesweit).
+e: Die Kette hat deutschlandweit 200 Filialen. | The chain has 200 branches across Germany.
+e: Das Wetter ist deutschlandweit schlecht. | The weather is bad across Germany.
+@ sueddeutsch
+u: Adjective "southern German".
+e: In Süddeutschland sagt man „Servus“. | In southern Germany people say "Servus".
+e: Die süddeutsche Küche ist deftig. | Southern German cuisine is hearty.
+@ norddeutsch
+u: Adjective "northern German".
+e: Norddeutsche gelten als ruhig. | Northern Germans are considered calm.
+e: Moin ist ein norddeutscher Gruß. | Moin is a northern German greeting.
+@ ostdeutsch
+u: Adjective "eastern German" (often referring to the former GDR).
+e: Er wuchs in einer ostdeutschen Kleinstadt auf. | He grew up in a small East German town.
+e: Die ostdeutschen Länder haben aufgeholt. | The eastern German states have caught up.
+@ westdeutsch
+u: Adjective "western German" (often referring to the former FRG).
+e: Sie stammt aus einer westdeutschen Familie. | She comes from a West German family.
+e: Bonn war die westdeutsche Hauptstadt. | Bonn was the West German capital.
+@ deuten
+u: Regular verb "to point (auf + accusative); to interpret".
+e: Wie deutest du diesen Traum? | How do you interpret this dream?
+e: Alles deutet auf einen Unfall hin. | Everything points to an accident.
+@ angedeutet
+u: Participle/adjective "hinted, implied, suggested".
+e: Sie hat ein angedeutetes Lächeln. | She has a hint of a smile.
+e: Die Gefahr wurde nur angedeutet. | The danger was only hinted at.
+@ deutlich
+u: Adjective/adverb "clear(ly), distinct(ly); considerably".
+e: Das ist deutlich besser. | That's considerably better.
+e: Ich habe es dir deutlich gesagt. | I told you clearly.
+@ verdeutlichen
+u: Regular verb "to make clear, to illustrate".
+e: Ein Bild verdeutlicht den Ablauf. | A picture illustrates the process.
+e: Lass mich das an einem Beispiel verdeutlichen. | Let me make that clear with an example.
+@ bedeuten
+u: Inseparable verb "to mean; to signify". "Das bedeutet mir viel" = that means a lot to me.
+e: Das bedeutet mir sehr viel. | That means a lot to me.
+e: Rot bedeutet Gefahr. | Red means danger.
+@ bedeutung
+u: Feminine noun "meaning; importance, significance".
+e: Das ist von großer Bedeutung. | That's of great importance.
+e: Kennst du die Bedeutung dieses Wortes? | Do you know the meaning of this word?
+@ bedeutend
+u: Adjective "important, significant; considerably" (adverb with comparatives).
+e: Es geht ihm bedeutend besser. | He's considerably better.
+e: Mozart ist ein bedeutender Komponist. | Mozart is an important composer.
+@ unbedeutend
+u: Adjective "insignificant, unimportant".
+e: Der Unterschied ist unbedeutend. | The difference is insignificant.
+e: Er spielte nur eine unbedeutende Rolle. | He only played an unimportant role.
+@ andeuten
+u: Separable verb "to hint (at), to imply, to indicate".
+e: Er deutete an, dass er umziehen will. | He hinted that he wants to move.
+e: Was willst du damit andeuten? | What are you implying?
+@ andeutung
+u: Feminine noun "hint, suggestion, allusion".
+e: Er machte nur vage Andeutungen. | He only made vague hints.
+e: Ich verstehe deine Andeutung nicht. | I don't get your hint.
+@ deutung
+u: Feminine noun "interpretation".
+e: Diese Deutung ist umstritten. | This interpretation is controversial.
+e: Der Text lässt viele Deutungen zu. | The text allows for many interpretations.

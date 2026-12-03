@@ -1,0 +1,749 @@
+# Day 10 usage notes
+@ gar
+u: Particle that intensifies negation: "gar nicht" = not at all, "gar nichts" = nothing at all, "gar kein" = no ... at all. Also "oder gar" = or even.
+e: Das ist gar nicht schlecht. | That's not bad at all.
+e: Er hat gar nichts gesagt. | He said nothing at all.
+@ gar-adj
+u: Adjective "cooked, done (food)". Used predicatively: Das Fleisch ist gar.
+e: Ist der Reis schon gar? | Is the rice done yet?
+e: Lass das Gemüse gar kochen. | Let the vegetables cook through.
+@ garen
+u: Regular verb "to cook (gently)", used in recipes.
+e: Den Fisch zehn Minuten im Ofen garen. | Cook the fish in the oven for ten minutes.
+e: Das Gemüse wird im Dampf gegart. | The vegetables are steamed.
+@ nie
+u: Adverb "never". "Noch nie" = never (before), "nie wieder" = never again, "nie mehr" = never any more.
+e: Nie wieder! | Never again!
+e: Er kommt nie pünktlich. | He's never on time.
+@ nieder
+u: Adverb "down" (mostly as a prefix: niederlegen, niederlassen); "Nieder mit ...!" = down with ...!
+e: Er legte sein Amt nieder. | He resigned from his post.
+e: Sie ließ sich in Hamburg nieder. | She settled in Hamburg.
+@ niedrig
+u: Adjective "low". Opposite: hoch. Used for prices, temperatures, levels; for height of objects also "niedrig".
+e: Die Temperaturen sind heute niedrig. | Temperatures are low today.
+e: Der Tisch ist zu niedrig. | The table is too low.
+@ spaet
+u: Adjective/adverb "late". "Wie spät ist es?" = what time is it?; "zu spät kommen" = to be late.
+e: Wie spät ist es? | What time is it?
+e: Ich komme zu spät zur Arbeit. | I'm late for work.
+@ spaeter
+u: Comparative of spät: "later". "Bis später!" = see you later; "früher oder später" = sooner or later.
+e: Früher oder später erfährt er es. | Sooner or later he'll find out.
+e: Ich rufe dich später an. | I'll call you later.
+@ spaetestens
+u: Adverb "at the latest". Opposite: frühestens.
+e: Spätestens morgen brauche ich die Antwort. | I need the answer by tomorrow at the latest.
+e: Die Arbeit muss spätestens Freitag fertig sein. | The work must be finished by Friday at the latest.
+@ verspaetung
+u: Feminine noun "delay, lateness". "Verspätung haben" = to be late (trains, planes); "mit Verspätung" = late.
+e: Der Flug kam mit zwei Stunden Verspätung an. | The flight arrived two hours late.
+e: Entschuldigen Sie die Verspätung! | Sorry I'm late!
+@ verspaeten
+u: Inseparable reflexive verb "sich verspäten" = to be late, to be delayed.
+e: Der Zug verspätet sich um zehn Minuten. | The train is ten minutes late.
+e: Verspäte dich bitte nicht! | Please don't be late!
+@ spaetsommer
+u: Masculine noun "late summer".
+e: Im Spätsommer fahren wir nach Italien. | We're going to Italy in late summer.
+e: Der Spätsommer war sonnig. | The late summer was sunny.
+@ kurz
+u: Adjective/adverb "short, brief; briefly". "Kurz vor/nach" = shortly before/after; "kurz und gut" = in short; "zu kurz kommen" = to miss out.
+e: Kurz nach acht hat er angerufen. | He called shortly after eight.
+e: Warte kurz! | Wait a moment!
+@ verkuerzen
+u: Inseparable verb "to shorten, to reduce".
+e: Musik verkürzt die Wartezeit. | Music makes the wait seem shorter.
+e: Wir verkürzen die Pause auf zehn Minuten. | We're shortening the break to ten minutes.
+@ kuerze
+u: Feminine noun "shortness, brevity". "In Kürze" = shortly, soon.
+e: Der Film kommt in Kürze ins Kino. | The film will be in cinemas shortly.
+e: In aller Kürze: Wir haben gewonnen. | In a nutshell: we won.
+@ kuerzlich
+u: Adverb "recently, the other day" (= neulich, vor kurzem).
+e: Kürzlich hat er geheiratet. | He recently got married.
+e: Wie kürzlich berichtet, steigen die Preise. | As recently reported, prices are rising.
+@ kurzfristig
+u: Adjective/adverb "short-term; at short notice". Opposite: langfristig.
+e: Ich brauche kurzfristig einen Termin. | I need an appointment at short notice.
+e: Das ist nur eine kurzfristige Lösung. | That's only a short-term solution.
+@ kurzzeitig
+u: Adjective/adverb "briefly, temporarily, for a short time".
+e: Der Strom fiel kurzzeitig aus. | The power went out briefly.
+e: Ich war kurzzeitig abgelenkt. | I was distracted for a moment.
+@ kurzgeschichte
+u: Feminine noun "short story".
+e: Sie schreibt Kurzgeschichten. | She writes short stories.
+e: Die Kurzgeschichte hat nur fünf Seiten. | The short story is only five pages long.
+@ kurzerhand
+u: Adverb "without further ado, on the spot, abruptly".
+e: Wir sind kurzerhand nach Paris gefahren. | We went to Paris on the spur of the moment.
+e: Sie warf ihn kurzerhand raus. | She threw him out without further ado.
+@ kurzfilm
+u: Masculine noun "short film".
+e: Der Kurzfilm gewann einen Preis. | The short film won a prize.
+e: Vor dem Hauptfilm läuft ein Kurzfilm. | A short film runs before the main feature.
+@ kuerzen
+u: Regular verb "to shorten, to cut (budget, text); to reduce (fraction)".
+e: Kannst du die Hose kürzen? | Can you take up the trousers?
+e: Der Artikel muss gekürzt werden. | The article needs to be shortened.
+@ kuerzung
+u: Feminine noun "cut, reduction".
+e: Die Kürzung der Renten führte zu Protesten. | The pension cuts led to protests.
+e: Ohne Kürzungen ist der Film drei Stunden lang. | Uncut, the film is three hours long.
+@ abkuerzung
+u: Feminine noun "abbreviation; shortcut".
+e: Wir nehmen eine Abkürzung durch den Park. | We're taking a shortcut through the park.
+e: Was bedeutet die Abkürzung „EU“? | What does the abbreviation "EU" mean?
+@ woche
+u: Feminine noun "week". "Diese/nächste/letzte Woche" (accusative, no preposition); "unter der Woche" = during the week.
+e: Unter der Woche gehe ich früh ins Bett. | During the week I go to bed early.
+e: Ich arbeite 40 Stunden pro Woche. | I work 40 hours a week.
+@ woechentlich
+u: Adjective/adverb "weekly".
+e: Wir treffen uns wöchentlich. | We meet weekly.
+e: Das ist eine wöchentliche Sendung. | That's a weekly programme.
+@ mittwoch
+u: Masculine noun "Wednesday" (literally "mid-week").
+e: Mittwoch ist der dritte Tag der Woche. | Wednesday is the third day of the week.
+e: Bis Mittwoch! | See you on Wednesday!
+@ mittwochs
+u: Adverb "on Wednesdays" (lower case, -s).
+e: Mittwochs ist Markt. | There's a market on Wednesdays.
+e: Der Laden schließt mittwochs früher. | The shop closes earlier on Wednesdays.
+@ fallen
+u: Irregular verb with sein (fiel, gefallen) "to fall, to drop". "Schwer fallen" = to be hard (for someone); "ins Gewicht fallen" = to matter.
+e: Die Temperaturen fallen unter null. | Temperatures are dropping below zero.
+e: Der Abschied fällt mir schwer. | Saying goodbye is hard for me.
+@ auffallend
+u: Adjective/adverb "striking, remarkable; strikingly".
+e: Er war auffallend still. | He was strikingly quiet.
+e: Die Ähnlichkeit ist auffallend. | The resemblance is striking.
+@ dergleichen
+u: Pronoun "such things, the like". "Und dergleichen" = and the like; "nichts dergleichen" = nothing of the sort.
+e: Wir verkaufen Bücher, Hefte und dergleichen. | We sell books, notebooks and the like.
+e: Er hat nichts dergleichen gesagt. | He said nothing of the sort.
+@ durchfallen
+u: Separable irregular verb with sein "to fail (an exam); to fall through"; "bei/in einer Prüfung durchfallen".
+e: Ich bin zweimal durchgefallen. | I failed twice.
+e: Das Stück ist beim Publikum durchgefallen. | The play flopped with audiences.
+@ wegfallen
+u: Separable irregular verb with sein "to be dropped, to be abolished, to cease to apply".
+e: Viele Arbeitsplätze fallen weg. | Many jobs are being cut.
+e: Der zweite Punkt kann wegfallen. | The second point can be dropped.
+@ fall
+u: Masculine noun "case; fall". "Auf jeden Fall" = definitely; "auf keinen Fall" = under no circumstances; "für den Fall, dass" = in case.
+e: Auf keinen Fall! | No way!
+e: Ich komme auf jeden Fall. | I'm definitely coming.
+@ falls
+u: Conjunction "if, in case" (verb at the end). Slightly more hypothetical than wenn.
+e: Falls du Hilfe brauchst, ruf mich an. | If you need help, call me.
+e: Nimm einen Schirm mit, falls es regnet. | Take an umbrella in case it rains.
+@ andernfalls
+u: Adverb "otherwise" (formal; = sonst).
+e: Zahlen Sie bis Montag, andernfalls kommt eine Mahnung. | Pay by Monday, otherwise you'll get a reminder.
+e: Andernfalls müssen wir den Vertrag kündigen. | Otherwise we'll have to cancel the contract.
+@ ebenfalls
+u: Adverb "likewise, also, as well". As a reply: "Danke, ebenfalls!" = thanks, same to you!
+e: Schönen Tag! – Danke, ebenfalls! | Have a nice day! – Thanks, you too!
+e: Sie war ebenfalls überrascht. | She was surprised as well.
+@ gefallen
+u: Inseparable irregular verb "to please": the thing liked is the subject and the person is dative (Das gefällt mir = I like that). "Sich etwas gefallen lassen" = to put up with.
+e: Wie gefällt dir Berlin? | How do you like Berlin?
+e: Das lasse ich mir nicht gefallen! | I won't put up with that!
+@ gefallen-noun
+u: Masculine noun "favour". "Jemandem einen Gefallen tun" = to do someone a favour. Neuter das Gefallen = pleasure (Gefallen finden an).
+e: Tu mir den Gefallen und sei still. | Do me a favour and be quiet.
+e: Er fand Gefallen an der Arbeit. | He came to enjoy the work.
+@ unfall
+u: Masculine noun "accident". "Einen Unfall haben/bauen" = to have an accident.
+e: Er hatte einen Unfall mit dem Fahrrad. | He had a bike accident.
+e: Bei dem Unfall wurden zwei Personen verletzt. | Two people were injured in the accident.
+@ zufall
+u: Masculine noun "coincidence, chance". "Durch Zufall" = by chance.
+e: Wir haben uns durch Zufall kennengelernt. | We met by chance.
+e: Das ist kein Zufall. | That's no coincidence.
+@ zufaellig
+u: Adjective/adverb "by chance, accidentally; random". "Weißt du zufällig ...?" = do you happen to know ...?
+e: Weißt du zufällig, wie spät es ist? | Do you happen to know what time it is?
+e: Die Auswahl war rein zufällig. | The selection was purely random.
+@ auffallen
+u: Separable irregular verb with sein "to stand out, to be noticed": the thing noticed is the subject and the person is dative (Mir ist etwas aufgefallen).
+e: Ist dir nichts aufgefallen? | Didn't you notice anything?
+e: Er fällt mit seinen roten Haaren auf. | He stands out with his red hair.
+@ auffaellig
+u: Adjective "conspicuous, striking, flashy; suspicious".
+e: Der Mann verhielt sich auffällig. | The man was behaving suspiciously.
+e: Sie fährt ein auffälliges Auto. | She drives a flashy car.
+@ ausfallen
+u: Separable irregular verb with sein "to be cancelled; to fail, to break down; to fall out (hair); to turn out".
+e: Das Konzert fällt wegen Krankheit aus. | The concert is cancelled due to illness.
+e: Die Ernte ist gut ausgefallen. | The harvest turned out well.
+@ ausfall
+u: Masculine noun "failure, breakdown; cancellation; loss".
+e: Wegen des Ausfalls der Heizung war es kalt. | It was cold because the heating failed.
+e: Der Ausfall des Spielers ist ein Problem. | The player's absence is a problem.
+@ vorfall
+u: Masculine noun "incident, occurrence".
+e: Es gab einen unangenehmen Vorfall. | There was an unpleasant incident.
+e: Der Lehrer meldete den Vorfall. | The teacher reported the incident.
+@ einfallen
+u: Separable irregular verb with sein "to occur to (someone)" + dative: Mir fällt etwas ein = something occurs to me. "Was fällt dir ein?" = how dare you?
+e: Was fällt dir ein! | How dare you!
+e: Mir fällt keine Lösung ein. | I can't think of a solution.
+@ einfall
+u: Masculine noun "idea, brainwave; invasion".
+e: Sie hatte den Einfall, eine Party zu machen. | She had the idea of throwing a party.
+e: Was für ein verrückter Einfall! | What a crazy idea!
+@ entfallen
+u: Inseparable irregular verb with sein "to be cancelled, to be omitted; to slip one's mind (+ dative); entfallen auf = to be allotted to".
+e: Sein Name ist mir entfallen. | His name has slipped my mind.
+e: Auf jeden Teilnehmer entfallen 50 Euro. | Each participant's share is 50 euros.
+@ verfallen
+u: Inseparable irregular verb with sein "to decay, to deteriorate; to expire; verfallen in = to lapse into".
+e: Der Gutschein verfällt Ende des Jahres. | The voucher expires at the end of the year.
+e: Er verfiel in tiefe Trauer. | He sank into deep grief.
+@ verfall
+u: Masculine noun "decay, decline; expiry".
+e: Der Verfall der Preise beunruhigt die Bauern. | The fall in prices worries farmers.
+e: Das Verfallsdatum ist abgelaufen. | The expiry date has passed.
+@ ueberfallen
+u: Inseparable irregular verb "to attack, to rob, to raid; to descend on (visitors)".
+e: Er wurde auf dem Heimweg überfallen. | He was mugged on his way home.
+e: Entschuldige, dass ich dich so überfalle! | Sorry to descend on you like this!
+@ ueberfall
+u: Masculine noun "robbery, assault, raid".
+e: Der Überfall auf die Tankstelle dauerte zwei Minuten. | The petrol station robbery lasted two minutes.
+e: Die Polizei sucht die Täter des Überfalls. | Police are looking for the robbers.
+@ notfall
+u: Masculine noun "emergency". "Im Notfall" = in an emergency; "für den Notfall" = just in case.
+e: Ich habe immer Geld für den Notfall dabei. | I always carry money for emergencies.
+e: Das ist ein Notfall! | This is an emergency!
+@ abfall
+u: Masculine noun "waste, rubbish, garbage" (= Müll).
+e: Der Abfall wird morgen abgeholt. | The rubbish is collected tomorrow.
+e: Bitte keinen Abfall in den Wald werfen. | Please don't throw rubbish in the forest.
+@ beifall
+u: Masculine noun "applause; approval".
+e: Die Rede erntete viel Beifall. | The speech received a lot of applause.
+e: Der Vorschlag fand Beifall. | The proposal met with approval.
+@ faellig
+u: Adjective "due, payable; overdue".
+e: Wann ist die Zahlung fällig? | When is the payment due?
+e: Ein Haarschnitt ist längst fällig. | A haircut is long overdue.
+@ faellen
+u: Regular verb "to fell (trees); to make (a decision), to pass (a judgement)".
+e: Der Baum wurde gefällt. | The tree was cut down.
+e: Das Gericht fällt morgen das Urteil. | The court will pass judgement tomorrow.
+@ falle
+u: Feminine noun "trap". "In die Falle gehen/tappen" = to fall into the trap.
+e: Das ist eine Falle! | It's a trap!
+e: Er ist in die Falle getappt. | He fell into the trap.
+@ natur
+u: Feminine noun "nature; character, disposition". "Von Natur aus" = by nature.
+e: Er ist von Natur aus schüchtern. | He's shy by nature.
+e: Die Natur hier ist unberührt. | The nature here is unspoilt.
+@ natuerlich
+u: Adverb "of course, naturally"; adjective "natural".
+e: Kommst du mit? – Natürlich! | Are you coming? – Of course!
+e: Das Produkt ist ganz natürlich. | The product is completely natural.
+@ unnatuerlich
+u: Adjective "unnatural, artificial, forced".
+e: Das Licht wirkt unnatürlich. | The light looks artificial.
+e: Die Farbe des Wassers ist unnatürlich grün. | The water is an unnatural shade of green.
+@ naturschutzgebiet
+u: Neuter noun "nature reserve".
+e: Das Naturschutzgebiet ist ein Paradies für Vögel. | The nature reserve is a paradise for birds.
+e: Hunde sind im Naturschutzgebiet verboten. | Dogs are banned in the nature reserve.
+@ fuehren
+u: Regular verb "to lead, to guide; to run (business); to conduct; to keep (diary, list)". "Führen zu" = to lead to.
+e: Der Weg führt zum See. | The path leads to the lake.
+e: Das führt zu nichts. | That leads nowhere.
+@ durchgefuehrt
+u: Past participle of durchführen ("to carry out, to conduct") used as an adjective "carried out, conducted".
+e: Die Umfrage wurde online durchgeführt. | The survey was carried out online.
+e: Die Reparatur wurde schnell durchgeführt. | The repair was done quickly.
+@ zufuehren
+u: Separable verb "to supply, to feed, to bring to" + dative (formal).
+e: Der Abfall wird dem Recycling zugeführt. | The waste is sent for recycling.
+e: Man muss der Pflanze Nährstoffe zuführen. | You have to supply the plant with nutrients.
+@ ueberfuehren
+u: Inseparable verb "to convict, to prove guilty"; separable überführen (or inseparable) = to transfer, to transport.
+e: Der Mörder wurde durch DNA überführt. | The murderer was convicted on DNA evidence.
+e: Der Patient wurde ins Krankenhaus überführt. | The patient was transferred to hospital.
+@ fuehrung
+u: Feminine noun "guided tour; leadership, management; lead (in a game)". "In Führung gehen" = to take the lead.
+e: Die Mannschaft ging in Führung. | The team took the lead.
+e: Die Führung der Firma hat gewechselt. | The company's management has changed.
+@ fuehrer
+u: Masculine noun "leader; guide; guidebook". Historically loaded ("der Führer" = Hitler), so for leaders Germans often say Leiter, Chef or Anführer.
+e: Wir haben einen Führer für Rom gekauft. | We bought a guidebook to Rome.
+e: Er ist der Führer der Opposition. | He's the leader of the opposition.
+@ fuehrend
+u: Adjective "leading, top".
+e: Sie ist eine führende Expertin. | She's a leading expert.
+e: Das Land ist führend in der Forschung. | The country leads the way in research.
+@ einfuehren
+u: Separable verb "to introduce; to import".
+e: Das Land führt viel Öl ein. | The country imports a lot of oil.
+e: Die Schule führt neue Regeln ein. | The school is introducing new rules.
+@ einfuehrung
+u: Feminine noun "introduction; launch".
+e: Das Buch ist eine Einführung in die Philosophie. | The book is an introduction to philosophy.
+e: Neue Mitarbeiter bekommen eine Einführung. | New employees get an induction.
+@ ausfuehren
+u: Separable verb "to carry out, to execute; to export; to take out (for a walk/meal); to explain in detail".
+e: Er hat den Auftrag sofort ausgeführt. | He carried out the order immediately.
+e: Er führt seine Freundin zum Essen aus. | He's taking his girlfriend out to dinner.
+@ ausfuehrung
+u: Feminine noun "execution, implementation; version, model; explanation".
+e: Die Idee war gut, die Ausführung schlecht. | The idea was good, the execution poor.
+e: Danke für Ihre Ausführungen. | Thank you for your remarks.
+@ ausfuehrlich
+u: Adjective/adverb "detailed, in detail, thorough".
+e: Ich schreibe dir ausführlich, wenn ich Zeit habe. | I'll write to you in detail when I have time.
+e: Wir haben einen ausführlichen Bericht bekommen. | We received a detailed report.
+@ geschaeftsfuehrer
+u: Masculine noun "managing director, CEO, manager".
+e: Sie ist Geschäftsführerin einer GmbH. | She's managing director of a limited company.
+e: Ich möchte mit dem Geschäftsführer sprechen. | I'd like to speak to the manager.
+@ auffuehren
+u: Separable verb "to perform, to stage; to list"; sich aufführen = to behave (badly).
+e: Führ dich nicht so auf! | Don't make such a scene!
+e: Alle Kosten sind in der Liste aufgeführt. | All costs are listed.
+@ auffuehrung
+u: Feminine noun "performance (of a play, opera)".
+e: Nach der Aufführung gab es lange Applaus. | After the performance there was long applause.
+e: Wir besuchen eine Aufführung von „Faust“. | We're going to a performance of "Faust".
+@ zurueckfuehren
+u: Separable verb "zurückführen auf" = to attribute to, to put down to; also "to lead back".
+e: Worauf führen Sie den Erfolg zurück? | What do you attribute the success to?
+e: Der Weg führt zurück ins Dorf. | The path leads back to the village.
+@ anfuehren
+u: Separable verb "to lead (group); to cite, to quote (reasons, examples); to fool (colloquial)".
+e: Sie führt die Gruppe an. | She leads the group.
+e: Kannst du ein Beispiel anführen? | Can you give an example?
+@ fuehrerschein
+u: Masculine noun "driving licence". "Den Führerschein machen" = to take driving lessons/the test.
+e: Er hat seinen Führerschein verloren. | He lost his driving licence.
+e: Mit 17 darf man den Führerschein machen. | At 17 you can take your driving test.
+@ verfuehren
+u: Inseparable verb "to seduce, to tempt" (zu + dative).
+e: Das Wetter verführt zum Spazierengehen. | The weather tempts you to go for a walk.
+e: Er hat sie verführt. | He seduced her.
+@ entfuehren
+u: Inseparable verb "to kidnap, to abduct; to hijack".
+e: Das Kind wurde entführt. | The child was kidnapped.
+e: Darf ich dich kurz entführen? | May I steal you away for a moment?
+@ entfuehrung
+u: Feminine noun "kidnapping, abduction; hijacking".
+e: Die Polizei ermittelt wegen Entführung. | The police are investigating a kidnapping.
+e: Die Entführung des Flugzeugs schockierte die Welt. | The hijacking of the plane shocked the world.
+@ vorfuehren
+u: Separable verb "to demonstrate, to show, to present"; "jemanden vorführen" = to show someone up.
+e: Er führte uns seinen neuen Trick vor. | He showed us his new trick.
+e: Der Film wird heute zum ersten Mal vorgeführt. | The film is being screened for the first time today.
+@ arbeit
+u: Feminine noun "work, job; labour; paper (academic)". "Zur Arbeit gehen" = to go to work; "bei der Arbeit" = at work.
+e: Ich suche Arbeit. | I'm looking for work.
+e: Er ist noch bei der Arbeit. | He's still at work.
+@ ausarbeiten
+u: Separable verb "to work out, to draw up, to elaborate".
+e: Der Anwalt arbeitet einen Vertrag aus. | The lawyer is drawing up a contract.
+e: Die Details müssen noch ausgearbeitet werden. | The details still need to be worked out.
+@ mitarbeit
+u: Feminine noun "cooperation, collaboration, participation".
+e: Ohne deine Mitarbeit geht es nicht. | It won't work without your cooperation.
+e: Die Mitarbeit im Unterricht ist gut. | Class participation is good.
+@ arbeitstag
+u: Masculine noun "working day, workday".
+e: Mein Arbeitstag beginnt um acht. | My working day starts at eight.
+e: Die Lieferung dauert drei Arbeitstage. | Delivery takes three working days.
+@ arbeiten
+u: Regular verb "to work". "Arbeiten als" = to work as; "an etwas arbeiten" = to work on something.
+e: Ich arbeite an einem neuen Projekt. | I'm working on a new project.
+e: Er arbeitet bei Siemens. | He works at Siemens.
+@ mitarbeiter
+u: Masculine noun "employee, staff member, colleague" (plural = staff).
+e: Alle Mitarbeiter bekommen einen Bonus. | All employees get a bonus.
+e: Ein Mitarbeiter wird Ihnen helfen. | A member of staff will help you.
+@ mitarbeiterin
+u: Feminine noun "(female) employee, staff member".
+e: Sie ist eine wertvolle Mitarbeiterin. | She's a valuable employee.
+e: Eine Mitarbeiterin hat mich angerufen. | A member of staff called me.
+@ arbeiter
+u: Masculine noun "worker, labourer" (often blue-collar; compare Angestellter = white-collar employee).
+e: Er ist Arbeiter in einer Fabrik. | He's a factory worker.
+e: Die Arbeiter tragen Helme. | The workers wear helmets.
+@ arbeitsplatz
+u: Masculine noun "job; workplace, workstation".
+e: Er hat seinen Arbeitsplatz verloren. | He lost his job.
+e: Mein Arbeitsplatz ist am Fenster. | My desk is by the window.
+@ bearbeiten
+u: Inseparable verb "to process, to deal with, to handle; to edit; to work (material)".
+e: Ich bearbeite die Fotos am Computer. | I edit the photos on the computer.
+e: Wer bearbeitet meine Anfrage? | Who's dealing with my inquiry?
+@ bearbeitung
+u: Feminine noun "processing, handling; editing; adaptation".
+e: Ihr Antrag ist in Bearbeitung. | Your application is being processed.
+e: Das ist eine Bearbeitung eines alten Liedes. | It's an adaptation of an old song.
+@ verarbeiten
+u: Inseparable verb "to process (materials, data); to digest, to come to terms with (experiences)".
+e: Das Holz wird zu Möbeln verarbeitet. | The wood is made into furniture.
+e: Sie hat den Tod ihres Vaters noch nicht verarbeitet. | She hasn't come to terms with her father's death yet.
+@ erarbeiten
+u: Inseparable verb "to work out, to develop; to earn (through work)".
+e: Er hat sich seinen Erfolg selbst erarbeitet. | He worked hard for his success.
+e: Die Schüler erarbeiten das Thema in Gruppen. | The pupils work on the topic in groups.
+@ ueberarbeiten
+u: Inseparable verb "to revise, to rework"; sich überarbeiten = to overwork; "überarbeitet" = overworked.
+e: Die neue Ausgabe ist überarbeitet. | The new edition has been revised.
+e: Du bist völlig überarbeitet. | You're completely overworked.
+@ arbeitsmarkt
+u: Masculine noun "labour market, job market".
+e: Ingenieure sind auf dem Arbeitsmarkt gefragt. | Engineers are in demand on the job market.
+e: Der Arbeitsmarkt ist angespannt. | The labour market is tight.
+@ arbeitslos
+u: Adjective "unemployed, out of work".
+e: Seit der Schließung sind viele arbeitslos. | Since the closure many are unemployed.
+e: Sie hat sich arbeitslos gemeldet. | She registered as unemployed.
+@ arbeitslosigkeit
+u: Feminine noun "unemployment".
+e: Die Arbeitslosigkeit unter Jugendlichen ist hoch. | Youth unemployment is high.
+e: Er hat Angst vor Arbeitslosigkeit. | He's afraid of unemployment.
+@ arbeitslose
+u: Noun declined like an adjective "unemployed person": der/die Arbeitslose, ein Arbeitsloser.
+e: Ein Arbeitsloser bekommt Unterstützung. | An unemployed person gets support.
+e: Die Arbeitslosen demonstrierten vor dem Rathaus. | The unemployed demonstrated outside the town hall.
+@ arbeitslosengeld
+u: Neuter noun "unemployment benefit".
+e: Wie lange bekommt man Arbeitslosengeld? | How long do you get unemployment benefit?
+e: Er hat Arbeitslosengeld beantragt. | He applied for unemployment benefit.
+@ hausarbeit
+u: Feminine noun "housework; term paper, essay (university)".
+e: Wir teilen die Hausarbeit gerecht auf. | We share the housework fairly.
+e: Die Hausarbeit muss 15 Seiten lang sein. | The term paper must be 15 pages long.
+@ bauarbeit
+u: Feminine noun "construction work" (usually plural Bauarbeiten).
+e: Die Bauarbeiten dauern bis Juni. | The construction work lasts until June.
+e: Wegen Bauarbeiten fährt der Zug nicht. | The train isn't running due to engineering works.
+@ arbeitsgemeinschaft
+u: Feminine noun "working group, study group, consortium" (abbreviation AG, at school = extracurricular club).
+e: Er macht bei der Theater-AG mit. | He's in the drama club.
+e: Die Arbeitsgemeinschaft trifft sich jeden Montag. | The working group meets every Monday.
+@ danken
+u: Regular verb "to thank" + dative person; "danken für" + accusative. "Nichts zu danken" = don't mention it.
+e: Nichts zu danken! | Don't mention it!
+e: Wir danken Ihnen für Ihr Vertrauen. | Thank you for your trust.
+@ dank
+u: Masculine noun "thanks"; also preposition dank + genitive/dative "thanks to". "Gott sei Dank" = thank God.
+e: Gott sei Dank ist nichts passiert! | Thank God nothing happened!
+e: Dank deiner Hilfe habe ich es geschafft. | Thanks to your help I made it.
+@ danke
+u: Interjection "thank you, thanks". "Danke schön/sehr"; "Nein, danke" = no, thanks. Reply: Bitte (schön).
+e: Danke schön! – Bitte schön! | Thank you! – You're welcome!
+e: Möchtest du noch Kaffee? – Nein, danke. | Would you like more coffee? – No, thanks.
+@ dankbar
+u: Adjective "grateful (to: + dative; for: für); rewarding".
+e: Ich bin dankbar für alles. | I'm grateful for everything.
+e: Das ist eine dankbare Aufgabe. | That's a rewarding task.
+@ dankbarkeit
+u: Feminine noun "gratitude".
+e: Aus Dankbarkeit schenkte er ihr Blumen. | Out of gratitude he gave her flowers.
+e: Sie empfindet tiefe Dankbarkeit. | She feels deep gratitude.
+@ undankbar
+u: Adjective "ungrateful; thankless".
+e: Sei nicht so undankbar! | Don't be so ungrateful!
+e: Er hat einen undankbaren Job. | He has a thankless job.
+@ bedanken
+u: Inseparable reflexive verb "sich bedanken bei jemandem für etwas" = to thank someone for something.
+e: Hast du dich bei Oma bedankt? | Did you say thank you to Grandma?
+e: Ich bedanke mich für die Einladung. | Thank you for the invitation.
+@ verdanken
+u: Inseparable verb "to owe, to have ... to thank for" (dative person + accusative thing).
+e: Das hast du dir selbst zu verdanken. | You've only yourself to blame.
+e: Wir verdanken ihr unseren Erfolg. | We owe our success to her.
+@ klar
+u: Adjective "clear; obvious"; "Klar!" = sure, of course; "Alles klar?" = everything OK?; "sich (dative) klar sein über" = to be aware of.
+e: Alles klar? | Everything OK?
+e: Bist du dir über die Folgen klar? | Are you aware of the consequences?
+@ erklaeren
+u: Inseparable verb "to explain (dative person + accusative thing); to declare".
+e: Er erklärte den Krieg. | He declared war.
+e: Wie erklärst du dir das? | How do you explain that?
+@ erklaerung
+u: Feminine noun "explanation; declaration, statement".
+e: Die Regierung gab eine Erklärung ab. | The government issued a statement.
+e: Ich verlange eine Erklärung! | I demand an explanation!
+@ klaeren
+u: Regular verb "to clarify, to settle, to resolve"; sich klären = to be resolved.
+e: Das hat sich inzwischen geklärt. | That has been cleared up in the meantime.
+e: Die Frage ist noch nicht geklärt. | The question hasn't been settled yet.
+@ klaerung
+u: Feminine noun "clarification, resolution".
+e: Wir bitten um Klärung des Sachverhalts. | We request clarification of the facts.
+e: Die Klärung der Frage dauert. | Resolving the question is taking time.
+@ aufklaeren
+u: Separable verb "to solve (crime); to clear up; to inform, to enlighten; to tell children about sex".
+e: Das Missverständnis wurde aufgeklärt. | The misunderstanding was cleared up.
+e: Wer hat dich aufgeklärt? | Who told you about the birds and the bees?
+@ aufklaerung
+u: Feminine noun "clarification, solving; information; the Enlightenment (die Aufklärung); sex education".
+e: Die Aufklärung des Verbrechens dauerte Jahre. | Solving the crime took years.
+e: Kant ist ein Philosoph der Aufklärung. | Kant is a philosopher of the Enlightenment.
+@ unklar
+u: Adjective "unclear, uncertain". "Im Unklaren sein über" = to be unsure about.
+e: Die Anleitung ist sehr unklar. | The instructions are very unclear.
+e: Er ließ uns im Unklaren. | He left us in the dark.
+@ klarheit
+u: Feminine noun "clarity". "Klarheit schaffen" = to clarify things.
+e: Wir müssen Klarheit schaffen. | We need to clear things up.
+e: Ich schätze die Klarheit ihrer Sprache. | I value the clarity of her language.
+@ klartext
+u: Masculine noun "plain text; plain language". "Klartext reden/sprechen" = to speak plainly; "im Klartext" = in plain English.
+e: Im Klartext: Du bist gefeuert. | In plain English: you're fired.
+e: Der Chef hat Klartext geredet. | The boss spoke frankly.
+@ klarstellen
+u: Separable verb "to make clear, to clarify, to set straight".
+e: Lass mich eins klarstellen. | Let me make one thing clear.
+e: Er stellte klar, dass er nicht zurücktritt. | He made it clear he wasn't resigning.
+@ ungeklaert
+u: Adjective "unresolved, unsolved, unexplained".
+e: Die Todesursache ist ungeklärt. | The cause of death is unexplained.
+e: Viele Fragen bleiben ungeklärt. | Many questions remain unresolved.
+@ steuererklaerung
+u: Feminine noun "tax return".
+e: Die Steuererklärung ist bis Juli fällig. | The tax return is due by July.
+e: Ein Steuerberater macht meine Steuererklärung. | A tax adviser does my tax return.
+@ klarkommen
+u: Separable irregular verb with sein (colloquial) "to cope, to manage; to get on" (mit + dative).
+e: Kommst du allein klar? | Can you manage on your own?
+e: Mit dem neuen Programm komme ich nicht klar. | I can't get the hang of the new program.
+@ bereit
+u: Adjective "ready, prepared, willing"; "bereit sein zu/für"; "sich bereit erklären" = to agree to.
+e: Er erklärte sich bereit zu helfen. | He agreed to help.
+e: Das Essen ist bereit. | The food is ready.
+@ bereits
+u: Adverb "already" (more formal than schon).
+e: Der Film hat bereits begonnen. | The film has already started.
+e: Bereits als Kind wollte sie Ärztin werden. | Even as a child she wanted to be a doctor.
+@ bereiten
+u: Regular verb "to prepare; to cause (pleasure, trouble)": Freude/Probleme/Schwierigkeiten bereiten.
+e: Das Geschenk bereitet ihr große Freude. | The present gives her great pleasure.
+e: Die Aufgabe bereitet mir Schwierigkeiten. | The task is giving me trouble.
+@ vorbereiten
+u: Separable verb "to prepare"; sich vorbereiten auf + accusative = to prepare for.
+e: Hast du dich auf das Interview vorbereitet? | Have you prepared for the interview?
+e: Ich bereite das Abendessen vor. | I'm getting dinner ready.
+@ vorbereitung
+u: Feminine noun "preparation" (often plural).
+e: Die Vorbereitungen für die Hochzeit laufen. | Preparations for the wedding are under way.
+e: Ohne Vorbereitung geht es nicht. | It won't work without preparation.
+@ zubereiten
+u: Separable verb "to prepare (food, drinks)".
+e: Wie bereitet man Sushi zu? | How do you make sushi?
+e: Der Koch bereitet die Soße frisch zu. | The chef prepares the sauce fresh.
+@ zubereitung
+u: Feminine noun "preparation (of food); method (recipe)".
+e: Die Zubereitung ist ganz einfach. | It's very easy to prepare.
+e: Zubereitung: Zwiebeln klein schneiden. | Method: finely chop the onions.
+@ bereitstellen
+u: Separable verb "to provide, to make available".
+e: Die Firma stellt Laptops bereit. | The company provides laptops.
+e: Für Gäste werden Parkplätze bereitgestellt. | Parking spaces are provided for guests.
+@ bereitschaft
+u: Feminine noun "willingness, readiness; standby/on-call duty". "Bereitschaft haben" = to be on call.
+e: Der Arzt hat heute Bereitschaft. | The doctor is on call today.
+e: Die Bereitschaft zum Kompromiss fehlt. | There's no willingness to compromise.
+@ einsatzbereit
+u: Adjective "ready for use, operational; ready for action".
+e: Die Feuerwehr ist jederzeit einsatzbereit. | The fire brigade is ready for action at all times.
+e: Ist der Drucker einsatzbereit? | Is the printer ready?
+@ brauchen
+u: Regular verb "to need; to take (time)". "Nicht/nur zu" + infinitive = don't have to / only have to.
+e: Du brauchst nicht zu kommen. | You don't have to come.
+e: Wie lange brauchst du bis zur Arbeit? | How long does it take you to get to work?
+@ gebrauchen
+u: Inseparable verb "to use, to make use of"; "gut gebrauchen können" = could really use.
+e: Ich könnte eine Pause gut gebrauchen. | I could really use a break.
+e: Er ist zu nichts zu gebrauchen. | He's useless.
+@ gebraucht
+u: Adjective "used, second-hand".
+e: Gebrauchte Bücher sind günstiger. | Second-hand books are cheaper.
+e: Ich kaufe Kleidung gern gebraucht. | I like buying clothes second-hand.
+@ gebrauch
+u: Masculine noun "use, usage". "Gebrauch machen von" = to make use of; "in Gebrauch" = in use.
+e: Machen Sie Gebrauch von Ihrem Recht. | Make use of your right.
+e: Nur für den persönlichen Gebrauch. | For personal use only.
+@ gebraeuchlich
+u: Adjective "common, usual, in common use".
+e: Diese Methode ist heute nicht mehr gebräuchlich. | This method is no longer common today.
+e: Das ist ein gebräuchlicher Name. | That's a common name.
+@ sprachgebrauch
+u: Masculine noun "(linguistic) usage".
+e: Im heutigen Sprachgebrauch ist das Wort selten. | In today's usage the word is rare.
+e: Das Wort ist in den Sprachgebrauch eingegangen. | The word has entered common usage.
+@ brauch
+u: Masculine noun "custom, tradition" (plural Bräuche).
+e: Zu Ostern gibt es viele Bräuche. | There are many customs at Easter.
+e: Nach altem Brauch tanzt man um den Maibaum. | According to old custom people dance around the maypole.
+@ brauchbar
+u: Adjective "useful, usable, serviceable".
+e: Der alte Laptop ist noch brauchbar. | The old laptop is still usable.
+e: Er hat keine brauchbaren Vorschläge. | He has no useful suggestions.
+@ verbrauchen
+u: Inseparable verb "to use up, to consume".
+e: Wir haben das ganze Wasser verbraucht. | We've used up all the water.
+e: Die Waschmaschine verbraucht viel Strom. | The washing machine uses a lot of electricity.
+@ verbrauch
+u: Masculine noun "consumption".
+e: Der Verbrauch an Fleisch sinkt. | Meat consumption is falling.
+e: Wie hoch ist der Verbrauch des Autos? | What's the car's fuel consumption?
+@ verbraucher
+u: Masculine noun "consumer" (feminine Verbraucherin).
+e: Die Verbraucher zahlen mehr für Energie. | Consumers are paying more for energy.
+e: Verbraucher sollten die Preise vergleichen. | Consumers should compare prices.
+@ verbraucherschutz
+u: Masculine noun "consumer protection".
+e: Der Verbraucherschutz prüft die Verträge. | Consumer protection checks the contracts.
+e: Das Gesetz stärkt den Verbraucherschutz. | The law strengthens consumer protection.
+@ missbrauchen
+u: Inseparable verb "to abuse, to misuse".
+e: Er missbraucht seine Macht. | He abuses his power.
+e: Die Daten wurden missbraucht. | The data was misused.
+@ missbrauch
+u: Masculine noun "abuse, misuse".
+e: Der Missbrauch von Alkohol ist gefährlich. | Alcohol abuse is dangerous.
+e: Sie warnen vor Missbrauch der Kreditkarte. | They warn against credit card misuse.
+@ schnell
+u: Adjective/adverb "fast, quick(ly)". "Mach schnell!" = hurry up!; "so schnell wie möglich" = as soon as possible.
+e: Mach schnell! | Hurry up!
+e: Ich komme so schnell wie möglich. | I'll come as soon as possible.
+@ schnelligkeit
+u: Feminine noun "speed, quickness".
+e: Seine Schnelligkeit ist beeindruckend. | His speed is impressive.
+e: Es kommt nicht auf Schnelligkeit an. | Speed isn't what matters.
+@ schnellstmoeglich
+u: Adjective/adverb "as quickly as possible, at the earliest opportunity".
+e: Wir liefern schnellstmöglich. | We'll deliver as quickly as possible.
+e: Ich brauche eine schnellstmögliche Antwort. | I need an answer as soon as possible.
+@ schnellzug
+u: Masculine noun "express train" (dated; now ICE/IC).
+e: Der Schnellzug hält nicht in kleinen Orten. | The express doesn't stop at small towns.
+e: Früher fuhr hier ein Schnellzug. | An express train used to run here.
+@ stark
+u: Adjective "strong; heavy (rain, traffic); severe"; youth slang "great, cool".
+e: Es regnet stark. | It's raining heavily.
+e: Das ist ja stark! | That's awesome!
+@ staerke
+u: Feminine noun "strength; strong point; starch".
+e: Mathe ist nicht meine Stärke. | Maths isn't my strong point.
+e: Der Sturm hat Stärke zehn. | The storm is force ten.
+@ staerken
+u: Regular verb "to strengthen, to fortify"; sich stärken = to fortify oneself (with food).
+e: Wir stärken uns mit einem Kaffee. | We'll fortify ourselves with a coffee.
+e: Das Erlebnis hat ihre Freundschaft gestärkt. | The experience strengthened their friendship.
+@ staerkung
+u: Feminine noun "strengthening; refreshment, snack".
+e: Hier ist eine kleine Stärkung für unterwegs. | Here's a little snack for the road.
+e: Ziel ist die Stärkung der Wirtschaft. | The aim is to strengthen the economy.
+@ verstaerken
+u: Inseparable verb "to strengthen, to reinforce, to intensify, to amplify".
+e: Der Wind verstärkt sich am Abend. | The wind picks up in the evening.
+e: Das Mikrofon verstärkt die Stimme. | The microphone amplifies the voice.
+@ verstaerkt
+u: Adjective/adverb "increased, increasingly; reinforced".
+e: Wir setzen verstärkt auf Solarenergie. | We're increasingly focusing on solar energy.
+e: Die Tür ist aus verstärktem Stahl. | The door is made of reinforced steel.
+@ verstaerkung
+u: Feminine noun "reinforcement(s); amplification".
+e: Die Polizei rief Verstärkung. | The police called for reinforcements.
+e: Das Team bekommt Verstärkung aus Spanien. | The team is getting reinforcement from Spain.
+@ lautstark
+u: Adjective/adverb "loud(ly), vociferous(ly)".
+e: Die Fans feierten lautstark. | The fans celebrated loudly.
+e: Es gab lautstarken Protest. | There was vociferous protest.
+@ lautstaerke
+u: Feminine noun "volume (sound)".
+e: Die Lautstärke ist zu hoch. | The volume is too high.
+e: Dreh die Lautstärke auf! | Turn the volume up!
+@ seite
+u: Feminine noun "side; page". "Auf der einen Seite ... auf der anderen Seite" = on the one hand ... on the other; "zur Seite" = aside.
+e: Er steht immer auf meiner Seite. | He's always on my side.
+e: Auf der einen Seite hast du recht. | On the one hand you're right.
+@ webseite
+u: Feminine noun "web page, website" (also Website).
+e: Die Webseite ist sehr übersichtlich. | The website is very clear.
+e: Besuchen Sie unsere Webseite! | Visit our website!
+@ internetseite
+u: Feminine noun "web page, website".
+e: Auf der Internetseite finden Sie alle Termine. | You'll find all dates on the website.
+e: Die Internetseite lädt sehr langsam. | The website loads very slowly.
+@ startseite
+u: Feminine noun "home page, start page".
+e: Zurück zur Startseite. | Back to the home page.
+e: Die Startseite zeigt die neuesten Artikel. | The home page shows the latest articles.
+@ rueckseite
+u: Feminine noun "back, reverse side".
+e: Auf der Rückseite steht die Adresse. | The address is on the back.
+e: Die Rückseite des Hauses ist schöner. | The back of the house is nicer.
+@ vorderseite
+u: Feminine noun "front (side)".
+e: Die Vorderseite des Gebäudes wird renoviert. | The front of the building is being renovated.
+e: Schreib deinen Namen auf die Vorderseite. | Write your name on the front.
+@ unterseite
+u: Feminine noun "underside, bottom".
+e: Das Etikett ist auf der Unterseite. | The label is on the underside.
+e: Die Unterseite des Blattes ist hell. | The underside of the leaf is pale.
+@ einerseits
+u: Adverb "on the one hand", paired with andererseits.
+e: Einerseits ist es teuer, andererseits ist es gut. | On the one hand it's expensive, on the other it's good.
+e: Einerseits freue ich mich, andererseits bin ich traurig. | On the one hand I'm happy, on the other I'm sad.
+@ seitens
+u: Preposition with the genitive "on the part of, from" (formal).
+e: Seitens der Regierung gibt es keine Pläne. | There are no plans on the part of the government.
+e: Es gab Kritik seitens der Eltern. | There was criticism from the parents.
+@ ihrerseits
+u: Adverb "for her/their part, on her/their side" (also meinerseits, seinerseits ...).
+e: Die Eltern waren ihrerseits überrascht. | The parents, for their part, were surprised.
+e: Ganz meinerseits! | The pleasure is all mine!
+@ jenseits
+u: Preposition with the genitive "on the other side of, beyond"; das Jenseits = the hereafter.
+e: Das ist jenseits meiner Vorstellung. | That's beyond my imagination.
+e: Er glaubt an ein Leben im Jenseits. | He believes in life after death.
+@ abseits
+u: Adverb/preposition with the genitive "away from, off (the beaten track)".
+e: Wir wohnen etwas abseits. | We live a bit out of the way.
+e: Abseits der Touristenpfade ist es ruhig. | Off the tourist trail it's quiet.
+@ abseits-noun
+u: Neuter noun "offside (football); sidelines". "Im Abseits stehen" = to be offside / to be sidelined.
+e: Der Stürmer stand im Abseits. | The striker was offside.
+e: Politisch steht er im Abseits. | He's been sidelined politically.
+@ beiseite
+u: Adverb "aside, to one side". "Spaß beiseite" = joking aside; "Geld beiseitelegen" = to put money aside.
+e: Spaß beiseite, wie geht es dir wirklich? | Joking aside, how are you really?
+e: Ich lege jeden Monat Geld beiseite. | I put money aside every month.
+@ seitlich
+u: Adjective/adverb "lateral, from the side, sideways".
+e: Das Auto wurde seitlich gerammt. | The car was hit from the side.
+e: Leg dich seitlich hin. | Lie on your side.
+@ einseitig
+u: Adjective "one-sided, biased; unilateral".
+e: Er ernährt sich sehr einseitig. | He has a very unbalanced diet.
+e: Die Liebe war leider einseitig. | Unfortunately the love was one-sided.
+@ vielseitig
+u: Adjective "versatile, many-sided, varied".
+e: Das Gerät ist vielseitig einsetzbar. | The device is very versatile.
+e: Er ist vielseitig interessiert. | He has a wide range of interests.
+@ beseitigen
+u: Inseparable verb "to remove, to eliminate, to dispose of".
+e: Der Fehler wurde beseitigt. | The error was eliminated.
+e: Die Flecken lassen sich leicht beseitigen. | The stains are easy to remove.
+@ beseitigung
+u: Feminine noun "removal, elimination, disposal".
+e: Die Beseitigung des Mülls ist teuer. | Rubbish disposal is expensive.
+e: Ziel ist die Beseitigung der Armut. | The aim is to eliminate poverty.
+@ seitensprung
+u: Masculine noun "affair, fling, infidelity" (literally "side jump").
+e: Ein Seitensprung kann eine Ehe zerstören. | An affair can destroy a marriage.
+e: Sie verzeiht ihm den Seitensprung nicht. | She won't forgive him for cheating.

@@ -1,0 +1,729 @@
+# Day 32 usage notes
+@ weiblich
+u: Adjective "female, feminine". Also used for grammatical gender: "Das Wort ist weiblich" = it's a feminine noun.
+e: Die Hauptfigur ist weiblich. | The main character is female.
+e: In der Firma gibt es mehr weibliche Angestellte. | There are more female employees in the company.
+@ weib
+u: Neuter noun "woman, wife" (old-fashioned; today usually pejorative). Use "Frau" instead in normal speech.
+e: Das Wort „Weib“ klingt heute abwertend. | The word "Weib" sounds derogatory today.
+e: Wein, Weib und Gesang. | Wine, women and song.
+@ weibchen
+u: Neuter noun "female (animal)"; the male is das Männchen.
+e: Das Weibchen ist kleiner als das Männchen. | The female is smaller than the male.
+e: Bei Löwen jagen meist die Weibchen. | With lions it's mostly the females that hunt.
+@ medizin
+u: Feminine noun "medicine (science and drug)". For pills, Medikament is more common.
+e: Er hat seine Medizin vergessen. | He forgot his medicine.
+e: Lachen ist die beste Medizin. | Laughter is the best medicine.
+@ medizinisch
+u: Adjective/adverb "medical(ly)".
+e: Das ist medizinisch nicht notwendig. | That's not medically necessary.
+e: Sie arbeitet als medizinische Fachangestellte. | She works as a medical assistant.
+@ mediziner
+u: Masculine noun "doctor, medic; medical student" (feminine Medizinerin).
+e: Sie ist Medizinerin und forscht zu Krebs. | She's a medic and researches cancer.
+e: Viele Mediziner warnen vor zu viel Zucker. | Many doctors warn against too much sugar.
+@ medikament
+u: Neuter noun "medication, drug, medicine" (plural Medikamente). "Ein Medikament nehmen" = to take medication.
+e: Das Medikament hat Nebenwirkungen. | The medication has side effects.
+e: Nehmen Sie regelmäßig Medikamente? | Do you take any medication regularly?
+@ finger
+u: Masculine noun "finger". "Die Finger lassen von" = to keep one's hands off; "keinen Finger rühren" = not lift a finger.
+e: Lass die Finger davon! | Keep your hands off it!
+e: Er hat keinen Finger gerührt. | He didn't lift a finger.
+@ fingerabdruck
+u: Masculine noun "fingerprint".
+e: Am Glas waren keine Fingerabdrücke. | There were no fingerprints on the glass.
+e: Ich entsperre das Handy mit dem Fingerabdruck. | I unlock the phone with my fingerprint.
+@ fingernagel
+u: Masculine noun "fingernail".
+e: Hör auf, an den Fingernägeln zu kauen! | Stop biting your nails!
+e: Mein Fingernagel ist abgebrochen. | My fingernail broke.
+@ nase
+u: Feminine noun "nose". "Die Nase voll haben" = to be fed up; "an der Nase herumführen" = to lead up the garden path.
+e: Ich habe die Nase voll! | I'm fed up!
+e: Er hat sich die Nase gebrochen. | He broke his nose.
+@ glas
+u: Neuter noun "glass; jar". "Ein Glas Wasser" (no "of"); plural Gläser.
+e: Ein Glas Marmelade, bitte. | A jar of jam, please.
+e: Die Tür ist aus Glas. | The door is made of glass.
+@ altglas
+u: Neuter noun "used glass (for recycling)"; der Altglascontainer = bottle bank.
+e: Bring die Flaschen zum Altglascontainer. | Take the bottles to the bottle bank.
+e: Altglas wird nach Farben getrennt. | Used glass is sorted by colour.
+@ glaesern
+u: Adjective "glass, made of glass; transparent (figurative)". "Der gläserne Mensch" = the transparent citizen (no privacy).
+e: Im Internet wird man zum gläsernen Kunden. | Online you become a transparent customer.
+e: Auf dem Tisch steht eine gläserne Schale. | There's a glass bowl on the table.
+@ wand
+u: Feminine noun "wall (inside or of a building)"; plural Wände. Mauer is a free-standing wall. "Mit dem Kopf durch die Wand wollen" = to insist on getting one's way.
+e: Die Wände sind sehr dünn. | The walls are very thin.
+e: Er will immer mit dem Kopf durch die Wand. | He always wants to force things through.
+@ leinwand
+u: Feminine noun "screen (cinema); canvas (painting)".
+e: Der Maler steht vor einer leeren Leinwand. | The painter stands in front of a blank canvas.
+e: Der Roman kommt jetzt auf die Leinwand. | The novel is now coming to the big screen.
+@ fleisch
+u: Neuter noun "meat; flesh". "Fleisch und Blut" = flesh and blood.
+e: Das Fleisch ist noch roh. | The meat is still raw.
+e: Er ist mein eigenes Fleisch und Blut. | He's my own flesh and blood.
+@ fleischer
+u: Masculine noun "butcher" (also Metzger in the south). "Beim Fleischer" = at the butcher's.
+e: Ich kaufe Wurst beim Fleischer. | I buy sausage at the butcher's.
+e: Der Fleischer schneidet das Fleisch in Scheiben. | The butcher cuts the meat into slices.
+@ rindfleisch
+u: Neuter noun "beef".
+e: Rindfleisch ist teurer als Schweinefleisch. | Beef is more expensive than pork.
+e: Ich esse kein Rindfleisch. | I don't eat beef.
+@ restaurant
+u: Neuter noun "restaurant"; "im Restaurant essen" = to eat out.
+e: Das Restaurant ist heute geschlossen. | The restaurant is closed today.
+e: Ich habe einen Tisch im Restaurant reserviert. | I've reserved a table at the restaurant.
+@ restaurieren
+u: Regular verb "to restore (old buildings, art, furniture)".
+e: Der Schrank wurde liebevoll restauriert. | The cupboard was lovingly restored.
+e: Sie restauriert alte Gemälde. | She restores old paintings.
+@ restaurierung
+u: Feminine noun "restoration".
+e: Die Restaurierung der Kirche kostete Millionen. | The restoration of the church cost millions.
+e: Das Bild ist zur Restaurierung im Labor. | The painting is in the lab for restoration.
+@ wein
+u: Masculine noun "wine"; also "Wein" = grapevine. "Jemandem reinen Wein einschenken" = to tell someone the plain truth.
+e: Ich muss dir reinen Wein einschenken. | I have to be honest with you.
+e: Der Wein kommt aus der Pfalz. | The wine is from the Palatinate.
+@ weisswein
+u: Masculine noun "white wine" (Rotwein = red wine).
+e: Zum Fisch passt Weißwein. | White wine goes well with fish.
+e: Der Weißwein muss kalt sein. | White wine has to be cold.
+@ weinberg
+u: Masculine noun "vineyard (on a slope)".
+e: Am Rhein gibt es viele Weinberge. | There are many vineyards along the Rhine.
+e: Im Herbst helfen wir im Weinberg bei der Lese. | In autumn we help with the harvest in the vineyard.
+@ weingut
+u: Neuter noun "winery, wine estate".
+e: Das Weingut gehört der Familie seit 200 Jahren. | The winery has belonged to the family for 200 years.
+e: Auf dem Weingut kann man Wein probieren. | You can taste wine at the winery.
+@ weintraube
+u: Feminine noun "grape; bunch of grapes" (often plural: Weintrauben).
+e: Die Weintrauben sind kernlos. | The grapes are seedless.
+e: Ich kaufe ein Kilo Weintrauben. | I'm buying a kilo of grapes.
+@ alkohol
+u: Masculine noun "alcohol".
+e: Alkohol am Steuer ist verboten. | Drink-driving is prohibited.
+e: Das Bier hat fünf Prozent Alkohol. | The beer is five percent alcohol.
+@ alkoholiker
+u: Masculine noun "alcoholic (person)" (feminine Alkoholikerin).
+e: Sein Vater war Alkoholiker. | His father was an alcoholic.
+e: Die Anonymen Alkoholiker treffen sich jede Woche. | Alcoholics Anonymous meet every week.
+@ alkoholfrei
+u: Adjective "non-alcoholic, alcohol-free".
+e: Gibt es auch alkoholfreie Getränke? | Are there non-alcoholic drinks too?
+e: Der Sekt ist alkoholfrei. | The sparkling wine is alcohol-free.
+@ tasche
+u: Feminine noun "bag; pocket". "In die eigene Tasche wirtschaften" = to line one's own pockets.
+e: Steck das Geld in die Tasche. | Put the money in your pocket.
+e: Ich habe die Tasche im Bus vergessen. | I left the bag on the bus.
+@ taschenlampe
+u: Feminine noun "torch, flashlight".
+e: Die Taschenlampe braucht neue Batterien. | The torch needs new batteries.
+e: Ich benutze das Handy als Taschenlampe. | I use my phone as a torch.
+@ hosentasche
+u: Feminine noun "trouser pocket".
+e: Er hat die Hände in den Hosentaschen. | He has his hands in his pockets.
+e: Ich habe ein Loch in der Hosentasche. | I've got a hole in my trouser pocket.
+@ taschentuch
+u: Neuter noun "handkerchief; tissue (Papiertaschentuch)".
+e: Er putzt sich mit einem Taschentuch die Nase. | He blows his nose with a tissue.
+e: Ich habe immer Taschentücher dabei. | I always have tissues with me.
+@ ring
+u: Masculine noun "ring (jewellery); ring road; boxing ring".
+e: Sie hat den Ring verloren. | She has lost the ring.
+e: Wir fahren über den Ring in die Innenstadt. | We take the ring road into the centre.
+@ huebsch
+u: Adjective "pretty, nice-looking"; (ironic) "a nice/fine (sum)".
+e: Das ist eine hübsche Summe. | That's a tidy sum.
+e: Die Wohnung ist klein, aber hübsch. | The flat is small but pretty.
+@ phase
+u: Feminine noun "phase, stage".
+e: Das ist nur eine Phase. | It's just a phase.
+e: Das Projekt ist in einer kritischen Phase. | The project is at a critical stage.
+@ gruppenphase
+u: Feminine noun "group stage (tournament)".
+e: In der Gruppenphase spielt jedes Team dreimal. | In the group stage each team plays three times.
+e: Deutschland ist in der Gruppenphase ausgeschieden. | Germany went out in the group stage.
+@ extra
+u: Adverb/adjective (indeclinable) "extra, separately; specially, on purpose".
+e: Das hast du extra gemacht! | You did that on purpose!
+e: Ich bin extra früh aufgestanden. | I got up especially early.
+@ maximal
+u: Adjective/adverb "maximum, at most".
+e: Maximal vier Personen dürfen in den Aufzug. | A maximum of four people are allowed in the lift.
+e: Die maximale Geschwindigkeit beträgt 120 km/h. | The maximum speed is 120 km/h.
+@ maximum
+u: Neuter noun "maximum".
+e: Wir haben das Maximum herausgeholt. | We got the most out of it.
+e: Die Temperatur erreicht ihr Maximum am Nachmittag. | The temperature peaks in the afternoon.
+@ minimal
+u: Adjective/adverb "minimal, minimum; very slightly".
+e: Die Kosten sind minimal. | The costs are minimal.
+e: Er hat sich nur minimal verbessert. | He has only improved very slightly.
+@ minimum
+u: Neuter noun "minimum". "Auf ein Minimum reduzieren" = to keep to a minimum.
+e: Wir halten die Kosten auf einem Minimum. | We keep the costs to a minimum.
+e: Ein Minimum an Respekt wäre schön. | A minimum of respect would be nice.
+@ strecke
+u: Feminine noun "distance, stretch, route; line (railway)". "Auf der Strecke bleiben" = to fall by the wayside.
+e: Die Strecke Berlin–Hamburg ist gesperrt. | The Berlin–Hamburg line is closed.
+e: Viele gute Ideen bleiben auf der Strecke. | Many good ideas fall by the wayside.
+@ strecken
+u: Regular verb "to stretch, to extend; to make (something) go further"; sich strecken = to stretch.
+e: Nach dem Aufstehen streckt sie sich. | After getting up she stretches.
+e: Wir müssen das Geld bis Monatsende strecken. | We have to make the money last until the end of the month.
+@ erstrecken
+u: Inseparable reflexive verb "sich erstrecken" = to extend, to stretch, to cover (über + accusative).
+e: Die Wüste erstreckt sich über tausende Kilometer. | The desert stretches for thousands of kilometres.
+e: Das Projekt erstreckt sich über drei Jahre. | The project spans three years.
+@ lokal
+u: Adjective/adverb "local(ly)".
+e: Die Zeitung berichtet über lokale Ereignisse. | The newspaper reports on local events.
+e: Das Gewitter war lokal begrenzt. | The thunderstorm was confined to the local area.
+@ lokal-noun
+u: Neuter noun "pub, bar, restaurant, place (to eat or drink)".
+e: Das Lokal hat bis zwei Uhr nachts geöffnet. | The bar is open until 2 am.
+e: Kennst du ein gutes Lokal in der Nähe? | Do you know a good place nearby?
+@ wahllokal
+u: Neuter noun "polling station".
+e: Vor dem Wahllokal stehen viele Leute. | There are lots of people outside the polling station.
+e: Die Wahllokale schließen um 18 Uhr. | Polling stations close at 6 pm.
+@ station
+u: Feminine noun "station, stop; ward (hospital)". "Station machen" = to stop off.
+e: Sie liegt auf Station drei. | She's on ward three.
+e: Auf dem Weg nach Rom machen wir Station in Florenz. | On the way to Rome we stop off in Florence.
+@ stationaer
+u: Adjective/adverb "inpatient; stationary". Opposite of ambulant (outpatient).
+e: Sie musste stationär aufgenommen werden. | She had to be admitted as an inpatient.
+e: Die stationäre Behandlung dauert eine Woche. | The inpatient treatment lasts a week.
+@ stationieren
+u: Regular verb "to station, to deploy (troops)".
+e: Dort sind amerikanische Truppen stationiert. | American troops are stationed there.
+e: Die Raketen sollen in Europa stationiert werden. | The missiles are to be deployed in Europe.
+@ wolf
+u: Masculine noun "wolf"; plural Wölfe. "Ein Wolf im Schafspelz" = a wolf in sheep's clothing.
+e: Er ist ein Wolf im Schafspelz. | He's a wolf in sheep's clothing.
+e: In Deutschland gibt es wieder Wölfe. | There are wolves in Germany again.
+@ holz
+u: Neuter noun "wood, timber". "Aus Holz" = wooden.
+e: Wir brauchen Holz für den Kamin. | We need wood for the fireplace.
+e: Ich klopfe auf Holz. | Touch wood.
+@ hoelzern
+u: Adjective "wooden; stiff, awkward".
+e: Seine Bewegungen wirken hölzern. | His movements seem stiff.
+e: Im Garten steht eine hölzerne Bank. | There's a wooden bench in the garden.
+@ quelle
+u: Feminine noun "source; spring". "Aus sicherer Quelle" = from a reliable source.
+e: Ich habe es aus sicherer Quelle. | I have it from a reliable source.
+e: Das Wasser kommt direkt aus der Quelle. | The water comes straight from the spring.
+@ quellen
+u: Irregular verb with sein (quoll, gequollen) "to swell; to pour, to well up (aus = from)".
+e: Rauch quoll aus dem Fenster. | Smoke was pouring out of the window.
+e: Der Reis ist im Wasser gequollen. | The rice has swollen in the water.
+@ berg
+u: Masculine noun "mountain, hill"; "Berge von" = piles of. "Über den Berg sein" = to be out of the woods.
+e: Der Patient ist über den Berg. | The patient is out of the woods.
+e: Auf dem Schreibtisch liegt ein Berg Papier. | There's a pile of paper on the desk.
+@ bergig
+u: Adjective "mountainous, hilly".
+e: Das Land ist sehr bergig. | The country is very mountainous.
+e: Die bergige Strecke ist anstrengend. | The hilly route is tiring.
+@ bergbau
+u: Masculine noun "mining".
+e: Im Ruhrgebiet arbeiteten viele im Bergbau. | Many in the Ruhr worked in mining.
+e: Der Bergbau hat die Landschaft verändert. | Mining has changed the landscape.
+@ gebirge
+u: Neuter noun "mountain range, mountains". "Ins Gebirge fahren" = to go to the mountains.
+e: Im Urlaub fahren wir ins Gebirge. | We're going to the mountains on holiday.
+e: Im Gebirge kann das Wetter schnell umschlagen. | In the mountains the weather can change quickly.
+@ baum
+u: Masculine noun "tree"; plural Bäume. "Bäume ausreißen können" = to feel able to take on anything.
+e: Die Kinder klettern auf den Baum. | The children are climbing the tree.
+e: Ich könnte Bäume ausreißen! | I feel like I could take on the world!
+@ baumwolle
+u: Feminine noun "cotton".
+e: Die Socken sind aus reiner Baumwolle. | The socks are pure cotton.
+e: Baumwolle braucht viel Wasser. | Cotton needs a lot of water.
+@ aufbaeumen
+u: Separable reflexive verb "sich aufbäumen" = to rear up (horse); to rebel, to revolt (gegen).
+e: Das Volk bäumte sich gegen den Diktator auf. | The people rose up against the dictator.
+e: Kurz vor Schluss bäumte sich die Mannschaft noch einmal auf. | Just before the end the team made one last effort.
+@ regen
+u: Masculine noun "rain". "Vom Regen in die Traufe kommen" = out of the frying pan into the fire.
+e: Wir sind vom Regen in die Traufe gekommen. | We've gone out of the frying pan into the fire.
+e: Bei Regen fällt das Fest aus. | If it rains the festival is cancelled.
+@ regnen
+u: Regular impersonal verb "es regnet" = it's raining. "In Strömen regnen" = to pour.
+e: Morgen soll es regnen. | It's supposed to rain tomorrow.
+e: Es regnet in Strömen. | It's pouring.
+@ regenschirm
+u: Masculine noun "umbrella".
+e: Ich habe meinen Regenschirm im Zug liegen lassen. | I left my umbrella on the train.
+e: Der Wind hat den Regenschirm kaputt gemacht. | The wind broke the umbrella.
+@ regenbogen
+u: Masculine noun "rainbow".
+e: Der Regenbogen hat sieben Farben. | The rainbow has seven colours.
+e: Die Regenbogenflagge hängt am Rathaus. | The rainbow flag is hanging on the town hall.
+@ regnerisch
+u: Adjective "rainy".
+e: Es war ein regnerischer Sommer. | It was a rainy summer.
+e: Morgen wird es kühl und regnerisch. | Tomorrow will be cool and rainy.
+@ lager
+u: Neuter noun "warehouse, store, stock; camp; bearing". "Auf Lager" = in stock.
+e: Die Kinder fahren ins Ferienlager. | The children are going to holiday camp.
+e: Das Lager ist voll. | The warehouse is full.
+@ lagerung
+u: Feminine noun "storage".
+e: Bei richtiger Lagerung hält der Käse lange. | Stored properly, the cheese keeps a long time.
+e: Die Lagerung von Atommüll ist ein Problem. | Storing nuclear waste is a problem.
+@ lagern
+u: Regular verb "to store, to keep; to camp; to be stored".
+e: Der Wein lagert im Keller. | The wine is kept in the cellar.
+e: Medikamente bitte trocken lagern. | Please store medicines in a dry place.
+@ verlagern
+u: Inseparable verb "to shift, to relocate, to move"; sich verlagern = to shift.
+e: Der Schwerpunkt hat sich verlagert. | The focus has shifted.
+e: Er verlagert sein Gewicht auf das andere Bein. | He shifts his weight to the other leg.
+@ billig
+u: Adjective "cheap" (often negative: poor quality); neutral is günstig. Also "cheap, shabby (excuse)".
+e: Das ist eine billige Ausrede. | That's a cheap excuse.
+e: Wer billig kauft, kauft zweimal. | Buy cheap, buy twice.
+@ billigen
+u: Regular verb (formal) "to approve (of), to sanction".
+e: Das Parlament hat den Plan gebilligt. | Parliament has approved the plan.
+e: Ich billige sein Verhalten nicht. | I don't approve of his behaviour.
+@ ueben
+u: Regular verb "to practise; to exercise". "Kritik üben" = to criticise; "Geduld üben" = to be patient.
+e: Wir üben für die Prüfung. | We're practising for the exam.
+e: Er übt Kritik an der Regierung. | He criticises the government.
+@ ausueben
+u: Separable verb "to practise (a profession), to exercise (power, influence), to exert (pressure)".
+e: Die Eltern üben Druck auf ihn aus. | His parents are putting pressure on him.
+e: Sie übt großen Einfluss auf ihn aus. | She has a great influence on him.
+@ ausuebung
+u: Feminine noun (formal) "exercise, practice (of an office, profession, right)".
+e: Die Ausübung des Berufs erfordert eine Lizenz. | Practising the profession requires a licence.
+e: Er wurde bei der Ausübung seiner Pflicht verletzt. | He was injured in the line of duty.
+@ uebung
+u: Feminine noun "exercise, practice; drill". "Aus der Übung sein" = to be out of practice.
+e: Ich bin aus der Übung. | I'm out of practice.
+e: Macht die Übung auf Seite zehn. | Do the exercise on page ten.
+@ radio
+u: Neuter noun "radio" (in southern Germany/Austria also der Radio). "Im Radio" = on the radio.
+e: Das Lied läuft ständig im Radio. | The song is on the radio all the time.
+e: Mach bitte das Radio leiser. | Please turn the radio down.
+@ radioaktiv
+u: Adjective "radioactive".
+e: Radioaktive Strahlung ist gefährlich. | Radioactive radiation is dangerous.
+e: Das Gebiet ist noch immer radioaktiv belastet. | The area is still contaminated by radiation.
+@ radiosender
+u: Masculine noun "radio station".
+e: Der Radiosender spielt nur Jazz. | The radio station only plays jazz.
+e: Sie arbeitet bei einem lokalen Radiosender. | She works at a local radio station.
+@ genannt
+u: Participle of nennen "called, named; mentioned". "Auch ... genannt" = also known as.
+e: Er heißt Johannes, genannt Hannes. | His name is Johannes, known as Hannes.
+e: Die genannten Preise sind ohne Steuer. | The prices given exclude tax.
+@ nenner
+u: Masculine noun "denominator". "Auf einen gemeinsamen Nenner bringen" = to reconcile, to find common ground.
+e: Der Nenner darf nicht null sein. | The denominator can't be zero.
+e: Wir haben die Interessen auf einen Nenner gebracht. | We've found common ground between the interests.
+@ warnen
+u: Regular verb "to warn (vor + dative = of/against)".
+e: Die Polizei warnt vor Betrügern. | The police are warning about fraudsters.
+e: Ich warne dich! | I'm warning you!
+@ warnung
+u: Feminine noun "warning".
+e: Er hat die Warnung ignoriert. | He ignored the warning.
+e: Das soll eine Warnung für alle sein. | Let that be a warning to everyone.
+@ unwetterwarnung
+u: Feminine noun "severe weather warning".
+e: Der Wetterdienst hat eine Unwetterwarnung herausgegeben. | The weather service has issued a severe weather warning.
+e: Wegen der Unwetterwarnung fällt das Konzert aus. | The concert is cancelled due to the severe weather warning.
+@ betonen
+u: Inseparable verb "to stress, to emphasise".
+e: Das Wort wird auf der zweiten Silbe betont. | The word is stressed on the second syllable.
+e: Ich möchte betonen, dass niemand Schuld hat. | I'd like to stress that nobody is to blame.
+@ betonung
+u: Feminine noun "stress, emphasis, accent".
+e: Achte auf die richtige Betonung! | Pay attention to the correct stress!
+e: Mit besonderer Betonung auf Qualität. | With particular emphasis on quality.
+@ ton
+u: Masculine noun "sound; tone; note; clay". "Der Ton macht die Musik" = it's not what you say but how you say it.
+e: Der Ton macht die Musik. | It's not what you say, it's how you say it.
+e: Nicht in diesem Ton! | Don't use that tone with me!
+@ toenen
+u: Regular verb "to sound, to resound; to tint (hair)".
+e: Sie hat sich die Haare getönt. | She's tinted her hair.
+e: Aus dem Saal tönte lautes Lachen. | Loud laughter came from the hall.
+@ kanal
+u: Masculine noun "channel (TV, YouTube); canal; sewer". "Den Kanal voll haben" = to be fed up.
+e: Sie hat einen eigenen YouTube-Kanal. | She has her own YouTube channel.
+e: Die Schiffe fahren durch den Kanal. | The ships go through the canal.
+@ luegen
+u: Irregular verb (log, gelogen) "to lie, to tell lies". "Wie gedruckt lügen" = to lie through one's teeth.
+e: Er lügt wie gedruckt. | He lies through his teeth.
+e: Ich habe nie gelogen. | I've never lied.
+@ luege
+u: Feminine noun "lie". "Lügen haben kurze Beine" = lies don't get you far.
+e: Lügen haben kurze Beine. | The truth will out.
+e: Er hat eine Notlüge erzählt. | He told a white lie.
+@ luegner
+u: Masculine noun "liar" (feminine Lügnerin).
+e: Ich will nicht als Lügner dastehen. | I don't want to look like a liar.
+e: Du bist eine schlechte Lügnerin. | You're a bad liar.
+@ beluegen
+u: Inseparable irregular verb "to lie to (someone)" (accusative).
+e: Warum belügst du mich? | Why are you lying to me?
+e: Man sollte sich nicht selbst belügen. | You shouldn't lie to yourself.
+@ erschienen
+u: Participle of erscheinen "appeared, published, released".
+e: Ihr neues Album ist gerade erschienen. | Her new album has just come out.
+e: Er ist nicht zur Arbeit erschienen. | He didn't show up for work.
+@ ueberzeugen
+u: Inseparable verb "to convince, to persuade (von = of)"; sich überzeugen = to see for oneself.
+e: Überzeugen Sie sich selbst! | See for yourself!
+e: Die Mannschaft konnte nicht überzeugen. | The team failed to impress.
+@ ueberzeugt
+u: Adjective "convinced (von = of); committed, staunch".
+e: Er ist ein überzeugter Europäer. | He's a committed European.
+e: Ich bin nicht überzeugt. | I'm not convinced.
+@ ueberzeugung
+u: Feminine noun "conviction, belief".
+e: Er handelt aus Überzeugung. | He acts out of conviction.
+e: Sie hat ihre politische Überzeugung nie versteckt. | She never hid her political beliefs.
+@ ueberzeugend
+u: Adjective/adverb "convincing(ly), persuasive(ly)".
+e: Die Schauspielerin spielt sehr überzeugend. | The actress gives a very convincing performance.
+e: Das klingt nicht sehr überzeugend. | That doesn't sound very convincing.
+@ zeuge
+u: Masculine n-noun "witness" (feminine Zeugin). "Zeuge werden" = to witness.
+e: Sie wurde Zeugin eines Unfalls. | She witnessed an accident.
+e: Der Zeuge muss vor Gericht aussagen. | The witness has to testify in court.
+@ zeugen
+u: Regular verb "to testify to, to show (von = of); to father (a child)".
+e: Seine Antwort zeugt von Mut. | His answer shows courage.
+e: Er hat drei Kinder gezeugt. | He has fathered three children.
+@ zeugnis
+u: Neuter noun "school report; certificate; reference (from employer); testimony".
+e: Bewerben Sie sich mit Lebenslauf und Zeugnissen. | Apply with your CV and certificates.
+e: Morgen gibt es Zeugnisse. | Report cards are handed out tomorrow.
+@ erzeugen
+u: Inseparable verb "to produce, to generate, to create".
+e: Der Film erzeugt Spannung. | The film creates suspense.
+e: Solaranlagen erzeugen sauberen Strom. | Solar systems generate clean electricity.
+@ erzeugnis
+u: Neuter noun "product, produce".
+e: Der Markt verkauft landwirtschaftliche Erzeugnisse. | The market sells agricultural produce.
+e: Das ist ein deutsches Erzeugnis. | That's a German product.
+@ akzeptieren
+u: Regular verb "to accept".
+e: Wir akzeptieren keine Kreditkarten. | We don't accept credit cards.
+e: Sie hat das Angebot akzeptiert. | She accepted the offer.
+@ akzeptanz
+u: Feminine noun "acceptance".
+e: Die Akzeptanz für Windräder sinkt. | Acceptance of wind turbines is falling.
+e: Das Produkt fand keine Akzeptanz. | The product didn't catch on.
+@ alternative
+u: Feminine noun "alternative (zu = to)".
+e: Gibt es eine Alternative zum Auto? | Is there an alternative to the car?
+e: Wir haben zwei Alternativen. | We have two alternatives.
+@ alternativ
+u: Adjective/adverb "alternative(ly)".
+e: Alternativ können Sie auch online bezahlen. | Alternatively you can also pay online.
+e: Er interessiert sich für alternative Medizin. | He's interested in alternative medicine.
+@ spueren
+u: Regular verb "to feel, to sense, to notice". "Etwas zu spüren bekommen" = to feel the effects of.
+e: Er bekam die Folgen zu spüren. | He felt the consequences.
+e: Ich spüre, dass etwas nicht stimmt. | I sense that something's wrong.
+@ spuerbar
+u: Adjective/adverb "noticeable, perceptible, tangible".
+e: Es ist spürbar kälter geworden. | It has got noticeably colder.
+e: Die Reform brachte spürbare Verbesserungen. | The reform brought tangible improvements.
+@ verspueren
+u: Inseparable verb (formal) "to feel, to experience (a desire, pain)". "Lust verspüren" = to feel like.
+e: Ich verspüre keine Lust, heute auszugehen. | I don't feel like going out today.
+e: Sie verspürte einen stechenden Schmerz. | She felt a stabbing pain.
+@ gespuer
+u: Neuter noun "feel, instinct, nose (für = for)".
+e: Er hat ein Gespür für gute Geschäfte. | He has a nose for good deals.
+e: Ihr fehlt das Gespür für Timing. | She lacks a feel for timing.
+@ aufspueren
+u: Separable verb "to track down, to hunt down".
+e: Der Hund hat die Drogen aufgespürt. | The dog sniffed out the drugs.
+e: Journalisten spürten den Minister im Urlaub auf. | Journalists tracked the minister down on holiday.
+@ spur
+u: Feminine noun "track, trace, lane; clue". "Keine Spur!" = not at all!
+e: Bist du müde? – Keine Spur! | Are you tired? – Not at all!
+e: Bleib auf der rechten Spur. | Stay in the right-hand lane.
+@ faehig
+u: Adjective "capable, able (zu + dative = of)". "Zu allem fähig sein" = to be capable of anything.
+e: Er ist zu allem fähig. | He's capable of anything.
+e: Sie ist nicht fähig, sich zu entschuldigen. | She's incapable of apologising.
+@ faehigkeit
+u: Feminine noun "ability, skill, capability".
+e: Sie hat die Fähigkeit, zuzuhören. | She has the ability to listen.
+e: Zweifle nicht an deinen Fähigkeiten. | Don't doubt your abilities.
+@ unfaehig
+u: Adjective "incapable, incompetent (zu = of)".
+e: Der neue Chef ist völlig unfähig. | The new boss is totally incompetent.
+e: Sie war unfähig, sich zu bewegen. | She was unable to move.
+@ unfaehigkeit
+u: Feminine noun "incompetence, inability".
+e: Die Unfähigkeit der Behörden ist ein Skandal. | The incompetence of the authorities is a scandal.
+e: Er gab seine Unfähigkeit offen zu. | He openly admitted his inability.
+@ beruehmt
+u: Adjective "famous (für = for)". "Nicht gerade berühmt" = not exactly brilliant.
+e: Die Stadt ist berühmt für ihr Bier. | The city is famous for its beer.
+e: Das Essen war nicht gerade berühmt. | The food wasn't exactly great.
+@ beruehmtheit
+u: Feminine noun "fame; celebrity (person)".
+e: Sie erlangte Berühmtheit durch einen Film. | She achieved fame through a film.
+e: Auf der Party waren viele Berühmtheiten. | There were lots of celebrities at the party.
+@ ruhm
+u: Masculine noun "fame, glory". "Sich nicht mit Ruhm bekleckern" = not exactly cover oneself in glory.
+e: Er hat sich nicht mit Ruhm bekleckert. | He didn't exactly cover himself in glory.
+e: Der Ruhm stieg ihr zu Kopf. | Fame went to her head.
+@ vermeiden
+u: Inseparable irregular verb (vermied, vermieden) "to avoid".
+e: Das lässt sich nicht vermeiden. | That can't be avoided.
+e: Er vermeidet es, über Geld zu sprechen. | He avoids talking about money.
+@ vermeidung
+u: Feminine noun "avoidance, prevention".
+e: Zur Vermeidung von Unfällen bitte langsam fahren. | To avoid accidents please drive slowly.
+e: Die Vermeidung von Plastik ist ihr wichtig. | Avoiding plastic is important to her.
+@ unvermeidlich
+u: Adjective "unavoidable, inevitable".
+e: Ein Streit war unvermeidlich. | An argument was inevitable.
+e: Das sind unvermeidliche Kosten. | Those are unavoidable costs.
+@ meiden
+u: Irregular verb (mied, gemieden) "to avoid, to shun (people, places)".
+e: Seit dem Streit meidet sie ihn. | Since the argument she's been avoiding him.
+e: Meiden Sie direkte Sonne. | Avoid direct sunlight.
+@ bergen
+u: Irregular verb (barg, geborgen) "to rescue, to recover; to hold, to contain (risks)".
+e: Das Wrack wurde geborgen. | The wreck was recovered.
+e: Der Plan birgt große Risiken. | The plan carries big risks.
+@ verborgen
+u: Participle/adjective "hidden, concealed". "Im Verborgenen" = in secret.
+e: Ihm bleibt nichts verborgen. | Nothing escapes him.
+e: Sie hat verborgene Talente. | She has hidden talents.
+@ verbergen
+u: Inseparable irregular verb (verbarg, verborgen) "to hide, to conceal (vor = from)".
+e: Sie konnte ihre Enttäuschung nicht verbergen. | She couldn't hide her disappointment.
+e: Er hat nichts zu verbergen. | He has nothing to hide.
+@ herberge
+u: Feminine noun "hostel, inn"; Jugendherberge = youth hostel.
+e: Die Jugendherberge liegt direkt am See. | The youth hostel is right by the lake.
+e: Maria und Josef fanden keine Herberge. | Mary and Joseph found no room at the inn.
+@ beherbergen
+u: Inseparable verb "to house, to accommodate, to host".
+e: Das Museum beherbergt eine wertvolle Sammlung. | The museum houses a valuable collection.
+e: Die Familie beherbergt zwei Austauschschüler. | The family is hosting two exchange students.
+@ geborgen
+u: Adjective "safe, secure (emotionally)"; die Geborgenheit = sense of security.
+e: Kinder brauchen ein geborgenes Zuhause. | Children need a secure home.
+e: Hier fühle ich mich geborgen. | I feel safe here.
+@ konflikt
+u: Masculine noun "conflict". "In Konflikt geraten mit" = to come into conflict with.
+e: Er geriet in Konflikt mit dem Gesetz. | He came into conflict with the law.
+e: Wir müssen den Konflikt friedlich lösen. | We must resolve the conflict peacefully.
+@ mord
+u: Masculine noun "murder". "Mord und Totschlag" = all hell breaking loose.
+e: Die Polizei ermittelt wegen Mordes. | The police are investigating a murder.
+e: Das ist ja glatter Mord! | That's sheer murder!
+@ moerder
+u: Masculine noun "murderer" (feminine Mörderin).
+e: Der Mörder ist immer der Gärtner. | The gardener is always the murderer (cliché: "the butler did it").
+e: Die Mörderin wurde zu lebenslanger Haft verurteilt. | The murderer was sentenced to life.
+@ ermorden
+u: Inseparable verb "to murder, to assassinate".
+e: Der Präsident wurde ermordet. | The president was assassinated.
+e: Sie wurde in ihrer Wohnung ermordet. | She was murdered in her flat.
+@ ermordung
+u: Feminine noun "murder, assassination".
+e: Nach der Ermordung des Königs brach Krieg aus. | War broke out after the king's assassination.
+e: Die Ermordung wurde nie aufgeklärt. | The murder was never solved.
+@ morden
+u: Regular verb "to murder, to kill" (usually without object).
+e: Wer hat aus Eifersucht gemordet? | Who killed out of jealousy?
+e: Die Bande raubte und mordete. | The gang robbed and murdered.
+@ voelkermord
+u: Masculine noun "genocide".
+e: Der Völkermord an den Armeniern geschah 1915. | The Armenian genocide happened in 1915.
+e: Das Gericht verurteilte ihn wegen Völkermordes. | The court convicted him of genocide.
+@ schweden
+u: Neuter proper noun "Sweden" (no article).
+e: Schweden ist bekannt für seine Wälder. | Sweden is known for its forests.
+e: Wir fahren im Sommer nach Schweden. | We're going to Sweden in the summer.
+@ schwedisch
+u: Adjective "Swedish"; das Schwedisch = Swedish (language).
+e: Sie spricht fließend Schwedisch. | She speaks fluent Swedish.
+e: Wir haben schwedische Möbel. | We've got Swedish furniture.
+@ kommission
+u: Feminine noun "commission, committee". "Die EU-Kommission" = the European Commission.
+e: Die EU-Kommission hat einen Vorschlag gemacht. | The EU Commission has made a proposal.
+e: Eine Kommission soll den Unfall untersuchen. | A commission is to investigate the accident.
+@ verteidigen
+u: Inseparable verb "to defend (gegen = against)"; sich verteidigen = to defend oneself.
+e: Er musste sich vor Gericht verteidigen. | He had to defend himself in court.
+e: Die Mannschaft verteidigt den Titel. | The team is defending the title.
+@ verteidigung
+u: Feminine noun "defence; the defence (court, sport)". "Zu seiner Verteidigung" = in his defence.
+e: Zu meiner Verteidigung: Ich wusste es nicht. | In my defence: I didn't know.
+e: Das Land erhöht die Ausgaben für Verteidigung. | The country is increasing defence spending.
+@ verteidiger
+u: Masculine noun "defence lawyer; defender (sport)" (feminine Verteidigerin).
+e: Der Verteidiger hat einen Fehler gemacht. | The defender made a mistake.
+e: Seine Verteidigerin legt Berufung ein. | His lawyer is appealing.
+@ verteidigungsminister
+u: Masculine noun "defence minister" (feminine Verteidigungsministerin).
+e: Die Verteidigungsministerin reist nach Brüssel. | The defence minister is travelling to Brussels.
+e: Der Verteidigungsminister ist zurückgetreten. | The defence minister has resigned.
+@ verteidigungsministerium
+u: Neuter noun "ministry of defence".
+e: Er arbeitet im Verteidigungsministerium. | He works at the Ministry of Defence.
+e: Das Verteidigungsministerium plant neue Investitionen. | The Ministry of Defence is planning new investments.
+@ buehne
+u: Feminine noun "stage". "Über die Bühne gehen" = to take place, to go off.
+e: Alles ist gut über die Bühne gegangen. | Everything went off well.
+e: Sie stand mit fünf Jahren zum ersten Mal auf der Bühne. | She first went on stage aged five.
+@ publikum
+u: Neuter noun "audience, public, crowd".
+e: Das Publikum war begeistert. | The audience was thrilled.
+e: Das Museum ist für das Publikum geöffnet. | The museum is open to the public.
+@ publizieren
+u: Regular verb "to publish".
+e: Die Studie wurde in einer Fachzeitschrift publiziert. | The study was published in a journal.
+e: Er publiziert regelmäßig im Netz. | He publishes regularly online.
+@ publikation
+u: Feminine noun "publication".
+e: Die Liste ihrer Publikationen ist lang. | The list of her publications is long.
+e: Vor der Publikation wird der Text geprüft. | The text is checked before publication.
+@ stoff
+u: Masculine noun "fabric, material; substance; subject matter; (slang) drugs".
+e: Für die Prüfung muss ich viel Stoff lernen. | I have to learn a lot of material for the exam.
+e: Das Kleid ist aus einem leichten Stoff. | The dress is made of a light fabric.
+@ rohstoff
+u: Masculine noun "raw material, commodity".
+e: Die Preise für Rohstoffe steigen. | Commodity prices are rising.
+e: Holz ist ein nachwachsender Rohstoff. | Wood is a renewable raw material.
+@ sauerstoff
+u: Masculine noun "oxygen".
+e: Der Patient bekommt Sauerstoff. | The patient is being given oxygen.
+e: In großer Höhe gibt es weniger Sauerstoff. | There's less oxygen at high altitude.
+@ impfstoff
+u: Masculine noun "vaccine".
+e: Ein neuer Impfstoff wird getestet. | A new vaccine is being tested.
+e: Der Impfstoff muss gekühlt werden. | The vaccine has to be kept cold.
+@ sprengstoff
+u: Masculine noun "explosive(s); (figurative) dynamite".
+e: Das Thema birgt politischen Sprengstoff. | The issue is political dynamite.
+e: Der Hund ist auf Sprengstoff trainiert. | The dog is trained to detect explosives.
+@ naehrstoff
+u: Masculine noun "nutrient".
+e: Die Pflanze braucht mehr Nährstoffe. | The plant needs more nutrients.
+e: Beim Kochen gehen Nährstoffe verloren. | Nutrients are lost during cooking.
+@ kraftstoff
+u: Masculine noun "fuel" (formal; colloquially Benzin/Sprit).
+e: Der Kraftstoffverbrauch ist niedrig. | Fuel consumption is low.
+e: Welchen Kraftstoff braucht das Auto? | What fuel does the car take?
+@ computer
+u: Masculine noun "computer". "Am Computer" = at/on the computer.
+e: Er sitzt den ganzen Tag am Computer. | He sits at the computer all day.
+e: Der Computer ist abgestürzt. | The computer has crashed.
+@ computerspiel
+u: Neuter noun "computer game, video game".
+e: Das Computerspiel ist ab 16 Jahren. | The video game is rated 16+.
+e: Computerspiele können süchtig machen. | Computer games can be addictive.
+@ smartphone
+u: Neuter noun "smartphone" (colloquially das Handy).
+e: Ohne Smartphone fühle ich mich verloren. | I feel lost without my smartphone.
+e: Das Smartphone hat eine gute Kamera. | The smartphone has a good camera.
+@ individuell
+u: Adjective/adverb "individual(ly), personal(ly)".
+e: Das ist individuell verschieden. | That varies from person to person.
+e: Die Möbel werden individuell angefertigt. | The furniture is made to measure.
+@ individuum
+u: Neuter noun "individual" (plural Individuen); sometimes pejorative "character".
+e: Die Gesellschaft muss das Individuum schützen. | Society must protect the individual.
+e: Da steht ein verdächtiges Individuum. | There's a suspicious character standing there.
+@ heftig
+u: Adjective/adverb "violent(ly), fierce(ly), heavy, intense"; (slang) "intense, crazy".
+e: Sie stritten sich heftig. | They argued fiercely.
+e: Das ist ja heftig! | That's pretty intense!
+@ intensiv
+u: Adjective/adverb "intensive(ly), intense(ly)".
+e: Wir haben uns intensiv vorbereitet. | We prepared intensively.
+e: Der Geschmack ist sehr intensiv. | The taste is very intense.
+@ intensivieren
+u: Regular verb "to intensify, to step up".
+e: Die Polizei intensiviert die Kontrollen. | The police are stepping up checks.
+e: Die Suche wurde intensiviert. | The search was intensified.
+@ intensivstation
+u: Feminine noun "intensive care unit (ICU)".
+e: Nach der Operation kam sie auf die Intensivstation. | After the operation she went into intensive care.
+e: Die Intensivstationen sind voll. | The ICUs are full.
+@ massiv
+u: Adjective/adverb "solid; massive, heavy; severe(ly)".
+e: Der Ring ist aus massivem Gold. | The ring is solid gold.
+e: Es gab massive Kritik. | There was massive criticism.
+@ masse
+u: Feminine noun "mass; crowd; the masses; mixture (cooking)". "In Massen" = in huge numbers.
+e: Die Touristen kommen in Massen. | Tourists come in droves.
+e: Die Masse in eine Form geben. | Put the mixture into a tin.
+@ massenhaft
+u: Adjective/adverb (colloquial) "masses of, loads of".
+e: Er hat massenhaft Zeit. | He has loads of time.
+e: Im Netz gibt es massenhaft Fehlinformationen. | There's masses of misinformation online.
+@ massentierhaltung
+u: Feminine noun "factory farming, intensive livestock farming".
+e: Massentierhaltung belastet die Umwelt. | Factory farming harms the environment.
+e: Das Fleisch stammt nicht aus Massentierhaltung. | The meat doesn't come from factory farming.
+@ variante
+u: Feminine noun "variant, version, variation".
+e: Das Virus hat eine neue Variante. | The virus has a new variant.
+e: Ich nehme die günstigere Variante. | I'll take the cheaper version.
+@ variieren
+u: Regular verb "to vary".
+e: Die Öffnungszeiten variieren je nach Saison. | Opening times vary by season.
+e: Man kann das Rezept variieren. | You can vary the recipe.
+@ divers
+u: Adjective "various, diverse; (gender) diverse/non-binary (m/w/d)".
+e: Wir suchen eine Fachkraft (m/w/d). | We're looking for a skilled worker (m/f/d).
+e: Er hat diverse Bücher geschrieben. | He's written various books.
+@ diversitaet
+u: Feminine noun "diversity".
+e: Die Stadt lebt von ihrer kulturellen Diversität. | The city thrives on its cultural diversity.
+e: Diversität im Team fördert neue Ideen. | Diversity in the team fosters new ideas.
+@ original
+u: Neuter noun "original; (colloquial) real character".
+e: Der Film ist im Original mit Untertiteln. | The film is in the original language with subtitles.
+e: Das Bild ist eine Kopie, das Original hängt in Paris. | The picture is a copy; the original hangs in Paris.
+@ original-adj
+u: Adjective/adverb "original, genuine, authentic".
+e: Das ist das originale Rezept meiner Oma. | That's my grandma's original recipe.
+e: Die Ersatzteile sind original. | The spare parts are genuine.
+@ originell
+u: Adjective "original, inventive, novel" (creative; not "first version").
+e: Das Geschenk ist sehr originell. | The present is very original.
+e: Er hat einen originellen Humor. | He has an original sense of humour.
+@ kaputt
+u: Adjective (colloquial) "broken, bust; exhausted, worn out". "Kaputtmachen" = to break; "kaputtgehen" = to break down.
+e: Ich bin total kaputt. | I'm completely worn out.
+e: Die Waschmaschine ist kaputtgegangen. | The washing machine has broken down.
+@ norden
+u: Masculine noun "north". "Im Norden" = in the north; "nach Norden" = northwards.
+e: Wir fahren in den Norden. | We're going up north.
+e: Der Wind kommt aus dem Norden. | The wind is coming from the north.
+@ noerdlich
+u: Adjective/adverb "northern; north (von/+ genitive = of)".
+e: Die nördliche Halbkugel hat jetzt Winter. | It's winter in the northern hemisphere now.
+e: Das Dorf liegt zehn Kilometer nördlich von München. | The village is ten kilometres north of Munich.

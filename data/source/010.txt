@@ -1,0 +1,179 @@
+# root=Welt | theme=Naturaleza y animales
+die Welt|n|world|Sie möchte um die ganze **Welt** reisen.|She'd like to travel around the whole world.|🌍
+die Umwelt|n|environment|Wir müssen die **Umwelt** schützen.|We must protect the environment.|🌱
+der Umweltschutz|n|environmental protection|**Umweltschutz** ist mir wichtig.|Environmental protection is important to me.|
+umweltfreundlich|adj|environmentally friendly|Das Fahrrad ist **umweltfreundlich**.|The bicycle is environmentally friendly.|♻️
+der Weltkrieg|n|world war|Der Zweite **Weltkrieg** endete 1945.|The Second World War ended in 1945.|
+der Weltmeister|n|world champion|Deutschland wurde 2014 **Weltmeister**.|Germany became world champion in 2014.|🏆
+die Weltmeisterschaft|n|world championship, World Cup|Die **Weltmeisterschaft** findet alle vier Jahre statt.|The World Cup takes place every four years.|
+das Weltbild|n|world view|Die Reise hat mein **Weltbild** verändert.|The trip changed my world view.|
+weltlich|adj|secular, worldly|Er hat **weltliche** Musik komponiert.|He composed secular music.|
+die Weltanschauung|n|ideology, world view|Jeder hat seine eigene **Weltanschauung**.|Everyone has their own world view.|
+die Arbeitswelt|n|world of work|Die **Arbeitswelt** verändert sich schnell.|The world of work is changing fast.|
+der Weltrekord|n|world record|Sie hat einen neuen **Weltrekord** aufgestellt.|She set a new world record.|
+die Weltwirtschaft|n|world economy|Die **Weltwirtschaft** wächst langsam.|The world economy is growing slowly.|
+weltberühmt|adj|world-famous|Das Schloss ist **weltberühmt**.|The castle is world-famous.|
+# root=bereit | theme=Acciones cotidianas
+bereit|adj|ready, prepared|Bist du **bereit**?|Are you ready?|
+bereits|adv|already|Ich habe **bereits** gegessen.|I've already eaten.|
+bereiten|v|to prepare; to cause|Das **bereitet** mir Sorgen.|That's causing me worries.|
+vorbereiten|v|to prepare|Ich **bereite** mich auf die Prüfung **vor**.|I'm preparing for the exam.|
+die Vorbereitung|n|preparation|Die **Vorbereitung** hat lange gedauert.|The preparation took a long time.|
+zubereiten|v|to prepare (food)|Sie **bereitet** das Essen **zu**.|She's preparing the meal.|🍳
+die Zubereitung|n|preparation (food)|Die **Zubereitung** dauert 20 Minuten.|Preparation takes 20 minutes.|
+bereitstellen|v|to provide, to make available|Die Stadt **stellt** Geld **bereit**.|The city is making money available.|
+die Bereitschaft|n|willingness; readiness, standby|Ich danke Ihnen für Ihre **Bereitschaft**.|I thank you for your willingness.|
+einsatzbereit|adj|ready for use, operational|Das Gerät ist sofort **einsatzbereit**.|The device is ready for use immediately.|
+# root=nie | theme=Tiempo y calendario
+nie|adv|never|Ich war noch **nie** in Asien.|I've never been to Asia.|
+nieder|adv|down, low|**Nieder** mit dem König!|Down with the king!|
+niedrig|adj|low|Die Preise sind hier sehr **niedrig**.|Prices are very low here.|
+# root=Natur | theme=Naturaleza y animales
+die Natur|n|nature|Ich bin gern in der **Natur**.|I like being out in nature.|🌳
+natürlich|adj|natural; of course|**Natürlich** helfe ich dir!|Of course I'll help you!|
+unnatürlich|adj|unnatural|Das Lächeln wirkte **unnatürlich**.|The smile seemed unnatural.|
+das Naturschutzgebiet|n|nature reserve|Im **Naturschutzgebiet** darf man nicht campen.|You're not allowed to camp in the nature reserve.|
+# root=schnell | theme=Cualidades y descripciones
+schnell|adj|fast, quick|Er fährt zu **schnell**.|He drives too fast.|🏎️
+die Schnelligkeit|n|speed|Bei diesem Sport zählt **Schnelligkeit**.|Speed counts in this sport.|
+schnellstmöglich|adv|as quickly as possible|Bitte antworten Sie **schnellstmöglich**.|Please reply as quickly as possible.|
+der Schnellzug|n|express train|Wir nehmen den **Schnellzug** nach Hamburg.|We're taking the express train to Hamburg.|
+# root=fallen | theme=Movimiento y viajes
+fallen|v|to fall|Das Glas ist auf den Boden **gefallen**.|The glass fell on the floor.|🍂
+auffallend|adj|striking|Sie ist **auffallend** schön.|She's strikingly beautiful.|
+dergleichen|pron|such things, the like|Ich habe nie **dergleichen** gesehen.|I've never seen anything like it.|
+durchfallen|v|to fail (an exam)|Er ist durch die Prüfung **durchgefallen**.|He failed the exam.|
+wegfallen|v|to be dropped, to cease|Die Gebühr **fällt** ab Januar **weg**.|The fee will be dropped from January.|
+der Fall|n|case; fall|In diesem **Fall** hast du recht.|In this case you're right.|
+falls|conj|in case, if|**Falls** es regnet, bleiben wir zu Hause.|If it rains, we'll stay home.|
+andernfalls|adv|otherwise|Beeil dich, **andernfalls** verpassen wir den Zug.|Hurry up, otherwise we'll miss the train.|
+ebenfalls|adv|likewise, also|Er war **ebenfalls** eingeladen.|He was also invited.|
+gefallen|v|to please (gefällt mir = I like)|Das Kleid **gefällt** mir.|I like the dress.|👗
+der Gefallen|n|favour|Kannst du mir einen **Gefallen** tun?|Can you do me a favour?|
+der Unfall|n|accident|Gestern gab es einen schweren **Unfall**.|There was a serious accident yesterday.|💥
+der Zufall|n|coincidence, chance|Was für ein **Zufall**!|What a coincidence!|
+zufällig|adj|by chance, accidental|Ich habe ihn **zufällig** getroffen.|I met him by chance.|
+auffallen|v|to stand out, to be noticed|Mir ist **aufgefallen**, dass du müde bist.|I've noticed that you're tired.|
+auffällig|adj|conspicuous, striking|Sie trägt einen **auffälligen** Hut.|She's wearing a striking hat.|
+ausfallen|v|to be cancelled; to fail; to fall out|Der Unterricht **fällt** heute **aus**.|There are no lessons today.|
+der Ausfall|n|failure, loss; cancellation|Der **Ausfall** des Stroms dauerte drei Stunden.|The power cut lasted three hours.|
+der Vorfall|n|incident|Der **Vorfall** wird untersucht.|The incident is being investigated.|
+einfallen|v|to occur to (an idea)|Mir **fällt** sein Name nicht **ein**.|I can't think of his name.|
+der Einfall|n|idea; invasion|Das war ein guter **Einfall**!|That was a good idea!|
+entfallen|v|to be dropped; to slip one's mind|Der Termin **entfällt**.|The appointment has been cancelled.|
+verfallen|v|to decay; to expire|Das Ticket ist **verfallen**.|The ticket has expired.|
+der Verfall|n|decay, decline|Das Haus ist dem **Verfall** überlassen.|The house has been left to decay.|
+überfallen|v|to attack, to raid|Die Bank wurde **überfallen**.|The bank was robbed.|
+der Überfall|n|raid, robbery, attack|Bei dem **Überfall** wurde niemand verletzt.|No one was hurt in the robbery.|
+der Notfall|n|emergency|Im **Notfall** rufen Sie 112.|In an emergency call 112.|🚑
+der Abfall|n|waste, rubbish|Bitte trennen Sie den **Abfall**.|Please separate the rubbish.|🗑️
+der Beifall|n|applause|Das Publikum gab viel **Beifall**.|The audience gave a lot of applause.|👏
+fällig|adj|due|Die Miete ist am Ersten **fällig**.|The rent is due on the first.|
+fällen|v|to fell; to make (a decision)|Wir müssen eine Entscheidung **fällen**.|We have to make a decision.|
+die Falle|n|trap|Die Maus ist in die **Falle** gegangen.|The mouse walked into the trap.|🪤
+# root=führen | theme=Trabajo y economía
+führen|v|to lead; to run (business)|Sie **führt** ein kleines Hotel.|She runs a small hotel.|
+durchgeführt|adj|carried out|Die **durchgeführten** Tests waren negativ.|The tests carried out were negative.|
+zuführen|v|to supply, to feed|Dem Körper Wasser **zuführen**.|Supply the body with water.|
+überführen|v|to convict; to transfer|Der Täter wurde **überführt**.|The culprit was convicted.|
+die Führung|n|leadership; guided tour; lead|Um zwei gibt es eine **Führung** durchs Museum.|There's a guided tour of the museum at two.|
+der Führer|n|leader; guide|Der **Führer** zeigte uns die Burg.|The guide showed us the castle.|
+führend|adj|leading|Die Firma ist **führend** im Bereich Solar.|The company is a leader in solar.|
+einführen|v|to introduce; to import|Die Regierung **führt** eine neue Steuer **ein**.|The government is introducing a new tax.|
+die Einführung|n|introduction|Die **Einführung** des Euro war 2002.|The introduction of the euro was in 2002.|
+ausführen|v|to carry out; to export; to take out|Wer **führt** den Hund **aus**?|Who's taking the dog out?|🐕
+die Ausführung|n|execution; version, model|Das Modell gibt es in zwei **Ausführungen**.|The model comes in two versions.|
+ausführlich|adj|detailed, in detail|Er hat alles **ausführlich** erklärt.|He explained everything in detail.|
+der Geschäftsführer|n|managing director|Der **Geschäftsführer** hat gekündigt.|The managing director has resigned.|
+aufführen|v|to perform; to list|Die Schüler **führen** ein Theaterstück **auf**.|The pupils are performing a play.|
+die Aufführung|n|performance|Die **Aufführung** war ausverkauft.|The performance was sold out.|
+zurückführen|v|to attribute to; to lead back|Der Unfall ist auf Glätte **zurückzuführen**.|The accident can be attributed to ice.|
+anführen|v|to lead; to cite|Er **führte** viele Gründe **an**.|He cited many reasons.|
+der Führerschein|n|driving licence|Ich habe den **Führerschein** gemacht.|I got my driving licence.|🪪
+verführen|v|to seduce, to tempt|Lass dich nicht **verführen**!|Don't be tempted!|
+entführen|v|to kidnap, to hijack|Das Flugzeug wurde **entführt**.|The plane was hijacked.|
+die Entführung|n|kidnapping, hijacking|Die **Entführung** endete glücklich.|The kidnapping ended happily.|
+vorführen|v|to demonstrate, to show|Der Verkäufer **führt** das Gerät **vor**.|The salesperson is demonstrating the device.|
+# root=denken | theme=Pensamiento y percepción
+denken|v|to think|Was **denkst** du darüber?|What do you think about it?|💭
+die Gedenkstätte|n|memorial site|Wir besuchen die **Gedenkstätte**.|We're visiting the memorial site.|
+der Gedanke|n|thought, idea|Das ist ein guter **Gedanke**.|That's a good thought.|
+gedanklich|adj|mental, intellectual|Ich bin **gedanklich** schon im Urlaub.|Mentally I'm already on holiday.|
+der Gedankengang|n|train of thought|Ich verstehe deinen **Gedankengang**.|I follow your train of thought.|
+das Gedankengut|n|ideas, body of thought|Die Partei verbreitet rechtes **Gedankengut**.|The party spreads right-wing ideas.|
+das Denkmal|n|monument, memorial|Vor dem Rathaus steht ein **Denkmal**.|There's a monument in front of the town hall.|🗿
+bedenken|v|to consider|Du musst **bedenken**, dass es teuer ist.|You must bear in mind that it's expensive.|
+die Bedenken|n|doubts, reservations (pl.)|Ich habe **Bedenken** gegen den Plan.|I have doubts about the plan.|
+bedenklich|adj|worrying, questionable|Die Lage ist **bedenklich**.|The situation is worrying.|
+ausdenken|v|(sich) to think up, to invent|Er hat sich eine Ausrede **ausgedacht**.|He made up an excuse.|
+umdenken|v|to rethink|Wir müssen **umdenken**.|We have to rethink.|
+die Denkweise|n|way of thinking|Ihre **Denkweise** ist sehr modern.|Her way of thinking is very modern.|
+gedenken|v|to commemorate|Wir **gedenken** der Opfer.|We commemorate the victims.|
+das Gedächtnis|n|memory|Ich habe ein schlechtes **Gedächtnis**.|I have a bad memory.|
+der Verdacht|n|suspicion|Die Polizei hat einen **Verdacht**.|The police have a suspicion.|🕵️
+verdächtig|adj|suspicious|Der Mann verhält sich **verdächtig**.|The man is behaving suspiciously.|
+der Verdächtige|n|suspect|Der **Verdächtige** wurde festgenommen.|The suspect was arrested.|
+die Andacht|n|devotion, prayer|Die **Andacht** in der Kapelle beginnt um sechs.|The service in the chapel begins at six.|
+# root=danken | theme=Comunicación y lenguaje
+danken|v|to thank|Ich **danke** dir für deine Hilfe.|I thank you for your help.|🙏
+der Dank|n|thanks|Vielen **Dank**!|Many thanks!|
+danke|int|thank you|**Danke** für das Geschenk!|Thank you for the present!|
+dankbar|adj|grateful|Ich bin dir sehr **dankbar**.|I'm very grateful to you.|
+die Dankbarkeit|n|gratitude|Ich möchte meine **Dankbarkeit** zeigen.|I'd like to show my gratitude.|
+undankbar|adj|ungrateful; thankless|Das ist eine **undankbare** Aufgabe.|That's a thankless task.|
+bedanken|v|(sich) to say thank you|Ich möchte mich bei Ihnen **bedanken**.|I'd like to thank you.|
+verdanken|v|to owe (thanks to)|Ich **verdanke** ihm mein Leben.|I owe him my life.|
+# root=brauchen | theme=Acciones cotidianas
+brauchen|v|to need|Ich **brauche** einen neuen Laptop.|I need a new laptop.|
+gebrauchen|v|to use, to make use of|Kannst du das noch **gebrauchen**?|Can you still use this?|
+gebraucht|adj|used, second-hand|Ich habe ein **gebrauchtes** Auto gekauft.|I bought a used car.|
+der Gebrauch|n|use, usage|Vor **Gebrauch** schütteln!|Shake before use!|
+gebräuchlich|adj|common, customary|Das Wort ist nicht mehr **gebräuchlich**.|The word is no longer in common use.|
+der Sprachgebrauch|n|(language) usage|Im allgemeinen **Sprachgebrauch** sagt man das anders.|In common usage it's said differently.|
+der Brauch|n|custom, tradition|Das ist ein alter **Brauch**.|That's an old custom.|
+brauchbar|adj|usable, useful|Die Idee ist ganz **brauchbar**.|The idea is quite useful.|
+verbrauchen|v|to consume, to use up|Das Auto **verbraucht** wenig Benzin.|The car uses little petrol.|
+der Verbrauch|n|consumption|Der **Verbrauch** an Strom ist gestiegen.|Electricity consumption has risen.|
+der Verbraucher|n|consumer|Der **Verbraucher** hat ein Recht auf Information.|The consumer has a right to information.|
+der Verbraucherschutz|n|consumer protection|Der **Verbraucherschutz** warnt vor dem Produkt.|Consumer protection warns about the product.|
+missbrauchen|v|to misuse, to abuse|Er hat ihr Vertrauen **missbraucht**.|He abused her trust.|
+der Missbrauch|n|abuse, misuse|Der **Missbrauch** von Daten ist strafbar.|Misuse of data is a punishable offence.|
+# root=spät | theme=Tiempo y calendario
+spät|adj|late|Es ist schon **spät**.|It's already late.|🌙
+später|adv|later|Bis **später**!|See you later!|
+spätestens|adv|at the latest|Ich bin **spätestens** um acht da.|I'll be there by eight at the latest.|
+die Verspätung|n|delay|Der Zug hat zehn Minuten **Verspätung**.|The train is ten minutes late.|⏱️
+verspäten|v|(sich) to be late|Entschuldigung, ich habe mich **verspätet**.|Sorry, I'm late.|
+der Spätsommer|n|late summer|Im **Spätsommer** sind die Abende mild.|In late summer the evenings are mild.|
+# root=kurz | theme=Tiempo y calendario
+kurz|adj|short, brief|Ich habe nur eine **kurze** Frage.|I just have a short question.|
+verkürzen|v|to shorten|Die Arbeitszeit wird **verkürzt**.|Working hours are being shortened.|
+die Kürze|n|shortness, brevity|In der **Kürze** liegt die Würze.|Brevity is the soul of wit.|
+kürzlich|adv|recently|Ich habe **kürzlich** einen tollen Film gesehen.|I recently saw a great film.|
+kurzfristig|adj|short-term, at short notice|Der Termin wurde **kurzfristig** abgesagt.|The appointment was cancelled at short notice.|
+kurzzeitig|adj|brief, for a short time|Die Straße war **kurzzeitig** gesperrt.|The road was briefly closed.|
+die Kurzgeschichte|n|short story|Wir lesen eine **Kurzgeschichte** von Kafka.|We're reading a short story by Kafka.|
+kurzerhand|adv|without further ado|Er hat **kurzerhand** gekündigt.|He quit without further ado.|
+der Kurzfilm|n|short film|Sie hat einen **Kurzfilm** gedreht.|She made a short film.|
+kürzen|v|to shorten, to cut|Das Budget wurde **gekürzt**.|The budget was cut.|
+die Kürzung|n|cut, reduction|Es gibt **Kürzungen** beim Personal.|There are staff cuts.|
+die Abkürzung|n|abbreviation; shortcut|„usw.“ ist eine **Abkürzung**.|"usw." is an abbreviation.|
+# root=gar | theme=Básicos y gramática
+gar|adv|at all; even|Ich habe **gar** keine Zeit.|I have no time at all.|
+gar|adj|cooked, done|Die Kartoffeln sind noch nicht **gar**.|The potatoes aren't cooked yet.|
+garen|v|to cook (gently)|Das Fleisch muss eine Stunde **garen**.|The meat has to cook for an hour.|
+# root=klar | theme=Comunicación y lenguaje
+klar|adj|clear; of course|Ist das **klar**?|Is that clear?|
+erklären|v|to explain; to declare|Kannst du mir das **erklären**?|Can you explain that to me?|
+die Erklärung|n|explanation; declaration|Dafür gibt es eine einfache **Erklärung**.|There's a simple explanation for that.|
+klären|v|to clarify, to settle|Wir müssen das noch **klären**.|We still have to clarify that.|
+die Klärung|n|clarification|Zur **Klärung** rufe ich Sie an.|I'll call you to clarify.|
+aufklären|v|to clear up; to inform, to enlighten|Die Polizei hat den Fall **aufgeklärt**.|The police solved the case.|
+die Aufklärung|n|clarification; Enlightenment; sex education|Die **Aufklärung** war eine Epoche der Vernunft.|The Enlightenment was an age of reason.|
+unklar|adj|unclear|Es ist noch **unklar**, wer gewinnt.|It's still unclear who will win.|
+die Klarheit|n|clarity|Jetzt haben wir endlich **Klarheit**.|Now we finally have clarity.|
+der Klartext|n|plain language|Lass uns **Klartext** reden.|Let's speak plainly.|
+klarstellen|v|to make clear, to clarify|Ich möchte etwas **klarstellen**.|I'd like to make something clear.|
+ungeklärt|adj|unsolved, unclear|Der Fall ist noch **ungeklärt**.|The case is still unsolved.|
+die Steuererklärung|n|tax return|Ich muss meine **Steuererklärung** machen.|I have to do my tax return.|
+klarkommen|v|to cope, to get on|Ich **komme** mit ihm gut **klar**.|I get on well with him.|

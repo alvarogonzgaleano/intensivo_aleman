@@ -1,0 +1,730 @@
+# Day 4 usage notes
+@ sehr
+u: Adverb "very, very much". It goes before adjectives and adverbs (sehr gut) or with verbs at the end of the middle field (Ich mag dich sehr). "Danke sehr / Bitte sehr" = thank you very much / you're welcome.
+e: Ich freue mich sehr. | I'm very happy.
+e: Bitte sehr! | You're welcome!
+@ unversehrt
+u: Adjective "unharmed, intact".
+e: Das Paket kam unversehrt an. | The parcel arrived intact.
+e: Der Fahrer überstand den Unfall unversehrt. | The driver survived the accident unhurt.
+@ sollen
+u: Modal verb "should, to be supposed to": soll, sollst, soll; sollte. It expresses a duty from someone else, advice (Du solltest ...) or rumour (Er soll reich sein = he's said to be rich).
+e: Du solltest mehr schlafen. | You should sleep more.
+e: Er soll sehr reich sein. | He's said to be very rich.
+@ soll
+u: Neuter noun "target, quota; debit (bookkeeping)". "Soll und Haben" = debit and credit.
+e: Das Konto ist im Soll. | The account is overdrawn.
+e: Jeder Mitarbeiter hat ein festes Soll. | Every employee has a fixed quota.
+@ muessen
+u: Modal verb "must, to have to": muss, musst, muss; musste. "Nicht müssen" = not to have to (not "must not" = nicht dürfen).
+e: Du musst nicht kommen. | You don't have to come.
+e: Ich musste lange warten. | I had to wait a long time.
+@ muss
+u: Neuter noun "must, necessity" (das Muss).
+e: Für Fans ist das Konzert ein Muss. | For fans the concert is a must.
+e: Ein Helm ist beim Radfahren ein Muss. | A helmet is a must when cycling.
+@ jeder
+u: "Each, every; everyone", declined like dieser (jeder, jede, jedes, jeden). Alone it means "everyone". No plural: use alle.
+e: Jeder kann mitmachen. | Everyone can take part.
+e: Ich jogge jeden Morgen. | I go jogging every morning.
+@ jederzeit
+u: Adverb "at any time".
+e: Sie können jederzeit kündigen. | You can cancel at any time.
+e: Das kann jederzeit passieren. | That can happen at any moment.
+@ jedenfalls
+u: Adverb "in any case, anyway; at least".
+e: Ich jedenfalls habe keine Angst. | I, at least, am not afraid.
+e: Jedenfalls rufe ich dich morgen an. | Anyway, I'll call you tomorrow.
+@ jedes-mal
+u: "Every time", written as two words; as a conjunction "jedes Mal, wenn" = whenever.
+e: Er gewinnt jedes Mal. | He wins every time.
+e: Jedes Mal bringt sie Blumen mit. | Every time she brings flowers.
+@ erst
+u: Adverb "only, not until" (time: erst um 10 = not until 10) and "first" (erst ... dann). Different from nur (only, quantity).
+e: Ich bin erst gestern angekommen. | I only arrived yesterday.
+e: Erst die Arbeit, dann das Vergnügen. | Business before pleasure.
+@ erster
+u: Ordinal "first" (der erste, am ersten Mai). Written with a dot: der 1. Mai. "Zum ersten Mal" = for the first time.
+e: Am ersten Mai ist Feiertag. | The first of May is a holiday.
+e: Das war Liebe auf den ersten Blick. | It was love at first sight.
+@ erstens
+u: Adverb "firstly, in the first place". Then zweitens, drittens.
+e: Erstens habe ich keine Zeit und zweitens keine Lust. | Firstly I have no time and secondly no desire.
+e: Erstens müssen wir sparen. | First of all, we need to save.
+@ ehe
+u: Conjunction "before" (= bevor, slightly literary); verb at the end. Die Ehe (noun) = marriage.
+e: Ehe ich es vergesse: Hier ist dein Buch. | Before I forget: here's your book.
+e: Es dauerte lange, ehe er antwortete. | It took a long time before he answered.
+@ eher
+u: Adverb "rather; earlier, sooner". "Eher ... als" = rather ... than.
+e: Das ist eher unwahrscheinlich. | That's rather unlikely.
+e: Kannst du etwas eher kommen? | Can you come a bit earlier?
+@ ehemalig
+u: Adjective "former", only before nouns. Der/die Ehemalige = former member.
+e: Das ist meine ehemalige Schule. | That's my old school.
+e: Sie trifft sich mit ehemaligen Kollegen. | She's meeting former colleagues.
+@ viel
+u: "Much, a lot (of)": viel, mehr, am meisten. Before uncountable nouns it often doesn't decline (viel Geld). With comparatives: viel besser = much better.
+e: Das ist viel besser. | That's much better.
+e: Vielen Dank! | Many thanks!
+@ viele
+u: "Many", plural of viel, declined like an adjective (viele Leute, mit vielen Freunden).
+e: Viele Grüße an deine Eltern! | Best wishes to your parents!
+e: Ich habe viele Fragen. | I have many questions.
+@ vielfalt
+u: Feminine noun "variety, diversity".
+e: Wir lieben die Vielfalt der Küche. | We love the variety of the cuisine.
+e: Die Stadt lebt von ihrer Vielfalt. | The city thrives on its diversity.
+@ vielfaeltig
+u: Adjective "diverse, varied, manifold".
+e: Seine Interessen sind vielfältig. | His interests are varied.
+e: Die Gründe sind vielfältig. | The reasons are many and varied.
+@ vielmals
+u: Adverb "very much, many times", in polite formulas: Danke vielmals, Entschuldigen Sie vielmals.
+e: Entschuldigen Sie vielmals! | I do apologise!
+e: Ich bitte vielmals um Verzeihung. | I'm terribly sorry.
+@ sagen
+u: Regular verb "to say, to tell" (dative person + accusative/clause). "Sag mal ..." = tell me ...; "Wie sagt man ...?" = how do you say ...? For telling stories use erzählen.
+e: Sag mal, hast du Zeit? | Tell me, do you have time?
+e: Er hat mir die Wahrheit gesagt. | He told me the truth.
+@ durchsage
+u: Feminine noun "announcement" (over a loudspeaker).
+e: Die Durchsage war nicht zu verstehen. | The announcement couldn't be understood.
+e: Achten Sie auf die Durchsagen. | Pay attention to the announcements.
+@ sage
+u: Feminine noun "legend, saga". Not the verb form "(ich) sage".
+e: Die Sage erzählt von einem Drachen. | The legend tells of a dragon.
+e: Er kennt viele deutsche Sagen. | He knows many German legends.
+@ aussage
+u: Feminine noun "statement; testimony; message (of a text)".
+e: Die Zeugin machte eine Aussage. | The witness made a statement.
+e: Was ist die Aussage des Gedichts? | What is the poem's message?
+@ aussagen
+u: Separable verb "to testify, to give evidence; to state, to say about".
+e: Er hat gegen seinen Chef ausgesagt. | He testified against his boss.
+e: Die Zahl sagt wenig aus. | The figure doesn't say much.
+@ zeugenaussage
+u: Feminine noun "witness statement, testimony".
+e: Laut Zeugenaussage fuhr das Auto zu schnell. | According to witness statements, the car was going too fast.
+e: Die Zeugenaussagen widersprechen sich. | The witness statements contradict each other.
+@ absagen
+u: Separable verb "to cancel; to decline" (dative person). The opposite is zusagen.
+e: Ich muss leider absagen. | I'm afraid I have to cancel.
+e: Sie hat ihm abgesagt. | She turned him down.
+@ absage
+u: Feminine noun "cancellation; rejection (of an application)".
+e: Leider habe ich nur Absagen bekommen. | Unfortunately I've only had rejections.
+e: Die Absage kam kurzfristig. | The cancellation came at short notice.
+@ besagen
+u: Inseparable verb "to say, to state, to mean" (of rules, texts, figures). Besagt = aforementioned.
+e: Das besagt gar nichts. | That doesn't mean anything.
+e: Das Gesetz besagt, dass Hunde angeleint sein müssen. | The law states that dogs must be on a lead.
+@ versagen
+u: Inseparable verb "to fail; to break down"; "jemandem etwas versagen" = to deny someone something.
+e: Er hat in der Prüfung versagt. | He failed the exam.
+e: Ihm versagte die Stimme. | His voice failed him.
+@ versagen-noun
+u: Neuter noun "failure", e.g. technisches/menschliches Versagen, Herzversagen.
+e: Er starb an Herzversagen. | He died of heart failure.
+e: Die Ursache war technisches Versagen. | The cause was technical failure.
+@ versager
+u: Masculine noun "failure, loser" (person).
+e: Sag nicht, dass du ein Versager bist! | Don't say you're a failure!
+e: In der Schule galt er als Versager. | At school he was considered a loser.
+@ ansagen
+u: Separable verb "to announce; to call (cards)". Colloquially "Was ist angesagt?" = what's on? and "angesagt" = trendy.
+e: Heute ist Regen angesagt. | Rain is forecast for today.
+e: Dieser Club ist gerade total angesagt. | This club is really trendy right now.
+@ ansage
+u: Feminine noun "announcement; voicemail greeting; clear instruction" (eine klare Ansage).
+e: Das war eine klare Ansage! | That was a clear message!
+e: Bitte sprechen Sie nach der Ansage. | Please speak after the tone.
+@ zusagen
+u: Separable verb "to accept (an invitation), to promise; to appeal" (+ dative: Das sagt mir zu = I like that).
+e: Das Angebot sagt mir zu. | The offer appeals to me.
+e: Er hat Hilfe zugesagt. | He promised help.
+@ zusage
+u: Feminine noun "acceptance, promise; offer (job, place)".
+e: Wir warten noch auf die Zusage der Bank. | We're still waiting for approval from the bank.
+e: Ich habe eine Zusage von der Uni! | I've got a place at university!
+@ untersagen
+u: Inseparable verb "to prohibit, to forbid" (formal; + dative person).
+e: Der Arzt hat ihm Alkohol untersagt. | The doctor has forbidden him alcohol.
+e: Fotografieren ist hier untersagt. | Photography is prohibited here.
+@ vorhersagen
+u: Separable verb "to predict, to forecast".
+e: Niemand kann die Zukunft vorhersagen. | Nobody can predict the future.
+e: Die Experten haben die Krise vorhergesagt. | The experts predicted the crisis.
+@ vorhersage
+u: Feminine noun "forecast, prediction"; Wettervorhersage = weather forecast.
+e: Laut Vorhersage wird es heiß. | According to the forecast it will be hot.
+e: Seine Vorhersage hat sich erfüllt. | His prediction came true.
+@ unsagbar
+u: Adjective/adverb "unspeakable; indescribably" (intensifier, literary).
+e: Es war unsagbar kalt. | It was indescribably cold.
+e: Sie litt unsagbare Schmerzen. | She suffered unspeakable pain.
+@ finden
+u: Irregular verb "to find" (fand, gefunden); also "to think, to consider": Ich finde das gut = I think it's good. "Wie findest du ...?" = what do you think of ...?
+e: Wie findest du mein neues Kleid? | What do you think of my new dress?
+e: Ich finde, du hast recht. | I think you're right.
+@ befinden
+u: Reflexive verb "sich befinden" = to be (located), formal for sein/liegen.
+e: Wo befindet sich der Notausgang? | Where is the emergency exit?
+e: Er befindet sich auf dem Weg der Besserung. | He's on the road to recovery.
+@ befinden-noun
+u: Neuter noun "(state of) health, condition" (formal).
+e: Ihr Befinden hat sich verbessert. | Her condition has improved.
+e: Der Arzt fragt nach dem Befinden. | The doctor asks how the patient is feeling.
+@ befindlich
+u: Adjective "located, situated" (formal, often in compounds or with a place).
+e: Die im Haus befindlichen Personen wurden evakuiert. | The people inside the house were evacuated.
+e: Das noch im Bau befindliche Hotel öffnet im Mai. | The hotel, still under construction, opens in May.
+@ wohlbefinden
+u: Neuter noun "well-being".
+e: Schlaf ist wichtig für das Wohlbefinden. | Sleep is important for well-being.
+e: Das dient Ihrem Wohlbefinden. | That's for your well-being.
+@ stattfinden
+u: Separable verb "to take place" (events). Used with an event as subject, never a person.
+e: Wann findet die Hochzeit statt? | When is the wedding?
+e: Die Party hat nicht stattgefunden. | The party didn't take place.
+@ erfinden
+u: Inseparable irregular verb "to invent; to make up".
+e: Die Geschichte ist frei erfunden. | The story is completely made up.
+e: Er hat eine neue Maschine erfunden. | He invented a new machine.
+@ erfindung
+u: Feminine noun "invention; fabrication".
+e: Das ist eine geniale Erfindung. | That's a brilliant invention.
+e: Die Geschichte war eine reine Erfindung. | The story was pure fabrication.
+@ erfinder
+u: Masculine noun "inventor" (feminine Erfinderin).
+e: Wer ist der Erfinder des Buchdrucks? | Who invented printing?
+e: Sie ist eine junge Erfinderin. | She's a young inventor.
+@ empfinden
+u: Inseparable irregular verb "to feel, to perceive" (emotions, sensations); also "to find (as)": etwas als störend empfinden.
+e: Ich empfinde nichts mehr für ihn. | I don't feel anything for him any more.
+e: Viele empfinden den Lärm als störend. | Many people find the noise disturbing.
+@ empfinden-noun
+u: Neuter noun "feeling, perception, sense".
+e: Er hat ein feines Empfinden für Musik. | He has a fine feeling for music.
+e: Das ist nur mein persönliches Empfinden. | That's only my personal impression.
+@ empfindlich
+u: Adjective "sensitive, delicate; touchy" (gegen + accusative = sensitive to).
+e: Sei nicht so empfindlich! | Don't be so touchy!
+e: Sie ist empfindlich gegen Kälte. | She's sensitive to cold.
+@ empfindung
+u: Feminine noun "sensation, feeling" (physical or emotional).
+e: Schmerz ist eine unangenehme Empfindung. | Pain is an unpleasant sensation.
+e: Seine Empfindungen sind kompliziert. | His feelings are complicated.
+@ herausfinden
+u: Separable verb "to find out, to discover"; also "to find one's way out".
+e: Hast du herausgefunden, wer es war? | Did you find out who it was?
+e: Wir fanden nicht aus dem Wald heraus. | We couldn't find our way out of the forest.
+@ rausfinden
+u: Colloquial form of herausfinden "to find out".
+e: Das musst du selbst rausfinden. | You'll have to find that out yourself.
+e: Wie hast du das rausgefunden? | How did you find that out?
+@ auffinden
+u: Separable verb "to find, to discover" (formal; often in police reports, passive).
+e: Die Leiche wurde am Ufer aufgefunden. | The body was found on the riverbank.
+e: Die Akte war nicht mehr aufzufinden. | The file could no longer be found.
+@ ausfindig
+u: Adverb only in "ausfindig machen" = to locate, to track down.
+e: Die Polizei hat den Täter ausfindig gemacht. | The police tracked down the perpetrator.
+e: Ich konnte das Buch nirgends ausfindig machen. | I couldn't track down the book anywhere.
+@ vorfinden
+u: Separable verb "to find (on arrival), to come across".
+e: Bei der Rückkehr fanden wir die Tür offen vor. | When we got back we found the door open.
+e: Was wir dort vorfanden, war schockierend. | What we found there was shocking.
+@ abfinden
+u: Separable verb: "sich mit etwas abfinden" = to come to terms with, to accept; "jemanden abfinden" = to pay someone off.
+e: Mit dieser Antwort finde ich mich nicht ab. | I won't accept this answer.
+e: Er wurde mit 50.000 Euro abgefunden. | He was paid off with 50,000 euros.
+@ abfindung
+u: Feminine noun "severance pay, compensation".
+e: Sie verhandelt über eine Abfindung. | She's negotiating a severance package.
+e: Mit der Abfindung kaufte er ein Boot. | He bought a boat with his severance pay.
+@ pfadfinder
+u: Masculine noun "scout, boy scout" (feminine Pfadfinderin).
+e: Die Pfadfinder zelten im Wald. | The scouts are camping in the forest.
+e: Mein Sohn will zu den Pfadfindern. | My son wants to join the scouts.
+@ fund
+u: Masculine noun "find, discovery" (plural Funde). Fundbüro = lost property office.
+e: Gehen Sie zum Fundbüro. | Go to the lost property office.
+e: Die Archäologen machten einen tollen Fund. | The archaeologists made a great find.
+@ sehen
+u: Irregular verb "to see" (sieht, sah, gesehen). "Gut sehen" = to see well; with an infinitive "jemanden kommen sehen". For TV use fernsehen; for looking at something attentively use ansehen/anschauen.
+e: Wir sehen uns morgen! | See you tomorrow!
+e: Ich habe ihn kommen sehen. | I saw him coming.
+@ absehbar
+u: Adjective "foreseeable". "In absehbarer Zeit" = in the foreseeable future.
+e: In absehbarer Zeit wird sich nichts ändern. | Nothing will change in the foreseeable future.
+e: Die Folgen sind nicht absehbar. | The consequences can't be foreseen.
+@ ansehen
+u: Separable verb "to look at, to watch"; "sich etwas ansehen" = to have a look at, to watch (a film). "Jemandem etwas ansehen" = to tell by looking.
+e: Man sieht ihm an, dass er müde ist. | You can tell he's tired.
+e: Sieh mich an! | Look at me!
+@ ansehen-noun
+u: Neuter noun "reputation, prestige, esteem".
+e: Der Beruf hat ein hohes Ansehen. | The profession has high prestige.
+e: Er hat an Ansehen verloren. | His reputation has suffered.
+@ angesehen
+u: Adjective "respected, distinguished".
+e: Er stammt aus einer angesehenen Familie. | He comes from a respected family.
+e: Die Uni ist international angesehen. | The university is internationally respected.
+@ aussehen
+u: Separable verb "to look (like), to appear" with an adjective or "wie + noun". "Es sieht nach Regen aus" = it looks like rain.
+e: Es sieht nach Regen aus. | It looks like rain.
+e: Sie sieht aus wie ihre Mutter. | She looks like her mother.
+@ aussehen-noun
+u: Neuter noun "appearance, looks".
+e: Man sollte nicht nach dem Aussehen urteilen. | You shouldn't judge by appearances.
+e: Ihr Aussehen hat sich verändert. | Her appearance has changed.
+@ aussicht
+u: Feminine noun "view; prospect, chance" (auf + accusative).
+e: Er hat gute Aussichten auf den Job. | He has good prospects of getting the job.
+e: Das Zimmer hat Aussicht aufs Meer. | The room has a sea view.
+@ absehen
+u: Separable verb "to foresee"; "von etwas absehen" = to refrain from, to disregard. "Abgesehen von" = apart from.
+e: Abgesehen vom Wetter war alles toll. | Apart from the weather, everything was great.
+e: Wir sehen von einer Strafe ab. | We'll refrain from a penalty.
+@ absicht
+u: Feminine noun "intention, purpose". "Mit Absicht" = on purpose; "die Absicht haben, ..." = to intend to ...
+e: Ich habe nicht die Absicht, umzuziehen. | I have no intention of moving.
+e: Das hat er mit Absicht gemacht. | He did that on purpose.
+@ absichtlich
+u: Adjective/adverb "deliberate(ly), intentional(ly)". Opposite: versehentlich.
+e: Das war keine absichtliche Beleidigung. | That wasn't a deliberate insult.
+e: Sie hat mich absichtlich ignoriert. | She deliberately ignored me.
+@ fernsehen
+u: Neuter noun "television (medium)". "Im Fernsehen" = on TV. The device is der Fernseher.
+e: Das Spiel kommt live im Fernsehen. | The match is on TV live.
+e: Sie arbeitet beim Fernsehen. | She works in television.
+@ fernseher
+u: Masculine noun "television set, TV".
+e: Mach bitte den Fernseher aus! | Please turn off the TV!
+e: Wir haben einen neuen Fernseher gekauft. | We bought a new TV.
+@ fernsehen-verb
+u: Separable verb "to watch TV" (sieht fern, hat ferngesehen). No object needed.
+e: Die Kinder sehen zu viel fern. | The children watch too much TV.
+e: Gestern haben wir lange ferngesehen. | We watched TV for a long time yesterday.
+@ vorsehen
+u: Separable verb "to plan, to provide for"; "sich vorsehen" = to be careful (vor + dative).
+e: Sieh dich vor dem Hund vor! | Watch out for the dog!
+e: Der Plan sieht drei neue Schulen vor. | The plan provides for three new schools.
+@ vorgesehen
+u: Adjective (participle) "planned, intended, scheduled" (für + accusative).
+e: Das Geld ist für Bildung vorgesehen. | The money is earmarked for education.
+e: Bitte nutzen Sie die vorgesehenen Parkplätze. | Please use the designated parking spaces.
+@ vorsicht
+u: Feminine noun "caution, care". Alone as a warning: Vorsicht! = careful! "Vorsicht vor dem Hund" = beware of the dog.
+e: Vorsicht, Stufe! | Mind the step!
+e: Mit Vorsicht zu genießen. | To be taken with a pinch of salt.
+@ vorsichtig
+u: Adjective "careful, cautious".
+e: Sei vorsichtig, das ist heiß! | Be careful, that's hot!
+e: Er ist ein vorsichtiger Fahrer. | He's a careful driver.
+@ uebersehen
+u: Inseparable irregular verb "to overlook, to miss"; separable übersehen (sich etwas übersehen) = to get tired of seeing.
+e: Das Schild kann man leicht übersehen. | The sign is easy to miss.
+e: Sie hat mich einfach übersehen. | She simply overlooked me.
+@ uebersicht
+u: Feminine noun "overview, summary; overall view". "Die Übersicht verlieren" = to lose track.
+e: Ich habe die Übersicht verloren. | I've lost track.
+e: Die Tabelle gibt eine gute Übersicht. | The table gives a good overview.
+@ uebersichtlich
+u: Adjective "clear, well laid out".
+e: Der Plan ist übersichtlich gestaltet. | The plan is clearly laid out.
+e: Die Stadt ist klein und übersichtlich. | The town is small and easy to get around.
+@ zusehen
+u: Separable verb "to watch" (+ dative); "zusehen, dass ..." = to make sure that.
+e: Sieh zu, dass du pünktlich bist! | Make sure you're on time!
+e: Wir sahen den Kindern beim Spielen zu. | We watched the children playing.
+@ einsehen
+u: Separable verb "to see, to realise, to accept (a mistake); to inspect (files)".
+e: Ich sehe nicht ein, warum ich zahlen soll. | I don't see why I should pay.
+e: Sie können Ihre Akte einsehen. | You can inspect your file.
+@ einsicht
+u: Feminine noun "insight, understanding; inspection (Akteneinsicht)".
+e: Er kam zur Einsicht. | He came to his senses.
+e: Sie beantragte Einsicht in die Unterlagen. | She requested access to the documents.
+@ versehen
+u: Neuter noun "mistake, oversight". "Aus Versehen" = by mistake.
+e: Ich habe aus Versehen deinen Kaffee getrunken. | I drank your coffee by mistake.
+e: Es handelt sich um ein Versehen. | It was an oversight.
+@ versehentlich
+u: Adjective/adverb "accidental(ly), inadvertent(ly)".
+e: Er hat versehentlich die falsche Taste gedrückt. | He accidentally pressed the wrong key.
+e: Das war eine versehentliche Buchung. | That was an accidental booking.
+@ versehen-verb
+u: Inseparable verb "versehen mit" = to provide with, to equip with (formal).
+e: Die Formulare sind mit einer Nummer versehen. | The forms are given a number.
+e: Bitte versehen Sie den Brief mit Ihrer Unterschrift. | Please sign the letter.
+@ aufsehen
+u: Neuter noun "stir, sensation". "Aufsehen erregen" = to cause a stir.
+e: Er will kein Aufsehen. | He doesn't want any fuss.
+e: Ihr Kleid erregte Aufsehen. | Her dress caused a sensation.
+@ umsehen
+u: Separable reflexive verb "sich umsehen" = to look around; to look back.
+e: Er sah sich nicht um. | He didn't look back.
+e: Ich sehe mich nach einer neuen Wohnung um. | I'm looking around for a new flat.
+@ sehenswuerdigkeit
+u: Feminine noun "sight, place of interest".
+e: Welche Sehenswürdigkeiten gibt es hier? | What sights are there here?
+e: Wir haben alle Sehenswürdigkeiten besucht. | We visited all the sights.
+@ sehenswert
+u: Adjective "worth seeing".
+e: Der Film ist absolut sehenswert. | The film is definitely worth seeing.
+e: Die Altstadt ist sehenswert. | The old town is worth a visit.
+@ sicht
+u: Feminine noun "view, visibility; point of view". "Aus meiner Sicht" = from my point of view; "in Sicht" = in sight; "auf lange Sicht" = in the long run.
+e: Aus meiner Sicht ist das richtig. | From my point of view that's right.
+e: Land in Sicht! | Land ahoy!
+@ besichtigen
+u: Inseparable verb "to visit, to view" (sights, flats). Different from besuchen (to visit people).
+e: Morgen besichtigen wir den Dom. | Tomorrow we're visiting the cathedral.
+e: Kann ich die Wohnung besichtigen? | Can I view the flat?
+@ besichtigung
+u: Feminine noun "tour, viewing, visit".
+e: Die Besichtigung dauert eine Stunde. | The tour takes an hour.
+e: Wir haben einen Termin zur Besichtigung. | We have an appointment for a viewing.
+@ sichtweise
+u: Feminine noun "point of view, perspective".
+e: Jeder hat seine eigene Sichtweise. | Everyone has their own perspective.
+e: Ich kann deine Sichtweise verstehen. | I can understand your point of view.
+@ sichtbar
+u: Adjective "visible". "Sichtbar machen" = to make visible.
+e: Die Fortschritte sind deutlich sichtbar. | The progress is clearly visible.
+e: Der Berg ist von hier sichtbar. | The mountain is visible from here.
+@ unsichtbar
+u: Adjective "invisible".
+e: Er möchte sich unsichtbar machen. | He'd like to make himself invisible.
+e: Viren sind mit bloßem Auge unsichtbar. | Viruses are invisible to the naked eye.
+@ ansicht
+u: Feminine noun "opinion, view; view (picture)". "Meiner Ansicht nach" = in my opinion; "zur Ansicht" = for inspection.
+e: Ich bin anderer Ansicht. | I'm of a different opinion.
+e: Ich schicke Ihnen die Ware zur Ansicht. | I'll send you the goods on approval.
+@ hinsicht
+u: Feminine noun "respect, regard", used in "in dieser Hinsicht" = in this respect, "in jeder Hinsicht" = in every respect.
+e: In jeder Hinsicht war es ein Erfolg. | It was a success in every respect.
+e: In finanzieller Hinsicht geht es uns gut. | Financially we're doing well.
+@ hinsichtlich
+u: Formal preposition with the genitive "with regard to, regarding".
+e: Hinsichtlich Ihrer Frage melde ich mich morgen. | Regarding your question, I'll get back to you tomorrow.
+e: Es gibt Bedenken hinsichtlich der Sicherheit. | There are concerns regarding safety.
+@ ruecksichtslos
+u: Adjective "inconsiderate, reckless, ruthless".
+e: Das ist rücksichtslos gegenüber den Nachbarn. | That's inconsiderate towards the neighbours.
+e: Er ist ein rücksichtsloser Geschäftsmann. | He's a ruthless businessman.
+@ ruecksicht
+u: Feminine noun "consideration, regard". "Rücksicht nehmen auf" = to show consideration for; "ohne Rücksicht auf" = regardless of.
+e: Er nimmt keine Rücksicht auf andere. | He shows no consideration for others.
+e: Ohne Rücksicht auf Verluste. | Regardless of the cost.
+@ beruecksichtigen
+u: Inseparable verb "to take into account, to consider".
+e: Ihr Wunsch wird berücksichtigt. | Your request will be taken into account.
+e: Bitte berücksichtigen Sie die Öffnungszeiten. | Please bear in mind the opening hours.
+@ beruecksichtigung
+u: Feminine noun "consideration". "Unter Berücksichtigung + genitive" = taking into account.
+e: Unter Berücksichtigung der Kosten ist das zu teuer. | Taking the costs into account, that's too expensive.
+e: Seine Einwände fanden keine Berücksichtigung. | His objections were not taken into account.
+@ offensichtlich
+u: Adjective/adverb "obvious(ly), evident(ly)".
+e: Das ist doch offensichtlich! | That's obvious!
+e: Sie hat offensichtlich keine Lust. | She obviously doesn't feel like it.
+@ voraussichtlich
+u: Adjective/adverb "expected, probably, presumably" (in schedules, forecasts).
+e: Die Bauarbeiten dauern voraussichtlich bis Mai. | The construction work is expected to last until May.
+e: Die voraussichtliche Ankunft ist um acht. | The expected arrival is at eight.
+@ angesichts
+u: Preposition with the genitive "in view of, given".
+e: Angesichts des Wetters sagen wir ab. | In view of the weather we're cancelling.
+e: Angesichts der Kosten verzichten wir. | Given the costs, we'll do without.
+@ gesicht
+u: Neuter noun "face" (plural Gesichter). "Das Gesicht verlieren" = to lose face; "ins Gesicht sagen" = to say to someone's face.
+e: Das sage ich ihm ins Gesicht. | I'll say it to his face.
+e: Wasch dir das Gesicht! | Wash your face!
+@ zuversicht
+u: Feminine noun "confidence, optimism".
+e: Trotz allem verlor sie nie die Zuversicht. | Despite everything she never lost hope.
+e: Voller Zuversicht ging er zur Prüfung. | He went to the exam full of confidence.
+@ zuversichtlich
+u: Adjective "confident, optimistic" (that something will turn out well).
+e: Der Arzt ist zuversichtlich. | The doctor is optimistic.
+e: Wir sind zuversichtlich, das Spiel zu gewinnen. | We're confident of winning the match.
+@ lassen
+u: Irregular verb "to let, to leave; to have something done": lässt, ließ, gelassen. "Lass uns gehen" = let's go; "Ich lasse mir die Haare schneiden" = I'm having my hair cut.
+e: Ich lasse mir die Haare schneiden. | I'm having my hair cut.
+e: Lass uns gehen! | Let's go!
+e: Ich habe mein Handy zu Hause gelassen. | I left my phone at home.
+@ weglassen
+u: Separable verb "to leave out, to omit".
+e: Lass den Zucker einfach weg. | Just leave out the sugar.
+e: Die Details kannst du weglassen. | You can leave out the details.
+@ zuruecklassen
+u: Separable verb "to leave behind".
+e: Er hat seine Familie zurückgelassen. | He left his family behind.
+e: Lassen Sie keine Wertsachen im Auto zurück. | Don't leave valuables in the car.
+@ belassen
+u: Inseparable verb "to leave (as it is)": "es dabei belassen" = to leave it at that.
+e: Belassen wir es bei einer Warnung. | Let's leave it at a warning.
+e: Der Raum wurde im Originalzustand belassen. | The room was left in its original state.
+@ verlassen
+u: Inseparable irregular verb "to leave (a place, person)" + accusative; "sich verlassen auf" = to rely on. Adjective verlassen = deserted.
+e: Auf ihn kann man sich verlassen. | You can rely on him.
+e: Die Straßen waren verlassen. | The streets were deserted.
+@ zulassen
+u: Separable verb "to allow, to permit; to register (a car); to keep closed".
+e: Das Auto ist auf meinen Namen zugelassen. | The car is registered in my name.
+e: Lass die Tür bitte zu. | Please keep the door shut.
+@ zulassung
+u: Feminine noun "admission, licence; registration (vehicle)".
+e: Die Zulassung des Medikaments dauert Jahre. | Approval of the medicine takes years.
+e: Ich muss das Auto zur Zulassung bringen. | I have to take the car to be registered.
+@ zulaessig
+u: Adjective "permissible, allowed" (formal, legal). Opposite: unzulässig.
+e: Ist das rechtlich zulässig? | Is that legally permissible?
+e: Das zulässige Gesamtgewicht beträgt 3,5 Tonnen. | The permitted total weight is 3.5 tonnes.
+@ hinterlassen
+u: Inseparable irregular verb "to leave (behind)" (a message, impression, inheritance).
+e: Sie hat einen guten Eindruck hinterlassen. | She left a good impression.
+e: Bitte hinterlassen Sie eine Nachricht. | Please leave a message.
+@ ueberlassen
+u: Inseparable irregular verb "to leave (to someone), to hand over" (dative + accusative). "Sich selbst überlassen" = left to one's own devices.
+e: Das überlasse ich dir. | I'll leave that to you.
+e: Die Kinder waren sich selbst überlassen. | The children were left to their own devices.
+@ entlassen
+u: Inseparable irregular verb "to dismiss, to fire; to discharge (from hospital), to release (from prison)".
+e: Die Firma hat 200 Mitarbeiter entlassen. | The company laid off 200 employees.
+e: Er wurde vorzeitig aus der Haft entlassen. | He was released early from prison.
+@ entlassung
+u: Feminine noun "dismissal, redundancy; discharge, release".
+e: Ihm droht die Entlassung. | He faces dismissal.
+e: Die Entlassung aus dem Krankenhaus ist am Freitag. | The discharge from hospital is on Friday.
+@ veranlassen
+u: Inseparable verb "to arrange for, to cause; to prompt (someone to do something)" (zu + dative).
+e: Was hat dich dazu veranlasst? | What prompted you to do that?
+e: Ich veranlasse die Überweisung. | I'll arrange the transfer.
+@ anlass
+u: Masculine noun "occasion; reason, cause" (zu + dative). "Aus aktuellem Anlass" = due to recent events.
+e: Es gibt keinen Anlass zur Sorge. | There's no cause for concern.
+e: Das Kleid ist für besondere Anlässe. | The dress is for special occasions.
+@ anlaesslich
+u: Preposition with the genitive "on the occasion of".
+e: Anlässlich des Jubiläums gibt es Rabatt. | There's a discount to mark the anniversary.
+e: Er hielt eine Rede anlässlich der Eröffnung. | He gave a speech at the opening.
+@ zuverlaessig
+u: Adjective "reliable, dependable".
+e: Das Auto ist alt, aber zuverlässig. | The car is old but reliable.
+e: Aus zuverlässiger Quelle weiß ich, dass ... | I know from a reliable source that ...
+@ verlaesslich
+u: Adjective "reliable, dependable" (= zuverlässig).
+e: Er ist ein verlässlicher Partner. | He's a dependable partner.
+e: Die Wettervorhersage ist nicht verlässlich. | The weather forecast isn't reliable.
+@ erlassen
+u: Inseparable irregular verb "to issue, to enact (laws, decrees); to waive (a debt, fine)".
+e: Die Schulden wurden ihm erlassen. | His debts were cancelled.
+e: Der Richter erließ einen Haftbefehl. | The judge issued an arrest warrant.
+@ einlassen
+u: Separable verb "to let in"; "sich auf etwas einlassen" = to get involved in, to agree to.
+e: Lass dich auf das Abenteuer ein! | Go for the adventure!
+e: Der Türsteher hat uns nicht eingelassen. | The bouncer wouldn't let us in.
+@ auslassen
+u: Separable verb "to leave out, to skip; to let out (anger on someone: an + dative)".
+e: Lass deine Wut nicht an mir aus! | Don't take your anger out on me!
+e: Ich lasse das Frühstück oft aus. | I often skip breakfast.
+@ loslassen
+u: Separable verb "to let go (of)".
+e: Lass mich los! | Let go of me!
+e: Der Gedanke lässt mich nicht los. | I can't stop thinking about it.
+@ vernachlaessigen
+u: Inseparable verb "to neglect".
+e: Der Garten wurde lange vernachlässigt. | The garden was neglected for a long time.
+e: Du darfst deine Gesundheit nicht vernachlässigen. | You mustn't neglect your health.
+@ nachlass
+u: Masculine noun "estate (of a dead person), papers; discount" (Preisnachlass).
+e: Wir geben Ihnen zehn Prozent Nachlass. | We'll give you a ten percent discount.
+e: Der Nachlass wird unter den Kindern aufgeteilt. | The estate is divided among the children.
+@ nachlassen
+u: Separable verb "to ease off, to decrease, to weaken" (pain, rain, quality).
+e: Der Regen hat nachgelassen. | The rain has eased off.
+e: Seine Leistungen haben nachgelassen. | His performance has declined.
+@ niederlassen
+u: Separable reflexive verb "sich niederlassen" = to settle; to set up (a business, practice).
+e: Die Ärztin hat sich in Köln niedergelassen. | The doctor has set up a practice in Cologne.
+e: Der Vogel ließ sich auf dem Ast nieder. | The bird settled on the branch.
+@ niederlassung
+u: Feminine noun "branch, office; settlement". Niederlassungserlaubnis = permanent residence permit.
+e: Er hat jetzt eine Niederlassungserlaubnis. | He now has a permanent residence permit.
+e: Die Bank eröffnet eine neue Niederlassung. | The bank is opening a new branch.
+@ gelassen
+u: Adjective "calm, composed, relaxed".
+e: Bleib gelassen! | Stay calm!
+e: Er reagierte gelassen auf die Kritik. | He reacted calmly to the criticism.
+@ gelassenheit
+u: Feminine noun "calmness, composure, serenity".
+e: Ich bewundere ihre Gelassenheit. | I admire her composure.
+e: Er nahm die Nachricht mit Gelassenheit auf. | He took the news calmly.
+@ unterlassen
+u: Inseparable verb "to refrain from; to fail to do". Legal: unterlassene Hilfeleistung = failure to render assistance.
+e: Unterlass das bitte! | Please stop doing that!
+e: Er wurde wegen unterlassener Hilfeleistung angeklagt. | He was charged with failing to render assistance.
+@ gross
+u: Adjective "big, large, tall; great": größer, am größten. "Im Großen und Ganzen" = on the whole; "groß werden" = to grow up.
+e: Im Großen und Ganzen bin ich zufrieden. | On the whole I'm satisfied.
+e: Ich bin in Hamburg groß geworden. | I grew up in Hamburg.
+@ grossartig
+u: Adjective "great, magnificent, terrific".
+e: Das ist eine großartige Idee! | That's a terrific idea!
+e: Sie hat großartig gespielt. | She played magnificently.
+@ grosszuegig
+u: Adjective "generous; spacious".
+e: Er hat großzügig gespendet. | He donated generously.
+e: Die Wohnung ist großzügig geschnitten. | The flat is spaciously laid out.
+@ groesse
+u: Feminine noun "size; height; greatness". For clothes and shoes: "Welche Größe haben Sie?"
+e: Haben Sie das auch in Größe 40? | Do you have this in size 40 as well?
+e: Er hat eine Größe von 1,80 Meter. | He's 1.80 metres tall.
+@ groesstenteils
+u: Adverb "mostly, for the most part".
+e: Die Arbeit ist größtenteils fertig. | The work is mostly finished.
+e: Die Kritiken waren größtenteils positiv. | The reviews were mostly positive.
+@ vergroessern
+u: Regular verb "to enlarge, to increase, to expand"; sich vergrößern = to grow.
+e: Die Firma will sich vergrößern. | The company wants to expand.
+e: Die Lupe vergrößert den Text. | The magnifying glass enlarges the text.
+@ vergroesserung
+u: Feminine noun "enlargement, expansion; magnification".
+e: Die Vergrößerung der Halle kostet viel. | Enlarging the hall costs a lot.
+e: Das Mikroskop hat eine 100-fache Vergrößerung. | The microscope has a magnification of 100.
+@ groessenordnung
+u: Feminine noun "order of magnitude, scale".
+e: Die Kosten liegen in der Größenordnung von einer Million. | The costs are around one million.
+e: Mit einem Projekt dieser Größenordnung haben wir keine Erfahrung. | We have no experience with a project of this scale.
+@ grossstadt
+u: Feminine noun "city, big city" (over 100,000 inhabitants).
+e: In der Großstadt ist immer etwas los. | There's always something going on in the city.
+e: Berlin ist die größte Großstadt Deutschlands. | Berlin is Germany's largest city.
+@ grosseltern
+u: Plural noun "grandparents".
+e: Wir besuchen am Wochenende die Großeltern. | We're visiting our grandparents at the weekend.
+e: Meine Großeltern haben mich großgezogen. | My grandparents brought me up.
+@ grossflaechig
+u: Adjective "large-scale, extensive, over a large area".
+e: Das Gebiet wurde großflächig überschwemmt. | The area was flooded over a large surface.
+e: Wir brauchen großflächige Kontrollen. | We need large-scale checks.
+@ mittelgross
+u: Adjective "medium-sized, of medium height".
+e: Wir suchen eine mittelgroße Wohnung. | We're looking for a medium-sized flat.
+e: Der Täter ist mittelgroß und schlank. | The suspect is of medium height and slim.
+@ grossmutter
+u: Feminine noun "grandmother"; informal: Oma.
+e: Meine Großmutter backt den besten Kuchen. | My grandmother bakes the best cake.
+e: Sie ist mit 50 Großmutter geworden. | She became a grandmother at 50.
+@ grossvater
+u: Masculine noun "grandfather"; informal: Opa.
+e: Mein Großvater erzählt gern vom Krieg. | My grandfather likes to talk about the war.
+e: Er ist stolzer Großvater. | He's a proud grandfather.
+@ unter
+u: Two-way preposition "under, below" (dative: position; accusative: movement). Also "among" (unter Freunden), "less than" (unter 18) and "with" in some phrases (unter Druck).
+e: Kinder unter 6 Jahren zahlen nichts. | Children under 6 pay nothing.
+e: Er steht unter großem Druck. | He's under a lot of pressure.
+@ darunter
+u: Pronominal adverb "under it, below it; among them; by that" (Was verstehst du darunter? = What do you mean by that?).
+e: Was verstehst du darunter? | What do you understand by that?
+e: Oben ist die Küche, darunter der Keller. | The kitchen is above, the cellar below.
+@ runter
+u: Colloquial adverb "down" (= herunter/hinunter). Often in verbs: runterfallen, runterladen.
+e: Das Glas ist runtergefallen. | The glass fell down.
+e: Wir fahren mit dem Aufzug runter. | We're taking the lift down.
+@ herunter
+u: Adverb "down" (towards the speaker); speech: runter.
+e: Kommst du bitte herunter? | Can you come down, please?
+e: Die Preise gehen herunter. | Prices are coming down.
+@ hinunter
+u: Adverb "down" (away from the speaker); speech: runter. Often after the noun: die Treppe hinunter.
+e: Er rannte die Treppe hinunter. | He ran down the stairs.
+e: Wir fuhren den Fluss hinunter. | We sailed down the river.
+@ unten
+u: Adverb "below, downstairs, at the bottom". "Nach unten" = downwards/downstairs; "von unten" = from below; "unten genannt" = mentioned below.
+e: Ich warte unten auf dich. | I'll wait for you downstairs.
+e: Siehe unten. | See below.
+@ unterwegs
+u: Adverb "on the way, on the road, out and about".
+e: Wir essen unterwegs. | We'll eat on the way.
+e: Er ist beruflich viel unterwegs. | He travels a lot for work.
+@ herunterladen
+u: Separable verb "to download" (lädt herunter, hat heruntergeladen). Colloquially: runterladen.
+e: Ich lade die Datei gerade herunter. | I'm downloading the file right now.
+e: Hast du das Update heruntergeladen? | Have you downloaded the update?
+@ unterschied
+u: Masculine noun "difference" (zwischen + dative). "Im Unterschied zu" = unlike.
+e: Im Unterschied zu dir mag ich Fisch. | Unlike you, I like fish.
+e: Das macht keinen Unterschied. | That makes no difference.
+@ unterschiedlich
+u: Adjective "different, varying". Used for differences within a group (unlike anders).
+e: Die Meinungen sind sehr unterschiedlich. | Opinions vary greatly.
+e: Wir haben unterschiedliche Interessen. | We have different interests.
+@ unterscheiden
+u: Inseparable irregular verb "to distinguish (between)"; sich unterscheiden von/in = to differ from/in.
+e: Wie unterscheiden sich die beiden Modelle? | How do the two models differ?
+e: Er kann Rot und Grün nicht unterscheiden. | He can't tell red from green.
+@ unterscheidung
+u: Feminine noun "distinction, differentiation".
+e: Wir machen keine Unterscheidung nach Alter. | We make no distinction according to age.
+e: Diese Unterscheidung ist wichtig. | This distinction is important.
+@ unterstuetzen
+u: Inseparable verb "to support" (+ accusative).
+e: Wir unterstützen das Projekt finanziell. | We support the project financially.
+e: Die App unterstützt mehrere Sprachen. | The app supports several languages.
+@ unterstuetzung
+u: Feminine noun "support, help; benefits".
+e: Ohne deine Unterstützung hätte ich es nicht geschafft. | Without your support I wouldn't have made it.
+e: Er bekommt staatliche Unterstützung. | He receives state benefits.
+@ untersuchen
+u: Inseparable verb "to examine, to investigate, to study".
+e: Die Polizei untersucht den Fall. | The police are investigating the case.
+e: Lass dich mal untersuchen! | Get yourself checked out!
+@ untersuchung
+u: Feminine noun "examination, investigation, study".
+e: Ich muss zur Untersuchung ins Krankenhaus. | I have to go into hospital for a check-up.
+e: Eine neue Untersuchung zeigt, dass ... | A new study shows that ...
+@ unterliegen
+u: Inseparable irregular verb with sein/haben "to be defeated (by)" + dative; "to be subject to" (rules, law).
+e: Die Mannschaft unterlag knapp mit 1:2. | The team narrowly lost 1–2.
+e: Alkohol unterliegt einer hohen Steuer. | Alcohol is subject to high tax.
+@ untergang
+u: Masculine noun "sinking; downfall, decline; setting (Sonnenuntergang = sunset)".
+e: Wir sehen uns den Sonnenuntergang an. | We're watching the sunset.
+e: Das war der Untergang des Reiches. | That was the downfall of the empire.
+@ untergehen
+u: Separable verb with sein "to go down, to set (sun), to sink; to be lost (in noise)".
+e: Das Schiff ist im Sturm untergegangen. | The ship sank in the storm.
+e: Seine Worte gingen im Lärm unter. | His words were lost in the noise.
+@ unterbrechen
+u: Inseparable irregular verb "to interrupt, to break off".
+e: Entschuldigung, dass ich unterbreche. | Sorry to interrupt.
+e: Die Verbindung wurde unterbrochen. | The connection was cut off.
+@ unterbrechung
+u: Feminine noun "interruption, break".
+e: Er arbeitete ohne Unterbrechung. | He worked without a break.
+e: Es kam zu Unterbrechungen im Zugverkehr. | There were disruptions to train services.
+@ unterbringen
+u: Separable irregular verb "to accommodate, to put up; to fit (in), to place".
+e: Wo können wir die Gäste unterbringen? | Where can we put the guests up?
+e: Ich bringe nicht alles im Koffer unter. | I can't fit everything in the suitcase.
+@ unterlage
+u: Feminine noun "document (plural Unterlagen = papers, files); base, mat".
+e: Schicken Sie uns bitte Ihre Bewerbungsunterlagen. | Please send us your application documents.
+e: Leg eine Unterlage unter den Topf. | Put a mat under the pot.
+@ untertitel
+u: Masculine noun "subtitle; caption".
+e: Gibt es den Film mit deutschen Untertiteln? | Is the film available with German subtitles?
+e: Ich lese die Untertitel mit. | I read the subtitles along with it.
+@ unterwerfen
+u: Inseparable irregular verb "to subjugate, to conquer"; sich unterwerfen = to submit (to).
+e: Er unterwirft sich keiner Autorität. | He submits to no authority.
+e: Rom unterwarf viele Völker. | Rome subjugated many peoples.
+@ unterwaesche
+u: Feminine noun "underwear" (singular).
+e: Sie kauft neue Unterwäsche. | She's buying new underwear.
+e: Die Unterwäsche ist im Schrank. | The underwear is in the wardrobe.

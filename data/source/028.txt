@@ -1,0 +1,238 @@
+#- fussball, fussballspiel, fussballfans, grade, Upgrade, Belgrad, Knappe, Borussia, Russlands, Gruss, Russ, Russell, Weissrussland, Reichsbürger, fc, sowas, Schlief, Relief, Einstein, schweinsteiger, einstig, Sports, Hans, Hansen, Hansa, wagenknecht, Facebook, Journalist, Journalistin, Spezialist, Zivilist, nationalsozialistisch, Sozialist, kapitalistisch, realistisch, List, listen, Aufarbeitung, Farbiger, schönfärben, Mitgliedsstaat, Eingliederung, Ehrenmitglied, beschäftigten, Beschäftigter, Entfernen, Achter, achter, Eintracht, Gelehrter, gelehrt, Schick, googeln, sogenannte, Schwager
+# root=Grad | theme=Números y cantidades
+der Grad|n|degree|Es sind 30 **Grad**.|It's 30 degrees.|🌡️
+gerade|adj|straight; even|Die Straße ist **gerade**.|The road is straight.|
+geradezu|adv|almost, downright|Das ist **geradezu** lächerlich.|That's downright ridiculous.|
+gerade|adv|just, right now|Ich bin **gerade** angekommen.|I've just arrived.|
+geradeaus|adv|straight ahead|Gehen Sie immer **geradeaus**.|Keep going straight ahead.|⬆️
+der Wirkungsgrad|n|efficiency|Der Motor hat einen hohen **Wirkungsgrad**.|The engine is highly efficient.|
+# root=knapp | theme=Números y cantidades
+knapp|adj|scarce, tight; just under|Das Geld ist **knapp**.|Money is tight.|
+die Knappheit|n|shortage, scarcity|Es gibt eine **Knappheit** an Wasser.|There's a shortage of water.|
+# root=Russland | theme=Sociedad, política y ley
+russisch|adj|Russian|Sie spricht **russisch**.|She speaks Russian.|
+der Russe|n|Russian (person)|Er ist **Russe**.|He's Russian.|
+die Russin|n|Russian (woman)|Meine Nachbarin ist **Russin**.|My neighbour is Russian.|
+Russland|x|Russia|**Russland** ist das größte Land der Welt.|Russia is the largest country in the world.|
+# root=Bürger | theme=Sociedad, política y ley
+der Bürger|n|citizen|Alle **Bürger** dürfen wählen.|All citizens can vote.|
+die Bürgerin|n|citizen (female)|Sie ist eine engagierte **Bürgerin**.|She's a committed citizen.|
+bürgerlich|adj|civil; middle-class|Er kommt aus einer **bürgerlichen** Familie.|He comes from a middle-class family.|
+der Mitbürger|n|fellow citizen|Liebe **Mitbürger**!|Dear fellow citizens!|
+die Bürgerinitiative|n|citizens' action group|Eine **Bürgerinitiative** kämpft gegen den Flughafen.|A citizens' group is fighting the airport.|
+das Bürgerrecht|n|civil right|Er setzt sich für **Bürgerrechte** ein.|He campaigns for civil rights.|
+die Bürgermeisterin|n|mayor (female)|Die **Bürgermeisterin** hält eine Rede.|The mayor is giving a speech.|
+die Bürgschaft|n|guarantee, surety|Die Eltern übernehmen die **Bürgschaft**.|The parents are acting as guarantors.|
+# root=achten | theme=Pensamiento y percepción
+achten|v|to pay attention; to respect|**Achte** auf den Verkehr!|Watch the traffic!|
+erachten|v|to consider|Ich **erachte** das als notwendig.|I consider that necessary.|
+die Achtung|n|attention; respect|**Achtung**, Stufe!|Mind the step!|⚠️
+beachten|v|to observe, to note|Bitte **beachten** Sie die Regeln.|Please observe the rules.|
+die Beachtung|n|attention, notice|Das Projekt fand viel **Beachtung**.|The project attracted a lot of attention.|
+beachtlich|adj|considerable, remarkable|Das ist ein **beachtlicher** Erfolg.|That's a remarkable success.|
+ungeachtet|prep|regardless of, despite|**Ungeachtet** der Kritik machte er weiter.|Despite the criticism he carried on.|
+beobachten|v|to observe, to watch|Ich **beobachte** die Vögel.|I'm watching the birds.|
+die Beobachtung|n|observation|Das ist eine interessante **Beobachtung**.|That's an interesting observation.|
+der Beobachter|n|observer|Internationale **Beobachter** überwachen die Wahl.|International observers are monitoring the election.|
+betrachten|v|to look at; to consider|Er **betrachtet** das Bild.|He's looking at the picture.|
+die Betrachtung|n|consideration, contemplation|Bei näherer **Betrachtung** …|On closer examination …|
+der Betrachter|n|viewer, observer|Das Bild wirkt auf den **Betrachter**.|The picture has an effect on the viewer.|
+in Anbetracht|x|in view of, considering|In **Anbetracht** der Lage bleiben wir zu Hause.|In view of the situation we'll stay at home.|
+beträchtlich|adj|considerable|Die Kosten sind **beträchtlich**.|The costs are considerable.|
+das Gutachten|n|expert opinion, report|Das **Gutachten** liegt vor.|The expert report is available.|
+der Gutachter|n|expert, assessor|Der **Gutachter** prüft den Schaden.|The assessor examines the damage.|
+verachten|v|to despise|Er **verachtet** Lügner.|He despises liars.|
+die Verachtung|n|contempt|Sie sah ihn mit **Verachtung** an.|She looked at him with contempt.|
+verdächtigen|v|to suspect|Man **verdächtigt** ihn des Diebstahls.|He's suspected of theft.|
+beeinträchtigen|v|to impair, to affect|Lärm **beeinträchtigt** die Konzentration.|Noise affects concentration.|
+# root=lehren | theme=Educación y conocimiento
+der Lehrer|n|teacher|Mein **Lehrer** ist sehr streng.|My teacher is very strict.|👩‍🏫
+die Lehrerin|n|teacher (female)|Die **Lehrerin** erklärt die Aufgabe.|The teacher explains the task.|
+lehren|v|to teach|Sie **lehrt** an der Universität.|She teaches at the university.|
+die Lehre|n|apprenticeship; lesson; teaching|Er macht eine **Lehre** als Koch.|He's doing an apprenticeship as a cook.|
+der Lehrling|n|apprentice|Der **Lehrling** lernt schnell.|The apprentice learns quickly.|
+der Lehrgang|n|course, training course|Ich mache einen **Lehrgang** in Erster Hilfe.|I'm doing a first aid course.|
+belehren|v|to instruct, to lecture|Du musst mich nicht **belehren**.|You don't have to lecture me.|
+der Gelehrte|n|scholar|Er war ein berühmter **Gelehrter**.|He was a famous scholar.|
+der Lehrstuhl|n|professorship, chair|Sie hat einen **Lehrstuhl** für Physik.|She holds a chair in physics.|
+das Lehramt|n|teaching profession|Er studiert **Lehramt**.|He's training to be a teacher.|
+# root=liefern | theme=Trabajo y economía
+liefern|v|to deliver, to supply|Wir **liefern** frei Haus.|We deliver free to your door.|🚚
+die Lieferung|n|delivery|Die **Lieferung** kommt morgen.|The delivery is coming tomorrow.|
+der Lieferant|n|supplier|Wir haben einen neuen **Lieferanten**.|We have a new supplier.|
+ausliefern|v|to deliver; to extradite|Er wurde an die USA **ausgeliefert**.|He was extradited to the USA.|
+die Auslieferung|n|delivery; extradition|Die **Auslieferung** beginnt im Mai.|Delivery begins in May.|
+abliefern|v|to hand in, to deliver|Ich muss die Arbeit heute **abliefern**.|I have to hand in the work today.|
+überliefern|v|to hand down|Die Geschichte wurde mündlich **überliefert**.|The story was handed down orally.|
+die Überlieferung|n|tradition|Nach alter **Überlieferung** …|According to old tradition …|
+der Zulieferer|n|supplier (industry)|Die Firma ist **Zulieferer** für die Autoindustrie.|The company is a supplier to the car industry.|
+beliefern|v|to supply|Wir **beliefern** viele Restaurants.|We supply many restaurants.|
+# root=hindern | theme=Acciones cotidianas
+hindern|v|to prevent, to hinder|Nichts kann mich daran **hindern**.|Nothing can stop me.|
+verhindern|v|to prevent|Wir konnten den Unfall nicht **verhindern**.|We couldn't prevent the accident.|
+die Verhinderung|n|prevention|Es geht um die **Verhinderung** von Gewalt.|It's about preventing violence.|
+das Hindernis|n|obstacle|Es gibt viele **Hindernisse**.|There are many obstacles.|
+behindert|adj|disabled|Er ist körperlich **behindert**.|He's physically disabled.|
+die Behinderung|n|disability; obstruction|Sie lebt mit einer **Behinderung**.|She lives with a disability.|
+# root=Zimmer | theme=Casa y hogar
+das Zimmer|n|room|Mein **Zimmer** ist klein.|My room is small.|
+das Einzelzimmer|n|single room|Ich hätte gern ein **Einzelzimmer**.|I'd like a single room.|
+das Badezimmer|n|bathroom|Das **Badezimmer** ist oben.|The bathroom is upstairs.|🛁
+das Arbeitszimmer|n|study|Er sitzt im **Arbeitszimmer**.|He's sitting in the study.|
+der Zimmermann|n|carpenter|Der **Zimmermann** baut das Dach.|The carpenter is building the roof.|
+# root=Ehre | theme=Emociones y carácter
+ehrlich|adj|honest|Sei **ehrlich**!|Be honest!|
+die Ehrlichkeit|n|honesty|**Ehrlichkeit** ist mir wichtig.|Honesty is important to me.|
+die Ehre|n|honour|Es ist mir eine **Ehre**.|It's an honour for me.|
+geehrt|adj|honoured; dear (in letters)|Sehr **geehrte** Damen und Herren!|Dear Sir or Madam,|
+die Ehrung|n|honour, award|Die **Ehrung** findet im Rathaus statt.|The award ceremony is at the town hall.|
+ehren|v|to honour|Sie wurde für ihre Arbeit **geehrt**.|She was honoured for her work.|
+ehrenamtlich|adj|voluntary, unpaid|Sie arbeitet **ehrenamtlich**.|She works as a volunteer.|
+das Ehrenamt|n|voluntary work, honorary post|Er hat ein **Ehrenamt** im Verein.|He has an honorary post in the club.|
+verehren|v|to admire, to worship|Sie **verehrt** ihren Lehrer.|She admires her teacher.|
+sehr geehrte|x|dear (formal letter)|Sehr **geehrte** Damen und Herren, …|Dear Sir or Madam, …|
+# root=Universität | theme=Educación y conocimiento
+die Universität|n|university|Sie studiert an der **Universität** Wien.|She studies at the University of Vienna.|🏛️
+die Uni|n|uni|Ich gehe heute nicht zur **Uni**.|I'm not going to uni today.|
+universal|adj|universal|Das ist ein **universales** Werkzeug.|That's a universal tool.|
+das Universum|n|universe|Das **Universum** ist unendlich.|The universe is infinite.|🌌
+# root=schicken | theme=Comunicación y lenguaje
+schicken|v|to send|Ich **schicke** dir eine Nachricht.|I'll send you a message.|📤
+verschicken|v|to send out|Wir **verschicken** die Einladungen.|We're sending out the invitations.|
+abschicken|v|to send off|Hast du den Brief schon **abgeschickt**?|Have you sent the letter yet?|
+zuschicken|v|to send (to sb)|Können Sie mir die Unterlagen **zuschicken**?|Can you send me the documents?|
+zurückschicken|v|to send back|Ich **schicke** das Paket **zurück**.|I'm sending the parcel back.|
+das Schicksal|n|fate, destiny|Das war **Schicksal**.|That was fate.|
+schick|adj|smart, chic|Du siehst heute **schick** aus.|You look smart today.|
+geschickt|adj|skilful, clever|Sie ist sehr **geschickt**.|She's very skilful.|
+das Geschick|n|skill; fate|Er hat **Geschick** im Umgang mit Menschen.|He has a way with people.|
+ungeschickt|adj|clumsy|Ich bin so **ungeschickt**!|I'm so clumsy!|
+# root=fern | theme=Espacio y posición
+fern|adj|far, distant|Das liegt in **ferner** Zukunft.|That's in the distant future.|
+entfernen|v|to remove|Bitte **entfernen** Sie das Etikett.|Please remove the label.|
+entfernt|adj|distant, away|Das Hotel ist zwei Kilometer **entfernt**.|The hotel is two kilometres away.|
+die Entfernung|n|distance; removal|Die **Entfernung** ist zu groß.|The distance is too great.|
+die Ferne|n|distance|In der **Ferne** sieht man die Berge.|You can see the mountains in the distance.|
+der Fernverkehr|n|long-distance traffic|Im **Fernverkehr** gibt es Verspätungen.|There are delays in long-distance services.|
+# root=ahnen | theme=Pensamiento y percepción
+die Ahnung|n|idea, notion; hunch|Ich habe keine **Ahnung**.|I have no idea.|
+ahnen|v|to suspect, to sense|Das konnte ich nicht **ahnen**.|I couldn't have known that.|
+ahnungslos|adj|unsuspecting, clueless|Er war völlig **ahnungslos**.|He was completely unsuspecting.|
+# root=mahnen | theme=Comunicación y lenguaje
+mahnen|v|to warn, to remind|Er **mahnt** zur Vorsicht.|He urges caution.|
+die Mahnung|n|reminder (payment), warning|Ich habe eine **Mahnung** bekommen.|I got a payment reminder.|
+die Abmahnung|n|formal warning|Er hat eine **Abmahnung** vom Chef bekommen.|He got a formal warning from the boss.|
+ermahnen|v|to admonish, to warn|Die Lehrerin **ermahnte** die Kinder.|The teacher admonished the children.|
+# root=schränken | theme=Acciones cotidianas
+einschränken|v|to restrict, to limit|Wir müssen uns finanziell **einschränken**.|We have to cut back financially.|
+die Einschränkung|n|restriction|Es gibt keine **Einschränkungen**.|There are no restrictions.|
+uneingeschränkt|adj|unrestricted|Ich stimme dir **uneingeschränkt** zu.|I agree with you completely.|
+beschränken|v|to limit, to restrict|Die Zahl der Plätze ist **beschränkt**.|The number of places is limited.|
+die Beschränkung|n|limitation, restriction|Es gibt eine **Beschränkung** auf zwei Stück.|There's a limit of two items.|
+der Schrank|n|cupboard, wardrobe|Die Teller stehen im **Schrank**.|The plates are in the cupboard.|
+die Schranke|n|barrier|Die **Schranke** ist unten.|The barrier is down.|
+# root=schätzen | theme=Pensamiento y percepción
+schätzen|v|to estimate; to appreciate|Ich **schätze** deine Hilfe.|I appreciate your help.|
+einschätzen|v|to assess, to judge|Wie **schätzt** du die Lage **ein**?|How do you assess the situation?|
+die Einschätzung|n|assessment|Nach meiner **Einschätzung** …|In my assessment …|
+der Schatz|n|treasure; darling|Sie haben einen **Schatz** gefunden.|They found a treasure.|💰
+unterschätzen|v|to underestimate|**Unterschätz** ihn nicht!|Don't underestimate him!|
+überschätzen|v|to overestimate|Er **überschätzt** sich.|He overestimates himself.|
+die Schätzung|n|estimate|Nach **Schätzungen** kamen 5000 Menschen.|According to estimates, 5,000 people came.|
+# root=schalten | theme=Ciencia y tecnología
+schalten|v|to switch; to change gear|**Schalte** in den zweiten Gang.|Shift into second gear.|
+einschalten|v|to switch on|**Schalte** bitte das Licht **ein**.|Please switch on the light.|
+ausschalten|v|to switch off|Hast du den Herd **ausgeschaltet**?|Did you switch off the cooker?|
+abschalten|v|to switch off; to unwind|Im Urlaub kann ich endlich **abschalten**.|On holiday I can finally unwind.|
+der Schalter|n|switch; counter|Der **Schalter** ist neben der Tür.|The switch is next to the door.|
+die Schaltung|n|circuit; gears|Die **Schaltung** am Fahrrad ist kaputt.|The gears on the bike are broken.|
+# root=Stufe | theme=Números y cantidades
+die Stufe|n|step; level, stage|Vorsicht, **Stufe**!|Mind the step!|
+einstufen|v|to classify, to grade|Das Risiko wird als gering **eingestuft**.|The risk is classed as low.|
+die Einstufung|n|classification; placement|Die **Einstufung** erfolgt nach einem Test.|Placement is based on a test.|
+stufenweise|adv|gradually, in stages|Die Regeln werden **stufenweise** gelockert.|The rules are being relaxed in stages.|
+# root=sperren | theme=Acciones cotidianas
+sperren|v|to block, to close|Die Straße ist **gesperrt**.|The road is closed.|🚫
+die Sperrung|n|closure|Die **Sperrung** der Brücke dauert bis Mai.|The bridge closure lasts until May.|
+einsperren|v|to lock up|Der Hund wurde **eingesperrt**.|The dog was locked up.|
+die Sperre|n|barrier; ban|Der Spieler bekommt eine **Sperre**.|The player gets a ban.|
+absperren|v|to cordon off; to lock|Die Polizei hat den Platz **abgesperrt**.|The police cordoned off the square.|
+die Ausgangssperre|n|curfew|Es gilt eine **Ausgangssperre**.|There's a curfew.|
+sperrig|adj|bulky, unwieldy|Das Paket ist sehr **sperrig**.|The parcel is very bulky.|
+# root=indem | theme=Básicos y gramática
+indem|conj|by (doing), in that|Man lernt, **indem** man übt.|You learn by practising.|
+# root=okay | theme=Comunicación y lenguaje
+okay|adv|okay|Ist das **okay** für dich?|Is that okay with you?|👌
+# root=Sport | theme=Arte, cultura y ocio
+der Sport|n|sport|Ich mache gern **Sport**.|I like doing sport.|🏃
+sportlich|adj|sporty, athletic|Sie ist sehr **sportlich**.|She's very sporty.|
+der Sportler|n|athlete, sportsman|Der **Sportler** trainiert jeden Tag.|The athlete trains every day.|
+der Sportverein|n|sports club|Ich bin Mitglied im **Sportverein**.|I'm a member of the sports club.|
+die Sporthalle|n|sports hall|Wir spielen in der **Sporthalle**.|We play in the sports hall.|
+der Motorsport|n|motor sport|Er interessiert sich für **Motorsport**.|He's interested in motor sport.|
+der Sportwagen|n|sports car|Er fährt einen roten **Sportwagen**.|He drives a red sports car.|🏎️
+der Radsport|n|cycling (sport)|**Radsport** ist in Frankreich sehr beliebt.|Cycling is very popular in France.|
+# root=Transport | theme=Movimiento y viajes
+der Transport|n|transport|Der **Transport** ist teuer.|Transport is expensive.|
+transportieren|v|to transport|Wir **transportieren** Möbel.|We transport furniture.|
+der Transporter|n|van|Wir mieten einen **Transporter**.|We're renting a van.|🚐
+# root=Tat | theme=Acciones cotidianas
+die Tat|n|act, deed; crime|Er hat die **Tat** gestanden.|He confessed to the crime.|
+tätigen|v|to make, to effect (a purchase)|Er hat einen großen Kauf **getätigt**.|He made a large purchase.|
+betätigen|v|to operate, to press|**Betätigen** Sie den Hebel.|Operate the lever.|
+tatsächlich|adv|actually, really|Das ist **tatsächlich** passiert.|That really happened.|
+der Täter|n|offender, culprit|Der **Täter** ist geflohen.|The culprit has fled.|
+tätig|adj|active; working|Sie ist als Ärztin **tätig**.|She works as a doctor.|
+die Tätigkeit|n|activity, job|Was ist Ihre derzeitige **Tätigkeit**?|What's your current job?|
+der Tatort|n|crime scene|Die Polizei sichert den **Tatort**.|The police secure the crime scene.|
+tatkräftig|adj|active, energetic|Sie hat uns **tatkräftig** unterstützt.|She gave us active support.|
+# root=wagen | theme=Emociones y carácter
+wagen|v|to dare|Ich **wage** es nicht.|I don't dare.|
+das Wagnis|n|venture, risk|Das ist ein großes **Wagnis**.|That's a big risk.|
+gewagt|adj|daring, risky|Das ist eine **gewagte** These.|That's a daring thesis.|
+# root=wägen | theme=Pensamiento y percepción
+erwägen|v|to consider|Wir **erwägen** einen Umzug.|We're considering a move.|
+die Erwägung|n|consideration|Wir ziehen es in **Erwägung**.|We're considering it.|
+abwägen|v|to weigh up|Man muss Vor- und Nachteile **abwägen**.|You have to weigh up the pros and cons.|
+die Waage|n|scales|Ich stelle mich auf die **Waage**.|I'm getting on the scales.|⚖️
+# root=Wagen | theme=Movimiento y viajes
+der Wagen|n|car; carriage|Der **Wagen** steht vor der Tür.|The car is outside the door.|
+der Wohnwagen|n|caravan|Wir machen Urlaub im **Wohnwagen**.|We're holidaying in a caravan.|
+der Lastwagen|n|lorry, truck|Ein **Lastwagen** blockiert die Straße.|A lorry is blocking the road.|🚛
+der Krankenwagen|n|ambulance|Ruf einen **Krankenwagen**!|Call an ambulance!|🚑
+der Kleinwagen|n|small car|Ein **Kleinwagen** reicht mir.|A small car is enough for me.|
+der Einkaufswagen|n|shopping trolley|Nimm einen **Einkaufswagen**.|Take a shopping trolley.|🛒
+# root=Position | theme=Espacio y posición
+die Position|n|position|Welche **Position** spielst du?|What position do you play?|
+positionieren|v|to position|Die Firma **positioniert** sich neu.|The company is repositioning itself.|
+die Opposition|n|opposition|Die **Opposition** kritisiert die Regierung.|The opposition criticises the government.|
+die Komposition|n|composition|Die **Komposition** ist von Mozart.|The composition is by Mozart.|
+die Führungsposition|n|leadership position|Frauen in **Führungspositionen** sind noch selten.|Women in leadership positions are still rare.|
+# root=Lied | theme=Arte, cultura y ocio
+das Lied|n|song|Sing uns ein **Lied**!|Sing us a song!|🎵
+# root=Glied | theme=Personas y relaciones
+die Eingliederung|n|integration|Die **Eingliederung** in den Arbeitsmarkt ist schwer.|Integration into the job market is hard.|
+# root=beschäftigen | theme=Trabajo y economía
+beschäftigen|v|to employ; (sich) to deal with|Die Firma **beschäftigt** 200 Leute.|The company employs 200 people.|
+beschäftigt|adj|busy|Ich bin gerade sehr **beschäftigt**.|I'm very busy at the moment.|
+die Beschäftigung|n|employment; occupation|Er sucht eine **Beschäftigung**.|He's looking for employment.|
+der Beschäftigte|n|employee|Die **Beschäftigten** streiken.|The employees are on strike.|
+# root=ledig | theme=Personas y relaciones
+ledig|adj|single, unmarried|Ist sie **ledig** oder verheiratet?|Is she single or married?|
+lediglich|adv|merely, only|Das ist **lediglich** ein Vorschlag.|That's merely a suggestion.|
+erledigen|v|to deal with, to get done|Ich muss noch etwas **erledigen**.|I still have to get something done.|
+erledigt|adj|done; exhausted|Ich bin total **erledigt**.|I'm completely exhausted.|
+# root=Liste | theme=Trabajo y economía
+die Liste|n|list|Ich schreibe eine **Liste**.|I'm writing a list.|📋
+auflisten|v|to list|Bitte **listen** Sie alle Kosten **auf**.|Please list all the costs.|
+die Einkaufsliste|n|shopping list|Hast du die **Einkaufsliste**?|Do you have the shopping list?|
+die Warteliste|n|waiting list|Wir stehen auf der **Warteliste**.|We're on the waiting list.|
+# root=sogenannt | theme=Comunicación y lenguaje
+sogenannt|adj|so-called|Das ist der **sogenannte** Treibhauseffekt.|That's the so-called greenhouse effect.|
+# root=Farbe | theme=Arte, cultura y ocio
+die Farbe|n|colour; paint|Welche **Farbe** hat dein Auto?|What colour is your car?|🎨
+färben|v|to dye, to colour|Sie hat sich die Haare **gefärbt**.|She dyed her hair.|
+farbig|adj|coloured, colourful|Die Wände sind **farbig**.|The walls are colourful.|
+die Färbung|n|colouring, tint|Die Blätter haben eine rötliche **Färbung**.|The leaves have a reddish tint.|
+die Hautfarbe|n|skin colour|Niemand darf wegen seiner **Hautfarbe** benachteiligt werden.|No one may be discriminated against because of their skin colour.|
+der Farbstoff|n|dye, colouring|Das Getränk enthält künstliche **Farbstoffe**.|The drink contains artificial colourings.|

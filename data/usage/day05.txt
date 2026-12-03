@@ -1,0 +1,781 @@
+# Day 5 usage notes
+@ ohne
+u: Preposition with the accusative "without", usually with no article for general things (ohne Zucker). "Ohne ... zu" + infinitive = without doing; "ohne dass" + clause.
+e: Er ging, ohne ein Wort zu sagen. | He left without saying a word.
+e: Ohne dich gehe ich nicht. | I'm not going without you.
+@ ohnehin
+u: Adverb "anyway, in any case" (= sowieso).
+e: Das war ohnehin zu teuer. | That was too expensive anyway.
+e: Wir sind ohnehin zu spät. | We're late anyway.
+@ weil
+u: Subordinating conjunction "because"; the verb goes to the end. In casual speech people sometimes keep main-clause order after weil, but that's not standard. "Warum? – Weil ..." is the standard answer.
+e: Warum lernst du Deutsch? Weil ich in Berlin arbeite. | Why are you learning German? Because I work in Berlin.
+e: Weil es spät war, nahmen wir ein Taxi. | Because it was late, we took a taxi.
+@ weile
+u: Feminine noun "while, short time". "Eine Weile" = a while; "Eile mit Weile" = more haste, less speed.
+e: Bleib noch eine Weile! | Stay a while longer!
+e: Nach einer Weile kam er zurück. | After a while he came back.
+@ jeweils
+u: Adverb "each, respectively, each time".
+e: Die Tickets kosten jeweils zehn Euro. | The tickets cost ten euros each.
+e: Der Kurs findet jeweils montags statt. | The course takes place on Mondays.
+@ jeweilig
+u: Adjective "respective, particular", only before nouns.
+e: Die Schüler gehen in ihre jeweiligen Klassen. | The pupils go to their respective classes.
+e: Das hängt von der jeweiligen Situation ab. | That depends on the particular situation.
+@ mittlerweile
+u: Adverb "meanwhile; by now, in the meantime".
+e: Mittlerweile ist es dunkel. | It's dark by now.
+e: Er ist mittlerweile 80 Jahre alt. | He's now 80 years old.
+@ langweilig
+u: Adjective "boring". "Mir ist langweilig" = I'm bored (not "Ich bin langweilig" = I'm boring!).
+e: Mir ist langweilig. | I'm bored.
+e: Die Party war langweilig. | The party was boring.
+@ langweilen
+u: Regular verb "to bore"; sich langweilen = to be bored.
+e: Langweile ich dich? | Am I boring you?
+e: Die Kinder langweilen sich im Auto. | The children get bored in the car.
+@ langeweile
+u: Feminine noun "boredom" (singular).
+e: Vor Langeweile schlief er ein. | He fell asleep out of boredom.
+e: Gegen Langeweile hilft ein gutes Buch. | A good book helps against boredom.
+@ derweil
+u: Adverb "meanwhile, in the meantime" (somewhat literary).
+e: Ich koche, du kannst derweil den Tisch decken. | I'll cook; meanwhile you can set the table.
+e: Derweil regnete es weiter. | Meanwhile it kept raining.
+@ bisweilen
+u: Adverb "sometimes, at times" (literary; = manchmal).
+e: Bisweilen ist er sehr witzig. | At times he's very funny.
+e: Das Meer ist hier bisweilen gefährlich. | The sea here is dangerous at times.
+@ zuweilen
+u: Adverb "occasionally, at times" (literary; = manchmal).
+e: Zuweilen hört man hier Wölfe. | Occasionally you can hear wolves here.
+e: Sie ist zuweilen etwas launisch. | She's a bit moody at times.
+@ verweilen
+u: Regular verb "to stay, to linger" (literary).
+e: Wir verweilten lange vor dem Bild. | We lingered in front of the picture for a long time.
+e: Lasst uns hier ein wenig verweilen. | Let's stay here for a little while.
+@ vorlaeufig
+u: Adjective/adverb "provisional, temporary; for the time being".
+e: Vorläufig bleibt alles beim Alten. | For the time being, nothing changes.
+e: Er wurde vorläufig festgenommen. | He was provisionally arrested.
+@ einstweilig
+u: Legal adjective "temporary, interim" (einstweilige Verfügung = injunction).
+e: Sie erwirkte eine einstweilige Verfügung gegen ihn. | She obtained an injunction against him.
+e: Das ist eine einstweilige Regelung. | That's an interim arrangement.
+@ wer
+u: Question word "who" (nominative); forms: wen (acc.), wem (dat.), wessen (gen.). Also relative "whoever": Wer zu spät kommt, ...
+e: Wer ist das? | Who's that?
+e: Wer zuerst kommt, mahlt zuerst. | First come, first served.
+@ wen
+u: Accusative of wer: "whom, who" (as object). Used with accusative verbs and prepositions: für wen, an wen.
+e: An wen denkst du? | Who are you thinking of?
+e: Für wen ist das Geschenk? | Who is the present for?
+@ wem
+u: Dative of wer: "(to) whom" with dative verbs (helfen, gehören, danken) and prepositions (mit wem, bei wem).
+e: Mit wem sprichst du? | Who are you talking to?
+e: Wem hast du das Buch gegeben? | Who did you give the book to?
+@ wessen
+u: Genitive of wer: "whose". In speech people often say "Wem gehört ...?" instead.
+e: Wessen Idee war das? | Whose idea was that?
+e: Wessen Auto steht vor der Tür? | Whose car is outside?
+@ irgendwer
+u: Colloquial "someone, anyone (at all)" (= irgendjemand).
+e: Irgendwer muss es ja machen. | Someone has to do it.
+e: Kann mir irgendwer helfen? | Can anyone help me?
+@ mensch
+u: Masculine weak noun "human being, person": den/dem/des Menschen. Plural Menschen = people. As an exclamation "Mensch!" = wow / man!
+e: Mensch, ist das heiß! | Man, it's hot!
+e: Hier wohnen viele Menschen. | Many people live here.
+@ menschenleben
+u: Neuter noun "human life" (often plural in accident reports).
+e: Das Feuer forderte zwei Menschenleben. | The fire claimed two lives.
+e: Ein Menschenleben ist unbezahlbar. | A human life is priceless.
+@ menschlich
+u: Adjective "human; humane". "Menschlich gesehen" = from a human point of view.
+e: Er ist menschlich ein toller Typ. | As a person he's a great guy.
+e: Das ist eine menschliche Reaktion. | That's a human reaction.
+@ menschheit
+u: Feminine noun "mankind, humanity".
+e: Die Menschheit steht vor großen Problemen. | Humanity faces big problems.
+e: Das ist eine Gefahr für die Menschheit. | That's a danger to mankind.
+@ menschenrecht
+u: Neuter noun "human right" (usually plural Menschenrechte).
+e: Die Menschenrechte gelten für alle. | Human rights apply to everyone.
+e: Das ist eine Verletzung der Menschenrechte. | That's a violation of human rights.
+@ menschlichkeit
+u: Feminine noun "humanity, humaneness".
+e: Es ist eine Frage der Menschlichkeit. | It's a question of humanity.
+e: Ihr fehlt jede Menschlichkeit. | She lacks any humanity.
+@ mitmensch
+u: Masculine weak noun "fellow human being".
+e: Sei freundlich zu deinen Mitmenschen. | Be kind to the people around you.
+e: Er denkt nie an seine Mitmenschen. | He never thinks of others.
+@ unmenschlich
+u: Adjective "inhuman(e); superhuman (effort)".
+e: Das ist unmenschlich! | That's inhumane!
+e: Die Hitze war fast unmenschlich. | The heat was almost unbearable.
+@ menschenmenge
+u: Feminine noun "crowd (of people)".
+e: Er verschwand in der Menschenmenge. | He disappeared into the crowd.
+e: Ich mag keine Menschenmengen. | I don't like crowds.
+@ menschenwuerde
+u: Feminine noun "human dignity"; first article of the German Basic Law.
+e: Die Menschenwürde muss geschützt werden. | Human dignity must be protected.
+e: Das verletzt die Menschenwürde. | That violates human dignity.
+@ menschenverstand
+u: Masculine noun "(common) sense", mostly "der gesunde Menschenverstand".
+e: Benutz deinen gesunden Menschenverstand! | Use your common sense!
+e: Das widerspricht jedem Menschenverstand. | That defies common sense.
+@ mann
+u: Masculine noun "man; husband" (plural Männer). "Mein Mann" = my husband. As exclamation "Mann!" = man!
+e: Mein Mann kocht heute. | My husband is cooking today.
+e: Mann, war das knapp! | Man, that was close!
+@ maennlich
+u: Adjective "male; masculine (grammar)".
+e: Die Bewerber sind meist männlich. | The applicants are mostly male.
+e: Er wirkt sehr männlich. | He comes across as very masculine.
+@ ehemann
+u: Masculine noun "husband" (formal; in speech: mein Mann).
+e: Sie stellte uns ihren Ehemann vor. | She introduced us to her husband.
+e: Ihr Ehemann arbeitet im Ausland. | Her husband works abroad.
+@ ehe-noun
+u: Feminine noun "marriage". "Die Ehe für alle" = same-sex marriage; "in zweiter Ehe" = in a second marriage.
+e: Sie führen eine glückliche Ehe. | They have a happy marriage.
+e: Aus der Ehe stammen zwei Kinder. | There are two children from the marriage.
+@ ehepaar
+u: Neuter noun "married couple".
+e: Ein älteres Ehepaar sitzt im Café. | An elderly married couple is sitting in the café.
+e: Das Ehepaar feiert Goldene Hochzeit. | The couple is celebrating their golden wedding.
+@ mannschaft
+u: Feminine noun "team (sport); crew".
+e: Welche Mannschaft hat gewonnen? | Which team won?
+e: Die Mannschaft des Schiffes ist an Bord. | The ship's crew is on board.
+@ nationalmannschaft
+u: Feminine noun "national team".
+e: Die deutsche Nationalmannschaft spielt heute. | The German national team plays today.
+e: Sie wurde für die Nationalmannschaft nominiert. | She was called up for the national team.
+@ kaufmann
+u: Masculine noun "businessman, merchant; trained clerk" (plural Kaufleute; feminine Kauffrau).
+e: Sie ist gelernte Kauffrau. | She's a trained business clerk.
+e: Er ist ein guter Kaufmann. | He's a good businessman.
+@ kaufmaennisch
+u: Adjective "commercial, business".
+e: Er arbeitet im kaufmännischen Bereich. | He works in the commercial department.
+e: Sie hat kaufmännisches Geschick. | She has a head for business.
+@ hauptmann
+u: Masculine noun "captain (army)" (plural Hauptleute).
+e: Er wurde zum Hauptmann befördert. | He was promoted to captain.
+e: Der Hauptmann führte die Kompanie. | The captain led the company.
+@ maennchen
+u: Neuter noun "male (animal); little man". "Männchen machen" = (dog) to sit up and beg.
+e: Ist das ein Männchen oder ein Weibchen? | Is it a male or a female?
+e: Der Hund macht Männchen. | The dog is sitting up and begging.
+@ landsmann
+u: Masculine noun "fellow countryman" (plural Landsleute).
+e: Er hilft gern seinen Landsleuten. | He likes helping his fellow countrymen.
+e: Ist er ein Landsmann von dir? | Is he from your country?
+@ geschaeftsmann
+u: Masculine noun "businessman" (plural Geschäftsleute; feminine Geschäftsfrau).
+e: Viele Geschäftsleute fliegen erste Klasse. | Many business people fly first class.
+e: Er ist ein cleverer Geschäftsmann. | He's a clever businessman.
+@ feuerwehrmann
+u: Masculine noun "firefighter" (plural Feuerwehrleute; feminine Feuerwehrfrau).
+e: Mein Sohn will Feuerwehrmann werden. | My son wants to be a firefighter.
+e: Die Feuerwehrleute löschten den Brand. | The firefighters put out the fire.
+@ weihnachtsmann
+u: Masculine noun "Father Christmas, Santa Claus". In parts of Germany the Christkind brings presents instead.
+e: Glaubst du noch an den Weihnachtsmann? | Do you still believe in Father Christmas?
+e: Der Weihnachtsmann hat einen langen Bart. | Santa Claus has a long beard.
+@ fachmann
+u: Masculine noun "expert, specialist" (plural Fachleute; feminine Fachfrau).
+e: Er ist Fachmann für Computer. | He's a computer specialist.
+e: Die Fachleute sind sich nicht einig. | The experts don't agree.
+@ kameramann
+u: Masculine noun "cameraman" (plural Kameraleute; feminine Kamerafrau).
+e: Die Kamerafrau hat tolle Bilder gemacht. | The camerawoman took great shots.
+e: Der Kameramann stand auf einer Leiter. | The cameraman was standing on a ladder.
+@ zeit
+u: Feminine noun "time" (singular; plural Zeiten = times, eras). "Zeit haben" = to have time; "zur Zeit" (also zurzeit) = at the moment; "Es wird Zeit" = it's about time. For "how many times" use Mal.
+e: Es wird Zeit, dass wir gehen. | It's time we left.
+e: Lass dir Zeit! | Take your time!
+@ auszeit
+u: Feminine noun "time-out, break".
+e: Der Trainer nahm eine Auszeit. | The coach called a time-out.
+e: Sie nimmt sich eine Auszeit vom Job. | She's taking a break from her job.
+@ schulzeit
+u: Feminine noun "school days, schooldays".
+e: Wir kennen uns aus der Schulzeit. | We know each other from school.
+e: Die Schulzeit war die schönste Zeit. | School was the best time of my life.
+@ gleichzeitig
+u: Adjective/adverb "simultaneous(ly), at the same time".
+e: Alle redeten gleichzeitig. | Everyone talked at once.
+e: Er ist Vater und gleichzeitig Student. | He's a father and a student at the same time.
+@ derzeit
+u: Adverb "at present, currently" (formal).
+e: Derzeit gibt es keine freien Zimmer. | There are no rooms available at present.
+e: Die Bahn streikt derzeit. | The railway is currently on strike.
+@ derzeitig
+u: Adjective "current, present", only before nouns.
+e: Der derzeitige Preis ist zu hoch. | The current price is too high.
+e: Meine derzeitige Adresse ist in Köln. | My current address is in Cologne.
+@ zurzeit
+u: Adverb "at the moment, currently" (one word; zur Zeit + genitive = at the time of).
+e: Zurzeit ist er krank. | He's ill at the moment.
+e: Das Museum ist zurzeit geschlossen. | The museum is currently closed.
+@ zeitpunkt
+u: Masculine noun "point in time, moment". "Zum jetzigen Zeitpunkt" = at this point.
+e: Zu diesem Zeitpunkt war ich nicht da. | At that point I wasn't there.
+e: Der Zeitpunkt ist perfekt. | The timing is perfect.
+@ zeitraum
+u: Masculine noun "period (of time)".
+e: Über einen Zeitraum von fünf Jahren sparten sie. | They saved over a period of five years.
+e: Im genannten Zeitraum gab es keine Unfälle. | There were no accidents in the period mentioned.
+@ zeitung
+u: Feminine noun "newspaper". "In der Zeitung stehen" = to be in the paper.
+e: Das stand gestern in der Zeitung. | That was in the paper yesterday.
+e: Liest du noch eine gedruckte Zeitung? | Do you still read a printed newspaper?
+@ zeitschrift
+u: Feminine noun "magazine, journal".
+e: Im Wartezimmer liegen Zeitschriften. | There are magazines in the waiting room.
+e: Der Artikel erschien in einer Fachzeitschrift. | The article appeared in a specialist journal.
+@ hochzeit
+u: Feminine noun "wedding" (stress on Hoch-). False friend: not "high time" (= höchste Zeit).
+e: Wir sind zu ihrer Hochzeit eingeladen. | We're invited to their wedding.
+e: Sie feiern silberne Hochzeit. | They're celebrating their silver wedding anniversary.
+@ rechtzeitig
+u: Adjective/adverb "in time, punctual(ly)".
+e: Bitte sag rechtzeitig Bescheid. | Please let me know in good time.
+e: Er kam gerade noch rechtzeitig. | He arrived just in time.
+@ freizeit
+u: Feminine noun "free time, leisure".
+e: Was machst du in deiner Freizeit? | What do you do in your free time?
+e: Ich habe kaum noch Freizeit. | I hardly have any free time any more.
+@ zeitlich
+u: Adjective/adverb "in terms of time; temporal".
+e: Zeitlich wird es knapp. | Time is going to be tight.
+e: Das ist zeitlich begrenzt. | That's for a limited time.
+@ halbzeit
+u: Feminine noun "half (of a match); half-time".
+e: In der zweiten Halbzeit fielen drei Tore. | Three goals were scored in the second half.
+e: In der Halbzeit holen wir Bier. | We'll get beer at half-time.
+@ spielzeit
+u: Feminine noun "season (theatre, sport); playing time".
+e: In der letzten Spielzeit wurde er Meister. | He won the championship last season.
+e: Die Spielzeit beträgt 90 Minuten. | The playing time is 90 minutes.
+@ zeitweise
+u: Adverb "at times, temporarily".
+e: Es regnet zeitweise. | There will be occasional rain.
+e: Er war zeitweise arbeitslos. | He was unemployed for a time.
+@ vorzeitig
+u: Adjective/adverb "early, premature(ly)".
+e: Wir mussten den Urlaub vorzeitig abbrechen. | We had to cut our holiday short.
+e: Das Baby kam vorzeitig zur Welt. | The baby was born prematurely.
+@ fruehzeitig
+u: Adjective/adverb "early, in good time".
+e: Eine frühzeitige Diagnose ist wichtig. | An early diagnosis is important.
+e: Wir haben frühzeitig gebucht. | We booked early.
+@ arbeitszeit
+u: Feminine noun "working hours, working time".
+e: Die Arbeitszeit beträgt 38 Stunden pro Woche. | Working hours are 38 a week.
+e: Während der Arbeitszeit ist privates Surfen verboten. | Private surfing is forbidden during working hours.
+@ zeitalter
+u: Neuter noun "age, era".
+e: Das Zeitalter der Dinosaurier ist lange vorbei. | The age of the dinosaurs is long gone.
+e: Im Zeitalter des Internets ist alles schneller. | In the internet age everything is faster.
+@ zeitgenoessisch
+u: Adjective "contemporary" (especially art, music).
+e: Sie sammelt zeitgenössische Fotografie. | She collects contemporary photography.
+e: Das Stück ist sehr zeitgenössisch inszeniert. | The play is staged in a very contemporary way.
+@ amtszeit
+u: Feminine noun "term of office".
+e: In ihrer Amtszeit wurde viel gebaut. | A lot was built during her term of office.
+e: Die Amtszeit des Präsidenten beträgt fünf Jahre. | The president's term of office is five years.
+@ mahlzeit
+u: Feminine noun "meal". "Mahlzeit!" is also a lunchtime greeting at work.
+e: Mahlzeit! | (lunchtime greeting) Enjoy your lunch!
+e: Nimm die Tabletten zu den Mahlzeiten. | Take the tablets with meals.
+@ zwischenzeit
+u: Feminine noun "meantime, interim". "In der Zwischenzeit" = meanwhile.
+e: In der Zwischenzeit hat sich viel verändert. | A lot has changed in the meantime.
+e: Was hast du in der Zwischenzeit gemacht? | What did you do in the meantime?
+@ uhrzeit
+u: Feminine noun "time (of day)". "Um welche Uhrzeit?" = at what time?
+e: Um welche Uhrzeit treffen wir uns? | What time are we meeting?
+e: Die Uhrzeit wird oben angezeigt. | The time is shown at the top.
+@ oeffnungszeit
+u: Feminine noun "opening hours" (mostly plural Öffnungszeiten).
+e: Die Öffnungszeiten stehen an der Tür. | The opening hours are on the door.
+e: Außerhalb der Öffnungszeiten ist geschlossen. | It's closed outside opening hours.
+@ zeitzone
+u: Feminine noun "time zone".
+e: Wir sind in einer anderen Zeitzone. | We're in a different time zone.
+e: Russland hat elf Zeitzonen. | Russia has eleven time zones.
+@ zeitgemaess
+u: Adjective "up to date, modern, in keeping with the times".
+e: Die Regeln sind nicht mehr zeitgemäß. | The rules are out of date.
+e: Wir brauchen eine zeitgemäße Lösung. | We need a modern solution.
+@ seit
+u: Preposition with the dative "since, for" (a period that continues into the present). With seit German uses the present tense where English uses the present perfect: Ich wohne seit drei Jahren hier.
+e: Ich lerne seit einem Monat Deutsch. | I've been learning German for a month.
+e: Seit wann wartest du? | How long have you been waiting?
+@ seitdem
+u: Adverb "since then" and conjunction "since" (verb at the end).
+e: Seitdem ich hier wohne, bin ich glücklich. | Since I've lived here I've been happy.
+e: Wir haben uns 2010 getroffen und sind seitdem Freunde. | We met in 2010 and have been friends since.
+@ seither
+u: Adverb "since then" (= seitdem as adverb).
+e: Seither raucht er nicht mehr. | He hasn't smoked since.
+e: Ich habe ihn seither nicht gesehen. | I haven't seen him since.
+@ zwei
+u: The number "two". On the phone or to avoid confusion with drei, Germans often say "zwo".
+e: Wir sind zu zweit. | There are two of us.
+e: Zwei Kaffee, bitte! | Two coffees, please!
+@ zweit
+u: Ordinal "second" (der zweite, am zweiten). "Zu zweit" = in twos/as a pair.
+e: Das ist mein zweiter Versuch. | That's my second attempt.
+e: Am zweiten Tag regnete es. | It rained on the second day.
+@ zweitens
+u: Adverb "secondly".
+e: Zweitens ist das Hotel zu laut. | Secondly, the hotel is too noisy.
+e: Erstens bin ich müde und zweitens hungrig. | Firstly I'm tired and secondly hungry.
+@ zweifel
+u: Masculine noun "doubt" (an + dative). "Ohne Zweifel" = without doubt; "im Zweifel" = when in doubt.
+e: Ich habe keinen Zweifel daran. | I have no doubt about it.
+e: Im Zweifel für den Angeklagten. | When in doubt, in favour of the accused.
+@ zweifeln
+u: Regular verb "to doubt" (an + dative).
+e: Zweifelst du an mir? | Do you doubt me?
+e: Er zweifelt an seinen Fähigkeiten. | He doubts his abilities.
+@ bezweifeln
+u: Regular verb "to doubt (that), to question" + accusative or dass-clause.
+e: Das bezweifle ich stark. | I very much doubt that.
+e: Niemand bezweifelt seine Ehrlichkeit. | Nobody questions his honesty.
+@ zweifellos
+u: Adverb "undoubtedly, without doubt".
+e: Sie ist zweifellos die beste Spielerin. | She's undoubtedly the best player.
+e: Das war zweifellos ein Fehler. | That was undoubtedly a mistake.
+@ zweifelhaft
+u: Adjective "doubtful, questionable, dubious".
+e: Es ist zweifelhaft, ob er kommt. | It's doubtful whether he'll come.
+e: Er hat einen zweifelhaften Ruf. | He has a dubious reputation.
+@ verzweifelt
+u: Adjective "desperate, in despair".
+e: Er suchte verzweifelt nach dem Schlüssel. | He searched desperately for the key.
+e: Sie machte einen verzweifelten Versuch. | She made a desperate attempt.
+@ verzweiflung
+u: Feminine noun "despair, desperation".
+e: Er war der Verzweiflung nahe. | He was close to despair.
+e: In ihrer Verzweiflung rief sie mich an. | In her desperation she called me.
+@ verzweifeln
+u: Regular verb with sein "to despair" (an + dative).
+e: Ich verzweifle an dieser Aufgabe. | This task is driving me to despair.
+e: Sie ist fast verzweifelt. | She almost despaired.
+@ zweig
+u: Masculine noun "branch, twig; branch (of a field, family)". "Auf keinen grünen Zweig kommen" = to get nowhere.
+e: Er kommt auf keinen grünen Zweig. | He's getting nowhere.
+e: Das ist ein Zweig der Medizin. | That's a branch of medicine.
+@ zweieinhalb
+u: Number "two and a half". Similar: dreieinhalb, viereinhalb (but anderthalb for 1.5).
+e: Das Kind ist zweieinhalb Jahre alt. | The child is two and a half.
+e: Ich habe zweieinhalb Kilo abgenommen. | I've lost two and a half kilos.
+@ zweierlei
+u: Indeclinable "two kinds of; two different things".
+e: Wissen und Können ist zweierlei. | Knowing and being able are two different things.
+e: Es gibt zweierlei Käse. | There are two kinds of cheese.
+@ zweikampf
+u: Masculine noun "duel; one-on-one (sport)".
+e: Er verlor den Zweikampf im Strafraum. | He lost the one-on-one in the penalty area.
+e: Die Wahl wird ein Zweikampf. | The election will be a two-horse race.
+@ zweistellig
+u: Adjective "two-digit, double-digit".
+e: Die Inflation ist zweistellig. | Inflation is in double digits.
+e: Gib eine zweistellige Zahl ein. | Enter a two-digit number.
+@ zwoelf
+u: The number "twelve". "Fünf vor zwölf" = the eleventh hour.
+e: Es ist fünf vor zwölf. | It's the eleventh hour.
+e: Um zwölf gibt es Mittagessen. | Lunch is at twelve.
+@ zwanzig
+u: The number "twenty". "In den Zwanzigern" = in one's twenties / in the twenties.
+e: Sie ist Anfang zwanzig. | She's in her early twenties.
+e: Das kostet zwanzig Euro. | That costs twenty euros.
+@ zwar
+u: Adverb in "zwar ..., aber ..." = admittedly/it's true ..., but ...; and "und zwar" = namely, that is.
+e: Ich komme, und zwar sofort. | I'm coming, and right away.
+e: Er ist zwar jung, aber erfahren. | He may be young, but he's experienced.
+@ zwilling
+u: Masculine noun "twin"; die Zwillinge = Gemini (zodiac).
+e: Die Zwillinge sehen gleich aus. | The twins look the same.
+e: Sie hat einen Zwillingsbruder. | She has a twin brother.
+@ einfach
+u: Adjective "simple, easy; single (ticket)". Adverb "simply, just": Das ist einfach toll!
+e: Einmal einfach nach Bonn, bitte. | A single to Bonn, please.
+e: Das ist einfach super! | That's simply great!
+@ vereinfachen
+u: Regular verb "to simplify".
+e: Kannst du das vereinfachen? | Can you simplify that?
+e: Die App vereinfacht den Alltag. | The app makes everyday life easier.
+@ vereinfachung
+u: Feminine noun "simplification".
+e: Die Vereinfachung der Steuern ist geplant. | Tax simplification is planned.
+e: Zur Vereinfachung runden wir die Zahlen. | For simplicity we'll round the numbers.
+@ einfachheit
+u: Feminine noun "simplicity". "Der Einfachheit halber" = for the sake of simplicity.
+e: Ich mag die Einfachheit des Designs. | I like the simplicity of the design.
+e: Der Einfachheit halber duzen wir uns. | For simplicity's sake let's use du.
+@ dreifach
+u: Adjective "triple, threefold". Similar: zweifach, vierfach.
+e: Er ist dreifacher Weltmeister. | He's a three-time world champion.
+e: Ich brauche das Dokument in dreifacher Kopie. | I need the document in triplicate.
+@ mehrfach
+u: Adjective/adverb "multiple, repeated(ly)".
+e: Ich habe mehrfach angerufen. | I called several times.
+e: Sie ist mehrfache Mutter. | She's a mother of several children.
+@ vielfach
+u: Adverb/adjective "often, in many cases; manifold".
+e: Das Buch wurde vielfach übersetzt. | The book has been translated many times.
+e: Vielfach fehlt das Geld. | In many cases there's no money.
+@ fach
+u: Neuter noun "subject (school); compartment, shelf; field (of expertise)" (plural Fächer). "Vom Fach sein" = to be an expert.
+e: Er ist vom Fach. | He's an expert in the field.
+e: Das Geld ist im oberen Fach. | The money is in the top compartment.
+@ fachlich
+u: Adjective/adverb "professional, technical, specialist".
+e: Wir brauchen fachliche Beratung. | We need professional advice.
+e: Fachlich ist sie sehr gut. | Professionally she's very good.
+@ gegen
+u: Preposition with the accusative "against; towards; around (time); for (medicine against)". "Gegen acht Uhr" = around eight.
+e: Ich komme gegen acht. | I'll come around eight.
+e: Hast du etwas gegen Kopfschmerzen? | Do you have something for a headache?
+@ dagegen
+u: Pronominal adverb "against it; on the other hand, by contrast". "Etwas dagegen haben" = to mind/object.
+e: Hast du etwas dagegen, wenn ich das Fenster öffne? | Do you mind if I open the window?
+e: Ich bin dagegen. | I'm against it.
+@ hingegen
+u: Adverb "on the other hand, however" (contrast).
+e: Er liebt Hunde, sie hingegen mag Katzen. | He loves dogs; she, on the other hand, likes cats.
+e: Der Norden ist kalt, der Süden hingegen warm. | The north is cold, whereas the south is warm.
+@ entgegen
+u: Preposition with the dative "contrary to" (before or after the noun); adverb "towards".
+e: Entgegen der Prognose schien die Sonne. | Contrary to the forecast, the sun shone.
+e: Er lief mir entgegen. | He ran towards me.
+@ entgegenkommen
+u: Separable verb with sein "to come towards; to accommodate, to meet halfway" (+ dative). Das Entgegenkommen = accommodation, goodwill.
+e: Wir kommen Ihnen beim Preis entgegen. | We'll meet you halfway on the price.
+e: Danke für Ihr Entgegenkommen. | Thank you for your cooperation.
+@ entgegenwirken
+u: Separable verb "to counteract, to work against" + dative.
+e: Sport wirkt Stress entgegen. | Exercise counteracts stress.
+e: Die Regierung will der Armut entgegenwirken. | The government wants to combat poverty.
+@ gegenueber
+u: Preposition with the dative "opposite; towards, with regard to" (often after a pronoun: mir gegenüber). Adverb "opposite".
+e: Er ist mir gegenüber immer freundlich. | He's always friendly towards me.
+e: Die Apotheke ist gleich gegenüber. | The chemist is just across the road.
+@ gegenueber-noun
+u: Neuter noun "person opposite, counterpart".
+e: Mein Gegenüber im Zug schlief. | The person opposite me on the train was asleep.
+e: Hör deinem Gegenüber zu! | Listen to the person you're talking to!
+@ gegenueberstehen
+u: Separable verb "to face, to be opposite; to have an attitude towards" (+ dative).
+e: Er steht der Idee skeptisch gegenüber. | He's sceptical about the idea.
+e: Im Finale stehen sich zwei Teams gegenüber. | Two teams face each other in the final.
+@ gegensatz
+u: Masculine noun "contrast, opposite". "Im Gegensatz zu" = in contrast to.
+e: Im Gegensatz zu gestern ist es heute warm. | In contrast to yesterday, it's warm today.
+e: Gegensätze ziehen sich an. | Opposites attract.
+@ gegenteil
+u: Neuter noun "opposite, contrary". "Im Gegenteil" = on the contrary.
+e: Ich bin nicht müde, im Gegenteil! | I'm not tired, quite the opposite!
+e: Er tut immer das Gegenteil. | He always does the opposite.
+@ gegenseitig
+u: Adjective/adverb "mutual(ly), each other".
+e: Sie haben gegenseitiges Vertrauen. | They have mutual trust.
+e: Die Kinder beschuldigen sich gegenseitig. | The children blame each other.
+@ gegenstand
+u: Masculine noun "object, item; subject (of discussion)".
+e: Gefährliche Gegenstände sind verboten. | Dangerous items are prohibited.
+e: Gegenstand der Debatte ist die Steuer. | The subject of the debate is the tax.
+@ gegenwart
+u: Feminine noun "present (time); presence". "In Gegenwart von" = in the presence of.
+e: Er lebt nur in der Gegenwart. | He lives only in the present.
+e: In ihrer Gegenwart ist er nervös. | He's nervous in her presence.
+@ gegenwaertig
+u: Adjective/adverb "current(ly), present".
+e: Gegenwärtig arbeitet sie in Paris. | She's currently working in Paris.
+e: Die gegenwärtige Lage ist stabil. | The present situation is stable.
+@ gegend
+u: Feminine noun "area, region, neighbourhood". "In der Gegend" = around here.
+e: Kennst du dich in der Gegend aus? | Do you know your way around here?
+e: Wir wohnen in einer ruhigen Gegend. | We live in a quiet area.
+@ gegenzug
+u: Masculine noun only in "im Gegenzug" = in return.
+e: Im Gegenzug bekommt er ein Zimmer. | In return he gets a room.
+e: Was bekomme ich im Gegenzug? | What do I get in return?
+@ gegenleistung
+u: Feminine noun "something in return, consideration".
+e: Als Gegenleistung koche ich für dich. | In return I'll cook for you.
+e: Er verlangt keine Gegenleistung. | He asks for nothing in return.
+@ gegner
+u: Masculine noun "opponent, enemy" (feminine Gegnerin). "Gegner von" = opponent of.
+e: Er ist ein Gegner der Atomkraft. | He's an opponent of nuclear power.
+e: Wir dürfen den Gegner nicht unterschätzen. | We mustn't underestimate the opponent.
+@ gegnerisch
+u: Adjective "opposing, of the opponent".
+e: Die gegnerische Mannschaft war stärker. | The opposing team was stronger.
+e: Er spielte den Ball in die gegnerische Hälfte. | He played the ball into the opponents' half.
+@ ab
+u: Preposition with the dative "from" (time, place, amount): ab Montag, ab 18 Jahren. Adverb "off" (Der Knopf ist ab). "Ab und zu" = now and then. Separable prefix: abfahren, abholen.
+e: Ab und zu gehe ich ins Kino. | I go to the cinema now and then.
+e: Der Zug fährt ab Gleis 3. | The train leaves from platform 3.
+@ abwaerts
+u: Adverb "downwards, downhill". "Es geht abwärts" = things are going downhill.
+e: Der Weg führt abwärts zum See. | The path leads down to the lake.
+e: Mit der Firma geht es abwärts. | The company is going downhill.
+@ stehen
+u: Irregular verb "to stand; to be (written)": stand, hat (S. Germ. ist) gestanden. "Wie steht es?" = what's the score?; "Das steht dir" = that suits you; "Was steht in der Zeitung?" = what's in the paper?
+e: Das Kleid steht dir gut. | The dress suits you.
+e: Wie steht es? Zwei zu eins. | What's the score? Two-one.
+@ verstehen
+u: Inseparable irregular verb "to understand" (verstand, verstanden). "Sich gut verstehen mit" = to get on well with; "Das versteht sich von selbst" = that goes without saying.
+e: Ich verstehe mich gut mit meiner Schwester. | I get on well with my sister.
+e: Haben Sie das verstanden? | Did you understand that?
+@ einverstanden
+u: Adjective "in agreement": "einverstanden sein mit" = to agree with/to. Alone: "Einverstanden!" = agreed!
+e: Einverstanden! | Agreed!
+e: Ich bin mit dem Preis nicht einverstanden. | I don't agree with the price.
+@ einverstaendnis
+u: Neuter noun "consent, agreement".
+e: Im gegenseitigen Einverständnis haben sie sich getrennt. | They separated by mutual agreement.
+e: Ohne mein Einverständnis darfst du das nicht. | You can't do that without my consent.
+@ verstaendnis
+u: Neuter noun "understanding, sympathy; comprehension" (für + accusative).
+e: Ich habe kein Verständnis für so etwas. | I have no sympathy for that sort of thing.
+e: Für das Verständnis ist das wichtig. | That's important for comprehension.
+@ verstaendlich
+u: Adjective "understandable, comprehensible; clear".
+e: Er spricht klar und verständlich. | He speaks clearly and intelligibly.
+e: Es ist verständlich, dass du sauer bist. | It's understandable that you're annoyed.
+@ verstand
+u: Masculine noun "mind, reason, intellect".
+e: Er hat einen scharfen Verstand. | He has a sharp mind.
+e: Das geht über meinen Verstand. | That's beyond me.
+@ missverstehen
+u: Inseparable irregular verb "to misunderstand" (missverstand, missverstanden).
+e: Versteh mich nicht falsch, ich will dich nicht missverstehen. | Don't get me wrong, I don't want to misunderstand you.
+e: Der Satz wird leicht missverstanden. | The sentence is easily misunderstood.
+@ missverstaendnis
+u: Neuter noun "misunderstanding".
+e: Um Missverständnisse zu vermeiden, schreibe ich es auf. | To avoid misunderstandings I'll write it down.
+e: Es gab ein Missverständnis bei der Buchung. | There was a misunderstanding with the booking.
+@ bestehen
+u: Inseparable irregular verb "to pass (an exam); to exist"; "bestehen aus" = to consist of; "bestehen auf" = to insist on.
+e: Das Team besteht aus fünf Leuten. | The team consists of five people.
+e: Ich bestehe darauf. | I insist.
+@ bestehend
+u: Adjective "existing, current".
+e: Die bestehenden Verträge bleiben gültig. | Existing contracts remain valid.
+e: Wir verbessern das bestehende System. | We're improving the existing system.
+@ bestand
+u: Masculine noun "stock, inventory; existence, continuance". "Bestand haben" = to last.
+e: Die Ware ist nicht mehr im Bestand. | The item is no longer in stock.
+e: Ihre Liebe hatte keinen Bestand. | Their love didn't last.
+@ bestandteil
+u: Masculine noun "component, part, ingredient".
+e: Das ist ein fester Bestandteil des Programms. | That's an integral part of the programme.
+e: Die Bestandteile stehen auf der Packung. | The ingredients are on the packet.
+@ bestaendig
+u: Adjective "constant, stable, lasting; resistant (to)".
+e: Das Material ist hitzebeständig. | The material is heat-resistant.
+e: Er ist ein beständiger Freund. | He's a steadfast friend.
+@ entstehen
+u: Inseparable irregular verb with sein "to arise, to come into being, to be created".
+e: Hier entsteht ein neues Wohngebiet. | A new housing area is being built here.
+e: Es entstanden hohe Kosten. | High costs were incurred.
+@ entstehung
+u: Feminine noun "origin, formation, creation".
+e: Die Entstehung des Lebens ist ein Rätsel. | The origin of life is a mystery.
+e: Er erzählt die Entstehung des Songs. | He tells how the song came about.
+@ aufstehen
+u: Separable irregular verb with sein "to get up, to stand up".
+e: Steh bitte auf, wenn der Lehrer kommt. | Please stand up when the teacher comes.
+e: Am Sonntag stehe ich spät auf. | On Sundays I get up late.
+@ aufstand
+u: Masculine noun "uprising, revolt".
+e: Der Aufstand begann in der Hauptstadt. | The uprising began in the capital.
+e: Es kam zu einem Aufstand der Bauern. | There was a peasants' revolt.
+@ gestehen
+u: Inseparable irregular verb "to confess, to admit".
+e: Der Angeklagte hat gestanden. | The defendant has confessed.
+e: Ich gestehe, ich habe keine Ahnung. | I admit I have no idea.
+@ gestaendnis
+u: Neuter noun "confession".
+e: Er widerrief sein Geständnis. | He retracted his confession.
+e: Ich muss dir ein Geständnis machen. | I have a confession to make.
+@ ueberstehen
+u: Inseparable irregular verb "to get through, to survive".
+e: Er hat die Operation gut überstanden. | He came through the operation well.
+e: Das Schlimmste ist überstanden. | The worst is over.
+@ bevorstehen
+u: Separable verb "to be imminent, to lie ahead" (+ dative).
+e: Die Wahlen stehen kurz bevor. | The elections are just around the corner.
+e: Was steht uns noch bevor? | What's still in store for us?
+@ anstehen
+u: Separable verb "to queue, to stand in line; to be pending/due".
+e: Was steht heute an? | What's on today?
+e: Vor dem Museum muss man anstehen. | You have to queue outside the museum.
+@ zustehen
+u: Separable verb "to be entitled to" (+ dative: Das steht dir zu = you're entitled to it).
+e: Das Geld steht ihr zu. | She's entitled to the money.
+e: Es steht dir nicht zu, mich zu kritisieren. | It's not your place to criticise me.
+@ eingestehen
+u: Separable irregular verb "to admit, to concede" (often reflexive dative: sich etwas eingestehen).
+e: Er gestand seinen Fehler ein. | He admitted his mistake.
+e: Ich muss mir eingestehen, dass ich Angst habe. | I have to admit to myself that I'm afraid.
+@ zugestehen
+u: Separable irregular verb "to grant, to concede" (dative + accusative).
+e: Man muss ihr zugestehen, dass sie fleißig ist. | You have to grant that she's hard-working.
+e: Sie gestanden ihm mehr Zeit zu. | They granted him more time.
+@ auferstehung
+u: Feminine noun "resurrection".
+e: Christen glauben an die Auferstehung. | Christians believe in the resurrection.
+e: Die Partei feiert eine Auferstehung. | The party is making a comeback.
+@ stand
+u: Masculine noun "stand, stall; state, level; status". "Auf dem neuesten Stand" = up to date; "im Stand" = stationary.
+e: Die Software ist auf dem neuesten Stand. | The software is up to date.
+e: Wie ist der Stand der Dinge? | What's the state of affairs?
+@ zustand
+u: Masculine noun "condition, state" (plural Zustände = conditions).
+e: In diesem Zustand kannst du nicht fahren. | You can't drive in this state.
+e: Hier herrschen chaotische Zustände. | Conditions here are chaotic.
+@ zustande
+u: Adverb in "zustande kommen" (to come about) and "zustande bringen" (to bring about). Also spelled zu Stande.
+e: Wie ist der Vertrag zustande gekommen? | How did the contract come about?
+e: Er hat nichts zustande gebracht. | He didn't achieve anything.
+@ ausnahmezustand
+u: Masculine noun "state of emergency".
+e: In der Stadt herrscht Ausnahmezustand. | The city is in a state of emergency.
+e: Während der Messe ist hier Ausnahmezustand. | During the trade fair it's chaos here.
+@ zustaendig
+u: Adjective "responsible, in charge, competent" (für + accusative).
+e: Wer ist für die Kasse zuständig? | Who's in charge of the till?
+e: Wenden Sie sich an das zuständige Amt. | Contact the relevant office.
+@ umstand
+u: Masculine noun "circumstance, fact"; plural Umstände = fuss. "Unter Umständen" = possibly; "Machen Sie keine Umstände!" = don't go to any trouble!
+e: Machen Sie sich bitte keine Umstände! | Please don't go to any trouble!
+e: Unter Umständen dauert es länger. | It may take longer.
+@ umstaendlich
+u: Adjective "complicated, cumbersome, long-winded".
+e: Er erklärt alles sehr umständlich. | He explains everything in a very long-winded way.
+e: Die Anreise ist ziemlich umständlich. | Getting there is quite complicated.
+@ abstand
+u: Masculine noun "distance, gap; interval". "Mit Abstand" = by far; "Abstand halten" = to keep one's distance.
+e: Sie ist mit Abstand die Beste. | She's by far the best.
+e: In regelmäßigen Abständen kommt ein Bus. | A bus comes at regular intervals.
+@ anstand
+u: Masculine noun "decency, propriety".
+e: Das ist eine Frage des Anstands. | It's a question of decency.
+e: Mit Anstand verlieren ist auch eine Kunst. | Losing gracefully is an art too.
+@ anstaendig
+u: Adjective "decent, respectable; proper, considerable (coll.)".
+e: Benimm dich anständig! | Behave yourself!
+e: Ich brauche ein anständiges Frühstück. | I need a proper breakfast.
+@ vorstand
+u: Masculine noun "board (of directors), executive committee; chairman".
+e: Sie sitzt im Vorstand der Firma. | She's on the company's board.
+e: Der Vorstand hat die Pläne genehmigt. | The board has approved the plans.
+@ staendig
+u: Adjective/adverb "constant(ly), permanent".
+e: Sie hat ständig Kopfschmerzen. | She constantly has headaches.
+e: Er hat einen ständigen Wohnsitz in Wien. | He has a permanent residence in Vienna.
+@ vollstaendig
+u: Adjective/adverb "complete(ly), full".
+e: Bitte füllen Sie das Formular vollständig aus. | Please fill in the form completely.
+e: Das Haus ist vollständig renoviert. | The house is completely renovated.
+@ stillstand
+u: Masculine noun "standstill, stagnation".
+e: Stillstand ist Rückschritt. | Standing still means going backwards.
+e: Die Gespräche sind zum Stillstand gekommen. | The talks have come to a standstill.
+@ wohlstand
+u: Masculine noun "prosperity, affluence".
+e: Der Wohlstand ist ungleich verteilt. | Prosperity is unevenly distributed.
+e: Sie leben in großem Wohlstand. | They live in great affluence.
+@ ausstattung
+u: Feminine noun "equipment, furnishings, features".
+e: Das Auto hat eine gute Ausstattung. | The car is well equipped.
+e: Die Ausstattung der Schule ist veraltet. | The school's equipment is outdated.
+@ stelle
+u: Feminine noun "place, spot; job, position; passage (in a text)". "An deiner Stelle" = if I were you; "auf der Stelle" = immediately; "eine Stelle suchen" = to look for a job.
+e: Sie hat eine neue Stelle gefunden. | She's found a new job.
+e: Komm auf der Stelle her! | Come here this instant!
+@ weit
+u: Adjective/adverb "far; wide; loose (clothes)". "Bei weitem" = by far; "so weit" = ready, at that point; "weit weg" = far away.
+e: Wohnst du weit weg? | Do you live far away?
+e: Die Hose ist mir zu weit. | The trousers are too loose for me.
+@ weiter
+u: Adverb "further; on, onwards" (continuation): weiterlesen, weitermachen. "Und so weiter (usw.)" = and so on; "ohne weiteres" = easily.
+e: Und was passiert dann weiter? | And what happens next?
+e: Das geht nicht ohne weiteres. | That's not so easy.
+@ weiterhin
+u: Adverb "still, further, in future; furthermore".
+e: Wir wünschen Ihnen weiterhin viel Erfolg. | We wish you continued success.
+e: Er arbeitet weiterhin halbtags. | He continues to work part-time.
+@ weltweit
+u: Adjective/adverb "worldwide, global".
+e: Das ist ein weltweites Problem. | That's a global problem.
+e: Die Firma hat weltweit 10.000 Mitarbeiter. | The company has 10,000 employees worldwide.
+@ bundesweit
+u: Adjective/adverb "nationwide (in Germany)".
+e: Am Freitag gibt es bundesweite Streiks. | There are nationwide strikes on Friday.
+e: Die Aktion läuft bundesweit. | The campaign runs nationwide.
+@ erweitern
+u: Regular verb "to expand, to extend, to broaden".
+e: Reisen erweitert den Horizont. | Travel broadens the mind.
+e: Der Laden hat sein Sortiment erweitert. | The shop has expanded its range.
+@ erweiterung
+u: Feminine noun "extension, expansion, enlargement".
+e: Die Erweiterung der EU war 2004. | The EU enlargement was in 2004.
+e: Für die App gibt es eine Erweiterung. | There's an extension for the app.
+@ weitgehend
+u: Adjective/adverb "largely, extensive(ly)".
+e: Die Frage ist weitgehend geklärt. | The question has largely been resolved.
+e: Sie haben weitgehende Rechte. | They have extensive rights.
+@ weite
+u: Feminine noun "expanse, distance; width (clothes)". "In die Weite" = into the distance.
+e: Er blickte in die Weite. | He gazed into the distance.
+e: Die Hose hat die richtige Weite. | The trousers are the right width.
+@ weitaus
+u: Adverb "far, by far" (with comparatives and superlatives).
+e: Das war weitaus schwieriger als gedacht. | That was far harder than expected.
+e: Sie ist die weitaus beste Kandidatin. | She's by far the best candidate.
+@ weitergehen
+u: Separable verb with sein "to go on, to continue, to walk on".
+e: Bitte gehen Sie weiter! | Please move along!
+e: Wie geht die Geschichte weiter? | How does the story continue?
+@ weiterbildung
+u: Feminine noun "further training, continuing education".
+e: Sie macht eine Weiterbildung zur Managerin. | She's doing further training to become a manager.
+e: Weiterbildung ist wichtig im Beruf. | Continuing education is important in your career.
+@ reichweite
+u: Feminine noun "range, reach". "In Reichweite" = within reach.
+e: Das Elektroauto hat eine Reichweite von 400 km. | The electric car has a range of 400 km.
+e: Der Sieg ist in Reichweite. | Victory is within reach.
+@ weiterentwickeln
+u: Separable verb "to develop further"; sich weiterentwickeln = to evolve, to develop.
+e: Er hat sich persönlich weiterentwickelt. | He has grown as a person.
+e: Die Technik wird ständig weiterentwickelt. | The technology is constantly being developed.
+@ weiterentwicklung
+u: Feminine noun "further development".
+e: Wir investieren in die Weiterentwicklung. | We're investing in further development.
+e: Das Modell ist eine Weiterentwicklung des alten. | The model is a further development of the old one.
+@ weiterleiten
+u: Separable verb "to forward, to pass on".
+e: Ich habe deine Nachricht an den Chef weitergeleitet. | I forwarded your message to the boss.
+e: Bitte leiten Sie den Anruf weiter. | Please put the call through.
+@ weiterfuehren
+u: Separable verb "to continue, to carry on; to lead further". Weiterführende Schule = secondary school.
+e: Das führt uns nicht weiter. | That doesn't get us anywhere.
+e: Die Gespräche werden morgen weitergeführt. | The talks will continue tomorrow.
+@ inwieweit
+u: Question word / conjunction "to what extent, how far" (verb at the end in indirect questions).
+e: Inwieweit stimmt das? | To what extent is that true?
+e: Wir prüfen, inwieweit das möglich ist. | We're checking to what extent that's possible.

@@ -1,0 +1,216 @@
+#- Ich, Von, Es, Für, Sie, Er, Bei, Wie, Aber, Aus, Du, Wenn, Oder, Man, Haben, Habe, Sein, Mehr, Ja, Jetzt, nich, Jetz, garnicht, nichtmal, immernoch, Garnichts, Können, voralle, wenns, finds, scho, Gehen, Danny, Alexander, Hussein, Nicholas, Werder, Schumacher, Wehrmacht, machine, Neuwied, Meiningen, ladies, studies, School, Scholz, Scholl, Schott, Valley, Challenge, Faber, Zimmermann, Araber, gallen, hallen, fussballer, Jahrbuch, meinungsäusserung, Hierarchie, marschiert, zurechtzimmern, jährigen, Habe, Bildungseinrichtung, Ohnmacht
+# root=der | theme=Básicos y gramática
+der|x|the (masculine definite article); who/which|**Der** Hund schläft unter dem Tisch.|The dog is sleeping under the table.|🐕
+dieser|pron|this, this one|**Dieser** Film ist wirklich spannend.|This film is really exciting.|👉
+jener|pron|that, that one (formal)|In **jener** Zeit gab es noch keine Handys.|At that time there were no mobile phones yet.|
+derselbe|pron|the same (one)|Wir wohnen in **derselben** Straße.|We live on the same street.|
+# root=ein | theme=Básicos y gramática
+ein|x|a, an; one|Ich habe **einen** Bruder und zwei Schwestern.|I have one brother and two sisters.|☝️
+eins|num|one|Es ist **eins** zu null für Bayern.|It's one-nil to Bayern.|1️⃣
+einzeln|adj|single, individual|Die Teile kann man auch **einzeln** kaufen.|You can also buy the parts individually.|
+kein|x|no, not a, not any|Ich habe heute **keine** Zeit.|I have no time today.|🚫
+keinerlei|x|no ... whatsoever, no ... at all|Das hat **keinerlei** Bedeutung.|That has no significance whatsoever.|
+keineswegs|adv|by no means, not at all|Das ist **keineswegs** sicher.|That is by no means certain.|
+keinesfalls|adv|under no circumstances|Du darfst **keinesfalls** zu spät kommen.|You must under no circumstances be late.|
+irgendein|pron|some, any (at all)|Gib mir einfach **irgendein** Buch.|Just give me any book.|
+# root=und | theme=Básicos y gramática
+und|conj|and|Ich trinke Kaffee **und** esse ein Brötchen.|I drink coffee and eat a bread roll.|➕
+oder|conj|or|Möchtest du Tee **oder** Kaffee?|Would you like tea or coffee?|
+aber|conj|but|Das Hotel ist klein, **aber** sehr gemütlich.|The hotel is small but very cosy.|
+sondern|conj|but (rather), instead|Er ist nicht faul, **sondern** müde.|He is not lazy but tired.|
+denn|conj|because, for; (in questions) then|Ich bleibe zu Hause, **denn** es regnet.|I'm staying at home because it's raining.|
+# root=in | theme=Espacio y posición
+in|prep|in, into|Die Kinder spielen **im** Garten.|The children are playing in the garden.|📥
+innen|adv|inside|Von **innen** sieht das Haus größer aus.|From the inside the house looks bigger.|
+inner|adj|inner, internal|Sie hat eine starke **innere** Ruhe.|She has a strong inner calm.|
+innerhalb|prep|within, inside|Bitte antworten Sie **innerhalb** einer Woche.|Please reply within a week.|
+drinnen|adv|inside, indoors|Bei dem Wetter bleiben wir lieber **drinnen**.|In this weather we'd rather stay indoors.|🏠
+hinein|adv|in, into (away from speaker)|Wir gehen jetzt ins Haus **hinein**.|We're going into the house now.|
+herein|adv|in (towards speaker)|**Herein**, die Tür ist offen!|Come in, the door is open!|🚪
+das Inland|n|home country, interior|Die Preise im **Inland** sind gestiegen.|Prices at home have risen.|
+# root=ich | theme=Básicos y gramática
+ich|pron|I|**Ich** komme aus Spanien.|I come from Spain.|🙋
+mein|pron|my|Das ist **mein** Fahrrad.|That is my bike.|
+meinerseits|adv|for my part|Ganz **meinerseits**, es war mir ein Vergnügen.|The pleasure was all mine.|
+meinetwegen|adv|for all I care; because of me|**Meinetwegen** kannst du heute Abend ausgehen.|As far as I'm concerned you can go out tonight.|🤷
+# root=du | theme=Básicos y gramática
+du|pron|you (informal singular)|Kommst **du** heute Abend mit?|Are you coming along tonight?|🫵
+dein|pron|your (informal singular)|Ist das **dein** Schlüssel?|Is that your key?|
+duzen|v|to address someone with "du"|In unserer Firma **duzen** sich alle.|In our company everyone uses first names.|
+# root=er | theme=Básicos y gramática
+er|pron|he, it (masculine)|**Er** arbeitet in einer Bank.|He works in a bank.|👨
+sie|pron|she; they; (Sie) you (formal)|**Sie** wohnt seit zwei Jahren in Köln.|She has been living in Cologne for two years.|👩
+es|pron|it|**Es** regnet schon den ganzen Tag.|It has been raining all day.|
+sein|pron|his, its|Er sucht **seine** Brille.|He's looking for his glasses.|
+das Dasein|n|existence|Er fristet ein trauriges **Dasein**.|He leads a sad existence.|
+ihr|pron|you (plural informal); her; their|Habt **ihr** schon gegessen?|Have you (all) eaten yet?|
+siezen|v|to address someone with "Sie"|Den Chef **siezt** man in Deutschland meistens.|In Germany you usually address the boss formally.|
+seinerseits|adv|for his part|Er hat **seinerseits** nichts dazu gesagt.|For his part, he said nothing about it.|
+seinerzeit|adv|at that time, back then|**Seinerzeit** war das eine große Sensation.|Back then that was a great sensation.|
+# root=wir | theme=Básicos y gramática
+wir|pron|we|**Wir** fahren morgen ans Meer.|We're going to the sea tomorrow.|👥
+unser|pron|our|**Unsere** Wohnung liegt im dritten Stock.|Our flat is on the third floor.|
+euer|pron|your (plural informal)|Wo ist **euer** Auto?|Where is your car?|
+# root=sich | theme=Básicos y gramática
+sich|pron|oneself, himself, herself, themselves|Er wäscht **sich** jeden Morgen kalt.|He washes himself with cold water every morning.|🪞
+selbst|pron|oneself; even|Das habe ich **selbst** gekocht.|I cooked that myself.|
+selbständig|adj|independent; self-employed|Sie ist seit drei Jahren **selbständig**.|She has been self-employed for three years.|
+die Selbständigkeit|n|independence|Kinder lernen **Selbständigkeit**.|Children learn independence.|
+selber|pron|oneself (colloquial)|Mach es doch **selber**!|Do it yourself!|
+selbstständig|adj|independent; self-employed|Seit letztem Jahr ist sie **selbstständig**.|She has been self-employed since last year.|
+die Selbstständigkeit|n|independence, self-employment|Kinder sollen **Selbstständigkeit** lernen.|Children should learn independence.|
+selbstverständlich|adj|of course, self-evident|**Selbstverständlich** helfe ich dir.|Of course I'll help you.|
+das Selbstbewusstsein|n|self-confidence|Nach dem Kurs hatte sie mehr **Selbstbewusstsein**.|After the course she had more self-confidence.|
+selbstbewusst|adj|self-confident|Er tritt sehr **selbstbewusst** auf.|He comes across as very self-confident.|
+das Selbstvertrauen|n|self-confidence, self-trust|Lob stärkt das **Selbstvertrauen**.|Praise strengthens self-confidence.|
+der Selbstmord|n|suicide|Das Buch handelt von einem **Selbstmord**.|The book deals with a suicide.|
+# root=man | theme=Básicos y gramática
+man|pron|one, you, people (in general)|Hier darf **man** nicht rauchen.|You're not allowed to smoke here.|
+jemand|pron|someone, somebody|Hat **jemand** meine Jacke gesehen?|Has anyone seen my jacket?|🧍
+niemand|pron|nobody, no one|**Niemand** war zu Hause.|Nobody was at home.|
+jedermann|pron|everyone, everybody|Das Museum ist für **jedermann** geöffnet.|The museum is open to everyone.|
+# root=nicht | theme=Básicos y gramática
+nicht|adv|not|Ich verstehe das **nicht**.|I don't understand that.|❌
+nichts|pron|nothing|Ich habe heute noch **nichts** gegessen.|I haven't eaten anything yet today.|
+vernichten|v|to destroy, to annihilate|Das Feuer hat den Wald **vernichtet**.|The fire destroyed the forest.|🔥
+die Vernichtung|n|destruction, extermination|Die **Vernichtung** der Ernte war eine Katastrophe.|The destruction of the harvest was a disaster.|
+nichtsdestotrotz|adv|nevertheless|Es war kalt, **nichtsdestotrotz** gingen wir schwimmen.|It was cold; nevertheless we went swimming.|
+der Nichtraucher|n|non-smoker|Ich bin seit fünf Jahren **Nichtraucher**.|I've been a non-smoker for five years.|🚭
+mitnichten|adv|by no means|Das ist **mitnichten** die ganze Wahrheit.|That is by no means the whole truth.|
+# root=zu | theme=Básicos y gramática
+zu|prep|to; too; closed|Ich gehe jetzt **zu** meiner Oma.|I'm going to my grandma's now.|
+zum|prep|to the (zu dem)|Wir gehen **zum** Bahnhof.|We're walking to the station.|
+zur|prep|to the (zu der)|Sie fährt jeden Tag **zur** Arbeit.|She drives to work every day.|
+dazu|adv|in addition, for that, to it|Möchtest du Milch **dazu**?|Would you like milk with it?|
+zuerst|adv|first, at first|**Zuerst** lese ich die Zeitung.|First I read the newspaper.|1️⃣
+zuletzt|adv|last, finally; most recently|Wann hast du ihn **zuletzt** gesehen?|When did you last see him?|
+zusammen|adv|together|Wir kochen heute Abend **zusammen**.|We're cooking together tonight.|🤝
+der Zusammenhang|n|connection, context|Ich sehe keinen **Zusammenhang** zwischen den beiden Fällen.|I don't see any connection between the two cases.|🔗
+die Zusammenarbeit|n|cooperation, collaboration|Danke für die gute **Zusammenarbeit**!|Thanks for the good cooperation!|
+zusammenarbeiten|v|to work together, to cooperate|Die beiden Firmen **arbeiten** eng **zusammen**.|The two companies work closely together.|
+zusätzlich|adj|additional, extra|Für das Gepäck zahlt man **zusätzlich** 20 Euro.|You pay an additional 20 euros for luggage.|➕
+der Zusatz|n|addition, additive|Dieser Saft ist ohne **Zusätze**.|This juice has no additives.|
+zuvor|adv|before, previously|Das hatte ich nie **zuvor** gesehen.|I had never seen that before.|
+zurück|adv|back|Ich bin um sechs Uhr **zurück**.|I'll be back at six o'clock.|↩️
+# root=von | theme=Básicos y gramática
+von|prep|from; of; by|Das ist ein Geschenk **von** meiner Mutter.|That's a present from my mother.|
+vom|prep|from the, of the (von dem)|Er kommt gerade **vom** Arzt.|He's just come from the doctor's.|
+davon|adv|of it, from it, about it|Ich habe **davon** nichts gewusst.|I didn't know anything about it.|
+# root=mit | theme=Básicos y gramática
+mit|prep|with|Ich fahre **mit** dem Bus zur Arbeit.|I take the bus to work.|
+damit|adv|with it; so that|**Damit** kann ich nichts anfangen.|I can't do anything with that.|
+miteinander|adv|with each other, together|Die Nachbarn reden kaum **miteinander**.|The neighbours hardly talk to each other.|
+das Miteinander|n|togetherness, living together|Ein gutes **Miteinander** ist uns wichtig.|Getting along well together is important to us.|
+mittels|prep|by means of|Die Tür öffnet man **mittels** einer Karte.|You open the door by means of a card.|
+# root=auf | theme=Espacio y posición
+auf|prep|on, onto; open|Das Buch liegt **auf** dem Tisch.|The book is lying on the table.|⬆️
+darauf|adv|on it; to it|Ich freue mich schon **darauf**.|I'm already looking forward to it.|
+hinauf|adv|up (away from speaker)|Wir sind den Berg **hinauf** gelaufen.|We walked up the mountain.|
+herauf|adv|up (towards speaker)|Komm **herauf**, die Aussicht ist toll!|Come up, the view is great!|
+aufwärts|adv|upwards|Mit der Firma geht es wieder **aufwärts**.|Things are looking up again for the company.|📈
+# root=für | theme=Básicos y gramática
+für|prep|for|Diese Blumen sind **für** dich.|These flowers are for you.|💐
+dafür|adv|for it; in favour of it|Ich bin **dafür**, dass wir früher anfangen.|I'm in favour of starting earlier.|
+wofür|adv|what for, for what|**Wofür** brauchst du so viel Geld?|What do you need so much money for?|
+# root=an | theme=Espacio y posición
+an|prep|at, on (vertical surface); to|Das Bild hängt **an** der Wand.|The picture is hanging on the wall.|🖼️
+am|prep|at the, on the (an dem)|Wir treffen uns **am** Montag.|We'll meet on Monday.|
+daran|adv|of it, on it, about it|Ich denke oft **daran**.|I often think about it.|
+heran|adv|up to, near (towards)|Die Kinder kamen langsam **heran**.|The children slowly came closer.|
+# root=als | theme=Básicos y gramática
+als|conj|than; as; when (past)|Er ist größer **als** sein Vater.|He is taller than his father.|
+also|adv|so, therefore, well|Es regnet, **also** bleiben wir hier.|It's raining, so we'll stay here.|
+# root=dass | theme=Básicos y gramática
+dass|conj|that|Ich glaube, **dass** er recht hat.|I believe that he's right.|
+sodass|conj|so that|Es war laut, **sodass** niemand schlafen konnte.|It was loud, so that nobody could sleep.|
+# root=so | theme=Básicos y gramática
+so|adv|so, like this, thus|Mach es bitte **so** wie ich.|Please do it like I do.|
+sogar|adv|even|Er hat **sogar** einen Kuchen gebacken.|He even baked a cake.|
+sofort|adv|immediately, at once|Komm bitte **sofort** her!|Please come here at once!|⚡
+soeben|adv|just (now)|Der Zug ist **soeben** angekommen.|The train has just arrived.|
+sowie|conj|as well as; as soon as|Wir brauchen Mehl, Zucker **sowie** Eier.|We need flour, sugar and eggs.|
+sowohl|conj|both (... and)|Sie spricht **sowohl** Deutsch als auch Englisch.|She speaks both German and English.|
+sonst|adv|otherwise, else|Beeil dich, **sonst** verpasst du den Bus.|Hurry up, otherwise you'll miss the bus.|
+sozusagen|adv|so to speak|Er ist **sozusagen** der Chef hier.|He's the boss here, so to speak.|
+soweit|adv|as far as; ready|**Soweit** ich weiß, ist er krank.|As far as I know he's ill.|
+solange|conj|as long as|Du kannst bleiben, **solange** du willst.|You can stay as long as you like.|
+sobald|conj|as soon as|Ruf mich an, **sobald** du ankommst.|Call me as soon as you arrive.|
+ebenso|adv|just as, likewise|Sie ist **ebenso** klug wie ihre Schwester.|She is just as clever as her sister.|
+umso|adv|all the more, the more|Je früher, **umso** besser.|The sooner the better.|
+solch|pron|such|**Solche** Fehler passieren jedem.|Such mistakes happen to everyone.|
+# root=bei | theme=Básicos y gramática
+bei|prep|at, near, with (someone's place)|Ich wohne noch **bei** meinen Eltern.|I still live with my parents.|
+beim|prep|at the, while (bei dem)|**Beim** Kochen höre ich gern Musik.|I like listening to music while cooking.|
+dabei|adv|with it, present; in doing so|Ich war gestern nicht **dabei**.|I wasn't there yesterday.|
+nebenbei|adv|on the side, incidentally|Sie studiert und arbeitet **nebenbei**.|She studies and works on the side.|
+vorbei|adv|past, over|Der Sommer ist schon **vorbei**.|Summer is already over.|
+# root=wie | theme=Básicos y gramática
+wie|adv|how; like, as|**Wie** geht es dir?|How are you?|❓
+wieso|adv|why, how come|**Wieso** bist du so spät?|Why are you so late?|
+wieviel|adv|how much (also: wie viel)|**Wie viel** kostet das?|How much does that cost?|
+# root=aus | theme=Espacio y posición
+aus|prep|from, out of; over, off|Sie kommt **aus** Italien.|She comes from Italy.|
+draußen|adv|outside|Die Kinder spielen **draußen**.|The children are playing outside.|🌳
+außen|adv|outside, on the outside|Die Tür lässt sich nur von **außen** öffnen.|The door can only be opened from the outside.|
+außer|prep|except, apart from; out of|Alle **außer** Tom waren da.|Everyone except Tom was there.|
+außerdem|adv|besides, moreover|**Außerdem** ist das Zimmer zu teuer.|Besides, the room is too expensive.|
+außerhalb|prep|outside (of)|Wir wohnen **außerhalb** der Stadt.|We live outside the city.|
+äußern|v|to express, to voice|Er wollte sich dazu nicht **äußern**.|He didn't want to comment on it.|
+die Äußerung|n|remark, statement|Seine **Äußerung** hat viele geärgert.|His remark annoyed many people.|
+äußerst|adv|extremely|Das ist **äußerst** wichtig.|That's extremely important.|
+äußerlich|adj|external, outward|**Äußerlich** sah er ruhig aus.|Outwardly he looked calm.|
+äußere|adj|outer, external|Die **äußere** Schicht ist hart.|The outer layer is hard.|
+außergewöhnlich|adj|extraordinary, unusual|Sie hat ein **außergewöhnliches** Talent.|She has an extraordinary talent.|
+das Ausland|n|foreign countries, abroad|Sie hat ein Jahr im **Ausland** studiert.|She studied abroad for a year.|🌍
+der Ausländer|n|foreigner|Viele **Ausländer** leben in dieser Stadt.|Many foreigners live in this city.|
+die Ausländerbehörde|n|immigration office|Ich habe einen Termin bei der **Ausländerbehörde**.|I have an appointment at the immigration office.|
+ausländisch|adj|foreign|Er fährt ein **ausländisches** Auto.|He drives a foreign car.|
+hinaus|adv|out (away from speaker)|Geh bitte **hinaus**, ich muss telefonieren.|Please go out, I have to make a phone call.|
+heraus|adv|out (towards speaker)|Komm sofort da **heraus**!|Come out of there right now!|
+# root=nach | theme=Básicos y gramática
+nach|prep|after; to (cities, countries); according to|**Nach** dem Essen gehen wir spazieren.|After the meal we'll go for a walk.|
+danach|adv|afterwards, after that|Erst arbeiten wir, **danach** gehen wir essen.|First we work, afterwards we go out to eat.|
+nachdem|conj|after (conjunction)|**Nachdem** er gegessen hatte, schlief er ein.|After he had eaten, he fell asleep.|
+demnach|adv|accordingly, therefore|**Demnach** müssen wir länger warten.|Accordingly we have to wait longer.|
+nachher|adv|afterwards, later|Ich rufe dich **nachher** an.|I'll call you later.|
+wonach|adv|what for, after what|**Wonach** suchst du?|What are you looking for?|
+der Nachteil|n|disadvantage|Der größte **Nachteil** ist der Preis.|The biggest disadvantage is the price.|➖
+nachträglich|adj|belated, subsequent|**Nachträglich** alles Gute zum Geburtstag!|Belated happy birthday!|
+nachhaltig|adj|sustainable, lasting|Wir wollen **nachhaltig** einkaufen.|We want to shop sustainably.|♻️
+die Nachhaltigkeit|n|sustainability|**Nachhaltigkeit** ist ein großes Thema.|Sustainability is a big topic.|
+der Nachbar|n|neighbour|Unser **Nachbar** hat einen großen Hund.|Our neighbour has a big dog.|🏘️
+das Nachbarland|n|neighbouring country|Österreich ist ein **Nachbarland**.|Austria is a neighbouring country.|
+die Nachbarin|n|neighbour (female)|Meine **Nachbarin** gießt die Blumen.|My neighbour waters the plants.|
+die Nachbarschaft|n|neighbourhood|In der **Nachbarschaft** gibt es einen Bäcker.|There's a bakery in the neighbourhood.|
+nachdenken|v|to think about, to reflect|Ich muss darüber **nachdenken**.|I have to think about it.|🤔
+nachdenklich|adj|thoughtful, pensive|Er wirkt **nachdenklich**.|He seems pensive.|
+die Nachfrage|n|demand; inquiry|Die **Nachfrage** nach Elektroautos steigt.|Demand for electric cars is rising.|
+der Nachfolger|n|successor|Wer wird sein **Nachfolger**?|Who will be his successor?|
+nachfolgend|adj|following, subsequent|Die **nachfolgenden** Seiten sind leer.|The following pages are blank.|
+nachweisen|v|to prove, to detect|Man konnte ihm nichts **nachweisen**.|Nothing could be proved against him.|
+der Nachweis|n|proof, evidence|Bitte bringen Sie einen **Nachweis** mit.|Please bring proof with you.|
+der Nachwuchs|n|offspring; young talent|Der Verein sucht **Nachwuchs**.|The club is looking for young talent.|
+nachkommen|v|to follow later; to comply with|Geht schon vor, ich **komme** gleich **nach**.|Go ahead, I'll follow in a minute.|
+nachmachen|v|to imitate, to copy|Die Kinder **machen** alles **nach**.|The children copy everything.|
+# root=noch | theme=Básicos y gramática
+noch|adv|still, yet; another|Bist du **noch** wach?|Are you still awake?|
+dennoch|adv|nevertheless, still|Es war teuer, **dennoch** hat es sich gelohnt.|It was expensive, but it was still worth it.|
+nochmal|adv|once more, again|Kannst du das **nochmal** sagen?|Can you say that again?|🔁
+nochmals|adv|once again (formal)|Ich möchte mich **nochmals** bedanken.|I would like to thank you once again.|
+# root=nur | theme=Básicos y gramática
+nur|adv|only, just|Ich habe **nur** zehn Euro dabei.|I only have ten euros on me.|
+# root=wenn | theme=Básicos y gramática
+wenn|conj|if; when, whenever|**Wenn** es regnet, nehme ich den Bus.|If it rains, I take the bus.|
+wenngleich|conj|although, even though|Er kam, **wenngleich** er müde war.|He came, even though he was tired.|
+# root=was | theme=Básicos y gramática
+was|pron|what; something|**Was** machst du am Wochenende?|What are you doing at the weekend?|
+etwas|pron|something; somewhat|Möchtest du **etwas** trinken?|Would you like something to drink?|
+irgendwas|pron|anything, something or other|Sag doch **irgendwas**!|Say something!|
+warum|adv|why|**Warum** lachst du?|Why are you laughing?|
+weshalb|adv|why, which is why|**Weshalb** hast du nicht angerufen?|Why didn't you call?|
+weswegen|adv|why, on account of which|**Weswegen** seid ihr gekommen?|What did you come for?|
+# root=um | theme=Básicos y gramática
+um|prep|around; at (time); in order to|Der Film beginnt **um** acht Uhr.|The film starts at eight o'clock.|🕗
+darum|adv|that's why; around it|**Darum** habe ich dich gefragt.|That's why I asked you.|
+herum|adv|around, about|Er läuft im Zimmer **herum**.|He's walking around the room.|
+rundherum|adv|all around|**Rundherum** standen hohe Bäume.|All around there were tall trees.|

@@ -1,0 +1,231 @@
+#- böhmermann, Obmann, Beckmann, Berliner, Berlinale, Oberliga, grossstädten, aussenwelt, Norweger, Hast, hasten, Stadium, Stadtwerk
+# root=seit | theme=Tiempo y calendario
+seit|prep|since, for (time)|Ich wohne **seit** 2019 in München.|I've lived in Munich since 2019.|
+seitdem|adv|since then|**Seitdem** haben wir nichts von ihm gehört.|We haven't heard from him since then.|
+seither|adv|since then|**Seither** ist viel passiert.|A lot has happened since then.|
+# root=Seite | theme=Espacio y posición
+die Seite|n|side; page|Bitte öffnen Sie das Buch auf **Seite** zehn.|Please open the book at page ten.|📄
+die Webseite|n|web page, website|Die Infos stehen auf unserer **Webseite**.|The information is on our website.|🌐
+die Internetseite|n|website|Die **Internetseite** ist gerade offline.|The website is offline right now.|
+die Startseite|n|home page|Klick auf die **Startseite**.|Click on the home page.|
+die Rückseite|n|back, reverse side|Unterschreiben Sie auf der **Rückseite**.|Sign on the back.|
+die Vorderseite|n|front side|Auf der **Vorderseite** ist ein Foto.|There's a photo on the front.|
+die Unterseite|n|underside, bottom|Die **Unterseite** der Pfanne ist schmutzig.|The bottom of the pan is dirty.|
+einerseits|adv|on the one hand|**Einerseits** will ich reisen, andererseits sparen.|On the one hand I want to travel, on the other to save.|
+seitens|prep|on the part of|**Seitens** der Firma gab es keine Antwort.|There was no response on the part of the company.|
+ihrerseits|adv|for her/their part|Sie hat **ihrerseits** nichts versprochen.|For her part she promised nothing.|
+jenseits|prep|beyond, on the other side of|**Jenseits** des Flusses beginnt der Wald.|Beyond the river the forest begins.|
+abseits|prep|away from, off|Das Hotel liegt **abseits** der Hauptstraße.|The hotel is away from the main road.|
+das Abseits|n|offside|Das Tor zählt nicht, es war **Abseits**.|The goal doesn't count, it was offside.|⚽
+beiseite|adv|aside|Leg das Handy mal **beiseite**!|Put your phone aside!|
+seitlich|adj|lateral, at the side|Der Eingang ist **seitlich**.|The entrance is at the side.|
+einseitig|adj|one-sided|Der Bericht ist sehr **einseitig**.|The report is very one-sided.|
+vielseitig|adj|versatile|Sie ist eine sehr **vielseitige** Künstlerin.|She's a very versatile artist.|
+beseitigen|v|to remove, to eliminate|Wir müssen den Müll **beseitigen**.|We have to remove the rubbish.|
+die Beseitigung|n|removal, elimination|Die **Beseitigung** der Schäden kostet viel.|Removing the damage costs a lot.|
+der Seitensprung|n|affair, fling|Er hat seiner Frau den **Seitensprung** gestanden.|He confessed the affair to his wife.|
+# root=Mann | theme=Personas y relaciones
+der Mann|n|man; husband|Der **Mann** an der Kasse ist sehr nett.|The man at the till is very nice.|👨
+männlich|adj|male, masculine|„Tisch“ ist ein **männliches** Nomen.|"Tisch" is a masculine noun.|
+der Ehemann|n|husband|Ihr **Ehemann** ist Lehrer.|Her husband is a teacher.|
+die Ehe|n|marriage|Die **Ehe** hielt 50 Jahre.|The marriage lasted 50 years.|
+das Ehepaar|n|married couple|Das **Ehepaar** wohnt nebenan.|The married couple lives next door.|
+die Mannschaft|n|team, crew|Unsere **Mannschaft** hat gewonnen!|Our team won!|⚽
+die Nationalmannschaft|n|national team|Er spielt in der **Nationalmannschaft**.|He plays for the national team.|
+der Kaufmann|n|merchant, businessman|Mein Opa war **Kaufmann**.|My grandad was a merchant.|
+kaufmännisch|adj|commercial, business|Sie hat eine **kaufmännische** Ausbildung.|She has commercial training.|
+der Hauptmann|n|captain (army)|Der **Hauptmann** gab einen Befehl.|The captain gave an order.|
+das Männchen|n|male (animal); little man|Das **Männchen** hat bunte Federn.|The male has colourful feathers.|
+der Landsmann|n|compatriot|Er traf im Ausland einen **Landsmann**.|He met a compatriot abroad.|
+der Geschäftsmann|n|businessman|Er ist ein erfolgreicher **Geschäftsmann**.|He's a successful businessman.|💼
+der Feuerwehrmann|n|firefighter|Der **Feuerwehrmann** rettete die Katze.|The firefighter rescued the cat.|🧑‍🚒
+der Weihnachtsmann|n|Father Christmas, Santa Claus|Der **Weihnachtsmann** bringt die Geschenke.|Santa Claus brings the presents.|🎅
+der Fachmann|n|expert, specialist|Frag lieber einen **Fachmann**.|You'd better ask an expert.|
+der Kameramann|n|cameraman|Der **Kameramann** filmte die Szene.|The cameraman filmed the scene.|🎥
+# root=leben | theme=Personas y relaciones
+leben|v|to live|Meine Oma **lebt** auf dem Land.|My grandma lives in the country.|
+das Leben|n|life|Das **Leben** ist schön.|Life is beautiful.|🌱
+erleben|v|to experience|Wir haben im Urlaub viel **erlebt**.|We experienced a lot on holiday.|
+das Erlebnis|n|experience, adventure|Das Konzert war ein tolles **Erlebnis**.|The concert was a great experience.|
+überleben|v|to survive|Alle Passagiere haben **überlebt**.|All the passengers survived.|
+überlebend|adj|surviving|Die **überlebenden** Passagiere wurden gerettet.|The surviving passengers were rescued.|
+der Überlebende|n|survivor|Es gab nur wenige **Überlebende**.|There were only a few survivors.|
+das Überleben|n|survival|Wasser ist wichtig fürs **Überleben**.|Water is important for survival.|
+lebend|adj|living, alive|Man fand ihn **lebend** unter den Trümmern.|He was found alive under the rubble.|
+lebendig|adj|alive, lively|Die Altstadt ist abends sehr **lebendig**.|The old town is very lively in the evenings.|
+das Lebensmittel|n|food(stuff), groceries (pl.)|**Lebensmittel** sind teurer geworden.|Food has become more expensive.|🛒
+der Lebenslauf|n|CV, résumé|Schicken Sie uns Ihren **Lebenslauf**.|Send us your CV.|📄
+lebenslang|adj|lifelong; life (sentence)|Er bekam eine **lebenslange** Haftstrafe.|He got a life sentence.|
+der Lebensraum|n|habitat, living space|Der Wald ist **Lebensraum** für viele Tiere.|The forest is a habitat for many animals.|
+die Lebensqualität|n|quality of life|Die **Lebensqualität** in Wien ist hoch.|The quality of life in Vienna is high.|
+die Lebensweise|n|way of life|Er hat eine gesunde **Lebensweise**.|He has a healthy lifestyle.|
+das Lebewesen|n|living creature|Alle **Lebewesen** brauchen Wasser.|All living creatures need water.|
+das Zusammenleben|n|living together, coexistence|Das **Zusammenleben** klappt gut.|Living together is working out well.|
+das Privatleben|n|private life|Er spricht nicht über sein **Privatleben**.|He doesn't talk about his private life.|
+der Lebensstil|n|lifestyle|Sie hat ihren **Lebensstil** geändert.|She changed her lifestyle.|
+der Lebensunterhalt|n|livelihood, living|Wie verdienst du deinen **Lebensunterhalt**?|How do you earn your living?|
+die Lebensgefahr|n|danger to life|Der Patient ist außer **Lebensgefahr**.|The patient is out of danger.|
+lebensgefährlich|adj|life-threatening, very dangerous|Das Baden hier ist **lebensgefährlich**.|Swimming here is extremely dangerous.|☠️
+die Lebenserwartung|n|life expectancy|Die **Lebenserwartung** steigt.|Life expectancy is rising.|
+beleben|v|to liven up, to revive|Ein Kaffee **belebt** mich morgens.|A coffee revives me in the morning.|
+# root=Leib | theme=Cuerpo y salud
+der Leib|n|body (literary)|Er zitterte am ganzen **Leib**.|He was trembling all over.|
+leiblich|adj|biological, physical|Das ist nicht sein **leiblicher** Vater.|That's not his biological father.|
+die Leiche|n|corpse, dead body|Die Polizei fand eine **Leiche** im Fluss.|The police found a body in the river.|
+die Leber|n|liver|Zu viel Alkohol schadet der **Leber**.|Too much alcohol damages the liver.|
+# root=kleben | theme=Acciones cotidianas
+kleben|v|to stick, to glue|Ich **klebe** das Foto ins Album.|I'm sticking the photo into the album.|
+der Aufkleber|n|sticker|Auf seinem Laptop sind viele **Aufkleber**.|There are lots of stickers on his laptop.|
+der Klebstoff|n|glue, adhesive|Hast du **Klebstoff** für das Papier?|Do you have glue for the paper?|
+# root=Frau | theme=Personas y relaciones
+die Frau|n|woman; wife; Mrs|Die **Frau** am Fenster ist meine Lehrerin.|The woman at the window is my teacher.|👩
+die Ehefrau|n|wife|Seine **Ehefrau** arbeitet im Krankenhaus.|His wife works in the hospital.|
+die Hausfrau|n|housewife|Meine Oma war **Hausfrau**.|My grandma was a housewife.|
+das Fräulein|n|Miss, young lady (old-fashioned)|„**Fräulein**“ sagt man heute kaum noch.|Hardly anyone says "Fräulein" these days.|
+die Jungfrau|n|virgin; Virgo|Sie ist im Sternzeichen **Jungfrau**.|Her star sign is Virgo.|♍
+die Putzfrau|n|cleaning lady|Die **Putzfrau** kommt jeden Freitag.|The cleaning lady comes every Friday.|
+die Frauenquote|n|quota for women|Die Firma hat eine **Frauenquote** eingeführt.|The company has introduced a quota for women.|
+# root=Raum | theme=Casa y hogar
+der Raum|n|room; space|Der **Raum** ist hell und groß.|The room is bright and large.|
+räumlich|adj|spatial|Wir sind **räumlich** sehr eingeschränkt.|We're very short of space.|
+der Wohnraum|n|living space, housing|Es fehlt bezahlbarer **Wohnraum**.|There's a lack of affordable housing.|
+räumen|v|to clear, to vacate|Wir müssen die Wohnung bis Montag **räumen**.|We have to vacate the flat by Monday.|
+aufräumen|v|to tidy up|**Räum** bitte dein Zimmer **auf**!|Please tidy your room!|🧹
+einräumen|v|to put away; to concede|Ich **räume** die Spülmaschine **ein**.|I'm loading the dishwasher.|
+ausräumen|v|to clear out; to dispel|Wir haben den Keller **ausgeräumt**.|We cleared out the basement.|
+der Weltraum|n|outer space|Sie träumt davon, in den **Weltraum** zu fliegen.|She dreams of flying into space.|🌌
+geräumig|adj|spacious, roomy|Die Küche ist sehr **geräumig**.|The kitchen is very spacious.|
+der Spielraum|n|scope, leeway|Wir haben wenig **Spielraum** beim Preis.|We have little leeway on price.|
+der Innenraum|n|interior|Der **Innenraum** des Autos ist sauber.|The car's interior is clean.|
+# root=wo | theme=Básicos y gramática
+wo|adv|where|**Wo** ist die Toilette?|Where is the toilet?|❓
+woher|adv|where from|**Woher** kommst du?|Where do you come from?|
+wohin|adv|where to|**Wohin** fährst du im Urlaub?|Where are you going on holiday?|
+irgendwo|adv|somewhere, anywhere|Mein Handy muss **irgendwo** hier sein.|My phone must be here somewhere.|
+nirgendwo|adv|nowhere|Ich finde meine Brille **nirgendwo**.|I can't find my glasses anywhere.|
+nirgends|adv|nowhere|Hier gibt es **nirgends** einen Parkplatz.|There's no parking space anywhere here.|
+überallhin|adv|everywhere (direction)|Der Hund folgt ihr **überallhin**.|The dog follows her everywhere.|
+womit|adv|with what|**Womit** kann ich Ihnen helfen?|What can I help you with?|
+worüber|adv|about what|**Worüber** sprecht ihr?|What are you talking about?|
+woran|adv|of what, on what|**Woran** denkst du?|What are you thinking about?|
+worauf|adv|on what, for what|**Worauf** wartest du noch?|What are you waiting for?|
+wovon|adv|of what, from what|**Wovon** träumst du?|What do you dream about?|
+wozu|adv|what for|**Wozu** brauchst du das?|What do you need that for?|
+# root=nehmen | theme=Acciones cotidianas
+nehmen|v|to take|Ich **nehme** den Bus.|I'm taking the bus.|✋
+zurücknehmen|v|to take back|Ich **nehme** alles **zurück**.|I take it all back.|
+hinnehmen|v|to accept, to put up with|Das kann ich nicht **hinnehmen**.|I can't accept that.|
+wegnehmen|v|to take away|Er hat mir das Handy **weggenommen**.|He took my phone away.|
+übernehmen|v|to take over, to assume|Wer **übernimmt** die Kosten?|Who will cover the costs?|
+die Übernahme|n|takeover, adoption|Die **Übernahme** der Firma ist geplant.|The takeover of the company is planned.|
+aufnehmen|v|to record; to take in, to admit|Wir haben ein Lied **aufgenommen**.|We recorded a song.|🎙️
+die Aufnahme|n|recording, photo; admission|Die **Aufnahme** ist leider unscharf.|The photo is unfortunately blurry.|
+annehmen|v|to accept; to assume|Ich **nehme** das Angebot gerne **an**.|I'm happy to accept the offer.|
+die Annahme|n|assumption; acceptance|Das ist nur eine **Annahme**.|That's just an assumption.|
+einnehmen|v|to take (medicine); to earn; to occupy|Nehmen Sie die Tabletten nach dem Essen **ein**.|Take the tablets after meals.|💊
+die Einnahme|n|income, revenue; intake|Die **Einnahmen** sind gestiegen.|Revenue has risen.|
+zunehmen|v|to increase; to gain weight|Ich habe im Urlaub zwei Kilo **zugenommen**.|I put on two kilos on holiday.|
+zunehmend|adv|increasingly|Es wird **zunehmend** kälter.|It's getting increasingly colder.|
+die Zunahme|n|increase|Es gibt eine **Zunahme** an Verkehr.|There's an increase in traffic.|
+abnehmen|v|to lose weight; to take off; to answer (phone)|Er hat zehn Kilo **abgenommen**.|He has lost ten kilos.|⚖️
+die Abnahme|n|decrease; acceptance (inspection)|Man sieht eine **Abnahme** der Kriminalität.|There's a decrease in crime.|
+teilnehmen|v|to take part, to participate|Ich möchte am Kurs **teilnehmen**.|I'd like to take part in the course.|
+teilnehmend|adj|participating|Alle **teilnehmenden** Länder unterschreiben.|All participating countries sign.|
+der Teilnehmer|n|participant|Jeder **Teilnehmer** bekommt ein Zertifikat.|Every participant gets a certificate.|
+die Teilnahme|n|participation|Die **Teilnahme** ist kostenlos.|Participation is free.|
+mitnehmen|v|to take along|Darf ich dich **mitnehmen**?|Can I give you a lift?|
+angenehm|adj|pleasant|Das Wetter ist heute sehr **angenehm**.|The weather is very pleasant today.|☀️
+unangenehm|adj|unpleasant|Das ist mir sehr **unangenehm**.|That's very embarrassing for me.|
+wahrnehmen|v|to perceive; to take (opportunity)|Hunde **nehmen** Gerüche besser **wahr**.|Dogs perceive smells better.|
+die Wahrnehmung|n|perception|Die **Wahrnehmung** ist bei jedem anders.|Perception differs for everyone.|
+ausnehmen|v|to exclude; to gut|Niemand ist davon **ausgenommen**.|No one is excluded from it.|
+die Ausnahme|n|exception|Keine Regel ohne **Ausnahme**.|There's no rule without an exception.|
+ausnahmsweise|adv|as an exception, for once|Heute darfst du **ausnahmsweise** länger bleiben.|Today, for once, you may stay longer.|
+vornehmen|v|(sich etwas) to plan, to resolve; to carry out|Ich habe mir viel **vorgenommen**.|I've planned a lot.|
+vornehm|adj|elegant, posh, refined|Sie wohnen in einem **vornehmen** Viertel.|They live in a posh district.|
+das Unternehmen|n|company, enterprise|Sie arbeitet in einem großen **Unternehmen**.|She works in a big company.|🏢
+unternehmen|v|to undertake, to do|Was wollen wir am Wochenende **unternehmen**?|What shall we do at the weekend?|
+der Unternehmer|n|entrepreneur|Er ist ein junger **Unternehmer**.|He is a young entrepreneur.|
+der Arbeitnehmer|n|employee|Die **Arbeitnehmer** fordern mehr Lohn.|The employees are demanding higher pay.|
+festnehmen|v|to arrest|Die Polizei hat den Dieb **festgenommen**.|The police arrested the thief.|🚓
+die Festnahme|n|arrest|Nach der **Festnahme** kam er in Haft.|After the arrest he was taken into custody.|
+entnehmen|v|to take from; to gather (from text)|Dem Brief **entnehme** ich, dass alles gut ist.|I gather from the letter that everything is fine.|
+die Maßnahme|n|measure, step|Die Regierung plant neue **Maßnahmen**.|The government is planning new measures.|
+genehmigen|v|to approve, to permit|Der Antrag wurde **genehmigt**.|The application was approved.|
+die Genehmigung|n|permit, approval|Für den Bau braucht man eine **Genehmigung**.|You need a permit for the construction.|
+benehmen|v|(sich) to behave|**Benimm** dich bitte!|Please behave yourself!|
+das Benehmen|n|behaviour, manners|Sein **Benehmen** war unmöglich.|His behaviour was outrageous.|
+vernehmen|v|to interrogate; to hear|Die Zeugen werden morgen **vernommen**.|The witnesses will be questioned tomorrow.|
+die Vernehmung|n|interrogation, questioning|Die **Vernehmung** dauerte Stunden.|The questioning lasted hours.|
+die Rücknahme|n|taking back, withdrawal|Die **Rücknahme** der Ware ist möglich.|Returning the goods is possible.|
+# root=heute | theme=Tiempo y calendario
+heute|adv|today|**Heute** ist Montag.|Today is Monday.|📆
+heutig|adj|today's, present-day|In der **heutigen** Zeit ist das normal.|That's normal nowadays.|
+heutzutage|adv|nowadays|**Heutzutage** hat jeder ein Handy.|Nowadays everyone has a mobile phone.|
+# root=nun | theme=Tiempo y calendario
+nun|adv|now; well|**Nun** müssen wir gehen.|Now we have to go.|
+nunmehr|adv|now, henceforth|Das Geschäft ist **nunmehr** geschlossen.|The shop is now closed.|
+# root=wissen | theme=Educación y conocimiento
+wissen|v|to know (facts)|Ich **weiß** nicht, wo er wohnt.|I don't know where he lives.|
+das Wissen|n|knowledge|Bücher erweitern das **Wissen**.|Books expand knowledge.|📚
+die Wissenschaft|n|science, scholarship|Die **Wissenschaft** macht große Fortschritte.|Science is making great progress.|🔬
+wissenschaftlich|adj|scientific, academic|Das ist **wissenschaftlich** bewiesen.|That's scientifically proven.|
+der Wissenschaftler|n|scientist, academic|Die **Wissenschaftler** untersuchen das Virus.|The scientists are studying the virus.|
+die Naturwissenschaft|n|natural science|Physik ist eine **Naturwissenschaft**.|Physics is a natural science.|
+naturwissenschaftlich|adj|scientific (natural sciences)|Sie hat ein **naturwissenschaftliches** Studium gemacht.|She studied natural sciences.|
+die Sozialwissenschaft|n|social science|Er studiert **Sozialwissenschaften**.|He studies social sciences.|
+die Geisteswissenschaft|n|humanities|Geschichte gehört zu den **Geisteswissenschaften**.|History is one of the humanities.|
+die Wirtschaftswissenschaft|n|economics|Sie hat **Wirtschaftswissenschaften** studiert.|She studied economics.|
+das Fachwissen|n|expertise, specialist knowledge|Für den Job braucht man viel **Fachwissen**.|You need a lot of expertise for the job.|
+gewiss|adj|certain; certainly|Eines ist **gewiss**: Wir kommen wieder.|One thing is certain: we'll be back.|
+die Gewissheit|n|certainty|Jetzt haben wir **Gewissheit**.|Now we know for sure.|
+ungewiss|adj|uncertain|Die Zukunft ist **ungewiss**.|The future is uncertain.|
+gewissermaßen|adv|so to speak, to some extent|Das ist **gewissermaßen** ein Test.|This is a test, so to speak.|
+das Gewissen|n|conscience|Ich habe ein schlechtes **Gewissen**.|I have a guilty conscience.|
+gewissenhaft|adj|conscientious|Sie arbeitet sehr **gewissenhaft**.|She works very conscientiously.|
+unwissend|adj|ignorant, unknowing|Er stellte sich **unwissend**.|He played dumb.|
+die Unwissenheit|n|ignorance|**Unwissenheit** schützt vor Strafe nicht.|Ignorance is no protection from punishment.|
+bewusst|adj|conscious, deliberate|Das habe ich ganz **bewusst** gemacht.|I did that quite deliberately.|
+das Bewusstsein|n|consciousness, awareness|Er hat das **Bewusstsein** verloren.|He lost consciousness.|
+unbewusst|adj|unconscious, unaware|Das passiert oft **unbewusst**.|That often happens unconsciously.|
+der Witz|n|joke|Kennst du einen guten **Witz**?|Do you know a good joke?|😂
+witzig|adj|funny, witty|Der Film ist sehr **witzig**.|The film is very funny.|
+# root=wenig | theme=Números y cantidades
+wenig|adj|little, few|Ich habe nur **wenig** Geld.|I only have a little money.|
+wenigstens|adv|at least|Ruf **wenigstens** mal an!|At least give me a call!|
+weniger|adj|less, fewer|Ich möchte **weniger** Zucker essen.|I'd like to eat less sugar.|
+mindestens|adv|at least (minimum)|Das kostet **mindestens** hundert Euro.|That costs at least a hundred euros.|
+mindest|adj|least, minimum|Das ist das **Mindeste**, was du tun kannst.|That's the least you can do.|
+minder|adj|lesser, lower|Das ist von **minderer** Qualität.|That's of inferior quality.|
+die Minderheit|n|minority|Die **Minderheit** hat auch Rechte.|The minority has rights too.|
+vermindern|v|to reduce, to diminish|Das Medikament **vermindert** die Schmerzen.|The medicine reduces the pain.|
+# root=mögen | theme=Emociones y carácter
+mögen|v|to like; (möchte) would like|Ich **mag** Schokolade.|I like chocolate.|❤️
+möglich|adj|possible|Ist es **möglich**, später zu zahlen?|Is it possible to pay later?|
+unmöglich|adj|impossible|Das ist **unmöglich**!|That's impossible!|
+die Möglichkeit|n|possibility, option|Es gibt mehrere **Möglichkeiten**.|There are several options.|
+möglicherweise|adv|possibly|**Möglicherweise** regnet es morgen.|It may possibly rain tomorrow.|
+möglichst|adv|as ... as possible|Komm **möglichst** schnell!|Come as quickly as possible!|
+ermöglichen|v|to make possible, to enable|Das Stipendium **ermöglicht** ihr das Studium.|The scholarship makes it possible for her to study.|
+das Vermögen|n|fortune, assets; ability|Er hat ein großes **Vermögen** geerbt.|He inherited a large fortune.|💎
+vermögen|v|to be able to (formal)|Niemand **vermag** das zu sagen.|No one is able to say that.|
+# root=welch | theme=Básicos y gramática
+welcher|pron|which|**Welcher** Bus fährt zum Zentrum?|Which bus goes to the centre?|
+irgendwelcher|pron|some, any (at all)|Hast du **irgendwelche** Fragen?|Do you have any questions?|
+manch|pron|some, many a|**Manche** Leute mögen keinen Käse.|Some people don't like cheese.|
+# root=Kind | theme=Personas y relaciones
+das Kind|n|child|Das **Kind** spielt im Garten.|The child is playing in the garden.|🧒
+die Kindheit|n|childhood|Ich hatte eine schöne **Kindheit**.|I had a happy childhood.|
+der Kindergarten|n|kindergarten, nursery school|Unsere Tochter geht in den **Kindergarten**.|Our daughter goes to nursery school.|
+das Kleinkind|n|toddler, infant|Das Spiel ist nicht für **Kleinkinder**.|The game isn't suitable for toddlers.|
+der Kinderwagen|n|pram, baby buggy|Sie schiebt den **Kinderwagen** durch den Park.|She's pushing the pram through the park.|
+kindisch|adj|childish|Sei nicht so **kindisch**!|Don't be so childish!|
+kindlich|adj|childlike|Sie hat eine **kindliche** Freude.|She has a childlike joy.|
+das Kindergeld|n|child benefit|Eltern bekommen **Kindergeld** vom Staat.|Parents receive child benefit from the state.|
+die Kita|n|day-care centre (Kindertagesstätte)|Ich bringe meinen Sohn in die **Kita**.|I'm taking my son to day care.|
+die Kinderbetreuung|n|childcare|**Kinderbetreuung** ist hier sehr teuer.|Childcare is very expensive here.|
+das Kinderzimmer|n|children's room|Das **Kinderzimmer** ist voller Spielzeug.|The children's room is full of toys.|
+kinderlos|adj|childless|Das Paar ist **kinderlos**.|The couple is childless.|
+das Enkelkind|n|grandchild|Sie hat fünf **Enkelkinder**.|She has five grandchildren.|
+der Enkel|n|grandson, grandchild|Ihr **Enkel** studiert in Berlin.|Her grandson is studying in Berlin.|
+die Enkelin|n|granddaughter|Die **Enkelin** besucht ihre Oma.|The granddaughter visits her grandma.|

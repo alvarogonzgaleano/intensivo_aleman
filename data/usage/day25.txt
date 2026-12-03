@@ -1,0 +1,753 @@
+# Day 25 usage notes
+@ indem
+u: Conjunction (verb at the end) "by (doing)": expresses the means. Don't confuse with "in dem" (in which).
+e: Er hat abgenommen, indem er weniger Zucker isst. | He's lost weight by eating less sugar.
+e: Sie sparen Geld, indem sie selbst kochen. | They save money by cooking themselves.
+@ ledig
+u: Adjective "single, unmarried" (official forms).
+e: Familienstand: ledig. | Marital status: single.
+e: Er ist mit 40 noch ledig. | He's still single at 40.
+@ lediglich
+u: Adverb "merely, only, simply" (formal; = nur).
+e: Ich habe lediglich eine Frage. | I just have one question.
+e: Es waren lediglich zehn Leute da. | There were only ten people there.
+@ erledigen
+u: Inseparable verb "to deal with, to take care of, to get done; to finish (someone) off (colloquial)".
+e: Das erledige ich morgen. | I'll take care of that tomorrow.
+e: Ich habe heute viel erledigt. | I got a lot done today.
+@ erledigt
+u: Adjective/participle "done, settled; exhausted, worn out (colloquial)". "Für mich ist er erledigt" = I'm done with him.
+e: Die Sache ist erledigt. | The matter is settled.
+e: Für mich ist das Thema erledigt. | As far as I'm concerned the matter is closed.
+@ verletzen
+u: Inseparable verb "to injure, to hurt; to violate (law, rights); to offend"; sich verletzen = to get hurt.
+e: Seine Worte haben mich verletzt. | His words hurt me.
+e: Das Land hat den Vertrag verletzt. | The country violated the treaty.
+@ verletzt
+u: Adjective/participle "injured, hurt; offended".
+e: Sie war tief verletzt. | She was deeply hurt.
+e: Der verletzte Spieler wurde ausgewechselt. | The injured player was substituted.
+@ verletzung
+u: Feminine noun "injury; violation, breach".
+e: Die Verletzung ist nicht schlimm. | The injury isn't serious.
+e: Das ist eine Verletzung der Menschenrechte. | That's a violation of human rights.
+@ koerperverletzung
+u: Feminine noun "bodily harm, assault (legal)".
+e: Ihm wird schwere Körperverletzung vorgeworfen. | He's accused of grievous bodily harm.
+e: Sie zeigte ihn wegen Körperverletzung an. | She reported him for assault.
+@ unverletzt
+u: Adjective "uninjured, unhurt, unharmed".
+e: Alle Passagiere sind unverletzt. | All passengers are unhurt.
+e: Wie durch ein Wunder blieb das Kind unverletzt. | Miraculously the child was unharmed.
+@ bett
+u: Neuter noun "bed". "Ins Bett gehen" = to go to bed; "das Bett machen" = to make the bed; "im Bett bleiben" = to stay in bed.
+e: Hast du dein Bett gemacht? | Have you made your bed?
+e: Er liegt mit Fieber im Bett. | He's in bed with a fever.
+@ betten
+u: Regular verb "to bed, to lay (down)"; "nicht auf Rosen gebettet sein" = not to have it easy.
+e: Sie ist nicht auf Rosen gebettet. | Life isn't a bed of roses for her.
+e: Sie bettete den Kopf auf ein Kissen. | She laid her head on a pillow.
+@ einbetten
+u: Separable verb "to embed".
+e: Das Dorf ist in die Landschaft eingebettet. | The village nestles in the landscape.
+e: Man kann den Tweet auf der Webseite einbetten. | You can embed the tweet on the website.
+@ bettwaesche
+u: Feminine noun "bed linen, bedding".
+e: Bettwäsche bitte bei 60 Grad waschen. | Please wash the bed linen at 60 degrees.
+e: Im Hotel ist die Bettwäsche inklusive. | Bed linen is included at the hotel.
+@ doppelbett
+u: Neuter noun "double bed".
+e: Wir hätten gern ein Zimmer mit Doppelbett. | We'd like a room with a double bed.
+e: Das Doppelbett ist 1,80 Meter breit. | The double bed is 1.80 metres wide.
+@ nummer
+u: Feminine noun "number; size (shoes, clothes); act (show)". "Auf Nummer sicher gehen" = to play it safe.
+e: Ich gehe lieber auf Nummer sicher. | I'd rather play it safe.
+e: Die Schuhe sind eine Nummer zu klein. | The shoes are a size too small.
+@ telefonnummer
+u: Feminine noun "telephone number".
+e: Meine Telefonnummer hat sich geändert. | My phone number has changed.
+e: Unter welcher Telefonnummer sind Sie erreichbar? | What number can you be reached on?
+@ hausnummer
+u: Feminine noun "house number".
+e: Die Hausnummer ist schlecht zu sehen. | The house number is hard to see.
+e: Bitte Straße und Hausnummer angeben. | Please give your street and house number.
+@ rufnummer
+u: Feminine noun "telephone number (formal)".
+e: Die Rufnummer des Notrufs ist 112. | The emergency number is 112.
+e: Diese Rufnummer ist nicht vergeben. | This number is not in use.
+@ nummerieren
+u: Regular verb "to number".
+e: Bitte nummerieren Sie die Seiten. | Please number the pages.
+e: Die Plätze im Kino sind nummeriert. | The cinema seats are numbered.
+@ rest
+u: Masculine noun "rest, remainder, leftovers". "Der Rest der Welt" = the rest of the world; "Reste" = leftovers.
+e: Den Rest erzähle ich dir später. | I'll tell you the rest later.
+e: Heute gibt es Reste vom Wochenende. | Today we're having leftovers from the weekend.
+@ restlich
+u: Adjective "remaining, rest of".
+e: Die restlichen Gäste kommen später. | The other guests will come later.
+e: Den restlichen Tag habe ich frei. | I have the rest of the day off.
+@ restlos
+u: Adjective/adverb "complete(ly), total(ly), entirely".
+e: Die Karten waren restlos ausverkauft. | The tickets were completely sold out.
+e: Ich bin restlos zufrieden. | I'm completely satisfied.
+@ ueberrest
+u: Masculine noun "remains, remnant (usually plural)".
+e: Die Überreste des Schiffs liegen auf dem Meeresgrund. | The wreck's remains lie on the seabed.
+e: Von dem Essen waren nur Überreste übrig. | Only scraps of the food were left.
+@ schritt
+u: Masculine noun "step, pace; footstep". "Schritt für Schritt" = step by step; "Schritt halten" = to keep pace.
+e: Wir gehen Schritt für Schritt vor. | We'll go step by step.
+e: Er kann mit der Entwicklung nicht Schritt halten. | He can't keep up with developments.
+@ schrittweise
+u: Adverb/adjective "gradually, step by step".
+e: Die Maßnahmen werden schrittweise gelockert. | The measures are being gradually eased.
+e: Eine schrittweise Erhöhung ist geplant. | A gradual increase is planned.
+@ fortschritt
+u: Masculine noun "progress, advance (usually plural: Fortschritte machen)".
+e: Der technische Fortschritt ist rasant. | Technological progress is rapid.
+e: Bei den Verhandlungen gibt es keine Fortschritte. | There's no progress in the negotiations.
+@ fortschrittlich
+u: Adjective "progressive, advanced, modern".
+e: Die Firma ist sehr fortschrittlich. | The company is very progressive.
+e: Das Land hat ein fortschrittliches Schulsystem. | The country has an advanced school system.
+@ fortgeschritten
+u: Adjective "advanced"; "Fortgeschrittene" = advanced learners.
+e: Die Krankheit ist schon weit fortgeschritten. | The disease is already far advanced.
+e: Sie spielt auf fortgeschrittenem Niveau. | She plays at an advanced level.
+@ schreiten
+u: Irregular verb with sein (schritt, geschritten) "to stride, to walk (solemnly)"; "zur Tat schreiten" = to take action.
+e: Jetzt schreiten wir zur Tat! | Now let's take action!
+e: Die Arbeiten schreiten voran. | Work is progressing.
+@ ueberschreiten
+u: Inseparable irregular verb "to cross; to exceed, to overstep".
+e: Die Kosten überschreiten das Budget. | The costs exceed the budget.
+e: Sie überschritten die Grenze nachts. | They crossed the border at night.
+@ einschreiten
+u: Separable irregular verb with sein "to intervene, to step in, to take action".
+e: Der Lehrer schritt ein, als die Jungen stritten. | The teacher stepped in when the boys were fighting.
+e: Die Regierung muss endlich einschreiten. | The government must finally take action.
+@ beschaeftigen
+u: Inseparable verb "to employ; to occupy, to keep busy"; "sich beschäftigen mit" = to deal with, to spend time on.
+e: Ich beschäftige mich gerade mit Geschichte. | I'm getting into history at the moment.
+e: Die Frage beschäftigt mich schon lange. | The question has been on my mind for a long time.
+@ beschaeftigt
+u: Adjective/participle "busy; employed (bei = at)".
+e: Er ist bei der Post beschäftigt. | He works for the post office.
+e: Sie ist mit den Kindern beschäftigt. | She's busy with the children.
+@ beschaeftigung
+u: Feminine noun "employment, occupation; activity".
+e: Lesen ist ihre liebste Beschäftigung. | Reading is her favourite pastime.
+e: Die Beschäftigung in der Region steigt. | Employment in the region is rising.
+@ beschaeftigte
+u: Masculine/feminine noun declined like an adjective "employee" (ein Beschäftigter, die Beschäftigte).
+e: Die Firma hat 300 Beschäftigte. | The company has 300 employees.
+e: Alle Beschäftigten bekommen einen Bonus. | All employees get a bonus.
+@ liste
+u: Feminine noun "list".
+e: Steht mein Name auf der Liste? | Is my name on the list?
+e: Ganz oben auf der Liste steht Japan. | Japan is at the top of the list.
+@ auflisten
+u: Separable verb "to list, to itemise".
+e: Er listete alle Fehler auf. | He listed all the mistakes.
+e: Die Zutaten sind auf der Packung aufgelistet. | The ingredients are listed on the packet.
+@ einkaufsliste
+u: Feminine noun "shopping list".
+e: Schreib Milch auf die Einkaufsliste. | Put milk on the shopping list.
+e: Ich habe die Einkaufsliste zu Hause vergessen. | I left the shopping list at home.
+@ warteliste
+u: Feminine noun "waiting list".
+e: Für die Operation gibt es eine lange Warteliste. | There's a long waiting list for the operation.
+e: Ich setze Sie auf die Warteliste. | I'll put you on the waiting list.
+@ chef
+u: Masculine noun "boss, head, manager" (pronounced "shef"). Not a cook (that's Koch); a head chef is Küchenchef.
+e: Ich muss den Chef fragen. | I'll have to ask the boss.
+e: Er ist Küchenchef in einem Sternerestaurant. | He's head chef at a Michelin-starred restaurant.
+@ chefin
+u: Feminine noun "(female) boss, head, manager".
+e: Meine Chefin ist sehr fair. | My boss is very fair.
+e: Sie ist die neue Chefin der Abteilung. | She's the new head of the department.
+@ chefredakteur
+u: Masculine noun "editor-in-chief" (feminine Chefredakteurin).
+e: Die Chefredakteurin trat nach dem Skandal zurück. | The editor-in-chief resigned after the scandal.
+e: Er ist Chefredakteur einer Zeitschrift. | He's editor-in-chief of a magazine.
+@ cheftrainer
+u: Masculine noun "head coach, manager (sport)".
+e: Der neue Cheftrainer kommt aus Spanien. | The new head coach is from Spain.
+e: Der Verein sucht einen Cheftrainer. | The club is looking for a manager.
+@ chefarzt
+u: Masculine noun "senior consultant, head physician" (feminine Chefärztin).
+e: Die Chefärztin leitet die Kinderklinik. | The senior consultant heads the children's hospital.
+e: Der Chefarzt macht die Visite. | The head physician is doing the ward round.
+@ kollege
+u: Masculine n-noun "colleague" (den Kollegen).
+e: Ich verstehe mich gut mit meinen Kollegen. | I get on well with my colleagues.
+e: Ein Kollege hat mir geholfen. | A colleague helped me.
+@ kollegin
+u: Feminine noun "(female) colleague".
+e: Meine Kollegin ist im Mutterschutz. | My colleague is on maternity leave.
+e: Die Kolleginnen gehen zusammen essen. | The colleagues go out to lunch together.
+@ arbeitskollege
+u: Masculine n-noun "work colleague, co-worker".
+e: Ein Arbeitskollege hat Geburtstag. | A co-worker has a birthday.
+e: Sie hat ihren Mann über einen Arbeitskollegen kennengelernt. | She met her husband through a colleague.
+@ kollegium
+u: Neuter noun "staff, teaching staff, faculty".
+e: Das Kollegium der Schule ist sehr jung. | The school's teaching staff are very young.
+e: Er stellte sich dem Kollegium vor. | He introduced himself to the staff.
+@ modell
+u: Neuter noun "model (design, version, miniature; also artist's model)".
+e: Dieses Modell gibt es auch in Rot. | This model also comes in red.
+e: Er baut Modelle von Flugzeugen. | He builds model aeroplanes.
+@ geschaeftsmodell
+u: Neuter noun "business model".
+e: Das Geschäftsmodell basiert auf Werbung. | The business model is based on advertising.
+e: Das Start-up hat ein neues Geschäftsmodell. | The start-up has a new business model.
+@ model
+u: Neuter noun "(fashion) model" (person); compare das Modell (design, version).
+e: Das Model läuft über den Laufsteg. | The model walks down the catwalk.
+e: Viele Models sind sehr jung. | Many models are very young.
+@ okay
+u: Adjective/interjection "OK, okay" (also spelled OK, o.k.).
+e: Okay, machen wir es so. | OK, let's do it that way.
+e: Mir geht's okay. | I'm OK.
+@ kommentieren
+u: Regular verb "to comment (on), to commentate".
+e: Er wollte die Vorwürfe nicht kommentieren. | He didn't want to comment on the allegations.
+e: Wer kommentiert das Spiel im Fernsehen? | Who's commentating on the match on TV?
+@ kommentar
+u: Masculine noun "comment, commentary; editorial".
+e: Unter dem Video stehen viele Kommentare. | There are lots of comments under the video.
+e: Der Kommentar in der Zeitung ist kritisch. | The newspaper editorial is critical.
+@ sogenannt
+u: Adjective "so-called" (also spelled so genannt); often neutral, not ironic.
+e: Die sogenannten Experten lagen falsch. | The so-called experts were wrong.
+e: Er leidet an der sogenannten Winterdepression. | He suffers from what is called winter depression.
+@ ahnung
+u: Feminine noun "idea, notion; hunch, premonition". "Keine Ahnung!" = no idea!
+e: Hast du eine Ahnung, wo er ist? | Do you have any idea where he is?
+e: Ich hatte eine böse Ahnung. | I had a bad feeling.
+@ ahnen
+u: Regular verb "to suspect, to sense, to guess".
+e: Ich habe es geahnt! | I knew it!
+e: Niemand ahnte etwas. | Nobody suspected anything.
+@ ahnungslos
+u: Adjective "unsuspecting, clueless".
+e: Ahnungslos öffnete sie die Tür. | Unsuspecting, she opened the door.
+e: Er stellte sich ahnungslos. | He played dumb.
+@ achten
+u: Regular verb "to respect; achten auf" + accusative = to pay attention to, to watch, to look after.
+e: Achte auf deine Gesundheit! | Look after your health!
+e: Sie wird von allen geachtet. | She's respected by everyone.
+@ erachten
+u: Inseparable verb "to consider, to deem (als / für = as)" (formal). "Meines Erachtens" = in my opinion.
+e: Meines Erachtens ist das falsch. | In my opinion that's wrong.
+e: Er erachtet es für sinnvoll. | He considers it sensible.
+@ achtung
+u: Feminine noun "attention; respect". "Achtung!" = watch out!, attention!
+e: Achtung, der Zug fährt ab! | Attention, the train is departing!
+e: Ich habe große Achtung vor ihr. | I have great respect for her.
+@ beachten
+u: Inseparable verb "to observe, to pay attention to, to note; to heed".
+e: Er hat mich gar nicht beachtet. | He didn't even notice me.
+e: Bitte beachten Sie die Öffnungszeiten. | Please note the opening hours.
+@ beachtung
+u: Feminine noun "attention, notice; observance".
+e: Das Thema verdient mehr Beachtung. | The topic deserves more attention.
+e: Unter Beachtung der Regeln ist das erlaubt. | That's allowed as long as the rules are observed.
+@ beachtlich
+u: Adjective/adverb "considerable, remarkable, impressive".
+e: Sie hat beachtliche Fortschritte gemacht. | She's made remarkable progress.
+e: Die Summe ist beachtlich. | The sum is considerable.
+@ ungeachtet
+u: Preposition with the genitive "regardless of, despite, notwithstanding" (formal).
+e: Ungeachtet des Wetters fand das Spiel statt. | The match took place regardless of the weather.
+e: Ungeachtet aller Warnungen fuhr er los. | Despite all the warnings he set off.
+@ beobachten
+u: Inseparable verb "to observe, to watch; to notice".
+e: Ich habe das Gefühl, dass ich beobachtet werde. | I feel like I'm being watched.
+e: Die Polizei beobachtet das Haus. | The police are watching the house.
+@ beobachtung
+u: Feminine noun "observation; surveillance".
+e: Der Patient bleibt zur Beobachtung im Krankenhaus. | The patient is staying in hospital for observation.
+e: Meine Beobachtungen bestätigen das. | My observations confirm that.
+@ beobachter
+u: Masculine noun "observer" (feminine Beobachterin).
+e: Beobachter erwarten einen knappen Ausgang. | Observers expect a close result.
+e: Sie ist eine gute Beobachterin. | She's a keen observer.
+@ betrachten
+u: Inseparable verb "to look at, to view; to consider, to regard (als = as)".
+e: Ich betrachte ihn als Freund. | I consider him a friend.
+e: Genau betrachtet hat er recht. | Strictly speaking, he's right.
+@ betrachtung
+u: Feminine noun "consideration, observation, reflection". "Bei näherer Betrachtung" = on closer inspection.
+e: Das bleibt bei dieser Betrachtung außen vor. | That's left out of this analysis.
+e: Ihre Betrachtungen über das Leben sind tiefsinnig. | Her reflections on life are profound.
+@ betrachter
+u: Masculine noun "viewer, observer, beholder".
+e: Schönheit liegt im Auge des Betrachters. | Beauty is in the eye of the beholder.
+e: Für den Betrachter wirkt das Bild ruhig. | To the viewer the picture looks calm.
+@ in-anbetracht
+u: Prepositional phrase "in view of, considering" + genitive (formal).
+e: In Anbetracht der Kosten verzichten wir darauf. | In view of the costs we'll do without it.
+e: In Anbetracht seines Alters spielt er gut. | Considering his age he plays well.
+@ betraechtlich
+u: Adjective/adverb "considerable, considerably".
+e: Die Preise sind beträchtlich gestiegen. | Prices have risen considerably.
+e: Es entstand ein beträchtlicher Schaden. | Considerable damage was caused.
+@ gutachten
+u: Neuter noun "(expert) report, assessment, expert opinion".
+e: Das Gericht hat ein Gutachten angefordert. | The court has requested an expert report.
+e: Laut Gutachten ist das Haus sicher. | According to the survey the house is safe.
+@ gutachter
+u: Masculine noun "expert, assessor, surveyor; reviewer".
+e: Der Gutachter hält den Angeklagten für schuldfähig. | The expert considers the defendant criminally responsible.
+e: Zwei Gutachter prüfen die Doktorarbeit. | Two reviewers are assessing the thesis.
+@ verachten
+u: Inseparable verb "to despise, to scorn"; "nicht zu verachten" = not to be sneezed at.
+e: Ein Bier wäre jetzt nicht zu verachten. | A beer wouldn't go amiss right now.
+e: Sie verachtet Menschen, die lügen. | She despises people who lie.
+@ verachtung
+u: Feminine noun "contempt, disdain".
+e: Er sprach mit Verachtung über die Politiker. | He spoke with contempt about the politicians.
+e: Sie straften ihn mit Verachtung. | They treated him with contempt.
+@ verdaechtigen
+u: Inseparable verb "to suspect (+ genitive = of)".
+e: Die Polizei verdächtigt den Nachbarn. | The police suspect the neighbour.
+e: Er wird verdächtigt, das Geld gestohlen zu haben. | He's suspected of stealing the money.
+@ beeintraechtigen
+u: Inseparable verb "to impair, to affect (negatively), to interfere with".
+e: Alkohol beeinträchtigt die Reaktion. | Alcohol impairs your reactions.
+e: Die Bauarbeiten beeinträchtigen den Verkehr. | The construction work is disrupting traffic.
+@ wagen
+u: Regular verb "to dare, to risk"; sich wagen = to venture. Also masculine noun der Wagen = car, carriage.
+e: Wer nicht wagt, der nicht gewinnt. | Nothing ventured, nothing gained.
+e: Ich wage nicht, ihn zu fragen. | I don't dare ask him.
+@ wagnis
+u: Neuter noun "risk, venture, daring undertaking".
+e: Die Firmengründung war ein Wagnis. | Starting the company was a risk.
+e: Er ging das Wagnis ein. | He took the risk.
+@ gewagt
+u: Adjective "daring, risky, bold".
+e: Das Kleid ist ziemlich gewagt. | The dress is pretty daring.
+e: Das ist ein gewagter Plan. | That's a risky plan.
+@ fuegen
+u: Regular verb "to put together, to join"; sich fügen = to submit, to comply; to fall into place.
+e: Alles fügt sich zusammen. | Everything is falling into place.
+e: Sie fügte sich dem Willen ihrer Eltern. | She submitted to her parents' wishes.
+@ verfuegung
+u: Feminine noun "disposal; order, decree". "Zur Verfügung stehen/stellen" = to be available / to make available.
+e: Die Firma stellt uns ein Auto zur Verfügung. | The company provides us with a car.
+e: Für Fragen stehe ich gern zur Verfügung. | I'm happy to answer any questions.
+@ verfuegen
+u: Inseparable verb "verfügen über" + accusative = to have (at one's disposal), to possess; also "to order, to decree".
+e: Das Hotel verfügt über einen Pool. | The hotel has a pool.
+e: Sie verfügt über viel Erfahrung. | She has a lot of experience.
+@ verfuegbar
+u: Adjective "available".
+e: Der Artikel ist derzeit nicht verfügbar. | The item is currently unavailable.
+e: Sind Sie nächste Woche verfügbar? | Are you available next week?
+@ verfuegbarkeit
+u: Feminine noun "availability".
+e: Prüfen Sie die Verfügbarkeit online. | Check availability online.
+e: Die Verfügbarkeit von Wohnungen ist gering. | The availability of flats is low.
+@ hinzufuegen
+u: Separable verb "to add".
+e: Fügen Sie eine Prise Salz hinzu. | Add a pinch of salt.
+e: Dem ist nichts hinzuzufügen. | There's nothing to add to that.
+@ einfuegen
+u: Separable verb "to insert, to paste"; sich einfügen = to fit in.
+e: Füge das Bild in den Text ein. | Insert the picture into the text.
+e: Er hat sich gut ins Team eingefügt. | He's fitted into the team well.
+@ zufuegen
+u: Separable verb "to inflict, to cause (dative person: harm, pain); to add".
+e: Was du nicht willst, dass man dir tu, das füg auch keinem andern zu. | Do as you would be done by.
+e: Der Sturm fügte der Stadt großen Schaden zu. | The storm caused the city great damage.
+@ beifuegen
+u: Separable verb "to enclose, to attach, to add".
+e: Bitte fügen Sie eine Kopie Ihres Passes bei. | Please enclose a copy of your passport.
+e: Dem Brief war ein Foto beigefügt. | A photo was enclosed with the letter.
+@ gefuege
+u: Neuter noun "structure, fabric, framework (social, economic)".
+e: Die Krise erschüttert das Gefüge der Gesellschaft. | The crisis is shaking the fabric of society.
+e: Das politische Gefüge ist instabil. | The political structure is unstable.
+@ schaden
+u: Masculine noun "damage, harm; loss" (plural Schäden). "Zu Schaden kommen" = to be harmed.
+e: Bei dem Unfall kam niemand zu Schaden. | No one was hurt in the accident.
+e: Der Sturm hat große Schäden angerichtet. | The storm caused extensive damage.
+@ schade
+u: Adjective (predicative) "a pity, a shame". "Zu schade für" = too good for.
+e: Schade, dass du nicht kommst. | It's a shame you're not coming.
+e: Dafür ist das Kleid zu schade. | The dress is too good for that.
+@ schaden-verb
+u: Regular verb "to harm, to damage, to hurt" (+ dative). "Das schadet nichts" = it doesn't hurt.
+e: Ein bisschen Bewegung schadet nicht. | A bit of exercise won't hurt.
+e: Der Skandal hat seinem Ruf geschadet. | The scandal damaged his reputation.
+@ schaedlich
+u: Adjective "harmful, damaging, detrimental".
+e: Plastik ist schädlich für die Umwelt. | Plastic is harmful to the environment.
+e: UV-Strahlen sind schädlich für die Haut. | UV rays are harmful to the skin.
+@ beschaedigen
+u: Inseparable verb "to damage (things)".
+e: Der Sturm hat das Dach beschädigt. | The storm damaged the roof.
+e: Das Paket kam beschädigt an. | The parcel arrived damaged.
+@ beschaedigung
+u: Feminine noun "damage (to objects)".
+e: Die Beschädigung muss gemeldet werden. | The damage has to be reported.
+e: Bei Beschädigung erlischt die Garantie. | The warranty is void if damaged.
+@ schaedigen
+u: Regular verb "to damage, to harm, to impair (health, reputation, interests)".
+e: Rauchen schädigt die Lunge. | Smoking damages the lungs.
+e: Die Firma wurde durch den Betrug geschädigt. | The company was harmed by the fraud.
+@ entschaedigung
+u: Feminine noun "compensation, damages".
+e: Die Opfer fordern eine Entschädigung. | The victims are demanding compensation.
+e: Bei Verspätung gibt es eine Entschädigung. | You get compensation for delays.
+@ sachschaden
+u: Masculine noun "damage to property".
+e: Der Sachschaden beträgt 10.000 Euro. | The damage to property amounts to 10,000 euros.
+e: Bei dem Unfall gab es hohen Sachschaden. | The accident caused considerable damage.
+@ sachbeschaedigung
+u: Feminine noun "criminal damage, vandalism".
+e: Graffiti gilt als Sachbeschädigung. | Graffiti counts as criminal damage.
+e: Die Jugendlichen wurden wegen Sachbeschädigung festgenommen. | The youths were arrested for vandalism.
+@ franzoesisch
+u: Adjective "French"; Französisch = the French language.
+e: Sie kocht gern französisch. | She likes cooking French food.
+e: Französisch spricht man in vielen Ländern. | French is spoken in many countries.
+@ franzose
+u: Masculine n-noun "Frenchman" (den Franzosen); plural Franzosen = the French.
+e: Die Franzosen essen spät zu Abend. | The French eat dinner late.
+e: Ein Franzose hat das Rennen gewonnen. | A Frenchman won the race.
+@ franzoesin
+u: Feminine noun "Frenchwoman".
+e: Die Französin spricht perfekt Deutsch. | The Frenchwoman speaks perfect German.
+e: Seine Mutter ist Französin. | His mother is French.
+@ not
+u: Feminine noun "need, distress, hardship, emergency". "Zur Not" = if need be; "mit Müh und Not" = only just.
+e: Zur Not schlafe ich auf dem Sofa. | If need be I'll sleep on the sofa.
+e: Er hat die Prüfung mit Müh und Not bestanden. | He only just passed the exam.
+@ notwendig
+u: Adjective "necessary, essential".
+e: Wir haben nur das Notwendigste mitgenommen. | We only took the bare essentials.
+e: Es ist notwendig, vorher zu buchen. | It's necessary to book beforehand.
+@ notwendigkeit
+u: Feminine noun "necessity, need".
+e: Ein Auto ist auf dem Land eine Notwendigkeit. | A car is a necessity in the countryside.
+e: Die Notwendigkeit von Reformen ist klar. | The need for reform is clear.
+@ notruf
+u: Masculine noun "emergency call; emergency number" (112 in Germany, 110 for police).
+e: Sie hat den Notruf gewählt. | She called the emergency number.
+e: Der Notruf ist kostenlos. | Emergency calls are free.
+@ notausgang
+u: Masculine noun "emergency exit".
+e: Der Notausgang muss frei bleiben. | The emergency exit must be kept clear.
+e: Bitte merken Sie sich den nächsten Notausgang. | Please note your nearest emergency exit.
+@ notaufnahme
+u: Feminine noun "accident and emergency (A&E), emergency room".
+e: In der Notaufnahme mussten wir lange warten. | We had to wait a long time in A&E.
+e: Bring ihn sofort in die Notaufnahme! | Take him to the emergency room right away!
+@ notfalls
+u: Adverb "if necessary, if need be, as a last resort".
+e: Notfalls können wir bei Freunden übernachten. | If need be we can stay with friends.
+e: Ich helfe dir notfalls. | I'll help you if necessary.
+@ notlage
+u: Feminine noun "emergency, plight, predicament".
+e: Er hat ihre Notlage ausgenutzt. | He took advantage of her plight.
+e: In einer Notlage hilft der Staat. | The state helps in an emergency.
+@ noetig
+u: Adjective "necessary, needed". "Nötig haben" = to need.
+e: Du hast Urlaub dringend nötig. | You badly need a holiday.
+e: Wenn nötig, rufe ich an. | If necessary, I'll call.
+@ unnoetig
+u: Adjective/adverb "unnecessary, needless(ly)".
+e: Das war unnötig kompliziert. | That was needlessly complicated.
+e: Wir wollen unnötige Kosten vermeiden. | We want to avoid unnecessary costs.
+@ benoetigen
+u: Inseparable verb "to need, to require" (formal; = brauchen).
+e: Benötigen Sie Hilfe? | Do you need help?
+e: Für den Antrag benötigen Sie ein Foto. | You need a photo for the application.
+@ noetigen
+u: Regular verb "to force, to coerce, to compel; to urge (guests to eat)".
+e: Er wurde genötigt, den Vertrag zu unterschreiben. | He was forced to sign the contract.
+e: Die Oma nötigt uns immer, noch mehr zu essen. | Grandma always urges us to eat more.
+@ noetigung
+u: Feminine noun "coercion, duress (legal)".
+e: Drängeln auf der Autobahn kann Nötigung sein. | Tailgating on the motorway can count as coercion.
+e: Er wurde wegen Nötigung verurteilt. | He was convicted of coercion.
+@ notiz
+u: Feminine noun "note, memo". "Notiz nehmen von" = to take notice of.
+e: Er nahm keine Notiz von mir. | He took no notice of me.
+e: Ich habe dir eine Notiz auf den Tisch gelegt. | I left you a note on the table.
+@ amt
+u: Neuter noun "office (position), authority, (public) office, agency".
+e: Sie ist seit zwei Jahren im Amt. | She's been in office for two years.
+e: Das Amt ist nur vormittags geöffnet. | The office is only open in the mornings.
+@ amtierend
+u: Adjective "incumbent, current, reigning".
+e: Der amtierende Präsident tritt wieder an. | The incumbent president is running again.
+e: Der amtierende Meister hat verloren. | The reigning champion lost.
+@ amtlich
+u: Adjective/adverb "official(ly)"; colloquially "certain, definite".
+e: Das amtliche Endergebnis kommt morgen. | The official final result comes tomorrow.
+e: Die Scheidung ist jetzt amtlich. | The divorce is now official.
+@ beamte
+u: Masculine noun declined like an adjective "civil servant, official" (ein Beamter, der Beamte).
+e: Beamte dürfen nicht streiken. | Civil servants aren't allowed to strike.
+e: Ein Beamter der Polizei kam vorbei. | A police officer came by.
+@ beamtin
+u: Feminine noun "(female) civil servant, official".
+e: Die Beamtin hat meinen Antrag bearbeitet. | The official processed my application.
+e: Sie ist Beamtin beim Zoll. | She's a customs officer.
+@ buergeramt
+u: Neuter noun "citizens' office (local registration office)".
+e: Beim Bürgeramt bekommt man einen neuen Ausweis. | You get a new ID card at the citizens' office.
+e: Für das Bürgeramt braucht man einen Termin. | You need an appointment for the citizens' office.
+@ finanzamt
+u: Neuter noun "tax office".
+e: Ich muss die Steuererklärung ans Finanzamt schicken. | I have to send my tax return to the tax office.
+e: Das Finanzamt erstattet mir 500 Euro. | The tax office is refunding me 500 euros.
+@ standesamt
+u: Neuter noun "registry office".
+e: Die Geburt muss beim Standesamt gemeldet werden. | The birth must be registered at the registry office.
+e: Am Standesamt warteten viele Gäste. | Lots of guests were waiting at the registry office.
+@ amerikanisch
+u: Adjective "American".
+e: Die amerikanische Botschaft ist in Berlin. | The American embassy is in Berlin.
+e: Sie hat einen amerikanischen Akzent. | She has an American accent.
+@ amerikaner
+u: Masculine noun "American (man); (regional) iced bun".
+e: Die Amerikaner wählen im November. | Americans vote in November.
+e: Sein bester Freund ist Amerikaner. | His best friend is American.
+@ amerikanerin
+u: Feminine noun "American (woman)".
+e: Die Amerikanerin lebt seit zehn Jahren in Deutschland. | The American woman has lived in Germany for ten years.
+e: Seine Freundin ist Amerikanerin. | His girlfriend is American.
+@ amerika
+u: Neuter proper noun "America (often meaning the USA)"; used without an article: in Amerika, nach Amerika.
+e: In Amerika ist alles größer. | Everything is bigger in America.
+e: Sie hat ein Jahr in Amerika studiert. | She studied in America for a year.
+@ suedamerika
+u: Neuter proper noun "South America".
+e: Brasilien ist das größte Land Südamerikas. | Brazil is the largest country in South America.
+e: Die Anden liegen in Südamerika. | The Andes are in South America.
+@ nordamerika
+u: Neuter proper noun "North America".
+e: Kanada liegt in Nordamerika. | Canada is in North America.
+e: Die Firma expandiert nach Nordamerika. | The company is expanding into North America.
+@ organisation
+u: Feminine noun "organisation; organising".
+e: Die Organisation des Festes war perfekt. | The party was perfectly organised.
+e: Er ist Mitglied einer Organisation für Menschenrechte. | He's a member of a human rights organisation.
+@ organisatorisch
+u: Adjective/adverb "organisational(ly)".
+e: Sie hat ein großes organisatorisches Talent. | She has a great talent for organisation.
+e: Organisatorisch ist alles geklärt. | Everything's sorted organisationally.
+@ organisch
+u: Adjective/adverb "organic(ally) (chemistry, medicine; also natural, gradual)". Organic food is usually "Bio".
+e: Organisch ist er gesund. | Physically he's healthy.
+e: Die Firma ist organisch gewachsen. | The company has grown organically.
+@ organismus
+u: Masculine noun "organism"; plural Organismen.
+e: Bakterien sind winzige Organismen. | Bacteria are tiny organisms.
+e: Der Organismus braucht genug Wasser. | The body needs enough water.
+@ organisieren
+u: Regular verb "to organise, to arrange; (colloquial) to get hold of".
+e: Ich organisiere die Fahrt. | I'll organise the trip.
+e: Kannst du noch Bier organisieren? | Can you get hold of some more beer?
+@ hilfsorganisation
+u: Feminine noun "aid organisation, relief agency, charity".
+e: Hilfsorganisationen helfen im Erdbebengebiet. | Aid agencies are helping in the earthquake zone.
+e: Sie spendet an eine Hilfsorganisation. | She donates to a charity.
+@ organisator
+u: Masculine noun "organiser" (feminine Organisatorin).
+e: Der Organisator der Demo wurde festgenommen. | The organiser of the demo was arrested.
+e: Sie ist eine geborene Organisatorin. | She's a born organiser.
+@ organ
+u: Neuter noun "organ (body); body, organisation; voice (colloquial)".
+e: Er hat sich als Organspender registriert. | He's registered as an organ donor.
+e: Das Parlament ist das wichtigste Organ der Demokratie. | Parliament is democracy's most important body.
+@ schuld
+u: Feminine noun "guilt, fault, blame"; "schuld sein (an)" = to be to blame (for); "die Schuld geben" = to blame.
+e: Wer ist schuld an dem Unfall? | Who's to blame for the accident?
+e: Er gibt immer anderen die Schuld. | He always blames others.
+@ anschuldigung
+u: Feminine noun "accusation, allegation".
+e: Sie hat die Anschuldigungen zurückgewiesen. | She rejected the accusations.
+e: Das ist eine schwere Anschuldigung. | That's a serious accusation.
+@ schuldig
+u: Adjective "guilty; owing (dative person)". "Jemandem etwas schuldig sein" = to owe someone something.
+e: Ich bin dir noch einen Gefallen schuldig. | I owe you a favour.
+e: Er fühlt sich schuldig. | He feels guilty.
+@ unschuldig
+u: Adjective "innocent".
+e: Er saß zehn Jahre unschuldig im Gefängnis. | He spent ten years in prison for a crime he didn't commit.
+e: Sie schaute mich unschuldig an. | She looked at me innocently.
+@ unschuldige
+u: Masculine/feminine noun declined like an adjective "innocent person"; plural "die Unschuldigen".
+e: Der Krieg trifft vor allem Unschuldige. | War hits innocent people above all.
+e: Ein Unschuldiger wurde verurteilt. | An innocent man was convicted.
+@ unschuld
+u: Feminine noun "innocence; virginity".
+e: Die Beweise zeigen seine Unschuld. | The evidence shows his innocence.
+e: Sie hat die Unschuld der Kindheit verloren. | She lost the innocence of childhood.
+@ schulden
+u: Regular verb "to owe (dative person + accusative)".
+e: Was schulde ich Ihnen? | What do I owe you?
+e: Du schuldest mir eine Erklärung. | You owe me an explanation.
+@ schulden-noun
+u: Plural noun "debts". "Schulden machen" = to get into debt.
+e: Sie hat ihre Schulden zurückgezahlt. | She paid back her debts.
+e: Der Staat macht neue Schulden. | The state is taking on new debt.
+@ entschuldigen
+u: Inseparable verb "to excuse"; "sich entschuldigen (bei + person, für + thing)" = to apologise. "Entschuldigen Sie!" = excuse me!
+e: Ich möchte mich bei dir entschuldigen. | I'd like to apologise to you.
+e: Entschuldigen Sie die Verspätung. | Sorry for the delay.
+@ entschuldigung
+u: Feminine noun "apology; excuse; sick note (school)". "Entschuldigung!" = sorry!, excuse me!
+e: Entschuldigung, ist der Platz frei? | Excuse me, is this seat free?
+e: Er brachte eine Entschuldigung von seinen Eltern mit. | He brought a note from his parents.
+@ beschuldigen
+u: Inseparable verb "to accuse (+ accusative person + genitive crime)".
+e: Sie beschuldigt ihn, gelogen zu haben. | She accuses him of lying.
+e: Der Beschuldigte schweigt. | The accused is remaining silent.
+@ verschulden
+u: Inseparable verb "to be to blame for, to cause"; sich verschulden = to get into debt; noun das Verschulden = fault.
+e: Die Stadt hat sich hoch verschuldet. | The city has run up huge debts.
+e: Den Unfall hat sie nicht verschuldet. | The accident wasn't her fault.
+@ sport
+u: Masculine noun "sport, sports; PE (school subject)". "Sport treiben/machen" = to do sport.
+e: Welchen Sport machst du? | What sport do you do?
+e: Wir haben heute zwei Stunden Sport. | We have two hours of PE today.
+@ sportlich
+u: Adjective/adverb "sporty, athletic; casual (clothes); sporting".
+e: Er kleidet sich sportlich. | He dresses casually.
+e: Sportlich war es ein schwieriges Jahr. | It was a tough year in sporting terms.
+@ sportler
+u: Masculine noun "sportsman, athlete" (feminine Sportlerin).
+e: Die Sportler bereiten sich auf Olympia vor. | The athletes are preparing for the Olympics.
+e: Sie wurde Sportlerin des Jahres. | She was named sportswoman of the year.
+@ sportverein
+u: Masculine noun "sports club".
+e: Im Sportverein kann man viele Sportarten machen. | You can do lots of sports at the sports club.
+e: Der Sportverein hat 500 Mitglieder. | The sports club has 500 members.
+@ sporthalle
+u: Feminine noun "sports hall, gym(nasium)".
+e: Die Sporthalle wird als Notunterkunft genutzt. | The sports hall is being used as an emergency shelter.
+e: Der Sportunterricht findet in der Sporthalle statt. | PE takes place in the gym.
+@ motorsport
+u: Masculine noun "motor sport, motor racing".
+e: Formel 1 ist die Königsklasse im Motorsport. | Formula 1 is the premier class of motor sport.
+e: Motorsport ist sehr teuer. | Motor racing is very expensive.
+@ sportwagen
+u: Masculine noun "sports car".
+e: Ein Sportwagen braucht viel Benzin. | A sports car uses a lot of petrol.
+e: Er träumt von einem Sportwagen. | He dreams of a sports car.
+@ radsport
+u: Masculine noun "cycling (as a sport)".
+e: Die Tour de France ist das wichtigste Rennen im Radsport. | The Tour de France is the most important race in cycling.
+e: Im Radsport gab es viele Dopingfälle. | There have been many doping cases in cycling.
+@ lied
+u: Neuter noun "song"; plural Lieder. "Davon kann ich ein Lied singen" = I know all about that.
+e: Davon kann ich ein Lied singen! | Don't I know it!
+e: Das Lied läuft ständig im Radio. | The song is always on the radio.
+@ farbe
+u: Feminine noun "colour; paint; suit (cards)".
+e: Wir brauchen zwei Eimer Farbe. | We need two tins of paint.
+e: Rot ist meine Lieblingsfarbe. | Red is my favourite colour.
+@ faerben
+u: Regular verb "to dye, to colour"; sich färben = to change colour.
+e: Im Herbst färben sich die Blätter. | In autumn the leaves change colour.
+e: Zu Ostern färben wir Eier. | We dye eggs at Easter.
+@ farbig
+u: Adjective "coloured, colourful". (Avoid using it for people.)
+e: Das Buch hat farbige Bilder. | The book has colour pictures.
+e: Die Häuser sind bunt und farbig. | The houses are bright and colourful.
+@ faerbung
+u: Feminine noun "colouring, tint, hue; slant, bias".
+e: Die Färbung der Haare hält sechs Wochen. | The hair colour lasts six weeks.
+e: Der Bericht hat eine politische Färbung. | The report has a political slant.
+@ hautfarbe
+u: Feminine noun "skin colour".
+e: Diskriminierung wegen der Hautfarbe ist verboten. | Discrimination based on skin colour is forbidden.
+e: Die Creme passt sich der Hautfarbe an. | The cream adapts to your skin tone.
+@ farbstoff
+u: Masculine noun "dye, colouring, pigment".
+e: Die Süßigkeiten sind ohne künstliche Farbstoffe. | The sweets contain no artificial colourings.
+e: Pflanzen enthalten natürliche Farbstoffe. | Plants contain natural pigments.
+@ normal
+u: Adjective/adverb "normal(ly), ordinary; regular (petrol)".
+e: Bei uns ist alles normal. | Everything's normal here.
+e: Er ist ganz normal geblieben. | He's stayed completely down to earth.
+@ normalitaet
+u: Feminine noun "normality".
+e: Nach dem Urlaub kehrt die Normalität zurück. | After the holiday things return to normal.
+e: Wir wünschen uns ein Stück Normalität. | We long for a bit of normality.
+@ normalfall
+u: Masculine noun "normal case, usual situation". "Im Normalfall" = normally.
+e: Das ist nicht der Normalfall. | That's not the usual situation.
+e: Im Normalfall antworten wir innerhalb von zwei Tagen. | We normally reply within two days.
+@ norm
+u: Feminine noun "norm, standard"; "DIN-Norm" = German industry standard.
+e: Er hält sich nicht an die gesellschaftlichen Normen. | He doesn't conform to social norms.
+e: Das Gerät erfüllt die europäische Norm. | The device meets the European standard.
+@ enorm
+u: Adjective/adverb "enormous(ly), huge, tremendous(ly)".
+e: Die Kosten sind enorm gestiegen. | Costs have risen enormously.
+e: Das ist ein enormer Fortschritt. | That's tremendous progress.
+@ top
+u: Adjective (colloquial, indeclinable) "top, excellent, great"; also prefix top- (topfit, topmodern).
+e: Er ist top in Form. | He's in top form.
+e: Die Qualität ist top. | The quality is excellent.
+@ cool
+u: Adjective (colloquial) "cool, great; laid-back".
+e: Bleib cool! | Stay calm!
+e: Das ist ein cooler Typ. | He's a cool guy.
+@ fern
+u: Adjective/adverb "far, distant, remote". "Der Ferne Osten" = the Far East.
+e: Das sei fern von mir! | Far be it from me!
+e: Sie reist gern in ferne Länder. | She likes travelling to faraway countries.
+@ entfernen
+u: Inseparable verb "to remove"; sich entfernen = to move away, to leave.
+e: Der Arzt entfernte die Fäden. | The doctor removed the stitches.
+e: Er hat sich vom Unfallort entfernt. | He left the scene of the accident.
+@ entfernt
+u: Adjective "distant, remote; far (away)"; "nicht im Entferntesten" = not in the slightest.
+e: Sie ist eine entfernte Verwandte. | She's a distant relative.
+e: Daran habe ich nicht im Entferntesten gedacht. | That didn't even cross my mind.
+@ entfernung
+u: Feminine noun "distance; removal".
+e: Aus der Entfernung sieht es klein aus. | From a distance it looks small.
+e: Die Entfernung des Tumors war erfolgreich. | The removal of the tumour was successful.
+@ ferne
+u: Feminine noun "distance, distant lands". "In der Ferne" = in the distance; "aus der Ferne" = from afar.
+e: Aus der Ferne hörte man Musik. | Music could be heard from afar.
+e: Ihn zieht es in die Ferne. | He has the travel bug.
+@ fernverkehr
+u: Masculine noun "long-distance traffic/transport".
+e: Der Fernverkehr der Bahn fällt wegen Streiks aus. | Long-distance trains are cancelled because of strikes.
+e: Lkw im Fernverkehr fahren oft nachts. | Long-haul lorries often drive at night.
+@ position
+u: Feminine noun "position (place, job, opinion)".
+e: Er hat eine leitende Position in der Firma. | He has a senior position in the company.
+e: Wie ist Ihre Position zu diesem Thema? | What's your position on this issue?
+@ positionieren
+u: Regular verb "to position, to place"; sich positionieren = to take a stance; to position oneself.
+e: Die Partei muss sich klar positionieren. | The party has to take a clear stance.
+e: Positionieren Sie die Kamera über dem Tisch. | Position the camera above the table.
+@ opposition
+u: Feminine noun "opposition (politics; also resistance)".
+e: Die Opposition stimmte gegen das Gesetz. | The opposition voted against the bill.
+e: Seine Partei ist seit Jahren in der Opposition. | His party has been in opposition for years.
+@ komposition
+u: Feminine noun "composition (music, art)".
+e: Die Komposition des Bildes ist harmonisch. | The composition of the picture is harmonious.
+e: Er spielte eine eigene Komposition. | He played a composition of his own.
+@ fuehrungsposition
+u: Feminine noun "leadership position, management position".
+e: Sie hat eine Führungsposition in der Bank. | She holds a management position at the bank.
+e: Die Firma will mehr Frauen in Führungspositionen. | The company wants more women in leadership positions.
+@ dran
+u: Adverb (colloquial for daran) "on it, at it". "Dran sein" = to be one's turn; "gut dran sein" = to be well off.
+e: Jetzt bist du dran! | It's your turn now!
+e: Ich bin nah dran, aufzugeben. | I'm close to giving up.

@@ -1,0 +1,169 @@
+#- freunden, befreunden, Reading, Inform, Performance, toll, oh, Internet, mancher, Manchester, Lesen, Lese, Bayerns, Niederbayer, schliess, schliessung, erschliessung, Gelsenkirchen, Kirchner, kirchheim, Neunkirchen, Euskirchen, Fühlen, Gefühlte, Erwarten, Wart, Torwa, Bisschen, Wahler
+# root=Ding | theme=Pensamiento y percepción
+das Ding|n|thing|Was ist das für ein **Ding**?|What kind of thing is that?|
+unbedingt|adv|absolutely, by all means|Du musst den Film **unbedingt** sehen!|You absolutely must see the film!|
+die Bedingung|n|condition|Unter einer **Bedingung**: Du kochst!|On one condition: you cook!|
+bedingt|adj|conditional; limited; due to|Das ist nur **bedingt** richtig.|That's only partly true.|
+bedingen|v|to cause, to determine|Armut und Krankheit **bedingen** sich gegenseitig.|Poverty and illness are mutually dependent.|
+die Rahmenbedingung|n|framework condition|Die **Rahmenbedingungen** müssen stimmen.|The general conditions have to be right.|
+die Arbeitsbedingung|n|working condition|Die **Arbeitsbedingungen** sind schlecht.|The working conditions are bad.|
+bedingungslos|adj|unconditional|Sie liebt ihn **bedingungslos**.|She loves him unconditionally.|
+# root=Zahl | theme=Números y cantidades
+die Zahl|n|number|Nenn mir eine **Zahl** zwischen eins und zehn.|Name a number between one and ten.|🔢
+zahlen|v|to pay|Kann ich mit Karte **zahlen**?|Can I pay by card?|💳
+zurückzahlen|v|to pay back|Ich **zahle** dir das Geld morgen **zurück**.|I'll pay you the money back tomorrow.|
+einzahlen|v|to pay in|Ich **zahle** Geld auf mein Konto **ein**.|I'm paying money into my account.|
+bezahlen|v|to pay (for)|Ich **bezahle** die Rechnung.|I'll pay the bill.|
+die Bezahlung|n|payment; pay|Die **Bezahlung** ist schlecht.|The pay is bad.|
+die Zahlung|n|payment|Die **Zahlung** ist eingegangen.|The payment has been received.|
+auszahlen|v|to pay out; (sich) to pay off|Die harte Arbeit hat sich **ausgezahlt**.|The hard work paid off.|
+der Steuerzahler|n|taxpayer|Das zahlt am Ende der **Steuerzahler**.|In the end the taxpayer pays.|
+zählen|v|to count|Das Kind kann bis hundert **zählen**.|The child can count to a hundred.|
+unzählig|adj|countless|Ich habe es **unzählige** Male versucht.|I've tried countless times.|
+die Anzahl|n|number, quantity|Die **Anzahl** der Teilnehmer ist begrenzt.|The number of participants is limited.|
+die Vielzahl|n|multitude, large number|Es gibt eine **Vielzahl** von Möglichkeiten.|There's a multitude of options.|
+erzählen|v|to tell, to narrate|**Erzähl** mir von deiner Reise!|Tell me about your trip!|
+die Erzählung|n|story, narrative|Die **Erzählung** spielt im Mittelalter.|The story is set in the Middle Ages.|
+der Erzähler|n|narrator|Der **Erzähler** ist ein Kind.|The narrator is a child.|
+die Mehrzahl|n|majority; plural|Die **Mehrzahl** der Gäste war jung.|Most of the guests were young.|
+# root=fünf | theme=Números y cantidades
+fünf|num|five|Ich habe **fünf** Minuten Zeit.|I have five minutes.|5️⃣
+fünft|adj|fifth|Das ist mein **fünfter** Versuch.|That's my fifth attempt.|
+fünfzehn|num|fifteen|Der Bus kommt in **fünfzehn** Minuten.|The bus comes in fifteen minutes.|
+fünfzig|num|fifty|Das Hemd kostet **fünfzig** Euro.|The shirt costs fifty euros.|
+das Fünftel|n|fifth (fraction)|Ein **Fünftel** der Bevölkerung ist über 65.|A fifth of the population is over 65.|
+# root=Form | theme=Cualidades y descripciones
+die Form|n|form, shape|Der Tisch hat eine runde **Form**.|The table has a round shape.|
+geformt|adj|shaped|Die Vase ist schön **geformt**.|The vase is beautifully shaped.|
+formell|adj|formal|Das ist eine **formelle** Einladung.|That's a formal invitation.|
+förmlich|adj|formal|Er ist immer sehr **förmlich**.|He's always very formal.|
+die Information|n|information|Danke für die **Information**.|Thanks for the information.|ℹ️
+informieren|v|to inform|Bitte **informieren** Sie mich.|Please inform me.|
+die Formel|n|formula|Kennst du die **Formel**?|Do you know the formula?|
+das Format|n|format|Die Datei hat das falsche **Format**.|The file has the wrong format.|
+die Plattform|n|platform|Die **Plattform** hat Millionen Nutzer.|The platform has millions of users.|
+die Reform|n|reform|Die **Reform** wird viel kosten.|The reform will cost a lot.|
+formulieren|v|to formulate, to phrase|Wie soll ich das **formulieren**?|How should I phrase that?|
+die Formulierung|n|wording, formulation|Die **Formulierung** ist unglücklich.|The wording is unfortunate.|
+formal|adj|formal|Das ist nur eine **formale** Frage.|That's just a formal question.|
+die Uniform|n|uniform|Der Soldat trägt eine **Uniform**.|The soldier is wearing a uniform.|
+das Formular|n|form (document)|Bitte füllen Sie das **Formular** aus.|Please fill in the form.|📄
+# root=egal | theme=Pensamiento y percepción
+egal|adj|all the same, doesn't matter|Das ist mir **egal**.|I don't care.|🤷
+legal|adj|legal|Ist das überhaupt **legal**?|Is that even legal?|
+illegal|adj|illegal|Das ist **illegal**!|That's illegal!|
+# root=Regal | theme=Casa y hogar
+das Regal|n|shelf|Die Bücher stehen im **Regal**.|The books are on the shelf.|
+# root=Artikel | theme=Comunicación y lenguaje
+der Artikel|n|article|Hast du den **Artikel** gelesen?|Have you read the article?|📰
+# root=Wahl | theme=Sociedad, política y ley
+die Wahl|n|election; choice|Du hast keine **Wahl**.|You have no choice.|🗳️
+das Wahlergebnis|n|election result|Das **Wahlergebnis** ist knapp.|The election result is close.|
+wählen|v|to choose; to vote; to dial|Wen **wählst** du?|Who are you voting for?|
+die Auswahl|n|selection, choice|Die **Auswahl** ist riesig.|The selection is huge.|
+auswählen|v|to select, to choose|**Wähl** eine Farbe **aus**!|Choose a colour!|
+der Wähler|n|voter|Die **Wähler** sind unzufrieden.|The voters are dissatisfied.|
+der Wahlkampf|n|election campaign|Der **Wahlkampf** hat begonnen.|The election campaign has started.|
+die Bundestagswahl|n|federal election|Die **Bundestagswahl** ist im September.|The federal election is in September.|
+die Landtagswahl|n|state election|Bei der **Landtagswahl** gewann die Opposition.|The opposition won the state election.|
+die Kommunalwahl|n|local election|Bei der **Kommunalwahl** darf ich wählen.|I can vote in the local election.|
+die Neuwahl|n|new election|Es gibt **Neuwahlen**.|There will be new elections.|
+der Wahlkreis|n|constituency|Er gewann seinen **Wahlkreis**.|He won his constituency.|
+die Wahlbeteiligung|n|voter turnout|Die **Wahlbeteiligung** war niedrig.|Voter turnout was low.|
+wählerisch|adj|choosy, picky|Beim Essen ist er sehr **wählerisch**.|He's very picky about food.|
+# root=Foto | theme=Arte, cultura y ocio
+das Foto|n|photo|Kannst du ein **Foto** von uns machen?|Can you take a photo of us?|📷
+die Fotografie|n|photography; photograph|Sie interessiert sich für **Fotografie**.|She's interested in photography.|
+der Fotograf|n|photographer|Der **Fotograf** macht Bilder von der Hochzeit.|The photographer takes pictures of the wedding.|
+fotografieren|v|to photograph|Hier darf man nicht **fotografieren**.|You're not allowed to take photos here.|
+# root=sorgen | theme=Emociones y carácter
+sorgen|v|(für) to take care of; (sich) to worry|Ich **sorge** für das Essen.|I'll take care of the food.|
+die Sorge|n|worry, concern|Mach dir keine **Sorgen**!|Don't worry!|
+besorgt|adj|worried|Die Eltern sind sehr **besorgt**.|The parents are very worried.|
+besorgen|v|to get, to buy|Kannst du Brot **besorgen**?|Can you get some bread?|
+versorgen|v|to supply, to provide for; to care for|Die Ärzte **versorgen** die Verletzten.|The doctors are treating the injured.|
+die Versorgung|n|supply, provision; care|Die **Versorgung** mit Strom ist gesichert.|The electricity supply is secure.|
+sorgfältig|adj|careful|Lies den Vertrag **sorgfältig**!|Read the contract carefully!|
+die Sorgfalt|n|care|Er arbeitet mit großer **Sorgfalt**.|He works with great care.|
+entsorgen|v|to dispose of|Batterien muss man richtig **entsorgen**.|Batteries have to be disposed of properly.|
+die Entsorgung|n|disposal|Die **Entsorgung** von Müll kostet Geld.|Waste disposal costs money.|
+die Vorsorge|n|precaution; provision|Die **Vorsorge** beim Arzt ist kostenlos.|Check-ups at the doctor's are free.|
+sorglos|adj|carefree|Sie leben ganz **sorglos**.|They live completely carefree.|
+# root=System | theme=Ciencia y tecnología
+das System|n|system|Das **System** funktioniert nicht.|The system isn't working.|
+systematisch|adj|systematic|Wir gehen **systematisch** vor.|We're proceeding systematically.|
+das Betriebssystem|n|operating system|Das **Betriebssystem** muss aktualisiert werden.|The operating system needs updating.|
+das Immunsystem|n|immune system|Vitamin C stärkt das **Immunsystem**.|Vitamin C strengthens the immune system.|
+das Ökosystem|n|ecosystem|Der Wald ist ein komplexes **Ökosystem**.|The forest is a complex ecosystem.|
+das Nervensystem|n|nervous system|Stress belastet das **Nervensystem**.|Stress puts a strain on the nervous system.|
+das Gesundheitssystem|n|healthcare system|Das **Gesundheitssystem** ist teuer.|The healthcare system is expensive.|
+das Schulsystem|n|school system|Das deutsche **Schulsystem** ist kompliziert.|The German school system is complicated.|
+# root=rund | theme=Cualidades y descripciones
+rund|adj|round; around, about|Der Tisch ist **rund**.|The table is round.|⭕
+die Runde|n|round; lap; group|Wir gehen eine **Runde** spazieren.|We're going for a little walk.|
+der Rundfunk|n|broadcasting, radio|Er arbeitet beim **Rundfunk**.|He works in broadcasting.|📻
+rundum|adv|all round, completely|Ich bin **rundum** zufrieden.|I'm completely satisfied.|
+die Vorrunde|n|preliminary round|Das Team ist in der **Vorrunde** ausgeschieden.|The team was knocked out in the preliminary round.|
+# root=Grund | theme=Pensamiento y percepción
+der Grundstein|n|foundation stone|Heute wird der **Grundstein** gelegt.|The foundation stone is being laid today.|
+das Grundeinkommen|n|basic income|Sie fordern ein **Grundeinkommen** für alle.|They demand a basic income for everyone.|
+der Hauptgrund|n|main reason|Der **Hauptgrund** ist das Geld.|The main reason is money.|
+der Grundriss|n|floor plan|Hier ist der **Grundriss** der Wohnung.|Here's the floor plan of the flat.|
+# root=regieren | theme=Sociedad, política y ley
+die Regierung|n|government|Die **Regierung** plant neue Gesetze.|The government is planning new laws.|
+regieren|v|to govern, to rule|Die Partei **regiert** seit acht Jahren.|The party has governed for eight years.|
+die Bundesregierung|n|federal government|Die **Bundesregierung** sitzt in Berlin.|The federal government is based in Berlin.|
+die Landesregierung|n|state government|Die **Landesregierung** hat entschieden.|The state government has decided.|
+der Regierungschef|n|head of government|Der **Regierungschef** besucht Paris.|The head of government is visiting Paris.|
+regierend|adj|ruling, governing|Der **regierende** Bürgermeister von Berlin...|The governing mayor of Berlin...|
+die Regel|n|rule|Das ist gegen die **Regeln**.|That's against the rules.|
+regeln|v|to regulate, to settle|Das **regeln** wir morgen.|We'll sort that out tomorrow.|
+die Regelung|n|regulation, arrangement|Es gibt eine neue **Regelung**.|There's a new regulation.|
+in der Regel|adv|as a rule, usually|**In der Regel** arbeite ich bis fünf.|As a rule I work until five.|
+# root=Tod | theme=Cuerpo y salud
+der Tod|n|death|Der **Tod** seines Vaters traf ihn schwer.|His father's death hit him hard.|💀
+der Todesfall|n|death|Wegen eines **Todesfalls** ist das Geschäft geschlossen.|The shop is closed due to a death.|
+tot|adj|dead|Die Pflanze ist **tot**.|The plant is dead.|
+töten|v|to kill|Der Löwe **tötet** eine Gazelle.|The lion kills a gazelle.|
+die Tötung|n|killing|Er wurde wegen fahrlässiger **Tötung** verurteilt.|He was convicted of negligent homicide.|
+tödlich|adj|fatal, deadly|Der Unfall war **tödlich**.|The accident was fatal.|
+die Todesstrafe|n|death penalty|Die **Todesstrafe** ist abgeschafft.|The death penalty has been abolished.|
+der Tote|n|dead person; (pl.) the dead|Bei dem Unfall gab es zwei **Tote**.|There were two deaths in the accident.|
+# root=Film | theme=Arte, cultura y ocio
+der Film|n|film|Der **Film** war spannend.|The film was exciting.|🎬
+filmen|v|to film|Er **filmt** alles mit dem Handy.|He films everything with his phone.|
+die Verfilmung|n|film adaptation|Die **Verfilmung** des Romans ist gut.|The film adaptation of the novel is good.|
+der Dokumentarfilm|n|documentary|Wir sehen einen **Dokumentarfilm** über Wale.|We're watching a documentary about whales.|
+der Spielfilm|n|feature film|Heute Abend läuft ein **Spielfilm**.|There's a feature film on tonight.|
+der Horrorfilm|n|horror film|Ich mag keine **Horrorfilme**.|I don't like horror films.|
+# root=toll | theme=Cualidades y descripciones
+toll|adj|great, fantastic|Das ist eine **tolle** Idee!|That's a great idea!|🤩
+# root=laut | theme=Comunicación y lenguaje
+laut|adj|loud; according to|Die Musik ist zu **laut**.|The music is too loud.|🔊
+der Laut|n|sound|Er gab keinen **Laut** von sich.|He didn't make a sound.|
+lauten|v|to be, to read (text)|Die Antwort **lautet**: Nein.|The answer is: no.|
+läuten|v|to ring (bell)|Die Glocken **läuten**.|The bells are ringing.|🔔
+erläutern|v|to explain|Können Sie das näher **erläutern**?|Can you explain that in more detail?|
+die Erläuterung|n|explanation|Danke für die **Erläuterung**.|Thanks for the explanation.|
+leise|adj|quiet, soft|Sprich bitte **leise**!|Please speak quietly!|🤫
+# root=schauen | theme=Pensamiento y percepción
+schauen|v|to look|**Schau** mal, ein Regenbogen!|Look, a rainbow!|👀
+die Schau|n|show|Die **Schau** war beeindruckend.|The show was impressive.|
+der Zuschauer|n|spectator, viewer|Das Stadion hat 50.000 **Zuschauer**.|The stadium holds 50,000 spectators.|
+anschauen|v|to look at, to watch|Wollen wir uns die Stadt **anschauen**?|Shall we take a look at the city?|
+zuschauen|v|to watch|Ich **schaue** beim Kochen **zu**.|I'm watching the cooking.|
+nachschauen|v|to look up, to check|Ich **schaue** im Kalender **nach**.|I'll check in the calendar.|
+vorbeischauen|v|to drop by|**Schau** mal bei uns **vorbei**!|Drop by and see us!|
+anschaulich|adj|clear, vivid|Er erklärt alles sehr **anschaulich**.|He explains everything very clearly.|
+überschaubar|adj|manageable, clear|Die Kosten sind **überschaubar**.|The costs are manageable.|
+das Schaufenster|n|shop window|Im **Schaufenster** liegen schöne Schuhe.|There are nice shoes in the shop window.|
+# root=Gruppe | theme=Sociedad, política y ley
+die Gruppe|n|group|Wir arbeiten in **Gruppen**.|We work in groups.|👥
+die Zielgruppe|n|target group|Die **Zielgruppe** sind junge Leute.|The target group is young people.|
+die Gruppierung|n|grouping, faction|Mehrere **Gruppierungen** protestierten.|Several groups protested.|
+die Arbeitsgruppe|n|working group|Die **Arbeitsgruppe** trifft sich montags.|The working group meets on Mondays.|
+die Bevölkerungsgruppe|n|population group|Alle **Bevölkerungsgruppen** sind betroffen.|All population groups are affected.|
+# root=trotz | theme=Básicos y gramática
+trotzdem|adv|nevertheless, anyway|Es regnet, aber wir gehen **trotzdem**.|It's raining but we're going anyway.|
+trotz|prep|despite, in spite of|**Trotz** des Regens gingen wir spazieren.|Despite the rain we went for a walk.|
+trotzig|adj|defiant, stubborn|Das Kind ist sehr **trotzig**.|The child is very stubborn.|

@@ -1,0 +1,190 @@
+#- Deutschlands, Fachleut, klara, Kurzer, Stärkere, bedankt, bestärkt, aufgebrauch, Verwenden, abgebildet, ausgebildet, Ausgebil, gebraucht, zubereitet, Hören, gefällt
+# root=deutsch | theme=Sociedad, política y ley
+deutsch|adj|German|Ich lerne seit einem Jahr **Deutsch**.|I've been learning German for a year.|🇩🇪
+der Deutsche|n|German (person)|Viele **Deutsche** machen Urlaub in Spanien.|Many Germans go on holiday in Spain.|
+Deutschland|x|Germany|**Deutschland** hat sechzehn Bundesländer.|Germany has sixteen federal states.|🇩🇪
+deutschsprachig|adj|German-speaking|Österreich ist ein **deutschsprachiges** Land.|Austria is a German-speaking country.|
+deutschlandweit|adj|throughout Germany|Das Ticket gilt **deutschlandweit**.|The ticket is valid throughout Germany.|
+süddeutsch|adj|southern German|Das ist ein **süddeutsches** Wort.|That's a southern German word.|
+norddeutsch|adj|northern German|Er spricht mit **norddeutschem** Akzent.|He speaks with a northern German accent.|
+ostdeutsch|adj|east German|Leipzig ist eine **ostdeutsche** Stadt.|Leipzig is an east German city.|
+westdeutsch|adj|west German|Köln ist eine große **westdeutsche** Stadt.|Cologne is a large west German city.|
+deuten|v|to interpret; to point|Er **deutete** auf das Schild.|He pointed at the sign.|👉
+angedeutet|adj|hinted|Er hat es nur **angedeutet**.|He only hinted at it.|
+deutlich|adj|clear, distinct|Bitte sprechen Sie **deutlich**.|Please speak clearly.|
+verdeutlichen|v|to make clear, to illustrate|Ein Beispiel **verdeutlicht** das Problem.|An example illustrates the problem.|
+bedeuten|v|to mean|Was **bedeutet** dieses Wort?|What does this word mean?|
+die Bedeutung|n|meaning; importance|Das Wort hat zwei **Bedeutungen**.|The word has two meanings.|
+bedeutend|adj|significant, important|Sie ist eine **bedeutende** Wissenschaftlerin.|She's an important scientist.|
+unbedeutend|adj|insignificant|Das ist ein **unbedeutendes** Detail.|That's an insignificant detail.|
+andeuten|v|to hint, to imply|Er hat **angedeutet**, dass er kündigt.|He hinted that he's quitting.|
+die Andeutung|n|hint, allusion|Sie machte eine **Andeutung**.|She dropped a hint.|
+die Deutung|n|interpretation|Es gibt verschiedene **Deutungen** des Gedichts.|There are different interpretations of the poem.|
+# root=ob | theme=Básicos y gramática
+ob|conj|whether, if|Weißt du, **ob** er kommt?|Do you know whether he's coming?|
+obwohl|conj|although|**Obwohl** es regnet, gehen wir spazieren.|Although it's raining, we're going for a walk.|
+obgleich|conj|although (formal)|**Obgleich** er müde war, arbeitete er weiter.|Although he was tired, he kept working.|
+# root=liegen | theme=Espacio y posición
+liegen|v|to lie, to be situated|Das Buch **liegt** auf dem Tisch.|The book is lying on the table.|🛌
+vorliegen|v|to be available, to exist|Die Ergebnisse **liegen** noch nicht **vor**.|The results aren't available yet.|
+vorliegend|adj|present, at hand|Im **vorliegenden** Fall ist das anders.|In the present case it's different.|
+anliegen|v|to fit tightly; to be on the agenda|Was **liegt** heute **an**?|What's on the agenda today?|
+das Anliegen|n|concern, request|Ich habe ein wichtiges **Anliegen**.|I have an important request.|
+umliegend|adj|surrounding|Die **umliegenden** Dörfer sind sehr ruhig.|The surrounding villages are very quiet.|
+gegenüberliegend|adj|opposite|Auf der **gegenüberliegenden** Seite ist ein Café.|There's a café on the opposite side.|
+obliegen|v|to be incumbent on|Die Entscheidung **obliegt** dem Chef.|The decision is the boss's responsibility.|
+erliegen|v|to succumb to|Er **erlag** seinen Verletzungen.|He succumbed to his injuries.|
+die Liege|n|lounger, couch|Sie liegt auf der **Liege** am Pool.|She's lying on the lounger by the pool.|
+die Lage|n|location; situation|Das Hotel hat eine tolle **Lage**.|The hotel has a great location.|
+die Grundlage|n|basis, foundation|Vertrauen ist die **Grundlage** jeder Freundschaft.|Trust is the basis of every friendship.|
+die Anlage|n|facility, plant; system; attachment|Die **Anlage** produziert Strom.|The plant produces electricity.|
+die Niederlage|n|defeat|Die Mannschaft erlitt eine **Niederlage**.|The team suffered a defeat.|
+die Auflage|n|edition, print run; condition|Das Buch hat eine hohe **Auflage**.|The book has a large print run.|
+die Neuauflage|n|new edition; rerun|Die **Neuauflage** erscheint im Herbst.|The new edition comes out in autumn.|
+die Vorlage|n|template, model; draft|Ich nutze eine **Vorlage** für den Brief.|I'm using a template for the letter.|
+die Beilage|n|side dish; supplement|Als **Beilage** gibt es Reis.|There's rice as a side dish.|🍚
+legen|v|to lay, to put (flat)|**Leg** das Handy auf den Tisch.|Put the phone on the table.|
+festgelegt|adj|fixed, determined|Der Termin ist **festgelegt**.|The date is fixed.|
+die Festlegung|n|determination, setting|Die **Festlegung** der Preise dauert.|Setting the prices takes time.|
+zurücklegen|v|to cover (distance); to put back|Wir haben 20 Kilometer **zurückgelegt**.|We covered 20 kilometres.|
+hinlegen|v|to lie down; to put down|Ich **lege** mich kurz **hin**.|I'm going to lie down for a bit.|
+darlegen|v|to set out, to explain|Er **legte** seine Gründe **dar**.|He set out his reasons.|
+einlegen|v|to insert; to lodge|Er hat Widerspruch **eingelegt**.|He lodged an objection.|
+auflegen|v|to hang up; to put on|Sie hat einfach **aufgelegt**.|She just hung up.|
+auslegen|v|to interpret; to lay out|Man kann das Gesetz unterschiedlich **auslegen**.|The law can be interpreted differently.|
+die Auslegung|n|interpretation|Das ist eine Frage der **Auslegung**.|That's a matter of interpretation.|
+# root=fliegen | theme=Movimiento y viajes
+fliegen|v|to fly|Wir **fliegen** morgen nach Rom.|We're flying to Rome tomorrow.|✈️
+der Flug|n|flight|Der **Flug** dauert drei Stunden.|The flight takes three hours.|
+der Flughafen|n|airport|Ich bringe dich zum **Flughafen**.|I'll take you to the airport.|🛫
+das Flugzeug|n|aeroplane|Das **Flugzeug** landet pünktlich.|The plane is landing on time.|✈️
+der Flieger|n|plane (colloquial); aviator|Mein **Flieger** geht um sieben.|My plane leaves at seven.|
+die Fliege|n|fly; bow tie|Eine **Fliege** sitzt auf dem Kuchen.|A fly is sitting on the cake.|🪰
+der Ausflug|n|trip, excursion|Am Sonntag machen wir einen **Ausflug**.|On Sunday we're going on a trip.|🧺
+der Einfluss|n|influence|Er hat großen **Einfluss** auf sie.|He has great influence over her.|
+einflussreich|adj|influential|Sie ist eine **einflussreiche** Politikerin.|She's an influential politician.|
+auffliegen|v|to fly up; to be exposed|Der Betrug ist **aufgeflogen**.|The fraud has been exposed.|
+der Flügel|n|wing; grand piano|Der Vogel hat einen verletzten **Flügel**.|The bird has an injured wing.|🪽
+flüchtig|adj|fleeting; fugitive|Ich kenne ihn nur **flüchtig**.|I only know him slightly.|
+# root=dürfen | theme=Básicos y gramática
+dürfen|v|to be allowed to, may|**Darf** ich hier parken?|May I park here?|
+das Bedürfnis|n|need|Jeder hat das **Bedürfnis** nach Liebe.|Everyone has a need for love.|
+bedürfen|v|to require (formal)|Das **bedarf** einer Erklärung.|That requires an explanation.|
+bedürftig|adj|needy|Die Spenden gehen an **bedürftige** Familien.|The donations go to needy families.|
+der Bedarf|n|need, demand|Bei **Bedarf** rufen Sie mich an.|Call me if needed.|
+# root=zwischen | theme=Espacio y posición
+zwischen|prep|between|Das Café liegt **zwischen** der Bank und der Post.|The café is between the bank and the post office.|↔️
+inzwischen|adv|meanwhile, by now|**Inzwischen** ist es dunkel geworden.|In the meantime it's got dark.|
+dazwischen|adv|in between|Zwei Häuser und ein Garten **dazwischen**.|Two houses and a garden in between.|
+zwischenzeitlich|adv|in the meantime|Die Preise sind **zwischenzeitlich** gestiegen.|Prices have risen in the meantime.|
+der Zwischenfall|n|incident|Die Reise verlief ohne **Zwischenfälle**.|The journey went without incident.|
+# root=bleiben | theme=Acciones cotidianas
+bleiben|v|to stay, to remain|Ich **bleibe** heute zu Hause.|I'm staying at home today.|
+verbleibend|adj|remaining|Die **verbleibende** Zeit ist knapp.|The remaining time is short.|
+die Bleibe|n|place to stay|Sie suchen eine **Bleibe** für die Nacht.|They're looking for a place to stay for the night.|
+verbleiben|v|to remain; to agree|Wie **verbleiben** wir?|What shall we agree on?|
+der Verbleib|n|whereabouts|Der **Verbleib** des Geldes ist unklar.|The whereabouts of the money is unclear.|
+zurückbleiben|v|to stay behind|Die Kinder sind im Hotel **zurückgeblieben**.|The children stayed behind at the hotel.|
+ausbleiben|v|to fail to come, to not happen|Der Erfolg **blieb** leider **aus**.|Unfortunately success didn't come.|
+bleibend|adj|lasting, permanent|Das hinterlässt einen **bleibenden** Eindruck.|That leaves a lasting impression.|
+übrig|adj|left over, remaining|Ist noch Kuchen **übrig**?|Is there any cake left?|🍰
+übrigens|adv|by the way|**Übrigens**, morgen ist Feiertag.|By the way, tomorrow is a holiday.|
+# root=beide | theme=Números y cantidades
+beide|pron|both|**Beide** Brüder spielen Fußball.|Both brothers play football.|
+beidseitig|adj|on both sides, mutual|Das Papier ist **beidseitig** bedruckt.|The paper is printed on both sides.|
+# root=gleich | theme=Cualidades y descripciones
+gleich|adj|same, equal; right away|Wir haben das **gleiche** Auto.|We have the same car.|🟰
+die Ungleichheit|n|inequality|Die soziale **Ungleichheit** wächst.|Social inequality is growing.|
+gleichsetzen|v|to equate|Man kann das nicht **gleichsetzen**.|You can't equate the two.|
+gleichwertig|adj|equivalent|Die Abschlüsse sind **gleichwertig**.|The qualifications are equivalent.|
+die Gleichstellung|n|equality|Die **Gleichstellung** von Frauen ist ein Ziel.|Equality for women is a goal.|
+zugleich|adv|at the same time|Sie ist Mutter und Ärztin **zugleich**.|She's a mother and a doctor at the same time.|
+der Vergleich|n|comparison|Im **Vergleich** zu gestern ist es warm.|Compared to yesterday it's warm.|
+vergleichen|v|to compare|Du darfst dich nicht immer mit anderen **vergleichen**.|You mustn't always compare yourself with others.|
+vergleichbar|adj|comparable|Die Preise sind nicht **vergleichbar**.|The prices aren't comparable.|
+vergleichsweise|adv|comparatively|Das Hotel ist **vergleichsweise** billig.|The hotel is comparatively cheap.|
+der Ausgleich|n|balance, compensation|Sport ist ein guter **Ausgleich** zur Arbeit.|Sport is a good balance to work.|
+ausgleichen|v|to balance, to compensate; to equalise|In der letzten Minute **glich** das Team **aus**.|The team equalised in the last minute.|
+gleichen|v|to resemble, to be alike|Sie **gleicht** ihrer Mutter sehr.|She closely resembles her mother.|
+gleichermaßen|adv|equally, alike|Das gilt für alle **gleichermaßen**.|That applies to everyone equally.|
+gleichmäßig|adj|even, regular|Verteile die Butter **gleichmäßig**.|Spread the butter evenly.|
+zeitgleich|adj|simultaneous|Die Läufer kamen **zeitgleich** ins Ziel.|The runners crossed the finish line at the same time.|
+das Gleichgewicht|n|balance, equilibrium|Er verlor das **Gleichgewicht** und fiel.|He lost his balance and fell.|⚖️
+gleichnamig|adj|of the same name|Der Film basiert auf dem **gleichnamigen** Roman.|The film is based on the novel of the same name.|
+ungleich|adj|unequal, dissimilar|Die Chancen sind **ungleich** verteilt.|The chances are unequally distributed.|
+gleichwohl|adv|nevertheless|Er war krank, **gleichwohl** kam er zur Arbeit.|He was ill; nevertheless he came to work.|
+gleichfalls|adv|likewise, the same to you|Schönes Wochenende! – Danke, **gleichfalls**!|Have a nice weekend! – Thanks, you too!|
+die Gleichung|n|equation|Kannst du diese **Gleichung** lösen?|Can you solve this equation?|➗
+die Gleichberechtigung|n|equal rights, equality|Sie kämpft für die **Gleichberechtigung**.|She is fighting for equal rights.|
+# root=schön | theme=Cualidades y descripciones
+schön|adj|beautiful, nice|Was für ein **schöner** Tag!|What a beautiful day!|🌸
+wunderschön|adj|wonderful, gorgeous|Die Aussicht ist **wunderschön**.|The view is gorgeous.|
+die Schönheit|n|beauty|Die **Schönheit** der Natur ist beeindruckend.|The beauty of nature is impressive.|
+unschön|adj|unpleasant, ugly|Das war eine **unschöne** Situation.|That was an unpleasant situation.|
+das Dankeschön|n|thank-you|Als **Dankeschön** gibt es Blumen.|There are flowers as a thank-you.|💐
+bitteschön|int|here you are; you're welcome|**Bitteschön**, Ihr Kaffee!|Here you are, your coffee!|
+beschönigen|v|to gloss over|Man sollte nichts **beschönigen**.|You shouldn't gloss over anything.|
+# root=schöpfen | theme=Ciencia y tecnología
+schöpfen|v|to scoop; to create; to draw (hope)|Sie **schöpfte** neue Hoffnung.|She drew new hope.|
+erschöpfen|v|to exhaust|Die lange Reise hat mich **erschöpft**.|The long journey exhausted me.|
+erschöpft|adj|exhausted|Nach dem Lauf war ich völlig **erschöpft**.|After the run I was completely exhausted.|😩
+die Erschöpfung|n|exhaustion|Er brach vor **Erschöpfung** zusammen.|He collapsed from exhaustion.|
+ausschöpfen|v|to exhaust, to make full use of|Wir haben alle Möglichkeiten **ausgeschöpft**.|We've exhausted all possibilities.|
+die Schöpfung|n|creation|Die Bibel erzählt von der **Schöpfung**.|The Bible tells of the creation.|
+der Schöpfer|n|creator|Er ist der **Schöpfer** dieser Figur.|He is the creator of this character.|
+das Geschöpf|n|creature|Alle **Geschöpfe** verdienen Respekt.|All creatures deserve respect.|
+# root=bringen | theme=Acciones cotidianas
+bringen|v|to bring, to take|Kannst du mir ein Glas Wasser **bringen**?|Can you bring me a glass of water?|
+verbringen|v|to spend (time)|Wir **verbringen** den Sommer in Italien.|We're spending the summer in Italy.|
+anbringen|v|to attach, to fix|Wir haben ein Regal an der Wand **angebracht**.|We put up a shelf on the wall.|
+einbringen|v|to bring in, to contribute|Jeder kann seine Ideen **einbringen**.|Everyone can contribute their ideas.|
+beibringen|v|to teach|Mein Vater hat mir Schwimmen **beigebracht**.|My father taught me to swim.|🏊
+mitbringen|v|to bring along|Soll ich etwas zum Essen **mitbringen**?|Shall I bring something to eat?|
+erbringen|v|to produce, to provide|Er muss einen Nachweis **erbringen**.|He has to provide proof.|
+aufbringen|v|to raise (money); to muster|Wir können das Geld nicht **aufbringen**.|We can't raise the money.|
+umbringen|v|to kill|Im Film **bringt** er seinen Bruder **um**.|In the film he kills his brother.|
+die Unterbringung|n|accommodation, housing|Die **Unterbringung** der Gäste ist organisiert.|Accommodation for the guests is organised.|
+vollbringen|v|to accomplish|Sie hat eine große Leistung **vollbracht**.|She accomplished a great achievement.|
+hervorbringen|v|to produce, to bring forth|Die Stadt hat viele Künstler **hervorgebracht**.|The city has produced many artists.|
+zusammenbringen|v|to bring together|Musik **bringt** Menschen **zusammen**.|Music brings people together.|
+herausbringen|v|to bring out, to publish|Die Band **bringt** ein neues Album **heraus**.|The band is bringing out a new album.|
+abbringen|v|to dissuade|Niemand kann ihn davon **abbringen**.|Nobody can dissuade him from it.|
+# root=zeigen | theme=Comunicación y lenguaje
+zeigen|v|to show|Kannst du mir den Weg **zeigen**?|Can you show me the way?|👉
+zuweisen|v|to assign, to allocate|Jedem Schüler wird ein Platz **zugewiesen**.|Each pupil is assigned a seat.|
+anzeigen|v|to display; to report (to police)|Das Display **zeigt** die Uhrzeit **an**.|The display shows the time.|
+die Anzeige|n|advert; display; police report|Ich habe eine **Anzeige** in der Zeitung gesehen.|I saw an advert in the newspaper.|
+aufzeigen|v|to point out, to show|Die Studie **zeigt** die Probleme **auf**.|The study points out the problems.|
+die Kleinanzeige|n|classified ad|Ich verkaufe mein Rad über eine **Kleinanzeige**.|I'm selling my bike through a classified ad.|
+die Strafanzeige|n|criminal complaint|Er hat **Strafanzeige** erstattet.|He filed a criminal complaint.|
+der Zeigefinger|n|index finger|Er hob den **Zeigefinger**.|He raised his index finger.|☝️
+der Zeiger|n|hand (of clock), pointer|Der kleine **Zeiger** steht auf drei.|The small hand is on three.|
+# root=wirken | theme=Ciencia y tecnología
+wirken|v|to have an effect; to seem|Die Tablette **wirkt** schnell.|The tablet works quickly.|
+wirklich|adj|real; really|Das ist **wirklich** lecker!|That's really delicious!|
+die Wirklichkeit|n|reality|In **Wirklichkeit** ist er sehr schüchtern.|In reality he's very shy.|
+die Wirkung|n|effect|Das Medikament zeigt keine **Wirkung**.|The medicine has no effect.|
+die Auswirkung|n|effect, impact|Der Klimawandel hat starke **Auswirkungen**.|Climate change has strong effects.|
+auswirken|v|(sich) to affect, to have an impact|Stress **wirkt** sich auf die Gesundheit **aus**.|Stress affects health.|
+wirksam|adj|effective|Das Mittel ist sehr **wirksam**.|The remedy is very effective.|
+die Wirksamkeit|n|effectiveness|Die **Wirksamkeit** ist nicht bewiesen.|The effectiveness has not been proven.|
+bewirken|v|to bring about, to cause|Kleine Dinge können viel **bewirken**.|Small things can achieve a lot.|
+verwirklichen|v|to realise, to implement|Sie hat ihren Traum **verwirklicht**.|She realised her dream.|
+mitwirken|v|to participate, to be involved|Viele Freiwillige **wirkten** am Projekt **mit**.|Many volunteers were involved in the project.|
+die Mitwirkung|n|participation, cooperation|Danke für Ihre **Mitwirkung**.|Thank you for your participation.|
+die Nebenwirkung|n|side effect|Das Medikament hat kaum **Nebenwirkungen**.|The medicine has hardly any side effects.|
+der Wirkstoff|n|active ingredient|Welcher **Wirkstoff** ist in der Tablette?|What active ingredient is in the tablet?|
+die Wechselwirkung|n|interaction|Es gibt eine **Wechselwirkung** zwischen den Medikamenten.|There's an interaction between the medicines.|
+wirkungsvoll|adj|effective|Das war eine **wirkungsvolle** Rede.|That was an effective speech.|
+das Werk|n|work; factory|Das ist ein **Werk** von Picasso.|That's a work by Picasso.|🎨
+die Werkstatt|n|workshop, garage|Das Auto ist in der **Werkstatt**.|The car is at the garage.|🔧
+das Werkzeug|n|tool|Ich brauche das richtige **Werkzeug**.|I need the right tool.|🧰
+das Handwerk|n|craft, trade|Er hat ein **Handwerk** gelernt.|He learned a trade.|
+handwerklich|adj|manual, craft|Er ist **handwerklich** sehr geschickt.|He's very good with his hands.|
+der Handwerker|n|tradesman, craftsman|Der **Handwerker** kommt morgen.|The tradesman is coming tomorrow.|
+das Bauwerk|n|building, structure|Der Dom ist ein beeindruckendes **Bauwerk**.|The cathedral is an impressive building.|
+das Stockwerk|n|floor, storey|Das Haus hat fünf **Stockwerke**.|The house has five floors.|
+das Feuerwerk|n|fireworks|An Silvester gibt es ein **Feuerwerk**.|There are fireworks on New Year's Eve.|🎆
+der Werkstoff|n|material|Holz ist ein natürlicher **Werkstoff**.|Wood is a natural material.|
+das Triebwerk|n|engine (aircraft)|Ein **Triebwerk** ist ausgefallen.|One engine failed.|
+das Netzwerk|n|network|Sie hat ein großes **Netzwerk**.|She has a large network.|

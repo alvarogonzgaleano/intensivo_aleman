@@ -1,0 +1,726 @@
+# Day 8 usage notes
+@ wohl
+u: Adverb "well" (sich wohlfühlen = to feel well/at home) and a particle of probability "probably, presumably": Er ist wohl krank. "Leb wohl!" = farewell.
+e: Ich fühle mich hier sehr wohl. | I feel very much at home here.
+e: Das wird wohl nichts. | That probably won't work out.
+@ wohl-noun
+u: Neuter noun "welfare, well-being". "Zum Wohl!" = cheers!; "auf jemandes Wohl trinken" = to drink to someone's health.
+e: Auf dein Wohl! | Here's to you!
+e: Es geht um das Wohl der Kinder. | It's about the children's welfare.
+@ wohlhabend
+u: Adjective "wealthy, well-off, prosperous".
+e: Sie wohnen in einem wohlhabenden Viertel. | They live in a wealthy neighbourhood.
+e: Er stammt aus einer wohlhabenden Familie. | He comes from a well-off family.
+@ tag
+u: Masculine noun "day" (plural Tage). Greeting "Guten Tag!" = hello/good afternoon; "eines Tages" = one day; "am Tag" = by day; "Tag für Tag" = day after day.
+e: Eines Tages werde ich reich sein. | One day I'll be rich.
+e: Guten Tag, wie kann ich helfen? | Hello, how can I help?
+@ taeglich
+u: Adjective/adverb "daily, every day".
+e: Der Zug fährt täglich um sieben. | The train runs daily at seven.
+e: Das ist mein tägliches Brot. | That's my daily bread.
+@ tagen
+u: Regular verb "to meet, to sit (committee, parliament)". Also "es tagt" = day is breaking (literary).
+e: Das Parlament tagt im Herbst. | Parliament sits in the autumn.
+e: Die Konferenz tagt drei Tage lang. | The conference lasts three days.
+@ tagung
+u: Feminine noun "conference, meeting".
+e: Auf der Tagung hält sie einen Vortrag. | She's giving a talk at the conference.
+e: Die Tagung findet in einem Hotel statt. | The conference is being held in a hotel.
+@ tagsueber
+u: Adverb "during the day".
+e: Tagsüber arbeite ich, abends lerne ich. | I work during the day and study in the evenings.
+e: Tagsüber ist es warm, nachts kalt. | It's warm by day and cold at night.
+@ tagelang
+u: Adjective/adverb "for days (on end)".
+e: Er war tagelang verschwunden. | He was missing for days.
+e: Nach tagelangem Warten kam die Antwort. | After days of waiting the answer came.
+@ tagebuch
+u: Neuter noun "diary, journal".
+e: Ich lese ihr Tagebuch nicht. | I don't read her diary.
+e: Er führt seit Jahren Tagebuch. | He has kept a diary for years.
+@ tageszeitung
+u: Feminine noun "daily newspaper".
+e: Die Nachricht stand in allen Tageszeitungen. | The news was in all the daily papers.
+e: Sie hat eine Tageszeitung abonniert. | She subscribes to a daily paper.
+@ tagesordnung
+u: Feminine noun "agenda". "An der Tagesordnung sein" = to be commonplace.
+e: Staus sind hier an der Tagesordnung. | Traffic jams are an everyday occurrence here.
+e: Der nächste Punkt auf der Tagesordnung ist das Budget. | The next item on the agenda is the budget.
+@ tageslicht
+u: Neuter noun "daylight". "Ans Tageslicht kommen" = to come to light.
+e: Die Wahrheit kam ans Tageslicht. | The truth came to light.
+e: Das Zimmer hat kein Tageslicht. | The room has no daylight.
+@ alltag
+u: Masculine noun "everyday life, daily routine".
+e: Der Alltag mit Kindern ist anstrengend. | Everyday life with children is exhausting.
+e: Nach dem Urlaub beginnt wieder der Alltag. | After the holiday it's back to the daily grind.
+@ alltaeglich
+u: Adjective "everyday, ordinary, commonplace".
+e: Das sind alltägliche Fragen. | Those are everyday questions.
+e: Ein Erdbeben ist hier nicht alltäglich. | An earthquake isn't an everyday thing here.
+@ mittag
+u: Masculine noun "midday, noon; lunch". "Zu Mittag essen" = to have lunch; "heute Mittag" = at lunchtime today.
+e: Was machst du heute Mittag? | What are you doing at lunchtime today?
+e: Wir essen um zwölf zu Mittag. | We have lunch at twelve.
+@ mittagessen
+u: Neuter noun "lunch". "Zum Mittagessen" = for lunch.
+e: Das Mittagessen ist fertig! | Lunch is ready!
+e: Ich lade dich zum Mittagessen ein. | I'll treat you to lunch.
+@ nachmittag
+u: Masculine noun "afternoon". "Heute Nachmittag" = this afternoon; "nachmittags" = in the afternoons.
+e: Heute Nachmittag habe ich frei. | I'm free this afternoon.
+e: Der Nachmittag verging schnell. | The afternoon went by quickly.
+@ vormittag
+u: Masculine noun "morning (late morning)". "Am Vormittag" = in the morning; "vormittags" = in the mornings.
+e: Den ganzen Vormittag hat es geregnet. | It rained all morning.
+e: Morgen Vormittag gehe ich zum Arzt. | Tomorrow morning I'm going to the doctor.
+@ geburtstag
+u: Masculine noun "birthday". "Wann hast du Geburtstag?" = when's your birthday?; "Herzlichen Glückwunsch zum Geburtstag!"
+e: Wann hast du Geburtstag? | When's your birthday?
+e: Zum Geburtstag bekam ich ein Fahrrad. | I got a bike for my birthday.
+@ feiertag
+u: Masculine noun "public holiday". "Schöne Feiertage!" = happy holidays!
+e: Schöne Feiertage! | Happy holidays!
+e: An Feiertagen fährt der Bus seltener. | The bus runs less often on public holidays.
+@ montag
+u: Masculine noun "Monday". "Am Montag" = on Monday; "montags" = on Mondays.
+e: Montags ist das Museum geschlossen. | The museum is closed on Mondays.
+e: Ab Montag mache ich Diät. | I'm going on a diet from Monday.
+@ dienstag
+u: Masculine noun "Tuesday".
+e: Dienstags habe ich Yoga. | I have yoga on Tuesdays.
+e: Am Dienstag hat sie Geburtstag. | Her birthday is on Tuesday.
+@ donnerstag
+u: Masculine noun "Thursday" (from Donar/Thor).
+e: Donnerstags gehen wir in die Kneipe. | On Thursdays we go to the pub.
+e: Das Paket kommt am Donnerstag. | The parcel arrives on Thursday.
+@ freitag
+u: Masculine noun "Friday".
+e: Freitags arbeite ich nur bis zwölf. | On Fridays I only work until noon.
+e: Endlich ist Freitag! | Finally it's Friday!
+@ samstag
+u: Masculine noun "Saturday"; in northern Germany also Sonnabend.
+e: Samstags schlafe ich lange. | On Saturdays I have a lie-in.
+e: Am Samstag ist das Spiel. | The match is on Saturday.
+@ sonntag
+u: Masculine noun "Sunday". Most shops are closed on Sundays in Germany.
+e: Sonntags besuchen wir die Oma. | On Sundays we visit Grandma.
+e: Was machst du am Sonntag? | What are you doing on Sunday?
+@ wochentag
+u: Masculine noun "day of the week; weekday".
+e: An Wochentagen ist es hier voll. | It's busy here on weekdays.
+e: Ich vergesse immer, welcher Wochentag ist. | I always forget what day of the week it is.
+@ bundestag
+u: Masculine noun "Bundestag" (German federal parliament).
+e: Sie wurde in den Bundestag gewählt. | She was elected to the Bundestag.
+e: Der Bundestag debattiert heute über Steuern. | The Bundestag is debating taxes today.
+@ landtag
+u: Masculine noun "state parliament" (of a German Land).
+e: Im Herbst wird der Landtag gewählt. | The state parliament is elected in the autumn.
+e: Er sitzt seit zehn Jahren im Landtag. | He's been in the state parliament for ten years.
+@ vertrag
+u: Masculine noun "contract, treaty" (plural Verträge). "Einen Vertrag abschließen/kündigen" = to conclude/terminate a contract.
+e: Ich habe meinen Handyvertrag gekündigt. | I've cancelled my phone contract.
+e: Der Vertrag läuft zwei Jahre. | The contract runs for two years.
+@ arbeitsvertrag
+u: Masculine noun "employment contract".
+e: Lesen Sie den Arbeitsvertrag genau. | Read the employment contract carefully.
+e: Im Arbeitsvertrag steht die Probezeit. | The probation period is in the employment contract.
+@ einige
+u: "Some, a few, several" (plural), declined like an adjective. Singular einiges = quite a lot / some things.
+e: Ich war einige Tage krank. | I was ill for a few days.
+e: Er hat einiges erlebt. | He's been through quite a lot.
+@ einigermassen
+u: Adverb "fairly, reasonably, to some extent".
+e: Ich spreche einigermaßen gut Deutsch. | I speak German reasonably well.
+e: Das Wetter war einigermaßen gut. | The weather was fairly good.
+@ einigen
+u: Regular verb; reflexive "sich einigen auf/über" = to agree on.
+e: Wir müssen uns auf einen Termin einigen. | We need to agree on a date.
+e: Die Parteien haben sich geeinigt. | The parties have reached an agreement.
+@ einigung
+u: Feminine noun "agreement, settlement; unification".
+e: Nach langen Gesprächen kam es zur Einigung. | After long talks an agreement was reached.
+e: Eine Einigung ist nicht in Sicht. | An agreement isn't in sight.
+@ einig
+u: Adjective "agreed, in agreement; united". "Sich einig sein" = to agree.
+e: Wir sind uns nicht einig. | We don't agree.
+e: Die Familie war sich einig. | The family was united.
+@ einigkeit
+u: Feminine noun "unity, agreement". Beginning of the German national anthem.
+e: Es herrscht Einigkeit über das Ziel. | There's agreement on the goal.
+e: In der Partei fehlt die Einigkeit. | The party lacks unity.
+@ vereinigen
+u: Regular verb "to unite, to merge, to combine".
+e: Die Vereinigten Staaten haben 50 Bundesstaaten. | The United States has 50 states.
+e: Sie vereinigt Talent und Fleiß. | She combines talent and hard work.
+@ vereinigung
+u: Feminine noun "association, union; unification".
+e: Die Vereinigung zählt 2000 Mitglieder. | The association has 2,000 members.
+e: Die Vereinigung der beiden Staaten war 1990. | The unification of the two states was in 1990.
+@ verein
+u: Masculine noun "club, association, society" (registered: e. V.). Germans join many Vereine.
+e: Sie ist im Tennisverein. | She's in the tennis club.
+e: Wir haben einen Verein gegründet. | We've founded an association.
+@ vereinbaren
+u: Inseparable verb "to agree, to arrange (a date)"; "vereinbar" = compatible.
+e: Können wir einen Termin vereinbaren? | Can we arrange an appointment?
+e: Wie vereinbart schicke ich die Unterlagen. | As agreed, I'm sending the documents.
+@ vereinen
+u: Regular verb "to unite, to combine" (= vereinigen).
+e: Das Hotel vereint Tradition und Moderne. | The hotel combines tradition and modernity.
+e: Gemeinsam sind wir vereint. | Together we're united.
+@ vereinbar
+u: Adjective "compatible" (mit + dative).
+e: Das ist mit meinen Werten nicht vereinbar. | That's not compatible with my values.
+e: Ist der Job mit Kindern vereinbar? | Is the job compatible with having children?
+@ vereinzelt
+u: Adjective/adverb "isolated, occasional, here and there".
+e: Vereinzelt gibt es Gewitter. | There will be isolated thunderstorms.
+e: Es gab nur vereinzelte Beschwerden. | There were only a few complaints.
+@ foerderverein
+u: Masculine noun "support association, friends' association" (raising money for a school, museum, etc.).
+e: Der Förderverein kauft neue Bücher für die Bibliothek. | The friends' association is buying new books for the library.
+e: Ich bin Mitglied im Förderverein des Theaters. | I'm a member of the theatre's support association.
+@ vereinbarung
+u: Feminine noun "agreement, arrangement". "Nach Vereinbarung" = by appointment.
+e: Termine nur nach Vereinbarung. | Appointments by arrangement only.
+e: Wir haben eine mündliche Vereinbarung. | We have a verbal agreement.
+@ einzelfall
+u: Masculine noun "individual case, isolated case".
+e: Wir entscheiden im Einzelfall. | We decide case by case.
+e: Leider ist das kein Einzelfall. | Unfortunately that's not an isolated case.
+@ einzig
+u: Adjective "only, sole, single". "Kein einziger" = not a single one; "das Einzige" = the only thing.
+e: Das ist das Einzige, was ich will. | That's the only thing I want.
+e: Kein einziger Gast kam. | Not a single guest came.
+@ einzigartig
+u: Adjective "unique".
+e: Jeder Mensch ist einzigartig. | Every person is unique.
+e: Das ist eine einzigartige Chance. | That's a unique opportunity.
+@ einst
+u: Adverb "once, formerly; one day (future)" (literary).
+e: Einst war er ein berühmter Sänger. | He was once a famous singer.
+e: Einst wirst du mich verstehen. | One day you'll understand me.
+@ einsam
+u: Adjective "lonely; isolated, solitary".
+e: Das Haus liegt einsam im Wald. | The house stands isolated in the forest.
+e: Er fühlt sich oft einsam. | He often feels lonely.
+@ einsamkeit
+u: Feminine noun "loneliness, solitude".
+e: Sie genießt die Einsamkeit der Berge. | She enjoys the solitude of the mountains.
+e: Einsamkeit kann krank machen. | Loneliness can make you ill.
+@ einheit
+u: Feminine noun "unit; unity". "Die Deutsche Einheit" = German reunification.
+e: Der Meter ist eine Einheit der Länge. | The metre is a unit of length.
+e: Die Familie bildet eine Einheit. | The family forms a unit.
+@ einheitlich
+u: Adjective "uniform, standard, consistent".
+e: Es gibt keinen einheitlichen Preis. | There's no standard price.
+e: Die Schüler tragen einheitliche Kleidung. | The pupils wear uniform clothing.
+@ kleinigkeit
+u: Feminine noun "small thing, trifle; a bite to eat". "Eine Kleinigkeit essen" = to have a snack.
+e: Lass uns eine Kleinigkeit essen. | Let's grab a bite to eat.
+e: Er regt sich über jede Kleinigkeit auf. | He gets upset over every little thing.
+@ stadt
+u: Feminine noun "town, city" (plural Städte). "In die Stadt gehen" = to go into town.
+e: Ich gehe in die Stadt einkaufen. | I'm going into town to do some shopping.
+e: Hamburg ist eine Stadt am Wasser. | Hamburg is a city on the water.
+@ staedtisch
+u: Adjective "urban; municipal".
+e: Die städtischen Busse fahren alle zehn Minuten. | The city buses run every ten minutes.
+e: Er arbeitet bei den städtischen Werken. | He works for the municipal utility.
+@ hauptstadt
+u: Feminine noun "capital (city)".
+e: Was ist die Hauptstadt von Kanada? | What's the capital of Canada?
+e: Wien ist die Hauptstadt Österreichs. | Vienna is the capital of Austria.
+@ innenstadt
+u: Feminine noun "town centre, city centre, downtown".
+e: Die Innenstadt ist für Autos gesperrt. | The city centre is closed to cars.
+e: Wir wohnen mitten in der Innenstadt. | We live right in the town centre.
+@ stadtteil
+u: Masculine noun "district, part of town".
+e: Kreuzberg ist ein bekannter Stadtteil von Berlin. | Kreuzberg is a well-known district of Berlin.
+e: Der Stadtteil ist bei Studenten beliebt. | The district is popular with students.
+@ altstadt
+u: Feminine noun "old town, historic centre".
+e: Wir machen eine Führung durch die Altstadt. | We're taking a tour of the old town.
+e: In der Altstadt gibt es viele Kneipen. | There are many pubs in the old town.
+@ stadtrat
+u: Masculine noun "town council; councillor".
+e: Er ist seit Jahren im Stadtrat. | He's been on the town council for years.
+e: Die Stadträtin hat einen Antrag gestellt. | The councillor submitted a motion.
+@ kleinstadt
+u: Feminine noun "small town".
+e: In der Kleinstadt kennt jeder jeden. | In a small town everyone knows everyone.
+e: Er ist in einer Kleinstadt aufgewachsen. | He grew up in a small town.
+@ heimatstadt
+u: Feminine noun "hometown".
+e: Ich besuche jedes Jahr meine Heimatstadt. | I visit my hometown every year.
+e: Ihre Heimatstadt ist Dresden. | Her hometown is Dresden.
+@ stadtverwaltung
+u: Feminine noun "city administration, municipal authority".
+e: Die Stadtverwaltung hat neue Regeln erlassen. | The city administration has issued new rules.
+e: Er arbeitet bei der Stadtverwaltung. | He works for the city council.
+@ stadtzentrum
+u: Neuter noun "town centre, city centre".
+e: Wie komme ich ins Stadtzentrum? | How do I get to the town centre?
+e: Das Stadtzentrum ist zehn Minuten entfernt. | The town centre is ten minutes away.
+@ staette
+u: Feminine noun "place, site" (formal): Gedenkstätte, Ruhestätte.
+e: Die Gedenkstätte erinnert an die Opfer. | The memorial site commemorates the victims.
+e: Das Kloster ist eine Stätte der Ruhe. | The monastery is a place of peace.
+@ werkstaette
+u: Feminine noun "workshop" (formal or for sheltered workshops).
+e: Er arbeitet in einer Werkstätte für Menschen mit Behinderung. | He works in a sheltered workshop.
+e: Die Werkstätte stellt Spielzeug her. | The workshop makes toys.
+@ statt
+u: Preposition with the genitive "instead of" (= anstatt); also "statt zu" + infinitive and "statt dass".
+e: Statt eines Autos kaufte er ein Rad. | Instead of a car he bought a bike.
+e: Nimm Honig statt Zucker. | Use honey instead of sugar.
+@ stattdessen
+u: Adverb "instead".
+e: Wir fahren nicht weg, stattdessen bleiben wir zu Hause. | We're not going away; instead we're staying at home.
+e: Er hat nicht gelernt, sondern stattdessen gespielt. | He didn't study but played instead.
+@ stadion
+u: Neuter noun "stadium" (plural Stadien).
+e: Das Stadion hat 80.000 Plätze. | The stadium has 80,000 seats.
+e: Wir gehen am Samstag ins Stadion. | We're going to the stadium on Saturday.
+@ land
+u: Neuter noun "country; land; countryside; federal state (Bundesland)". "Auf dem Land" = in the country; "aufs Land" = to the country.
+e: Wir ziehen aufs Land. | We're moving to the countryside.
+e: Aus welchem Land kommst du? | Which country are you from?
+@ laendlich
+u: Adjective "rural, country".
+e: Wir wohnen in einer ländlichen Gegend. | We live in a rural area.
+e: Das Dorf ist sehr ländlich geprägt. | The village is very rural in character.
+@ landschaft
+u: Feminine noun "landscape, scenery; (political) landscape".
+e: Die Landschaft hier ist atemberaubend. | The scenery here is breathtaking.
+e: Die Parteienlandschaft hat sich verändert. | The political landscape has changed.
+@ landen
+u: Regular verb with sein "to land; to end up".
+e: Wir landen um 18 Uhr in Rom. | We land in Rome at 6 pm.
+e: Der Brief ist im Müll gelandet. | The letter ended up in the bin.
+@ landung
+u: Feminine noun "landing".
+e: Bitte bleiben Sie bis zur Landung sitzen. | Please remain seated until landing.
+e: Die Landung auf dem Mond war 1969. | The moon landing was in 1969.
+@ landkreis
+u: Masculine noun "district (administrative)".
+e: Der Landkreis hat ein neues Krankenhaus. | The district has a new hospital.
+e: In welchem Landkreis wohnst du? | Which district do you live in?
+@ bundesland
+u: Neuter noun "federal state (of Germany or Austria)". Germany has 16 Bundesländer.
+e: Jedes Bundesland hat eigene Schulferien. | Every state has its own school holidays.
+e: Bremen ist das kleinste Bundesland. | Bremen is the smallest state.
+@ gelaende
+u: Neuter noun "terrain; grounds, site, premises".
+e: Das Betreten des Geländes ist verboten. | Entry to the site is prohibited.
+e: Das Auto ist gut für schweres Gelände. | The car is good for rough terrain.
+@ landwirtschaft
+u: Feminine noun "agriculture, farming".
+e: Die Landwirtschaft braucht viel Wasser. | Agriculture needs a lot of water.
+e: Er betreibt Landwirtschaft. | He runs a farm.
+@ landwirtschaftlich
+u: Adjective "agricultural".
+e: Die Gegend ist landwirtschaftlich geprägt. | The area is agricultural.
+e: Landwirtschaftliche Produkte werden exportiert. | Agricultural products are exported.
+@ heimat
+u: Feminine noun "home, homeland, home town" (emotional sense of belonging); no exact English equivalent.
+e: Berlin ist meine zweite Heimat. | Berlin is my second home.
+e: Er vermisst seine Heimat. | He misses his homeland.
+@ heimatland
+u: Neuter noun "home country, native country".
+e: In meinem Heimatland ist es wärmer. | It's warmer in my home country.
+e: Viele kehren in ihr Heimatland zurück. | Many return to their home country.
+@ niederlande
+u: Plural noun "the Netherlands" (always with article: die Niederlande, in den Niederlanden).
+e: Er lebt in den Niederlanden. | He lives in the Netherlands.
+e: Die Niederlande sind flach. | The Netherlands is flat.
+@ niederlaendisch
+u: Adjective "Dutch"; the language is (das) Niederländisch.
+e: Er hat einen niederländischen Pass. | He has a Dutch passport.
+e: Ich lerne Niederländisch. | I'm learning Dutch.
+@ festland
+u: Neuter noun "mainland".
+e: Die Insel ist zwei Kilometer vom Festland entfernt. | The island is two kilometres from the mainland.
+e: Auf dem Festland ist es wärmer. | It's warmer on the mainland.
+@ landgericht
+u: Neuter noun "regional court".
+e: Das Landgericht hat das Urteil bestätigt. | The regional court upheld the verdict.
+e: Der Prozess findet am Landgericht statt. | The trial takes place at the regional court.
+@ halten
+u: Irregular verb "to hold; to stop; to keep; to last". "Halten für" = to consider (as); "halten von" = to think of; "eine Rede halten" = to give a speech.
+e: Was hältst du von der Idee? | What do you think of the idea?
+e: Ich halte ihn für ehrlich. | I consider him honest.
+e: Sie hielt eine Rede. | She gave a speech.
+@ vorhalten
+u: Separable irregular verb "to reproach (dative person + accusative); to hold up (in front); to last".
+e: Er hält mir vor, dass ich zu spät komme. | He reproaches me for being late.
+e: Halt dir beim Husten die Hand vor! | Cover your mouth when you cough!
+@ mithalten
+u: Separable irregular verb "to keep up (mit + dative)".
+e: Beim Tempo kann ich nicht mithalten. | I can't keep up with the pace.
+e: Mit dem Preis kann keiner mithalten. | No one can compete with the price.
+@ einhaltung
+u: Feminine noun "observance, compliance (rules, deadlines)".
+e: Wir achten auf die Einhaltung der Fristen. | We make sure deadlines are met.
+e: Die Polizei kontrolliert die Einhaltung des Tempolimits. | The police check compliance with the speed limit.
+@ erhaltung
+u: Feminine noun "preservation, conservation, maintenance".
+e: Er setzt sich für die Erhaltung alter Häuser ein. | He campaigns for the preservation of old houses.
+e: Die Erhaltung der Brücke ist teuer. | Maintaining the bridge is expensive.
+@ unterhaltsam
+u: Adjective "entertaining".
+e: Der Abend war sehr unterhaltsam. | The evening was very entertaining.
+e: Er schreibt unterhaltsame Bücher. | He writes entertaining books.
+@ vorbehalten
+u: Inseparable irregular verb "to reserve (a right)". "Änderungen vorbehalten" = subject to change; "Alle Rechte vorbehalten" = all rights reserved.
+e: Alle Rechte vorbehalten. | All rights reserved.
+e: Wir behalten uns vor, den Preis zu ändern. | We reserve the right to change the price.
+@ vorbehalt
+u: Masculine noun "reservation, proviso". "Unter Vorbehalt" = provisionally.
+e: Ich stimme unter Vorbehalt zu. | I agree with reservations.
+e: Viele haben Vorbehalte gegen das Projekt. | Many have reservations about the project.
+@ halt
+u: Masculine noun "stop; support, hold". Interjection "Halt!" = stop! Particle halt (S. Germ.) = just, simply: Das ist halt so.
+e: Halt! Stehen bleiben! | Stop! Don't move!
+e: Das ist halt so. | That's just the way it is.
+@ haltestelle
+u: Feminine noun "stop (bus, tram)".
+e: Ich steige an der nächsten Haltestelle aus. | I'm getting off at the next stop.
+e: Die Haltestelle ist direkt vor dem Haus. | The stop is right outside the house.
+@ erhalten
+u: Inseparable irregular verb "to receive, to get (formal); to preserve, to maintain".
+e: Sie erhalten die Rechnung per Post. | You'll receive the invoice by post.
+e: Das Schloss ist gut erhalten. | The castle is well preserved.
+@ erhaeltlich
+u: Adjective "available, obtainable".
+e: Das Medikament ist nur in Apotheken erhältlich. | The medicine is only available at pharmacies.
+e: Tickets sind an der Abendkasse erhältlich. | Tickets are available at the box office.
+@ enthalten
+u: Inseparable irregular verb "to contain, to include"; sich enthalten = to abstain.
+e: Im Preis ist die Mehrwertsteuer enthalten. | VAT is included in the price.
+e: Er enthielt sich der Stimme. | He abstained from voting.
+@ inhalt
+u: Masculine noun "content(s); subject matter".
+e: Der Inhalt des Briefes ist geheim. | The content of the letter is secret.
+e: Das Inhaltsverzeichnis ist auf Seite 3. | The table of contents is on page 3.
+@ inhaltlich
+u: Adjective/adverb "in terms of content".
+e: Inhaltlich gibt es nichts zu kritisieren. | In terms of content there's nothing to criticise.
+e: Wir haben inhaltliche Fehler gefunden. | We found errors in the content.
+@ beinhalten
+u: Inseparable verb "to include, to contain, to involve".
+e: Das Angebot beinhaltet eine Stadtführung. | The offer includes a city tour.
+e: Der Job beinhaltet viele Reisen. | The job involves a lot of travel.
+@ verhalten
+u: Neuter noun "behaviour, conduct".
+e: Ich verstehe sein Verhalten nicht. | I don't understand his behaviour.
+e: Für sein Verhalten muss er sich entschuldigen. | He has to apologise for his conduct.
+@ verhalten-verb
+u: Inseparable irregular reflexive verb "sich verhalten" = to behave, to act; "sich verhalten zu" = to relate to.
+e: Er hat sich korrekt verhalten. | He behaved correctly.
+e: So verhält es sich also! | So that's how things are!
+@ verhaltensweise
+u: Feminine noun "behaviour, pattern of behaviour".
+e: Hunde zeigen oft typische Verhaltensweisen. | Dogs often show typical behaviour.
+e: Diese Verhaltensweise ist nicht akzeptabel. | This behaviour isn't acceptable.
+@ verhaeltnis
+u: Neuter noun "relationship (zu + dative); ratio, proportion"; plural Verhältnisse = circumstances. "Im Verhältnis zu" = in proportion to.
+e: Er kommt aus einfachen Verhältnissen. | He comes from a humble background.
+e: Das steht in keinem Verhältnis zum Preis. | That's out of all proportion to the price.
+@ verhaeltnismaessig
+u: Adverb/adjective "relatively, comparatively; proportionate".
+e: Das Wetter war verhältnismäßig warm. | The weather was relatively warm.
+e: Die Strafe ist nicht verhältnismäßig. | The punishment is disproportionate.
+@ behalten
+u: Inseparable irregular verb "to keep; to remember". "Recht behalten" = to be proved right; "für sich behalten" = to keep to oneself.
+e: Behalt das für dich! | Keep that to yourself!
+e: Ich kann mir keine Namen behalten. | I can't remember names.
+@ beibehalten
+u: Separable irregular verb "to keep, to retain, to maintain".
+e: Wir behalten die alten Traditionen bei. | We maintain the old traditions.
+e: Sie hat ihren Namen beibehalten. | She kept her name.
+@ behaelter
+u: Masculine noun "container".
+e: Bewahren Sie das in einem dichten Behälter auf. | Keep it in an airtight container.
+e: Der Behälter ist leer. | The container is empty.
+@ unterhalten
+u: Inseparable irregular verb "to entertain; to support (financially); to maintain"; sich unterhalten = to talk, to chat; to have fun.
+e: Worüber habt ihr euch unterhalten? | What did you talk about?
+e: Der Clown unterhält die Kinder. | The clown entertains the children.
+@ unterhaltung
+u: Feminine noun "conversation; entertainment; maintenance".
+e: Gute Unterhaltung! | Enjoy the show!
+e: Wir hatten eine lange Unterhaltung. | We had a long conversation.
+@ haltung
+u: Feminine noun "posture; attitude, stance; keeping (animals)".
+e: Wie ist Ihre Haltung zu diesem Thema? | What's your position on this topic?
+e: Er hat eine schlechte Haltung. | He has bad posture.
+@ gehalt
+u: Neuter noun "salary" (plural Gehälter); masculine der Gehalt = content (e.g. Alkoholgehalt).
+e: Das Gehalt kommt am Monatsende. | The salary comes at the end of the month.
+e: Der Wein hat einen hohen Alkoholgehalt. | The wine has a high alcohol content.
+@ aufhalten
+u: Separable irregular verb "to hold up, to stop, to delay; to hold open"; sich aufhalten = to stay, to spend time.
+e: Ich wurde im Stau aufgehalten. | I was held up in a traffic jam.
+e: Er hält sich gerade in Paris auf. | He's in Paris at the moment.
+@ aufenthalt
+u: Masculine noun "stay; stop (on a journey)".
+e: Der Zug hat zehn Minuten Aufenthalt. | The train has a ten-minute stop.
+e: Während meines Aufenthalts in Wien lernte ich viel. | During my stay in Vienna I learnt a lot.
+@ aufenthaltserlaubnis
+u: Feminine noun "residence permit".
+e: Ihre Aufenthaltserlaubnis läuft bald ab. | Her residence permit expires soon.
+e: Für die Aufenthaltserlaubnis braucht man einen Job. | You need a job for the residence permit.
+@ haushalt
+u: Masculine noun "household; housework; budget (public)".
+e: Ich hasse Hausarbeit, aber jemand muss den Haushalt machen. | I hate housework, but someone has to do it.
+e: Der Haushalt der Stadt ist knapp. | The city's budget is tight.
+@ abhalten
+u: Separable irregular verb "to hold (a meeting, event); abhalten von = to keep from, to prevent".
+e: Lass dich nicht von der Arbeit abhalten. | Don't let me keep you from your work.
+e: Die Wahl wird im Mai abgehalten. | The election will be held in May.
+@ festhalten
+u: Separable irregular verb "to hold (on to), to detain; to record"; sich festhalten an = to hold on to.
+e: Wir halten fest: Das Projekt ist beendet. | Let's note: the project is finished.
+e: Er hält an seinem Plan fest. | He's sticking to his plan.
+@ einhalten
+u: Separable irregular verb "to keep (to), to observe, to meet (deadlines, promises)".
+e: Er hält immer sein Wort ein. | He always keeps his word.
+e: Wir konnten die Frist nicht einhalten. | We couldn't meet the deadline.
+@ anhalten
+u: Separable irregular verb "to stop (vehicle, person); to continue, to last"; "den Atem anhalten" = to hold one's breath.
+e: Halt mal kurz an! | Stop for a moment!
+e: Das schöne Wetter hält an. | The good weather continues.
+@ anhaltend
+u: Adjective "persistent, continuous, sustained".
+e: Der anhaltende Regen sorgt für Chaos. | The persistent rain is causing chaos.
+e: Es gibt anhaltende Kritik. | There's sustained criticism.
+@ zurueckhalten
+u: Separable irregular verb "to hold back, to restrain"; sich zurückhalten = to restrain oneself.
+e: Halt dich beim Essen ein bisschen zurück! | Go easy on the food!
+e: Er hielt wichtige Informationen zurück. | He held back important information.
+@ zurueckhaltend
+u: Adjective "reserved, restrained, cautious".
+e: Die Reaktion war eher zurückhaltend. | The reaction was rather muted.
+e: Sie ist schüchtern und zurückhaltend. | She's shy and reserved.
+@ zusammenhalt
+u: Masculine noun "cohesion, solidarity, unity".
+e: Der Zusammenhalt in der Familie ist wichtig. | Family solidarity is important.
+e: Die Krise stärkt den Zusammenhalt. | The crisis strengthens unity.
+@ haltbar
+u: Adjective "durable, long-lasting; tenable (argument)". "Mindestens haltbar bis" = best before.
+e: Mindestens haltbar bis: 12.05. | Best before: 12 May.
+e: Diese These ist nicht haltbar. | This thesis is untenable.
+@ spielen
+u: Regular verb "to play" (games, sports, instruments, roles). "Das spielt keine Rolle" = that doesn't matter.
+e: Spielst du ein Instrument? | Do you play an instrument?
+e: Das spielt keine Rolle. | That doesn't matter.
+@ spiel
+u: Neuter noun "game, match; play". "Auf dem Spiel stehen" = to be at stake; "aufs Spiel setzen" = to risk.
+e: Seine Karriere steht auf dem Spiel. | His career is at stake.
+e: Wie ist das Spiel ausgegangen? | How did the match end?
+@ ausspielen
+u: Separable verb "to play (a card); to play off (against each other); to win/finish (a game)".
+e: Sie spielt ihre Erfahrung aus. | She plays to her experience.
+e: Die Firmen werden gegeneinander ausgespielt. | The companies are played off against each other.
+@ spielerin
+u: Feminine noun "(female) player".
+e: Sie ist die beste Spielerin der Liga. | She's the best player in the league.
+e: Die Spielerin wurde verletzt. | The player was injured.
+@ endspiel
+u: Neuter noun "final (match)" (= Finale).
+e: Das Endspiel ist am Sonntag. | The final is on Sunday.
+e: Sie haben das Endspiel verloren. | They lost the final.
+@ spieler
+u: Masculine noun "player; gambler".
+e: Der Spieler wechselt zu einem anderen Verein. | The player is transferring to another club.
+e: Er ist ein leidenschaftlicher Spieler. | He's a passionate gambler.
+@ beispiel
+u: Neuter noun "example". "Zum Beispiel" (z. B.) = for example; "mit gutem Beispiel vorangehen" = to set a good example.
+e: Nimm dir ein Beispiel an ihm! | Follow his example!
+e: Ich mag Obst, zum Beispiel Äpfel. | I like fruit, apples for example.
+@ beispielsweise
+u: Adverb "for example, for instance" (= zum Beispiel).
+e: Man kann beispielsweise mit dem Rad fahren. | You could cycle, for example.
+e: Viele Städte, beispielsweise Paris, haben das Problem. | Many cities, Paris for instance, have the problem.
+@ schauspiel
+u: Neuter noun "play, drama; spectacle".
+e: Das Schauspiel dauert drei Stunden. | The play lasts three hours.
+e: Sie studiert Schauspiel. | She's studying acting.
+@ schauspieler
+u: Masculine noun "actor".
+e: Er ist ein guter Schauspieler, auch im echten Leben. | He's a good actor, in real life too.
+e: Welcher Schauspieler spielt die Hauptrolle? | Which actor plays the lead?
+@ schauspielerin
+u: Feminine noun "actress".
+e: Die Schauspielerin ist sehr talentiert. | The actress is very talented.
+e: Sie will Schauspielerin werden. | She wants to be an actress.
+@ spieltag
+u: Masculine noun "match day".
+e: Am ersten Spieltag gewann Bayern. | Bayern won on the first match day.
+e: Der nächste Spieltag ist am Samstag. | The next match day is on Saturday.
+@ spielzeug
+u: Neuter noun "toy(s)" (singular often collective).
+e: Das Spielzeug ist aus Holz. | The toy is made of wood.
+e: Die Kinder haben zu viel Spielzeug. | The children have too many toys.
+@ heimspiel
+u: Neuter noun "home game"; figuratively "home turf".
+e: Wir gewinnen fast jedes Heimspiel. | We win almost every home game.
+e: Für sie war das ein Heimspiel. | For her it was a home game.
+@ mitspielen
+u: Separable verb "to join in (a game), to play along; to play a part".
+e: Bei dem Wetter spielt der Körper nicht mit. | My body isn't cooperating in this weather.
+e: Da spiele ich nicht mit! | I'm not going along with that!
+@ abspielen
+u: Separable verb "to play (a recording)"; sich abspielen = to happen, to take place.
+e: Was hat sich hier abgespielt? | What happened here?
+e: Er spielt das Video noch einmal ab. | He plays the video again.
+@ spielplatz
+u: Masculine noun "playground".
+e: Der Spielplatz ist nur für Kinder bis 12. | The playground is only for children up to 12.
+e: Wir treffen uns am Spielplatz. | We'll meet at the playground.
+@ anspielung
+u: Feminine noun "allusion, hint, dig" (auf + accusative).
+e: Ich habe die Anspielung nicht verstanden. | I didn't get the allusion.
+e: Der Film ist voller Anspielungen. | The film is full of references.
+@ videospiel
+u: Neuter noun "video game".
+e: Er hat ein neues Videospiel gekauft. | He bought a new video game.
+e: Videospiele können süchtig machen. | Video games can be addictive.
+@ spielerisch
+u: Adjective/adverb "playful(ly), effortless(ly)".
+e: Sie gewann das Spiel spielerisch. | She won the game effortlessly.
+e: Spielerisches Lernen macht Spaß. | Learning through play is fun.
+@ laenderspiel
+u: Neuter noun "international match".
+e: Das Länderspiel endete 2:2. | The international ended 2–2.
+e: Er hat 50 Länderspiele bestritten. | He has played 50 internationals.
+@ gluecksspiel
+u: Neuter noun "gambling, game of chance".
+e: Lotto ist ein Glücksspiel. | The lottery is a game of chance.
+e: Er hat sein Geld beim Glücksspiel verloren. | He lost his money gambling.
+@ richtig
+u: Adjective "right, correct; proper, real"; adverb "really" (coll.: richtig gut).
+e: Das war richtig lecker. | That was really tasty.
+e: Habe ich das richtig verstanden? | Did I understand that correctly?
+@ richtigkeit
+u: Feminine noun "correctness, accuracy". "Seine Richtigkeit haben" = to be right/in order.
+e: Das hat schon seine Richtigkeit. | That's all in order.
+e: Bitte prüfen Sie die Richtigkeit der Daten. | Please check the accuracy of the data.
+@ aufrichtig
+u: Adjective "sincere, honest".
+e: Mein aufrichtiges Beileid. | My sincere condolences.
+e: Er war immer aufrichtig zu mir. | He was always honest with me.
+@ benachrichtigen
+u: Inseparable verb "to notify, to inform" (von/über + dative).
+e: Bitte benachrichtigen Sie die Polizei. | Please notify the police.
+e: Wir wurden zu spät benachrichtigt. | We were informed too late.
+@ benachrichtigung
+u: Feminine noun "notification".
+e: Ich habe die Benachrichtigungen ausgeschaltet. | I've turned off notifications.
+e: Sie erhalten eine Benachrichtigung per SMS. | You'll receive a notification by text.
+@ nachricht
+u: Feminine noun "message, piece of news"; plural Nachrichten = the news (TV, radio).
+e: Hast du die Nachrichten gesehen? | Did you see the news?
+e: Ich habe eine gute Nachricht für dich. | I have some good news for you.
+@ richten
+u: Regular verb "to direct, to address (an + accusative); to prepare (S. Germ.)"; "sich richten nach" = to follow, to depend on.
+e: Wir richten uns nach dem Wetter. | We'll go by the weather.
+e: Bitte richten Sie Ihre Fragen an mich. | Please direct your questions to me.
+@ hinrichtung
+u: Feminine noun "execution".
+e: Die Hinrichtung fand im Morgengrauen statt. | The execution took place at dawn.
+e: Viele Länder lehnen Hinrichtungen ab. | Many countries reject executions.
+@ hinrichten
+u: Separable verb "to execute (put to death)".
+e: Er wurde 1945 hingerichtet. | He was executed in 1945.
+e: In vielen Ländern wird nicht mehr hingerichtet. | Executions no longer take place in many countries.
+@ errichtung
+u: Feminine noun "erection, construction, establishment".
+e: Die Errichtung der Mauer begann 1961. | Construction of the Wall began in 1961.
+e: Sie planen die Errichtung einer Stiftung. | They're planning to set up a foundation.
+@ anrichten
+u: Separable verb "to cause (damage, mischief); to arrange, to serve (food)".
+e: Was hast du da angerichtet? | What have you done?
+e: Das Essen ist angerichtet. | Dinner is served.
+@ richtung
+u: Feminine noun "direction; trend, school (of thought)". "In Richtung" = towards.
+e: Der Zug fährt in Richtung Hamburg. | The train is going towards Hamburg.
+e: Das ist ein Schritt in die richtige Richtung. | That's a step in the right direction.
+@ richter
+u: Masculine noun "judge" (feminine Richterin).
+e: Die Richterin vertagte den Prozess. | The judge adjourned the trial.
+e: Er will Richter werden. | He wants to become a judge.
+@ einrichten
+u: Separable verb "to furnish; to set up, to establish; to arrange"; sich einrichten = to settle in.
+e: Ich richte dir ein E-Mail-Konto ein. | I'll set up an email account for you.
+e: Kannst du es einrichten, früher zu kommen? | Can you arrange to come earlier?
+@ einrichtung
+u: Feminine noun "furnishings, furniture; facility, institution".
+e: Die Schule ist eine öffentliche Einrichtung. | The school is a public institution.
+e: Die Einrichtung der Wohnung war teuer. | Furnishing the flat was expensive.
+@ errichten
+u: Inseparable verb "to erect, to build; to establish".
+e: Am Platz wurde ein Denkmal errichtet. | A monument was erected in the square.
+e: Die Firma errichtet eine neue Fabrik. | The company is building a new factory.
+@ berichten
+u: Inseparable verb "to report" (über + accusative / von + dative).
+e: Er berichtete von seiner Reise. | He reported on his trip.
+e: Wie die Medien berichten, ... | As the media report, ...
+@ bericht
+u: Masculine noun "report, account".
+e: Laut Bericht gab es keine Verletzten. | According to the report, no one was injured.
+e: Er gab einen kurzen Bericht ab. | He gave a short account.
+@ berichterstattung
+u: Feminine noun "reporting, coverage".
+e: Die Berichterstattung über den Prozess war fair. | Coverage of the trial was fair.
+e: Er kritisiert die Berichterstattung der Medien. | He criticises the media's coverage.
+@ unterricht
+u: Masculine noun "lessons, teaching, class" (singular). "Im Unterricht" = in class.
+e: Im Unterricht darf man kein Handy benutzen. | You can't use your phone in class.
+e: Sie gibt Klavierunterricht. | She gives piano lessons.
+@ unterrichten
+u: Inseparable verb "to teach; to inform (formal: über + accusative)".
+e: Er unterrichtet Deutsch als Fremdsprache. | He teaches German as a foreign language.
+e: Wir werden Sie unterrichten, sobald es Neuigkeiten gibt. | We'll inform you as soon as there's news.
+@ ausrichten
+u: Separable verb "to pass on (a message); to organise, to host; to align"; sich ausrichten nach = to orient towards.
+e: Richte ihr schöne Grüße aus! | Give her my regards!
+e: Wer richtet die WM aus? | Who's hosting the World Cup?
+@ ausrichtung
+u: Feminine noun "orientation, alignment; organisation (of an event)".
+e: Die Ausrichtung der Spiele kostet Milliarden. | Hosting the Games costs billions.
+e: Die Firma ändert ihre Ausrichtung. | The company is changing its focus.
+@ verrichten
+u: Inseparable verb "to perform, to carry out (work)" (formal).
+e: Er verrichtet einfache Arbeiten. | He does simple jobs.
+e: Der Hund hat sein Geschäft verrichtet. | The dog did its business.
+@ gericht
+u: Neuter noun "court (of law); dish (food)".
+e: Er musste vor Gericht aussagen. | He had to testify in court.
+e: Das ist mein Lieblingsgericht. | That's my favourite dish.
+@ amtsgericht
+u: Neuter noun "local court, district court".
+e: Die Hochzeit war im Standesamt, nicht im Amtsgericht. | The wedding was at the registry office, not the local court.
+e: Das Amtsgericht hat ihn verurteilt. | The local court convicted him.
+@ gerichtshof
+u: Masculine noun "court of justice" (higher courts).
+e: Der Fall ging bis zum Europäischen Gerichtshof. | The case went to the European Court of Justice.
+e: Der Gerichtshof hat das Gesetz gekippt. | The court struck down the law.
+@ gerichtlich
+u: Adjective/adverb "judicial, legal, by court order".
+e: Sie wehrt sich gerichtlich gegen die Kündigung. | She's challenging her dismissal in court.
+e: Es gibt eine gerichtliche Anordnung. | There's a court order.
+@ richtlinie
+u: Feminine noun "guideline, directive".
+e: Halten Sie sich an die Richtlinien. | Follow the guidelines.
+e: Die neue EU-Richtlinie betrifft alle Händler. | The new EU directive affects all retailers.
+@ aushalten
+u: Separable irregular verb (hielt aus, ausgehalten; hält aus) "to bear, to endure, to stand". Often with können: "Ich halte es nicht mehr aus" = I can't stand it any more.
+e: Ich halte es nicht mehr aus! | I can't take it any more!
+e: Die Brücke hält viel Gewicht aus. | The bridge can take a lot of weight.

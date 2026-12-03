@@ -1,0 +1,745 @@
+# Day 17 usage notes
+@ tod
+u: Masculine noun "death". "Zu Tode" = to death (also figuratively: zu Tode erschrocken = frightened to death).
+e: Ich habe mich zu Tode erschrocken. | I was scared to death.
+e: Nach dem Tod der Mutter zog er um. | After his mother's death he moved.
+@ todesfall
+u: Masculine noun "death (case), bereavement".
+e: Im Todesfall zahlt die Versicherung. | The insurance pays out in the event of death.
+e: Es gab einen Todesfall in der Familie. | There's been a death in the family.
+@ tot
+u: Adjective "dead". "Sich tot stellen" = to play dead; "der/die Tote" = the dead person.
+e: Der Käfer stellt sich tot. | The beetle is playing dead.
+e: Die Batterie ist tot. | The battery is dead.
+@ toeten
+u: Regular verb "to kill".
+e: Bei dem Anschlag wurden drei Menschen getötet. | Three people were killed in the attack.
+e: Rauchen kann töten. | Smoking can kill.
+@ toetung
+u: Feminine noun "killing; homicide (legal)".
+e: Die Tötung von Walen ist verboten. | Killing whales is prohibited.
+e: Der Fahrer wurde wegen Tötung angeklagt. | The driver was charged with homicide.
+@ toedlich
+u: Adjective/adverb "fatal, deadly, lethal; (colloquial) deadly (boring)".
+e: Die Dosis war tödlich. | The dose was lethal.
+e: Er hat sich tödlich gelangweilt. | He was bored to death.
+@ todesstrafe
+u: Feminine noun "death penalty, capital punishment".
+e: In vielen Ländern gibt es noch die Todesstrafe. | Many countries still have the death penalty.
+e: Er wurde zur Todesstrafe verurteilt. | He was sentenced to death.
+@ tote
+u: Noun declined like an adjective "dead person, fatality": der/die Tote, ein Toter.
+e: Die Polizei fand einen Toten im Wald. | The police found a dead man in the forest.
+e: Der Sturm forderte zehn Tote. | The storm claimed ten lives.
+@ zahl
+u: Feminine noun "number, figure". "Rote Zahlen schreiben" = to be in the red.
+e: Die Firma schreibt rote Zahlen. | The company is in the red.
+e: Die Zahl der Touristen steigt. | The number of tourists is rising.
+@ zahlen
+u: Regular verb "to pay". "Zahlen, bitte!" = the bill, please; "bar zahlen" = to pay cash.
+e: Zahlen, bitte! | The bill, please!
+e: Ich zahle bar. | I'll pay cash.
+@ zurueckzahlen
+u: Separable verb "to pay back, to repay".
+e: Er hat den Kredit zurückgezahlt. | He repaid the loan.
+e: Das zahle ich dir heim! | I'll pay you back for that!
+@ einzahlen
+u: Separable verb "to pay in, to deposit".
+e: Jeden Monat zahle ich in die Rentenkasse ein. | Every month I pay into the pension fund.
+e: Wo kann ich Geld einzahlen? | Where can I deposit money?
+@ bezahlen
+u: Inseparable verb "to pay (for)" (transitive: die Rechnung bezahlen, für etwas bezahlen).
+e: Wer bezahlt das Essen? | Who's paying for the meal?
+e: Er hat teuer dafür bezahlt. | He paid dearly for it.
+@ bezahlung
+u: Feminine noun "payment; pay".
+e: Die Bezahlung erfolgt bei Lieferung. | Payment is on delivery.
+e: Er arbeitet ohne Bezahlung. | He works without pay.
+@ zahlung
+u: Feminine noun "payment".
+e: Die Zahlung ist überfällig. | The payment is overdue.
+e: Wir akzeptieren keine Zahlung per Scheck. | We don't accept payment by cheque.
+@ auszahlen
+u: Separable verb "to pay out"; sich auszahlen = to pay off, to be worth it.
+e: Die Versicherung hat das Geld ausgezahlt. | The insurance paid out the money.
+e: Ehrlichkeit zahlt sich aus. | Honesty pays.
+@ steuerzahler
+u: Masculine noun "taxpayer".
+e: Die Kosten tragen die Steuerzahler. | The costs are borne by taxpayers.
+e: Er ist ein ehrlicher Steuerzahler. | He's an honest taxpayer.
+@ zaehlen
+u: Regular verb "to count; zählen zu = to be one of; zählen auf = to count on, to rely on".
+e: Ich zähle auf dich! | I'm counting on you!
+e: Er zählt zu den besten Spielern. | He's one of the best players.
+@ unzaehlig
+u: Adjective "countless, innumerable".
+e: Am Himmel stehen unzählige Sterne. | There are countless stars in the sky.
+e: Er hat unzählige Bücher geschrieben. | He's written countless books.
+@ anzahl
+u: Feminine noun "number, quantity" (of countable things).
+e: Eine große Anzahl von Gästen kam zu spät. | A large number of guests arrived late.
+e: Die Anzahl der Plätze ist begrenzt. | The number of places is limited.
+@ vielzahl
+u: Feminine noun "multitude, large number, wide variety".
+e: Eine Vielzahl von Faktoren spielt eine Rolle. | A multitude of factors play a role.
+e: Das Museum zeigt eine Vielzahl von Bildern. | The museum shows a large number of paintings.
+@ erzaehlen
+u: Inseparable verb "to tell, to narrate"; "erzählen von/über" = to tell about.
+e: Erzähl keinen Unsinn! | Don't talk nonsense!
+e: Opa erzählt gern vom Krieg. | Grandpa likes talking about the war.
+@ erzaehlung
+u: Feminine noun "story, tale, narrative".
+e: Nach seiner Erzählung war alles anders. | According to his account, things were different.
+e: Wir lesen eine Erzählung von Thomas Mann. | We're reading a story by Thomas Mann.
+@ erzaehler
+u: Masculine noun "narrator, storyteller".
+e: Der Erzähler spricht direkt zum Leser. | The narrator addresses the reader directly.
+e: Er ist ein guter Erzähler. | He's a good storyteller.
+@ mehrzahl
+u: Feminine noun "majority; plural (grammar)".
+e: Die Mehrzahl von „Haus“ ist „Häuser“. | The plural of "Haus" is "Häuser".
+e: Die Mehrzahl der Bürger ist dafür. | The majority of citizens are in favour.
+@ fuenf
+u: Number "five". "Fünf gerade sein lassen" = to turn a blind eye.
+e: Wir sind fünf Personen. | There are five of us.
+e: Lass mal fünf gerade sein. | Let it go this time.
+@ fuenft
+u: Ordinal "fifth" (der fünfte). "Zu fünft" = as a group of five.
+e: Wir fahren zu fünft in den Urlaub. | Five of us are going on holiday.
+e: Er wohnt im fünften Stock. | He lives on the fifth floor.
+@ fuenfzehn
+u: Number "fifteen".
+e: Sie ist fünfzehn geworden. | She has turned fifteen.
+e: Ich habe fünfzehn Minuten gewartet. | I waited fifteen minutes.
+@ fuenfzig
+u: Number "fifty"; "die Fünfziger" = one's fifties / the fifties.
+e: Er feiert seinen fünfzigsten Geburtstag. | He's celebrating his fiftieth birthday.
+e: Die Möbel sind aus den Fünfzigern. | The furniture is from the fifties.
+@ fuenftel
+u: Neuter noun "fifth (fraction)".
+e: Ein Fünftel der Einnahmen geht an Steuern. | A fifth of the income goes on taxes.
+e: Zwei Fünftel sind 40 Prozent. | Two fifths are 40 percent.
+@ reden
+u: Regular verb "to talk, to speak (informally)"; "reden über/von" = to talk about; "mit sich reden lassen" = to be open to persuasion.
+e: Darüber lässt sich reden. | That's open to discussion.
+e: Red keinen Unsinn! | Don't talk rubbish!
+@ rede
+u: Feminine noun "speech, talk". "Eine Rede halten" = to give a speech; "nicht der Rede wert" = not worth mentioning; "die Rede ist von" = we're talking about.
+e: Danke! – Nicht der Rede wert. | Thanks! – Don't mention it.
+e: Von wem ist die Rede? | Who are we talking about?
+@ ausrede
+u: Feminine noun "excuse".
+e: Er hat immer eine Ausrede. | He always has an excuse.
+e: Keine Ausreden mehr! | No more excuses!
+@ ausreden
+u: Separable verb "to finish speaking; ausreden lassen = to let someone finish; jemandem etwas ausreden = to talk someone out of something".
+e: Ich habe ihm die Idee ausgeredet. | I talked him out of the idea.
+e: Unterbrich mich nicht, lass mich ausreden! | Don't interrupt, let me finish!
+@ verabreden
+u: Inseparable verb "to arrange, to agree"; "sich verabreden (mit)" = to arrange to meet (with).
+e: Wir sind um acht verabredet. | We've arranged to meet at eight.
+e: Ich habe mich mit Paul zum Kino verabredet. | I've arranged to go to the cinema with Paul.
+@ verabredung
+u: Feminine noun "appointment, arrangement, date".
+e: Sie hat eine Verabredung mit einem Kollegen. | She has an appointment with a colleague.
+e: Er kam zu spät zur Verabredung. | He was late for the date.
+@ ueberreden
+u: Inseparable verb "to persuade, to talk into" (zu + dative).
+e: Lass dich nicht zu etwas überreden! | Don't let yourself be talked into anything!
+e: Er hat mich zum Kauf überredet. | He talked me into buying it.
+@ einreden
+u: Separable verb "jemandem etwas einreden" = to talk someone into believing something; "auf jemanden einreden" = to keep on at someone.
+e: Red dir nicht ein, dass du hässlich bist! | Don't convince yourself you're ugly!
+e: Sie redete stundenlang auf ihn ein. | She kept on at him for hours.
+@ gerede
+u: Neuter noun "talk, gossip, chatter" (pejorative).
+e: Das ist alles nur Gerede. | It's all just talk.
+e: Es gibt Gerede im Dorf. | There's gossip in the village.
+@ mitreden
+u: Separable verb "to join in the conversation; to have a say".
+e: Bei dem Thema kann ich nicht mitreden. | I can't contribute on that topic.
+e: Die Bürger wollen mitreden. | The citizens want a say.
+@ redewendung
+u: Feminine noun "idiom, expression, saying".
+e: „Tomaten auf den Augen haben“ ist eine Redewendung. | "Having tomatoes on your eyes" is an idiom.
+e: Diese Redewendung kenne ich nicht. | I don't know this expression.
+@ redner
+u: Masculine noun "speaker, orator" (feminine Rednerin).
+e: Die Rednerin bekam viel Applaus. | The speaker received a lot of applause.
+e: Er ist kein guter Redner. | He's not a good speaker.
+@ redakteur
+u: Masculine noun "editor (journalist)" (feminine Redakteurin).
+e: Der Redakteur hat den Artikel gekürzt. | The editor shortened the article.
+e: Er ist Redakteur beim Radio. | He's an editor at a radio station.
+@ redaktion
+u: Feminine noun "editorial team/office; editing".
+e: Die Redaktion hat sich entschuldigt. | The editorial team apologised.
+e: Die Redaktion des Buches dauerte Monate. | Editing the book took months.
+@ artikel
+u: Masculine noun "article (newspaper, grammar); item (goods)".
+e: Im Deutschen hat jedes Nomen einen Artikel. | In German every noun has an article.
+e: Dieser Artikel ist im Angebot. | This item is on offer.
+@ laut
+u: Adjective/adverb "loud(ly), noisy"; preposition + genitive/dative "according to" (laut Bericht).
+e: Laut Wetterbericht wird es sonnig. | According to the forecast it'll be sunny.
+e: Kannst du lauter sprechen? | Can you speak louder?
+@ laut-noun
+u: Masculine noun "sound (speech sound)".
+e: Der Laut „ü“ ist für viele schwer. | The sound "ü" is hard for many people.
+e: Kein Laut war zu hören. | Not a sound could be heard.
+@ lauten
+u: Regular verb "to be, to read, to go (wording)": "Wie lautet ...?" = what is ...?
+e: Wie lautet Ihre Adresse? | What's your address?
+e: Das Urteil lautet: schuldig. | The verdict is: guilty.
+@ laeuten
+u: Regular verb "to ring (bell)".
+e: Es läutet an der Tür. | Someone's ringing at the door.
+e: Das Telefon läutet ununterbrochen. | The phone keeps ringing.
+@ erlaeutern
+u: Inseparable verb "to explain, to elucidate" (formal).
+e: Der Professor erläuterte die Theorie. | The professor explained the theory.
+e: Ich erläutere kurz die Regeln. | I'll briefly explain the rules.
+@ erlaeuterung
+u: Feminine noun "explanation, commentary".
+e: Ohne Erläuterung verstehe ich das nicht. | I don't understand it without an explanation.
+e: Die Erläuterungen stehen im Anhang. | The explanatory notes are in the appendix.
+@ leise
+u: Adjective/adverb "quiet(ly), soft(ly)". "Mach leiser!" = turn it down!
+e: Mach bitte den Fernseher leiser! | Please turn the TV down!
+e: Sie kam leise ins Zimmer. | She came quietly into the room.
+@ egal
+u: Adjective (predicative) "all the same, no matter": "Das ist mir egal" = I don't care; "egal, wie/was/wo" = no matter how/what/where.
+e: Egal, was passiert, ich bin bei dir. | No matter what happens, I'm with you.
+e: Es ist mir völlig egal. | I couldn't care less.
+@ legal
+u: Adjective "legal, lawful".
+e: Der Download ist völlig legal. | The download is completely legal.
+e: Gibt es einen legalen Weg? | Is there a legal way?
+@ illegal
+u: Adjective "illegal, unlawful".
+e: Er arbeitet illegal in der Gastronomie. | He works illegally in catering.
+e: Illegale Downloads sind strafbar. | Illegal downloads are punishable.
+@ hoffen
+u: Regular verb "to hope"; "hoffen auf" + accusative = to hope for.
+e: Wir hoffen auf gutes Wetter. | We're hoping for good weather.
+e: Ich hoffe es! | I hope so!
+@ hoffnung
+u: Feminine noun "hope". "Sich (dative) Hoffnungen machen" = to get one's hopes up.
+e: Mach dir keine falschen Hoffnungen. | Don't get your hopes up.
+e: Es gibt noch Hoffnung. | There's still hope.
+@ hoffentlich
+u: Adverb "hopefully, I hope".
+e: Hoffentlich kommt er pünktlich. | I hope he's on time.
+e: Kommst du morgen? – Hoffentlich! | Are you coming tomorrow? – Hopefully!
+@ erhoffen
+u: Inseparable reflexive verb "sich (dative) etwas erhoffen" = to hope for, to expect.
+e: Ich habe mir mehr erhofft. | I'd hoped for more.
+e: Die Firma erhofft sich neue Kunden. | The company hopes to gain new customers.
+@ hoffnungslos
+u: Adjective "hopeless".
+e: Er ist ein hoffnungsloser Romantiker. | He's a hopeless romantic.
+e: Ich bin hoffnungslos verliebt. | I'm hopelessly in love.
+@ wuenschen
+u: Regular verb "to wish; to want"; "sich (dative) etwas wünschen" = to wish for something. "Was wünschen Sie?" = what would you like?
+e: Was wünschst du dir zum Geburtstag? | What would you like for your birthday?
+e: Ich wünsche dir viel Glück! | I wish you lots of luck!
+@ wunsch
+u: Masculine noun "wish, request". "Auf Wunsch" = on request; "Herzliche Glückwünsche" = congratulations.
+e: Auf Wunsch liefern wir nach Hause. | We deliver to your home on request.
+e: Ihr Wunsch ist mir Befehl. | Your wish is my command.
+@ erwuenscht
+u: Adjective "desired, welcome, wanted".
+e: Erfahrung ist erwünscht, aber nicht nötig. | Experience is desirable but not necessary.
+e: Hier bin ich nicht erwünscht. | I'm not welcome here.
+@ unerwuenscht
+u: Adjective "unwanted, undesirable, unwelcome".
+e: Werbung ist unerwünscht. | No junk mail.
+e: Er fühlt sich unerwünscht. | He feels unwelcome.
+@ wuenschenswert
+u: Adjective "desirable".
+e: Eine schnelle Lösung wäre wünschenswert. | A quick solution would be desirable.
+e: Mehr Pünktlichkeit ist wünschenswert. | More punctuality would be desirable.
+@ wunder
+u: Neuter noun "miracle, wonder". "Kein Wunder!" = no wonder!; "Wunder wirken" = to work wonders.
+e: Kein Wunder, dass du müde bist! | No wonder you're tired!
+e: Ein Tee wirkt manchmal Wunder. | A cup of tea sometimes works wonders.
+@ verwundern
+u: Inseparable verb "to surprise, to astonish".
+e: Es verwundert, dass niemand protestiert. | It's surprising that nobody is protesting.
+e: Sie sah ihn verwundert an. | She looked at him in surprise.
+@ wunderbar
+u: Adjective/adverb "wonderful, marvellous".
+e: Das hast du wunderbar gemacht. | You did that wonderfully.
+e: Wir hatten eine wunderbare Zeit. | We had a wonderful time.
+@ wundern
+u: Regular verb "to surprise"; sich wundern über + accusative = to be surprised at, to wonder at.
+e: Es wundert mich, dass er nicht anruft. | I'm surprised he doesn't call.
+e: Du wirst dich wundern! | You'll be surprised!
+@ bewundern
+u: Inseparable verb "to admire".
+e: Wir bewunderten den Sonnenuntergang. | We admired the sunset.
+e: Ich bewundere sie für ihren Mut. | I admire her for her courage.
+@ bewunderung
+u: Feminine noun "admiration".
+e: Sie verdient unsere Bewunderung. | She deserves our admiration.
+e: Voller Bewunderung sah er zu. | He watched, full of admiration.
+@ sorgen
+u: Regular verb "sorgen für" = to take care of, to provide, to ensure; sich sorgen um = to worry about.
+e: Er sorgt für seine kranke Mutter. | He takes care of his sick mother.
+e: Ich sorge mich um dich. | I'm worried about you.
+@ sorge
+u: Feminine noun "worry, concern; care". "Sich (dative) Sorgen machen um" = to worry about; "Keine Sorge!" = don't worry.
+e: Keine Sorge, ich schaffe das. | Don't worry, I can do it.
+e: Ich mache mir Sorgen um ihn. | I'm worried about him.
+@ besorgt
+u: Adjective "worried, concerned" (um/über + accusative).
+e: Sie ist besorgt um ihre Gesundheit. | She's worried about her health.
+e: Er rief besorgt an. | He called, sounding worried.
+@ besorgen
+u: Inseparable verb "to get, to buy, to obtain; to take care of".
+e: Ich besorge die Getränke für die Party. | I'll get the drinks for the party.
+e: Kannst du mir eine Karte besorgen? | Can you get me a ticket?
+@ versorgen
+u: Inseparable verb "to supply, to provide (mit = with); to look after, to treat (patients)".
+e: Das Kraftwerk versorgt die Stadt mit Strom. | The power station supplies the town with electricity.
+e: Sie muss drei Kinder versorgen. | She has three children to support.
+@ versorgung
+u: Feminine noun "supply, provision; care".
+e: Die medizinische Versorgung auf dem Land ist schlecht. | Medical care in rural areas is poor.
+e: Die Versorgung mit Lebensmitteln ist knapp. | Food supplies are short.
+@ sorgfaeltig
+u: Adjective/adverb "careful(ly), thorough(ly), meticulous(ly)".
+e: Sie arbeitet sehr sorgfältig. | She works very carefully.
+e: Prüfen Sie die Rechnung sorgfältig. | Check the invoice carefully.
+@ sorgfalt
+u: Feminine noun "care, carefulness, diligence".
+e: Bitte füllen Sie das Formular mit Sorgfalt aus. | Please fill in the form carefully.
+e: Ihm fehlt die nötige Sorgfalt. | He lacks the necessary care.
+@ entsorgen
+u: Inseparable verb "to dispose of (waste)".
+e: Wo kann ich alte Möbel entsorgen? | Where can I dispose of old furniture?
+e: Das Öl wurde illegal entsorgt. | The oil was disposed of illegally.
+@ entsorgung
+u: Feminine noun "(waste) disposal".
+e: Die Entsorgung von Sondermüll ist teuer. | Disposing of hazardous waste is expensive.
+e: Die Stadt kümmert sich um die Entsorgung. | The town takes care of disposal.
+@ vorsorge
+u: Feminine noun "precaution, provision; preventive care (medical check-ups)". "Vorsorge treffen" = to make provision.
+e: Für das Alter sollte man Vorsorge treffen. | You should make provision for old age.
+e: Ich gehe jedes Jahr zur Vorsorge. | I go for a check-up every year.
+@ sorglos
+u: Adjective/adverb "carefree; careless".
+e: Die Kinder spielen sorglos am Strand. | The children play carefree on the beach.
+e: Er geht sorglos mit Geld um. | He's careless with money.
+@ fangen
+u: Irregular verb (fing, gefangen; fängt) "to catch"; "Feuer fangen" = to catch fire; sich fangen = to recover, to steady oneself.
+e: Der Vorhang hat Feuer gefangen. | The curtain caught fire.
+e: Die Katze hat eine Maus gefangen. | The cat caught a mouse.
+@ gefangene
+u: Noun declined like an adjective "prisoner, captive": der/die Gefangene, ein Gefangener.
+e: Ein Gefangener ist geflohen. | A prisoner has escaped.
+e: Die Gefangenen bekommen wenig Essen. | The prisoners get little food.
+@ anfaenglich
+u: Adjective "initial, early" (only before nouns).
+e: Die anfängliche Begeisterung ist verflogen. | The initial enthusiasm has worn off.
+e: Seine anfängliche Skepsis war unbegründet. | His initial scepticism was unfounded.
+@ fang
+u: Masculine noun "catch, haul".
+e: Die Polizei machte einen guten Fang. | The police made a good catch.
+e: Der Fang von Walen ist verboten. | Whaling is banned.
+@ einfangen
+u: Separable irregular verb "to catch, to capture (also mood, atmosphere)".
+e: Der Hund wurde wieder eingefangen. | The dog was caught again.
+e: Der Film fängt die Atmosphäre der 80er ein. | The film captures the atmosphere of the 80s.
+@ anfang
+u: Masculine noun "beginning, start". "Am Anfang" = at the beginning; "Anfang Mai" = at the beginning of May (no preposition); "von Anfang an" = from the start.
+e: Anfang Juni ziehen wir um. | We're moving at the beginning of June.
+e: Ich wusste es von Anfang an. | I knew it from the start.
+@ anfangen
+u: Separable irregular verb "to begin, to start" (= beginnen, more colloquial); "anfangen mit" = to start with; "etwas anfangen können mit" = to make something of.
+e: Mit dem Geschenk kann ich nichts anfangen. | I don't know what to do with the present.
+e: Fang schon mal ohne mich an! | Start without me!
+@ anfangs
+u: Adverb "at first, initially".
+e: Anfangs war ich skeptisch. | At first I was sceptical.
+e: Anfangs lief alles gut. | Initially everything went well.
+@ anfaenger
+u: Masculine noun "beginner" (feminine Anfängerin).
+e: Ich bin noch Anfänger. | I'm still a beginner.
+e: Das ist ein typischer Anfängerfehler. | That's a typical beginner's mistake.
+@ neuanfang
+u: Masculine noun "new beginning, fresh start".
+e: Nach der Scheidung braucht sie einen Neuanfang. | After the divorce she needs a fresh start.
+e: Das neue Jahr ist ein Neuanfang. | The new year is a new beginning.
+@ gefangen
+u: Adjective/participle "caught, captured, trapped; captivated". "Gefangen nehmen" = to take prisoner.
+e: Er wurde im Krieg gefangen genommen. | He was taken prisoner in the war.
+e: Ich fühle mich in meinem Job gefangen. | I feel trapped in my job.
+@ gefaengnis
+u: Neuter noun "prison, jail".
+e: Er wurde zu zwei Jahren Gefängnis verurteilt. | He was sentenced to two years in prison.
+e: Sie kam aus dem Gefängnis frei. | She was released from prison.
+@ empfang
+u: Masculine noun "reception (event, desk, signal); receipt". "In Empfang nehmen" = to receive.
+e: Melden Sie sich bitte am Empfang. | Please report to reception.
+e: Nach der Hochzeit gibt es einen Empfang. | There's a reception after the wedding.
+@ empfangen
+u: Inseparable irregular verb "to receive (guests, signals); to welcome".
+e: Hier kann ich kein WLAN empfangen. | I can't get Wi-Fi here.
+e: Der Präsident empfing die Gäste. | The president received the guests.
+@ empfaenger
+u: Masculine noun "recipient, addressee; receiver (device)".
+e: Der Empfänger muss unterschreiben. | The recipient has to sign.
+e: Der Empfänger zahlt das Porto. | Postage is paid by the addressee.
+@ umfang
+u: Masculine noun "extent, scope, size; circumference".
+e: In vollem Umfang stimme ich zu. | I agree completely.
+e: Der Umfang der Erde beträgt 40.000 km. | The earth's circumference is 40,000 km.
+@ umfangreich
+u: Adjective "extensive, comprehensive, voluminous".
+e: Das Hotel bietet ein umfangreiches Programm. | The hotel offers an extensive programme.
+e: Die Ermittlungen sind sehr umfangreich. | The investigations are very extensive.
+@ mitglied
+u: Neuter noun "member" (always neuter). "Mitglied werden" = to join.
+e: Ich möchte Mitglied werden. | I'd like to become a member.
+e: Nur Mitglieder dürfen abstimmen. | Only members can vote.
+@ mitgliedschaft
+u: Feminine noun "membership".
+e: Er hat seine Mitgliedschaft gekündigt. | He cancelled his membership.
+e: Die Mitgliedschaft in der EU hat Vorteile. | EU membership has advantages.
+@ vorstandsmitglied
+u: Neuter noun "board member, member of the executive".
+e: Jedes Vorstandsmitglied hat eine Stimme. | Each board member has one vote.
+e: Zwei Vorstandsmitglieder sind zurückgetreten. | Two board members resigned.
+@ mitgliederversammlung
+u: Feminine noun "general meeting, members' meeting".
+e: Die Mitgliederversammlung wählt den Vorstand. | The general meeting elects the board.
+e: Zur Mitgliederversammlung kamen nur 20 Leute. | Only 20 people came to the members' meeting.
+@ gruendungsmitglied
+u: Neuter noun "founding member".
+e: Deutschland ist ein Gründungsmitglied der EU. | Germany is a founding member of the EU.
+e: Sie ist Gründungsmitglied der Band. | She's a founding member of the band.
+@ glied
+u: Neuter noun "limb; link (chain); member, part".
+e: Die Kette ist nur so stark wie ihr schwächstes Glied. | A chain is only as strong as its weakest link.
+e: Nach dem Sport schmerzen die Glieder. | Your limbs ache after sport.
+@ gliedern
+u: Regular verb "to structure, to divide, to organise (in + accusative)".
+e: Gliedere deinen Aufsatz in Einleitung, Hauptteil und Schluss. | Structure your essay into introduction, main body and conclusion.
+e: Das Land ist in 16 Bundesländer gegliedert. | The country is divided into 16 states.
+@ gliederung
+u: Feminine noun "structure, outline, organisation".
+e: Die Gliederung der Arbeit ist logisch. | The structure of the paper is logical.
+e: Zeig mir deine Gliederung. | Show me your outline.
+@ national
+u: Adjective "national".
+e: Das Spiel ist von nationaler Bedeutung. | The match is of national importance.
+e: Die nationale Mannschaft spielt heute. | The national team is playing today.
+@ nation
+u: Feminine noun "nation". "Die Vereinten Nationen" = the United Nations.
+e: Die Vereinten Nationen wurden 1945 gegründet. | The United Nations was founded in 1945.
+e: Die Rede richtete sich an die ganze Nation. | The speech was addressed to the whole nation.
+@ international
+u: Adjective/adverb "international(ly)".
+e: Die Firma ist international tätig. | The company operates internationally.
+e: Der Flughafen hat internationale Flüge. | The airport has international flights.
+@ nationalitaet
+u: Feminine noun "nationality".
+e: Menschen aller Nationalitäten leben hier. | People of all nationalities live here.
+e: Seine Nationalität ist unklar. | His nationality is unclear.
+@ nationalpark
+u: Masculine noun "national park".
+e: Der Nationalpark Bayerischer Wald ist sehr alt. | The Bavarian Forest National Park is very old.
+e: Im Nationalpark leben Wölfe. | Wolves live in the national park.
+@ nationalspieler
+u: Masculine noun "international player, national team player".
+e: Der Nationalspieler fällt verletzt aus. | The international is out injured.
+e: Sie ist Nationalspielerin im Handball. | She plays handball for the national team.
+@ nationalismus
+u: Masculine noun "nationalism".
+e: Der Nationalismus führte zum Krieg. | Nationalism led to war.
+e: Er warnt vor neuem Nationalismus. | He warns against a new nationalism.
+@ nationalistisch
+u: Adjective "nationalist(ic)".
+e: Die Partei ist nationalistisch. | The party is nationalist.
+e: Nationalistische Töne werden lauter. | Nationalist rhetoric is getting louder.
+@ nationalrat
+u: Masculine noun "National Council" (parliament in Austria and Switzerland); also a member of it.
+e: Der österreichische Nationalrat hat 183 Abgeordnete. | The Austrian National Council has 183 members.
+e: Sie wurde in den Nationalrat gewählt. | She was elected to the National Council.
+@ wahl
+u: Feminine noun "choice; election, vote". "Zur Wahl gehen" = to go to the polls; "erste Wahl" = top quality, first choice.
+e: Am Sonntag gehen wir zur Wahl. | We're going to vote on Sunday.
+e: Sie war meine erste Wahl. | She was my first choice.
+@ wahlergebnis
+u: Neuter noun "election result".
+e: Das Wahlergebnis wird um 18 Uhr bekannt gegeben. | The election result will be announced at 6 pm.
+e: Mit dem Wahlergebnis ist niemand zufrieden. | Nobody's happy with the election result.
+@ waehlen
+u: Regular verb "to choose; to vote, to elect; to dial (number)".
+e: Wählen Sie die 112 im Notfall. | Dial 112 in an emergency.
+e: Sie wurde zur Bürgermeisterin gewählt. | She was elected mayor.
+@ auswahl
+u: Feminine noun "selection, choice, range".
+e: Sie haben die Auswahl zwischen drei Menüs. | You have a choice of three set menus.
+e: Er ist in die Auswahl gekommen. | He made the shortlist.
+@ auswaehlen
+u: Separable verb "to select, to choose, to pick".
+e: Er wurde für die Mannschaft ausgewählt. | He was selected for the team.
+e: Wählen Sie eine Option aus. | Select an option.
+@ waehler
+u: Masculine noun "voter, elector" (feminine Wählerin).
+e: Die Partei hat viele Wähler verloren. | The party lost many voters.
+e: Junge Wähler sind schwer zu erreichen. | Young voters are hard to reach.
+@ wahlkampf
+u: Masculine noun "election campaign".
+e: Im Wahlkampf versprechen alle viel. | In the election campaign everyone promises a lot.
+e: Der Wahlkampf war hart. | The campaign was tough.
+@ bundestagswahl
+u: Feminine noun "federal election, general election (Germany)".
+e: Die Bundestagswahl findet alle vier Jahre statt. | The federal election takes place every four years.
+e: Vor der Bundestagswahl gibt es viele Debatten. | There are many debates before the federal election.
+@ landtagswahl
+u: Feminine noun "state election (Germany)".
+e: Die Landtagswahl in Bayern ist im Oktober. | The Bavarian state election is in October.
+e: Die Landtagswahl gilt als Test für die Regierung. | The state election is seen as a test for the government.
+@ kommunalwahl
+u: Feminine noun "local election".
+e: Bei der Kommunalwahl dürfen auch EU-Bürger wählen. | EU citizens can also vote in local elections.
+e: Die Kommunalwahl ist im Frühjahr. | The local election is in the spring.
+@ neuwahl
+u: Feminine noun "new election, re-election".
+e: Die Opposition fordert Neuwahlen. | The opposition is calling for new elections.
+e: Nach dem Rücktritt kam es zu Neuwahlen. | After the resignation there were new elections.
+@ wahlkreis
+u: Masculine noun "constituency, electoral district".
+e: In meinem Wahlkreis gibt es fünf Kandidaten. | There are five candidates in my constituency.
+e: Er vertritt den Wahlkreis seit 2010. | He has represented the constituency since 2010.
+@ wahlbeteiligung
+u: Feminine noun "(voter) turnout".
+e: Die Wahlbeteiligung lag bei 76 Prozent. | Turnout was 76 percent.
+e: Bei schönem Wetter ist die Wahlbeteiligung höher. | Turnout is higher when the weather's nice.
+@ waehlerisch
+u: Adjective "choosy, picky, fussy".
+e: Sei nicht so wählerisch! | Don't be so picky!
+e: Bei Männern ist sie sehr wählerisch. | She's very choosy about men.
+@ regierung
+u: Feminine noun "government". "An der Regierung sein" = to be in power.
+e: Die Regierung ist zurückgetreten. | The government has resigned.
+e: Die Partei ist seit 2021 an der Regierung. | The party has been in power since 2021.
+@ regieren
+u: Regular verb "to govern, to rule, to reign"; "regieren" also takes the dative in grammar (Präpositionen regieren den Dativ).
+e: Die Königin regierte 70 Jahre. | The queen reigned for 70 years.
+e: „Mit“ regiert den Dativ. | "Mit" takes the dative.
+@ bundesregierung
+u: Feminine noun "federal government".
+e: Die Bundesregierung hat ein neues Gesetz beschlossen. | The federal government passed a new law.
+e: Ein Sprecher der Bundesregierung äußerte sich. | A federal government spokesperson commented.
+@ landesregierung
+u: Feminine noun "state government (of a German Land)".
+e: Die Landesregierung ist für Schulen zuständig. | The state government is responsible for schools.
+e: Die Landesregierung in Stuttgart plant Reformen. | The state government in Stuttgart is planning reforms.
+@ regierungschef
+u: Masculine noun "head of government" (feminine Regierungschefin).
+e: Die Regierungschefin trat vor die Presse. | The head of government faced the press.
+e: Die Regierungschefs treffen sich in Brüssel. | The heads of government are meeting in Brussels.
+@ regierend
+u: Adjective "governing, ruling; reigning". "Der Regierende Bürgermeister" = Governing Mayor (title in Berlin).
+e: Die regierende Partei verlor ihre Mehrheit. | The ruling party lost its majority.
+e: Er ist der regierende Weltmeister. | He's the reigning world champion.
+@ regel
+u: Feminine noun "rule; period (menstruation)". "In der Regel" = as a rule.
+e: Keine Regel ohne Ausnahme. | There's an exception to every rule.
+e: Er hält sich nicht an die Regeln. | He doesn't follow the rules.
+@ regeln
+u: Regular verb "to regulate, to settle, to sort out, to arrange".
+e: Ein Polizist regelt den Verkehr. | A police officer is directing traffic.
+e: Das ist gesetzlich geregelt. | That's regulated by law.
+@ regelung
+u: Feminine noun "regulation, rule, arrangement".
+e: Für Kinder gilt eine Sonderregelung. | A special rule applies to children.
+e: Wir haben eine Regelung gefunden. | We've found an arrangement.
+@ in-der-regel
+u: Adverbial phrase "as a rule, usually, normally".
+e: In der Regel antworten wir innerhalb von zwei Tagen. | As a rule we reply within two days.
+e: Der Zug ist in der Regel pünktlich. | The train is usually on time.
+@ foto
+u: Neuter noun "photo" (also das Foto, plural Fotos). "Ein Foto machen" = to take a photo.
+e: Darf ich ein Foto machen? | May I take a photo?
+e: Auf dem Foto siehst du jünger aus. | You look younger in the photo.
+@ fotografie
+u: Feminine noun "photography; photograph".
+e: Sie hat Fotografie studiert. | She studied photography.
+e: Die Ausstellung zeigt alte Fotografien. | The exhibition shows old photographs.
+@ fotograf
+u: Masculine n-noun "photographer" (feminine Fotografin).
+e: Die Fotografin arbeitet für eine Zeitung. | The photographer works for a newspaper.
+e: Wir haben einen Fotografen für die Hochzeit gebucht. | We've booked a photographer for the wedding.
+@ fotografieren
+u: Regular verb "to photograph, to take photos".
+e: Er fotografiert gern Landschaften. | He likes photographing landscapes.
+e: Darf ich Sie fotografieren? | May I take your photo?
+@ film
+u: Masculine noun "film, movie; film (layer)". "Im Kino läuft ein Film" = a film is showing.
+e: Welcher Film läuft heute im Kino? | Which film is on at the cinema today?
+e: Der Film basiert auf einer wahren Geschichte. | The film is based on a true story.
+@ filmen
+u: Regular verb "to film, to shoot (video)".
+e: Die Szene wurde in Berlin gefilmt. | The scene was filmed in Berlin.
+e: Bitte nicht filmen! | No filming, please!
+@ verfilmung
+u: Feminine noun "film adaptation, screen version".
+e: Das Buch ist besser als die Verfilmung. | The book is better than the film.
+e: Die Verfilmung kommt nächstes Jahr ins Kino. | The film adaptation comes out next year.
+@ dokumentarfilm
+u: Masculine noun "documentary (film)".
+e: Der Dokumentarfilm zeigt das Leben in der Arktis. | The documentary shows life in the Arctic.
+e: Sie dreht Dokumentarfilme. | She makes documentaries.
+@ spielfilm
+u: Masculine noun "feature film".
+e: Der Spielfilm dauert zwei Stunden. | The feature film lasts two hours.
+e: Das ist sein erster Spielfilm. | That's his first feature film.
+@ horrorfilm
+u: Masculine noun "horror film".
+e: Nach dem Horrorfilm konnte ich nicht schlafen. | I couldn't sleep after the horror film.
+e: Wir schauen einen Horrorfilm. | We're watching a horror film.
+@ feiern
+u: Regular verb "to celebrate; to party; to praise".
+e: Wir haben bis drei Uhr gefeiert. | We partied until three o'clock.
+e: Der Sänger wurde vom Publikum gefeiert. | The singer was celebrated by the audience.
+@ feier
+u: Feminine noun "celebration, party, ceremony". "Zur Feier des Tages" = to mark the occasion.
+e: Zur Feier des Tages gibt es Sekt. | There's sparkling wine to mark the occasion.
+e: Die Feier findet im Garten statt. | The celebration takes place in the garden.
+@ fest-noun
+u: Neuter noun "festival, celebration, party, feast". "Frohes Fest!" = happy Christmas.
+e: Frohes Fest! | Merry Christmas!
+e: Das Oktoberfest ist das größte Fest der Welt. | Oktoberfest is the biggest festival in the world.
+@ feierlich
+u: Adjective/adverb "solemn(ly), ceremonial(ly), festive".
+e: Der Preis wurde feierlich überreicht. | The prize was presented ceremonially.
+e: Die Stimmung war feierlich. | The mood was solemn.
+@ feierabend
+u: Masculine noun "end of the working day, time off after work". "Feierabend machen" = to call it a day.
+e: Ich mache jetzt Feierabend. | I'm calling it a day.
+e: Nach Feierabend gehen wir ein Bier trinken. | After work we're going for a beer.
+@ weihnachtsfeier
+u: Feminine noun "Christmas party".
+e: Auf der Weihnachtsfeier hat der Chef getanzt. | The boss danced at the Christmas party.
+e: Die Weihnachtsfeier der Schule ist im Dezember. | The school Christmas party is in December.
+@ system
+u: Neuter noun "system".
+e: Er hat ein System beim Lernen. | He has a system for studying.
+e: Das politische System ist stabil. | The political system is stable.
+@ systematisch
+u: Adjective/adverb "systematic(ally)".
+e: Die Daten werden systematisch ausgewertet. | The data is analysed systematically.
+e: Er ging systematisch vor. | He proceeded systematically.
+@ betriebssystem
+u: Neuter noun "operating system".
+e: Welches Betriebssystem hat dein Computer? | Which operating system does your computer have?
+e: Das neue Betriebssystem ist schneller. | The new operating system is faster.
+@ immunsystem
+u: Neuter noun "immune system".
+e: Schlaf ist wichtig für das Immunsystem. | Sleep is important for the immune system.
+e: Ihr Immunsystem ist geschwächt. | Her immune system is weakened.
+@ oekosystem
+u: Neuter noun "ecosystem".
+e: Das Ökosystem des Meeres ist bedroht. | The marine ecosystem is under threat.
+e: Jede Art ist wichtig für das Ökosystem. | Every species is important to the ecosystem.
+@ nervensystem
+u: Neuter noun "nervous system".
+e: Das Gehirn ist Teil des Nervensystems. | The brain is part of the nervous system.
+e: Die Krankheit greift das Nervensystem an. | The disease attacks the nervous system.
+@ gesundheitssystem
+u: Neuter noun "healthcare system".
+e: Das Gesundheitssystem braucht mehr Personal. | The healthcare system needs more staff.
+e: Deutschland hat ein gutes Gesundheitssystem. | Germany has a good healthcare system.
+@ schulsystem
+u: Neuter noun "school system, education system".
+e: Jedes Bundesland hat ein eigenes Schulsystem. | Each state has its own school system.
+e: Das Schulsystem soll reformiert werden. | The school system is to be reformed.
+@ form
+u: Feminine noun "form, shape; (baking) tin; form (fitness)". "In Form sein" = to be in shape.
+e: Ich bin nicht in Form. | I'm out of shape.
+e: Gib den Teig in eine Form. | Put the dough into a tin.
+@ geformt
+u: Adjective/participle "shaped, formed".
+e: Der Stein ist wie ein Herz geformt. | The stone is shaped like a heart.
+e: Die Erfahrung hat ihn geformt. | The experience shaped him.
+@ formell
+u: Adjective/adverb "formal (ceremonious, official)".
+e: Wir müssen uns formell bewerben. | We have to apply formally.
+e: Zur Feier ist formelle Kleidung erwünscht. | Formal attire is requested for the celebration.
+@ foermlich
+u: Adjective/adverb "formal, stiff (manner); downright, literally (colloquial)".
+e: Die Begrüßung war sehr förmlich. | The greeting was very formal.
+e: Er hat förmlich gestrahlt. | He was positively beaming.
+@ information
+u: Feminine noun "information (usually plural Informationen = pieces of information); information desk".
+e: Weitere Informationen finden Sie online. | Further information can be found online.
+e: Fragen Sie an der Information. | Ask at the information desk.
+@ informieren
+u: Regular verb "to inform"; sich informieren über + accusative = to find out about.
+e: Ich habe mich über die Kurse informiert. | I've found out about the courses.
+e: Wir werden Sie rechtzeitig informieren. | We'll inform you in good time.
+@ formel
+u: Feminine noun "formula".
+e: Die chemische Formel für Wasser ist H₂O. | The chemical formula for water is H₂O.
+e: Es gibt keine Formel für Glück. | There's no formula for happiness.
+@ format
+u: Neuter noun "format, size; stature (of a person)".
+e: Das Foto hat das Format 10 x 15. | The photo is 10 x 15 in size.
+e: Sie ist eine Politikerin von Format. | She's a politician of stature.
+@ plattform
+u: Feminine noun "platform (online, political, physical)".
+e: Er verkauft Kleidung über eine Online-Plattform. | He sells clothes via an online platform.
+e: Die Konferenz bietet eine Plattform für Diskussionen. | The conference offers a platform for discussion.
+@ reform
+u: Feminine noun "reform".
+e: Die Rentenreform ist umstritten. | The pension reform is controversial.
+e: Das Land braucht dringend Reformen. | The country urgently needs reforms.
+@ formulieren
+u: Regular verb "to formulate, to word, to phrase".
+e: Kannst du das anders formulieren? | Can you phrase that differently?
+e: Er hat seine Wünsche klar formuliert. | He clearly stated his wishes.
+@ formulierung
+u: Feminine noun "wording, phrasing, formulation".
+e: Achte auf die Formulierung! | Pay attention to the wording!
+e: Die Formulierung im Vertrag ist unklar. | The wording in the contract is unclear.
+@ formal
+u: Adjective/adverb "formal (relating to form, procedure); technical(ly)".
+e: Formal ist alles korrekt. | Technically everything is correct.
+e: Der Antrag wurde aus formalen Gründen abgelehnt. | The application was rejected on formal grounds.
+@ uniform
+u: Feminine noun "uniform".
+e: Die Schüler tragen eine Uniform. | The pupils wear a uniform.
+e: Ein Mann in Uniform stand vor der Tür. | A man in uniform was standing at the door.
+@ formular
+u: Neuter noun "form (to fill in)".
+e: Das Formular gibt es auch online. | The form is also available online.
+e: Unterschreiben Sie das Formular unten rechts. | Sign the form at the bottom right.
+@ rund
+u: Adjective "round"; adverb "around, about, approximately". "Rund um" = all around; "rund um die Uhr" = round the clock.
+e: Die Reise kostet rund 1000 Euro. | The trip costs around 1,000 euros.
+e: Es geht rund um das Thema Gesundheit. | It's all about health.
+@ runde
+u: Feminine noun "round (drinks, game, sport); lap; circle (of people)". "Eine Runde ausgeben" = to buy a round.
+e: Die nächste Runde geht auf mich! | The next round's on me!
+e: Er lief zehn Runden im Stadion. | He ran ten laps of the stadium.
+@ rundfunk
+u: Masculine noun "broadcasting, radio". "Öffentlich-rechtlicher Rundfunk" = public broadcasting (ARD, ZDF).
+e: Jeder Haushalt zahlt den Rundfunkbeitrag. | Every household pays the broadcasting fee.
+e: Das Interview lief im Rundfunk. | The interview was broadcast on the radio.
+@ rundum
+u: Adverb "all round, completely, totally".
+e: Das Projekt war rundum gelungen. | The project was a complete success.
+e: Ich fühle mich rundum wohl. | I feel completely at ease.
+@ vorrunde
+u: Feminine noun "preliminary round, group stage".
+e: In der Vorrunde spielt jeder gegen jeden. | In the group stage everyone plays everyone.
+e: Sie haben die Vorrunde überstanden. | They made it through the group stage.
+@ toll
+u: Adjective/adverb "great, fantastic, terrific" (colloquial).
+e: Du siehst toll aus! | You look great!
+e: Das hast du toll gemacht. | You did that brilliantly.

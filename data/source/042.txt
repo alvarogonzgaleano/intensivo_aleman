@@ -1,0 +1,301 @@
+#- Acht
+# root=Straße | theme=Ciudad y lugares
+die Straße|n|street, road|Wir wohnen in dieser **Straße**.|We live in this street.|🛣️
+die Hauptstraße|n|main road|Die Bank ist an der **Hauptstraße**.|The bank is on the main road.|
+die Landstraße|n|country road|Fahr lieber die **Landstraße**.|Better take the country road.|
+# root=Gasse | theme=Ciudad y lugares
+die Gasse|n|lane, alley|Das Café liegt in einer kleinen **Gasse**.|The café is in a small lane.|
+# root=Tisch | theme=Casa y hogar
+der Tisch|n|table|Das Essen steht auf dem **Tisch**.|The food is on the table.|
+der Nachttisch|n|bedside table|Das Buch liegt auf dem **Nachttisch**.|The book is on the bedside table.|
+der Tischler|n|carpenter, joiner|Der **Tischler** baut einen Schrank.|The carpenter is building a cupboard.|
+# root=weiß | theme=Cualidades y descripciones
+weiß|adj|white|Der Schnee ist **weiß**.|The snow is white.|⚪
+# root=acht | theme=Números y cantidades
+acht|num|eight|Ich stehe um **acht** auf.|I get up at eight.|8️⃣
+achtzehn|num|eighteen|Mit **achtzehn** darf man Auto fahren.|You can drive at eighteen.|
+achtzig|num|eighty|Mein Opa ist **achtzig**.|My grandpa is eighty.|
+# root=rosa | theme=Cualidades y descripciones
+rosa|adj|pink|Sie trägt ein **rosa** Kleid.|She's wearing a pink dress.|🩷
+lila|adj|purple|Ich mag die **lila** Blumen.|I like the purple flowers.|🟣
+# root=schmutzig | theme=Casa y hogar
+schmutzig|adj|dirty|Die Küche ist **schmutzig**.|The kitchen is dirty.|
+der Schmutz|n|dirt|Überall ist **Schmutz**.|There's dirt everywhere.|
+verschmutzen|v|to pollute, to soil|Fabriken **verschmutzen** den Fluss.|Factories pollute the river.|
+die Verschmutzung|n|pollution|Die **Verschmutzung** der Meere ist ein Problem.|Ocean pollution is a problem.|
+# root=Durst | theme=Comida y bebida
+der Durst|n|thirst|Ich habe **Durst**.|I'm thirsty.|
+durstig|adj|thirsty|Nach dem Sport bin ich **durstig**.|I'm thirsty after sport.|
+# root=backen | theme=Comida y bebida
+backen|v|to bake|Oma **backt** einen Kuchen.|Grandma is baking a cake.|
+der Bäcker|n|baker|Ich hole Brötchen beim **Bäcker**.|I'm getting rolls from the baker's.|🥖
+die Bäckerei|n|bakery|Die **Bäckerei** öffnet um sechs.|The bakery opens at six.|
+# root=Metzger | theme=Comida y bebida
+der Metzger|n|butcher|Der **Metzger** verkauft frische Wurst.|The butcher sells fresh sausage.|
+die Metzgerei|n|butcher's shop|Die **Metzgerei** ist um die Ecke.|The butcher's is around the corner.|
+# root=putzen | theme=Casa y hogar
+putzen|v|to clean|Ich **putze** die Fenster.|I'm cleaning the windows.|🧽
+# root=spülen | theme=Casa y hogar
+spülen|v|to rinse; to wash up|Ich **spüle** das Geschirr.|I'm washing the dishes.|
+die Spülmaschine|n|dishwasher|Räum die **Spülmaschine** aus!|Empty the dishwasher!|
+# root=bügeln | theme=Casa y hogar
+bügeln|v|to iron|Ich muss noch mein Hemd **bügeln**.|I still have to iron my shirt.|
+das Bügeleisen|n|iron|Das **Bügeleisen** ist heiß.|The iron is hot.|
+# root=klettern | theme=Movimiento y viajes
+klettern|v|to climb|Die Kinder **klettern** auf den Baum.|The children climb the tree.|🧗
+# root=klopfen | theme=Movimiento y viajes
+klopfen|v|to knock|Jemand **klopft** an die Tür.|Someone's knocking at the door.|
+# root=Huhn | theme=Naturaleza y animales
+das Huhn|n|hen, chicken|Das **Huhn** legt ein Ei.|The hen lays an egg.|🐔
+# root=Ente | theme=Naturaleza y animales
+die Ente|n|duck|Die **Enten** schwimmen auf dem Teich.|The ducks are swimming on the pond.|🦆
+# root=Biene | theme=Naturaleza y animales
+die Biene|n|bee|Die **Biene** sammelt Honig.|The bee collects honey.|🐝
+der Honig|n|honey|Ich esse Brot mit **Honig**.|I eat bread with honey.|🍯
+# root=Mücke | theme=Naturaleza y animales
+die Mücke|n|mosquito, gnat|Mich hat eine **Mücke** gestochen.|A mosquito has bitten me.|🦟
+# root=Spinne | theme=Naturaleza y animales
+die Spinne|n|spider|Ich habe Angst vor **Spinnen**.|I'm afraid of spiders.|🕷️
+spinnen|v|to spin; (coll.) to be crazy|Du **spinnst** wohl!|You must be crazy!|
+# root=Ameise | theme=Naturaleza y animales
+die Ameise|n|ant|Die **Ameisen** sind überall in der Küche.|The ants are everywhere in the kitchen.|🐜
+# root=Wurm | theme=Naturaleza y animales
+der Wurm|n|worm|Der Vogel frisst einen **Wurm**.|The bird is eating a worm.|🪱
+# root=Frosch | theme=Naturaleza y animales
+der Frosch|n|frog|Der **Frosch** springt ins Wasser.|The frog jumps into the water.|🐸
+# root=Schlange | theme=Naturaleza y animales
+die Schlange|n|snake; queue|Wir stehen in der **Schlange**.|We're standing in the queue.|🐍
+# root=Bär | theme=Naturaleza y animales
+der Bär|n|bear|Der **Bär** schläft im Winter.|The bear sleeps in winter.|🐻
+# root=Hirsch | theme=Naturaleza y animales
+der Hirsch|n|deer, stag|Im Wald lebt ein **Hirsch**.|A stag lives in the forest.|🦌
+# root=Hase | theme=Naturaleza y animales
+der Hase|n|hare; rabbit|Der **Hase** läuft über das Feld.|The hare runs across the field.|🐇
+das Kaninchen|n|rabbit|Die Kinder haben ein **Kaninchen**.|The children have a rabbit.|
+# root=Elefant | theme=Naturaleza y animales
+der Elefant|n|elephant|Der **Elefant** hat einen langen Rüssel.|The elephant has a long trunk.|🐘
+# root=Giraffe | theme=Naturaleza y animales
+die Giraffe|n|giraffe|Die **Giraffe** frisst Blätter.|The giraffe eats leaves.|🦒
+# root=Tiger | theme=Naturaleza y animales
+der Tiger|n|tiger|Der **Tiger** ist gefährlich.|The tiger is dangerous.|🐅
+# root=Zebra | theme=Naturaleza y animales
+das Zebra|n|zebra|Das **Zebra** hat Streifen.|The zebra has stripes.|🦓
+der Zebrastreifen|n|zebra crossing|Geh über den **Zebrastreifen**!|Use the zebra crossing!|
+# root=Kamel | theme=Naturaleza y animales
+das Kamel|n|camel|Das **Kamel** lebt in der Wüste.|The camel lives in the desert.|🐫
+# root=Delfin | theme=Naturaleza y animales
+der Delfin|n|dolphin|Der **Delfin** springt aus dem Wasser.|The dolphin jumps out of the water.|🐬
+# root=Wal | theme=Naturaleza y animales
+der Wal|n|whale|Der **Wal** ist das größte Tier.|The whale is the biggest animal.|🐋
+# root=Hai | theme=Naturaleza y animales
+der Hai|n|shark|Am Strand wurde ein **Hai** gesehen.|A shark was seen at the beach.|🦈
+# root=Papagei | theme=Naturaleza y animales
+der Papagei|n|parrot|Der **Papagei** kann sprechen.|The parrot can talk.|🦜
+# root=Taube | theme=Naturaleza y animales
+die Taube|n|pigeon, dove|Die **Tauben** sitzen auf dem Dach.|The pigeons are sitting on the roof.|🕊️
+# root=Eule | theme=Naturaleza y animales
+die Eule|n|owl|Die **Eule** jagt nachts.|The owl hunts at night.|🦉
+# root=Rabe | theme=Naturaleza y animales
+der Rabe|n|raven|Ein schwarzer **Rabe** sitzt im Baum.|A black raven sits in the tree.|🐦‍⬛
+# root=Schmetterling | theme=Naturaleza y animales
+der Schmetterling|n|butterfly|Ein **Schmetterling** fliegt vorbei.|A butterfly flies past.|🦋
+# root=Keks | theme=Comida y bebida
+der Keks|n|biscuit, cookie|Möchtest du einen **Keks**?|Would you like a biscuit?|🍪
+# root=Bonbon | theme=Comida y bebida
+das Bonbon|n|sweet, candy|Das Kind lutscht ein **Bonbon**.|The child is sucking a sweet.|🍬
+# root=Sahne | theme=Comida y bebida
+die Sahne|n|cream|Kaffee mit **Sahne**, bitte.|Coffee with cream, please.|
+# root=Joghurt | theme=Comida y bebida
+der Joghurt|n|yoghurt|Ich esse **Joghurt** mit Obst.|I eat yoghurt with fruit.|
+# root=Quark | theme=Comida y bebida
+der Quark|n|quark (curd cheese); rubbish|Red keinen **Quark**!|Don't talk rubbish!|
+# root=Wurst | theme=Comida y bebida
+die Wurst|n|sausage|Ich esse eine **Wurst** mit Senf.|I'm eating a sausage with mustard.|🌭
+die Bratwurst|n|fried sausage|Eine **Bratwurst**, bitte!|A bratwurst, please!|
+# root=Schinken | theme=Comida y bebida
+der Schinken|n|ham|Ein Brötchen mit **Schinken**, bitte.|A roll with ham, please.|
+# root=Speck | theme=Comida y bebida
+der Speck|n|bacon|Zum Frühstück gibt es Eier mit **Speck**.|There's bacon and eggs for breakfast.|🥓
+# root=Steak | theme=Comida y bebida
+das Steak|n|steak|Ich nehme das **Steak**.|I'll have the steak.|🥩
+# root=Suppe | theme=Comida y bebida
+die Suppe|n|soup|Die **Suppe** ist heiß.|The soup is hot.|🍲
+# root=Salat | theme=Comida y bebida
+der Salat|n|salad; lettuce|Ich nehme einen gemischten **Salat**.|I'll have a mixed salad.|🥗
+# root=Nudel | theme=Comida y bebida
+die Nudel|n|noodle, pasta|Die Kinder essen gern **Nudeln**.|The children like pasta.|🍝
+# root=Reis | theme=Comida y bebida
+der Reis|n|rice|Zum Fisch gibt es **Reis**.|There's rice with the fish.|🍚
+# root=Tomate | theme=Comida y bebida
+die Tomate|n|tomato|Die **Tomaten** sind reif.|The tomatoes are ripe.|🍅
+# root=Gurke | theme=Comida y bebida
+die Gurke|n|cucumber|Ich schneide eine **Gurke**.|I'm slicing a cucumber.|🥒
+# root=Zwiebel | theme=Comida y bebida
+die Zwiebel|n|onion|Schneid die **Zwiebel** klein.|Chop the onion finely.|🧅
+# root=Karotte | theme=Comida y bebida
+die Karotte|n|carrot|Hasen fressen **Karotten**.|Rabbits eat carrots.|🥕
+die Möhre|n|carrot|Ich kaufe ein Kilo **Möhren**.|I'm buying a kilo of carrots.|
+# root=Paprika | theme=Comida y bebida
+die Paprika|n|pepper (vegetable)|Die rote **Paprika** ist süß.|The red pepper is sweet.|🫑
+# root=Bohne | theme=Comida y bebida
+die Bohne|n|bean|Ich mag grüne **Bohnen**.|I like green beans.|🫘
+die Erbse|n|pea|Die Kinder essen keine **Erbsen**.|The children don't eat peas.|
+# root=Mais | theme=Comida y bebida
+der Mais|n|corn, maize|Auf dem Feld wächst **Mais**.|Corn is growing in the field.|🌽
+# root=Kürbis | theme=Comida y bebida
+der Kürbis|n|pumpkin|Zu Halloween schnitzen wir einen **Kürbis**.|We carve a pumpkin for Halloween.|🎃
+# root=Spinat | theme=Comida y bebida
+der Spinat|n|spinach|**Spinat** ist gesund.|Spinach is healthy.|
+# root=Birne | theme=Comida y bebida
+die Birne|n|pear; light bulb|Die **Birne** ist süß.|The pear is sweet.|🍐
+# root=Banane | theme=Comida y bebida
+die Banane|n|banana|Der Affe isst eine **Banane**.|The monkey eats a banana.|🍌
+# root=Zitrone | theme=Comida y bebida
+die Zitrone|n|lemon|Tee mit **Zitrone**, bitte.|Tea with lemon, please.|🍋
+# root=Kirsche | theme=Comida y bebida
+die Kirsche|n|cherry|Die **Kirschen** sind reif.|The cherries are ripe.|🍒
+# root=Traube | theme=Comida y bebida
+die Traube|n|grape|Aus **Trauben** macht man Wein.|Wine is made from grapes.|🍇
+# root=Pflaume | theme=Comida y bebida
+die Pflaume|n|plum|Die **Pflaumen** sind süß.|The plums are sweet.|
+# root=Pfirsich | theme=Comida y bebida
+der Pfirsich|n|peach|Der **Pfirsich** ist saftig.|The peach is juicy.|🍑
+# root=Ananas | theme=Comida y bebida
+die Ananas|n|pineapple|Gehört **Ananas** auf die Pizza?|Does pineapple belong on pizza?|🍍
+# root=Melone | theme=Comida y bebida
+die Melone|n|melon|Im Sommer esse ich gern **Melone**.|I like eating melon in summer.|🍉
+# root=Nuss | theme=Comida y bebida
+die Nuss|n|nut|Ich bin allergisch gegen **Nüsse**.|I'm allergic to nuts.|🥜
+die Haselnuss|n|hazelnut|Die Schokolade hat **Haselnüsse**.|The chocolate has hazelnuts.|
+# root=Mehl | theme=Comida y bebida
+das Mehl|n|flour|Für den Kuchen brauchen wir **Mehl**.|We need flour for the cake.|
+# root=Essig | theme=Comida y bebida
+der Essig|n|vinegar|Salat mit Öl und **Essig**.|Salad with oil and vinegar.|
+# root=Pfeffer | theme=Comida y bebida
+der Pfeffer|n|pepper|Gib mir bitte Salz und **Pfeffer**.|Pass me the salt and pepper, please.|
+# root=Senf | theme=Comida y bebida
+der Senf|n|mustard|Wurst mit **Senf**, bitte.|Sausage with mustard, please.|
+# root=Saft | theme=Comida y bebida
+der Saft|n|juice|Ein Glas **Saft**, bitte.|A glass of juice, please.|🧃
+saftig|adj|juicy|Das Steak ist sehr **saftig**.|The steak is very juicy.|
+# root=Limonade | theme=Comida y bebida
+die Limonade|n|lemonade|Die Kinder trinken **Limonade**.|The children are drinking lemonade.|
+# root=Sekt | theme=Comida y bebida
+der Sekt|n|sparkling wine|Zu Silvester trinken wir **Sekt**.|We drink sparkling wine on New Year's Eve.|🍾
+# root=Schnaps | theme=Comida y bebida
+der Schnaps|n|schnapps, spirits|Nach dem Essen gibt es einen **Schnaps**.|After the meal there's a schnapps.|
+# root=Teller | theme=Casa y hogar
+der Teller|n|plate|Stell die **Teller** auf den Tisch.|Put the plates on the table.|🍽️
+# root=Gabel | theme=Casa y hogar
+die Gabel|n|fork|Ich brauche eine **Gabel**.|I need a fork.|🍴
+# root=Löffel | theme=Casa y hogar
+der Löffel|n|spoon|Ein **Löffel** Zucker, bitte.|A spoonful of sugar, please.|🥄
+# root=Topf | theme=Casa y hogar
+der Topf|n|pot, saucepan|Die Suppe kocht im **Topf**.|The soup is cooking in the pot.|
+der Blumentopf|n|flowerpot|Der **Blumentopf** ist zerbrochen.|The flowerpot is broken.|
+# root=Pfanne | theme=Casa y hogar
+die Pfanne|n|frying pan|Brat das Fleisch in der **Pfanne**.|Fry the meat in the pan.|🍳
+# root=Schüssel | theme=Casa y hogar
+die Schüssel|n|bowl|Der Salat ist in der **Schüssel**.|The salad is in the bowl.|🥣
+# root=Kanne | theme=Casa y hogar
+die Kanne|n|pot, jug|Eine **Kanne** Tee, bitte.|A pot of tea, please.|🫖
+# root=Herd | theme=Casa y hogar
+der Herd|n|cooker, stove|Der Topf steht auf dem **Herd**.|The pot is on the stove.|
+# root=Lampe | theme=Casa y hogar
+die Lampe|n|lamp|Mach die **Lampe** an.|Turn on the lamp.|💡
+# root=Kissen | theme=Casa y hogar
+das Kissen|n|pillow, cushion|Das **Kissen** ist weich.|The pillow is soft.|
+# root=Garage | theme=Casa y hogar
+die Garage|n|garage|Das Auto steht in der **Garage**.|The car is in the garage.|
+# root=Flur | theme=Casa y hogar
+der Flur|n|hallway|Die Schuhe stehen im **Flur**.|The shoes are in the hallway.|
+# root=Besen | theme=Casa y hogar
+der Besen|n|broom|Hol den **Besen** und feg den Boden.|Get the broom and sweep the floor.|🧹
+# root=Eimer | theme=Casa y hogar
+der Eimer|n|bucket|Der **Eimer** ist voll Wasser.|The bucket is full of water.|🪣
+# root=Seife | theme=Casa y hogar
+die Seife|n|soap|Wasch dir die Hände mit **Seife**.|Wash your hands with soap.|🧼
+# root=Schere | theme=Casa y hogar
+die Schere|n|scissors|Hast du eine **Schere**?|Do you have some scissors?|✂️
+# root=Nadel | theme=Casa y hogar
+die Nadel|n|needle; pin|Ich habe mich an der **Nadel** gestochen.|I pricked myself on the needle.|🪡
+# root=Hemd | theme=Ropa y aspecto
+das Hemd|n|shirt|Er trägt ein weißes **Hemd**.|He's wearing a white shirt.|👔
+# root=Bluse | theme=Ropa y aspecto
+die Bluse|n|blouse|Die **Bluse** ist aus Seide.|The blouse is made of silk.|👚
+# root=Krawatte | theme=Ropa y aspecto
+die Krawatte|n|tie|Muss ich eine **Krawatte** tragen?|Do I have to wear a tie?|
+# root=Mantel | theme=Ropa y aspecto
+der Mantel|n|coat|Zieh deinen **Mantel** an, es ist kalt.|Put your coat on, it's cold.|🧥
+# root=Stiefel | theme=Ropa y aspecto
+der Stiefel|n|boot|Im Winter trage ich **Stiefel**.|I wear boots in winter.|🥾
+# root=Socke | theme=Ropa y aspecto
+die Socke|n|sock|Ich finde meine **Socken** nicht.|I can't find my socks.|🧦
+# root=Mütze | theme=Ropa y aspecto
+die Mütze|n|cap, woolly hat|Setz deine **Mütze** auf!|Put your hat on!|
+# root=Schal | theme=Ropa y aspecto
+der Schal|n|scarf|Der **Schal** ist warm.|The scarf is warm.|🧣
+# root=Gürtel | theme=Ropa y aspecto
+der Gürtel|n|belt|Der **Gürtel** ist zu eng.|The belt is too tight.|
+# root=Knopf | theme=Ropa y aspecto
+der Knopf|n|button|Am Mantel fehlt ein **Knopf**.|A button is missing from the coat.|
+# root=Zeh | theme=Cuerpo y salud
+der Zeh|n|toe|Ich habe mir den **Zeh** gestoßen.|I stubbed my toe.|
+# root=Lunge | theme=Cuerpo y salud
+die Lunge|n|lungs|Rauchen schadet der **Lunge**.|Smoking damages the lungs.|🫁
+# root=Niere | theme=Cuerpo y salud
+die Niere|n|kidney|Er braucht eine neue **Niere**.|He needs a new kidney.|
+# root=Hüfte | theme=Cuerpo y salud
+die Hüfte|n|hip|Meine **Hüfte** tut weh.|My hip hurts.|
+# root=Fieber | theme=Cuerpo y salud
+das Fieber|n|fever, temperature|Das Kind hat hohes **Fieber**.|The child has a high temperature.|🤒
+# root=Husten | theme=Cuerpo y salud
+der Husten|n|cough|Ich habe einen schlimmen **Husten**.|I have a bad cough.|
+husten|v|to cough|Er **hustet** die ganze Nacht.|He's been coughing all night.|
+# root=Schnupfen | theme=Cuerpo y salud
+der Schnupfen|n|runny nose, cold|Ich habe **Schnupfen**.|I have a runny nose.|🤧
+# root=Grippe | theme=Cuerpo y salud
+die Grippe|n|flu|Sie liegt mit **Grippe** im Bett.|She's in bed with flu.|
+# root=Pflaster | theme=Cuerpo y salud
+das Pflaster|n|plaster; paving|Kleb ein **Pflaster** auf die Wunde.|Put a plaster on the wound.|🩹
+# root=Silvester | theme=Tiempo y calendario
+das Silvester|n|New Year's Eve|Was machst du an **Silvester**?|What are you doing on New Year's Eve?|🎆
+# root=Cousin | theme=Personas y relaciones
+der Cousin|n|cousin (male)|Mein **Cousin** wohnt in Wien.|My cousin lives in Vienna.|
+die Cousine|n|cousin (female)|Meine **Cousine** heiratet.|My cousin is getting married.|
+# root=Neffe | theme=Personas y relaciones
+der Neffe|n|nephew|Mein **Neffe** ist fünf Jahre alt.|My nephew is five years old.|
+die Nichte|n|niece|Meine **Nichte** studiert Medizin.|My niece studies medicine.|
+# root=Ampel | theme=Movimiento y viajes
+die Ampel|n|traffic lights|Die **Ampel** ist rot.|The traffic light is red.|🚦
+# root=tanken | theme=Movimiento y viajes
+tanken|v|to fill up (fuel)|Ich muss noch **tanken**.|I still need to fill up.|⛽
+die Tankstelle|n|petrol station|Die nächste **Tankstelle** ist zehn Kilometer entfernt.|The next petrol station is ten kilometres away.|
+der Tank|n|tank|Der **Tank** ist leer.|The tank is empty.|
+# root=Friseur | theme=Ropa y aspecto
+der Friseur|n|hairdresser|Ich gehe morgen zum **Friseur**.|I'm going to the hairdresser's tomorrow.|💇
+die Frisur|n|hairstyle|Du hast eine neue **Frisur**!|You've got a new hairstyle!|
+# root=Kneipe | theme=Ciudad y lugares
+die Kneipe|n|pub, bar|Wir treffen uns in der **Kneipe**.|We'll meet at the pub.|🍺
+# root=Gewitter | theme=Naturaleza y animales
+das Gewitter|n|thunderstorm|Heute Abend gibt es ein **Gewitter**.|There'll be a thunderstorm this evening.|⛈️
+der Blitz|n|lightning; flash|Der **Blitz** schlug in den Baum ein.|Lightning struck the tree.|⚡
+blitzen|v|to flash (lightning); to be caught by a speed camera|Ich wurde **geblitzt**.|I was caught by a speed camera.|
+der Donner|n|thunder|Der **Donner** war sehr laut.|The thunder was very loud.|
+donnern|v|to thunder|Es **donnert**.|It's thundering.|
+# root=frieren | theme=Naturaleza y animales
+frieren|v|to be cold; to freeze|Ich **friere**!|I'm freezing!|🥶
+der Frost|n|frost|Heute Nacht gibt es **Frost**.|There'll be frost tonight.|
+einfrieren|v|to freeze|Ich **friere** das Brot **ein**.|I'm freezing the bread.|
+# root=Internet | theme=Ciencia y tecnología
+das Internet|n|internet|Ich habe kein **Internet**.|I don't have internet.|🌐
+online|adv|online|Ich kaufe viel **online**.|I buy a lot online.|
+offline|adv|offline|Der Server ist **offline**.|The server is offline.|
+# root=Taste | theme=Ciencia y tecnología
+die Taste|n|key, button|Drücken Sie die grüne **Taste**.|Press the green button.|
+die Tastatur|n|keyboard|Die **Tastatur** ist kaputt.|The keyboard is broken.|⌨️
+tasten|v|to feel, to grope|Er **tastet** nach dem Lichtschalter.|He gropes for the light switch.|
+# root=Datei | theme=Ciencia y tecnología
+die Datei|n|file|Ich schicke dir die **Datei**.|I'll send you the file.|📁
+# root=Becher | theme=Casa y hogar
+der Becher|n|mug, cup|Ein **Becher** Kaffee zum Mitnehmen, bitte.|A cup of coffee to go, please.|

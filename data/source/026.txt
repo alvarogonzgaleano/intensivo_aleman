@@ -1,0 +1,192 @@
+#- Halloween, history, Historie, Volksbank, Commerzbank, Raiffeisenbank, Banking, Werft, Saisonende, urkunden, sekundär, mengen, Studierende, studierend, Neumarkt, körpergrösse, Körpergewicht, Körperschaft, Zehnte, zehnter
+# root=Titel | theme=Arte, cultura y ocio
+der Titel|n|title|Wie ist der **Titel** des Buches?|What's the title of the book?|
+titeln|v|to headline|Die Zeitung **titelte**: „Chaos in Berlin".|The newspaper's headline read: "Chaos in Berlin".|
+betiteln|v|to entitle|Der Artikel ist „Neue Wege" **betitelt**.|The article is entitled "New Paths".|
+die Titelseite|n|front page|Das Foto ist auf der **Titelseite**.|The photo is on the front page.|
+der Titelverteidiger|n|defending champion|Der **Titelverteidiger** hat verloren.|The defending champion lost.|
+# root=Arzt | theme=Cuerpo y salud
+der Arzt|n|doctor|Ich muss zum **Arzt**.|I have to go to the doctor.|👨‍⚕️
+die Ärztin|n|doctor (female)|Die **Ärztin** ist sehr nett.|The doctor is very nice.|
+ärztlich|adj|medical|Sie brauchen ein **ärztliches** Attest.|You need a medical certificate.|
+der Zahnarzt|n|dentist|Ich habe morgen einen Termin beim **Zahnarzt**.|I have a dentist appointment tomorrow.|🦷
+der Hausarzt|n|family doctor, GP|Mein **Hausarzt** hat mich überwiesen.|My GP referred me.|
+der Facharzt|n|specialist (doctor)|Sie brauchen einen **Facharzt**.|You need a specialist.|
+der Notarzt|n|emergency doctor|Der **Notarzt** war schnell da.|The emergency doctor was there quickly.|🚑
+die Arztpraxis|n|doctor's surgery|Die **Arztpraxis** ist heute geschlossen.|The surgery is closed today.|
+# root=werfen | theme=Acciones cotidianas
+werfen|v|to throw|**Wirf** mir den Ball zu!|Throw me the ball!|
+einwerfen|v|to post; to throw in|Kannst du den Brief **einwerfen**?|Can you post the letter?|
+der Wurf|n|throw|Das war ein guter **Wurf**.|That was a good throw.|
+entwerfen|v|to design, to draft|Sie **entwirft** Kleider.|She designs dresses.|
+der Entwurf|n|draft, design|Das ist nur ein erster **Entwurf**.|That's only a first draft.|
+vorwerfen|v|to reproach, to accuse|Was **wirfst** du mir **vor**?|What are you accusing me of?|
+der Vorwurf|n|reproach, accusation|Ich mache dir keinen **Vorwurf**.|I'm not blaming you.|
+verwerfen|v|to reject, to discard|Wir haben die Idee **verworfen**.|We rejected the idea.|
+abwerfen|v|to throw off; to yield|Das Geschäft **wirft** wenig Gewinn **ab**.|The business yields little profit.|
+rauswerfen|v|to throw out, to kick out|Er wurde aus der Bar **rausgeworfen**.|He was thrown out of the bar.|
+der Scheinwerfer|n|headlight; spotlight|Ein **Scheinwerfer** ist kaputt.|One headlight is broken.|
+# root=Kultur | theme=Arte, cultura y ocio
+die Kultur|n|culture|Ich mag die japanische **Kultur**.|I like Japanese culture.|
+kulturell|adj|cultural|Die Stadt hat ein großes **kulturelles** Angebot.|The city has a lot to offer culturally.|
+interkulturell|adj|intercultural|Er hat **interkulturelle** Kompetenz.|He has intercultural skills.|
+das Kulturgut|n|cultural asset|Das Buch ist ein wichtiges **Kulturgut**.|The book is an important cultural asset.|
+das Weltkulturerbe|n|World Heritage Site|Die Altstadt gehört zum **Weltkulturerbe**.|The old town is a World Heritage Site.|
+# root=Sommer | theme=Tiempo y calendario
+der Sommer|n|summer|Im **Sommer** gehen wir schwimmen.|In summer we go swimming.|☀️
+sommerlich|adj|summery|Es ist schon **sommerlich** warm.|It's already summery warm.|
+die Sommerferien|n|summer holidays|Die **Sommerferien** beginnen im Juli.|The summer holidays start in July.|
+die Sommerzeit|n|summertime; daylight saving time|Am Sonntag beginnt die **Sommerzeit**.|Daylight saving time begins on Sunday.|
+die Sommerpause|n|summer break|Das Parlament ist in der **Sommerpause**.|Parliament is in its summer recess.|
+# root=weisen | theme=Comunicación y lenguaje
+weisen|v|to point, to show|Der Pfeil **weist** nach Norden.|The arrow points north.|
+vorweisen|v|to show, to produce|Er kann gute Noten **vorweisen**.|He can show good grades.|
+zurückweisen|v|to reject|Er **weist** die Vorwürfe **zurück**.|He rejects the accusations.|
+die Weise|n|way, manner|Auf diese **Weise** geht es schneller.|It's quicker this way.|
+normalerweise|adv|normally, usually|**Normalerweise** stehe ich um sieben auf.|I usually get up at seven.|
+weise|adj|wise|Sie ist eine **weise** Frau.|She's a wise woman.|🦉
+die Weisheit|n|wisdom|Er ist mit seiner **Weisheit** am Ende.|He's at his wits' end.|
+der Weisheitszahn|n|wisdom tooth|Mir wurde ein **Weisheitszahn** gezogen.|I had a wisdom tooth pulled.|
+beweisen|v|to prove|Kannst du das **beweisen**?|Can you prove that?|
+der Beweis|n|proof, evidence|Es gibt keine **Beweise**.|There's no evidence.|
+hinweisen|v|to point out|Ich möchte darauf **hinweisen**, dass …|I'd like to point out that …|
+der Hinweis|n|hint, tip, notice|Danke für den **Hinweis**!|Thanks for the tip!|
+verweisen|v|to refer|Ich **verweise** auf meinen Brief.|I refer to my letter.|
+der Verweis|n|reference; reprimand|Am Ende steht ein **Verweis** auf die Quelle.|At the end there's a reference to the source.|
+aufweisen|v|to show, to exhibit|Das Auto **weist** einige Mängel **auf**.|The car has some defects.|
+anweisen|v|to instruct; to transfer (money)|Das Geld wird morgen **angewiesen**.|The money will be transferred tomorrow.|
+die Anweisung|n|instruction|Folgen Sie den **Anweisungen**.|Follow the instructions.|
+erweisen|v|to prove; (sich) to turn out|Das hat sich als Fehler **erwiesen**.|That turned out to be a mistake.|
+ausweisen|v|to expel; (sich) to identify oneself|Können Sie sich **ausweisen**?|Can you show some ID?|
+der Ausweis|n|ID card|Zeigen Sie mir bitte Ihren **Ausweis**.|Please show me your ID.|🪪
+einweisen|v|to admit (hospital); to brief|Er wurde ins Krankenhaus **eingewiesen**.|He was admitted to hospital.|
+überweisen|v|to transfer (money); to refer|Ich **überweise** dir das Geld.|I'll transfer the money to you.|
+die Überweisung|n|bank transfer; referral|Die **Überweisung** dauert einen Tag.|The transfer takes one day.|
+# root=Start | theme=Movimiento y viajes
+starten|v|to start; to take off|Das Flugzeug **startet** pünktlich.|The plane takes off on time.|
+der Start|n|start; take-off|Beim **Start** war ich nervös.|I was nervous at take-off.|🚀
+der Neustart|n|restart|Nach dem **Neustart** funktioniert es wieder.|After a restart it works again.|
+das Startup|n|start-up|Sie hat ein **Startup** gegründet.|She founded a start-up.|
+# root=hängen | theme=Espacio y posición
+hängen|v|to hang|Das Bild **hängt** an der Wand.|The picture is hanging on the wall.|
+abhängen|v|to depend; to hang out|Das **hängt** vom Wetter **ab**.|That depends on the weather.|
+abhängig|adj|dependent|Er ist von seinen Eltern **abhängig**.|He's dependent on his parents.|
+die Abhängigkeit|n|dependence; addiction|Die **Abhängigkeit** von Öl ist ein Problem.|Dependence on oil is a problem.|
+unabhängig|adj|independent|Sie ist finanziell **unabhängig**.|She's financially independent.|
+die Unabhängigkeit|n|independence|Das Land feiert seine **Unabhängigkeit**.|The country is celebrating its independence.|
+zusammenhängen|v|to be connected|Das **hängt** mit dem Wetter **zusammen**.|That's connected with the weather.|
+aufhängen|v|to hang up|Ich **hänge** die Wäsche **auf**.|I'm hanging up the washing.|
+anhängen|v|to attach|Ich habe die Datei **angehängt**.|I've attached the file.|
+der Anhang|n|attachment; appendix|Sehen Sie den **Anhang**.|See the attachment.|📎
+der Anhänger|n|supporter; trailer; pendant|Die **Anhänger** feiern ihr Team.|The fans are celebrating their team.|
+verhängen|v|to impose|Die Regierung hat eine Ausgangssperre **verhängt**.|The government imposed a curfew.|
+der Vorhang|n|curtain|Mach bitte den **Vorhang** zu.|Please close the curtain.|
+# root=Job | theme=Trabajo y economía
+der Job|n|job|Ich suche einen neuen **Job**.|I'm looking for a new job.|
+jobben|v|to do odd jobs, to work (casually)|Im Sommer **jobbe** ich im Café.|In summer I work at a café.|
+# root=zehn | theme=Números y cantidades
+zehn|num|ten|Es ist **zehn** Uhr.|It's ten o'clock.|🔟
+zehnt|num|tenth|Heute ist der **zehnte** Mai.|Today is the tenth of May.|
+das Zehntel|n|tenth|Er war ein **Zehntel** schneller.|He was a tenth faster.|
+zehntausend|num|ten thousand|**Zehntausend** Menschen kamen.|Ten thousand people came.|
+zehnmal|adv|ten times|Ich habe es **zehnmal** gesagt!|I've said it ten times!|
+# root=Hund | theme=Naturaleza y animales
+der Hund|n|dog|Der **Hund** bellt.|The dog is barking.|🐕
+# root=hundert | theme=Números y cantidades
+hunderttausend|num|hundred thousand|**Hunderttausend** Menschen demonstrierten.|A hundred thousand people demonstrated.|
+# root=feiern | theme=Arte, cultura y ocio
+feiern|v|to celebrate|Wir **feiern** heute Geburtstag.|We're celebrating a birthday today.|🎉
+die Feier|n|celebration, party|Die **Feier** war toll.|The party was great.|
+das Fest|n|celebration, festival|Wir feiern ein großes **Fest**.|We're having a big celebration.|
+feierlich|adj|solemn, festive|Es war ein **feierlicher** Moment.|It was a solemn moment.|
+der Feierabend|n|end of the working day|Schönen **Feierabend**!|Enjoy your evening!|
+die Weihnachtsfeier|n|Christmas party|Die **Weihnachtsfeier** ist am Freitag.|The Christmas party is on Friday.|
+# root=Kampf | theme=Sociedad, política y ley
+kämpfen|v|to fight|Sie **kämpfen** für ihre Rechte.|They're fighting for their rights.|
+der Kampf|n|fight, struggle|Der **Kampf** war lang.|The fight was long.|🥊
+der Kämpfer|n|fighter|Er ist ein echter **Kämpfer**.|He's a real fighter.|
+bekämpfen|v|to fight, to combat|Wir müssen die Armut **bekämpfen**.|We must combat poverty.|
+die Bekämpfung|n|fight against|Die **Bekämpfung** des Terrorismus ist schwierig.|Fighting terrorism is difficult.|
+erkämpfen|v|to win (through struggle)|Sie hat sich den Sieg **erkämpft**.|She fought her way to victory.|
+# root=fertig | theme=Acciones cotidianas
+fertig|adj|ready; finished|Bist du **fertig**?|Are you ready?|✅
+fertigen|v|to make, to manufacture|Die Teile werden in China **gefertigt**.|The parts are manufactured in China.|
+anfertigen|v|to make, to produce|Er lässt einen Anzug **anfertigen**.|He's having a suit made.|
+die Fertigung|n|production, manufacturing|Die **Fertigung** läuft automatisch.|Production is automated.|
+fertigstellen|v|to complete|Das Gebäude wird 2027 **fertiggestellt**.|The building will be completed in 2027.|
+die Fertigstellung|n|completion|Die **Fertigstellung** verzögert sich.|Completion is delayed.|
+die Fertigkeit|n|skill|Er hat handwerkliche **Fertigkeiten**.|He has manual skills.|
+# root=mindest | theme=Números y cantidades
+zumindest|adv|at least|Du könntest **zumindest** anrufen.|You could at least call.|
+mindern|v|to reduce, to diminish|Das **mindert** den Wert.|That reduces the value.|
+# root=rot | theme=Cualidades y descripciones
+rot|adj|red|Die Ampel ist **rot**.|The traffic light is red.|🔴
+röten|v|(sich) to redden|Ihr Gesicht **rötete** sich.|Her face turned red.|
+rötlich|adj|reddish|Er hat **rötliche** Haare.|He has reddish hair.|
+der Rotwein|n|red wine|Ein Glas **Rotwein**, bitte.|A glass of red wine, please.|🍷
+# root=Kunde | theme=Trabajo y economía
+der Kunde|n|customer, client|Der **Kunde** ist König.|The customer is king.|
+die Kundin|n|customer (female)|Die **Kundin** möchte bezahlen.|The customer would like to pay.|
+die Kundschaft|n|clientele, customers|Wir haben eine treue **Kundschaft**.|We have loyal customers.|
+der Kundenservice|n|customer service|Ruf den **Kundenservice** an.|Call customer service.|
+die Urkunde|n|certificate, document|Sie bekam eine **Urkunde**.|She received a certificate.|
+erkunden|v|to explore|Wir **erkunden** die Stadt.|We're exploring the town.|
+erkundigen|v|(sich) to enquire|Ich **erkundige** mich nach dem Weg.|I'm asking for directions.|
+bekunden|v|to express, to show|Sie **bekundete** ihr Interesse.|She expressed her interest.|
+die Kundgebung|n|rally, demonstration|Tausende kamen zur **Kundgebung**.|Thousands came to the rally.|
+offenkundig|adj|obvious, evident|Das ist **offenkundig** falsch.|That's obviously wrong.|
+kündigen|v|to cancel; to resign; to give notice|Ich habe meinen Job **gekündigt**.|I've quit my job.|
+die Kündigung|n|notice, termination|Er hat die **Kündigung** bekommen.|He got his notice.|
+ankündigen|v|to announce|Der Chef hat Änderungen **angekündigt**.|The boss announced changes.|
+die Ankündigung|n|announcement|Die **Ankündigung** kam überraschend.|The announcement came as a surprise.|
+verkünden|v|to announce, to proclaim|Das Urteil wird morgen **verkündet**.|The verdict will be announced tomorrow.|
+# root=Studium | theme=Educación y conocimiento
+das Studium|n|(university) studies|Nach dem **Studium** will ich reisen.|After my studies I want to travel.|
+studieren|v|to study (at university)|Sie **studiert** Medizin.|She's studying medicine.|🎓
+der Student|n|student|Er ist **Student** in München.|He's a student in Munich.|
+die Studentin|n|student (female)|Die **Studentin** schreibt ihre Masterarbeit.|The student is writing her master's thesis.|
+die Studie|n|study|Eine neue **Studie** zeigt, dass …|A new study shows that …|
+der Studiengang|n|degree programme|Welchen **Studiengang** hast du gewählt?|Which degree programme did you choose?|
+das Studio|n|studio|Die Band nimmt im **Studio** auf.|The band is recording in the studio.|
+das Fitnessstudio|n|gym|Ich gehe dreimal pro Woche ins **Fitnessstudio**.|I go to the gym three times a week.|🏋️
+# root=Bank | theme=Trabajo y economía
+die Bank|n|bank; bench|Ich muss zur **Bank**.|I have to go to the bank.|🏦
+der Banker|n|banker|Er ist **Banker** in Frankfurt.|He's a banker in Frankfurt.|
+die Zentralbank|n|central bank|Die **Zentralbank** erhöht die Zinsen.|The central bank is raising interest rates.|
+die Bundesbank|n|Bundesbank (German central bank)|Die **Bundesbank** warnt vor Inflation.|The Bundesbank warns of inflation.|
+die Notenbank|n|central bank|Die **Notenbank** senkt den Leitzins.|The central bank lowers the key rate.|
+bankrott|adj|bankrupt|Die Firma ist **bankrott**.|The company is bankrupt.|
+# root=hallo | theme=Comunicación y lenguaje
+hallo|int|hello|**Hallo**, wie geht's?|Hello, how are you?|👋
+# root=Menge | theme=Números y cantidades
+die Menge|n|amount, quantity; crowd|Er hat eine **Menge** Geld.|He has a lot of money.|
+die Unmenge|n|huge amount|Wir haben eine **Unmenge** Arbeit.|We have a huge amount of work.|
+die Mengenangabe|n|quantity (stated)|Im Rezept fehlt die **Mengenangabe**.|The recipe doesn't give the quantity.|
+# root=Fan | theme=Arte, cultura y ocio
+der Fan|n|fan|Ich bin ein großer **Fan** von dir.|I'm a big fan of yours.|
+# root=Wirt | theme=Trabajo y economía
+der Wirt|n|landlord (of a pub), host|Der **Wirt** bringt das Bier.|The landlord brings the beer.|
+die Wirtschaft|n|economy; pub|Die **Wirtschaft** wächst.|The economy is growing.|
+wirtschaftlich|adj|economic; economical|Die **wirtschaftliche** Lage ist gut.|The economic situation is good.|
+wirtschaften|v|to manage (money), to run|Sie **wirtschaftet** gut.|She manages her money well.|
+erwirtschaften|v|to generate, to make (profit)|Die Firma hat Gewinn **erwirtschaftet**.|The company made a profit.|
+die Volkswirtschaft|n|economics; national economy|Er hat **Volkswirtschaft** studiert.|He studied economics.|
+die Wirtschaftskrise|n|economic crisis|Die **Wirtschaftskrise** trifft alle.|The economic crisis affects everyone.|
+das Wirtschaftswachstum|n|economic growth|Das **Wirtschaftswachstum** ist gering.|Economic growth is low.|
+die Gastwirtschaft|n|inn, restaurant|Wir essen in der **Gastwirtschaft**.|We're eating at the inn.|
+der Landwirt|n|farmer|Der **Landwirt** erntet das Getreide.|The farmer harvests the grain.|
+# root=Körper | theme=Cuerpo y salud
+der Körper|n|body|Der menschliche **Körper** ist faszinierend.|The human body is fascinating.|
+körperlich|adj|physical|Die Arbeit ist **körperlich** anstrengend.|The work is physically demanding.|
+verkörpern|v|to embody, to personify|Er **verkörpert** den Erfolg.|He embodies success.|
+der Oberkörper|n|upper body|Er trainiert seinen **Oberkörper**.|He trains his upper body.|
+der Antikörper|n|antibody|Das Blut enthält **Antikörper**.|The blood contains antibodies.|
+der Körperteil|n|body part|Welches **Körperteil** tut weh?|Which body part hurts?|
+# root=Saison | theme=Tiempo y calendario
+die Saison|n|season|Die **Saison** beginnt im August.|The season begins in August.|
+# root=Geschichte2 | theme=Educación y conocimiento
+historisch|adj|historical|Das ist ein **historischer** Tag.|It's a historic day.|
+der Historiker|n|historian|Der **Historiker** schreibt über Rom.|The historian writes about Rome.|
+# root=drauf | theme=Espacio y posición
+drauf|adv|on it (colloquial)|Was ist da **drauf**?|What's on it?|
+daraufhin|adv|thereupon, as a result|**Daraufhin** ging er.|Thereupon he left.|

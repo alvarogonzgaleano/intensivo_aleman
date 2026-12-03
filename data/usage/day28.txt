@@ -1,0 +1,745 @@
+# Day 28 usage notes
+@ gebaeren
+u: Irregular verb (gebar, geboren; gebiert/gebärt) "to give birth to, to bear".
+e: Sie hat im Krankenhaus ein Mädchen geboren. | She gave birth to a girl in hospital.
+e: Die Kuh gebar ein Kalb. | The cow gave birth to a calf.
+@ geboren
+u: Participle/adjective "born"; "geboren werden" (past: "Ich bin ... geboren" or "wurde geboren"); "geborene Schmidt" = née Schmidt.
+e: Wo bist du geboren? | Where were you born?
+e: Sie ist eine geborene Lehrerin. | She's a born teacher.
+@ geburt
+u: Feminine noun "birth". "Von Geburt an" = from birth.
+e: Er ist von Geburt an blind. | He's been blind from birth.
+e: Bei der Geburt wog das Baby drei Kilo. | The baby weighed three kilos at birth.
+@ geburtsort
+u: Masculine noun "place of birth, birthplace".
+e: Bitte tragen Sie Geburtsdatum und Geburtsort ein. | Please enter your date and place of birth.
+e: Bonn ist der Geburtsort Beethovens. | Bonn is Beethoven's birthplace.
+@ generation
+u: Feminine noun "generation".
+e: In unserer Familie leben drei Generationen unter einem Dach. | Three generations of our family live under one roof.
+e: Die junge Generation denkt anders. | The young generation thinks differently.
+@ schwach
+u: Adjective "weak, feeble; poor (performance)"; comparative schwächer. "Schwach werden" = to give in.
+e: Bei Schokolade werde ich schwach. | I can't resist chocolate.
+e: Seine Leistungen in Mathe sind schwach. | His maths results are poor.
+@ schwaeche
+u: Feminine noun "weakness; soft spot (für = for)".
+e: Er hat eine Schwäche für schnelle Autos. | He has a soft spot for fast cars.
+e: Jeder hat Stärken und Schwächen. | Everyone has strengths and weaknesses.
+@ schwaechen
+u: Regular verb "to weaken".
+e: Die Krankheit hat ihn sehr geschwächt. | The illness has weakened him a lot.
+e: Der Skandal schwächt die Regierung. | The scandal weakens the government.
+@ tisch
+u: Masculine noun "table". "Den Tisch decken" = to lay the table; "unter den Tisch fallen" = to be dropped.
+e: Kannst du den Tisch decken? | Can you lay the table?
+e: Ich habe einen Tisch für vier Personen reserviert. | I've booked a table for four.
+@ nachttisch
+u: Masculine noun "bedside table, nightstand".
+e: Der Wecker steht auf dem Nachttisch. | The alarm clock is on the bedside table.
+e: Auf dem Nachttisch liegt seine Brille. | His glasses are on the nightstand.
+@ tischler
+u: Masculine noun "carpenter, joiner, cabinet-maker" (feminine Tischlerin; in the south: Schreiner).
+e: Der Tischler hat die Küche gebaut. | The joiner built the kitchen.
+e: Sie macht eine Ausbildung zur Tischlerin. | She's training as a carpenter.
+@ garten
+u: Masculine noun "garden"; plural Gärten.
+e: Im Garten blühen die Rosen. | The roses are blooming in the garden.
+e: Wir grillen heute im Garten. | We're having a barbecue in the garden today.
+@ gaertner
+u: Masculine noun "gardener" (feminine Gärtnerin).
+e: Die Gärtnerin pflanzt Tulpen. | The gardener is planting tulips.
+e: Wir haben einen Gärtner für den Park. | We have a gardener for the park.
+@ gaertnern
+u: Regular verb "to garden, to do gardening".
+e: Mein Opa gärtnert jeden Tag. | My grandpa gardens every day.
+e: Auf dem Balkon kann man auch gärtnern. | You can do gardening on a balcony too.
+@ biergarten
+u: Masculine noun "beer garden".
+e: Im Sommer ist der Biergarten voll. | The beer garden is full in summer.
+e: In Bayern darf man im Biergarten sein Essen mitbringen. | In Bavaria you can bring your own food to a beer garden.
+@ tiergarten
+u: Masculine noun "zoo (old-fashioned); Tiergarten (park in Berlin)".
+e: Der Tiergarten ist ein großer Park in Berlin. | The Tiergarten is a big park in Berlin.
+e: Der Tiergarten Schönbrunn ist der älteste Zoo der Welt. | Schönbrunn Zoo is the oldest zoo in the world.
+@ kaffee
+u: Masculine noun "coffee; afternoon coffee (and cake)". "Kaffee und Kuchen" = coffee and cake.
+e: Wir laden euch zu Kaffee und Kuchen ein. | We're inviting you for coffee and cake.
+e: Ich trinke den Kaffee mit Milch. | I take my coffee with milk.
+@ kaffeemaschine
+u: Feminine noun "coffee machine, coffee maker".
+e: Mach bitte die Kaffeemaschine an. | Please switch on the coffee machine.
+e: Wir haben eine neue Kaffeemaschine gekauft. | We bought a new coffee maker.
+@ caf
+u: Neuter noun "café" (Café, with accent; compare Kaffee = the drink).
+e: Das Café hat leckeren Kuchen. | The café has delicious cake.
+e: Sie arbeitet in einem Café. | She works in a café.
+@ bier
+u: Neuter noun "beer". "Das ist nicht mein Bier" = that's not my problem.
+e: Das ist nicht mein Bier. | That's not my problem.
+e: In Deutschland gibt es über 5.000 Biersorten. | There are over 5,000 kinds of beer in Germany.
+@ frisch
+u: Adjective/adverb "fresh; cool; newly, just". "Frisch gestrichen" = wet paint.
+e: Vorsicht, frisch gestrichen! | Careful, wet paint!
+e: Ich brauche frische Luft. | I need some fresh air.
+@ frische
+u: Feminine noun "freshness; vigour".
+e: Die Frische der Zutaten ist wichtig. | The freshness of the ingredients is important.
+e: Er ging mit neuer Frische an die Arbeit. | He tackled the work with renewed vigour.
+@ erfrischen
+u: Inseparable verb "to refresh"; sich erfrischen = to freshen up, to refresh oneself.
+e: Eine kalte Dusche erfrischt. | A cold shower is refreshing.
+e: Ich möchte mich kurz erfrischen. | I'd like to freshen up quickly.
+@ erfrischend
+u: Adjective/adverb "refreshing(ly)".
+e: Ein erfrischendes Getränk wäre jetzt gut. | A refreshing drink would be good now.
+e: Ihre Art ist erfrischend anders. | Her manner is refreshingly different.
+@ winter
+u: Masculine noun "winter".
+e: Der Winter war mild. | The winter was mild.
+e: Letzten Winter hatten wir viel Schnee. | We had a lot of snow last winter.
+@ winterlich
+u: Adjective/adverb "wintry, winter".
+e: Die Straßen sind winterlich glatt. | The roads are icy.
+e: Sie ist winterlich angezogen. | She's dressed for winter.
+@ winterspiele
+u: Plural noun "Winter Olympics, Winter Games".
+e: Die Winterspiele finden alle vier Jahre statt. | The Winter Olympics take place every four years.
+e: Norwegen holte bei den Winterspielen viele Medaillen. | Norway won many medals at the Winter Games.
+@ wintersemester
+u: Neuter noun "winter semester (October–March at German universities)".
+e: Im Wintersemester habe ich mehr Kurse. | I have more courses in the winter semester.
+e: Die Bewerbung für das Wintersemester endet im Juli. | Applications for the winter semester close in July.
+@ winterpause
+u: Masculine noun "winter break (sport, parliament)".
+e: Nach der Winterpause geht die Saison weiter. | The season continues after the winter break.
+e: In der Winterpause trainiert das Team in Spanien. | During the winter break the team trains in Spain.
+@ himmel
+u: Masculine noun "sky; heaven". "Um Himmels willen!" = for heaven's sake!; "im siebten Himmel" = in seventh heaven.
+e: Um Himmels willen, was ist passiert? | For heaven's sake, what happened?
+e: Sie ist im siebten Himmel. | She's in seventh heaven.
+@ himmelfahrt
+u: Feminine noun "Ascension (Day)" (public holiday in Germany; also Father's Day).
+e: Christi Himmelfahrt ist immer ein Donnerstag. | Ascension Day is always a Thursday.
+e: An Himmelfahrt machen viele Männer eine Wanderung. | On Ascension Day many men go on a hike.
+@ himmlisch
+u: Adjective/adverb "heavenly, divine".
+e: Hier ist es himmlisch ruhig. | It's heavenly quiet here.
+e: Das Wetter war himmlisch. | The weather was glorious.
+@ stern
+u: Masculine noun "star". "Unter einem guten Stern stehen" = to be blessed with luck.
+e: Das Hotel hat fünf Sterne. | The hotel has five stars.
+e: Das Projekt steht unter keinem guten Stern. | The project is ill-starred.
+@ sternzeichen
+u: Neuter noun "star sign, zodiac sign".
+e: Mein Sternzeichen ist Löwe. | My star sign is Leo.
+e: Glaubst du an Sternzeichen? | Do you believe in star signs?
+@ feld
+u: Neuter noun "field (also area of expertise); square (board game); box (form)".
+e: Füllen Sie alle Felder aus. | Fill in all the boxes.
+e: Das ist ein weites Feld. | That's a wide topic.
+@ vorfeld
+u: Neuter noun "run-up, lead-up, preliminary stage; apron (airport)".
+e: Das Flugzeug steht auf dem Vorfeld. | The plane is on the apron.
+e: Das Vorfeld der Konferenz war angespannt. | The run-up to the conference was tense.
+@ umfeld
+u: Neuter noun "environment, surroundings, milieu, circle".
+e: Im Umfeld des Ministers gibt es Ärger. | There's trouble in the minister's circle.
+e: Das soziale Umfeld prägt Kinder. | The social environment shapes children.
+@ im-vorfeld
+u: Adverbial phrase "in advance, beforehand, in the run-up (+ genitive / von)".
+e: Im Vorfeld der Wahl gab es viele Debatten. | There were many debates in the run-up to the election.
+e: Klären Sie das bitte im Vorfeld. | Please clarify that in advance.
+@ mittelfeld
+u: Neuter noun "midfield; middle of the table/field".
+e: Das Team liegt im Mittelfeld der Tabelle. | The team is mid-table.
+e: Er ist der beste Spieler im Mittelfeld. | He's the best player in midfield.
+@ spielfeld
+u: Neuter noun "pitch, playing field, court".
+e: Ein Fan lief auf das Spielfeld. | A fan ran onto the pitch.
+e: Das Spielfeld ist nach dem Regen nass. | The pitch is wet after the rain.
+@ schlachtfeld
+u: Neuter noun "battlefield".
+e: Nach der Party sah die Küche aus wie ein Schlachtfeld. | After the party the kitchen looked like a battlefield.
+e: Auf dem Schlachtfeld starben tausende Soldaten. | Thousands of soldiers died on the battlefield.
+@ feldzug
+u: Masculine noun "campaign (military or figurative)".
+e: Napoleons Feldzug nach Russland scheiterte. | Napoleon's Russian campaign failed.
+e: Sie führt einen Feldzug gegen Plastik. | She's waging a campaign against plastic.
+@ praesentieren
+u: Regular verb "to present, to show"; sich präsentieren = to present oneself.
+e: Die Band präsentiert ihr neues Album. | The band is presenting its new album.
+e: Sie präsentierte sich von ihrer besten Seite. | She showed herself at her best.
+@ praesentation
+u: Feminine noun "presentation".
+e: Die Präsentation der Ergebnisse ist am Montag. | The presentation of the results is on Monday.
+e: Ich bereite eine Präsentation vor. | I'm preparing a presentation.
+@ sparen
+u: Regular verb "to save (money, time, energy); to economise (an + dative = on)".
+e: Wir sparen beim Essen nicht. | We don't economise on food.
+e: Spar dir deine Kommentare! | Keep your comments to yourself!
+@ sparsam
+u: Adjective/adverb "thrifty, economical, frugal".
+e: Das Auto ist sehr sparsam. | The car is very economical.
+e: Geh sparsam mit dem Wasser um. | Use water sparingly.
+@ ersparen
+u: Inseparable verb "to save, to spare (dative person + accusative)".
+e: Erspar mir die Details! | Spare me the details!
+e: So ersparen wir uns viel Ärger. | That way we save ourselves a lot of trouble.
+@ ersparnisse
+u: Plural noun "savings".
+e: Wir haben unsere Ersparnisse in das Haus gesteckt. | We put our savings into the house.
+e: Er lebt von seinen Ersparnissen. | He lives off his savings.
+@ einsparen
+u: Separable verb "to save, to cut (costs, jobs), to economise on".
+e: Durch die Dämmung sparen wir Energie ein. | We save energy thanks to the insulation.
+e: Die Firma will 100 Stellen einsparen. | The company wants to cut 100 jobs.
+@ einsparung
+u: Feminine noun "saving, cut, economy".
+e: Die Einsparung von Energie ist das Ziel. | The goal is to save energy.
+e: Es gibt Einsparungen beim Personal. | There are staff cuts.
+@ sparkasse
+u: Feminine noun "savings bank (public regional bank in Germany)".
+e: Die Sparkasse hat eine Filiale im Dorf. | The savings bank has a branch in the village.
+e: Ich hebe Geld bei der Sparkasse ab. | I withdraw money at the Sparkasse.
+@ werben
+u: Irregular verb (warb, geworben; wirbt) "to advertise; to recruit; to woo (um = for)".
+e: Die Partei wirbt um junge Wähler. | The party is courting young voters.
+e: Für das Produkt wird viel geworben. | The product is heavily advertised.
+@ erworben
+u: Participle/adjective "acquired, gained" (from erwerben).
+e: Die Sprache ist nicht angeboren, sondern erworben. | Language isn't innate but acquired.
+e: Das Bild wurde 1990 vom Museum erworben. | The painting was acquired by the museum in 1990.
+@ werbung
+u: Feminine noun "advertising, advertisement(s), commercials".
+e: Im Fernsehen läuft zu viel Werbung. | There are too many ads on TV.
+e: Sie arbeitet in der Werbung. | She works in advertising.
+@ bewerben
+u: Inseparable irregular verb "to advertise, to promote"; "sich bewerben um/für/bei" = to apply for/to.
+e: Sie hat sich bei Siemens beworben. | She applied to Siemens.
+e: Das Produkt wird im Internet beworben. | The product is promoted online.
+@ bewerbung
+u: Feminine noun "application (for a job, place)".
+e: Meine Bewerbung wurde abgelehnt. | My application was rejected.
+e: Zu einer Bewerbung gehört ein Lebenslauf. | An application includes a CV.
+@ bewerber
+u: Masculine noun "applicant, candidate" (feminine Bewerberin).
+e: Die Bewerberin hat einen guten Eindruck gemacht. | The applicant made a good impression.
+e: Wir laden fünf Bewerber zum Gespräch ein. | We're inviting five applicants for interview.
+@ asylbewerber
+u: Masculine noun "asylum seeker" (feminine Asylbewerberin).
+e: Der Asylbewerber wartet auf eine Entscheidung. | The asylum seeker is waiting for a decision.
+e: Asylbewerber dürfen anfangs nicht arbeiten. | Asylum seekers aren't allowed to work at first.
+@ erwerben
+u: Inseparable irregular verb "to acquire, to purchase, to gain (skills, knowledge)".
+e: Sie hat viel Erfahrung im Ausland erworben. | She gained a lot of experience abroad.
+e: Tickets können online erworben werden. | Tickets can be purchased online.
+@ erwerb
+u: Masculine noun "acquisition, purchase; earning (a living)".
+e: Der Erwerb einer Sprache braucht Zeit. | Acquiring a language takes time.
+e: Der Erwerb der Firma kostete Milliarden. | The acquisition of the company cost billions.
+@ wettbewerb
+u: Masculine noun "competition, contest".
+e: Der Wettbewerb unter den Firmen ist hart. | Competition between companies is tough.
+e: Sie nimmt an einem Gesangswettbewerb teil. | She's taking part in a singing contest.
+@ wettbewerbsfaehig
+u: Adjective "competitive".
+e: Deutsche Produkte sind international wettbewerbsfähig. | German products are internationally competitive.
+e: Mit diesen Preisen sind wir nicht wettbewerbsfähig. | We're not competitive at these prices.
+@ gewerbe
+u: Neuter noun "trade, business, industry". "Ein Gewerbe anmelden" = to register a business.
+e: Das Gaststättengewerbe sucht Personal. | The restaurant trade is looking for staff.
+e: Im Gewerbegebiet gibt es viele Firmen. | There are lots of companies on the industrial estate.
+@ gewerblich
+u: Adjective/adverb "commercial(ly), industrial, trade".
+e: Gewerbliche Kunden zahlen keine Mehrwertsteuer. | Business customers don't pay VAT.
+e: Der Verkauf ist nicht gewerblich. | The sale is not commercial.
+@ gewerkschaft
+u: Feminine noun "trade union, labor union".
+e: Er ist Mitglied in der Gewerkschaft. | He's a union member.
+e: Die Gewerkschaft ruft zum Streik auf. | The union is calling a strike.
+@ interview
+u: Neuter noun "interview (media)". A job interview is usually "Vorstellungsgespräch".
+e: Das Interview erscheint morgen in der Zeitung. | The interview appears in the paper tomorrow.
+e: Er lehnte jedes Interview ab. | He turned down every interview.
+@ interviewen
+u: Regular verb "to interview".
+e: Sie hat viele Prominente interviewt. | She's interviewed lots of celebrities.
+e: Wir interviewen Passanten auf der Straße. | We're interviewing passers-by in the street.
+@ tipp
+u: Masculine noun "tip, hint; prediction (betting)".
+e: Hast du einen Tipp für mich? | Do you have a tip for me?
+e: Mein Tipp: Bayern gewinnt 2:1. | My prediction: Bayern win 2-1.
+@ tippen
+u: Regular verb "to type; to tap; to guess, to bet (auf + accusative = on)".
+e: Ich tippe auf Spanien als Weltmeister. | My money's on Spain as world champions.
+e: Sie tippte mir auf die Schulter. | She tapped me on the shoulder.
+@ geheimtipp
+u: Masculine noun "insider tip, hidden gem".
+e: Die Insel ist noch ein Geheimtipp. | The island is still a hidden gem.
+e: Die Band war lange ein Geheimtipp. | The band was an insider tip for a long time.
+@ karte
+u: Feminine noun "card; ticket; map; menu". "Alles auf eine Karte setzen" = to put all one's eggs in one basket.
+e: Spielen wir Karten? | Shall we play cards?
+e: Setz nicht alles auf eine Karte! | Don't put all your eggs in one basket!
+@ kreditkarte
+u: Feminine noun "credit card".
+e: Viele Läden nehmen keine Kreditkarte. | Many shops don't take credit cards.
+e: Meine Kreditkarte wurde gesperrt. | My credit card has been blocked.
+@ landkarte
+u: Feminine noun "map".
+e: Auf der Landkarte ist das Dorf nicht eingezeichnet. | The village isn't marked on the map.
+e: Früher reiste man mit Landkarte. | People used to travel with a map.
+@ eintrittskarte
+u: Feminine noun "(admission) ticket".
+e: Die Eintrittskarten sind ausverkauft. | The tickets are sold out.
+e: Zeigen Sie bitte Ihre Eintrittskarte. | Please show your ticket.
+@ visitenkarte
+u: Feminine noun "business card; calling card".
+e: Darf ich Ihnen meine Visitenkarte geben? | May I give you my card?
+e: Der Garten ist die Visitenkarte des Hauses. | The garden is the house's calling card.
+@ speisekarte
+u: Feminine noun "menu".
+e: Was steht heute auf der Speisekarte? | What's on the menu today?
+e: Die Speisekarte hat auch vegane Gerichte. | The menu also has vegan dishes.
+@ grafikkarte
+u: Feminine noun "graphics card".
+e: Für Spiele braucht man eine starke Grafikkarte. | You need a powerful graphics card for gaming.
+e: Die Grafikkarte ist überhitzt. | The graphics card overheated.
+@ karton
+u: Masculine noun "cardboard box, carton; cardboard".
+e: Wir packen alles in Kartons. | We're packing everything in boxes.
+e: Der Karton ist zu schwer. | The box is too heavy.
+@ kontakt
+u: Masculine noun "contact". "Kontakt aufnehmen mit" = to get in touch with.
+e: Wir haben keinen Kontakt mehr. | We're not in touch any more.
+e: Bitte nehmen Sie Kontakt mit uns auf. | Please get in touch with us.
+@ kontaktieren
+u: Regular verb "to contact".
+e: Die Polizei hat die Familie kontaktiert. | The police contacted the family.
+e: Wie kann ich Sie kontaktieren? | How can I contact you?
+@ kontaktanzeige
+u: Feminine noun "personal ad, lonely hearts ad".
+e: Sie hat ihren Mann über eine Kontaktanzeige kennengelernt. | She met her husband through a personal ad.
+e: Früher standen Kontaktanzeigen in der Zeitung. | Personal ads used to be in the newspaper.
+@ zweck
+u: Masculine noun "purpose, aim, point". "Das hat keinen Zweck" = there's no point.
+e: Das hat keinen Zweck. | There's no point.
+e: Der Zweck heiligt die Mittel. | The end justifies the means.
+@ zwecks
+u: Preposition with the genitive "for the purpose of" (formal, officialese).
+e: Zwecks Prüfung behalten wir die Unterlagen. | We're keeping the documents for checking.
+e: Sie wurde zwecks Befragung vorgeladen. | She was summoned for questioning.
+@ zwecklos
+u: Adjective "pointless, futile, useless".
+e: Widerstand ist zwecklos. | Resistance is futile.
+e: Es ist zwecklos, mit ihm zu diskutieren. | It's pointless arguing with him.
+@ hassen
+u: Regular verb "to hate".
+e: Ich hasse es, früh aufzustehen. | I hate getting up early.
+e: Sie hassen sich gegenseitig. | They hate each other.
+@ hass
+u: Masculine noun "hatred, hate".
+e: Im Internet gibt es viel Hass. | There's a lot of hate online.
+e: Er empfand Hass auf seinen Vater. | He felt hatred for his father.
+@ haesslich
+u: Adjective "ugly; nasty".
+e: Das ist eine hässliche Angewohnheit. | That's a nasty habit.
+e: Die Stadt hat viele hässliche Betonbauten. | The town has lots of ugly concrete buildings.
+@ trauen
+u: Regular verb "to trust (+ dative)"; sich trauen = to dare; also "to marry (a couple, officiating)".
+e: Ich traue mich nicht, ihn anzusprechen. | I don't dare talk to him.
+e: Ich traute meinen Augen nicht. | I couldn't believe my eyes.
+@ vertrauen
+u: Neuter noun "trust, confidence (zu / in + accusative)". "Im Vertrauen" = in confidence.
+e: Das sage ich dir im Vertrauen. | I'm telling you this in confidence.
+e: Das Vertrauen in die Politik sinkt. | Trust in politics is falling.
+@ vertrauen-verb
+u: Inseparable verb "to trust (+ dative)"; "vertrauen auf" + accusative = to rely on.
+e: Ich vertraue dir. | I trust you.
+e: Vertrau auf dein Gefühl. | Trust your instinct.
+@ vertraut
+u: Adjective "familiar; intimate, close". "Sich vertraut machen mit" = to familiarise oneself with.
+e: Mach dich mit den Regeln vertraut. | Familiarise yourself with the rules.
+e: Die beiden sind sehr vertraut miteinander. | The two of them are very close.
+@ vertraulich
+u: Adjective/adverb "confidential(ly); familiar, intimate".
+e: Die Informationen werden vertraulich behandelt. | The information is treated confidentially.
+e: Das Dokument ist streng vertraulich. | The document is strictly confidential.
+@ anvertrauen
+u: Separable verb "to entrust (dative person + accusative); to confide"; sich anvertrauen + dative = to confide in.
+e: Sie vertraute sich ihrer Lehrerin an. | She confided in her teacher.
+e: Man hat ihm viel Geld anvertraut. | He was entrusted with a lot of money.
+@ vertrauenswuerdig
+u: Adjective "trustworthy, reliable".
+e: Die Quelle ist nicht vertrauenswürdig. | The source isn't reliable.
+e: Sie wirkt sehr vertrauenswürdig. | She seems very trustworthy.
+@ misstrauen
+u: Neuter noun "distrust, mistrust, suspicion"; also verb misstrauen + dative = to distrust.
+e: Ich misstraue solchen Angeboten. | I distrust offers like that.
+e: Das Misstrauen zwischen den Ländern wächst. | Mistrust between the countries is growing.
+@ misstrauisch
+u: Adjective "suspicious, distrustful".
+e: Das hat mich misstrauisch gemacht. | That made me suspicious.
+e: Der Hund ist Fremden gegenüber misstrauisch. | The dog is wary of strangers.
+@ zutrauen
+u: Separable verb "to believe someone capable of (dative person + accusative)"; noun das Zutrauen = confidence.
+e: Ich traue dir das zu! | I know you can do it!
+e: Dem traue ich alles zu. | I wouldn't put anything past him.
+@ trauung
+u: Feminine noun "wedding ceremony, marriage ceremony".
+e: Die standesamtliche Trauung ist am Freitag. | The civil ceremony is on Friday.
+e: Nach der Trauung wird gefeiert. | There's a party after the ceremony.
+@ brechen
+u: Irregular verb (brach, gebrochen; bricht) "to break (haben/sein); to vomit". "Ein Versprechen brechen" = to break a promise.
+e: Er hat sein Versprechen gebrochen. | He broke his promise.
+e: Das Eis ist gebrochen. | The ice has been broken.
+@ zusammenbrechen
+u: Separable irregular verb with sein "to collapse, to break down".
+e: Der Verkehr ist völlig zusammengebrochen. | Traffic has come to a complete standstill.
+e: Sie ist vor Erschöpfung zusammengebrochen. | She collapsed from exhaustion.
+@ verbrechen
+u: Neuter noun "crime"; also verb verbrechen = to commit (colloquial: "Was hast du verbrochen?").
+e: Was hast du denn verbrochen? | What have you done now?
+e: Die Polizei hat das Verbrechen aufgeklärt. | The police solved the crime.
+@ verbrecher
+u: Masculine noun "criminal" (feminine Verbrecherin).
+e: Die Verbrecher flohen mit der Beute. | The criminals fled with the loot.
+e: Er wurde wie ein Verbrecher behandelt. | He was treated like a criminal.
+@ abbrechen
+u: Separable irregular verb "to break off; to stop, to abort, to cancel; to demolish".
+e: Das Spiel musste wegen Regen abgebrochen werden. | The match had to be abandoned because of rain.
+e: Sie haben den Kontakt abgebrochen. | They broke off contact.
+@ ausbrechen
+u: Separable irregular verb with sein "to break out (fire, war, prison); to erupt (volcano); to burst into (tears, laughter)".
+e: Sie brach in Tränen aus. | She burst into tears.
+e: Zwei Häftlinge sind aus dem Gefängnis ausgebrochen. | Two prisoners have escaped from jail.
+@ ausbruch
+u: Masculine noun "outbreak, eruption; escape; outburst".
+e: Der Ausbruch der Krankheit kam plötzlich. | The outbreak of the disease came suddenly.
+e: Kurz vor Ausbruch des Krieges flohen sie. | They fled shortly before war broke out.
+@ zerbrechen
+u: Inseparable irregular verb with sein/haben "to break (into pieces), to shatter; to break up (relationship)".
+e: Ihre Ehe ist zerbrochen. | Their marriage broke up.
+e: Er zerbricht sich den Kopf über das Problem. | He's racking his brains over the problem.
+@ einbrechen
+u: Separable irregular verb with sein "to break in, to burgle (bei/in + dative); to fall through (ice); to collapse (prices)".
+e: Bei den Nachbarn wurde eingebrochen. | The neighbours were burgled.
+e: Die Preise sind eingebrochen. | Prices have collapsed.
+@ einbruch
+u: Masculine noun "burglary, break-in; onset (of night, winter); slump".
+e: Bei Einbruch der Dunkelheit gehen die Lichter an. | The lights come on at nightfall.
+e: Der Einbruch an der Börse war heftig. | The stock market slump was severe.
+@ einbrecher
+u: Masculine noun "burglar".
+e: Der Hund hat den Einbrecher verjagt. | The dog chased off the burglar.
+e: Die Einbrecher stahlen Schmuck. | The burglars stole jewellery.
+@ durchbrechen
+u: Inseparable irregular verb "to break through, to breach"; separable "to break in two".
+e: Das Flugzeug durchbrach die Schallmauer. | The plane broke the sound barrier.
+e: Sie durchbrach alle Konventionen. | She broke all the conventions.
+@ aufbrechen
+u: Separable irregular verb "to break open (haben); to set off, to leave (sein)".
+e: Die Diebe haben das Auto aufgebrochen. | The thieves broke into the car.
+e: Morgen brechen wir in die Berge auf. | Tomorrow we set off for the mountains.
+@ aufbruch
+u: Masculine noun "departure, setting off; new beginning, awakening".
+e: Zum Aufbruch ist es noch zu früh. | It's too early to leave.
+e: Die 60er Jahre waren eine Zeit des Aufbruchs. | The sixties were a time of new beginnings.
+@ bruch
+u: Masculine noun "break, fracture; breach; breakage; fraction (maths); hernia". "In die Brüche gehen" = to break up, to fall apart.
+e: Die Beziehung ist in die Brüche gegangen. | The relationship fell apart.
+e: Das ist ein Bruch des Versprechens. | That's a breach of promise.
+@ zusammenbruch
+u: Masculine noun "collapse, breakdown".
+e: Nach dem Zusammenbruch der DDR kam die Einheit. | After the collapse of East Germany came unification.
+e: Die Bank steht vor dem Zusammenbruch. | The bank is on the verge of collapse.
+@ abbruch
+u: Masculine noun "demolition; termination, breaking off, abandonment".
+e: Der Abbruch der Verhandlungen überraschte alle. | The breaking off of the negotiations surprised everyone.
+e: Das tut der Freude keinen Abbruch. | That doesn't spoil the fun.
+@ vertragsbruch
+u: Masculine noun "breach of contract".
+e: Er wurde wegen Vertragsbruchs verklagt. | He was sued for breach of contract.
+e: Ein Vertragsbruch kann teuer werden. | A breach of contract can be costly.
+@ zerbrechlich
+u: Adjective "fragile, delicate".
+e: Das Glas ist sehr zerbrechlich. | The glass is very fragile.
+e: Sie wirkt zart und zerbrechlich. | She seems delicate and fragile.
+@ zwingen
+u: Irregular verb (zwang, gezwungen) "to force, to compel (zu = to)".
+e: Die Krankheit zwang ihn zum Aufhören. | The illness forced him to stop.
+e: Ich musste mich zum Essen zwingen. | I had to force myself to eat.
+@ zwang
+u: Masculine noun "compulsion, coercion, constraint; obligation".
+e: Es gibt keinen Zwang zur Teilnahme. | There's no obligation to take part.
+e: Er handelte unter Zwang. | He acted under duress.
+@ zwingend
+u: Adjective/adverb "compelling, mandatory, absolutely".
+e: Das ist nicht zwingend erforderlich. | That's not strictly necessary.
+e: Es gibt keinen zwingenden Grund. | There's no compelling reason.
+@ erzwingen
+u: Inseparable irregular verb "to force, to enforce, to extort".
+e: Die Polizei erzwang den Zutritt. | The police forced their way in.
+e: Ein Tor lässt sich nicht erzwingen. | You can't force a goal.
+@ bezwingen
+u: Inseparable irregular verb "to conquer, to defeat, to overcome".
+e: Sie hat den Mount Everest bezwungen. | She conquered Mount Everest.
+e: Er bezwang seine Angst. | He overcame his fear.
+@ zwangslaeufig
+u: Adjective/adverb "inevitable, inevitably, necessarily".
+e: Das ist nicht zwangsläufig schlecht. | That's not necessarily bad.
+e: Zwangsläufig kam es zum Streit. | Inevitably there was an argument.
+@ gezwungen
+u: Adjective/participle "forced (sich gezwungen sehen = to feel obliged); stiff, unnatural".
+e: Wir sehen uns gezwungen, den Vertrag zu kündigen. | We feel obliged to terminate the contract.
+e: Sie lächelte gezwungen. | She gave a forced smile.
+@ fassen
+u: Regular verb "to grasp, to seize, to catch; to hold (capacity); to comprehend". "Einen Entschluss fassen" = to make a decision.
+e: Der Saal fasst 500 Personen. | The hall holds 500 people.
+e: Der Dieb wurde gefasst. | The thief was caught.
+@ umfassen
+u: Inseparable verb "to comprise, to include; to clasp".
+e: Das Programm umfasst zehn Module. | The programme comprises ten modules.
+e: Sie umfasste seine Hand. | She clasped his hand.
+@ umfassend
+u: Adjective/adverb "comprehensive(ly), extensive, full(y)".
+e: Wir wurden umfassend informiert. | We were fully informed.
+e: Er legte ein umfassendes Geständnis ab. | He made a full confession.
+@ erfassen
+u: Inseparable verb "to grasp, to understand; to record, to register; to seize, to catch (vehicle)".
+e: Er hat die Lage sofort erfasst. | He grasped the situation immediately.
+e: Der Radfahrer wurde von einem Auto erfasst. | The cyclist was hit by a car.
+@ befassen
+u: Inseparable reflexive verb "sich befassen mit" = to deal with, to concern oneself with, to look into.
+e: Das Gericht befasst sich mit dem Fall. | The court is dealing with the case.
+e: Mit dieser Frage habe ich mich nie befasst. | I've never looked into that question.
+@ zusammenfassen
+u: Separable verb "to summarise, to sum up; to combine".
+e: Zusammenfassend kann man sagen, dass ... | To sum up, one can say that ...
+e: Die Abteilungen werden zusammengefasst. | The departments are being merged.
+@ zusammenfassung
+u: Feminine noun "summary, abstract".
+e: Schreiben Sie eine Zusammenfassung des Textes. | Write a summary of the text.
+e: Hier eine kurze Zusammenfassung der Nachrichten. | Here's a brief summary of the news.
+@ verfassen
+u: Inseparable verb "to write, to compose, to draft (formal)".
+e: Sie hat mehrere Bücher verfasst. | She has written several books.
+e: Der Bericht wurde von Experten verfasst. | The report was written by experts.
+@ verfassung
+u: Feminine noun "constitution; condition, state (physical/mental)".
+e: Die deutsche Verfassung heißt Grundgesetz. | The German constitution is called the Basic Law.
+e: Ich bin heute nicht in der Verfassung zu arbeiten. | I'm not in a fit state to work today.
+@ verfassungsschutz
+u: Masculine noun "Office for the Protection of the Constitution (German domestic intelligence)".
+e: Der Verfassungsschutz warnt vor Extremisten. | Domestic intelligence warns of extremists.
+e: Die Partei wird vom Verfassungsschutz beobachtet. | The party is under surveillance by domestic intelligence.
+@ verfasser
+u: Masculine noun "author, writer (of a text)" (feminine Verfasserin).
+e: Der Verfasser des Briefes ist unbekannt. | The author of the letter is unknown.
+e: Die Verfasserin der Studie ist Soziologin. | The author of the study is a sociologist.
+@ fassung
+u: Feminine noun "version; composure; frame, mount; socket (lamp)".
+e: Er verlor völlig die Fassung. | He completely lost his composure.
+e: Der Film läuft in der englischen Fassung. | The film is showing in the English version.
+@ auffassung
+u: Feminine noun "view, opinion, conception". "Der Auffassung sein, dass ..." = to be of the opinion that ...
+e: Ich bin der Auffassung, dass er recht hat. | I'm of the opinion that he's right.
+e: Nach meiner Auffassung ist das falsch. | In my view that's wrong.
+@ anfassen
+u: Separable verb "to touch, to handle; to tackle"; "mit anfassen" = to lend a hand.
+e: Kannst du mal mit anfassen? | Can you give me a hand?
+e: Fass die heiße Platte nicht an! | Don't touch the hot plate!
+@ fassade
+u: Feminine noun "façade, front".
+e: Hinter der freundlichen Fassade steckt ein harter Mann. | Behind the friendly façade is a hard man.
+e: Die Fassade des Hauses ist weiß. | The front of the house is white.
+@ fass
+u: Neuter noun "barrel, cask, keg". "Das schlägt dem Fass den Boden aus!" = that's the last straw!
+e: Das bringt das Fass zum Überlaufen. | That's the last straw.
+e: Der Wein reift im Fass aus Eiche. | The wine matures in an oak barrel.
+@ oesterreichisch
+u: Adjective "Austrian".
+e: Österreichisches Deutsch hat eigene Wörter. | Austrian German has its own words.
+e: Er hat einen österreichischen Pass. | He has an Austrian passport.
+@ oesterreicher
+u: Masculine noun "Austrian (man)" (feminine Österreicherin).
+e: Die Österreicher sagen „Servus“. | Austrians say "Servus".
+e: Viele Österreicher arbeiten in Deutschland. | Many Austrians work in Germany.
+@ oberoesterreich
+u: Neuter proper noun "Upper Austria" (federal state; capital Linz).
+e: Oberösterreich hat viel Industrie. | Upper Austria has a lot of industry.
+e: Wir wandern in Oberösterreich. | We're hiking in Upper Austria.
+@ niederoesterreich
+u: Neuter proper noun "Lower Austria" (federal state surrounding Vienna; capital St. Pölten).
+e: Niederösterreich ist das größte Bundesland Österreichs. | Lower Austria is Austria's largest state.
+e: Die Wachau liegt in Niederösterreich. | The Wachau valley is in Lower Austria.
+@ polizeilich
+u: Adjective/adverb "police, by the police".
+e: Er hat ein polizeiliches Führungszeugnis beantragt. | He applied for a police certificate of good conduct.
+e: Das Haus wurde polizeilich durchsucht. | The house was searched by the police.
+@ polizist
+u: Masculine n-noun "police officer, policeman" (feminine Polizistin).
+e: Die Polizistin regelt den Verkehr. | The policewoman is directing traffic.
+e: Ein Polizist hat mir den Weg gezeigt. | A police officer showed me the way.
+@ polizeibeamte
+u: Masculine noun declined like an adjective "police officer (formal)" (ein Polizeibeamter).
+e: Ein Polizeibeamter wurde verletzt. | A police officer was injured.
+e: Die Polizeibeamten nahmen den Mann fest. | The police officers arrested the man.
+@ bundespolizei
+u: Feminine noun "Federal Police (Germany; borders, railways, airports)".
+e: Die Bundespolizei kontrolliert die Grenze. | The Federal Police are checking the border.
+e: Am Flughafen ist die Bundespolizei zuständig. | The Federal Police are responsible at the airport.
+@ polizeieinsatz
+u: Masculine noun "police operation, police action".
+e: Bei dem Polizeieinsatz wurde niemand verletzt. | No one was hurt in the police operation.
+e: Der Polizeieinsatz kostete Millionen. | The police operation cost millions.
+@ nazi
+u: Masculine noun "Nazi" (from Nationalsozialist); plural Nazis.
+e: Viele flohen vor den Nazis ins Ausland. | Many fled abroad from the Nazis.
+e: Er wurde von den Nazis verfolgt. | He was persecuted by the Nazis.
+@ neonazi
+u: Masculine noun "neo-Nazi".
+e: Die Polizei ermittelt gegen Neonazis. | The police are investigating neo-Nazis.
+e: Tausende demonstrierten gegen Neonazis. | Thousands demonstrated against neo-Nazis.
+@ union
+u: Feminine noun "union"; "die Union" in German politics = CDU/CSU.
+e: Die Union hat die Wahl gewonnen. | The CDU/CSU won the election.
+e: Großbritannien hat die Union verlassen. | Britain has left the Union.
+@ sowjetunion
+u: Feminine noun "Soviet Union".
+e: Er wurde in der Sowjetunion geboren. | He was born in the Soviet Union.
+e: Die Sowjetunion bestand aus 15 Republiken. | The Soviet Union consisted of 15 republics.
+@ show
+u: Feminine noun "show; showing off". "Eine Show abziehen" = to put on a show.
+e: Zieh hier keine Show ab! | Stop showing off!
+e: Die Show wird live übertragen. | The show is broadcast live.
+@ talkshow
+u: Feminine noun "talk show, chat show".
+e: In der Talkshow wird über Politik diskutiert. | Politics is discussed on the talk show.
+e: Er moderiert eine Talkshow im Fernsehen. | He hosts a TV chat show.
+@ museum
+u: Neuter noun "museum"; plural Museen.
+e: Das Museum ist montags geschlossen. | The museum is closed on Mondays.
+e: Berlin hat über 170 Museen. | Berlin has over 170 museums.
+@ party
+u: Feminine noun "party (celebration)"; plural Partys. A political party is "Partei".
+e: Wir machen eine Party zu seinem Geburtstag. | We're having a party for his birthday.
+e: Die Party ging bis drei Uhr morgens. | The party went on until three in the morning.
+@ training
+u: Neuter noun "training, practice (sport); workout".
+e: Er hat sich im Training verletzt. | He got injured in training.
+e: Nach dem Training bin ich müde. | I'm tired after my workout.
+@ trainieren
+u: Regular verb "to train, to practise, to work out; to coach".
+e: Sie trainiert für den Marathon. | She's training for the marathon.
+e: Er trainiert die Jugendmannschaft. | He coaches the youth team.
+@ trainer
+u: Masculine noun "coach, trainer, manager (football)".
+e: Der Trainer hat die Aufstellung geändert. | The coach changed the line-up.
+e: Sie hat einen persönlichen Trainer. | She has a personal trainer.
+@ trainerin
+u: Feminine noun "(female) coach, trainer".
+e: Die Trainerin ist sehr streng. | The coach is very strict.
+e: Sie arbeitet als Fitnesstrainerin. | She works as a fitness instructor.
+@ trainingslager
+u: Neuter noun "training camp".
+e: Im Januar fährt die Mannschaft ins Trainingslager. | In January the team goes to training camp.
+e: Das Trainingslager findet in der Türkei statt. | The training camp is in Turkey.
+@ album
+u: Neuter noun "album (music, photos)"; plural Alben.
+e: Wir schauen uns alte Fotoalben an. | We're looking at old photo albums.
+e: Ihr neues Album ist auf Platz eins. | Her new album is at number one.
+@ kamera
+u: Feminine noun "camera".
+e: Lächeln Sie in die Kamera! | Smile for the camera!
+e: Die Kamera im Handy ist sehr gut. | The phone's camera is very good.
+@ ueberwachungskamera
+u: Feminine noun "surveillance camera, CCTV camera".
+e: Der Bahnhof wird mit Überwachungskameras gesichert. | The station is monitored by CCTV.
+e: Die Überwachungskamera zeigt den Täter. | The surveillance camera shows the culprit.
+@ material
+u: Neuter noun "material; materials, supplies"; plural Materialien.
+e: Die Lehrerin verteilt das Material. | The teacher hands out the materials.
+e: Aus welchem Material ist die Jacke? | What material is the jacket made of?
+@ materiell
+u: Adjective/adverb "material, financial".
+e: Materiell geht es ihnen gut. | They're well off financially.
+e: Ihm sind materielle Dinge nicht wichtig. | Material things aren't important to him.
+@ relativ
+u: Adjective/adverb "relative(ly)". "Alles ist relativ" = everything is relative.
+e: Die Wohnung ist relativ günstig. | The flat is relatively cheap.
+e: Zeit ist relativ. | Time is relative.
+@ relativieren
+u: Regular verb "to put into perspective, to qualify, to play down".
+e: Das relativiert das Problem. | That puts the problem into perspective.
+e: Später relativierte er seine Kritik. | Later he toned down his criticism.
+@ qualitaet
+u: Feminine noun "quality".
+e: Wir legen Wert auf Qualität. | We attach importance to quality.
+e: Die Qualität des Essens hat nachgelassen. | The quality of the food has declined.
+@ qualitativ
+u: Adjective/adverb "qualitative(ly), in terms of quality".
+e: Die Produkte sind qualitativ besser. | The products are better in terms of quality.
+e: Das ist eine qualitative Studie. | That's a qualitative study.
+@ perfekt
+u: Adjective/adverb "perfect(ly); settled, done (colloquial)". Also das Perfekt = present perfect tense.
+e: Der Vertrag ist perfekt. | The deal is done.
+e: Im Perfekt sagt man „ich habe gegessen“. | In the perfect tense you say "ich habe gegessen".
+@ perfektion
+u: Feminine noun "perfection".
+e: Er beherrscht die Technik bis zur Perfektion. | He's mastered the technique to perfection.
+e: Perfektion gibt es nicht. | There's no such thing as perfection.
+@ konkret
+u: Adjective/adverb "concrete, specific; specifically".
+e: Was meinst du konkret? | What exactly do you mean?
+e: Wir brauchen konkrete Vorschläge. | We need concrete proposals.
+@ fein
+u: Adjective "fine, delicate; elegant, posh; nice". "Fein raus sein" = to be sitting pretty.
+e: Er hat ein feines Gehör. | He has a keen ear.
+e: Wir gehen heute fein essen. | We're going out for a posh meal today.
+@ feinstaub
+u: Masculine noun "particulate matter, fine dust (air pollution)".
+e: Feinstaub ist schlecht für die Lunge. | Particulate matter is bad for the lungs.
+e: Wegen Feinstaub gibt es ein Fahrverbot. | There's a driving ban because of fine dust.
+@ verfeinern
+u: Inseparable verb "to refine, to improve".
+e: Sie verfeinert ihre Technik ständig. | She's constantly refining her technique.
+e: Mit Zitrone wird der Geschmack verfeinert. | Lemon refines the flavour.
+@ komisch
+u: Adjective/adverb "funny, comic; strange, odd, weird".
+e: Mir ist so komisch. | I feel funny.
+e: Der Komiker war echt komisch. | The comedian was really funny.
+@ komik
+u: Feminine noun "comedy, comic effect, humour".
+e: Die Situation hatte eine gewisse Komik. | The situation had a certain comic quality.
+e: Er hat ein Talent für Komik. | He has a talent for comedy.
+@ tief
+u: Adjective/adverb "deep, low"; "tief schlafen" = to sleep soundly.
+e: Er schläft tief und fest. | He's sound asleep.
+e: Die Sonne steht tief. | The sun is low.
+@ tiefe
+u: Feminine noun "depth".
+e: Das Wrack liegt in 50 Metern Tiefe. | The wreck lies at a depth of 50 metres.
+e: Der Roman hat keine Tiefe. | The novel lacks depth.
+@ tief-noun
+u: Neuter noun "low (pressure system); low point, slump".
+e: Nach dem Erfolg kam ein Tief. | After the success came a low.
+e: Ein Tief über Skandinavien bringt Sturm. | A low over Scandinavia is bringing storms.
+@ zutiefst
+u: Adverb "deeply, profoundly, utterly".
+e: Wir sind zutiefst betroffen. | We are deeply affected.
+e: Sie ist zutiefst religiös. | She's deeply religious.
+@ vertiefen
+u: Inseparable verb "to deepen, to consolidate"; sich vertiefen in = to become absorbed in.
+e: Er war ins Buch vertieft. | He was engrossed in the book.
+e: Die Länder wollen ihre Zusammenarbeit vertiefen. | The countries want to deepen their cooperation.
+@ vertiefung
+u: Feminine noun "deepening, consolidation; hollow, depression".
+e: Im Boden ist eine Vertiefung. | There's a hollow in the ground.
+e: Die Übungen dienen zur Vertiefung des Stoffs. | The exercises help consolidate the material.
+@ tiefgarage
+u: Feminine noun "underground car park".
+e: Die Tiefgarage ist nachts geschlossen. | The underground car park is closed at night.
+e: Ein Stellplatz in der Tiefgarage kostet 100 Euro. | A space in the underground car park costs 100 euros.
