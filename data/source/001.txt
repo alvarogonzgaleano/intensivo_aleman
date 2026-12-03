@@ -6,6 +6,8 @@ jener|pron|that, that one (formal)|In **jener** Zeit gab es noch keine Handys.|A
 derselbe|pron|the same (one)|Wir wohnen in **derselben** Straße.|We live on the same street.|
 # root=ein | theme=Básicos y gramática
 ein|x|a, an; one|Ich habe **einen** Bruder und zwei Schwestern.|I have one brother and two sisters.|☝️
+eins|num|one|Es ist **eins** zu null für Bayern.|It's one-nil to Bayern.|1️⃣
+einzeln|adj|single, individual|Die Teile kann man auch **einzeln** kaufen.|You can also buy the parts individually.|
 kein|x|no, not a, not any|Ich habe heute **keine** Zeit.|I have no time today.|🚫
 keinerlei|x|no ... whatsoever, no ... at all|Das hat **keinerlei** Bedeutung.|That has no significance whatsoever.|
 keineswegs|adv|by no means, not at all|Das ist **keineswegs** sicher.|That is by no means certain.|

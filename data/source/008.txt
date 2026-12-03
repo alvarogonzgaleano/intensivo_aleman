@@ -35,7 +35,6 @@ vereinbar|adj|compatible|Beruf und Familie sind gut **vereinbar**.|Work and fami
 vereinzelt|adj|isolated, occasional|Es gibt **vereinzelt** Schauer.|There are isolated showers.|
 der Förderverein|n|support association|Der **Förderverein** sammelt Geld für die Schule.|The support association raises money for the school.|
 die Vereinbarung|n|agreement, arrangement|Wir halten uns an die **Vereinbarung**.|We stick to the agreement.|
-einzeln|adj|individual, single|Die Bücher kann man auch **einzeln** kaufen.|You can also buy the books individually.|
 der Einzelfall|n|isolated case|Das ist kein **Einzelfall**.|That's not an isolated case.|
 einzig|adj|only, sole|Du bist die **einzige**, die mich versteht.|You're the only one who understands me.|
 einzigartig|adj|unique|Die Landschaft ist **einzigartig**.|The landscape is unique.|

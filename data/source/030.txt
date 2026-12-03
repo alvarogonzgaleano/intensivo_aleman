@@ -216,6 +216,7 @@ die Kälte|n|cold|Bei dieser **Kälte** bleibe ich zu Hause.|In this cold I'm st
 eiskalt|adj|ice-cold|Das Wasser ist **eiskalt**.|The water is ice-cold.|
 erkälten|v|(sich) to catch a cold|Ich habe mich **erkältet**.|I've caught a cold.|
 die Erkältung|n|cold (illness)|Ich habe eine **Erkältung**.|I have a cold.|🤧
+erkältet|adj|having a cold|Ich bin **erkältet**.|I have a cold.|
 # root=springen | theme=Movimiento y viajes
 springen|v|to jump|Der Hund **springt** über den Zaun.|The dog jumps over the fence.|
 der Sprung|n|jump|Das war ein großer **Sprung**.|That was a big jump.|

@@ -156,6 +156,7 @@ neunzig|num|ninety|Meine Oma wird **neunzig**.|My grandma is turning ninety.|
 weinen|v|to cry|Warum **weinst** du?|Why are you crying?|😭
 # root=Wein | theme=Comida y bebida
 der Wein|n|wine|Ein Glas **Wein**, bitte.|A glass of wine, please.|🍷
+der Weißwein|n|white wine|Ich hätte gern einen **Weißwein**.|I'd like a white wine.|🥂
 der Weinberg|n|vineyard|Die Trauben wachsen im **Weinberg**.|The grapes grow in the vineyard.|
 das Weingut|n|winery|Wir besuchen ein **Weingut**.|We're visiting a winery.|
 die Weintraube|n|grape|Ich esse gern **Weintrauben**.|I like eating grapes.|🍇

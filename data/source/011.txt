@@ -129,6 +129,8 @@ der Einsatz|n|use, deployment; commitment; stake|Danke für deinen **Einsatz**!|
 ersetzen|v|to replace|Niemand kann dich **ersetzen**.|No one can replace you.|
 der Ersatz|n|replacement, substitute|Wir brauchen **Ersatz** für den kranken Kollegen.|We need a substitute for the sick colleague.|
 besetzen|v|to occupy; to fill (a role)|Ist dieser Platz **besetzt**?|Is this seat taken?|
+besetzt|adj|occupied, taken; engaged|Ist der Platz **besetzt**?|Is this seat taken?|
+die Besatzung|n|crew; occupation|Die **Besatzung** des Schiffes ist gerettet.|The ship's crew has been rescued.|
 die Besetzung|n|cast; occupation|Der Film hat eine tolle **Besetzung**.|The film has a great cast.|
 umsetzen|v|to implement, to put into practice|Wir wollen die Idee schnell **umsetzen**.|We want to implement the idea quickly.|
 die Umsetzung|n|implementation|Die **Umsetzung** des Plans ist schwierig.|Implementing the plan is difficult.|
