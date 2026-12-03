@@ -112,4 +112,27 @@ final class CardTests: XCTestCase {
             XCTAssertEqual(card.options.count, 3, w.id)
         }
     }
+
+    func testUsageInfo() throws {
+        let json = """
+        {"version": 1, "words": [
+         {"id": "fahren", "word": "fahren", "definition_en": "to drive", "sentence_de": "Wir fahren nach Berlin.",
+          "highlight": ["fahren"], "translations_en": ["We are driving to Berlin."], "root": "fahr",
+          "usage_en": "Takes mit for the vehicle.", "examples": [{"de": "Ich fahre mit dem Bus.", "en": "I go by bus."}]},
+         {"id": "fahrer", "word": "Fahrer", "article": "der", "definition_en": "driver", "sentence_de": "Der Fahrer wartet.", "root": "fahr"},
+         {"id": "zug", "word": "Zug", "definition_en": "train", "sentence_de": "Mit dem Zug fahren wir schneller.",
+          "translations_en": ["By train we go faster."], "root": "zieh"},
+         {"id": "rad", "word": "Fahrrad", "definition_en": "bike", "sentence_de": "Das Fahrrad ist neu.", "root": "rad"}
+        ]}
+        """
+        let words = try DeckLoader.decode(Data(json.utf8))
+        XCTAssertEqual(words[0].examples, [ExampleSentence(de: "Ich fahre mit dem Bus.", en: "I go by bus.")])
+        let info = UsageBuilder.info(for: words[0], in: words)
+        XCTAssertEqual(info.usage, "Takes mit for the vehicle.")
+        XCTAssertEqual(info.examples.map(\.de),
+                       ["Ich fahre mit dem Bus.", "Wir fahren nach Berlin.", "Mit dem Zug fahren wir schneller."])
+        XCTAssertEqual(info.examples[2].en, "By train we go faster.")
+        XCTAssertEqual(info.family.map(\.id), ["fahrer"])
+        XCTAssertTrue(words[1].examples.isEmpty)
+    }
 }

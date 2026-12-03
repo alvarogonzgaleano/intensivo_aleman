@@ -61,10 +61,13 @@ function render() {
     let cls = 'option';
     if (answered && isCorrect) cls += ' correct';
     else if (answered && i === selected) cls += ' wrong';
-    const text = answered && isCorrect
-      ? core.highlightParts(w, s).map((p) => (p.bold ? `<b>${esc(p.text)}</b>` : esc(p.text))).join('')
+    if (!answered) return `<button class="${cls}" data-i="${i}" lang="de">${esc(s)}</button>`;
+    const text = isCorrect
+      ? core.highlightParts(w, s).map((p) => (p.bold
+        ? `<button class="xword" aria-label="Ver cómo se usa ${esc(w.word)}">${esc(p.text)}</button>`
+        : esc(p.text))).join('')
       : esc(s);
-    return `<button class="${cls}" data-i="${i}" ${answered ? 'disabled' : ''} lang="de">${text}</button>`;
+    return `<div class="${cls}" lang="de">${text}</div>`;
   }).join('');
 
   let reveal = '';
@@ -83,6 +86,7 @@ function render() {
         </div>
         ${(w.translations_en || []).slice(0, 2).map((t) => `<p class="translation">“${esc(t)}”</p>`).join('')}
         <p class="hint">${hint}</p>
+        <p class="hint">Pulsa la palabra en negrita para ver cómo se usa.</p>
       </section>`;
   }
 
@@ -97,6 +101,33 @@ function render() {
   main.querySelectorAll('.option').forEach((b) =>
     b.addEventListener('click', () => select(Number(b.dataset.i))));
   $('speak')?.addEventListener('click', () => speak(w.sentence_de));
+  main.querySelectorAll('.xword').forEach((b) => b.addEventListener('click', () => openUsage(w)));
+}
+
+// ---------- Pantalla de uso ----------
+
+function openUsage(w) {
+  const info = core.usageInfo(w, words);
+  const bold = (parts) => parts.map((p) => (p.bold ? `<b>${esc(p.text)}</b>` : esc(p.text))).join('');
+  const meta = [w.pos, w.plural ? `plural: ${w.plural}` : '', w.theme].filter(Boolean).map(esc).join(' · ');
+  $('usage-body').innerHTML = `
+    <h2 lang="de">${esc(w.emoji ? w.emoji + ' ' : '')}${esc(core.displayWord(w))}</h2>
+    ${meta ? `<p class="usage-meta">${meta}</p>` : ''}
+    <p class="usage-def">${esc(w.definition_en)}</p>
+    ${info.usage ? `<h3>How to use it</h3><p>${esc(info.usage)}</p>` : ''}
+    <h3>Examples</h3>
+    <ul class="usage-examples">${info.examples.map((e) => `
+      <li><span lang="de">${bold(e.parts)}</span>
+        <button class="speak-ex" data-de="${esc(e.de)}" aria-label="Listen">🔊</button>
+        ${e.en ? `<br><span class="usage-en">${esc(e.en)}</span>` : ''}</li>`).join('')}
+    </ul>
+    ${info.family.length ? `<h3>Same family (root “${esc(w.root)}”)</h3>
+      <ul class="usage-family">${info.family.map((f) =>
+        `<li><b lang="de">${esc(core.displayWord(f))}</b> — ${esc(f.definition_en)}</li>`).join('')}</ul>` : ''}`;
+  $('usage-body').querySelectorAll('.speak-ex').forEach((b) =>
+    b.addEventListener('click', () => speak(b.dataset.de)));
+  $('usage').showModal();
+  $('usage-body').scrollTop = 0;
 }
 
 function select(i) {
@@ -188,8 +219,9 @@ async function start() {
   $('export').addEventListener('click', exportProgress);
   $('import').addEventListener('change', (e) => e.target.files[0] && importProgress(e.target.files[0]));
   $('reset').addEventListener('click', resetProgress);
+  $('close-usage').addEventListener('click', () => $('usage').close());
   document.addEventListener('keydown', (e) => {
-    if ($('stats').open) return;
+    if ($('stats').open || $('usage').open) return;
     if (selected == null && ['1', '2', '3'].includes(e.key)) select(Number(e.key) - 1);
     else if (selected != null && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); showCurrent(); }
   });

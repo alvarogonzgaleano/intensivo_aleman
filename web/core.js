@@ -2,7 +2,7 @@
 // (IntensivoAleman/Core): cola, tarjetas y comparación de palabras.
 
 export const MISS_POSITION = 2;
-export const hitPosition = (i) => i * 2 + 2;
+export const hitPosition = (i) => 2 ** Math.min(Math.max(i, 0), 30) + 2;
 export const DAILY_GOAL = 179;
 
 const isLetter = (ch) => /\p{L}/u.test(ch);
@@ -103,7 +103,7 @@ export const streakOf = (q, id) => q.progress[id]?.streak ?? 0;
 
 /**
  * Responde a la primera palabra de la cola y la recoloca.
- * Fallo: i = 0 y vuelve en la posición 2. Acierto: i += 1 y vuelve en la posición i*2+2.
+ * Fallo: i = 0 y vuelve en la posición 2. Acierto: i += 1 y vuelve en la posición 2^i + 2 (4, 6, 10, 18…).
  */
 export function answer(q, correct, date = new Date()) {
   if (!q.order.length) return null;
@@ -178,4 +178,41 @@ export function makeCard(word, deck, index, rand = Math.random, count = 2) {
   }
   const options = shuffle([...chosen, word.sentence_de], rand);
   return { word, options, correctIndex: options.indexOf(word.sentence_de) };
+}
+
+// ---------- Pantalla de uso ----------
+
+/** ¿Aparece alguna forma de la palabra en `sentence` como palabra completa? */
+export function appearsAsWord(word, sentence) {
+  return [word.word, ...(word.highlight || [])]
+    .filter((n) => n && n.length >= 2)
+    .some((n) => wholeWordIndex(n, sentence) !== -1);
+}
+
+/**
+ * Lo que enseña la pantalla de uso: notas de uso (si la lista las trae), ejemplos y familia.
+ * Los ejemplos son los de la lista (`examples`), la frase de la tarjeta y otras frases
+ * de la lista que contienen la palabra.
+ */
+export function usageInfo(word, deck, maxExamples = 6, maxFamily = 12) {
+  const examples = [];
+  const seen = new Set();
+  const add = (de, en, w = word) => {
+    if (!de || seen.has(de) || examples.length >= maxExamples) return;
+    seen.add(de);
+    examples.push({ de, en: en || '', parts: highlightParts(w, de) });
+  };
+  for (const ex of word.examples || []) add(ex.de, ex.en);
+  add(word.sentence_de, (word.translations_en || [])[0]);
+  for (const other of deck) {
+    if (examples.length >= maxExamples) break;
+    if (other.id !== word.id && appearsAsWord(word, other.sentence_de)) {
+      add(other.sentence_de, (other.translations_en || [])[0]);
+    }
+  }
+  const root = (word.root || '').toLowerCase();
+  const family = root
+    ? deck.filter((o) => o.id !== word.id && (o.root || '').toLowerCase() === root).slice(0, maxFamily)
+    : [];
+  return { usage: word.usage_en || '', examples, family };
 }

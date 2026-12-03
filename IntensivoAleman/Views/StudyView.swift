@@ -28,6 +28,7 @@ struct StudyView: View {
                 }
             }
             .sheet(isPresented: $showingStats) { StatsView() }
+            .sheet(item: $model.usageWord) { word in UsageView(word: word) }
             .alert("Error", isPresented: Binding(get: { model.loadError != nil && model.card != nil },
                                                  set: { if !$0 { model.loadError = nil } })) {
                 Button("OK", role: .cancel) {}

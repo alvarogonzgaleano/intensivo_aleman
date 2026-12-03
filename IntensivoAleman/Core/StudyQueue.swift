@@ -17,7 +17,7 @@ struct WordProgress: Codable, Equatable {
 /// Reglas (posiciones contadas desde 1, la tarjeta recién contestada ya no cuenta):
 /// - **Fallo**: `i = 0` y la palabra vuelve en la posición 2, es decir, sale otra vez
 ///   después de una sola tarjeta. `[a, b, c, d]` + fallo `a` → `[b, a, c, d]`.
-/// - **Acierto**: `i += 1` y la palabra vuelve en la posición `i*2 + 2`.
+/// - **Acierto**: `i += 1` y la palabra vuelve en la posición `2^i + 2` (4, 6, 10, 18, 34…).
 ///   `[a, b, c, d, e]` + acierto `a` (i=1) → `[b, c, d, a, e]`.
 ///
 /// Como la palabra fallada vuelve casi enseguida, las palabras nuevas solo entran
@@ -30,7 +30,7 @@ struct StudyQueue: Codable, Equatable {
     private(set) var answersByDay: [String: Int]
 
     static let missPosition = 2
-    static func hitPosition(streak i: Int) -> Int { i * 2 + 2 }
+    static func hitPosition(streak i: Int) -> Int { (1 << min(max(i, 0), 30)) + 2 }
 
     init(wordIDs: [String]) {
         order = Self.unique(wordIDs)

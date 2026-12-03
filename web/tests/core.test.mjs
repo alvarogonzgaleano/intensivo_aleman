@@ -25,6 +25,18 @@ test('ejemplo de aciertos del usuario', () => {
   assert.deepEqual(q.order, [...'cbdefaghi']);
 });
 
+test('intervalo tras acierto: 2^i + 2', () => {
+  assert.deepEqual([1, 2, 3, 4, 5].map(core.hitPosition), [4, 6, 10, 18, 34]);
+  const q = core.newQueue([...'abcdefghijklmnopqrstuvwxyz']);
+  // a acierta tres veces seguidas: posiciones 4, 6 y 10.
+  core.answer(q, true); assert.equal(q.order.indexOf('a'), 3);
+  while (core.current(q) !== 'a') core.answer(q, true);
+  core.answer(q, true); assert.equal(q.order.indexOf('a'), 5);
+  while (core.current(q) !== 'a') core.answer(q, true);
+  core.answer(q, true); assert.equal(q.order.indexOf('a'), 9);
+  assert.equal(core.streakOf(q, 'a'), 3);
+});
+
 test('un fallo pone la racha a 0', () => {
   const q = core.newQueue(['a', 'b', 'c', 'd', 'e']);
   core.answer(q, true);
@@ -78,4 +90,21 @@ test('la lista real: cada tarjeta tiene tres frases válidas', () => {
     const bold = core.highlightParts(w, w.sentence_de).filter((p) => p.bold).length;
     assert.ok(bold >= 1, `${w.id}: sin negrita`);
   });
+});
+
+test('pantalla de uso: ejemplos de la lista, familia y notas', () => {
+  const deck = core.decodeDeck({ words: [
+    { id: 'fahren', word: 'fahren', definition_en: 'to drive', sentence_de: 'Wir fahren nach Berlin.',
+      highlight: ['fahren'], translations_en: ['We are driving to Berlin.'], root: 'fahr',
+      usage_en: 'Takes "mit" for the vehicle.', examples: [{ de: 'Ich fahre mit dem Bus.', en: 'I go by bus.' }] },
+    { id: 'fahrer', word: 'Fahrer', article: 'der', definition_en: 'driver', sentence_de: 'Der Fahrer wartet.', root: 'fahr' },
+    { id: 'zug', word: 'Zug', definition_en: 'train', sentence_de: 'Mit dem Zug fahren wir schneller.', translations_en: ['By train we go faster.'], root: 'zieh' },
+    { id: 'x', word: 'Fahrrad', definition_en: 'bike', sentence_de: 'Das Fahrrad ist neu.', root: 'rad' },
+  ] });
+  const info = core.usageInfo(deck[0], deck);
+  assert.equal(info.usage, 'Takes "mit" for the vehicle.');
+  assert.deepEqual(info.examples.map((e) => e.de),
+    ['Ich fahre mit dem Bus.', 'Wir fahren nach Berlin.', 'Mit dem Zug fahren wir schneller.']);
+  assert.equal(info.examples[2].en, 'By train we go faster.');
+  assert.deepEqual(info.family.map((f) => f.id), ['fahrer']);
 });

@@ -7,6 +7,12 @@ struct WordDeck: Codable {
     var words: [Word]
 }
 
+/// Un ejemplo de uso con su traducción.
+struct ExampleSentence: Codable, Hashable {
+    var de: String
+    var en: String?
+}
+
 /// Una palabra (una tarjeta).
 ///
 /// - `word` es X (alemán), `definitionEn` es Y, `sentenceDe` es Z.
@@ -28,6 +34,10 @@ struct Word: Codable, Identifiable, Hashable {
     var rank: Int?
     var day: Int?
     var familyRank: Int?
+    /// Notas en inglés sobre cómo se usa la palabra (opcional).
+    var usageEn: String?
+    /// Ejemplos de uso aparte de `sentenceDe` (opcional).
+    var examples: [ExampleSentence]
 
     enum CodingKeys: String, CodingKey {
         case id, word, article, plural, pos, emoji, highlight, root, theme, rank, day
@@ -35,16 +45,20 @@ struct Word: Codable, Identifiable, Hashable {
         case sentenceDe = "sentence_de"
         case translationsEn = "translations_en"
         case familyRank = "family_rank"
+        case usageEn = "usage_en"
+        case examples
     }
 
     init(id: String, word: String, article: String? = nil, plural: String? = nil, pos: String? = nil,
          definitionEn: String, emoji: String? = nil, sentenceDe: String, highlight: [String] = [],
          translationsEn: [String] = [], root: String? = nil, theme: String? = nil,
-         rank: Int? = nil, day: Int? = nil, familyRank: Int? = nil) {
+         rank: Int? = nil, day: Int? = nil, familyRank: Int? = nil,
+         usageEn: String? = nil, examples: [ExampleSentence] = []) {
         self.id = id; self.word = word; self.article = article; self.plural = plural; self.pos = pos
         self.definitionEn = definitionEn; self.emoji = emoji; self.sentenceDe = sentenceDe
         self.highlight = highlight; self.translationsEn = translationsEn; self.root = root
         self.theme = theme; self.rank = rank; self.day = day; self.familyRank = familyRank
+        self.usageEn = usageEn; self.examples = examples
     }
 
     /// Decodificación tolerante: `id` opcional, `highlight` puede ser texto o lista.
@@ -77,6 +91,8 @@ struct Word: Codable, Identifiable, Hashable {
         rank = try? c.decodeIfPresent(Int.self, forKey: .rank)
         day = try? c.decodeIfPresent(Int.self, forKey: .day)
         familyRank = try? c.decodeIfPresent(Int.self, forKey: .familyRank)
+        usageEn = try? c.decodeIfPresent(String.self, forKey: .usageEn)
+        examples = (try? c.decodeIfPresent([ExampleSentence].self, forKey: .examples)) ?? []
     }
 
     /// "das Haus" / "wohnen".
@@ -117,6 +133,13 @@ struct Word: Codable, Identifiable, Hashable {
             lower = sentence.index(after: r.lowerBound)
         }
         return nil
+    }
+
+    /// ¿Aparece alguna forma de la palabra en `sentence` como palabra completa?
+    func appearsAsWord(in sentence: String) -> Bool {
+        ([word] + highlight).filter { $0.count >= 2 }.contains {
+            Self.wholeWordRange(of: $0, in: sentence, from: sentence.startIndex) != nil
+        }
     }
 
     /// ¿Contiene `sentence` la palabra X (o una forma suya)? Sin distinguir mayúsculas.
