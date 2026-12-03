@@ -58,6 +58,7 @@ die Papiere|n|papers, documents|Die Polizei wollte meine **Papiere** sehen.|The 
 das Wertpapier|n|security (financial)|Er investiert in **Wertpapiere**.|He invests in securities.|
 # root=retten | theme=Sociedad, política y ley
 retten|v|to save, to rescue|Er hat ihr das Leben **gerettet**.|He saved her life.|
+der Rettungswagen|n|ambulance|Rufen Sie einen **Rettungswagen**!|Call an ambulance!|🚑
 die Rettung|n|rescue|Die **Rettung** kam in letzter Minute.|Rescue came at the last minute.|
 der Retter|n|rescuer, saviour|Du bist mein **Retter**!|You're my saviour!|
 # root=Zigarette | theme=Cuerpo y salud

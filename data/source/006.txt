@@ -28,6 +28,8 @@ der Seitensprung|n|affair, fling|Er hat seiner Frau den **Seitensprung** gestand
 der Mann|n|man; husband|Der **Mann** an der Kasse ist sehr nett.|The man at the till is very nice.|👨
 männlich|adj|male, masculine|„Tisch“ ist ein **männliches** Nomen.|"Tisch" is a masculine noun.|
 der Ehemann|n|husband|Ihr **Ehemann** ist Lehrer.|Her husband is a teacher.|
+die Ehe|n|marriage|Die **Ehe** hielt 50 Jahre.|The marriage lasted 50 years.|
+das Ehepaar|n|married couple|Das **Ehepaar** wohnt nebenan.|The married couple lives next door.|
 die Mannschaft|n|team, crew|Unsere **Mannschaft** hat gewonnen!|Our team won!|⚽
 die Nationalmannschaft|n|national team|Er spielt in der **Nationalmannschaft**.|He plays for the national team.|
 der Kaufmann|n|merchant, businessman|Mein Opa war **Kaufmann**.|My grandad was a merchant.|

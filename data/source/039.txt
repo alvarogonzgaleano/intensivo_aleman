@@ -64,6 +64,7 @@ belastbar|adj|resilient; reliable|Die Daten sind nicht **belastbar**.|The data i
 der Palast|n|palace|Der König wohnt im **Palast**.|The king lives in the palace.|
 # root=Plastik | theme=Ciencia y tecnología
 das Plastik|n|plastic|Die Tüte ist aus **Plastik**.|The bag is made of plastic.|
+der Plastikmüll|n|plastic waste|Im Meer schwimmt viel **Plastikmüll**.|There's a lot of plastic waste in the sea.|
 # root=belästigen | theme=Sociedad, política y ley
 belästigen|v|to harass, to bother|Er hat sie **belästigt**.|He harassed her.|
 die Belästigung|n|harassment, nuisance|Das ist sexuelle **Belästigung**.|That's sexual harassment.|

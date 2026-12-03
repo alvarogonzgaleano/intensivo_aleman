@@ -90,6 +90,7 @@ je|adv|ever; each; (je ... desto) the ... the|**Je** mehr ich lerne, desto mehr 
 desto|adv|(je ... desto) the ... the|Je früher, **desto** besser.|The earlier the better.|
 # root=Auge | theme=Cuerpo y salud
 das Auge|n|eye|Sie hat blaue **Augen**.|She has blue eyes.|👁️
+der Augenarzt|n|eye doctor, ophthalmologist|Ich habe einen Termin beim **Augenarzt**.|I have an appointment with the eye doctor.|
 der Augenblick|n|moment|Einen **Augenblick**, bitte!|One moment, please!|
 augenblicklich|adv|at the moment; immediately|**Augenblicklich** ist er nicht da.|He isn't here at the moment.|
 die Augenhöhe|n|eye level|Wir sprechen auf **Augenhöhe**.|We talk as equals.|
@@ -123,6 +124,7 @@ glaubhaft|adj|plausible, credible|Die Erklärung klingt **glaubhaft**.|The expla
 erlauben|v|to allow, to permit|Rauchen ist hier nicht **erlaubt**.|Smoking isn't allowed here.|
 die Erlaubnis|n|permission|Hast du die **Erlaubnis** deiner Eltern?|Do you have your parents' permission?|
 der Urlaub|n|holiday, vacation|Wir fahren im Juli in **Urlaub**.|We're going on holiday in July.|🏖️
+der Urlaubstag|n|day off, day of holiday|Ich habe noch fünf **Urlaubstage**.|I still have five days of holiday.|
 der Urlauber|n|holidaymaker|Im Sommer kommen viele **Urlauber**.|Lots of holidaymakers come in summer.|
 # root=Gott | theme=Sociedad, política y ley
 der Gott|n|God; god|Mein **Gott**, was ist passiert?|My God, what happened?|🙏

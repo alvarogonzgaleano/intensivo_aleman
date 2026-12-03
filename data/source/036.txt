@@ -133,6 +133,7 @@ der Regenbogen|n|rainbow|Schau, ein **Regenbogen**!|Look, a rainbow!|🌈
 regnerisch|adj|rainy|Der Herbst ist oft **regnerisch**.|Autumn is often rainy.|
 # root=regen | theme=Emociones y carácter
 aufregen|v|to upset; (sich) to get worked up|**Reg** dich nicht **auf**!|Don't get worked up!|
+aufgeregt|adj|excited, nervous|Vor der Prüfung bin ich sehr **aufgeregt**.|I'm very nervous before the exam.|
 aufregend|adj|exciting|Das war ein **aufregender** Tag.|That was an exciting day.|
 die Aufregung|n|excitement, agitation|Wozu die ganze **Aufregung**?|What's all the fuss about?|
 erregen|v|to arouse, to cause|Das hat großes Aufsehen **erregt**.|That caused a great stir.|

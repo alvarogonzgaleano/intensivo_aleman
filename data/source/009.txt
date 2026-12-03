@@ -66,6 +66,7 @@ die Neigung|n|inclination, tendency; slope|Sie hat eine **Neigung** zur Kunst.|S
 abgeneigt|adj|averse, disinclined|Ich bin einem Bier nicht **abgeneigt**.|I wouldn't say no to a beer.|
 # root=recht | theme=Sociedad, política y ley
 das Recht|n|right; law|Jeder hat das **Recht** auf Bildung.|Everyone has the right to education.|⚖️
+die Menschenrechte|n|human rights|Die **Menschenrechte** gelten für alle.|Human rights apply to everyone.|
 recht|adj|right; quite|Du hast **recht**.|You're right.|
 rechts|adv|(on the) right|Biegen Sie an der Ampel **rechts** ab.|Turn right at the traffic lights.|➡️
 rechtlich|adj|legal|Das ist **rechtlich** nicht erlaubt.|That's not legally allowed.|

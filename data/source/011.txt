@@ -14,6 +14,7 @@ erarbeiten|v|to work out, to develop|Wir haben gemeinsam ein Konzept **erarbeite
 der Arbeitsmarkt|n|labour market|Die Lage auf dem **Arbeitsmarkt** ist gut.|The situation on the labour market is good.|
 arbeitslos|adj|unemployed|Er ist seit drei Monaten **arbeitslos**.|He has been unemployed for three months.|
 die Arbeitslosigkeit|n|unemployment|Die **Arbeitslosigkeit** ist gesunken.|Unemployment has fallen.|
+der Arbeitslose|n|unemployed person|Die Zahl der **Arbeitslosen** sinkt.|The number of unemployed people is falling.|
 das Arbeitslosengeld|n|unemployment benefit|Sie bekommt **Arbeitslosengeld**.|She receives unemployment benefit.|
 die Hausarbeit|n|housework; term paper|Ich muss noch meine **Hausarbeit** schreiben.|I still have to write my term paper.|
 die Bauarbeit|n|construction work|Wegen **Bauarbeiten** ist die Straße gesperrt.|The road is closed because of construction work.|🚧

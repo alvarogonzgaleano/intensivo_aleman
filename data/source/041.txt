@@ -276,6 +276,8 @@ die Bilanz|n|balance sheet; result|Die **Bilanz** ist positiv.|The balance is po
 die Filiale|n|branch|Die Bank schließt drei **Filialen**.|The bank is closing three branches.|
 # root=Bogen | theme=Espacio y posición
 der Bogen|n|arch; bow; sheet|Er macht einen großen **Bogen** um mich.|He gives me a wide berth.|
+biegen|v|to bend; to turn|Das Auto **biegt** um die Ecke.|The car turns the corner.|
+abbiegen|v|to turn (off)|An der Ampel links **abbiegen**.|Turn left at the traffic lights.|
 der Ellbogen|n|elbow|Ich habe mir den **Ellbogen** gestoßen.|I've banged my elbow.|
 # root=Haupt | theme=Básicos y gramática
 das Haupt|n|head (formal)|Er senkte das **Haupt**.|He bowed his head.|

@@ -6,6 +6,7 @@ die Vermutung|n|assumption, suspicion|Meine **Vermutung** war richtig.|My assump
 # root=überraschen | theme=Emociones y carácter
 überraschen|v|to surprise|Das **überrascht** mich nicht.|That doesn't surprise me.|
 die Überraschung|n|surprise|Was für eine **Überraschung**!|What a surprise!|🎁
+überrascht|adj|surprised|Ich bin **überrascht**.|I'm surprised.|😮
 überraschend|adj|surprising, unexpected|Er kam **überraschend** früh.|He came surprisingly early.|
 rasch|adj|quick, rapid|Wir brauchen eine **rasche** Lösung.|We need a quick solution.|
 # root=live | theme=Arte, cultura y ocio
@@ -232,6 +233,9 @@ chinesisch|adj|Chinese|Wir essen heute **chinesisch**.|We're eating Chinese toda
 der Chinese|n|Chinese (person)|Sein Nachbar ist **Chinese**.|His neighbour is Chinese.|
 # root=Erde | theme=Naturaleza y animales
 die Erde|n|earth, soil; the Earth|Die **Erde** dreht sich um die Sonne.|The Earth revolves around the sun.|🌍
+die Erderwärmung|n|global warming|Die **Erderwärmung** schreitet voran.|Global warming is advancing.|
+beerdigen|v|to bury|Er wurde gestern **beerdigt**.|He was buried yesterday.|
+die Beerdigung|n|funeral|Die **Beerdigung** ist am Freitag.|The funeral is on Friday.|
 irdisch|adj|earthly|Das ist kein **irdisches** Vergnügen.|That's no earthly pleasure.|
 die Erdbeere|n|strawberry|Ich esse gern **Erdbeeren**.|I like eating strawberries.|🍓
 die Erdkunde|n|geography (school)|In **Erdkunde** lernen wir über Flüsse.|In geography we learn about rivers.|
@@ -263,6 +267,7 @@ geraten|v|to get (into); to turn out|Wir sind in einen Stau **geraten**.|We got 
 der Vorrat|n|supply, stock|Wir haben einen **Vorrat** an Wasser.|We have a supply of water.|
 die Heirat|n|marriage|Nach der **Heirat** zogen sie um.|After the wedding they moved.|
 heiraten|v|to marry|Wir **heiraten** im Sommer.|We're getting married in the summer.|💍
+verheiratet|adj|married|Sind Sie **verheiratet**?|Are you married?|💍
 # root=Dorf | theme=Ciudad y lugares
 das Dorf|n|village|Ich wohne in einem kleinen **Dorf**.|I live in a small village.|🏘️
 der Dorfbewohner|n|villager|Die **Dorfbewohner** feiern ein Fest.|The villagers are celebrating.|
@@ -309,6 +314,8 @@ die Überlegung|n|consideration, thought|Nach langer **Überlegung** …|After l
 die Überlegenheit|n|superiority|Die **Überlegenheit** des Teams war deutlich.|The team's superiority was clear.|
 # root=Sonne | theme=Naturaleza y animales
 die Sonne|n|sun|Die **Sonne** scheint.|The sun is shining.|☀️
+die Sonnencreme|n|sun cream|Vergiss die **Sonnencreme** nicht!|Don't forget the sun cream!|🧴
+die Solarenergie|n|solar energy|Wir nutzen **Solarenergie**.|We use solar energy.|☀️
 sonnig|adj|sunny|Morgen wird es **sonnig**.|It'll be sunny tomorrow.|
 der Sonnenuntergang|n|sunset|Der **Sonnenuntergang** war wunderschön.|The sunset was beautiful.|🌅
 der Sonnenaufgang|n|sunrise|Wir stehen vor **Sonnenaufgang** auf.|We get up before sunrise.|

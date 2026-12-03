@@ -74,6 +74,7 @@ behindert|adj|disabled|Er ist körperlich **behindert**.|He's physically disable
 die Behinderung|n|disability; obstruction|Sie lebt mit einer **Behinderung**.|She lives with a disability.|
 # root=Zimmer | theme=Casa y hogar
 das Zimmer|n|room|Mein **Zimmer** ist klein.|My room is small.|
+das Einzelzimmer|n|single room|Ich hätte gern ein **Einzelzimmer**.|I'd like a single room.|
 das Badezimmer|n|bathroom|Das **Badezimmer** ist oben.|The bathroom is upstairs.|🛁
 das Arbeitszimmer|n|study|Er sitzt im **Arbeitszimmer**.|He's sitting in the study.|
 der Zimmermann|n|carpenter|Der **Zimmermann** baut das Dach.|The carpenter is building the roof.|

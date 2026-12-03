@@ -96,6 +96,7 @@ die Haltung|n|attitude; posture|Er hat eine aufrechte **Haltung**.|He has an upr
 das Gehalt|n|salary|Sie bekommt ein gutes **Gehalt**.|She gets a good salary.|💶
 aufhalten|v|to stop, to delay; (sich) to stay|Ich will dich nicht **aufhalten**.|I don't want to hold you up.|
 der Aufenthalt|n|stay|Wir wünschen einen schönen **Aufenthalt**!|We wish you a pleasant stay!|
+die Aufenthaltserlaubnis|n|residence permit|Er hat eine **Aufenthaltserlaubnis** beantragt.|He has applied for a residence permit.|
 der Haushalt|n|household; budget|Wer macht bei euch den **Haushalt**?|Who does the housework at your place?|
 abhalten|v|to hold (meeting); to keep from|Der Regen hat uns nicht **abgehalten**.|The rain didn't stop us.|
 festhalten|v|to hold on to; to record|**Halt** dich gut **fest**!|Hold on tight!|
@@ -137,6 +138,7 @@ der Wochentag|n|weekday|Welcher **Wochentag** ist heute?|What day of the week is
 der Bundestag|n|Bundestag (German parliament)|Der **Bundestag** hat das Gesetz beschlossen.|The Bundestag passed the law.|
 der Landtag|n|state parliament|Im **Landtag** wird heute diskutiert.|There's a debate in the state parliament today.|
 der Vertrag|n|contract|Ich habe den **Vertrag** unterschrieben.|I've signed the contract.|
+der Arbeitsvertrag|n|employment contract|Ich habe den **Arbeitsvertrag** unterschrieben.|I've signed the employment contract.|
 # root=Stadt | theme=Ciudad y lugares
 die Stadt|n|town, city|Ich wohne in einer kleinen **Stadt**.|I live in a small town.|🏙️
 städtisch|adj|urban, municipal|Das ist ein **städtisches** Krankenhaus.|That's a municipal hospital.|

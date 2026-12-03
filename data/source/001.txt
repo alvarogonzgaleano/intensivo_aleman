@@ -160,6 +160,7 @@ die Äußerung|n|remark, statement|Seine **Äußerung** hat viele geärgert.|His
 außergewöhnlich|adj|extraordinary, unusual|Sie hat ein **außergewöhnliches** Talent.|She has an extraordinary talent.|
 das Ausland|n|foreign countries, abroad|Sie hat ein Jahr im **Ausland** studiert.|She studied abroad for a year.|🌍
 der Ausländer|n|foreigner|Viele **Ausländer** leben in dieser Stadt.|Many foreigners live in this city.|
+die Ausländerbehörde|n|immigration office|Ich habe einen Termin bei der **Ausländerbehörde**.|I have an appointment at the immigration office.|
 ausländisch|adj|foreign|Er fährt ein **ausländisches** Auto.|He drives a foreign car.|
 hinaus|adv|out (away from speaker)|Geh bitte **hinaus**, ich muss telefonieren.|Please go out, I have to make a phone call.|
 heraus|adv|out (towards speaker)|Komm sofort da **heraus**!|Come out of there right now!|

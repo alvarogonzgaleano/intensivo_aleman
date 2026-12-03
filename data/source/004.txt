@@ -105,6 +105,7 @@ die Großmutter|n|grandmother|Meine **Großmutter** ist 90 Jahre alt.|My grandmo
 der Großvater|n|grandfather|Mein **Großvater** war Bäcker.|My grandfather was a baker.|👴
 # root=sagen | theme=Comunicación y lenguaje
 sagen|v|to say, to tell|Was hast du gerade **gesagt**?|What did you just say?|💬
+die Durchsage|n|announcement|Achtung, eine **Durchsage**!|Attention, an announcement!|
 die Sage|n|legend, saga|Es gibt eine alte **Sage** über diesen Berg.|There's an old legend about this mountain.|
 die Aussage|n|statement; testimony|Seine **Aussage** war nicht glaubwürdig.|His statement wasn't credible.|
 aussagen|v|to state; to testify|Die Zeugin will vor Gericht **aussagen**.|The witness wants to testify in court.|

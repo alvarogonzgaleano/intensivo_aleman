@@ -2,6 +2,7 @@
 # root=fahren | theme=Movimiento y viajes
 fahren|v|to go, to drive, to ride|Wir **fahren** morgen nach Berlin.|We're going to Berlin tomorrow.|🚗
 die Fahrt|n|journey, drive, ride|Die **Fahrt** dauert zwei Stunden.|The journey takes two hours.|
+die Hinfahrt|n|outward journey|Die **Hinfahrt** dauert drei Stunden.|The outward journey takes three hours.|
 der Fahrer|n|driver|Der **Fahrer** hat sich verfahren.|The driver got lost.|
 das Fahrzeug|n|vehicle|Das **Fahrzeug** wurde abgeschleppt.|The vehicle was towed away.|
 das Fahrrad|n|bicycle|Ich fahre mit dem **Fahrrad** zur Uni.|I cycle to university.|🚲
@@ -50,6 +51,7 @@ erinnern|v|to remind; (sich) to remember|Ich **erinnere** mich an unseren ersten
 die Erinnerung|n|memory; reminder|Ich habe schöne **Erinnerungen** an Paris.|I have lovely memories of Paris.|
 # root=schlagen | theme=Acciones cotidianas
 schlagen|v|to hit, to beat|Er hat den Gegner klar **geschlagen**.|He clearly beat his opponent.|
+der Schläger|n|racket, bat; thug|Ich brauche einen neuen **Schläger**.|I need a new racket.|
 der Schlag|n|blow, hit; stroke|Das war ein schwerer **Schlag** für ihn.|That was a heavy blow for him.|
 vorschlagen|v|to suggest, to propose|Ich **schlage** vor, wir gehen essen.|I suggest we go out to eat.|
 der Vorschlag|n|suggestion, proposal|Das ist ein guter **Vorschlag**.|That's a good suggestion.|

@@ -281,6 +281,7 @@ das Lokal|n|pub, restaurant|Wir treffen uns in einem **Lokal**.|We're meeting in
 das Wahllokal|n|polling station|Das **Wahllokal** öffnet um acht.|The polling station opens at eight.|
 # root=Glas | theme=Casa y hogar
 das Glas|n|glass; jar|Ein **Glas** Wasser, bitte.|A glass of water, please.|🥛
+das Altglas|n|used glass (for recycling)|Die Flaschen gehören zum **Altglas**.|The bottles go in the glass recycling.|
 gläsern|adj|glass; transparent|Das Gebäude hat eine **gläserne** Fassade.|The building has a glass facade.|
 # root=Radio | theme=Comunicación y lenguaje
 das Radio|n|radio|Ich höre **Radio**.|I'm listening to the radio.|📻
@@ -351,6 +352,7 @@ wandern|v|to hike|Wir **wandern** in den Bergen.|We hike in the mountains.|🥾
 die Wanderung|n|hike|Die **Wanderung** dauert vier Stunden.|The hike takes four hours.|
 auswandern|v|to emigrate|Sie sind nach Kanada **ausgewandert**.|They emigrated to Canada.|
 einwandern|v|to immigrate|Viele Menschen **wandern** nach Deutschland **ein**.|Many people immigrate to Germany.|
+der Einwanderer|n|immigrant|Viele **Einwanderer** kommen aus Syrien.|Many immigrants come from Syria.|
 die Einwanderung|n|immigration|Die **Einwanderung** ist ein großes Thema.|Immigration is a big topic.|
 # root=verwandt | theme=Personas y relaciones
 verwandt|adj|related|Wir sind nicht **verwandt**.|We're not related.|

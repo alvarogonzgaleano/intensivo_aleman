@@ -62,6 +62,7 @@ das Volksfest|n|funfair, fair|Im Herbst gibt es ein großes **Volksfest**.|There
 die Bevölkerung|n|population|Die **Bevölkerung** wächst.|The population is growing.|
 # root=Luft | theme=Naturaleza y animales
 die Luft|n|air|Die **Luft** ist hier sehr sauber.|The air here is very clean.|
+die Luftverschmutzung|n|air pollution|Die **Luftverschmutzung** in der Stadt ist hoch.|Air pollution in the city is high.|
 der Luftangriff|n|air raid|Die Stadt wurde bei einem **Luftangriff** zerstört.|The city was destroyed in an air raid.|
 die Luftwaffe|n|air force|Er ist bei der **Luftwaffe**.|He's in the air force.|
 die Luftfeuchtigkeit|n|humidity|Die **Luftfeuchtigkeit** ist hoch.|Humidity is high.|
@@ -240,6 +241,8 @@ die Bestätigung|n|confirmation|Sie bekommen eine **Bestätigung** per E-Mail.|Y
 # root=Schutz | theme=Sociedad, política y ley
 schützen|v|to protect|Die Creme **schützt** vor der Sonne.|The cream protects against the sun.|
 der Schutz|n|protection|Wir suchen **Schutz** vor dem Regen.|We're looking for shelter from the rain.|
+der Naturschutz|n|nature conservation|Das Gebiet steht unter **Naturschutz**.|The area is a nature reserve.|
+der Tierschutz|n|animal welfare|Sie engagiert sich im **Tierschutz**.|She's active in animal welfare.|
 beschützen|v|to protect|Er will seine Familie **beschützen**.|He wants to protect his family.|
 der Schütze|n|marksman; Sagittarius|Er ist ein guter **Schütze**.|He's a good shot.|
 das Geschütz|n|gun, artillery piece|Schwere **Geschütze** wurden aufgefahren.|Heavy guns were brought up.|
@@ -266,6 +269,7 @@ aufdecken|v|to uncover, to reveal|Der Journalist **deckte** den Skandal **auf**.
 verdeckt|adj|hidden, undercover|Er ermittelt **verdeckt**.|He's investigating undercover.|
 # root=treiben | theme=Acciones cotidianas
 treiben|v|to drive; to do (sport)|Sie **treibt** viel Sport.|She does a lot of sport.|
+das Treibhaus|n|greenhouse|Im **Treibhaus** wachsen Tomaten.|Tomatoes grow in the greenhouse.|
 betreiben|v|to operate, to run|Er **betreibt** ein kleines Hotel.|He runs a small hotel.|
 der Betreiber|n|operator|Der **Betreiber** der Website ist unbekannt.|The operator of the website is unknown.|
 der Betrieb|n|company, business; operation|Der **Betrieb** hat 50 Mitarbeiter.|The company has 50 employees.|

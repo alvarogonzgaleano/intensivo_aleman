@@ -1,0 +1,183 @@
+#- Deutsch, Schwimmen
+# root=Couch | theme=Casa y hogar
+die Couch|n|couch, sofa|Er liegt auf der **Couch**.|He's lying on the couch.|🛋️
+# root=Kerze | theme=Casa y hogar
+die Kerze|n|candle|Wir zünden eine **Kerze** an.|We light a candle.|🕯️
+# root=Vase | theme=Casa y hogar
+die Vase|n|vase|Stell die Blumen in die **Vase**.|Put the flowers in the vase.|🏺
+# root=Terrasse | theme=Casa y hogar
+die Terrasse|n|terrace, patio|Wir essen auf der **Terrasse**.|We're eating on the terrace.|
+# root=Zaun | theme=Casa y hogar
+der Zaun|n|fence|Der Hund springt über den **Zaun**.|The dog jumps over the fence.|
+# root=Rasen | theme=Casa y hogar
+der Rasen|n|lawn|Bitte den **Rasen** nicht betreten.|Please keep off the grass.|
+rasen|v|to race, to speed|Er **rast** mit 200 über die Autobahn.|He's racing along the motorway at 200.|
+der Rasenmäher|n|lawnmower|Der **Rasenmäher** ist laut.|The lawnmower is loud.|
+# root=Busch | theme=Naturaleza y animales
+der Busch|n|bush|Hinter dem **Busch** versteckt sich eine Katze.|A cat is hiding behind the bush.|
+der Strauch|n|shrub|Der **Strauch** blüht im Mai.|The shrub flowers in May.|
+der Strauß|n|bunch (of flowers); ostrich|Er bringt ihr einen **Strauß** Rosen.|He brings her a bunch of roses.|💐
+# root=Ast | theme=Naturaleza y animales
+der Ast|n|branch|Der Vogel sitzt auf einem **Ast**.|The bird is sitting on a branch.|
+# root=Wiese | theme=Naturaleza y animales
+die Wiese|n|meadow|Die Kühe stehen auf der **Wiese**.|The cows are standing in the meadow.|
+# root=Wüste | theme=Naturaleza y animales
+die Wüste|n|desert|Die Sahara ist die größte **Wüste**.|The Sahara is the largest desert.|🏜️
+# root=Eisen | theme=Ciencia y tecnología
+das Eisen|n|iron|Das Tor ist aus **Eisen**.|The gate is made of iron.|
+# root=Kupfer | theme=Ciencia y tecnología
+das Kupfer|n|copper|Die Kabel sind aus **Kupfer**.|The cables are made of copper.|
+# root=Leder | theme=Ropa y aspecto
+das Leder|n|leather|Die Tasche ist aus **Leder**.|The bag is made of leather.|
+# root=Seide | theme=Ropa y aspecto
+die Seide|n|silk|Das Tuch ist aus **Seide**.|The scarf is made of silk.|
+# root=Journalist | theme=Comunicación y lenguaje
+der Journalist|n|journalist|Der **Journalist** stellt kritische Fragen.|The journalist asks critical questions.|
+der Journalismus|n|journalism|Sie studiert **Journalismus**.|She's studying journalism.|
+# root=Klempner | theme=Trabajo y economía
+der Klempner|n|plumber|Der **Klempner** repariert die Leitung.|The plumber repairs the pipe.|🔧
+# root=Sekretär | theme=Trabajo y economía
+die Sekretärin|n|secretary (female)|Die **Sekretärin** vereinbart einen Termin.|The secretary arranges an appointment.|
+der Sekretär|n|secretary; writing desk|Er ist **Sekretär** der Partei.|He's the party secretary.|
+# root=Tafel | theme=Educación y conocimiento
+die Tafel|n|blackboard; bar (chocolate); food bank|Der Lehrer schreibt an die **Tafel**.|The teacher writes on the board.|
+die Kreide|n|chalk|Die **Kreide** ist alle.|The chalk has run out.|
+# root=Stift | theme=Educación y conocimiento
+der Bleistift|n|pencil|Schreib mit **Bleistift**!|Write in pencil!|✏️
+der Kuli|n|ballpoint pen|Kann ich deinen **Kuli** haben?|Can I have your pen?|🖊️
+der Füller|n|fountain pen|Ich schreibe mit einem **Füller**.|I write with a fountain pen.|
+der Radiergummi|n|rubber, eraser|Hast du einen **Radiergummi**?|Do you have a rubber?|
+das Lineal|n|ruler|Zieh die Linie mit dem **Lineal**.|Draw the line with the ruler.|📏
+# root=Stundenplan | theme=Educación y conocimiento
+der Stundenplan|n|timetable|Was steht heute auf dem **Stundenplan**?|What's on the timetable today?|
+# root=Mathe | theme=Educación y conocimiento
+die Mathe|n|maths|In **Mathe** bin ich schlecht.|I'm bad at maths.|➗
+# root=deutsch | theme=Comunicación y lenguaje
+das Deutsch|n|German (language)|Ich lerne **Deutsch**.|I'm learning German.|🇩🇪
+# root=Tennis | theme=Arte, cultura y ocio
+das Tennis|n|tennis|Wir spielen **Tennis**.|We're playing tennis.|🎾
+# root=Ski | theme=Arte, cultura y ocio
+der Ski|n|ski|Im Winter fahren wir **Ski**.|We go skiing in winter.|⛷️
+# root=joggen | theme=Arte, cultura y ocio
+joggen|v|to jog|Ich **jogge** jeden Morgen.|I jog every morning.|🏃
+# root=Schiedsrichter | theme=Arte, cultura y ocio
+der Schiedsrichter|n|referee|Der **Schiedsrichter** pfeift.|The referee blows the whistle.|
+unentschieden|adj|drawn, tied|Das Spiel endet **unentschieden**.|The game ends in a draw.|
+# root=Zelt | theme=Movimiento y viajes
+das Zelt|n|tent|Wir schlafen im **Zelt**.|We're sleeping in a tent.|⛺
+zelten|v|to camp|Im Sommer **zelten** wir am See.|In summer we camp by the lake.|
+# root=Münze | theme=Trabajo y economía
+die Münze|n|coin|Ich habe nur **Münzen**.|I only have coins.|🪙
+# root=Rabatt | theme=Trabajo y economía
+der Rabatt|n|discount|Wir geben zehn Prozent **Rabatt**.|We give a ten percent discount.|
+# root=Quittung | theme=Trabajo y economía
+die Quittung|n|receipt|Kann ich eine **Quittung** haben?|Can I have a receipt?|🧾
+# root=Wechselgeld | theme=Trabajo y economía
+das Wechselgeld|n|change (money)|Sie haben mir zu wenig **Wechselgeld** gegeben.|You've given me too little change.|
+# root=bar | theme=Trabajo y economía
+bar|adv|in cash|Zahlen Sie **bar** oder mit Karte?|Are you paying cash or by card?|💶
+# root=Eifer | theme=Emociones y carácter
+eifersüchtig|adj|jealous|Er ist **eifersüchtig** auf seinen Bruder.|He's jealous of his brother.|
+die Eifersucht|n|jealousy|Die **Eifersucht** macht ihn krank.|Jealousy is making him ill.|
+der Eifer|n|zeal, eagerness|Er arbeitet mit großem **Eifer**.|He works with great zeal.|
+# root=Neid | theme=Emociones y carácter
+der Neid|n|envy|Das ist nur **Neid**.|That's just envy.|
+neidisch|adj|envious|Ich bin **neidisch** auf dich.|I'm envious of you.|
+beneiden|v|to envy|Ich **beneide** dich um deinen Job.|I envy you your job.|
+# root=schüchtern | theme=Emociones y carácter
+schüchtern|adj|shy|Das Kind ist sehr **schüchtern**.|The child is very shy.|
+# root=feige | theme=Emociones y carácter
+feige|adj|cowardly|Sei nicht so **feige**!|Don't be such a coward!|
+die Feige|n|fig|Ich esse gern frische **Feigen**.|I like eating fresh figs.|
+# root=faul | theme=Emociones y carácter
+faul|adj|lazy; rotten|Sei nicht so **faul**!|Don't be so lazy!|🦥
+die Faulheit|n|laziness|Seine **Faulheit** ärgert mich.|His laziness annoys me.|
+# root=frech | theme=Emociones y carácter
+frech|adj|cheeky|Sei nicht **frech**!|Don't be cheeky!|😜
+# root=niesen | theme=Cuerpo y salud
+niesen|v|to sneeze|Ich muss ständig **niesen**.|I keep sneezing.|🤧
+# root=schwitzen | theme=Cuerpo y salud
+schwitzen|v|to sweat|Beim Sport **schwitze** ich viel.|I sweat a lot during sport.|
+der Schweiß|n|sweat|Der **Schweiß** läuft ihm über die Stirn.|Sweat runs down his forehead.|
+# root=zittern | theme=Cuerpo y salud
+zittern|v|to tremble, to shiver|Sie **zittert** vor Kälte.|She's shivering with cold.|
+# root=atmen | theme=Cuerpo y salud
+atmen|v|to breathe|Tief **atmen**!|Breathe deeply!|
+der Atem|n|breath|Ich bin außer **Atem**.|I'm out of breath.|
+# root=schlucken | theme=Cuerpo y salud
+schlucken|v|to swallow|Ich kann nicht **schlucken**.|I can't swallow.|
+der Schluck|n|sip, gulp|Nur einen **Schluck**, bitte.|Just a sip, please.|
+# root=kauen | theme=Cuerpo y salud
+kauen|v|to chew|**Kau** gut, bevor du schluckst!|Chew well before you swallow!|
+der Kaugummi|n|chewing gum|Er kaut **Kaugummi**.|He's chewing gum.|
+# root=beißen | theme=Cuerpo y salud
+beißen|v|to bite|Der Hund **beißt** nicht.|The dog doesn't bite.|
+der Biss|n|bite|Der **Biss** tut weh.|The bite hurts.|
+bissig|adj|vicious, biting|Vorsicht, **bissiger** Hund!|Beware of the dog!|
+# root=streicheln | theme=Personas y relaciones
+streicheln|v|to stroke, to pet|Darf ich den Hund **streicheln**?|May I stroke the dog?|
+# root=winken | theme=Comunicación y lenguaje
+winken|v|to wave|Sie **winkt** zum Abschied.|She waves goodbye.|👋
+# root=Gleis | theme=Movimiento y viajes
+das Gleis|n|platform, track|Der Zug fährt von **Gleis** drei.|The train leaves from platform three.|🚉
+# root=Stau | theme=Movimiento y viajes
+der Stau|n|traffic jam|Wir stehen im **Stau**.|We're stuck in a traffic jam.|
+# root=Panne | theme=Movimiento y viajes
+die Panne|n|breakdown|Wir hatten eine **Panne** auf der Autobahn.|We broke down on the motorway.|
+# root=hupen | theme=Movimiento y viajes
+hupen|v|to honk|Warum **hupt** der Fahrer?|Why is the driver honking?|
+die Hupe|n|horn (car)|Drück auf die **Hupe**!|Press the horn!|
+# root=Einbahnstraße | theme=Movimiento y viajes
+die Einbahnstraße|n|one-way street|Das ist eine **Einbahnstraße**.|That's a one-way street.|
+# root=Kaution | theme=Casa y hogar
+die Kaution|n|deposit|Die **Kaution** beträgt drei Monatsmieten.|The deposit is three months' rent.|
+# root=Möbel | theme=Casa y hogar
+das Möbel|n|piece of furniture|Wir kaufen neue **Möbel**.|We're buying new furniture.|
+möbliert|adj|furnished|Die Wohnung ist **möbliert**.|The flat is furnished.|
+# root=Staub | theme=Casa y hogar
+der Staub|n|dust|Auf dem Regal liegt **Staub**.|There's dust on the shelf.|
+staubsaugen|v|to vacuum|Ich muss noch **staubsaugen**.|I still have to vacuum.|
+# root=Geschirr | theme=Casa y hogar
+das Geschirr|n|dishes, crockery|Wer spült das **Geschirr**?|Who's washing the dishes?|
+# root=Recycling | theme=Naturaleza y animales
+das Recycling|n|recycling|**Recycling** schont die Umwelt.|Recycling protects the environment.|♻️
+# root=Etage | theme=Casa y hogar
+die Etage|n|floor, storey|Das Büro ist in der dritten **Etage**.|The office is on the third floor.|
+# root=Visum | theme=Movimiento y viajes
+das Visum|n|visa|Brauche ich ein **Visum**?|Do I need a visa?|
+# root=Azubi | theme=Trabajo y economía
+der Azubi|n|trainee, apprentice|Der **Azubi** lernt schnell.|The trainee learns quickly.|
+# root=Salbe | theme=Cuerpo y salud
+die Salbe|n|ointment|Trag die **Salbe** zweimal täglich auf.|Apply the ointment twice a day.|
+# root=Tropfen | theme=Cuerpo y salud
+der Tropfen|n|drop|Nehmen Sie zehn **Tropfen**.|Take ten drops.|💧
+tropfen|v|to drip|Der Wasserhahn **tropft**.|The tap is dripping.|
+# root=Allergie | theme=Cuerpo y salud
+die Allergie|n|allergy|Ich habe eine **Allergie** gegen Katzen.|I have an allergy to cats.|
+allergisch|adj|allergic|Ich bin **allergisch** gegen Nüsse.|I'm allergic to nuts.|
+# root=Durchfall | theme=Cuerpo y salud
+der Durchfall|n|diarrhoea|Das Kind hat **Durchfall**.|The child has diarrhoea.|
+# root=taufen | theme=Arte, cultura y ocio
+die Taufe|n|baptism, christening|Die **Taufe** ist am Sonntag.|The christening is on Sunday.|
+taufen|v|to baptise|Das Baby wird morgen **getauft**.|The baby is being christened tomorrow.|
+# root=Stief | theme=Personas y relaciones
+der Stiefvater|n|stepfather|Mein **Stiefvater** ist sehr nett.|My stepfather is very nice.|
+die Stiefmutter|n|stepmother|Die böse **Stiefmutter** kommt in vielen Märchen vor.|The wicked stepmother appears in many fairy tales.|
+# root=Witwe | theme=Personas y relaciones
+die Witwe|n|widow|Sie ist seit zwei Jahren **Witwe**.|She's been a widow for two years.|
+der Witwer|n|widower|Er ist **Witwer**.|He's a widower.|
+# root=Abgas | theme=Naturaleza y animales
+das Abgas|n|exhaust fumes|Die **Abgase** sind schädlich.|The exhaust fumes are harmful.|
+# root=schwemmen | theme=Naturaleza y animales
+die Überschwemmung|n|flood|Nach dem Regen gab es eine **Überschwemmung**.|There was a flood after the rain.|
+# root=Dürre | theme=Naturaleza y animales
+die Dürre|n|drought|Die **Dürre** vernichtet die Ernte.|The drought is destroying the harvest.|
+dürr|adj|skinny; dry|Der Junge ist sehr **dürr**.|The boy is very skinny.|
+# root=Vulkan | theme=Naturaleza y animales
+der Vulkan|n|volcano|Der **Vulkan** ist ausgebrochen.|The volcano has erupted.|🌋
+# root=Diktatur | theme=Sociedad, política y ley
+die Diktatur|n|dictatorship|Das Land war lange eine **Diktatur**.|The country was a dictatorship for a long time.|
+der Diktator|n|dictator|Der **Diktator** wurde gestürzt.|The dictator was overthrown.|
+das Diktat|n|dictation|Die Schüler schreiben ein **Diktat**.|The pupils are writing a dictation.|
+# root=Asyl | theme=Sociedad, política y ley
+das Asyl|n|asylum|Er hat **Asyl** beantragt.|He has applied for asylum.|

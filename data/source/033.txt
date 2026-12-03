@@ -178,6 +178,7 @@ der Prüfer|n|examiner|Der **Prüfer** war streng.|The examiner was strict.|
 # root=krank | theme=Cuerpo y salud
 krank|adj|ill, sick|Ich bin **krank**.|I'm ill.|🤒
 die Krankheit|n|illness, disease|Die **Krankheit** ist heilbar.|The illness is curable.|
+die Krankmeldung|n|sick note|Schicken Sie uns bitte eine **Krankmeldung**.|Please send us a sick note.|
 der Kranke|n|sick person, patient|Die **Kranken** werden versorgt.|The sick are being cared for.|
 erkranken|v|to fall ill|Er ist an Grippe **erkrankt**.|He fell ill with flu.|
 die Erkrankung|n|illness, disease|Das ist eine seltene **Erkrankung**.|That's a rare disease.|

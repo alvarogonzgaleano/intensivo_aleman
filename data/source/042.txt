@@ -21,6 +21,8 @@ lila|adj|purple|Ich mag die **lila** Blumen.|I like the purple flowers.|🟣
 # root=schmutzig | theme=Casa y hogar
 schmutzig|adj|dirty|Die Küche ist **schmutzig**.|The kitchen is dirty.|
 der Schmutz|n|dirt|Überall ist **Schmutz**.|There's dirt everywhere.|
+verschmutzen|v|to pollute, to soil|Fabriken **verschmutzen** den Fluss.|Factories pollute the river.|
+die Verschmutzung|n|pollution|Die **Verschmutzung** der Meere ist ein Problem.|Ocean pollution is a problem.|
 # root=Durst | theme=Comida y bebida
 der Durst|n|thirst|Ich habe **Durst**.|I'm thirsty.|
 durstig|adj|thirsty|Nach dem Sport bin ich **durstig**.|I'm thirsty after sport.|

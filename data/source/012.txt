@@ -4,6 +4,7 @@ im|prep|in the (in dem)|Wir sitzen **im** Wohnzimmer.|We're sitting in the livin
 ins|prep|into the (in das)|Wir gehen heute Abend **ins** Kino.|We're going to the cinema tonight.|🎬
 # root=Teil | theme=Números y cantidades
 der Teil|n|part, portion|Der erste **Teil** des Films war besser.|The first part of the film was better.|🧩
+die Teilzeit|n|part-time|Sie arbeitet in **Teilzeit**.|She works part-time.|
 teilen|v|to share; to divide|Wir **teilen** uns eine Pizza.|We're sharing a pizza.|
 die Pressemitteilung|n|press release|Die Firma hat eine **Pressemitteilung** veröffentlicht.|The company has published a press release.|
 teilweise|adv|partly, in part|Das stimmt nur **teilweise**.|That's only partly true.|
@@ -77,6 +78,7 @@ aussuchen|v|to choose, to pick out|**Such** dir ein Eis **aus**!|Pick yourself a
 die Suchmaschine|n|search engine|Ich habe es in einer **Suchmaschine** gesucht.|I looked it up in a search engine.|
 ersuchen|v|to request (formal)|Wir **ersuchen** Sie um Antwort.|We request a reply.|
 die Sucht|n|addiction|Rauchen kann zur **Sucht** werden.|Smoking can become an addiction.|
+die Sehnsucht|n|longing|Ich habe **Sehnsucht** nach dir.|I long for you.|
 süchtig|adj|addicted|Er ist **süchtig** nach seinem Handy.|He's addicted to his phone.|
 # root=Person | theme=Personas y relaciones
 die Person|n|person|Der Tisch ist für vier **Personen**.|The table is for four people.|
@@ -89,7 +91,6 @@ die Privatperson|n|private individual|Er verkauft das Auto als **Privatperson**.
 # root=Paar | theme=Personas y relaciones
 das Paar|n|couple; pair|Sie sind ein schönes **Paar**.|They're a lovely couple.|💑
 ein paar|pron|a few, a couple of|Ich habe **ein paar** Freunde eingeladen.|I've invited a few friends.|
-das Ehepaar|n|married couple|Das **Ehepaar** feiert Goldene Hochzeit.|The married couple are celebrating their golden wedding.|
 paaren|v|(sich) to mate|Die Vögel **paaren** sich im Frühling.|The birds mate in spring.|
 # root=alter (lat.) | theme=Pensamiento y percepción
 die Alternative|n|alternative|Es gibt keine **Alternative**.|There is no alternative.|

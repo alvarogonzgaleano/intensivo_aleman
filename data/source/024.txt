@@ -100,6 +100,8 @@ sechzehn|num|sixteen|Sie ist **sechzehn** Jahre alt.|She's sixteen years old.|
 sechzig|num|sixty|Mein Vater wird **sechzig**.|My father is turning sixty.|
 # root=Kraft | theme=Ciencia y tecnología
 die Kraft|n|strength, power, force|Ich habe keine **Kraft** mehr.|I have no strength left.|💪
+die Windkraft|n|wind power|**Windkraft** ist erneuerbar.|Wind power is renewable.|
+die Atomkraft|n|nuclear power|Deutschland ist aus der **Atomkraft** ausgestiegen.|Germany has phased out nuclear power.|
 kräftig|adj|strong, powerful|Er ist groß und **kräftig**.|He's tall and strong.|
 die Fachkraft|n|skilled worker, specialist|Wir suchen **Fachkräfte**.|We're looking for skilled workers.|
 das Kraftwerk|n|power station|Das **Kraftwerk** wird abgeschaltet.|The power station is being shut down.|

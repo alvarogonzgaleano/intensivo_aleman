@@ -113,6 +113,7 @@ geschehen|v|to happen|Was ist **geschehen**?|What happened?|
 das Geschehen|n|events, happenings|Er verfolgt das **Geschehen** genau.|He follows events closely.|
 # root=Art | theme=Cualidades y descripciones
 die Art|n|kind, type; manner; species|Welche **Art** von Musik magst du?|What kind of music do you like?|
+das Artensterben|n|extinction of species|Das **Artensterben** beschleunigt sich.|The extinction of species is accelerating.|
 derart|adv|so, to such an extent|Er war **derart** müde, dass er sofort einschlief.|He was so tired that he fell asleep at once.|
 derartig|adj|such, of this kind|Ein **derartiges** Verhalten dulden wir nicht.|We won't tolerate such behaviour.|
 die Artenvielfalt|n|biodiversity|Die **Artenvielfalt** ist bedroht.|Biodiversity is under threat.|
@@ -167,6 +168,7 @@ monatlich|adj|monthly|Die Miete wird **monatlich** gezahlt.|The rent is paid mon
 der Mond|n|moon|Der **Mond** ist heute Nacht sehr hell.|The moon is bright.|🌕
 # root=Familie | theme=Personas y relaciones
 die Familie|n|family|Meine **Familie** wohnt in Sevilla.|My family lives in Seville.|👨‍👩‍👧‍👦
+der Familienstand|n|marital status|Geben Sie Ihren **Familienstand** an.|State your marital status.|
 familiär|adj|family; familiar, informal|Die Atmosphäre ist sehr **familiär**.|The atmosphere is very informal.|
 das Familienmitglied|n|family member|Jedes **Familienmitglied** hat eine Aufgabe.|Every family member has a task.|
 das Familienunternehmen|n|family business|Das Hotel ist ein **Familienunternehmen**.|The hotel is a family business.|

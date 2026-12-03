@@ -38,7 +38,7 @@ der Trog|n|trough|Die Kühe trinken aus dem **Trog**.|The cows drink from the tr
 träge|adj|sluggish, lazy|Nach dem Essen bin ich ganz **träge**.|After eating I feel completely sluggish.|
 # root=Stunde | theme=Tiempo y calendario
 die Stunde|n|hour; lesson|Der Film dauert zwei **Stunden**.|The film lasts two hours.|⏳
-die Überstunde|n|overtime (hour)|Ich habe diese Woche viele **Überstunden** gemacht.|I've done a lot of overtime this week.|
+die Überstunde|n|overtime (hour)|Ich habe diese Woche zehn **Überstunden** gemacht.|I did ten hours of overtime this week.|
 stündlich|adj|hourly|Der Bus fährt **stündlich**.|The bus runs hourly.|
 die Unterrichtsstunde|n|lesson|Eine **Unterrichtsstunde** dauert 45 Minuten.|A lesson lasts 45 minutes.|
 # root=sitzen | theme=Espacio y posición
