@@ -146,6 +146,8 @@ bewundern|v|to admire|Ich **bewundere** deine Geduld.|I admire your patience.|
 die Bewunderung|n|admiration|Sie sprach mit **Bewunderung** von ihm.|She spoke of him with admiration.|
 # root=fangen | theme=Acciones cotidianas
 fangen|v|to catch|Kannst du den Ball **fangen**?|Can you catch the ball?|⚾
+der Gefangene|n|prisoner|Die **Gefangenen** wurden freigelassen.|The prisoners were released.|
+anfänglich|adj|initial|Nach **anfänglichen** Problemen läuft es gut.|After initial problems it's going well.|
 der Fang|n|catch|Der Fischer ist mit seinem **Fang** zufrieden.|The fisherman is happy with his catch.|
 einfangen|v|to catch, to capture|Das Foto **fängt** die Stimmung gut **ein**.|The photo captures the mood well.|
 der Anfang|n|beginning, start|Am **Anfang** war alles schwer.|At the beginning everything was difficult.|
@@ -154,7 +156,6 @@ anfangs|adv|at first|**Anfangs** verstand ich nichts.|At first I didn't understa
 der Anfänger|n|beginner|Der Kurs ist für **Anfänger**.|The course is for beginners.|
 der Neuanfang|n|fresh start|Sie wagt einen **Neuanfang** in Berlin.|She's daring a fresh start in Berlin.|
 gefangen|adj|captured, trapped|Der Vogel ist im Netz **gefangen**.|The bird is trapped in the net.|
-der Gefangene|n|prisoner|Die **Gefangenen** wurden befreit.|The prisoners were freed.|
 das Gefängnis|n|prison|Er sitzt im **Gefängnis**.|He's in prison.|🔒
 der Empfang|n|reception; receipt|Das Handy hat hier keinen **Empfang**.|The phone has no reception here.|
 empfangen|v|to receive; to welcome|Sie hat uns herzlich **empfangen**.|She welcomed us warmly.|

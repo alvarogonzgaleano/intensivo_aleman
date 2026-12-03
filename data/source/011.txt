@@ -111,6 +111,7 @@ erkennen|v|to recognise|Ich habe dich sofort **erkannt**.|I recognised you immed
 erkennbar|adj|recognisable|Das Gesicht ist kaum **erkennbar**.|The face is barely recognisable.|
 die Erkenntnis|n|finding, insight|Die Studie bringt neue **Erkenntnisse**.|The study brings new findings.|
 anerkennen|v|to recognise, to acknowledge|Sein Abschluss wird hier nicht **anerkannt**.|His degree isn't recognised here.|
+anerkannt|adj|recognised, acknowledged|Er ist ein **anerkannter** Experte.|He's a recognised expert.|
 die Anerkennung|n|recognition|Sie bekam viel **Anerkennung** für ihre Arbeit.|She received a lot of recognition for her work.|
 die Kenntnis|n|knowledge (pl. skills)|Gute Deutsch**kenntnisse** sind erforderlich.|Good knowledge of German is required.|
 kennzeichnen|v|to mark, to label|Allergene müssen **gekennzeichnet** werden.|Allergens must be labelled.|
@@ -124,6 +125,7 @@ das Kennwort|n|password|Bitte geben Sie Ihr **Kennwort** ein.|Please enter your 
 solcher|pron|such|Mit **solchen** Leuten rede ich nicht.|I don't talk to people like that.|
 # root=setzen | theme=Acciones cotidianas
 setzen|v|to put, to set; (sich) to sit down|Bitte **setzen** Sie sich!|Please sit down!|🪑
+aufsetzen|v|to put on; to draft|**Setz** deine Mütze **auf**!|Put your hat on!|
 ansetzen|v|to schedule; to start|Der Termin wurde für Montag **angesetzt**.|The appointment was scheduled for Monday.|
 einsetzen|v|to use, to deploy; (sich) to stand up for|Er **setzt** sich für den Umweltschutz **ein**.|He campaigns for environmental protection.|
 der Einsatz|n|use, deployment; commitment; stake|Danke für deinen **Einsatz**!|Thanks for your commitment!|

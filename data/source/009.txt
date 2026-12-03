@@ -45,6 +45,7 @@ aussteigen|v|to get out/off|Wir müssen an der nächsten Haltestelle **aussteige
 umsteigen|v|to change (trains etc.)|In Frankfurt müssen Sie **umsteigen**.|You have to change in Frankfurt.|🔁
 aufsteigen|v|to rise; to be promoted|Der Verein ist in die erste Liga **aufgestiegen**.|The club has been promoted to the first division.|
 der Aufstieg|n|ascent; promotion|Der **Aufstieg** auf den Berg war hart.|The climb up the mountain was hard.|
+der Abstieg|n|descent; relegation|Der Verein kämpft gegen den **Abstieg**.|The club is fighting relegation.|
 absteigen|v|to get off; to be relegated|Die Mannschaft ist **abgestiegen**.|The team was relegated.|
 der Einstieg|n|entry, getting on; start|Der **Einstieg** ist hinten.|You get on at the back.|
 der Anstieg|n|rise, increase|Es gibt einen **Anstieg** der Preise.|There's a rise in prices.|

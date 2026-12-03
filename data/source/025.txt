@@ -68,6 +68,7 @@ die Stückzahl|n|number of units|Die **Stückzahl** ist begrenzt.|The number of 
 # root=Kunst | theme=Arte, cultura y ocio
 die Kunst|n|art|Sie interessiert sich für moderne **Kunst**.|She's interested in modern art.|🎨
 der Künstler|n|artist|Er ist ein bekannter **Künstler**.|He's a well-known artist.|
+die Künstlerin|n|artist (female)|Die **Künstlerin** stellt in Paris aus.|The artist is exhibiting in Paris.|
 künstlerisch|adj|artistic|Sie ist **künstlerisch** begabt.|She's artistically gifted.|
 künstlich|adj|artificial|Das sind **künstliche** Blumen.|These are artificial flowers.|
 künstliche Intelligenz|x|artificial intelligence|Die **künstliche** Intelligenz verändert die Welt.|Artificial intelligence is changing the world.|🤖

@@ -64,8 +64,9 @@ morden|v|to murder, to kill|Der Täter hat wieder **gemordet**.|The offender has
 der Völkermord|n|genocide|Das war ein **Völkermord**.|That was genocide.|
 # root=üben | theme=Educación y conocimiento
 üben|v|to practise|Ich **übe** jeden Tag Klavier.|I practise the piano every day.|
+ausüben|v|to exercise; to practise (a profession)|Er **übt** seinen Beruf seit 20 Jahren **aus**.|He has practised his profession for 20 years.|
+die Ausübung|n|exercise, practice|In **Ausübung** seines Amtes wurde er verletzt.|He was injured in the line of duty.|
 die Übung|n|exercise; practice|**Übung** macht den Meister.|Practice makes perfect.|
-ausüben|v|to exercise, to practise (a job)|Welchen Beruf **üben** Sie **aus**?|What's your profession?|
 # root=drüben | theme=Espacio y posición
 drüben|adv|over there|Er wohnt da **drüben**.|He lives over there.|
 # root=trüb | theme=Cualidades y descripciones

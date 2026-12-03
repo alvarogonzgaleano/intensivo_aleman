@@ -86,6 +86,8 @@ die Putzfrau|n|cleaning lady|Die **Putzfrau** kommt jeden Freitag.|The cleaning 
 die Frauenquote|n|quota for women|Die Firma hat eine **Frauenquote** eingeführt.|The company has introduced a quota for women.|
 # root=Raum | theme=Casa y hogar
 der Raum|n|room; space|Der **Raum** ist hell und groß.|The room is bright and large.|
+räumlich|adj|spatial|Wir sind **räumlich** sehr eingeschränkt.|We're very short of space.|
+der Wohnraum|n|living space, housing|Es fehlt bezahlbarer **Wohnraum**.|There's a lack of affordable housing.|
 räumen|v|to clear, to vacate|Wir müssen die Wohnung bis Montag **räumen**.|We have to vacate the flat by Monday.|
 aufräumen|v|to tidy up|**Räum** bitte dein Zimmer **auf**!|Please tidy your room!|🧹
 einräumen|v|to put away; to concede|Ich **räume** die Spülmaschine **ein**.|I'm loading the dishwasher.|

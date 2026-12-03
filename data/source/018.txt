@@ -63,6 +63,7 @@ drücken|v|to press, to push|**Drücken** Sie den grünen Knopf.|Press the green
 eindrücken|v|to dent, to press in|Jemand hat die Tür **eingedrückt**.|Someone pushed the door in.|
 der Eindruck|n|impression|Er macht einen guten **Eindruck**.|He makes a good impression.|
 beeindrucken|v|to impress|Die Stadt hat mich sehr **beeindruckt**.|The city really impressed me.|
+beeindruckt|adj|impressed|Ich bin sehr **beeindruckt**.|I'm very impressed.|
 beeindruckend|adj|impressive|Die Aussicht ist **beeindruckend**.|The view is impressive.|
 der Ausdruck|n|expression; printout|Das ist ein umgangssprachlicher **Ausdruck**.|That's a colloquial expression.|
 ausdrücken|v|to express|Ich weiß nicht, wie ich das **ausdrücken** soll.|I don't know how to express this.|

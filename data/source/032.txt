@@ -10,6 +10,9 @@ das Können|n|ability, skill|Das erfordert großes **Können**.|That requires gr
 der Könner|n|expert, master|Er ist ein echter **Könner**.|He's a real expert.|
 # root=gehen | theme=Movimiento y viajes
 gehen|v|to go, to walk|Wir **gehen** ins Kino.|We're going to the cinema.|🚶
+losgehen|v|to start; to set off|Wann **geht** es **los**?|When does it start?|
+nachgehen|v|to pursue; to be slow (clock)|Die Uhr **geht** fünf Minuten **nach**.|The clock is five minutes slow.|
+abgehen|v|to come off; to leave|Mir ist ein Knopf **abgegangen**.|A button has come off.|
 der Vorgänger|n|predecessor|Er ist besser als sein **Vorgänger**.|He's better than his predecessor.|
 durchgehen|v|to go through|Lass uns den Text noch einmal **durchgehen**.|Let's go through the text once more.|
 durchgehend|adj|continuous; non-stop|Das Geschäft ist **durchgehend** geöffnet.|The shop is open all day.|
@@ -68,6 +71,7 @@ antun|v|to do (something to someone)|Wie konntest du mir das **antun**?|How coul
 das Tun|n|doing, actions|Er ist für sein **Tun** verantwortlich.|He's responsible for his actions.|
 # root=laufen | theme=Movimiento y viajes
 laufen|v|to run; to walk; to be on|Was **läuft** im Kino?|What's on at the cinema?|🏃
+die Laufzeit|n|term, duration; running time|Der Vertrag hat eine **Laufzeit** von zwei Jahren.|The contract runs for two years.|
 der Lauf|n|run; course|Im **Lauf** der Zeit …|In the course of time …|
 der Läufer|n|runner|Die **Läufer** stehen am Start.|The runners are at the start.|
 ablaufen|v|to expire; to go, to proceed|Mein Pass ist **abgelaufen**.|My passport has expired.|

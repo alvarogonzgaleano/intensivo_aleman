@@ -74,14 +74,14 @@ die Bescheinigung|n|certificate|Ich brauche eine **Bescheinigung** vom Arbeitgeb
 augenscheinlich|adv|evidently, apparently|Er war **augenscheinlich** betrunken.|He was evidently drunk.|
 # root=kaufen | theme=Trabajo y economía
 kaufen|v|to buy|Ich möchte ein Brot **kaufen**.|I'd like to buy a loaf of bread.|🛍️
+ausverkauft|adj|sold out|Das Konzert ist **ausverkauft**.|The concert is sold out.|
+der Verkauf|n|sale|Der **Verkauf** beginnt morgen.|The sale starts tomorrow.|
 verkaufen|v|to sell|Wir **verkaufen** unser altes Auto.|We're selling our old car.|
 der Kauf|n|purchase|Der **Kauf** des Hauses war teuer.|The purchase of the house was expensive.|
-der Verkauf|n|sale|Das Haus steht zum **Verkauf**.|The house is for sale.|
 einkaufen|v|to shop|Ich gehe am Samstag **einkaufen**.|I'm going shopping on Saturday.|🛒
 der Einkauf|n|shopping, purchase|Kannst du mir beim **Einkauf** helfen?|Can you help me with the shopping?|
 der Käufer|n|buyer|Wir haben schon einen **Käufer** gefunden.|We've already found a buyer.|
 der Verkäufer|n|salesperson, seller|Der **Verkäufer** war sehr freundlich.|The salesperson was very friendly.|
-ausverkauft|adj|sold out|Das Konzert ist **ausverkauft**.|The concert is sold out.|
 das Einkaufszentrum|n|shopping centre|Das neue **Einkaufszentrum** ist riesig.|The new shopping centre is huge.|
 der Kaufpreis|n|purchase price|Der **Kaufpreis** ist verhandelbar.|The purchase price is negotiable.|
 das Kaufhaus|n|department store|Im **Kaufhaus** gibt es alles.|You can get everything in the department store.|

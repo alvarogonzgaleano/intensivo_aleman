@@ -45,6 +45,7 @@ die Ausstattung|n|equipment, furnishings|Die **Ausstattung** der Wohnung ist mod
 die Stelle|n|place, spot; position, job|An deiner **Stelle** würde ich warten.|If I were you, I'd wait.|
 # root=stellen | theme=Acciones cotidianas
 stellen|v|to put, to place (upright)|**Stell** die Flasche in den Kühlschrank.|Put the bottle in the fridge.|
+die Umstellung|n|changeover, adjustment|Die **Umstellung** auf Winterzeit ist am Sonntag.|The changeover to winter time is on Sunday.|
 zusammenstellen|v|to put together, to compile|Ich **stelle** eine Liste **zusammen**.|I'm putting a list together.|
 abstellen|v|to put down; to turn off; to park|**Stell** das Wasser **ab**!|Turn off the water!|
 anstelle|prep|instead of|**Anstelle** des Chefs kam sein Stellvertreter.|His deputy came instead of the boss.|

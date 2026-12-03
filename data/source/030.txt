@@ -134,6 +134,7 @@ anwachsen|v|to grow, to increase|Die Zahl der Besucher **wächst** stetig **an**
 gewachsen|adj|up to (sth)|Er ist der Aufgabe nicht **gewachsen**.|He's not up to the task.|
 # root=greifen | theme=Acciones cotidianas
 greifen|v|to grab, to reach for|Er **greift** nach dem Glas.|He reaches for the glass.|
+aufgreifen|v|to take up, to pick up|Wir **greifen** das Thema später wieder **auf**.|We'll take up the topic again later.|
 der Griff|n|handle; grip|Der **Griff** ist abgebrochen.|The handle has broken off.|
 begreifen|v|to understand, to grasp|Ich **begreife** das nicht.|I don't understand that.|
 der Begriff|n|term, concept|Kennst du diesen **Begriff**?|Do you know this term?|
@@ -240,6 +241,8 @@ die Beerdigung|n|funeral|Die **Beerdigung** ist am Freitag.|The funeral is on Fr
 irdisch|adj|earthly|Das ist kein **irdisches** Vergnügen.|That's no earthly pleasure.|
 die Erdbeere|n|strawberry|Ich esse gern **Erdbeeren**.|I like eating strawberries.|🍓
 die Erdkunde|n|geography (school)|In **Erdkunde** lernen wir über Flüsse.|In geography we learn about rivers.|
+geographisch|adj|geographical|Die **geographische** Lage ist günstig.|The geographical location is favourable.|
+die Geographie|n|geography|Er unterrichtet **Geographie**.|He teaches geography.|
 das Erdöl|n|petroleum, crude oil|Das Land exportiert **Erdöl**.|The country exports crude oil.|
 die Erdnuss|n|peanut|Er ist allergisch gegen **Erdnüsse**.|He's allergic to peanuts.|🥜
 # root=Waffe | theme=Sociedad, política y ley

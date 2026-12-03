@@ -74,6 +74,8 @@ ausrichten|v|to pass on (message); to align; to host|Kannst du ihm etwas **ausri
 die Ausrichtung|n|orientation, alignment|Die politische **Ausrichtung** der Zeitung ist klar.|The newspaper's political orientation is clear.|
 verrichten|v|to perform, to carry out|Er **verrichtet** seine Arbeit gewissenhaft.|He carries out his work conscientiously.|
 das Gericht|n|court; dish (meal)|Der Fall kommt vor **Gericht**.|The case is going to court.|
+das Amtsgericht|n|local court|Der Fall liegt beim **Amtsgericht**.|The case is at the local court.|
+der Gerichtshof|n|court of justice|Der Europäische **Gerichtshof** hat entschieden.|The European Court of Justice has ruled.|
 gerichtlich|adj|judicial, legal|Sie gingen **gerichtlich** gegen ihn vor.|They took legal action against him.|
 die Richtlinie|n|guideline|Die EU hat neue **Richtlinien** erlassen.|The EU has issued new guidelines.|
 # root=halten | theme=Acciones cotidianas

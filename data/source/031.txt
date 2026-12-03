@@ -55,6 +55,7 @@ der Italiener|n|Italian (person); Italian restaurant|Wir gehen heute zum **Itali
 # root=wechseln | theme=Acciones cotidianas
 wechseln|v|to change, to switch|Ich muss Geld **wechseln**.|I need to change money.|
 der Wechsel|n|change, switch|Der **Wechsel** fiel ihm schwer.|The change was hard for him.|
+wechselnd|adj|changing, variable|Morgen gibt es **wechselnde** Bewölkung.|Tomorrow will be variably cloudy.|
 verwechseln|v|to confuse, to mix up|Ich **verwechsle** immer die Zwillinge.|I always mix up the twins.|
 die Abwechslung|n|variety, change|Zur **Abwechslung** kochen wir heute.|For a change, we're cooking today.|
 abwechslungsreich|adj|varied|Das Programm ist **abwechslungsreich**.|The programme is varied.|
@@ -72,6 +73,7 @@ die Partnerschaft|n|partnership, relationship|Die **Partnerschaft** hält seit z
 der Geschäftspartner|n|business partner|Er trifft seinen **Geschäftspartner**.|He's meeting his business partner.|
 # root=Konzept | theme=Pensamiento y percepción
 das Konzept|n|concept, plan; draft|Das **Konzept** ist überzeugend.|The concept is convincing.|
+konzipieren|v|to design, to conceive|Das Haus wurde von einem Architekten **konzipiert**.|The house was designed by an architect.|
 die Konzeption|n|conception, design|Die **Konzeption** dauerte ein Jahr.|The design took a year.|
 # root=Bein | theme=Cuerpo y salud
 das Bein|n|leg|Er hat sich das **Bein** gebrochen.|He broke his leg.|🦵

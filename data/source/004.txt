@@ -182,6 +182,7 @@ dreifach|adj|triple, threefold|Bitte reichen Sie den Antrag in **dreifacher** Au
 mehrfach|adj|multiple, repeatedly|Er wurde **mehrfach** ausgezeichnet.|He has received several awards.|
 vielfach|adv|in many cases, many times|Das wird **vielfach** falsch verstanden.|That is often misunderstood.|
 das Fach|n|subject; compartment, shelf|Mathe ist mein Lieblings**fach**.|Maths is my favourite subject.|
+fachlich|adj|professional, technical|Er ist **fachlich** sehr kompetent.|He's very competent professionally.|
 # root=ab | theme=Espacio y posición
 ab|prep|from (time/place); off|**Ab** Montag habe ich Urlaub.|I'm on holiday from Monday.|
 abwärts|adv|downwards|Es geht nur noch **abwärts**.|It's only going downhill.|📉

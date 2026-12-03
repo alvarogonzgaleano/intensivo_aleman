@@ -1,6 +1,7 @@
 #- Peter, Petersburg, Peters, petersen, Peterson, Michael, Michaela, New, nr, Köln, Kölner, Brahms, Planck, Kaplan, Kleist, Markus, Dänemark, Steiermark, Frankreichs, Kreisliga, Kreistag, Kreisverband, Kreisstadt, Linkspartei, Startelf, Startschuß, technology, Techno, Freiheitsstrafe, Freiherr, freiheitlich, Pressefreiheit, Freihandelsabkommen, Religionsfreiheit, Geplante, Fehl, Leisten, Sex, Bad, Absolutes, stücken, marken, mitteln, sommers, Medium
 # root=Tier | theme=Naturaleza y animales
 das Tier|n|animal|Welches **Tier** magst du am liebsten?|Which animal do you like best?|🐾
+tierisch|adj|animal; (coll.) terribly|Ich habe **tierischen** Hunger.|I'm terribly hungry.|
 der Tierarzt|n|vet|Die Katze muss zum **Tierarzt**.|The cat has to go to the vet.|
 der Tierpark|n|zoo, wildlife park|Am Sonntag gehen wir in den **Tierpark**.|On Sunday we're going to the zoo.|
 # root=Diskussion | theme=Comunicación y lenguaje
@@ -58,6 +59,7 @@ die Berufung|n|vocation; appeal (law)|Er hat **Berufung** eingelegt.|He has lodg
 widerrufen|v|to revoke, to withdraw|Sie können den Vertrag **widerrufen**.|You can withdraw from the contract.|
 # root=binden | theme=Acciones cotidianas
 binden|v|to tie, to bind|Er **bindet** sich die Schuhe.|He's tying his shoes.|
+einbinden|v|to involve, to integrate|Wir wollen alle Mitarbeiter **einbinden**.|We want to involve all employees.|
 verbinden|v|to connect, to link; to bandage|Die Brücke **verbindet** beide Ufer.|The bridge connects both banks.|
 die Verbindung|n|connection|Die **Verbindung** ist schlecht.|The connection is bad.|
 verbindlich|adj|binding; friendly|Die Anmeldung ist **verbindlich**.|The registration is binding.|

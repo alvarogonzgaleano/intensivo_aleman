@@ -431,6 +431,8 @@ der Horizont|n|horizon|Die Sonne verschwindet am **Horizont**.|The sun disappear
 horizontal|adj|horizontal|Die Linie ist **horizontal**.|The line is horizontal.|
 # root=Anwesen | theme=Casa y hogar
 die Anwesenheit|n|presence, attendance|Die **Anwesenheit** ist Pflicht.|Attendance is compulsory.|
+die Abwesenheit|n|absence|In meiner **Abwesenheit** vertritt mich Frau Weber.|Ms Weber stands in for me in my absence.|
+abwesend|adj|absent|Er wirkt heute sehr **abwesend**.|He seems very absent-minded today.|
 anwesend|adj|present|Alle Schüler sind **anwesend**.|All the pupils are present.|
 das Anwesen|n|estate, property|Sie haben ein großes **Anwesen** gekauft.|They bought a large estate.|
 # root=Fakt | theme=Pensamiento y percepción

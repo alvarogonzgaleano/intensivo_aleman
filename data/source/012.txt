@@ -68,6 +68,7 @@ nennenswert|adj|worth mentioning, significant|Es gab keine **nennenswerten** Pro
 die Nennung|n|mention|Ohne **Nennung** von Namen erzählte sie alles.|Without mentioning names she told everything.|
 # root=suchen | theme=Acciones cotidianas
 suchen|v|to look for, to search|Ich **suche** meine Schlüssel.|I'm looking for my keys.|🔍
+aufsuchen|v|to visit, to consult|Sie sollten einen Arzt **aufsuchen**.|You should see a doctor.|
 versuchen|v|to try|Ich **versuche** es noch einmal.|I'll try again.|
 der Versuch|n|attempt; experiment|Das war ein guter **Versuch**.|That was a good attempt.|
 die Versuchung|n|temptation|Ich konnte der **Versuchung** nicht widerstehen.|I couldn't resist the temptation.|
@@ -98,6 +99,8 @@ die Alternative|n|alternative|Es gibt keine **Alternative**.|There is no alterna
 alternativ|adj|alternative|Er sucht **alternative** Wege.|He's looking for alternative ways.|
 # root=ziehen | theme=Movimiento y viajes
 ziehen|v|to pull; to move (house)|**Zieh** an der Tür, nicht drücken!|Pull the door, don't push!|
+überziehen|v|to put on; to overdraw|Ich habe mein Konto **überzogen**.|I've overdrawn my account.|
+unterziehen|v|to subject (to)|Er musste sich einer Operation **unterziehen**.|He had to undergo an operation.|
 der Einzug|n|moving in; entry|Der **Einzug** ist am Montag.|Moving in is on Monday.|
 der Zug|n|train; draught; move|Der **Zug** fährt um acht ab.|The train leaves at eight.|🚆
 beziehen|v|to cover (bed); to obtain; (sich auf) to refer to|Ich **beziehe** mich auf Ihre E-Mail.|I'm referring to your email.|
@@ -151,6 +154,7 @@ unfreundlich|adj|unfriendly|Der Kellner war **unfreundlich**.|The waiter was unf
 die Freundschaft|n|friendship|Unsere **Freundschaft** ist mir wichtig.|Our friendship is important to me.|
 die Freude|n|joy, pleasure|Es war mir eine **Freude**.|It was a pleasure.|
 freuen|v|(sich) to be glad; (auf) to look forward|Ich **freue** mich auf den Urlaub.|I'm looking forward to the holiday.|😄
+erfreuen|v|to delight, to please|Die Blumen **erfreuen** die Gäste.|The flowers delight the guests.|
 erfreut|adj|pleased|Ich bin sehr **erfreut**, Sie kennenzulernen.|I'm very pleased to meet you.|
 erfreulich|adj|pleasing, welcome|Das ist eine **erfreuliche** Nachricht.|That's welcome news.|
 der Friede|n|peace (also: Frieden)|Wir wollen in **Frieden** leben.|We want to live in peace.|☮️

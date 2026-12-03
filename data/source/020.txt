@@ -116,6 +116,7 @@ die Regelung|n|regulation, arrangement|Es gibt eine neue **Regelung**.|There's a
 in der Regel|adv|as a rule, usually|**In der Regel** arbeite ich bis fünf.|As a rule I work until five.|
 # root=Tod | theme=Cuerpo y salud
 der Tod|n|death|Der **Tod** seines Vaters traf ihn schwer.|His father's death hit him hard.|💀
+der Todesfall|n|death|Wegen eines **Todesfalls** ist das Geschäft geschlossen.|The shop is closed due to a death.|
 tot|adj|dead|Die Pflanze ist **tot**.|The plant is dead.|
 töten|v|to kill|Der Löwe **tötet** eine Gazelle.|The lion kills a gazelle.|
 tödlich|adj|fatal, deadly|Der Unfall war **tödlich**.|The accident was fatal.|

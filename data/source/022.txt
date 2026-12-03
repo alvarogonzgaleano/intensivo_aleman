@@ -1,6 +1,7 @@
 #- schliesslich, ausschliesslich, einschliesslich, erfahrungsgemäss, Erfahrun, kraus, draus, ca, To, afd, ok, CDU, Ach, na, scheissen, scheiss, Lernen, Gelernte, gelernt, erlernt, Ford, Oxford, punkten, Königsberg, verdient, Rolling, Contro, Controller, trollen, Troll, ängsten, Gangster, elfmeterschiessen, Höhenmet, gestohlen, angestellt, Angestellter
 # root=fahren | theme=Movimiento y viajes
 fahren|v|to go, to drive, to ride|Wir **fahren** morgen nach Berlin.|We're going to Berlin tomorrow.|🚗
+vorfahren|v|to drive up; to drive ahead|Das Taxi **fährt** vor dem Hotel **vor**.|The taxi pulls up in front of the hotel.|
 die Fahrt|n|journey, drive, ride|Die **Fahrt** dauert zwei Stunden.|The journey takes two hours.|
 die Hinfahrt|n|outward journey|Die **Hinfahrt** dauert drei Stunden.|The outward journey takes three hours.|
 der Fahrer|n|driver|Der **Fahrer** hat sich verfahren.|The driver got lost.|

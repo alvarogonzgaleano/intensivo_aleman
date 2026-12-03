@@ -90,11 +90,11 @@ immerhin|adv|at least, after all|Wir haben verloren, aber **immerhin** ein Tor g
 nimmer|adv|never (more)|Er kommt **nimmer** zurück.|He'll never come back.|
 # root=neu | theme=Cualidades y descripciones
 neu|adj|new|Ich habe ein **neues** Handy.|I have a new mobile phone.|✨
+erneuerbar|adj|renewable|Wir setzen auf **erneuerbare** Energien.|We rely on renewable energy.|
 neulich|adv|recently, the other day|Ich habe sie **neulich** im Supermarkt getroffen.|I met her in the supermarket the other day.|
 erneut|adv|again, once more|Der Zug hat **erneut** Verspätung.|The train is delayed again.|
 erneuern|v|to renew, to replace|Wir müssen das Dach **erneuern**.|We have to renew the roof.|
 die Erneuerung|n|renewal|Die **Erneuerung** der Brücke dauert ein Jahr.|The renewal of the bridge takes a year.|
-erneuerbar|adj|renewable|Wir setzen auf **erneuerbare** Energien.|We are relying on renewable energies.|♻️
 die Neuigkeit|n|news, novelty|Ich habe eine tolle **Neuigkeit** für dich!|I've got great news for you!|
 neugierig|adj|curious, nosy|Sei nicht so **neugierig**!|Don't be so nosy!|🧐
 die Neugier|n|curiosity|Aus **Neugier** habe ich die Tür geöffnet.|I opened the door out of curiosity.|

@@ -49,6 +49,7 @@ verwickeln|v|to involve, to entangle|Er war in einen Unfall **verwickelt**.|He w
 abwickeln|v|to handle, to process|Wir **wickeln** die Bestellung schnell **ab**.|We process the order quickly.|
 # root=schließen | theme=Acciones cotidianas
 schließen|v|to close, to shut|Bitte **schließen** Sie die Tür.|Please close the door.|🔒
+der Ausschluss|n|exclusion|Die Sitzung findet unter **Ausschluss** der Öffentlichkeit statt.|The meeting is held behind closed doors.|
 verschlossen|adj|locked; reserved|Die Tür ist **verschlossen**.|The door is locked.|
 schließlich|adv|finally; after all|**Schließlich** hat er doch zugestimmt.|In the end he agreed after all.|
 ausschließlich|adv|exclusively, solely|Er isst **ausschließlich** Gemüse.|He eats only vegetables.|

@@ -42,6 +42,8 @@ die Auflage|n|edition, print run; condition|Das Buch hat eine hohe **Auflage**.|
 die Vorlage|n|template, model; draft|Ich nutze eine **Vorlage** für den Brief.|I'm using a template for the letter.|
 die Beilage|n|side dish; supplement|Als **Beilage** gibt es Reis.|There's rice as a side dish.|🍚
 legen|v|to lay, to put (flat)|**Leg** das Handy auf den Tisch.|Put the phone on the table.|
+einlegen|v|to insert; to lodge|Er hat Widerspruch **eingelegt**.|He lodged an objection.|
+auflegen|v|to hang up; to put on|Sie hat einfach **aufgelegt**.|She just hung up.|
 auslegen|v|to interpret; to lay out|Man kann das Gesetz unterschiedlich **auslegen**.|The law can be interpreted differently.|
 die Auslegung|n|interpretation|Das ist eine Frage der **Auslegung**.|That's a matter of interpretation.|
 # root=fliegen | theme=Movimiento y viajes
