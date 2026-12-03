@@ -1,0 +1,761 @@
+# Day 13 usage notes
+@ familie
+u: Feminine noun "family". "Familie haben" = to have children; "in der Familie liegen" = to run in the family.
+e: Haben Sie Familie? | Do you have children?
+e: Das liegt in der Familie. | It runs in the family.
+@ familienstand
+u: Masculine noun "marital status" (on forms: ledig, verheiratet, geschieden, verwitwet).
+e: Familienstand: ledig. | Marital status: single.
+e: Der Familienstand spielt für die Steuer eine Rolle. | Marital status matters for tax.
+@ familiaer
+u: Adjective "family-related; familiar, informal, homely".
+e: Aus familiären Gründen kann ich nicht kommen. | I can't come for family reasons.
+e: Das Hotel ist klein und familiär. | The hotel is small and homely.
+@ familienmitglied
+u: Neuter noun "family member".
+e: Der Hund ist ein Familienmitglied. | The dog is one of the family.
+e: Nur Familienmitglieder dürfen rein. | Only family members are allowed in.
+@ familienunternehmen
+u: Neuter noun "family business".
+e: Das Familienunternehmen gibt es seit 1890. | The family business has existed since 1890.
+e: Er arbeitet im Familienunternehmen seines Vaters. | He works in his father's family business.
+@ verschieden
+u: Adjective "different, various". "Verschieden sein" = to differ.
+e: Die Geschwister sind sehr verschieden. | The siblings are very different.
+e: Es gibt verschiedene Möglichkeiten. | There are various options.
+@ meinungsverschiedenheit
+u: Feminine noun "difference of opinion, disagreement".
+e: Es gab Meinungsverschiedenheiten im Team. | There were disagreements in the team.
+e: Wegen einer Meinungsverschiedenheit kündigte er. | He resigned over a disagreement.
+@ scheiden
+u: Irregular verb (schied, geschieden) "to separate, to part"; "sich scheiden lassen" = to get divorced.
+e: Hier scheiden sich die Geister. | Opinions are divided on this.
+e: Er will sich scheiden lassen. | He wants a divorce.
+@ scheidung
+u: Feminine noun "divorce". "Die Scheidung einreichen" = to file for divorce.
+e: Sie hat die Scheidung eingereicht. | She has filed for divorce.
+e: Die Scheidung war teuer. | The divorce was expensive.
+@ geschieden
+u: Adjective "divorced".
+e: Er ist seit drei Jahren geschieden. | He's been divorced for three years.
+e: Sie ist eine geschiedene Frau. | She's a divorced woman.
+@ entscheiden
+u: Inseparable irregular verb "to decide"; "sich entscheiden für/gegen" = to decide on/against.
+e: Ich habe mich für das blaue Kleid entschieden. | I've decided on the blue dress.
+e: Das Los entscheidet. | It will be decided by lot.
+@ entscheidung
+u: Feminine noun "decision". "Eine Entscheidung treffen" = to make a decision.
+e: Wir müssen eine Entscheidung treffen. | We have to make a decision.
+e: Die Entscheidung fiel um Mitternacht. | The decision was made at midnight.
+@ entscheidend
+u: Adjective "decisive, crucial".
+e: Die nächsten Tage sind entscheidend. | The next few days are crucial.
+e: Er schoss das entscheidende Tor. | He scored the decisive goal.
+@ bescheid
+u: Masculine noun "notification, (official) decision". "Bescheid sagen/geben" = to let know; "Bescheid wissen" = to know, to be informed.
+e: Weißt du schon Bescheid? | Have you heard?
+e: Der Bescheid vom Amt ist da. | The decision from the authority has arrived.
+@ bescheiden
+u: Adjective "modest, humble; meagre".
+e: Sie leben in bescheidenen Verhältnissen. | They live in modest circumstances.
+e: Das Ergebnis war eher bescheiden. | The result was rather poor.
+@ ausscheiden
+u: Separable irregular verb with sein "to be eliminated, to drop out; to leave (a job)"; with haben "to excrete".
+e: Er scheidet Ende des Jahres aus der Firma aus. | He's leaving the company at the end of the year.
+e: Diese Möglichkeit scheidet aus. | That option is ruled out.
+@ abschied
+u: Masculine noun "farewell, goodbye, parting". "Abschied nehmen von" = to say goodbye to.
+e: Zum Abschied gab sie ihm einen Kuss. | She gave him a goodbye kiss.
+e: Wir nehmen Abschied von einem Freund. | We're saying goodbye to a friend.
+@ verabschieden
+u: Inseparable verb "sich verabschieden von" = to say goodbye to; "verabschieden" = to pass (a law); to see off.
+e: Das Gesetz wurde gestern verabschiedet. | The law was passed yesterday.
+e: Er ging, ohne sich zu verabschieden. | He left without saying goodbye.
+@ hand
+u: Feminine noun "hand" (plural Hände). "Zur Hand" = at hand; "aus erster Hand" = first-hand; "Hand in Hand" = hand in hand.
+e: Ich habe es aus erster Hand. | I've got it first-hand.
+e: Hast du einen Stift zur Hand? | Have you got a pen handy?
+@ handvoll
+u: Feminine noun "handful" (also eine Hand voll).
+e: Eine Handvoll Nüsse ist ein guter Snack. | A handful of nuts is a good snack.
+e: Nur eine Handvoll Menschen weiß davon. | Only a handful of people know about it.
+@ handhaben
+u: Inseparable regular verb "to handle, to manage, to operate" (also handhabbar).
+e: Wie handhabt ihr das in eurer Firma? | How do you handle that in your company?
+e: Die Kamera ist einfach zu handhaben. | The camera is easy to use.
+@ handeln
+u: Regular verb "to act, to take action; to trade (mit = in); to haggle; handeln von = to be about"; "es handelt sich um" = it's about, it concerns.
+e: Worum handelt es sich? | What's it about?
+e: Der Film handelt von einer Familie. | The film is about a family.
+@ handlung
+u: Feminine noun "plot (story); action, act".
+e: Er ist für seine Handlungen verantwortlich. | He's responsible for his actions.
+e: Die Handlung spielt in Wien. | The plot is set in Vienna.
+@ handel
+u: Masculine noun "trade, commerce; retail; deal". "Im Handel" = in the shops.
+e: Das Produkt ist bald im Handel erhältlich. | The product will soon be available in shops.
+e: Er treibt Handel mit Antiquitäten. | He trades in antiques.
+@ haendler
+u: Masculine noun "dealer, trader, retailer" (feminine Händlerin).
+e: Ich habe das Auto beim Händler gekauft. | I bought the car from a dealer.
+e: Die Händler bauen den Markt auf. | The traders are setting up the market.
+@ behandeln
+u: Inseparable verb "to treat (patient, person); to deal with (topic)".
+e: Er hat mich wie ein Kind behandelt. | He treated me like a child.
+e: Das Buch behandelt die Geschichte Roms. | The book deals with the history of Rome.
+@ behandlung
+u: Feminine noun "treatment".
+e: Er ist in ärztlicher Behandlung. | He's receiving medical treatment.
+e: Ich erwarte eine faire Behandlung. | I expect fair treatment.
+@ verhandeln
+u: Inseparable verb "to negotiate (über + accusative); to try (a case in court)".
+e: Der Fall wird nächste Woche verhandelt. | The case will be heard next week.
+e: Darüber lässt sich verhandeln. | That's negotiable.
+@ verhandlung
+u: Feminine noun "negotiation; (court) hearing, trial".
+e: Die Verhandlung wurde vertagt. | The hearing was adjourned.
+e: Nach langen Verhandlungen gab es eine Einigung. | After long negotiations there was an agreement.
+@ vorhanden
+u: Adjective "available, existing, present" (predicative).
+e: Im Hotel ist ein Pool vorhanden. | The hotel has a pool.
+e: Die nötigen Mittel sind nicht vorhanden. | The necessary funds aren't available.
+@ anhand
+u: Preposition with the genitive "on the basis of, by means of, using".
+e: Anhand eines Beispiels erkläre ich das. | I'll explain it using an example.
+e: Die Polizei identifizierte ihn anhand von Fotos. | Police identified him from photos.
+@ handy
+u: Neuter noun "mobile phone, cell phone". A pseudo-anglicism: in English "handy" means praktisch.
+e: Mach bitte dein Handy aus. | Please switch off your phone.
+e: Ich habe dir eine Nachricht aufs Handy geschickt. | I sent a message to your phone.
+@ handbuch
+u: Neuter noun "manual, handbook".
+e: Im Handbuch steht, wie man es installiert. | The manual says how to install it.
+e: Das Handbuch ist nur auf Englisch. | The manual is only in English.
+@ handschuh
+u: Masculine noun "glove".
+e: Ich habe einen Handschuh verloren. | I've lost a glove.
+e: Der Arzt trägt Handschuhe. | The doctor is wearing gloves.
+@ handtasche
+u: Feminine noun "handbag, purse".
+e: Ihre Handtasche wurde gestohlen. | Her handbag was stolen.
+e: Die Handtasche passt zu den Schuhen. | The handbag matches the shoes.
+@ handtuch
+u: Neuter noun "towel". "Das Handtuch werfen" = to throw in the towel.
+e: Nach drei Jahren warf er das Handtuch. | After three years he threw in the towel.
+e: Die Handtücher hängen im Bad. | The towels are hanging in the bathroom.
+@ handschrift
+u: Feminine noun "handwriting; manuscript".
+e: Sie hat eine schöne Handschrift. | She has beautiful handwriting.
+e: Der Film trägt die Handschrift des Regisseurs. | The film bears the director's signature style.
+@ handlich
+u: Adjective "handy, easy to handle, compact".
+e: Der Schirm ist leicht und handlich. | The umbrella is light and compact.
+e: Wir brauchen ein handliches Format. | We need a handy format.
+@ einzelhandel
+u: Masculine noun "retail trade".
+e: Sie arbeitet im Einzelhandel. | She works in retail.
+e: Der Einzelhandel meldet steigende Umsätze. | Retail reports rising sales.
+@ handelskammer
+u: Feminine noun "chamber of commerce" (often IHK = Industrie- und Handelskammer).
+e: Die Prüfung findet bei der Handelskammer statt. | The exam takes place at the chamber of commerce.
+e: Er ist Mitglied der Handelskammer. | He's a member of the chamber of commerce.
+@ vorderhand
+u: Adverb "for the time being, for now" (formal).
+e: Vorderhand bleiben wir hier. | For the time being we're staying here.
+e: Das Problem ist vorderhand gelöst. | The problem is solved for now.
+@ monat
+u: Masculine noun "month". "Im Monat" / "pro Monat" = a month; "nächsten Monat" = next month.
+e: Ich verdiene 3000 Euro im Monat. | I earn 3,000 euros a month.
+e: Sie ist im achten Monat schwanger. | She's eight months pregnant.
+@ monatlich
+u: Adjective/adverb "monthly".
+e: Die monatlichen Kosten sind hoch. | The monthly costs are high.
+e: Wir treffen uns monatlich. | We meet monthly.
+@ mond
+u: Masculine noun "moon". "Hinter dem Mond leben" = to be behind the times.
+e: Heute ist Vollmond. | There's a full moon today.
+e: Du lebst wohl hinter dem Mond! | You must be living under a rock!
+@ minute
+u: Feminine noun "minute". "In letzter Minute" = at the last minute.
+e: Er kam in letzter Minute. | He arrived at the last minute.
+e: Hast du eine Minute Zeit? | Have you got a minute?
+@ minutenlang
+u: Adjective/adverb "for (several) minutes".
+e: Das Publikum klatschte minutenlang. | The audience applauded for minutes.
+e: Nach minutenlangem Warten ging die Tür auf. | After waiting for several minutes the door opened.
+@ sekunde
+u: Feminine noun "second".
+e: Er war nur eine Sekunde abgelenkt. | He was distracted for just a second.
+e: Sie gewann mit zwei Sekunden Vorsprung. | She won by two seconds.
+@ laufen
+u: Irregular verb with sein (lief, gelaufen; läuft) "to run; to walk (colloquial); to work, to function; to be on (film, TV)". "Wie läuft's?" = how's it going?
+e: Wie läuft's bei der Arbeit? | How's work going?
+e: Wir sind zum Bahnhof gelaufen. | We walked to the station.
+@ durchlaufen
+u: Inseparable irregular verb "to go through, to pass through (stages)"; separable durchlaufen = to run through.
+e: Er hat alle Abteilungen durchlaufen. | He's been through every department.
+e: Die Bewerbung durchläuft mehrere Stufen. | The application goes through several stages.
+@ laufzeit
+u: Feminine noun "term, duration (contract, loan); running time (film)".
+e: Der Kredit hat eine Laufzeit von zehn Jahren. | The loan has a term of ten years.
+e: Der Film hat eine Laufzeit von 120 Minuten. | The film has a running time of 120 minutes.
+@ lauf
+u: Masculine noun "run, race; course; barrel (gun)". "Im Lauf(e) der Zeit" = in the course of time.
+e: Im Laufe des Tages wird es wärmer. | It'll get warmer during the day.
+e: Er gewann den Lauf über 100 Meter. | He won the 100-metre race.
+@ laeufer
+u: Masculine noun "runner; bishop (chess); rug".
+e: Der Läufer überquerte als Erster die Ziellinie. | The runner crossed the finish line first.
+e: Im Flur liegt ein langer Läufer. | There's a long runner rug in the hall.
+@ ablaufen
+u: Separable irregular verb with sein "to expire; to go, to proceed; to drain away".
+e: Wie ist das Gespräch abgelaufen? | How did the conversation go?
+e: Das Wasser läuft nicht ab. | The water isn't draining.
+@ ablauf
+u: Masculine noun "process, procedure, course (of events); expiry; drain".
+e: Nach Ablauf der Frist ist es zu spät. | Once the deadline has passed it's too late.
+e: Der Ablauf der Feier ist geplant. | The schedule for the celebration is planned.
+@ auslaufen
+u: Separable irregular verb with sein "to leak, to run out; to expire; to set sail; to be phased out".
+e: Das Schiff läuft morgen aus. | The ship sets sail tomorrow.
+e: Das Modell läuft aus. | The model is being discontinued.
+@ einlaufen
+u: Separable irregular verb with sein "to shrink (clothes); to come in, to arrive (train, ship); to run in".
+e: Der Zug läuft auf Gleis 3 ein. | The train is arriving at platform 3.
+e: Die Spieler laufen ins Stadion ein. | The players are coming out into the stadium.
+@ umlaufen
+u: Separable irregular verb with sein "to circulate"; inseparable umlaufen = to run around (something).
+e: Im Büro läuft ein Brief um. | A letter is going round the office.
+e: Die Erde umläuft die Sonne. | The earth orbits the sun.
+@ umlauf
+u: Masculine noun "circulation; rotation". "In Umlauf bringen" = to put into circulation.
+e: Wer hat das Gerücht in Umlauf gebracht? | Who started the rumour?
+e: Falschgeld ist im Umlauf. | Counterfeit money is in circulation.
+@ weglaufen
+u: Separable irregular verb with sein "to run away" (vor + dative = from).
+e: Du kannst nicht vor deinen Problemen weglaufen. | You can't run away from your problems.
+e: Als Kind ist er von zu Hause weggelaufen. | As a child he ran away from home.
+@ gelaeufig
+u: Adjective "common, familiar, current; fluent".
+e: Das ist eine geläufige Redewendung. | That's a common saying.
+e: Er spricht geläufig Englisch. | He speaks fluent English.
+@ anlauf
+u: Masculine noun "run-up; attempt, start". "Anlauf nehmen" = to take a run-up.
+e: Er nahm Anlauf und sprang. | He took a run-up and jumped.
+e: Beim ersten Anlauf hat es nicht geklappt. | It didn't work the first time.
+@ anlaufstelle
+u: Feminine noun "point of contact, first port of call, drop-in centre".
+e: Die Beratungsstelle ist eine Anlaufstelle für Jugendliche. | The advice centre is a drop-in centre for young people.
+e: Wer ist hier die richtige Anlaufstelle? | Who's the right person to contact here?
+@ auflauf
+u: Masculine noun "bake, casserole, gratin (food); crowd, gathering".
+e: Der Nudelauflauf ist im Ofen. | The pasta bake is in the oven.
+e: Vor dem Rathaus gab es einen Auflauf. | A crowd gathered outside the town hall.
+@ wettlauf
+u: Masculine noun "race".
+e: Die Kinder machen einen Wettlauf zum Baum. | The children are racing to the tree.
+e: Der Wettlauf ins All begann 1957. | The space race began in 1957.
+@ platz
+u: Masculine noun "place, space, room; seat; square (town)". "Platz nehmen" = to take a seat; "Platz machen" = to make room.
+e: Bitte nehmen Sie Platz. | Please take a seat.
+e: Wir haben keinen Platz für ein Sofa. | We don't have room for a sofa.
+@ parkplatz
+u: Masculine noun "parking space; car park".
+e: Der Parkplatz ist nur für Kunden. | The car park is for customers only.
+e: Er sucht seit zehn Minuten einen Parkplatz. | He's been looking for a parking space for ten minutes.
+@ marktplatz
+u: Masculine noun "market square, marketplace".
+e: Samstags ist Markt auf dem Marktplatz. | There's a market on the square on Saturdays.
+e: Wir treffen uns am Marktplatz. | We'll meet at the market square.
+@ sitzplatz
+u: Masculine noun "seat".
+e: Ich habe einen Sitzplatz reserviert. | I've reserved a seat.
+e: Das Stadion hat 50.000 Sitzplätze. | The stadium has 50,000 seats.
+@ schauplatz
+u: Masculine noun "scene, setting, location (of events)".
+e: Die Stadt war Schauplatz einer Schlacht. | The town was the scene of a battle.
+e: Die Polizei sperrte den Schauplatz des Verbrechens ab. | The police cordoned off the crime scene.
+@ flugplatz
+u: Masculine noun "airfield, (small) airport".
+e: Am Wochenende fliegen wir vom Flugplatz aus. | At the weekend we fly from the airfield.
+e: Der Flugplatz liegt außerhalb der Stadt. | The airfield is outside the town.
+@ campingplatz
+u: Masculine noun "campsite".
+e: Der Campingplatz liegt direkt am See. | The campsite is right by the lake.
+e: Im August ist der Campingplatz voll. | The campsite is full in August.
+@ sportplatz
+u: Masculine noun "sports ground, playing field".
+e: Das Training ist auf dem Sportplatz. | Training is on the sports ground.
+e: Neben der Schule gibt es einen Sportplatz. | There's a playing field next to the school.
+@ platzen
+u: Regular verb with sein "to burst, to explode; to fall through (deal)". "Vor Wut platzen" = to be bursting with anger.
+e: Der Deal ist geplatzt. | The deal fell through.
+e: Mir ist der Reifen geplatzt. | My tyre burst.
+@ platzieren
+u: Regular verb "to place, to position"; sich platzieren = to be placed (in a race).
+e: Er platzierte den Ball ins Tor. | He placed the ball in the goal.
+e: Die Werbung ist gut platziert. | The ad is well positioned.
+@ platzierung
+u: Feminine noun "placing, ranking; position".
+e: Die Platzierung im Supermarkt ist wichtig. | Product placement in the supermarket is important.
+e: Mit dieser Platzierung ist er zufrieden. | He's happy with this ranking.
+@ plaetzchen
+u: Neuter noun "biscuit, cookie (esp. at Christmas); little spot".
+e: Möchtest du ein Plätzchen? | Would you like a biscuit?
+e: Wir haben ein schönes Plätzchen am Fluss gefunden. | We found a lovely spot by the river.
+@ thema
+u: Neuter noun "topic, subject, theme" (plural Themen). "Das ist kein Thema" = that's not an issue.
+e: Das ist für mich kein Thema. | That's not an issue for me.
+e: Zum Thema Urlaub: Wann fahren wir? | On the subject of holidays: when are we going?
+@ thematik
+u: Feminine noun "subject matter, topic, issues" (formal).
+e: Er beschäftigt sich mit der Thematik seit Jahren. | He's been dealing with the subject for years.
+e: Die Thematik ist für Kinder zu schwer. | The subject matter is too difficult for children.
+@ thematisieren
+u: Regular verb "to address, to raise, to make a topic of".
+e: Das Problem wurde in der Sitzung thematisiert. | The problem was raised at the meeting.
+e: Der Roman thematisiert die Einsamkeit. | The novel addresses loneliness.
+@ thematisch
+u: Adjective/adverb "thematic(ally), in terms of subject".
+e: Thematisch passt das nicht zusammen. | That doesn't fit together in terms of subject.
+e: Die Ausstellung hat einen thematischen Schwerpunkt. | The exhibition has a thematic focus.
+@ sprechen
+u: Irregular verb (sprach, gesprochen; spricht) "to speak, to talk"; "sprechen mit" = to talk to; "sprechen über/von" = to talk about.
+e: Kann ich bitte Herrn Lang sprechen? | Can I speak to Mr Lang, please?
+e: Wir sprechen später darüber. | We'll talk about it later.
+@ ansprechend
+u: Adjective "appealing, attractive, pleasing".
+e: Das Essen ist ansprechend angerichtet. | The food is attractively presented.
+e: Die Wohnung ist hell und ansprechend. | The flat is bright and appealing.
+@ ansprache
+u: Feminine noun "speech, address".
+e: Der Bürgermeister hielt eine kurze Ansprache. | The mayor gave a short speech.
+e: Die Ansprache wurde im Fernsehen gezeigt. | The address was shown on TV.
+@ sprecherin
+u: Feminine noun "(female) spokesperson; speaker; announcer".
+e: Die Sprecherin der Firma bestätigte die Meldung. | The company's spokeswoman confirmed the report.
+e: Sie ist Sprecherin bei den Nachrichten. | She's a newsreader.
+@ sprache
+u: Feminine noun "language; speech". "Zur Sprache bringen" = to raise (a topic); "die Sprache verschlagen" = to leave speechless.
+e: Das hat mir die Sprache verschlagen. | That left me speechless.
+e: Sie brachte das Thema zur Sprache. | She brought the subject up.
+@ sprachlich
+u: Adjective/adverb "linguistic(ally), in terms of language".
+e: Sprachlich ist der Text perfekt. | Linguistically the text is perfect.
+e: Er hat sprachliche Probleme. | He has language problems.
+@ sprachlos
+u: Adjective "speechless".
+e: Sie war vor Überraschung sprachlos. | She was speechless with surprise.
+e: Da bin ich sprachlos. | I'm lost for words.
+@ spruch
+u: Masculine noun "saying, motto, slogan; (smart) remark".
+e: Lass deine dummen Sprüche! | Cut out the stupid remarks!
+e: Auf seinem T-Shirt steht ein lustiger Spruch. | There's a funny slogan on his T-shirt.
+@ entsprechen
+u: Inseparable irregular verb "to correspond to, to match, to meet (expectations)" + dative.
+e: Das Hotel entsprach nicht unseren Erwartungen. | The hotel didn't meet our expectations.
+e: Ein Euro entspricht etwa einem Dollar. | One euro is roughly equivalent to a dollar.
+@ entsprechend
+u: Adjective "corresponding, appropriate"; adverb "accordingly"; preposition + dative "in accordance with".
+e: Die Kleidung sollte dem Wetter entsprechend sein. | Clothing should suit the weather.
+e: Die Preise sind entsprechend hoch. | Prices are correspondingly high.
+@ dementsprechend
+u: Adverb "accordingly, correspondingly".
+e: Es war ein harter Tag, dementsprechend müde bin ich. | It was a hard day, so I'm tired.
+e: Er hat viel gelernt und dementsprechend gut abgeschnitten. | He studied a lot and did well accordingly.
+@ versprechen
+u: Inseparable irregular verb "to promise"; sich versprechen = to make a slip of the tongue; "sich etwas versprechen von" = to expect from.
+e: Entschuldigung, ich habe mich versprochen. | Sorry, I misspoke.
+e: Was versprichst du dir davon? | What do you expect to get out of it?
+@ versprechen-noun
+u: Neuter noun "promise". "Ein Versprechen geben/halten/brechen" = to make/keep/break a promise.
+e: Er hat sein Versprechen gebrochen. | He broke his promise.
+e: Das ist ein leeres Versprechen. | That's an empty promise.
+@ vielversprechend
+u: Adjective "promising".
+e: Er ist ein vielversprechender junger Spieler. | He's a promising young player.
+e: Die ersten Ergebnisse sind vielversprechend. | The first results are promising.
+@ aussprechen
+u: Separable irregular verb "to pronounce; to express (thanks, opinion)"; sich aussprechen = to talk things out; "sich aussprechen für" = to come out in favour of.
+e: Wir müssen uns mal aussprechen. | We need to have a proper talk.
+e: Ich spreche Ihnen mein Beileid aus. | I offer you my condolences.
+@ aussprache
+u: Feminine noun "pronunciation; (frank) discussion".
+e: Die Aussprache im Deutschen ist nicht so schwer. | German pronunciation isn't that hard.
+e: Nach der Aussprache war alles wieder gut. | After talking it through everything was fine again.
+@ ansprechen
+u: Separable irregular verb "to speak to, to address; to raise (a topic); to appeal to".
+e: Das Bild spricht mich sehr an. | The picture really appeals to me.
+e: Ich werde das Problem morgen ansprechen. | I'll raise the issue tomorrow.
+@ ansprechpartner
+u: Masculine noun "contact person, point of contact" (feminine Ansprechpartnerin).
+e: Frau Klein ist Ihre Ansprechpartnerin. | Ms Klein is your contact person.
+e: Bei Fragen ist er der richtige Ansprechpartner. | He's the person to contact with questions.
+@ besprechen
+u: Inseparable irregular verb "to discuss, to talk over" (transitive, no über); "etwas mit jemandem besprechen".
+e: Ich bespreche das mit meinem Mann. | I'll discuss it with my husband.
+e: Wir haben den Plan ausführlich besprochen. | We discussed the plan in detail.
+@ besprechung
+u: Feminine noun "meeting, discussion; review (book, film)".
+e: Die Besprechung beginnt um zehn. | The meeting starts at ten.
+e: Die Besprechung des Buches war positiv. | The book's review was positive.
+@ absprechen
+u: Separable irregular verb "to agree on, to arrange; to deny (dative person + accusative: to deny someone something)".
+e: Wir haben uns abgesprochen. | We coordinated with each other.
+e: Man kann ihm das Talent nicht absprechen. | You can't deny he has talent.
+@ absprache
+u: Feminine noun "agreement, arrangement". "Nach Absprache" = by arrangement.
+e: Termine nach Absprache. | Appointments by arrangement.
+e: Ohne Absprache geht das nicht. | That won't work without agreement.
+@ sprecher
+u: Masculine noun "spokesman, spokesperson; speaker; narrator".
+e: Der Sprecher der Regierung gab eine Erklärung ab. | The government spokesman issued a statement.
+e: Er ist ein Sprecher dieser Sprache. | He's a speaker of this language.
+@ lautsprecher
+u: Masculine noun "loudspeaker, speaker".
+e: Über Lautsprecher wurde eine Durchsage gemacht. | An announcement was made over the loudspeaker.
+e: Die Lautsprecher sind zu leise. | The speakers are too quiet.
+@ anspruch
+u: Masculine noun "claim, right, entitlement (auf + accusative); standard, demand". "In Anspruch nehmen" = to use, to take up.
+e: Die Arbeit nimmt viel Zeit in Anspruch. | The work takes up a lot of time.
+e: Er hat hohe Ansprüche. | He has high standards.
+@ anspruchsvoll
+u: Adjective "demanding, challenging; discerning, sophisticated".
+e: Sie ist eine anspruchsvolle Kundin. | She's a demanding customer.
+e: Das Buch ist anspruchsvoll. | The book is challenging.
+@ einspruch
+u: Masculine noun "objection, appeal". "Einspruch erheben/einlegen" = to object, to appeal.
+e: Einspruch, Euer Ehren! | Objection, Your Honour!
+e: Gegen den Bescheid kann man Einspruch einlegen. | You can appeal against the decision.
+@ fremdsprache
+u: Feminine noun "foreign language".
+e: Englisch ist die erste Fremdsprache in der Schule. | English is the first foreign language at school.
+e: Eine Fremdsprache lernt man nicht in einem Monat. | You don't learn a foreign language in a month.
+@ muttersprache
+u: Feminine noun "mother tongue, native language".
+e: Sie spricht Deutsch wie ihre Muttersprache. | She speaks German like a native.
+e: Was ist deine Muttersprache? | What's your native language?
+@ sprechstunde
+u: Feminine noun "office hours, surgery hours, consultation hours".
+e: Der Professor hat dienstags Sprechstunde. | The professor has office hours on Tuesdays.
+e: Ich gehe morgen in die Sprechstunde. | I'm going to the surgery tomorrow.
+@ gespraech
+u: Neuter noun "conversation, talk; (phone) call". "Im Gespräch sein" = to be under discussion.
+e: Er ist als neuer Trainer im Gespräch. | He's being talked about as the new coach.
+e: Ich habe ein Gespräch für Sie auf Leitung zwei. | I have a call for you on line two.
+@ gespraechspartner
+u: Masculine noun "interlocutor, person one is talking to, discussion partner".
+e: Sie ist eine interessante Gesprächspartnerin. | She's interesting to talk to.
+e: Er sucht einen Gesprächspartner zum Deutschüben. | He's looking for a conversation partner to practise German.
+@ vorstellungsgespraech
+u: Neuter noun "job interview".
+e: Wie war dein Vorstellungsgespräch? | How was your job interview?
+e: Zum Vorstellungsgespräch zieht er einen Anzug an. | He's wearing a suit for the job interview.
+@ gespraechig
+u: Adjective "talkative, chatty".
+e: Nach dem Wein wurde er gesprächig. | After the wine he became talkative.
+e: Sie ist nicht sehr gesprächig. | She's not very chatty.
+@ stimmen
+u: Regular verb "to be right, to be true; to vote (für/gegen); to tune (instrument)". "Stimmt so!" = keep the change.
+e: Das macht 9,50 Euro. – Stimmt so! | That's 9.50 euros. – Keep the change!
+e: Ich habe für ihn gestimmt. | I voted for him.
+@ stimme
+u: Feminine noun "voice; vote".
+e: Er hat meine Stimme bekommen. | He got my vote.
+e: Ich habe meine Stimme verloren. | I've lost my voice.
+@ stimmung
+u: Feminine noun "mood, atmosphere". "In Stimmung sein" = to be in the mood.
+e: Ich bin nicht in Stimmung zum Feiern. | I'm not in the mood for celebrating.
+e: Die Stimmung im Team ist schlecht. | The mood in the team is bad.
+@ zustimmen
+u: Separable verb "to agree (with), to consent (to)" + dative.
+e: Dem Vorschlag kann ich nicht zustimmen. | I can't agree to the proposal.
+e: Die Mehrheit hat zugestimmt. | The majority agreed.
+@ zustimmung
+u: Feminine noun "approval, consent, agreement".
+e: Der Plan fand breite Zustimmung. | The plan met with broad approval.
+e: Ohne meine Zustimmung darfst du das nicht. | You can't do that without my consent.
+@ abstimmen
+u: Separable verb "to vote (über + accusative = on); to coordinate (auf + accusative / mit)".
+e: Die Termine sind gut aufeinander abgestimmt. | The dates are well coordinated.
+e: Wir stimmen per Handzeichen ab. | We'll vote by a show of hands.
+@ abstimmung
+u: Feminine noun "vote, ballot; coordination".
+e: Die Abstimmung ergab eine klare Mehrheit. | The vote produced a clear majority.
+e: Es fehlt an Abstimmung zwischen den Teams. | There's a lack of coordination between the teams.
+@ einstimmig
+u: Adjective/adverb "unanimous(ly)".
+e: Sie wurde einstimmig gewählt. | She was elected unanimously.
+e: Es war eine einstimmige Entscheidung. | It was a unanimous decision.
+@ uebereinstimmen
+u: Separable verb "to agree, to match, to correspond" (mit + dative).
+e: Ich stimme mit dir völlig überein. | I completely agree with you.
+e: Die Unterschrift stimmt nicht überein. | The signature doesn't match.
+@ uebereinstimmung
+u: Feminine noun "agreement, correspondence, conformity". "In Übereinstimmung mit" = in accordance with.
+e: Wir handeln in Übereinstimmung mit dem Gesetz. | We act in accordance with the law.
+e: Es gibt große Übereinstimmungen zwischen den Texten. | There are major similarities between the texts.
+@ bestimmen
+u: Inseparable verb "to determine, to decide, to define; to be in charge"; "bestimmt für" = intended for.
+e: Der Brief ist für dich bestimmt. | The letter is meant for you.
+e: Das Wetter bestimmt unsere Pläne. | The weather determines our plans.
+@ bestimmt
+u: Adverb "certainly, definitely, for sure"; adjective "certain, particular, specific; definite (article)".
+e: Hast du einen bestimmten Wunsch? | Do you have a particular wish?
+e: Das hat er bestimmt vergessen. | He's definitely forgotten.
+@ bestimmung
+u: Feminine noun "regulation, provision; destination, purpose; determination".
+e: Die Bestimmung des Alters ist schwierig. | Determining the age is difficult.
+e: Das Paket erreichte seine Bestimmung. | The parcel reached its destination.
+@ unbestimmt
+u: Adjective "indefinite, uncertain, vague".
+e: Die Wahl ist auf unbestimmte Zeit verschoben. | The election has been postponed indefinitely.
+e: Ich habe ein unbestimmtes Gefühl. | I have a vague feeling.
+@ selbstbestimmung
+u: Feminine noun "self-determination".
+e: Jeder hat ein Recht auf Selbstbestimmung. | Everyone has a right to self-determination.
+e: Selbstbestimmung im Alter ist wichtig. | Independence in old age is important.
+@ stimmt
+u: Third person of stimmen used as an interjection "right, true, that's correct". "Stimmt's?" = right?
+e: Du bist Lehrerin, stimmt's? | You're a teacher, right?
+e: Stimmt genau! | Exactly right!
+@ verstimmt
+u: Adjective "out of tune; upset, annoyed; upset (stomach)".
+e: Sie war wegen der Absage verstimmt. | She was annoyed about the cancellation.
+e: Ich habe einen verstimmten Magen. | I have an upset stomach.
+@ nennen
+u: Mixed verb (nannte, genannt) "to call, to name; to mention". "Man nennt ihn ..." = they call him ...
+e: Kannst du mir ein Beispiel nennen? | Can you give me an example?
+e: Alle nennen ihn „Chef“. | Everyone calls him "boss".
+@ benennen
+u: Inseparable mixed verb "to name (nach = after); to name, to nominate".
+e: Benennen Sie bitte einen Zeugen. | Please name a witness.
+e: Das Kind wurde nach dem Opa benannt. | The child was named after its grandfather.
+@ umbenennen
+u: Separable mixed verb "to rename".
+e: Die Datei muss umbenannt werden. | The file needs to be renamed.
+e: Der Platz wurde 1990 umbenannt. | The square was renamed in 1990.
+@ ernennen
+u: Inseparable mixed verb "to appoint" (zu + dative = as).
+e: Er wurde zum Direktor ernannt. | He was appointed director.
+e: Die Regierung ernennt einen neuen Botschafter. | The government appoints a new ambassador.
+@ ernennung
+u: Feminine noun "appointment (to a post)".
+e: Die Ernennung der Ministerin war eine Überraschung. | The minister's appointment was a surprise.
+e: Herzlichen Glückwunsch zur Ernennung! | Congratulations on your appointment!
+@ nennenswert
+u: Adjective "worth mentioning, significant, appreciable" (often negated).
+e: Der Schaden ist nicht nennenswert. | The damage isn't significant.
+e: Es gab keine nennenswerten Änderungen. | There were no changes worth mentioning.
+@ nennung
+u: Feminine noun "mention, naming".
+e: Er bat um die Nennung seines Namens. | He asked for his name to be mentioned.
+e: Die Nennung der Quelle ist Pflicht. | Citing the source is compulsory.
+@ heissen
+u: Irregular verb (hieß, geheißen) "to be called; to mean"; "es heißt, dass" = it is said that; "das heißt" (d. h.) = that is.
+e: Was heißt das auf Deutsch? | What's that in German?
+e: Es heißt, er sei reich. | It's said he's rich.
+@ verheissen
+u: Inseparable irregular verb "to promise, to augur" (literary).
+e: Das verheißt nichts Gutes. | That doesn't bode well.
+e: Das gelobte Land wurde ihnen verheißen. | The Promised Land was promised to them.
+@ sache
+u: Feminine noun "thing, matter, affair"; plural Sachen = things, belongings. "Zur Sache kommen" = to get to the point; "Das ist deine Sache" = that's your business.
+e: Komm zur Sache! | Get to the point!
+e: Das ist nicht meine Sache. | That's none of my business.
+@ sachlich
+u: Adjective/adverb "objective, factual, matter-of-fact".
+e: Die Diskussion war sachlich. | The discussion was objective.
+e: Er hat einen sachlichen Fehler gemacht. | He made a factual error.
+@ sachverhalt
+u: Masculine noun "facts (of the matter), circumstances".
+e: Bitte schildern Sie den Sachverhalt. | Please describe the facts.
+e: Der Sachverhalt ist kompliziert. | The facts are complicated.
+@ sachverstaendig
+u: Adjective "expert, competent"; der/die Sachverständige = expert (witness).
+e: Ein Sachverständiger prüft den Schaden. | An expert is assessing the damage.
+e: Sie hat sich sachverständig beraten lassen. | She got expert advice.
+@ ursache
+u: Feminine noun "cause, reason". "Keine Ursache!" = don't mention it.
+e: Danke! – Keine Ursache! | Thanks! – Don't mention it!
+e: Die Polizei sucht nach der Ursache des Unfalls. | The police are looking for the cause of the accident.
+@ verursachen
+u: Inseparable verb "to cause".
+e: Wer hat den Unfall verursacht? | Who caused the accident?
+e: Das verursacht hohe Kosten. | That causes high costs.
+@ tatsache
+u: Feminine noun "fact". "Tatsache ist, dass ..." = the fact is that ...; "vor vollendete Tatsachen stellen" = to present with a fait accompli.
+e: Tatsache ist, dass wir kein Geld haben. | The fact is we have no money.
+e: Er stellte uns vor vollendete Tatsachen. | He presented us with a fait accompli.
+@ tatsaechlich
+u: Adjective/adverb "actual(ly), real(ly), in fact".
+e: Das ist tatsächlich passiert. | That really happened.
+e: Die tatsächlichen Kosten sind höher. | The actual costs are higher.
+@ hauptsache
+u: Feminine noun "main thing". "Hauptsache, ..." = the main thing is ...
+e: Hauptsache, wir sind zusammen. | The main thing is that we're together.
+e: Das ist die Hauptsache. | That's the main thing.
+@ hauptsaechlich
+u: Adverb/adjective "mainly, chiefly, primarily".
+e: Hauptsächlich geht es um Geld. | It's mainly about money.
+e: Das ist der hauptsächliche Grund. | That's the main reason.
+@ missachten
+u: Inseparable verb "to disregard, to ignore, to disobey".
+e: Er missachtete die rote Ampel. | He ignored the red light.
+e: Sie fühlt sich von ihm missachtet. | She feels disregarded by him.
+@ gern
+u: Adverb "gladly, with pleasure": verb + gern = to like doing. "Gern geschehen" = you're welcome; comparative lieber, superlative am liebsten.
+e: Danke! – Gern geschehen. | Thanks! – You're welcome.
+e: Ich hätte gern ein Bier. | I'd like a beer.
+@ gerne
+u: Adverb "gladly, with pleasure" (= gern, slightly softer).
+e: Ich helfe dir gerne. | I'm happy to help you.
+e: Gerne doch! | My pleasure!
+@ ungern
+u: Adverb "reluctantly, unwillingly": verb + ungern = to dislike doing.
+e: Ich gebe es ungern zu, aber du hast recht. | I hate to admit it, but you're right.
+e: Er leiht ungern Geld aus. | He doesn't like lending money.
+@ helfen
+u: Irregular verb (half, geholfen; hilft) "to help" + dative. "Helfen bei" = to help with; "Es hilft nichts" = there's no use.
+e: Kann ich Ihnen helfen? | Can I help you?
+e: Er hilft mir beim Umzug. | He's helping me move.
+@ hilfsmittel
+u: Neuter noun "aid, aid device, tool".
+e: Bei der Prüfung sind keine Hilfsmittel erlaubt. | No aids are allowed in the exam.
+e: Der Rollstuhl ist ein wichtiges Hilfsmittel. | The wheelchair is an important aid.
+@ hilfe
+u: Feminine noun "help, aid, assistance". "Hilfe!" = help!; "mit Hilfe von" (mithilfe) = with the help of; "Erste Hilfe" = first aid.
+e: Hilfe! Ich kann nicht schwimmen! | Help! I can't swim!
+e: Er leistete Erste Hilfe. | He gave first aid.
+@ helfer
+u: Masculine noun "helper, assistant, volunteer".
+e: Wir suchen freiwillige Helfer für das Fest. | We're looking for volunteers for the festival.
+e: Das Handy ist ein praktischer Helfer im Alltag. | The phone is a handy helper in everyday life.
+@ hilfreich
+u: Adjective "helpful".
+e: Das ist ein hilfreicher Hinweis. | That's a helpful tip.
+e: Es wäre hilfreich, wenn du anrufst. | It would help if you called.
+@ hilflos
+u: Adjective "helpless".
+e: Ich fühlte mich völlig hilflos. | I felt completely helpless.
+e: Er sah hilflos zu. | He watched helplessly.
+@ hilfsbereit
+u: Adjective "helpful, willing to help, obliging".
+e: Er ist immer freundlich und hilfsbereit. | He's always friendly and helpful.
+e: Die hilfsbereite Dame zeigte mir den Weg. | The helpful lady showed me the way.
+@ verhelfen
+u: Inseparable irregular verb "verhelfen zu" = to help (someone) to get/achieve (dative person).
+e: Er hat ihr zu einem Job verholfen. | He helped her get a job.
+e: Der Film verhalf ihm zum Durchbruch. | The film gave him his breakthrough.
+@ weiterhelfen
+u: Separable irregular verb "to help (further), to be of help" + dative.
+e: Das hilft mir nicht weiter. | That doesn't help me.
+e: Vielleicht kann Ihnen mein Kollege weiterhelfen. | Maybe my colleague can help you.
+@ mithelfen
+u: Separable irregular verb "to help (out), to lend a hand".
+e: Die Kinder helfen im Haushalt mit. | The children help out with the housework.
+e: Kannst du beim Kochen mithelfen? | Can you help with the cooking?
+@ aushilfe
+u: Feminine noun "temporary help, temp; casual worker".
+e: Wir suchen eine Aushilfe für Samstag. | We're looking for temporary help for Saturday.
+e: Er jobbt als Aushilfe im Lager. | He temps in the warehouse.
+@ herr
+u: Masculine noun (n-declension: dem/den Herrn) "Mr; gentleman; lord, master". "Sehr geehrte Damen und Herren" = Dear Sir or Madam.
+e: Sehr geehrte Damen und Herren, ... | Dear Sir or Madam, ...
+e: Der Herr am Tisch drei möchte zahlen. | The gentleman at table three would like to pay.
+@ herrlich
+u: Adjective "wonderful, marvellous, glorious".
+e: Der Kuchen schmeckt herrlich. | The cake tastes wonderful.
+e: Wir hatten einen herrlichen Urlaub. | We had a marvellous holiday.
+@ herrschen
+u: Regular verb "to rule, to reign; to prevail, to exist (conditions)".
+e: Hier herrscht Ordnung. | Order prevails here.
+e: Der König herrschte 30 Jahre lang. | The king reigned for 30 years.
+@ herrschaft
+u: Feminine noun "rule, reign, power; control". "Meine Herrschaften!" = ladies and gentlemen!
+e: Er verlor die Herrschaft über das Auto. | He lost control of the car.
+e: Unter seiner Herrschaft blühte das Land. | The country flourished under his rule.
+@ herrscher
+u: Masculine noun "ruler, sovereign".
+e: Der Herrscher ließ ein Schloss bauen. | The ruler had a palace built.
+e: Sie war eine kluge Herrscherin. | She was a wise ruler.
+@ beherrschen
+u: Inseparable verb "to master, to have a command of; to control, to dominate"; sich beherrschen = to control oneself.
+e: Beherrsch dich! | Control yourself!
+e: Die Firma beherrscht den Markt. | The company dominates the market.
+@ vorherrschend
+u: Adjective "predominant, prevailing".
+e: Die vorherrschende Farbe ist Blau. | The predominant colour is blue.
+e: Westwind ist hier vorherrschend. | The prevailing wind here is westerly.
+@ herrin
+u: Feminine noun "mistress (of a house, an animal), lady".
+e: Sie ist die Herrin des Hauses. | She's the lady of the house.
+e: Die Katze wartet auf ihre Herrin. | The cat is waiting for its owner.
+@ bauherr
+u: Masculine noun "client (in construction), builder-owner, developer".
+e: Der Bauherr trägt die Kosten. | The client bears the costs.
+e: Die Stadt ist Bauherr der neuen Schule. | The town is commissioning the new school.
+@ gelten
+u: Irregular verb (galt, gegolten; gilt) "to be valid, to apply; to be considered (als = as)"; "Das gilt nicht!" = that doesn't count!
+e: Er gilt als bester Koch der Stadt. | He's considered the best chef in town.
+e: Das gilt auch für dich! | That goes for you too!
+@ geltend
+u: Adjective "valid, applicable, current". "Geltend machen" = to assert, to claim.
+e: Er hat Ansprüche geltend gemacht. | He asserted his claims.
+e: Die geltenden Regeln sind streng. | The current rules are strict.
+@ geltung
+u: Feminine noun "validity; prestige, effect". "Zur Geltung kommen/bringen" = to show off to advantage.
+e: Das Kleid bringt ihre Figur zur Geltung. | The dress shows off her figure.
+e: Das Gesetz hat noch Geltung. | The law is still valid.
+@ vergeltung
+u: Feminine noun "retaliation, revenge, retribution".
+e: Als Vergeltung wurden Sanktionen verhängt. | Sanctions were imposed in retaliation.
+e: Er fürchtet die Vergeltung. | He fears retribution.
+@ unentgeltlich
+u: Adjective/adverb "free of charge, unpaid" (formal).
+e: Die Beratung ist unentgeltlich. | The advice is free of charge.
+e: Er hilft unentgeltlich im Verein. | He helps at the club without pay.
+@ entgelt
+u: Neuter noun "payment, remuneration, fee" (formal).
+e: Das Entgelt wird monatlich überwiesen. | The fee is transferred monthly.
+e: Er arbeitet ohne Entgelt. | He works without pay.
+@ besonders
+u: Adverb "especially, particularly". "Nicht besonders" = not particularly.
+e: Wie war der Film? – Nicht besonders. | How was the film? – Nothing special.
+e: Besonders im Winter ist es hier schön. | It's particularly nice here in winter.
+@ besonder
+u: Adjective "special, particular" (always declined). "Im Besonderen" = in particular; "nichts Besonderes" = nothing special.
+e: Es war nichts Besonderes. | It was nothing special.
+e: Haben Sie besondere Wünsche? | Do you have any special requests?
+@ insbesondere
+u: Adverb "in particular, especially" (formal).
+e: Insbesondere Kinder sind gefährdet. | Children in particular are at risk.
+e: Das gilt insbesondere für Raucher. | That applies especially to smokers.
+@ besonderheit
+u: Feminine noun "special feature, peculiarity".
+e: Eine Besonderheit der Region ist der Wein. | A special feature of the region is its wine.
+e: Jede Sprache hat ihre Besonderheiten. | Every language has its peculiarities.
+@ neben
+u: Two-way preposition "next to, beside" (dative = location, accusative = direction); also "besides, apart from" (dative).
+e: Stell den Stuhl neben das Fenster. | Put the chair next to the window.
+e: Neben dem Job studiert er. | Besides his job he's studying.
+@ daneben
+u: Adverb "next to it, beside it; besides; off target". "Daneben sein" = to be out of line.
+e: Der Schuss ging daneben. | The shot missed.
+e: Sein Kommentar war total daneben. | His comment was totally out of line.
+@ nebenan
+u: Adverb "next door".
+e: Er wohnt gleich nebenan. | He lives right next door.
+e: Im Zimmer nebenan schläft das Baby. | The baby is sleeping in the room next door.
+@ nebeneinander
+u: Adverb "next to each other, side by side".
+e: Die Häuser stehen dicht nebeneinander. | The houses stand close together.
+e: Zwei Systeme existieren nebeneinander. | Two systems coexist.
+@ nebenher
+u: Adverb "on the side, at the same time, in addition".
+e: Nebenher läuft der Fernseher. | The TV's on in the background.
+e: Er verdient nebenher etwas Geld. | He earns some money on the side.
+@ nebenjob
+u: Masculine noun "side job, part-time job".
+e: Viele Studenten haben einen Nebenjob. | Many students have a part-time job.
+e: Mit dem Nebenjob zahlt er die Miete. | He pays the rent with his side job.
