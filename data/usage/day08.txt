@@ -720,3 +720,7 @@ e: Es gibt eine gerichtliche Anordnung. | There's a court order.
 u: Feminine noun "guideline, directive".
 e: Halten Sie sich an die Richtlinien. | Follow the guidelines.
 e: Die neue EU-Richtlinie betrifft alle Händler. | The new EU directive affects all retailers.
+@ aushalten
+u: Separable irregular verb (hielt aus, ausgehalten; hält aus) "to bear, to endure, to stand". Often with können: "Ich halte es nicht mehr aus" = I can't stand it any more.
+e: Ich halte es nicht mehr aus! | I can't take it any more!
+e: Die Brücke hält viel Gewicht aus. | The bridge can take a lot of weight.
