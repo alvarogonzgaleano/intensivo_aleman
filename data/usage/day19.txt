@@ -1,0 +1,729 @@
+# Day 19 usage notes
+@ sterben
+u: Irregular verb with sein (starb, gestorben; stirbt) "to die"; "sterben an" + dative = to die of.
+e: Er ist an Krebs gestorben. | He died of cancer.
+e: Ich sterbe vor Hunger! | I'm starving!
+@ sterblich
+u: Adjective "mortal".
+e: Sterbliche Überreste wurden gefunden. | Mortal remains were found.
+e: Auch Helden sind sterblich. | Even heroes are mortal.
+@ sterben-noun
+u: Neuter noun "dying, death"; "im Sterben liegen" = to be dying.
+e: Sein Vater liegt im Sterben. | His father is dying.
+e: Das Sterben der Wälder macht Sorgen. | The dying of the forests is worrying.
+@ aussterben
+u: Separable irregular verb with sein "to die out, to become extinct".
+e: Viele Tierarten sind vom Aussterben bedroht. | Many species are threatened with extinction.
+e: Der Dialekt stirbt langsam aus. | The dialect is slowly dying out.
+@ unsterblich
+u: Adjective "immortal"; "unsterblich verliebt" = madly in love.
+e: Die Seele ist unsterblich. | The soul is immortal.
+e: Mit diesem Lied wurde er unsterblich. | This song made him immortal.
+@ versterben
+u: Inseparable irregular verb with sein "to pass away, to die" (formal; usually only in the perfect: verstorben).
+e: Ihr Mann ist vor zwei Jahren verstorben. | Her husband passed away two years ago.
+e: Der Verstorbene wurde am Freitag beerdigt. | The deceased was buried on Friday.
+@ wohnen
+u: Regular verb "to live, to reside (at an address)". Compare leben (to be alive, to live in general).
+e: Ich wohne im dritten Stock. | I live on the third floor.
+e: Sie wohnt bei ihren Eltern. | She lives with her parents.
+@ wohnung
+u: Feminine noun "flat, apartment; dwelling".
+e: Wir suchen eine größere Wohnung. | We're looking for a bigger flat.
+e: Die Wohnung liegt zentral. | The flat is centrally located.
+@ wohnungsbau
+u: Masculine noun "housing construction".
+e: Der soziale Wohnungsbau soll gefördert werden. | Social housing construction is to be promoted.
+e: Im Wohnungsbau fehlen Fachkräfte. | There's a shortage of skilled workers in housing construction.
+@ einwohner
+u: Masculine noun "inhabitant, resident" (feminine Einwohnerin).
+e: Wie viele Einwohner hat Berlin? | How many inhabitants does Berlin have?
+e: Die Einwohner wurden evakuiert. | The residents were evacuated.
+@ bewohner
+u: Masculine noun "occupant, resident, inhabitant (of a house, area)".
+e: Die Bewohner des Heims feiern ein Fest. | The residents of the home are having a party.
+e: Der Bewohner der Wohnung ist im Urlaub. | The occupant of the flat is on holiday.
+@ bewohnen
+u: Inseparable verb "to inhabit, to occupy, to live in" (transitive).
+e: Die Insel ist nicht bewohnt. | The island is uninhabited.
+e: Sie bewohnen das Erdgeschoss. | They occupy the ground floor.
+@ anwohner
+u: Masculine noun "local resident (of a street)".
+e: Parken nur für Anwohner. | Residents' parking only.
+e: Die Anwohner protestieren gegen die neue Straße. | Local residents are protesting against the new road.
+@ mitbewohner
+u: Masculine noun "flatmate, roommate" (feminine Mitbewohnerin).
+e: Ich suche einen neuen Mitbewohner. | I'm looking for a new flatmate.
+e: Meine Mitbewohnerin ist sehr ordentlich. | My flatmate is very tidy.
+@ gewohnt
+u: Adjective "usual, customary"; "etwas gewohnt sein" = to be used to something (accusative).
+e: Sie ist harte Arbeit gewohnt. | She's used to hard work.
+e: Wir treffen uns zur gewohnten Zeit. | We'll meet at the usual time.
+@ ungewohnt
+u: Adjective "unfamiliar, unusual, not used to".
+e: Die neue Brille ist noch ungewohnt. | The new glasses still feel strange.
+e: Es ist ungewohnt still hier. | It's unusually quiet here.
+@ gewoehnen
+u: Inseparable verb "sich gewöhnen an" + accusative = to get used to.
+e: Man gewöhnt sich an alles. | You get used to anything.
+e: Hast du dich an die neue Arbeit gewöhnt? | Have you got used to the new job?
+@ gewohnheit
+u: Feminine noun "habit, custom". "Aus Gewohnheit" = out of habit.
+e: Aus Gewohnheit stehe ich früh auf. | I get up early out of habit.
+e: Er hat die Gewohnheit, laut zu denken. | He has a habit of thinking aloud.
+@ gewoehnlich
+u: Adjective/adverb "usual(ly), ordinary; common, vulgar". "Für gewöhnlich" = usually.
+e: Für gewöhnlich esse ich um sieben. | I usually eat at seven.
+e: Er ist ein ganz gewöhnlicher Mensch. | He's a perfectly ordinary person.
+@ ungewoehnlich
+u: Adjective/adverb "unusual, uncommon; unusually".
+e: Es ist ungewöhnlich warm für März. | It's unusually warm for March.
+e: Das ist ein ungewöhnliches Hobby. | That's an unusual hobby.
+@ wohnzimmer
+u: Neuter noun "living room, lounge".
+e: Das Wohnzimmer hat einen Balkon. | The living room has a balcony.
+e: Der Fernseher steht im Wohnzimmer. | The TV is in the living room.
+@ wohnort
+u: Masculine noun "place of residence, hometown".
+e: Mein Wohnort ist Köln. | I live in Cologne.
+e: Er hat seinen Wohnort gewechselt. | He moved to a different town.
+@ wohnheim
+u: Neuter noun "hall of residence, dormitory, hostel".
+e: Das Wohnheim ist nah an der Uni. | The hall of residence is close to the university.
+e: Im Wohnheim teilen sich alle eine Küche. | Everyone shares a kitchen in the dorm.
+@ wohngemeinschaft
+u: Feminine noun "shared flat, flat share" (abbreviation WG).
+e: In unserer WG wohnen vier Leute. | Four people live in our flat share.
+e: Ein Zimmer in einer Wohngemeinschaft ist günstiger. | A room in a shared flat is cheaper.
+@ haeufig
+u: Adjective/adverb "frequent(ly), often" (= oft).
+e: Das ist ein häufiger Fehler. | That's a common mistake.
+e: Er ist häufig krank. | He's frequently ill.
+@ haeufigkeit
+u: Feminine noun "frequency".
+e: Die Häufigkeit der Stürme nimmt zu. | The frequency of storms is increasing.
+e: Die Wörter sind nach Häufigkeit sortiert. | The words are sorted by frequency.
+@ haufen
+u: Masculine noun "heap, pile; lot (colloquial)". "Ein Haufen Arbeit" = loads of work; "über den Haufen werfen" = to upset (plans).
+e: Ich habe einen Haufen Arbeit. | I've got loads of work.
+e: Das wirft unsere Pläne über den Haufen. | That upsets our plans.
+@ haeufen
+u: Regular verb "to pile up"; sich häufen = to increase, to pile up, to become more frequent.
+e: In letzter Zeit häufen sich die Unfälle. | Accidents have become more frequent lately.
+e: Er häufte Essen auf seinen Teller. | He piled food onto his plate.
+@ januar
+u: Masculine noun "January" (Austria: Jänner). "Im Januar" = in January.
+e: Am ersten Januar ist Neujahr. | New Year's Day is on the first of January.
+e: Der Kurs beginnt Anfang Januar. | The course starts at the beginning of January.
+@ februar
+u: Masculine noun "February".
+e: Im Februar ist Karneval. | Carnival is in February.
+e: Sie hat am 14. Februar Geburtstag. | Her birthday is on the 14th of February.
+@ maerz
+u: Masculine noun "March".
+e: Ende März stellen wir die Uhren um. | At the end of March we change the clocks.
+e: Das Wetter im März ist unbeständig. | The weather in March is changeable.
+@ april
+u: Masculine noun "April". "In den April schicken" = to play an April Fool's joke on.
+e: Am 1. April schickt man Leute in den April. | On 1 April people play April Fool's jokes.
+e: April, April, der macht, was er will. | April weather does whatever it likes.
+@ mai
+u: Masculine noun "May". "Der Erste Mai" = May Day (public holiday).
+e: Am 1. Mai ist Feiertag. | 1 May is a public holiday.
+e: Im Mai blühen die Bäume. | The trees blossom in May.
+@ juni
+u: Masculine noun "June" (sometimes "Juno" when spoken to avoid confusion with Juli).
+e: Im Juni sind die Tage am längsten. | The days are longest in June.
+e: Wir heiraten im Juni. | We're getting married in June.
+@ juli
+u: Masculine noun "July" (sometimes "Julei" when spoken).
+e: Die Sommerferien beginnen im Juli. | The summer holidays start in July.
+e: Ende Juli fahren wir weg. | We're going away at the end of July.
+@ august
+u: Masculine noun "August".
+e: Mitte August ist es oft am heißesten. | It's often hottest in mid-August.
+e: Der Kurs endet im August. | The course ends in August.
+@ september
+u: Masculine noun "September".
+e: Im September wird es kühler. | It gets cooler in September.
+e: Er ist im September geboren. | He was born in September.
+@ oktober
+u: Masculine noun "October".
+e: Das Oktoberfest beginnt im September. | Oktoberfest begins in September.
+e: Am 3. Oktober ist Tag der Deutschen Einheit. | 3 October is German Unity Day.
+@ november
+u: Masculine noun "November".
+e: Im November wird es früh dunkel. | It gets dark early in November.
+e: Die Wahl ist am 5. November. | The election is on 5 November.
+@ dezember
+u: Masculine noun "December".
+e: Der Dezember ist der letzte Monat des Jahres. | December is the last month of the year.
+e: Am 31. Dezember ist Silvester. | 31 December is New Year's Eve.
+@ ziemlich
+u: Adverb "quite, rather, fairly, pretty".
+e: Der Film war ziemlich gut. | The film was pretty good.
+e: Ich bin ziemlich sicher. | I'm fairly sure.
+@ steigen
+u: Irregular verb with sein (stieg, gestiegen) "to climb, to rise, to go up; to get (in/out)": in den Bus steigen.
+e: Die Temperatur ist auf 30 Grad gestiegen. | The temperature has risen to 30 degrees.
+e: Er stieg auf den Berg. | He climbed the mountain.
+@ ausstieg
+u: Masculine noun "exit (door); withdrawal, phasing out (aus + dative)".
+e: Der Ausstieg aus der Atomkraft ist abgeschlossen. | The nuclear phase-out is complete.
+e: Der Ausstieg ist vorne. | The exit is at the front.
+@ aufsteiger
+u: Masculine noun "newly promoted team; social climber".
+e: Der Aufsteiger hat den Meister geschlagen. | The newly promoted team beat the champions.
+e: Er ist ein sozialer Aufsteiger. | He's a social climber.
+@ ansteigen
+u: Separable irregular verb with sein "to rise, to increase; to slope up".
+e: Die Zahl der Fälle ist stark angestiegen. | The number of cases has risen sharply.
+e: Der Weg steigt steil an. | The path climbs steeply.
+@ einsteigen
+u: Separable irregular verb with sein "to get in/on (vehicle); to get into, to join (business)".
+e: Steig ein, ich fahr dich nach Hause! | Get in, I'll drive you home!
+e: Sie ist in das Familienunternehmen eingestiegen. | She joined the family business.
+@ aussteigen
+u: Separable irregular verb with sein "to get out/off (vehicle); to drop out, to quit".
+e: Er ist aus dem Projekt ausgestiegen. | He dropped out of the project.
+e: Alle aussteigen, bitte! | Everybody off, please!
+@ umsteigen
+u: Separable irregular verb with sein "to change (trains, buses); to switch (auf + accusative)".
+e: Ich bin auf ein Elektroauto umgestiegen. | I've switched to an electric car.
+e: Wo muss ich umsteigen? | Where do I have to change?
+@ aufsteigen
+u: Separable irregular verb with sein "to rise, to ascend; to get on (bike, horse); to be promoted".
+e: Er ist zum Abteilungsleiter aufgestiegen. | He's been promoted to head of department.
+e: Rauch stieg auf. | Smoke rose.
+@ aufstieg
+u: Masculine noun "climb, ascent; rise, promotion".
+e: Sein Aufstieg in der Firma war schnell. | His rise in the company was rapid.
+e: Der Verein feiert den Aufstieg. | The club is celebrating promotion.
+@ abstieg
+u: Masculine noun "descent; decline; relegation (sport)".
+e: Der Abstieg vom Berg dauert zwei Stunden. | The descent from the mountain takes two hours.
+e: Der soziale Abstieg macht vielen Angst. | Many people fear social decline.
+@ absteigen
+u: Separable irregular verb with sein "to get off (bike, horse); to be relegated; to stay (at a hotel)".
+e: Wir sind in einem kleinen Hotel abgestiegen. | We stayed at a small hotel.
+e: Bitte vom Fahrrad absteigen! | Please dismount from your bike!
+@ einstieg
+u: Masculine noun "entrance, way in (vehicle); entry, start (into a topic, career)".
+e: Das Buch ist ein guter Einstieg ins Thema. | The book is a good introduction to the subject.
+e: Der Einstieg in den Beruf war schwer. | Getting started in the profession was hard.
+@ anstieg
+u: Masculine noun "rise, increase; ascent".
+e: Der Anstieg der Mieten ist dramatisch. | The rise in rents is dramatic.
+e: Nach dem steilen Anstieg brauchten wir eine Pause. | After the steep climb we needed a break.
+@ steigend
+u: Adjective "rising, increasing".
+e: Die Nachfrage ist steigend. | Demand is rising.
+e: Mit steigendem Alter wird man vorsichtiger. | You get more cautious as you get older.
+@ steigern
+u: Regular verb "to increase, to raise, to boost"; sich steigern = to improve, to increase; to compare (adjectives).
+e: Der Spieler hat sich im zweiten Spiel gesteigert. | The player improved in the second game.
+e: Wie steigert man „gut“? | What are the comparative forms of "gut"?
+@ steigerung
+u: Feminine noun "increase, rise; comparison (grammar)".
+e: Wir erwarten eine Steigerung der Produktion. | We expect an increase in production.
+e: Die Steigerung von „gut“ ist „besser“. | The comparative of "gut" is "besser".
+@ versteigern
+u: Inseparable verb "to auction (off)".
+e: Die Uhr wird im Internet versteigert. | The watch is being auctioned online.
+e: Sie versteigern alte Möbel für einen guten Zweck. | They're auctioning old furniture for charity.
+@ wert
+u: Masculine noun "value, worth"; plural Werte = values (moral); "Wert legen auf" = to attach importance to.
+e: Ich lege großen Wert auf Pünktlichkeit. | I attach great importance to punctuality.
+e: Ehrlichkeit ist ein wichtiger Wert. | Honesty is an important value.
+@ wert-adj
+u: Adjective (predicative) "worth" + accusative or genitive: "Das ist es nicht wert" = it's not worth it; "eine Reise wert" = worth a trip.
+e: Der Ärger ist es nicht wert. | It's not worth the trouble.
+e: Die Stadt ist eine Reise wert. | The town is worth a visit.
+@ werten
+u: Regular verb "to assess, to rate, to judge; to count (a goal)".
+e: Das Tor wurde nicht gewertet. | The goal was disallowed.
+e: Ich werte das als gutes Zeichen. | I take that as a good sign.
+@ wertung
+u: Feminine noun "rating, assessment, score; standings".
+e: Sie liegt in der Gesamtwertung auf Platz zwei. | She's second in the overall standings.
+e: Ich will keine Wertung abgeben. | I don't want to make a judgement.
+@ bewerten
+u: Inseparable verb "to assess, to evaluate, to rate, to grade".
+e: Die Lehrerin bewertet die Aufsätze. | The teacher grades the essays.
+e: Bitte bewerten Sie unseren Service. | Please rate our service.
+@ bewertung
+u: Feminine noun "assessment, evaluation, rating, review".
+e: Ich habe eine Bewertung geschrieben. | I've written a review.
+e: Die Bewertung der Leistung ist fair. | The assessment of the performance is fair.
+@ auswerten
+u: Separable verb "to evaluate, to analyse (data, results)".
+e: Die Umfrage wird gerade ausgewertet. | The survey is being analysed.
+e: Die Polizei wertet die Videos aus. | The police are analysing the videos.
+@ auswertung
+u: Feminine noun "evaluation, analysis".
+e: Die Auswertung der Daten zeigt einen Trend. | The analysis of the data shows a trend.
+e: Nach der Auswertung entscheiden wir. | We'll decide after the evaluation.
+@ bemerkenswert
+u: Adjective "remarkable, noteworthy".
+e: Es ist bemerkenswert, wie schnell sie lernt. | It's remarkable how fast she learns.
+e: Er hat einen bemerkenswerten Lebenslauf. | He has a remarkable CV.
+@ empfehlenswert
+u: Adjective "recommendable, advisable".
+e: Das Restaurant ist sehr empfehlenswert. | The restaurant is highly recommended.
+e: Es ist empfehlenswert, früh zu buchen. | It's advisable to book early.
+@ stellenwert
+u: Masculine noun "importance, status, significance".
+e: Sport hat bei uns einen hohen Stellenwert. | Sport is very important to us.
+e: Der Stellenwert der Familie hat sich verändert. | The status of the family has changed.
+@ wertschaetzung
+u: Feminine noun "appreciation, esteem, respect".
+e: Als Zeichen der Wertschätzung bekam sie Blumen. | She got flowers as a token of appreciation.
+e: Mitarbeiter wünschen sich mehr Wertschätzung. | Employees want more appreciation.
+@ wertlos
+u: Adjective "worthless".
+e: Die Aktien sind jetzt wertlos. | The shares are now worthless.
+e: Er fühlt sich wertlos. | He feels worthless.
+@ aufwerten
+u: Separable verb "to upgrade, to enhance; to revalue (currency)".
+e: Der neue Park wertet das Viertel auf. | The new park enhances the neighbourhood.
+e: Die Währung wurde aufgewertet. | The currency was revalued.
+@ mehrwert
+u: Masculine noun "added value".
+e: Das Produkt bietet einen echten Mehrwert. | The product offers real added value.
+e: Welchen Mehrwert hat das für den Kunden? | What added value does that have for the customer?
+@ mehrwertsteuer
+u: Feminine noun "value-added tax, VAT" (abbreviation MwSt.).
+e: Alle Preise inklusive Mehrwertsteuer. | All prices include VAT.
+e: Auf Lebensmittel gibt es weniger Mehrwertsteuer. | There's less VAT on food.
+@ projekt
+u: Neuter noun "project".
+e: Wir arbeiten an einem neuen Projekt. | We're working on a new project.
+e: Das Projekt wurde gestoppt. | The project was stopped.
+@ projektleiter
+u: Masculine noun "project manager/leader" (feminine Projektleiterin).
+e: Die Projektleiterin hat das Budget im Blick. | The project manager keeps an eye on the budget.
+e: Er wurde zum Projektleiter befördert. | He was promoted to project manager.
+@ forschungsprojekt
+u: Neuter noun "research project".
+e: Das Forschungsprojekt wird von der EU finanziert. | The research project is funded by the EU.
+e: Er arbeitet an einem Forschungsprojekt über Bienen. | He's working on a research project on bees.
+@ projektion
+u: Feminine noun "projection".
+e: Die Projektion der Zahlen ist zu optimistisch. | The projection of the figures is too optimistic.
+e: Für die Projektion brauchen wir einen Beamer. | We need a projector for the projection.
+@ kosten
+u: Regular verb "to cost; to taste (= probieren)". "Koste es, was es wolle" = whatever the cost.
+e: Was kostet die Fahrkarte? | How much is the ticket?
+e: Das hat mich viel Zeit gekostet. | That cost me a lot of time.
+@ kosten-noun
+u: Plural noun "costs, expenses". "Auf Kosten von" = at the expense of; "auf seine Kosten kommen" = to get one's money's worth.
+e: Er lebt auf Kosten seiner Eltern. | He lives at his parents' expense.
+e: Bei dem Konzert kamen alle auf ihre Kosten. | Everyone got their money's worth at the concert.
+@ kostenlos
+u: Adjective/adverb "free (of charge)" (= gratis, umsonst).
+e: Die App ist kostenlos. | The app is free.
+e: Kinder fahren kostenlos mit. | Children travel free.
+@ kostbar
+u: Adjective "precious, valuable".
+e: Die Vase ist sehr kostbar. | The vase is very precious.
+e: Jede Minute ist kostbar. | Every minute is precious.
+@ nebenkosten
+u: Plural noun "additional costs, service charges, utilities (rent)".
+e: Die Nebenkosten betragen 200 Euro im Monat. | The utilities are 200 euros a month.
+e: Sind die Nebenkosten in der Miete enthalten? | Are utilities included in the rent?
+@ betriebskosten
+u: Plural noun "operating costs, running costs; service charges (rent)".
+e: Die Betriebskosten des Autos sind niedrig. | The car's running costs are low.
+e: Wir müssen die Betriebskosten senken. | We need to cut operating costs.
+@ kostenguenstig
+u: Adjective/adverb "inexpensive, cost-effective".
+e: Wir produzieren kostengünstig in Asien. | We produce cost-effectively in Asia.
+e: Mit dem Bus kommt man kostengünstig hin. | You can get there cheaply by bus.
+@ kostspielig
+u: Adjective "costly, expensive".
+e: Das ist ein kostspieliges Hobby. | That's an expensive hobby.
+e: Der Fehler war kostspielig. | The mistake was costly.
+@ kost
+u: Feminine noun "food, fare, diet". "Kost und Logis" = board and lodging; "leichte Kost" = light fare.
+e: Er arbeitet für Kost und Logis. | He works for board and lodging.
+e: Der Film ist leichte Kost. | The film is light entertainment.
+@ erinnern
+u: Inseparable verb "to remind (an + accusative = of)"; sich erinnern an + accusative = to remember.
+e: Erinnere mich bitte an den Termin. | Please remind me of the appointment.
+e: Daran kann ich mich nicht erinnern. | I can't remember that.
+@ erinnerung
+u: Feminine noun "memory (a recollection); reminder; souvenir". "Zur Erinnerung an" = in memory of.
+e: Zur Erinnerung schicke ich Ihnen eine Mail. | I'll send you an email as a reminder.
+e: Das Foto ist eine Erinnerung an unseren Urlaub. | The photo is a souvenir of our holiday.
+@ interesse
+u: Neuter noun "interest". "Interesse haben an" + dative = to be interested in.
+e: Hast du Interesse an einem Kinobesuch? | Are you interested in going to the cinema?
+e: Das liegt in deinem eigenen Interesse. | It's in your own interest.
+@ interessant
+u: Adjective "interesting".
+e: Das ist eine interessante Frage. | That's an interesting question.
+e: Ich finde ihn sehr interessant. | I find him very interesting.
+@ interessieren
+u: Regular verb "to interest"; sich interessieren für + accusative = to be interested in.
+e: Das interessiert mich nicht. | I'm not interested.
+e: Wofür interessierst du dich? | What are you interested in?
+@ uninteressant
+u: Adjective "uninteresting, of no interest".
+e: Für mich ist das völlig uninteressant. | That's of no interest to me at all.
+e: Der Vortrag war uninteressant. | The talk was boring.
+@ interessent
+u: Masculine n-noun "interested party, prospective buyer/applicant".
+e: Interessenten melden sich bitte bei mir. | Interested parties please contact me.
+e: Für das Auto gibt es schon einen Interessenten. | There's already a prospective buyer for the car.
+@ chance
+u: Feminine noun "chance, opportunity" (pronounced French-style).
+e: Gib ihm noch eine Chance. | Give him another chance.
+e: Wir haben keine Chance gegen dieses Team. | We don't stand a chance against this team.
+@ ziel
+u: Neuter noun "goal, aim, target; destination; finish line". "Sich ein Ziel setzen" = to set oneself a goal.
+e: Wir haben unser Ziel erreicht. | We've reached our destination.
+e: Sie hat sich ein hohes Ziel gesetzt. | She's set herself a high goal.
+@ zielen
+u: Regular verb "to aim (auf + accusative = at)".
+e: Die Werbung zielt auf junge Leute. | The advertising is aimed at young people.
+e: Er zielte und schoss. | He aimed and fired.
+@ erzielen
+u: Inseparable verb "to achieve, to reach, to score, to obtain".
+e: Sie erzielte das schönste Tor des Spiels. | She scored the best goal of the match.
+e: Wir haben eine Einigung erzielt. | We've reached an agreement.
+@ gezielt
+u: Adjective/adverb "targeted, specific; deliberately".
+e: Die Werbung ist gezielt auf Kinder ausgerichtet. | The ads are specifically aimed at children.
+e: Er stellte gezielte Fragen. | He asked specific questions.
+@ zielsetzung
+u: Feminine noun "objective, goal, target-setting".
+e: Die Zielsetzung des Projekts ist ehrgeizig. | The project's objective is ambitious.
+e: Wir brauchen eine klare Zielsetzung. | We need clear objectives.
+@ blick
+u: Masculine noun "look, glance; view". "Auf den ersten Blick" = at first sight; "einen Blick werfen auf" = to have a look at.
+e: Wirf mal einen Blick auf den Text. | Have a look at the text.
+e: Auf den ersten Blick sieht es einfach aus. | At first glance it looks simple.
+@ blicken
+u: Regular verb "to look, to glance"; "sich blicken lassen" = to show one's face.
+e: Lass dich mal wieder blicken! | Come and see us again sometime!
+e: Er blickte nervös auf die Uhr. | He glanced nervously at his watch.
+@ ueberblick
+u: Masculine noun "overview; view".
+e: Das Buch gibt einen guten Überblick. | The book gives a good overview.
+e: Behalte den Überblick über deine Ausgaben. | Keep track of your spending.
+@ einblick
+u: Masculine noun "insight (in + accusative = into); glimpse".
+e: Das Praktikum gab mir einen Einblick in den Beruf. | The internship gave me an insight into the job.
+e: Er hat Einblick in die Akten. | He has access to the files.
+@ im-hinblick-auf
+u: Prepositional phrase "with regard to, in view of" (+ accusative).
+e: Im Hinblick auf die Prüfung lerne ich jeden Tag. | With the exam in mind I study every day.
+e: Im Hinblick auf die Sicherheit ist das wichtig. | That's important with regard to safety.
+@ anblick
+u: Masculine noun "sight, view (what one sees)".
+e: Beim Anblick des Essens bekam ich Hunger. | The sight of the food made me hungry.
+e: Was für ein schöner Anblick! | What a lovely sight!
+@ ausblick
+u: Masculine noun "view (from a place); outlook, prospect".
+e: Das Zimmer hat einen Ausblick aufs Meer. | The room has a sea view.
+e: Zum Schluss gibt es einen Ausblick auf 2026. | Finally there's an outlook for 2026.
+@ rueckblick
+u: Masculine noun "review, look back, retrospective".
+e: Im Jahresrückblick sieht man die wichtigsten Ereignisse. | The year in review shows the main events.
+e: Ein Rückblick auf die letzten zehn Jahre. | A look back at the last ten years.
+@ blickwinkel
+u: Masculine noun "angle, perspective, point of view".
+e: Betrachte das Problem aus einem anderen Blickwinkel. | Look at the problem from a different angle.
+e: Der Fotograf suchte den besten Blickwinkel. | The photographer looked for the best angle.
+@ erblicken
+u: Inseparable verb "to catch sight of, to spot" (literary). "Das Licht der Welt erblicken" = to be born.
+e: Sie erblickte 1985 das Licht der Welt. | She was born in 1985.
+e: Am Horizont erblickten wir Land. | We caught sight of land on the horizon.
+@ schlagen
+u: Irregular verb (schlug, geschlagen; schlägt) "to hit, to beat, to strike; to whip (cream)"; sich schlagen = to fight.
+e: Die Uhr schlägt zwölf. | The clock strikes twelve.
+e: Schlag die Sahne steif. | Whip the cream until stiff.
+@ schlaegerei
+u: Feminine noun "fight, brawl".
+e: Bei der Schlägerei wurde ein Mann verletzt. | A man was injured in the brawl.
+e: Die Polizei beendete die Schlägerei. | The police broke up the fight.
+@ zerschlagen
+u: Inseparable irregular verb "to smash, to shatter; to break up"; sich zerschlagen = to fall through.
+e: Er zerschlug das Glas. | He smashed the glass.
+e: Unsere Pläne haben sich zerschlagen. | Our plans fell through.
+@ aufschlagen
+u: Separable irregular verb "to open (book, eyes); to crack (egg); to put up (tent); to hit (the ground); to serve (tennis)".
+e: Wir schlagen das Zelt am See auf. | We're pitching the tent by the lake.
+e: Er ist mit dem Kopf aufgeschlagen. | He hit his head.
+@ schlaganfall
+u: Masculine noun "stroke (medical)".
+e: Nach dem Schlaganfall konnte er nicht sprechen. | After the stroke he couldn't speak.
+e: Bluthochdruck erhöht das Risiko eines Schlaganfalls. | High blood pressure increases the risk of stroke.
+@ niederschlagen
+u: Separable irregular verb "to knock down; to put down (rebellion); to drop (charges); sich niederschlagen in = to be reflected in".
+e: Der Erfolg schlägt sich in den Zahlen nieder. | The success is reflected in the figures.
+e: Das Verfahren wurde niedergeschlagen. | The case was dropped.
+@ anschlagen
+u: Separable irregular verb "to put up (notice); to strike (note, key); to bark (dog); to take effect (medicine)".
+e: Die Therapie schlägt gut an. | The therapy is working well.
+e: Der Termin ist am schwarzen Brett angeschlagen. | The date is posted on the noticeboard.
+@ schlaeger
+u: Masculine noun "racket, bat, club (sport); thug".
+e: Sein Tennisschläger ist kaputt. | His tennis racket is broken.
+e: Zwei Schläger griffen ihn an. | Two thugs attacked him.
+@ schlag
+u: Masculine noun "blow, hit, punch; beat (heart); shock; (electric) shock". "Mit einem Schlag" = all at once; "Schlag zwölf" = on the stroke of twelve.
+e: Mit einem Schlag war alles anders. | All at once everything was different.
+e: Ich habe einen Schlag bekommen. | I got an electric shock.
+@ vorschlagen
+u: Separable irregular verb "to suggest, to propose" (dative person + accusative).
+e: Was schlägst du vor? | What do you suggest?
+e: Sie wurde für den Preis vorgeschlagen. | She was nominated for the prize.
+@ vorschlag
+u: Masculine noun "suggestion, proposal". "Einen Vorschlag machen" = to make a suggestion.
+e: Darf ich einen Vorschlag machen? | May I make a suggestion?
+e: Der Vorschlag wurde abgelehnt. | The proposal was rejected.
+@ anschlag
+u: Masculine noun "attack (terrorist); notice (posted); stroke (keyboard)".
+e: Die Polizei hat einen Anschlag verhindert. | The police prevented an attack.
+e: Er tippt 300 Anschläge pro Minute. | He types 300 characters per minute.
+@ einschlagen
+u: Separable irregular verb "to smash in; to hammer in; to strike (lightning); to take (a road, career path); to wrap".
+e: Sie hat eine Karriere als Ärztin eingeschlagen. | She embarked on a career as a doctor.
+e: Die Diebe schlugen das Fenster ein. | The thieves smashed the window.
+@ niederschlag
+u: Masculine noun "precipitation (rain, snow); knockdown; sediment".
+e: In der Nacht fällt Niederschlag als Schnee. | Overnight the precipitation will fall as snow.
+e: Die Region hat wenig Niederschlag. | The region has little rainfall.
+@ ratschlag
+u: Masculine noun "piece of advice, tip" (plural Ratschläge).
+e: Er gibt mir immer gute Ratschläge. | He always gives me good advice.
+e: Ich brauche keine Ratschläge. | I don't need advice.
+@ zuschlagen
+u: Separable irregular verb "to slam (door); to strike, to hit; to snap up (a bargain)".
+e: Bei dem Preis musste ich einfach zuschlagen! | At that price I just had to snap it up!
+e: Die Tür schlug zu. | The door slammed shut.
+@ einschlaegig
+u: Adjective "relevant, specialist, pertinent; previous (conviction)".
+e: Er ist einschlägig vorbestraft. | He has previous convictions for similar offences.
+e: Lesen Sie die einschlägige Literatur. | Read the relevant literature.
+@ beschlagnahmen
+u: Inseparable verb "to confiscate, to seize".
+e: Der Zoll hat die Ware beschlagnahmt. | Customs confiscated the goods.
+e: Die Lehrerin beschlagnahmte sein Handy. | The teacher confiscated his phone.
+@ schlagzeile
+u: Feminine noun "headline". "Schlagzeilen machen" = to make headlines.
+e: Der Skandal machte Schlagzeilen. | The scandal made headlines.
+e: Die Schlagzeile ist irreführend. | The headline is misleading.
+@ schlagzeug
+u: Neuter noun "drums, drum kit".
+e: Am Schlagzeug sitzt ihr Bruder. | Her brother's on drums.
+e: Schlagzeug spielen ist laut. | Playing the drums is loud.
+@ umschlag
+u: Masculine noun "envelope; cover, jacket (book); compress".
+e: Der Umschlag des Buches ist blau. | The book's cover is blue.
+e: Auf den Umschlag kommt eine Briefmarke. | A stamp goes on the envelope.
+@ erschlagen
+u: Inseparable irregular verb "to kill (by striking), to strike dead"; adjective "erschlagen" = shattered, exhausted.
+e: Nach der Arbeit bin ich wie erschlagen. | I'm shattered after work.
+e: Der Mann wurde mit einem Stein erschlagen. | The man was struck dead with a stone.
+@ nachschlagen
+u: Separable irregular verb "to look up (in a reference work)".
+e: Schlag das im Duden nach! | Look it up in the Duden!
+e: Ich musste viele Wörter nachschlagen. | I had to look up a lot of words.
+@ schlacht
+u: Feminine noun "battle".
+e: Die Schlacht bei Waterloo war 1815. | The Battle of Waterloo was in 1815.
+e: Der Schlussverkauf war eine Schlacht. | The sales were a battlefield.
+@ schlachten
+u: Regular verb "to slaughter, to butcher".
+e: Zu Weihnachten wird eine Gans geschlachtet. | A goose is slaughtered for Christmas.
+e: Der Bauer schlachtet selbst. | The farmer does his own slaughtering.
+@ schliessen
+u: Irregular verb (schloss, geschlossen) "to close, to shut; to conclude (treaty, contract); to infer (aus = from)". "Freundschaft schließen" = to make friends.
+e: Die Läden schließen um 20 Uhr. | The shops close at 8 pm.
+e: Daraus schließe ich, dass er nicht kommt. | From that I conclude he isn't coming.
+@ ausschluss
+u: Masculine noun "exclusion, expulsion". "Unter Ausschluss der Öffentlichkeit" = in camera, behind closed doors.
+e: Ihm droht der Ausschluss aus der Partei. | He faces expulsion from the party.
+e: Das Spiel fand unter Ausschluss der Öffentlichkeit statt. | The match was played behind closed doors.
+@ verschlossen
+u: Adjective "locked, closed; reserved, withdrawn (person)".
+e: Er ist ein sehr verschlossener Mensch. | He's a very reserved person.
+e: Hinter verschlossenen Türen wurde verhandelt. | Negotiations took place behind closed doors.
+@ schliesslich
+u: Adverb "finally, in the end; after all".
+e: Er ist schließlich dein Bruder. | He is your brother, after all.
+e: Schließlich kamen wir an. | We finally arrived.
+@ ausschliesslich
+u: Adverb/adjective "exclusively, solely, only"; preposition + genitive "excluding".
+e: Der Parkplatz ist ausschließlich für Gäste. | The car park is exclusively for guests.
+e: Der Preis versteht sich ausschließlich Mehrwertsteuer. | The price is exclusive of VAT.
+@ einschliesslich
+u: Preposition with the genitive "including, inclusive of"; adverb "inclusive".
+e: Geöffnet bis einschließlich Sonntag. | Open up to and including Sunday.
+e: Einschließlich Steuern kostet es 100 Euro. | Including taxes it costs 100 euros.
+@ anschliessend
+u: Adverb "afterwards, subsequently"; adjective "subsequent, following".
+e: Wir gehen ins Kino und anschließend etwas trinken. | We're going to the cinema and then for a drink.
+e: In der anschließenden Diskussion gab es Fragen. | There were questions in the following discussion.
+@ anschliessen
+u: Separable irregular verb "to connect, to plug in; to lock (to)"; sich anschließen = to join; to agree with.
+e: Ich schließe mich meinem Vorredner an. | I agree with the previous speaker.
+e: Darf ich mich euch anschließen? | May I join you?
+@ anschluss
+u: Masculine noun "connection (train, phone, internet)". "Im Anschluss an" = following; "Anschluss finden" = to make friends.
+e: Im Anschluss an den Vortrag gibt es Kaffee. | Coffee will be served after the talk.
+e: In der neuen Stadt fand sie schnell Anschluss. | She quickly made friends in the new town.
+@ abschliessen
+u: Separable irregular verb "to lock; to finish, to complete; to conclude (contract, insurance)".
+e: Er hat sein Studium abgeschlossen. | He's completed his degree.
+e: Ich habe eine Versicherung abgeschlossen. | I've taken out an insurance policy.
+@ abschluss
+u: Masculine noun "degree, qualification; conclusion, completion; closing (deal)". "Zum Abschluss" = to finish.
+e: Zum Abschluss gibt es ein Feuerwerk. | To finish off there are fireworks.
+e: Ohne Abschluss findet man schwer Arbeit. | It's hard to find work without qualifications.
+@ abschliessend
+u: Adverb/adjective "finally, in conclusion; final, concluding".
+e: Abschließend lässt sich sagen, dass es gut war. | In conclusion, it can be said that it went well.
+e: Es gibt noch keine abschließende Entscheidung. | There's no final decision yet.
+@ ausschliessen
+u: Separable irregular verb "to exclude, to rule out; to lock out; to expel".
+e: Ein Fehler ist ausgeschlossen. | An error is out of the question.
+e: Er wurde aus dem Verein ausgeschlossen. | He was expelled from the club.
+@ erschliessen
+u: Inseparable irregular verb "to develop (land), to open up (markets); to deduce (meaning)".
+e: Die Bedeutung kann man aus dem Kontext erschließen. | You can work out the meaning from context.
+e: Die Firma will neue Märkte erschließen. | The company wants to open up new markets.
+@ einschliessen
+u: Separable irregular verb "to lock in/up; to include; to enclose".
+e: Der Preis schließt das Frühstück ein. | The price includes breakfast.
+e: Sie schloss den Schmuck im Safe ein. | She locked the jewellery in the safe.
+@ entschliessen
+u: Inseparable irregular reflexive verb "sich entschließen (zu)" = to decide, to make up one's mind.
+e: Ich kann mich nicht entschließen. | I can't make up my mind.
+e: Er entschloss sich zu einem Neuanfang. | He decided to make a fresh start.
+@ entschlossen
+u: Adjective/adverb "determined, resolute"; "fest entschlossen" = firmly resolved.
+e: Ich bin fest entschlossen, es zu schaffen. | I'm determined to make it.
+e: Sie handelte schnell und entschlossen. | She acted quickly and decisively.
+@ entschluss
+u: Masculine noun "decision, resolution". "Einen Entschluss fassen" = to make a decision.
+e: Ich habe den Entschluss gefasst, aufzuhören. | I've made the decision to stop.
+e: Sein Entschluss steht fest. | His mind is made up.
+@ verschliessen
+u: Inseparable irregular verb "to close, to seal, to lock"; "die Augen verschließen vor" = to close one's eyes to.
+e: Verschließ die Flasche gut! | Close the bottle tightly!
+e: Man kann die Augen nicht vor dem Problem verschließen. | You can't close your eyes to the problem.
+@ schluss
+u: Masculine noun "end; conclusion". "Schluss machen (mit)" = to break up (with); "Schluss jetzt!" = that's enough!
+e: Sie hat mit ihm Schluss gemacht. | She broke up with him.
+e: Jetzt ist Schluss! | That's enough now!
+@ schluessel
+u: Masculine noun "key (also figurative: der Schlüssel zum Erfolg)".
+e: Ich habe meinen Schlüssel verloren. | I've lost my key.
+e: Fleiß ist der Schlüssel zum Erfolg. | Hard work is the key to success.
+@ beschluss
+u: Masculine noun "decision, resolution (by a group)". "Einen Beschluss fassen" = to pass a resolution.
+e: Der Rat hat einen Beschluss gefasst. | The council has passed a resolution.
+e: Gegen den Beschluss gibt es Protest. | There's protest against the decision.
+@ schloss
+u: Neuter noun "castle, palace; lock".
+e: Das Schloss Neuschwanstein ist sehr bekannt. | Neuschwanstein Castle is very famous.
+e: Das Schloss an der Tür ist kaputt. | The lock on the door is broken.
+@ geschlossen
+u: Adjective/participle "closed, shut; united, unanimous".
+e: Wegen Krankheit geschlossen. | Closed due to illness.
+e: Die Partei steht geschlossen hinter ihm. | The party is united behind him.
+@ schliessung
+u: Feminine noun "closure, closing; shutdown".
+e: Die Schließung der Schulen war umstritten. | The school closures were controversial.
+e: Nach der Schließung verloren 500 Menschen ihren Job. | After the closure 500 people lost their jobs.
+@ tat
+u: Feminine noun "act, deed; crime". "In der Tat" = indeed; "in die Tat umsetzen" = to put into action.
+e: In der Tat, du hast recht. | Indeed, you're right.
+e: Das war eine gute Tat. | That was a good deed.
+@ taetigen
+u: Regular verb "to carry out, to make (purchases, investments)" (formal, business).
+e: Die Firma tätigt hohe Investitionen. | The company is making large investments.
+e: Bestellungen können online getätigt werden. | Orders can be placed online.
+@ betaetigen
+u: Inseparable verb "to operate, to press (button, lever)"; sich betätigen = to be active, to work as.
+e: Betätigen Sie im Notfall die Bremse. | Pull the brake in an emergency.
+e: Er betätigt sich als Fotograf. | He works as a photographer.
+@ tatsaechlich-adv
+u: Adverb "really, actually, indeed" (expressing surprise or confirmation): "Tatsächlich?" = really?
+e: Tatsächlich? Das wusste ich nicht. | Really? I didn't know that.
+e: Er kam tatsächlich pünktlich. | He actually arrived on time.
+@ taeter
+u: Masculine noun "perpetrator, culprit, offender" (feminine Täterin).
+e: Die Täterin wurde gefasst. | The culprit was caught.
+e: Der Täter ist noch auf freiem Fuß. | The perpetrator is still at large.
+@ taetig
+u: Adjective "active, working, employed (als = as)".
+e: Er ist in der Forschung tätig. | He works in research.
+e: Der Vulkan ist noch tätig. | The volcano is still active.
+@ taetigkeit
+u: Feminine noun "activity, work, job, occupation".
+e: Er übt eine selbstständige Tätigkeit aus. | He's self-employed.
+e: Die Tätigkeit ist abwechslungsreich. | The work is varied.
+@ tatort
+u: Masculine noun "crime scene"; "Tatort" is also a famous German TV crime series.
+e: Am Sonntag schauen wir „Tatort“. | On Sunday we watch "Tatort".
+e: Der Täter floh vom Tatort. | The perpetrator fled the scene.
+@ tatkraeftig
+u: Adjective/adverb "energetic(ally), active(ly)".
+e: Er ist ein tatkräftiger Mensch. | He's an energetic person.
+e: Die Nachbarn packten tatkräftig mit an. | The neighbours lent an active hand.
+@ super
+u: Adjective/adverb (colloquial, indeclinable) "super, great; really".
+e: Super, dass du kommst! | Great that you're coming!
+e: Das Essen schmeckt super. | The food tastes great.
+@ supermarkt
+u: Masculine noun "supermarket".
+e: Der Supermarkt hat bis 22 Uhr geöffnet. | The supermarket is open until 10 pm.
+e: Im Supermarkt ist es heute voll. | The supermarket is busy today.
+@ superstar
+u: Masculine noun "superstar".
+e: Der Superstar gab ein Konzert in Berlin. | The superstar gave a concert in Berlin.
+e: Er wurde über Nacht zum Superstar. | He became a superstar overnight.
+@ superheld
+u: Masculine n-noun "superhero".
+e: Mein Lieblingssuperheld ist Batman. | My favourite superhero is Batman.
+e: Für seine Kinder ist er ein Superheld. | To his children he's a superhero.
+@ raus
+u: Adverb (colloquial for heraus/hinaus) "out". "Raus!" = get out!
+e: Raus mit dir! | Out you go!
+e: Ich muss mal raus an die frische Luft. | I need to get out into the fresh air.
+@ daraus
+u: Adverb "from it/that, out of it". "Mach dir nichts daraus" = don't worry about it.
+e: Mach dir nichts daraus! | Don't let it bother you!
+e: Daraus kann man Suppe kochen. | You can make soup from that.
+@ ueberaus
+u: Adverb "extremely, exceedingly" (formal).
+e: Das ist eine überaus wichtige Frage. | That's an extremely important question.
+e: Wir sind überaus zufrieden. | We're extremely satisfied.
+@ herausforderung
+u: Feminine noun "challenge".
+e: Ich suche eine neue Herausforderung. | I'm looking for a new challenge.
+e: Der Klimawandel ist die größte Herausforderung. | Climate change is the biggest challenge.
+@ herausragend
+u: Adjective "outstanding, excellent".
+e: Sie ist eine herausragende Wissenschaftlerin. | She's an outstanding scientist.
+e: Das Team hat herausragend gespielt. | The team played outstandingly.
+@ herausstellen
+u: Separable verb "to put out; to highlight, to emphasise"; "sich herausstellen" = to turn out.
+e: Später stellte sich heraus, dass alles ein Irrtum war. | Later it turned out to be a mistake.
+e: Er hat die Vorteile herausgestellt. | He emphasised the advantages.
+@ herauskommen
+u: Separable irregular verb with sein "to come out; to be published/released; to emerge (result)".
+e: Das neue Album kommt im Mai heraus. | The new album comes out in May.
+e: Ich komme aus dem Staunen nicht heraus. | I can't stop being amazed.
+@ rausholen
+u: Separable verb (colloquial for herausholen) "to get out, to take out; to get (the most) out of".
+e: Hol die Wäsche aus der Maschine raus! | Take the washing out of the machine!
+e: Er hat das Maximum rausgeholt. | He got the most out of it.
+@ herausholen
+u: Separable verb "to get out, to take out; to get (results, advantages) out of".
+e: Die Feuerwehr holte die Frau aus dem Auto heraus. | The fire brigade got the woman out of the car.
+e: Der Anwalt hat viel für ihn herausgeholt. | The lawyer got a lot for him.
