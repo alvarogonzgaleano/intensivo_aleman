@@ -120,6 +120,8 @@ attraktiv|adj|attractive|Das Angebot ist sehr **attraktiv**.|The offer is very a
 aktiv|adj|active|Sie ist politisch **aktiv**.|She's politically active.|
 die Aktivität|n|activity|Wir planen viele **Aktivitäten**.|We're planning lots of activities.|
 aktuell|adj|current|Das ist das **aktuelle** Programm.|That's the current programme.|
+aktualisieren|v|to update|Bitte **aktualisieren** Sie die App.|Please update the app.|
+die Aktualisierung|n|update|Die **Aktualisierung** dauert ein paar Minuten.|The update takes a few minutes.|
 # root=cool | theme=Cualidades y descripciones
 cool|adj|cool|Das ist echt **cool**!|That's really cool!|😎
 # root=top | theme=Cualidades y descripciones

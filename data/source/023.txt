@@ -125,10 +125,14 @@ die Aufforderung|n|request, demand|Er folgte der **Aufforderung** nicht.|He didn
 herausfordern|v|to challenge|Er **forderte** den Champion **heraus**.|He challenged the champion.|
 einfordern|v|to demand, to call in|Sie **fordert** ihr Geld **ein**.|She's demanding her money back.|
 fördern|v|to promote, to support|Der Staat **fördert** junge Künstler.|The state supports young artists.|
+befördern|v|to promote; to transport|Sie wurde zur Chefin **befördert**.|She was promoted to boss.|
+die Beförderung|n|promotion; transport|Er hofft auf eine **Beförderung**.|He's hoping for a promotion.|
 die Förderung|n|support, funding|Die **Förderung** läuft drei Jahre.|The funding runs for three years.|
 # root=Zeichen | theme=Comunicación y lenguaje
 das Zeichen|n|sign, signal; character|Das ist ein gutes **Zeichen**.|That's a good sign.|
 zeichnen|v|to draw|Mein Kind **zeichnet** gern.|My child likes drawing.|✏️
+aufzeichnen|v|to record; to sketch|Das Gespräch wurde **aufgezeichnet**.|The conversation was recorded.|
+die Aufzeichnung|n|recording; notes|Die **Aufzeichnung** ist verschwunden.|The recording has disappeared.|
 die Zeichnung|n|drawing|Das ist eine schöne **Zeichnung**.|That's a beautiful drawing.|
 bezeichnen|v|to describe, to call|Er **bezeichnet** sich als Künstler.|He calls himself an artist.|
 die Bezeichnung|n|term, name|Was ist die genaue **Bezeichnung**?|What's the exact term?|
@@ -139,7 +143,6 @@ die Auszeichnung|n|award, distinction|Sie bekam eine hohe **Auszeichnung**.|She 
 unterzeichnen|v|to sign|Beide Seiten haben den Vertrag **unterzeichnet**.|Both sides signed the treaty.|
 verzeichnen|v|to record, to register|Wir **verzeichnen** einen Anstieg.|We're recording an increase.|
 das Verzeichnis|n|directory, index, list|Das steht im **Verzeichnis**.|It's in the index.|
-aufzeichnen|v|to record|Das Gespräch wurde **aufgezeichnet**.|The conversation was recorded.|
 abzeichnen|v|(sich) to emerge, to become apparent|Eine Lösung **zeichnet** sich **ab**.|A solution is emerging.|
 der Zeichentrickfilm|n|cartoon|Die Kinder schauen einen **Zeichentrickfilm**.|The children are watching a cartoon.|
 # root=nutzen | theme=Acciones cotidianas

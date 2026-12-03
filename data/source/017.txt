@@ -25,6 +25,7 @@ vortragen|v|to present, to recite|Das Kind **trägt** ein Gedicht **vor**.|The c
 der Eintrag|n|entry|Der **Eintrag** im Kalender ist falsch.|The entry in the calendar is wrong.|
 eintragen|v|to enter, to register|**Tragen** Sie sich bitte in die Liste **ein**.|Please put your name on the list.|
 ertragen|v|to bear, to endure|Ich kann den Lärm nicht mehr **ertragen**.|I can't bear the noise any more.|
+unerträglich|adj|unbearable|Die Hitze ist **unerträglich**.|The heat is unbearable.|
 erträglich|adj|bearable|Die Hitze ist kaum **erträglich**.|The heat is hardly bearable.|
 der Ertrag|n|yield, return|Der **Ertrag** der Ernte war gut.|The harvest yield was good.|
 verträglich|adj|tolerable, digestible|Das Essen ist leicht **verträglich**.|The food is easily digestible.|

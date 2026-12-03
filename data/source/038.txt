@@ -151,6 +151,7 @@ konservativ|adj|conservative|Er ist sehr **konservativ**.|He's very conservative
 die Konserve|n|tin, can|Wir essen Gemüse aus der **Konserve**.|We're eating tinned vegetables.|
 # root=Gehirn | theme=Cuerpo y salud
 das Gehirn|n|brain|Das **Gehirn** braucht viel Energie.|The brain needs a lot of energy.|🧠
+das Hirn|n|brain|Benutz dein **Hirn**!|Use your brain!|
 # root=Milch | theme=Comida y bebida
 die Milch|n|milk|Ich trinke **Milch** zum Frühstück.|I drink milk for breakfast.|🥛
 # root=Mist | theme=Emociones y carácter

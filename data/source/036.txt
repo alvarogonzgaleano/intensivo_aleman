@@ -43,6 +43,7 @@ hölzern|adj|wooden|Er steht auf einer **hölzernen** Brücke.|He's standing on 
 betonen|v|to emphasise, to stress|Er **betonte**, dass es wichtig ist.|He stressed that it's important.|
 die Betonung|n|stress, emphasis|Die **Betonung** liegt auf der ersten Silbe.|The stress is on the first syllable.|
 der Ton|n|sound; tone|Der **Ton** ist zu leise.|The sound is too quiet.|
+tönen|v|to sound; to tint|Aus dem Radio **tönt** Musik.|Music sounds from the radio.|
 # root=Beton | theme=Ciencia y tecnología
 der Beton|n|concrete|Die Wand ist aus **Beton**.|The wall is made of concrete.|
 # root=Tasche | theme=Ropa y aspecto
@@ -84,6 +85,7 @@ das Minimum|n|minimum|Wir brauchen ein **Minimum** an Ruhe.|We need a minimum of
 # root=Publikum | theme=Arte, cultura y ocio
 das Publikum|n|audience|Das **Publikum** klatscht.|The audience is clapping.|👏
 publizieren|v|to publish|Sie hat viele Artikel **publiziert**.|She has published many articles.|
+die Publikation|n|publication|Die **Publikation** erscheint im Mai.|The publication comes out in May.|
 # root=lügen | theme=Comunicación y lenguaje
 lügen|v|to lie|Du **lügst**!|You're lying!|
 die Lüge|n|lie|Das ist eine **Lüge**!|That's a lie!|
@@ -240,6 +242,7 @@ umstritten|adj|controversial|Das Thema ist sehr **umstritten**.|The topic is ver
 unbestritten|adj|undisputed|Er ist der **unbestrittene** Star.|He's the undisputed star.|
 # root=streichen | theme=Acciones cotidianas
 streichen|v|to paint; to spread; to cancel|Wir **streichen** die Wand weiß.|We're painting the wall white.|
+der Strich|n|line, stroke|Zieh einen **Strich** unter die Rechnung.|Draw a line under the calculation.|
 der Streich|n|prank|Die Kinder spielen ihm einen **Streich**.|The children play a prank on him.|
 unterstreichen|v|to underline; to emphasise|Bitte **unterstreichen** Sie das Wort.|Please underline the word.|
 die Streife|n|patrol|Die Polizei ist auf **Streife**.|The police are on patrol.|

@@ -154,6 +154,9 @@ bequem|adj|comfortable|Das Sofa ist sehr **bequem**.|The sofa is very comfortabl
 # root=vor | theme=Espacio y posición
 vor|prep|in front of; before; ago|Ich warte **vor** dem Kino.|I'll wait in front of the cinema.|
 vorher|adv|before, beforehand|Ruf bitte **vorher** an.|Please call beforehand.|
+vorherig|adj|previous|Am **vorherigen** Tag hat es geregnet.|It rained the previous day.|
+vorder|adj|front|Er sitzt in der **vorderen** Reihe.|He sits in the front row.|
+vorerst|adv|for the time being|Wir bleiben **vorerst** hier.|We're staying here for the time being.|
 vorhin|adv|a little while ago|Ich habe ihn **vorhin** gesehen.|I saw him a little while ago.|
 voraus|adv|ahead, in advance|Vielen Dank im **Voraus**!|Many thanks in advance!|
 vorne|adv|at the front|Wir sitzen ganz **vorne**.|We're sitting right at the front.|

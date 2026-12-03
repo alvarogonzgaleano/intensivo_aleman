@@ -113,9 +113,10 @@ geschehen|v|to happen|Was ist **geschehen**?|What happened?|
 das Geschehen|n|events, happenings|Er verfolgt das **Geschehen** genau.|He follows events closely.|
 # root=Art | theme=Cualidades y descripciones
 die Art|n|kind, type; manner; species|Welche **Art** von Musik magst du?|What kind of music do you like?|
+derart|adv|so, to such an extent|Er war **derart** müde, dass er sofort einschlief.|He was so tired that he fell asleep at once.|
+derartig|adj|such, of this kind|Ein **derartiges** Verhalten dulden wir nicht.|We won't tolerate such behaviour.|
 die Artenvielfalt|n|biodiversity|Die **Artenvielfalt** ist bedroht.|Biodiversity is under threat.|
 artig|adj|well-behaved|Die Kinder waren sehr **artig**.|The children were very well-behaved.|
-derartig|adj|such, of this kind|Eine **derartige** Frechheit habe ich nie erlebt.|I've never experienced such cheek.|
 die Abart|n|variety, variant|Das ist eine **Abart** der Krankheit.|That's a variant of the disease.|
 die Mundart|n|dialect|Er spricht schwäbische **Mundart**.|He speaks Swabian dialect.|
 die Sportart|n|(type of) sport|Welche **Sportart** machst du?|What sport do you do?|

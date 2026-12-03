@@ -1,6 +1,8 @@
 # root=stehen | theme=Espacio y posición
 stehen|v|to stand; to be (written)|Warum **stehst** du da an der Tür?|Why are you standing there at the door?|🧍
 verstehen|v|to understand|Ich **verstehe** dich nicht.|I don't understand you.|
+einverstanden|adj|in agreement|Bist du damit **einverstanden**?|Do you agree with that?|
+das Einverständnis|n|consent, agreement|Wir brauchen das **Einverständnis** der Eltern.|We need the parents' consent.|
 das Verständnis|n|understanding, sympathy|Danke für Ihr **Verständnis**.|Thank you for your understanding.|
 verständlich|adj|understandable, comprehensible|Seine Wut ist **verständlich**.|His anger is understandable.|
 der Verstand|n|mind, reason, intellect|Hast du den **Verstand** verloren?|Have you lost your mind?|🧠
@@ -26,6 +28,8 @@ zugestehen|v|to concede, to grant|Das muss man ihm **zugestehen**.|You have to g
 die Auferstehung|n|resurrection|Ostern feiert man die **Auferstehung**.|At Easter people celebrate the resurrection.|
 der Stand|n|stand, stall; state, level|Am **Stand** gibt es frische Erdbeeren.|There are fresh strawberries at the stall.|
 der Zustand|n|condition, state|Das Auto ist in gutem **Zustand**.|The car is in good condition.|
+zustande|adv|about, into being|Das Treffen kam nicht **zustande**.|The meeting didn't come about.|
+der Ausnahmezustand|n|state of emergency|Die Regierung rief den **Ausnahmezustand** aus.|The government declared a state of emergency.|
 zuständig|adj|responsible, in charge|Wer ist hier **zuständig**?|Who is in charge here?|
 der Umstand|n|circumstance|Unter diesen **Umständen** bleibe ich hier.|Under these circumstances I'll stay here.|
 umständlich|adj|complicated, long-winded|Das ist mir zu **umständlich**.|That's too complicated for me.|
@@ -59,6 +63,9 @@ erstellen|v|to create, to draw up|Ich muss einen Bericht **erstellen**.|I have t
 ausstellen|v|to exhibit; to issue|Das Museum **stellt** Bilder von Klimt **aus**.|The museum is exhibiting pictures by Klimt.|
 die Ausstellung|n|exhibition|Die **Ausstellung** ist bis Mai zu sehen.|The exhibition can be seen until May.|🖼️
 aufstellen|v|to put up, to set up|Wir **stellen** den Weihnachtsbaum **auf**.|We're putting up the Christmas tree.|
+die Aufstellung|n|line-up; list|Der Trainer gibt die **Aufstellung** bekannt.|The coach announces the line-up.|
+unterstellen|v|to imply, to insinuate; to shelter|Willst du mir etwas **unterstellen**?|Are you insinuating something?|
+die Unterstellung|n|insinuation|Das ist eine böse **Unterstellung**!|That's a nasty insinuation!|
 anstellen|v|to employ; to switch on; (sich) to queue|Er ist bei der Post **angestellt**.|He is employed at the post office.|
 der Angestellte|n|employee, clerk|Alle **Angestellten** bekommen einen Bonus.|All employees get a bonus.|
 die Stellung|n|position, stance|Die Regierung hat **Stellung** genommen.|The government has taken a position.|

@@ -264,6 +264,7 @@ die Kassette|n|cassette|Er hört noch **Kassetten**.|He still listens to cassett
 der Ritter|n|knight|Der **Ritter** kämpft gegen den Drachen.|The knight fights the dragon.|
 der Ritt|n|ride (on horseback)|Der **Ritt** dauerte zwei Stunden.|The ride lasted two hours.|
 reiten|v|to ride (a horse)|Sie **reitet** jeden Tag.|She rides every day.|🐎
+der Reiter|n|rider|Der **Reiter** fiel vom Pferd.|The rider fell off the horse.|
 # root=Kriterium | theme=Pensamiento y percepción
 das Kriterium|n|criterion|Welche **Kriterien** sind wichtig?|Which criteria are important?|
 # root=Play | theme=Arte, cultura y ocio
@@ -336,6 +337,8 @@ die Brust|n|chest; breast|Er hat Schmerzen in der **Brust**.|He has chest pains.
 die Ernährung|n|diet, nutrition|Gesunde **Ernährung** ist wichtig.|A healthy diet is important.|
 ernähren|v|to feed; (sich) to eat|Er **ernährt** sich vegan.|He eats a vegan diet.|
 nähren|v|to nourish, to feed|Die Mutter **nährt** ihr Baby.|The mother feeds her baby.|
+die Nahrung|n|food, nourishment|Die Tiere suchen **Nahrung**.|The animals are looking for food.|
+das Nahrungsmittel|n|foodstuff|**Nahrungsmittel** werden teurer.|Food is getting more expensive.|
 # root=fromm | theme=Arte, cultura y ocio
 fromm|adj|pious, devout|Sie ist sehr **fromm**.|She's very devout.|
 # root=Jeans | theme=Ropa y aspecto

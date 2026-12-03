@@ -3,6 +3,9 @@
 bieten|v|to offer|Die Stadt **bietet** viele Möglichkeiten.|The city offers many opportunities.|
 anbieten|v|to offer|Darf ich Ihnen etwas zu trinken **anbieten**?|May I offer you something to drink?|
 das Angebot|n|offer; range|Das **Angebot** gilt nur heute.|The offer is only valid today.|🏷️
+das Stellenangebot|n|job offer, vacancy|Ich habe ein gutes **Stellenangebot** bekommen.|I've had a good job offer.|
+geboten|adj|called for, advisable|Hier ist Vorsicht **geboten**.|Caution is called for here.|
+das Aufgebot|n|contingent, squad|Der Trainer hat das **Aufgebot** bekannt gegeben.|The coach has announced the squad.|
 der Anbieter|n|provider, supplier|Ich wechsle den Strom**anbieter**.|I'm switching electricity provider.|
 verbieten|v|to forbid, to ban|Rauchen ist hier **verboten**.|Smoking is forbidden here.|🚭
 das Verbot|n|ban, prohibition|Es gibt ein **Verbot** für Plastiktüten.|There's a ban on plastic bags.|

@@ -1,5 +1,7 @@
 # root=haben | theme=Básicos y gramática
 haben|v|to have|Ich **habe** zwei Geschwister.|I have two siblings.|
+vorhaben|v|to plan, to intend|Was **hast** du heute Abend **vor**?|What are you planning tonight?|
+das Vorhaben|n|plan, project|Das ist ein ehrgeiziges **Vorhaben**.|That's an ambitious project.|
 die Habe|n|belongings, possessions|Sie verloren ihre ganze **Habe**.|They lost all their belongings.|
 das Haben|n|credit (accounting)|Soll und **Haben** müssen stimmen.|Debit and credit have to balance.|
 # root=können | theme=Básicos y gramática
@@ -8,6 +10,9 @@ das Können|n|ability, skill|Das erfordert großes **Können**.|That requires gr
 der Könner|n|expert, master|Er ist ein echter **Könner**.|He's a real expert.|
 # root=gehen | theme=Movimiento y viajes
 gehen|v|to go, to walk|Wir **gehen** ins Kino.|We're going to the cinema.|🚶
+der Vorgänger|n|predecessor|Er ist besser als sein **Vorgänger**.|He's better than his predecessor.|
+durchgehen|v|to go through|Lass uns den Text noch einmal **durchgehen**.|Let's go through the text once more.|
+durchgehend|adj|continuous; non-stop|Das Geschäft ist **durchgehend** geöffnet.|The shop is open all day.|
 der Gang|n|corridor; gear; course (meal)|Das Klo ist am Ende des **Ganges**.|The toilet is at the end of the corridor.|
 gängig|adj|common, current|Das ist eine **gängige** Methode.|That's a common method.|
 ausgehen|v|to go out; to run out|Wir **gehen** heute Abend **aus**.|We're going out tonight.|
@@ -59,6 +64,7 @@ kleinlich|adj|petty, small-minded|Sei nicht so **kleinlich**!|Don't be so petty!
 verkleinern|v|to reduce, to make smaller|Die Firma **verkleinert** sich.|The company is downsizing.|
 # root=tun | theme=Acciones cotidianas
 tun|v|to do|Was kann ich für Sie **tun**?|What can I do for you?|
+antun|v|to do (something to someone)|Wie konntest du mir das **antun**?|How could you do this to me?|
 das Tun|n|doing, actions|Er ist für sein **Tun** verantwortlich.|He's responsible for his actions.|
 # root=laufen | theme=Movimiento y viajes
 laufen|v|to run; to walk; to be on|Was **läuft** im Kino?|What's on at the cinema?|🏃
@@ -105,11 +111,12 @@ die Rechtschreibung|n|spelling|Achte auf die **Rechtschreibung**!|Mind your spel
 der Kugelschreiber|n|ballpoint pen|Hast du einen **Kugelschreiber**?|Do you have a pen?|🖊️
 # root=lesen | theme=Educación y conocimiento
 lesen|v|to read|Ich **lese** gern Krimis.|I like reading crime novels.|📖
+die Vorlesung|n|lecture|Die **Vorlesung** beginnt um zehn.|The lecture starts at ten.|
+vorlesen|v|to read aloud|Papa **liest** uns eine Geschichte **vor**.|Dad reads us a story.|
 der Leser|n|reader|Die **Leser** lieben das Buch.|Readers love the book.|
 die Leserin|n|reader (female)|Eine **Leserin** hat uns geschrieben.|A reader wrote to us.|
 die Lesung|n|reading (event)|Die Autorin gibt heute eine **Lesung**.|The author is giving a reading today.|
 leserlich|adj|legible|Bitte schreiben Sie **leserlich**.|Please write legibly.|
-vorlesen|v|to read aloud|Papa **liest** uns eine Geschichte **vor**.|Dad reads us a story.|
 auslesen|v|to finish reading; to select|Hast du das Buch schon **ausgelesen**?|Have you finished the book yet?|
 nachlesen|v|to look up, to read up on|Das kannst du im Internet **nachlesen**.|You can read up on it online.|
 verlesen|v|to read out|Die Namen wurden **verlesen**.|The names were read out.|

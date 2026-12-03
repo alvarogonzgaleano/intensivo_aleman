@@ -100,6 +100,7 @@ erheblich|adj|considerable, significant|Die Kosten sind **erheblich** gestiegen.
 unerheblich|adj|insignificant|Der Unterschied ist **unerheblich**.|The difference is insignificant.|
 # root=malen | theme=Arte, cultura y ocio
 malen|v|to paint|Sie **malt** ein Bild.|She's painting a picture.|🖌️
+das Gemälde|n|painting|Das **Gemälde** hängt im Louvre.|The painting hangs in the Louvre.|🖼️
 der Maler|n|painter|Der **Maler** streicht die Wand.|The painter is painting the wall.|
 die Malerei|n|painting (art)|Er interessiert sich für **Malerei**.|He's interested in painting.|
 malerisch|adj|picturesque|Das Dorf ist **malerisch**.|The village is picturesque.|

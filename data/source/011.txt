@@ -123,6 +123,7 @@ das Kennwort|n|password|Bitte geben Sie Ihr **Kennwort** ein.|Please enter your 
 solcher|pron|such|Mit **solchen** Leuten rede ich nicht.|I don't talk to people like that.|
 # root=setzen | theme=Acciones cotidianas
 setzen|v|to put, to set; (sich) to sit down|Bitte **setzen** Sie sich!|Please sit down!|🪑
+ansetzen|v|to schedule; to start|Der Termin wurde für Montag **angesetzt**.|The appointment was scheduled for Monday.|
 einsetzen|v|to use, to deploy; (sich) to stand up for|Er **setzt** sich für den Umweltschutz **ein**.|He campaigns for environmental protection.|
 der Einsatz|n|use, deployment; commitment; stake|Danke für deinen **Einsatz**!|Thanks for your commitment!|
 ersetzen|v|to replace|Niemand kann dich **ersetzen**.|No one can replace you.|
