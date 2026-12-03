@@ -162,4 +162,11 @@ das Werk|n|work; factory|Das ist ein **Werk** von Picasso.|That's a work by Pica
 die Werkstatt|n|workshop, garage|Das Auto ist in der **Werkstatt**.|The car is at the garage.|🔧
 das Werkzeug|n|tool|Ich brauche das richtige **Werkzeug**.|I need the right tool.|🧰
 das Handwerk|n|craft, trade|Er hat ein **Handwerk** gelernt.|He learned a trade.|
-der Handwerker|n|tradesman, craftsman|Der **Handwerker** kommt am Dienstag.|The tradesman is coming on Tuesday.|👷
+handwerklich|adj|manual, craft|Er ist **handwerklich** sehr geschickt.|He's very good with his hands.|
+der Handwerker|n|tradesman, craftsman|Der **Handwerker** kommt morgen.|The tradesman is coming tomorrow.|
+das Bauwerk|n|building, structure|Der Dom ist ein beeindruckendes **Bauwerk**.|The cathedral is an impressive building.|
+das Stockwerk|n|floor, storey|Das Haus hat fünf **Stockwerke**.|The house has five floors.|
+das Feuerwerk|n|fireworks|An Silvester gibt es ein **Feuerwerk**.|There are fireworks on New Year's Eve.|🎆
+der Werkstoff|n|material|Holz ist ein natürlicher **Werkstoff**.|Wood is a natural material.|
+das Triebwerk|n|engine (aircraft)|Ein **Triebwerk** ist ausgefallen.|One engine failed.|
+das Netzwerk|n|network|Sie hat ein großes **Netzwerk**.|She has a large network.|

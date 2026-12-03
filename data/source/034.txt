@@ -1,0 +1,369 @@
+#- Hall, Marschall, Osnabrück, Babylon, Bremen, Bremer, Bremerhaven, Bremsen, Fortuna, sofortig, süss, süssen, süssigkeiten, FDP, Franz, franziskus, Franziska, youtuben, Becker, Schmecken, Lecker, Quartett, Carter, Benachbarte, Kartell, erwartend, Departement, Weingarten, Artefakt, Parker, stossen, verstossen, anstossen, ausstossen, vorstossen, freistoss, wett, Wettbewerbsfähigkeit, et, Un, Wolfgang, Charme, Carmen, Armer, Armenier, Farmer, Armenien, foster, Mehrkosten, Baukosten, Westfale, westfälisch, Western, Südwest, anwesend, Reisender, tausenden, fliessend, schlussendlich, geilen, geiles, Robert, roberto, orten, Reporterin, Porter, Portemonnaie, ans, Lachen, Flach, Trinken, Ertrinken, Dortmund, Dortmunder, Edmund, munden, sigmund, obligatorisch, Hooligan, türken, Türkisch, Türkis, dar, Extrem, werken, netzwerken, industrial, Winfried, Wilfried, zufriedenst, Helsinki, Katz, Unbekannte, Spinner, Dinner, Innere, Pforte, Romane, Roma, Aroma, Stromausfall, Pfosten, Anschluß, Mittelfeld, gefahren, Gefährt, Bekannter, Bürokratie
+# root=rücken | theme=Espacio y posición
+der Rücken|n|back|Mir tut der **Rücken** weh.|My back hurts.|
+rücken|v|to move, to shift|Kannst du ein bisschen **rücken**?|Can you move up a bit?|
+verrückt|adj|crazy, mad|Du bist ja **verrückt**!|You're crazy!|🤪
+zurückkehren|v|to return|Er ist nach Hause **zurückgekehrt**.|He returned home.|
+die Rückkehr|n|return|Wir freuen uns auf deine **Rückkehr**.|We're looking forward to your return.|
+der Rückzug|n|retreat, withdrawal|Die Armee trat den **Rückzug** an.|The army began its retreat.|
+der Rucksack|n|rucksack, backpack|Ich packe meinen **Rucksack**.|I'm packing my rucksack.|🎒
+ausrücken|v|to turn out (fire brigade)|Die Feuerwehr musste dreimal **ausrücken**.|The fire brigade had to turn out three times.|
+# root=Brücke | theme=Ciudad y lugares
+die Brücke|n|bridge|Wir gehen über die **Brücke**.|We're crossing the bridge.|🌉
+überbrücken|v|to bridge|Wir müssen die Zeit **überbrücken**.|We have to bridge the time.|
+# root=Büro | theme=Trabajo y economía
+das Büro|n|office|Ich bin noch im **Büro**.|I'm still at the office.|🏢
+die Bürokratie|n|bureaucracy|Die **Bürokratie** nervt.|The bureaucracy is annoying.|
+bürokratisch|adj|bureaucratic|Das ist sehr **bürokratisch**.|That's very bureaucratic.|
+# root=brennen | theme=Naturaleza y animales
+brennen|v|to burn|Das Haus **brennt**!|The house is on fire!|🔥
+verbrennen|v|to burn; (sich) to burn oneself|Ich habe mich **verbrannt**.|I burned myself.|
+die Verbrennung|n|burn; combustion|Er hat schwere **Verbrennungen**.|He has severe burns.|
+brennend|adj|burning|Das ist eine **brennende** Frage.|That's a burning question.|
+der Brenner|n|burner|Der **Brenner** ist kaputt.|The burner is broken.|
+der Brennstoff|n|fuel|Holz ist ein billiger **Brennstoff**.|Wood is a cheap fuel.|
+abbrennen|v|to burn down|Die Scheune ist **abgebrannt**.|The barn burned down.|
+der Brand|n|fire, blaze|Der **Brand** wurde gelöscht.|The fire was put out.|
+der Waldbrand|n|forest fire|Der **Waldbrand** breitet sich aus.|The forest fire is spreading.|
+# root=rennen | theme=Movimiento y viajes
+rennen|v|to run, to race|Er **rennt** zum Bus.|He's running for the bus.|
+das Rennen|n|race|Wer hat das **Rennen** gewonnen?|Who won the race?|🏁
+der Renner|n|hit, bestseller|Das Spiel ist ein echter **Renner**.|The game is a real hit.|
+die Rennstrecke|n|race track|Die **Rennstrecke** ist gesperrt.|The race track is closed.|
+# root=scheiden | theme=Pensamiento y percepción
+entschieden|adj|decided, determined|Er ist ein **entschiedener** Gegner.|He's a determined opponent.|
+das Unentschieden|n|draw, tie|Das Spiel endete mit einem **Unentschieden**.|The match ended in a draw.|
+# root=Baby | theme=Personas y relaciones
+das Baby|n|baby|Das **Baby** schläft.|The baby is sleeping.|👶
+# root=Netz | theme=Ciencia y tecnología
+das Netz|n|net; network|Ich habe kein **Netz**.|I have no signal.|📶
+vernetzen|v|to network, to link|Alle Geräte sind **vernetzt**.|All the devices are networked.|
+die Vernetzung|n|networking, interconnection|Die **Vernetzung** der Systeme ist wichtig.|Linking the systems is important.|
+das Stromnetz|n|power grid|Das **Stromnetz** ist überlastet.|The power grid is overloaded.|
+das Netzteil|n|power supply unit, charger|Ich habe mein **Netzteil** vergessen.|I've forgotten my charger.|
+das Festnetz|n|landline|Ruf mich auf dem **Festnetz** an.|Call me on the landline.|
+# root=Pferd | theme=Naturaleza y animales
+das Pferd|n|horse|Sie reitet gern auf ihrem **Pferd**.|She likes riding her horse.|🐴
+# root=Haut | theme=Cuerpo y salud
+die Haut|n|skin|Sie hat sehr helle **Haut**.|She has very pale skin.|
+die Gänsehaut|n|goose bumps|Ich bekomme **Gänsehaut**.|I'm getting goose bumps.|
+hautnah|adj|at close quarters, first-hand|Wir haben das Spiel **hautnah** erlebt.|We experienced the match up close.|
+# root=üblich | theme=Cualidades y descripciones
+üblich|adj|usual, customary|Wie **üblich** kam er zu spät.|As usual he came late.|
+üblicherweise|adv|usually|**Üblicherweise** essen wir um sieben.|We usually eat at seven.|
+# root=fort | theme=Tiempo y calendario
+fort|adv|away; gone|Er ist schon **fort**.|He's already gone.|
+fortan|adv|from now on|**Fortan** wird alles anders.|From now on everything will be different.|
+fortführen|v|to continue|Wir **führen** das Projekt **fort**.|We're continuing the project.|
+fortlaufend|adj|continuous, consecutive|Die Seiten sind **fortlaufend** nummeriert.|The pages are numbered consecutively.|
+# root=Komfort | theme=Casa y hogar
+der Komfort|n|comfort|Das Hotel bietet viel **Komfort**.|The hotel offers a lot of comfort.|
+komfortabel|adj|comfortable|Das Sofa ist sehr **komfortabel**.|The sofa is very comfortable.|
+# root=Riese | theme=Cualidades y descripciones
+riesig|adj|huge, enormous|Das Haus ist **riesig**.|The house is huge.|
+der Riese|n|giant|Er ist ein **Riese**.|He's a giant.|
+# root=Telefon | theme=Comunicación y lenguaje
+das Telefon|n|telephone|Das **Telefon** klingelt.|The phone is ringing.|☎️
+telefonieren|v|to phone|Ich **telefoniere** gerade.|I'm on the phone.|
+telefonisch|adj|by phone|Ich bin **telefonisch** erreichbar.|I can be reached by phone.|
+das Telefonat|n|phone call|Das **Telefonat** dauerte eine Stunde.|The phone call lasted an hour.|
+das Mobiltelefon|n|mobile phone|Bitte schalten Sie Ihr **Mobiltelefon** aus.|Please switch off your mobile phone.|
+# root=bremsen | theme=Movimiento y viajes
+bremsen|v|to brake|Er **bremste** zu spät.|He braked too late.|
+die Bremse|n|brake|Die **Bremsen** sind kaputt.|The brakes are broken.|
+# root=Termin | theme=Tiempo y calendario
+der Termin|n|appointment|Ich habe einen **Termin** beim Arzt.|I have an appointment at the doctor's.|📅
+das Terminal|n|terminal|Der Flug geht von **Terminal** 2.|The flight leaves from Terminal 2.|
+# root=süß | theme=Comida y bebida
+süß|adj|sweet; cute|Der Kuchen ist sehr **süß**.|The cake is very sweet.|🍬
+die Süßigkeiten|n|sweets|Kinder lieben **Süßigkeiten**.|Children love sweets.|
+süßen|v|to sweeten|Ich **süße** den Tee mit Honig.|I sweeten my tea with honey.|
+# root=Kategorie | theme=Educación y conocimiento
+die Kategorie|n|category|In welche **Kategorie** gehört das?|Which category does that belong to?|
+# root=digital | theme=Ciencia y tecnología
+digital|adj|digital|Alles wird **digital**.|Everything is going digital.|
+die Digitalisierung|n|digitalisation|Die **Digitalisierung** verändert die Arbeit.|Digitalisation is changing work.|
+# root=Kaiser | theme=Sociedad, política y ley
+der Kaiser|n|emperor|Der **Kaiser** regierte das Reich.|The emperor ruled the empire.|
+die Kaiserin|n|empress|Die **Kaiserin** Sisi ist berühmt.|Empress Sisi is famous.|
+kaiserlich|adj|imperial|Das ist der **kaiserliche** Palast.|That's the imperial palace.|
+das Kaiserreich|n|empire|Das **Kaiserreich** endete 1918.|The empire ended in 1918.|
+# root=spannen | theme=Emociones y carácter
+spannen|v|to stretch, to tighten|Sie **spannt** ein Seil zwischen die Bäume.|She stretches a rope between the trees.|
+spannend|adj|exciting, gripping|Der Film ist sehr **spannend**.|The film is very exciting.|
+die Spannung|n|tension; suspense; voltage|Die **Spannung** steigt.|The tension is rising.|
+entspannen|v|to relax|Im Urlaub kann ich **entspannen**.|I can relax on holiday.|
+entspannt|adj|relaxed|Du siehst **entspannt** aus.|You look relaxed.|
+die Entspannung|n|relaxation|Yoga dient der **Entspannung**.|Yoga is for relaxation.|
+anspannen|v|to tense, to tighten|**Spann** die Muskeln **an**!|Tense your muscles!|
+die Anspannung|n|tension, strain|Die **Anspannung** war groß.|The strain was great.|
+die Zeitspanne|n|period of time|In dieser **Zeitspanne** ist viel passiert.|A lot happened in that period.|
+# root=verdammen | theme=Emociones y carácter
+verdammen|v|to condemn, to damn|Er wurde zum Schweigen **verdammt**.|He was condemned to silence.|
+verdammt|adj|damned; damn|**Verdammt**, ich habe den Bus verpasst!|Damn, I've missed the bus!|
+# root=Literatur | theme=Arte, cultura y ocio
+die Literatur|n|literature|Sie studiert deutsche **Literatur**.|She's studying German literature.|📚
+literarisch|adj|literary|Das ist ein **literarischer** Text.|That's a literary text.|
+# root=inner | theme=Espacio y posición
+innerlich|adj|inwardly, internal|**Innerlich** war sie sehr nervös.|Inwardly she was very nervous.|
+das Innenministerium|n|interior ministry|Das **Innenministerium** warnt vor Gefahren.|The interior ministry warns of dangers.|
+# root=Traum | theme=Emociones y carácter
+träumen|v|to dream|Ich habe von dir **geträumt**.|I dreamed about you.|
+der Traum|n|dream|Das war schon immer mein **Traum**.|That was always my dream.|💭
+traumhaft|adj|dreamlike, wonderful|Der Strand ist **traumhaft**.|The beach is wonderful.|
+der Albtraum|n|nightmare|Ich hatte einen **Albtraum**.|I had a nightmare.|
+# root=Feuer | theme=Naturaleza y animales
+das Feuer|n|fire|Das **Feuer** wärmt uns.|The fire keeps us warm.|🔥
+die Feuerwehr|n|fire brigade|Ruf die **Feuerwehr**!|Call the fire brigade!|🚒
+feuern|v|to fire|Er wurde **gefeuert**.|He was fired.|
+das Lagerfeuer|n|campfire|Wir sitzen am **Lagerfeuer**.|We're sitting by the campfire.|
+das Feuerzeug|n|lighter|Hast du ein **Feuerzeug**?|Do you have a lighter?|
+# root=Türkei | theme=Sociedad, política y ley
+die Türkei|n|Turkey|Wir machen Urlaub in der **Türkei**.|We're holidaying in Turkey.|🇹🇷
+türkisch|adj|Turkish|Ich mag **türkisches** Essen.|I like Turkish food.|
+der Türke|n|Turk|Sein Nachbar ist **Türke**.|His neighbour is Turkish.|
+# root=YouTube | theme=Ciencia y tecnología
+der Youtuber|n|YouTuber|Er ist ein bekannter **Youtuber**.|He's a well-known YouTuber.|
+# root=Ecke | theme=Espacio y posición
+die Ecke|n|corner|Das Café ist gleich um die **Ecke**.|The café is just round the corner.|
+eckig|adj|angular, square|Der Tisch ist **eckig**.|The table is square.|
+# root=Strecke | theme=Movimiento y viajes
+die Strecke|n|route, distance; stretch|Die **Strecke** ist 20 km lang.|The route is 20 km long.|
+strecken|v|to stretch|Er **streckt** die Beine.|He stretches his legs.|
+erstrecken|v|(sich) to extend|Der Park **erstreckt** sich bis zum Fluss.|The park extends to the river.|
+# root=schmecken | theme=Comida y bebida
+schmecken|v|to taste|Das **schmeckt** gut!|That tastes good!|😋
+lecker|adj|tasty, delicious|Das Essen ist **lecker**.|The food is delicious.|
+der Geschmack|n|taste|Über **Geschmack** lässt sich streiten.|Taste is a matter of opinion.|
+geschmacklos|adj|tasteless|Der Witz war **geschmacklos**.|The joke was tasteless.|
+# root=schrecken | theme=Emociones y carácter
+erschrecken|v|to frighten; to be startled|Du hast mich **erschreckt**!|You frightened me!|
+der Schreck|n|fright, scare|Ich habe einen **Schreck** bekommen.|I got a fright.|
+schrecklich|adj|terrible|Das Wetter ist **schrecklich**.|The weather is terrible.|
+der Schrecken|n|terror, horror|Die **Schrecken** des Krieges.|The horrors of war.|
+# root=Becken | theme=Casa y hogar
+das Becken|n|basin; pool; pelvis|Das **Becken** ist voll Wasser.|The basin is full of water.|
+das Waschbecken|n|washbasin|Das **Waschbecken** ist verstopft.|The washbasin is blocked.|
+das Schwimmbecken|n|swimming pool|Das **Schwimmbecken** ist 25 Meter lang.|The pool is 25 metres long.|
+# root=Meer | theme=Naturaleza y animales
+das Meer|n|sea|Ich liebe das **Meer**.|I love the sea.|🌊
+der Meeresspiegel|n|sea level|Der **Meeresspiegel** steigt.|Sea level is rising.|
+# root=Jude | theme=Arte, cultura y ocio
+der Jude|n|Jew|Er ist **Jude**.|He's Jewish.|
+jüdisch|adj|Jewish|Das ist ein **jüdisches** Fest.|That's a Jewish festival.|
+das Judentum|n|Judaism|Er schreibt über das **Judentum**.|He writes about Judaism.|
+# root=Seele | theme=Emociones y carácter
+die Seele|n|soul|Sie ist eine gute **Seele**.|She's a good soul.|
+seelisch|adj|mental, psychological|Er leidet **seelisch**.|He's suffering psychologically.|
+# root=angeblich | theme=Comunicación y lenguaje
+angeblich|adj|alleged; supposedly|Er ist **angeblich** krank.|He's supposedly ill.|
+angeboren|adj|innate, congenital|Die Krankheit ist **angeboren**.|The disease is congenital.|
+# root=Hof | theme=Ciudad y lugares
+der Hof|n|yard, courtyard; farm; court|Die Kinder spielen im **Hof**.|The children are playing in the yard.|
+höflich|adj|polite|Sei bitte **höflich**!|Please be polite!|
+die Höflichkeit|n|politeness|Das ist eine Frage der **Höflichkeit**.|That's a matter of politeness.|
+unhöflich|adj|rude, impolite|Das war sehr **unhöflich**.|That was very rude.|
+# root=leer | theme=Cualidades y descripciones
+leer|adj|empty|Die Flasche ist **leer**.|The bottle is empty.|
+die Leere|n|emptiness|Er spürt eine innere **Leere**.|He feels an inner emptiness.|
+leeren|v|to empty|Bitte **leeren** Sie den Briefkasten.|Please empty the letterbox.|
+ausleeren|v|to empty out|Er **leert** seine Taschen **aus**.|He empties his pockets.|
+# root=Park | theme=Ciudad y lugares
+der Park|n|park|Wir gehen im **Park** spazieren.|We're going for a walk in the park.|🌳
+parken|v|to park|Hier darf man nicht **parken**.|You can't park here.|🅿️
+das Parkhaus|n|multi-storey car park|Wir parken im **Parkhaus**.|We're parking in the multi-storey.|
+der Stadtpark|n|city park|Im **Stadtpark** gibt es einen See.|There's a lake in the city park.|
+der Freizeitpark|n|theme park|Die Kinder wollen in den **Freizeitpark**.|The children want to go to the theme park.|
+der Windpark|n|wind farm|Vor der Küste entsteht ein **Windpark**.|A wind farm is being built off the coast.|
+das Parkett|n|parquet floor|Das Wohnzimmer hat **Parkett**.|The living room has a parquet floor.|
+# root=stoßen | theme=Acciones cotidianas
+stoßen|v|to push; to bump|Ich habe mich am Tisch **gestoßen**.|I bumped into the table.|
+der Stoß|n|push, shove; pile|Er gab ihm einen **Stoß**.|He gave him a push.|
+verstoßen|v|to violate; to disown|Das **verstößt** gegen die Regeln.|That's against the rules.|
+der Verstoß|n|violation|Das ist ein **Verstoß** gegen das Gesetz.|That's a violation of the law.|
+anstoßen|v|to clink glasses; to initiate|Lasst uns **anstoßen**!|Let's drink a toast!|🥂
+der Anstoß|n|kick-off; impetus|Der **Anstoß** ist um 15 Uhr.|Kick-off is at 3 pm.|
+ausstoßen|v|to emit; to expel|Das Auto **stößt** viel CO2 **aus**.|The car emits a lot of CO2.|
+der Ausstoß|n|emissions; output|Der **Ausstoß** von CO2 muss sinken.|CO2 emissions must fall.|
+der Freistoß|n|free kick|Er hat den **Freistoß** verwandelt.|He scored from the free kick.|
+zustoßen|v|to happen to|Hoffentlich ist ihm nichts **zugestoßen**.|Hopefully nothing has happened to him.|
+# root=Wetter | theme=Naturaleza y animales
+das Wetter|n|weather|Wie ist das **Wetter**?|What's the weather like?|🌦️
+das Unwetter|n|storm|Ein **Unwetter** zieht auf.|A storm is coming.|
+der Wetterbericht|n|weather report|Laut **Wetterbericht** regnet es morgen.|According to the weather report it'll rain tomorrow.|
+# root=Wette | theme=Arte, cultura y ocio
+die Wette|n|bet|Ich gehe jede **Wette** ein.|I'm willing to bet on it.|
+wetten|v|to bet|Ich **wette**, er kommt zu spät.|I bet he'll be late.|
+der Wettkampf|n|competition, contest|Sie gewann den **Wettkampf**.|She won the competition.|
+# root=General | theme=Sociedad, política y ley
+der General|n|general|Der **General** gibt Befehle.|The general gives orders.|
+der Generalsekretär|n|secretary-general|Der **Generalsekretär** der UNO hält eine Rede.|The UN Secretary-General gives a speech.|
+die Generalversammlung|n|general assembly|Die **Generalversammlung** stimmt ab.|The general assembly votes.|
+generell|adj|general; generally|Ich habe **generell** nichts dagegen.|I generally have nothing against it.|
+# root=Theater | theme=Arte, cultura y ocio
+das Theater|n|theatre|Wir gehen heute ins **Theater**.|We're going to the theatre today.|🎭
+theatralisch|adj|theatrical|Er ist immer so **theatralisch**.|He's always so theatrical.|
+# root=Schuh | theme=Ropa y aspecto
+der Schuh|n|shoe|Diese **Schuhe** sind bequem.|These shoes are comfortable.|👟
+der Hausschuh|n|slipper|Wo sind meine **Hausschuhe**?|Where are my slippers?|
+# root=Roman | theme=Arte, cultura y ocio
+der Roman|n|novel|Ich lese einen spannenden **Roman**.|I'm reading an exciting novel.|📕
+romantisch|adj|romantic|Das Abendessen war sehr **romantisch**.|The dinner was very romantic.|
+die Romantik|n|romance; Romanticism|Er hat keinen Sinn für **Romantik**.|He has no sense of romance.|
+die Romanze|n|romance|Sie hatten eine kurze **Romanze**.|They had a brief romance.|
+romanisch|adj|Romance; Romanesque|Spanisch ist eine **romanische** Sprache.|Spanish is a Romance language.|
+# root=Osten | theme=Espacio y posición
+der Osten|n|east|Die Sonne geht im **Osten** auf.|The sun rises in the east.|
+östlich|adj|eastern; east of|Das Dorf liegt **östlich** von Berlin.|The village lies east of Berlin.|
+der Nordosten|n|north-east|Im **Nordosten** regnet es.|It's raining in the north-east.|
+der Südosten|n|south-east|Der Wind kommt aus **Südosten**.|The wind is coming from the south-east.|
+Ostern|x|Easter|Zu **Ostern** suchen die Kinder Eier.|At Easter the children look for eggs.|🐣
+# root=Westen | theme=Espacio y posición
+der Westen|n|west|Die Sonne geht im **Westen** unter.|The sun sets in the west.|
+westlich|adj|western; west of|Das ist eine **westliche** Kultur.|That's a Western culture.|
+der Südwesten|n|south-west|Im **Südwesten** ist es sonnig.|It's sunny in the south-west.|
+der Nordwesten|n|north-west|Der Sturm kommt aus **Nordwesten**.|The storm is coming from the north-west.|
+# root=Norden | theme=Espacio y posición
+der Norden|n|north|Hamburg liegt im **Norden**.|Hamburg is in the north.|🧭
+nördlich|adj|northern; north of|Das liegt **nördlich** der Alpen.|That's north of the Alps.|
+# root=Süden | theme=Espacio y posición
+der Süden|n|south|Im Winter fliegen die Vögel in den **Süden**.|In winter the birds fly south.|
+südlich|adj|southern; south of|Die Stadt liegt **südlich** von München.|The town is south of Munich.|
+# root=Temperatur | theme=Naturaleza y animales
+die Temperatur|n|temperature|Die **Temperatur** fällt.|The temperature is falling.|
+# root=Armee | theme=Sociedad, política y ley
+die Armee|n|army|Er dient in der **Armee**.|He serves in the army.|
+# root=Ärmel | theme=Ropa y aspecto
+der Ärmel|n|sleeve|Das Hemd hat kurze **Ärmel**.|The shirt has short sleeves.|
+# root=Demokratie | theme=Sociedad, política y ley
+die Demokratie|n|democracy|Die **Demokratie** ist in Gefahr.|Democracy is in danger.|
+demokratisch|adj|democratic|Die Wahl war **demokratisch**.|The election was democratic.|
+die Sozialdemokratie|n|social democracy|Die **Sozialdemokratie** hat eine lange Tradition.|Social democracy has a long tradition.|
+der Demokrat|n|democrat|Er ist ein überzeugter **Demokrat**.|He's a convinced democrat.|
+# root=senden | theme=Comunicación y lenguaje
+senden|v|to send; to broadcast|Das Spiel wird live **gesendet**.|The match is broadcast live.|
+die Sendung|n|programme, broadcast; consignment|Die **Sendung** beginnt um acht.|The programme starts at eight.|
+der Sender|n|station, channel; transmitter|Auf welchem **Sender** läuft das?|Which channel is it on?|
+versenden|v|to send, to dispatch|Wir **versenden** die Ware morgen.|We'll dispatch the goods tomorrow.|
+der Absender|n|sender|Der Brief hat keinen **Absender**.|The letter has no sender.|
+der Gesandte|n|envoy|Der **Gesandte** überbringt eine Nachricht.|The envoy delivers a message.|
+# root=geil | theme=Cualidades y descripciones
+geil|adj|awesome (slang); horny|Das Konzert war voll **geil**!|The concert was totally awesome!|
+# root=scharf | theme=Cualidades y descripciones
+scharf|adj|sharp; spicy|Das Essen ist sehr **scharf**.|The food is very spicy.|🌶️
+die Schärfe|n|sharpness; spiciness|Die **Schärfe** der Soße ist angenehm.|The spiciness of the sauce is pleasant.|
+schärfen|v|to sharpen|Er **schärft** das Messer.|He's sharpening the knife.|
+verschärfen|v|to tighten; to intensify|Die Regeln wurden **verschärft**.|The rules were tightened.|
+die Verschärfung|n|tightening; intensification|Die **Verschärfung** der Krise ist gefährlich.|The intensification of the crisis is dangerous.|
+entschärfen|v|to defuse|Die Bombe wurde **entschärft**.|The bomb was defused.|
+# root=flach | theme=Espacio y posición
+flach|adj|flat; shallow|Das Land ist sehr **flach**.|The country is very flat.|
+die Fläche|n|area, surface|Die **Fläche** beträgt 100 Quadratmeter.|The area is 100 square metres.|
+oberflächlich|adj|superficial|Er ist sehr **oberflächlich**.|He's very superficial.|
+flächendeckend|adj|nationwide, comprehensive|Das Netz ist **flächendeckend** ausgebaut.|The network has full coverage.|
+# root=Single | theme=Personas y relaciones
+der Single|n|single (person)|Er ist seit einem Jahr **Single**.|He's been single for a year.|
+# root=erobern | theme=Sociedad, política y ley
+erobern|v|to conquer|Die Römer **eroberten** Gallien.|The Romans conquered Gaul.|
+die Eroberung|n|conquest|Die **Eroberung** dauerte Jahre.|The conquest took years.|
+# root=Sorte | theme=Cualidades y descripciones
+die Sorte|n|kind, sort, variety|Welche **Sorte** Äpfel magst du?|Which variety of apples do you like?|
+sortieren|v|to sort|Ich **sortiere** die Wäsche.|I'm sorting the washing.|
+das Sortiment|n|range, assortment|Das **Sortiment** ist groß.|The range is large.|
+# root=Reporter | theme=Comunicación y lenguaje
+der Reporter|n|reporter|Der **Reporter** stellt Fragen.|The reporter asks questions.|
+die Reportage|n|report, documentary|Ich habe eine **Reportage** über Afrika gesehen.|I watched a documentary about Africa.|
+# root=Torte | theme=Comida y bebida
+die Torte|n|gateau, cake|Zum Geburtstag gibt es eine **Torte**.|There's a cake for the birthday.|🎂
+# root=Wort2 | theme=Comunicación y lenguaje
+der Befürworter|n|supporter, advocate|Er ist ein **Befürworter** des Plans.|He's a supporter of the plan.|
+# root=lachen | theme=Emociones y carácter
+lachen|v|to laugh|Wir haben viel **gelacht**.|We laughed a lot.|😂
+das Lachen|n|laughter|Ihr **Lachen** ist ansteckend.|Her laughter is infectious.|
+lächeln|v|to smile|Sie **lächelt** immer.|She always smiles.|🙂
+das Lächeln|n|smile|Er hat ein schönes **Lächeln**.|He has a nice smile.|
+lächerlich|adj|ridiculous|Das ist doch **lächerlich**!|That's ridiculous!|
+auslachen|v|to laugh at|Die anderen haben ihn **ausgelacht**.|The others laughed at him.|
+das Gelächter|n|laughter|Lautes **Gelächter** war zu hören.|Loud laughter could be heard.|
+# root=trinken | theme=Comida y bebida
+trinken|v|to drink|Was möchtest du **trinken**?|What would you like to drink?|🥤
+das Getränk|n|drink, beverage|Die **Getränke** sind im Kühlschrank.|The drinks are in the fridge.|
+ertrinken|v|to drown|Er wäre fast **ertrunken**.|He almost drowned.|
+betrunken|adj|drunk|Er war total **betrunken**.|He was totally drunk.|
+austrinken|v|to drink up|**Trink** deinen Tee **aus**!|Drink up your tea!|
+die Tränke|n|watering place|Die Kühe gehen zur **Tränke**.|The cows go to the watering place.|
+# root=Mund | theme=Cuerpo y salud
+der Mund|n|mouth|Mach den **Mund** auf!|Open your mouth!|👄
+mündlich|adj|oral, verbal|Die Prüfung ist **mündlich**.|The exam is oral.|
+die Mündung|n|mouth (of river)|Hamburg liegt an der **Mündung** der Elbe.|Hamburg lies at the mouth of the Elbe.|
+münden|v|to flow into|Die Elbe **mündet** in die Nordsee.|The Elbe flows into the North Sea.|
+der Vormund|n|guardian|Er ist der **Vormund** des Kindes.|He's the child's guardian.|
+# root=löschen | theme=Acciones cotidianas
+löschen|v|to extinguish; to delete|Ich habe die Datei **gelöscht**.|I deleted the file.|
+erlöschen|v|to go out; to expire|Das Feuer ist **erloschen**.|The fire has gone out.|
+auslöschen|v|to extinguish, to wipe out|Die Familie wurde **ausgelöscht**.|The family was wiped out.|
+# root=Charakter | theme=Emociones y carácter
+der Charakter|n|character|Er hat einen starken **Charakter**.|He has a strong character.|
+charakteristisch|adj|characteristic|Das ist **charakteristisch** für ihn.|That's characteristic of him.|
+charakterisieren|v|to characterise|Wie würdest du ihn **charakterisieren**?|How would you characterise him?|
+# root=verzichten | theme=Acciones cotidianas
+verzichten|v|to do without, to give up|Ich **verzichte** auf Zucker.|I'm giving up sugar.|
+der Verzicht|n|renunciation, sacrifice|Der **Verzicht** fiel ihm schwer.|Going without was hard for him.|
+unverzichtbar|adj|indispensable|Das Handy ist **unverzichtbar**.|The phone is indispensable.|
+# root=Liga | theme=Arte, cultura y ocio
+die Liga|n|league|Die Mannschaft spielt in der ersten **Liga**.|The team plays in the first division.|
+die Landesliga|n|regional league|Er spielt in der **Landesliga**.|He plays in the regional league.|
+# root=Experte | theme=Trabajo y economía
+der Experte|n|expert|Fragen Sie einen **Experten**.|Ask an expert.|
+die Expertin|n|expert (female)|Sie ist **Expertin** für Klima.|She's a climate expert.|
+die Expertise|n|expertise; expert report|Wir brauchen seine **Expertise**.|We need his expertise.|
+# root=drohen | theme=Sociedad, política y ley
+drohen|v|to threaten|Er **droht** mit Kündigung.|He's threatening to quit.|
+die Drohung|n|threat|Das ist eine leere **Drohung**.|That's an empty threat.|
+bedrohen|v|to threaten|Die Tiere sind vom Aussterben **bedroht**.|The animals are threatened with extinction.|
+die Bedrohung|n|threat|Der Klimawandel ist eine **Bedrohung**.|Climate change is a threat.|
+bedrohlich|adj|threatening, menacing|Die Lage ist **bedrohlich**.|The situation is threatening.|
+# root=Drohne | theme=Ciencia y tecnología
+die Drohne|n|drone|Eine **Drohne** fliegt über das Haus.|A drone is flying over the house.|
+# root=schenken | theme=Personas y relaciones
+schenken|v|to give (as a present)|Was **schenkst** du ihm?|What are you giving him?|
+das Geschenk|n|present, gift|Danke für das **Geschenk**!|Thanks for the present!|🎁
+das Weihnachtsgeschenk|n|Christmas present|Ich habe noch kein **Weihnachtsgeschenk**.|I don't have a Christmas present yet.|
+verschenken|v|to give away|Wir **verschenken** die alten Möbel.|We're giving away the old furniture.|
+# root=extrem | theme=Sociedad, política y ley
+extrem|adj|extreme|Das Wetter ist **extrem**.|The weather is extreme.|
+der Extremismus|n|extremism|Wir kämpfen gegen **Extremismus**.|We're fighting extremism.|
+der Extremist|n|extremist|Die **Extremisten** wurden festgenommen.|The extremists were arrested.|
+der Rechtsextremismus|n|right-wing extremism|Der **Rechtsextremismus** nimmt zu.|Right-wing extremism is increasing.|
+# root=Blut | theme=Cuerpo y salud
+das Blut|n|blood|Er hat viel **Blut** verloren.|He lost a lot of blood.|🩸
+bluten|v|to bleed|Meine Nase **blutet**.|My nose is bleeding.|
+blutig|adj|bloody|Das Fleisch ist noch **blutig**.|The meat is still rare.|
+der Blutdruck|n|blood pressure|Er hat hohen **Blutdruck**.|He has high blood pressure.|
+die Blutung|n|bleeding|Die **Blutung** hat aufgehört.|The bleeding has stopped.|
+# root=Spiegel | theme=Casa y hogar
+der Spiegel|n|mirror|Sie schaut in den **Spiegel**.|She looks in the mirror.|🪞
+spiegeln|v|to reflect, to mirror|Der See **spiegelt** die Berge.|The lake reflects the mountains.|
+widerspiegeln|v|to reflect|Das Ergebnis **spiegelt** die Stimmung **wider**.|The result reflects the mood.|
+# root=Standard | theme=Cualidades y descripciones
+der Standard|n|standard|Das Hotel hat einen hohen **Standard**.|The hotel has a high standard.|
+# root=klappen | theme=Acciones cotidianas
+klappen|v|to work out|Hat alles **geklappt**?|Did everything work out?|
+die Klappe|n|flap; trap (mouth)|Halt die **Klappe**!|Shut up!|
+# root=Katze | theme=Naturaleza y animales
+die Katze|n|cat|Die **Katze** schläft auf dem Sofa.|The cat is sleeping on the sofa.|🐱
+das Kätzchen|n|kitten|Das **Kätzchen** spielt mit dem Ball.|The kitten is playing with the ball.|
+der Kater|n|tomcat; hangover|Ich habe heute einen **Kater**.|I have a hangover today.|
+# root=Industrie | theme=Trabajo y economía
+die Industrie|n|industry|Die **Industrie** braucht Fachkräfte.|Industry needs skilled workers.|🏭
+industriell|adj|industrial|Das ist eine **industrielle** Region.|That's an industrial region.|
+die Industrialisierung|n|industrialisation|Die **Industrialisierung** veränderte alles.|Industrialisation changed everything.|
+die Automobilindustrie|n|car industry|Die **Automobilindustrie** ist wichtig für Deutschland.|The car industry is important for Germany.|
+# root=sinken | theme=Movimiento y viajes
+sinken|v|to sink; to fall|Die Preise **sinken**.|Prices are falling.|
+versinken|v|to sink; to be absorbed|Er **versank** in Gedanken.|He was lost in thought.|
+senken|v|to lower|Die Bank **senkt** die Zinsen.|The bank is lowering interest rates.|
+die Senkung|n|reduction|Wir fordern eine **Senkung** der Steuern.|We're calling for a tax cut.|
+# root=Herbst | theme=Tiempo y calendario
+der Herbst|n|autumn|Im **Herbst** fallen die Blätter.|In autumn the leaves fall.|🍁
+herbstlich|adj|autumnal|Es ist schon **herbstlich** kühl.|It's already autumnally cool.|

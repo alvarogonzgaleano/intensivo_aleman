@@ -150,6 +150,11 @@ erfreulich|adj|pleasing, gratifying|Das ist eine **erfreuliche** Nachricht.|That
 der Friede|n|peace (also: Frieden)|Wir wollen in **Frieden** leben.|We want to live in peace.|☮️
 friedlich|adj|peaceful|Die Demonstration blieb **friedlich**.|The demonstration remained peaceful.|
 zufrieden|adj|satisfied, content|Ich bin mit dem Ergebnis **zufrieden**.|I'm satisfied with the result.|
-die Zufriedenheit|n|satisfaction|Die **Zufriedenheit** der Kunden ist hoch.|Customer satisfaction is high.|
-unzufrieden|adj|dissatisfied|Viele sind mit der Regierung **unzufrieden**.|Many are dissatisfied with the government.|
-der Friedhof|n|cemetery|Meine Großeltern liegen auf diesem **Friedhof**.|My grandparents are buried in this cemetery.|🪦
+die Zufriedenheit|n|satisfaction|Die **Zufriedenheit** der Kunden ist wichtig.|Customer satisfaction is important.|
+unzufrieden|adj|dissatisfied|Er ist mit seinem Job **unzufrieden**.|He's dissatisfied with his job.|
+die Unzufriedenheit|n|dissatisfaction|Die **Unzufriedenheit** wächst.|Dissatisfaction is growing.|
+der Frieden|n|peace|Wir wollen in **Frieden** leben.|We want to live in peace.|🕊️
+befriedigen|v|to satisfy|Das **befriedigt** mich nicht.|That doesn't satisfy me.|
+befriedigend|adj|satisfactory|Das Ergebnis ist **befriedigend**.|The result is satisfactory.|
+die Befriedigung|n|satisfaction|Die Arbeit gibt mir **Befriedigung**.|The work gives me satisfaction.|
+der Friedhof|n|cemetery|Das Grab ist auf dem **Friedhof**.|The grave is in the cemetery.|
