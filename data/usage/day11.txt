@@ -1,0 +1,725 @@
+# Day 11 usage notes
+@ solcher
+u: Demonstrative "such (a)", declined like dieser. After ein it takes adjective endings (ein solcher Fall); "so ein" is the everyday equivalent.
+e: Ich habe noch nie eine solche Angst gehabt. | I've never been so scared.
+e: Solche Fehler passieren jedem. | Mistakes like that happen to everyone.
+@ etwa
+u: Adverb "about, approximately"; in questions it signals surprise or doubt: "Bist du etwa krank?" = you're not ill, are you?
+e: Hast du etwa alles aufgegessen? | Don't tell me you've eaten it all?
+e: Die Stadt hat etwa 50.000 Einwohner. | The town has about 50,000 inhabitants.
+@ irgendetwas
+u: Pronoun "anything, something (or other)" (colloquially irgendwas).
+e: Irgendetwas stimmt hier nicht. | Something's not right here.
+e: Brauchst du irgendetwas? | Do you need anything?
+@ etwaig
+u: Adjective "any, possible (should it arise)" (formal; only before nouns).
+e: Etwaige Kosten trägt der Käufer. | Any costs are borne by the buyer.
+e: Bei etwaigen Problemen melden Sie sich. | Get in touch if any problems arise.
+@ teil
+u: Masculine noun "part, portion" (der Teil); neuter das Teil = a piece, component. "Zum Teil" = partly; "ich für meinen Teil" = for my part.
+e: Das ist zum Teil richtig. | That's partly true.
+e: Ich für meinen Teil bin zufrieden. | For my part, I'm satisfied.
+@ teilung
+u: Feminine noun "division, partition, sharing".
+e: Die Teilung der Stadt dauerte 28 Jahre. | The division of the city lasted 28 years.
+e: Die Teilung des Erbes führte zu Streit. | Dividing the inheritance led to a dispute.
+@ unterteilen
+u: Inseparable verb "to subdivide, to divide up (in + accusative)".
+e: Der Kurs ist in vier Module unterteilt. | The course is divided into four modules.
+e: Man unterteilt das Jahr in Quartale. | The year is divided into quarters.
+@ beteiligte
+u: Noun declined like an adjective "person involved, participant, party": der/die Beteiligte, ein Beteiligter.
+e: Ein Beteiligter wurde verletzt. | One of those involved was injured.
+e: Die Beteiligten trafen sich vor Gericht. | The parties met in court.
+@ aufteilen
+u: Separable verb "to divide (up), to split, to share out" (unter + dative / in + accusative).
+e: Wir teilen die Arbeit unter uns auf. | We split the work among ourselves.
+e: Die Klasse wird in zwei Gruppen aufgeteilt. | The class is divided into two groups.
+@ teilzeit
+u: Feminine noun "part-time (work)". "In Teilzeit arbeiten" = to work part-time. Opposite: Vollzeit.
+e: Nach der Geburt arbeitet er in Teilzeit. | After the birth he's working part-time.
+e: Wir suchen eine Teilzeitkraft. | We're looking for a part-time worker.
+@ teilen
+u: Regular verb "to share; to divide". "Sich etwas teilen" = to share something; "geteilt durch" = divided by.
+e: Ich teile deine Meinung. | I share your opinion.
+e: Zehn geteilt durch zwei ist fünf. | Ten divided by two is five.
+@ einteilung
+u: Feminine noun "division, classification, allocation; planning (of time)".
+e: Die Einteilung der Schichten macht der Chef. | The boss does the shift allocation.
+e: Eine gute Einteilung der Zeit ist wichtig. | Good time management is important.
+@ pressemitteilung
+u: Feminine noun "press release".
+e: Laut Pressemitteilung tritt der Chef zurück. | According to the press release the boss is resigning.
+e: Wir schicken die Pressemitteilung morgen raus. | We're sending out the press release tomorrow.
+@ teilweise
+u: Adverb/adjective "partly, partially, in part".
+e: Die Straße ist teilweise gesperrt. | The road is partially closed.
+e: Ich habe den Film nur teilweise verstanden. | I only partly understood the film.
+@ teils
+u: Adverb "partly"; "teils ... teils" = partly ... partly; "teils, teils" = so-so.
+e: Wie war der Urlaub? – Teils, teils. | How was the holiday? – So-so.
+e: Die Gäste kamen teils aus Italien, teils aus Frankreich. | The guests came partly from Italy, partly from France.
+@ anteil
+u: Masculine noun "share, proportion, part". "Anteil nehmen an" = to sympathise with, to take an interest in.
+e: Jeder bekommt seinen Anteil. | Everyone gets their share.
+e: Sie nahm Anteil an seinem Schicksal. | She sympathised with his fate.
+@ beteiligen
+u: Inseparable verb "sich beteiligen an" + dative = to take part in, to participate; "jemanden beteiligen" = to give someone a share.
+e: Willst du dich an dem Geschenk beteiligen? | Do you want to chip in for the present?
+e: Die Mitarbeiter werden am Gewinn beteiligt. | Employees get a share of the profit.
+@ beteiligung
+u: Feminine noun "participation, involvement; stake (in a company); turnout".
+e: Die Firma hat eine Beteiligung an dem Start-up. | The company has a stake in the start-up.
+e: Ohne Beteiligung der Bürger geht es nicht. | It won't work without citizen involvement.
+@ verteilen
+u: Inseparable verb "to distribute, to hand out, to spread"; sich verteilen = to spread out.
+e: Die Gäste verteilten sich im Garten. | The guests spread out around the garden.
+e: Sie verteilen Flyer in der Fußgängerzone. | They're handing out flyers in the pedestrian zone.
+@ verteilung
+u: Feminine noun "distribution, allocation".
+e: Die Verteilung der Aufgaben ist fair. | The allocation of tasks is fair.
+e: Die Verteilung der Hilfsgüter beginnt morgen. | The distribution of aid begins tomorrow.
+@ urteil
+u: Neuter noun "verdict, judgement; opinion". "Sich ein Urteil bilden" = to form an opinion.
+e: Bilde dir selbst ein Urteil. | Make up your own mind.
+e: Gegen das Urteil legte er Berufung ein. | He appealed against the verdict.
+@ verurteilen
+u: Inseparable verb "to sentence, to convict (zu = to); to condemn".
+e: Wir verurteilen jede Form von Gewalt. | We condemn all forms of violence.
+e: Sie wurde zu einer Geldstrafe verurteilt. | She was fined.
+@ urteilen
+u: Regular verb "to judge" (über + accusative). "Nach ... zu urteilen" = judging by ...
+e: Nach seinem Gesicht zu urteilen, ist er sauer. | Judging by his face, he's annoyed.
+e: Urteile nicht über Menschen, die du nicht kennst. | Don't judge people you don't know.
+@ verurteilung
+u: Feminine noun "conviction, sentencing; condemnation".
+e: Nach seiner Verurteilung kam er ins Gefängnis. | After his conviction he went to prison.
+e: Es gab eine internationale Verurteilung des Angriffs. | There was international condemnation of the attack.
+@ vorurteil
+u: Neuter noun "prejudice" (gegen + accusative).
+e: Sie hat Vorurteile gegen Ausländer. | She's prejudiced against foreigners.
+e: Das ist nur ein Vorurteil. | That's just a prejudice.
+@ beurteilen
+u: Inseparable verb "to judge, to assess, to evaluate".
+e: Man sollte niemanden nach dem Aussehen beurteilen. | You shouldn't judge anyone by their looks.
+e: Der Lehrer beurteilt die Arbeit. | The teacher assesses the work.
+@ beurteilung
+u: Feminine noun "assessment, evaluation, appraisal".
+e: Die Beurteilung erfolgt durch zwei Prüfer. | Assessment is carried out by two examiners.
+e: Mein Chef schreibt meine jährliche Beurteilung. | My boss writes my annual appraisal.
+@ abteilung
+u: Feminine noun "department, section, ward (hospital)".
+e: Er leitet die Abteilung seit zwei Jahren. | He's been head of the department for two years.
+e: Sie liegt auf der Abteilung für Kinder. | She's on the children's ward.
+@ mitteilen
+u: Separable verb "to inform, to notify, to tell" (dative person + accusative thing); formal.
+e: Wir müssen Ihnen leider mitteilen, dass ... | We regret to inform you that ...
+e: Teil mir bitte rechtzeitig mit, ob du kommst. | Let me know in good time whether you're coming.
+@ uebermitteln
+u: Inseparable verb "to transmit, to convey, to pass on".
+e: Bitte übermitteln Sie ihm meine Grüße. | Please give him my regards.
+e: Die Ergebnisse werden per E-Mail übermittelt. | The results are sent by email.
+@ mitteilung
+u: Feminine noun "message, notification, announcement".
+e: Ich habe eine wichtige Mitteilung für Sie. | I have an important announcement for you.
+e: Die Mitteilung kam per Post. | The notification came by post.
+@ erteilen
+u: Inseparable verb "to give, to grant (formal)": Auskunft/Erlaubnis/Unterricht/eine Absage erteilen.
+e: Wer hat Ihnen die Erlaubnis erteilt? | Who gave you permission?
+e: Sie erteilte ihm eine klare Absage. | She turned him down flat.
+@ grossteil
+u: Masculine noun "majority, bulk, large part".
+e: Den Großteil des Tages verbringe ich im Büro. | I spend most of the day at the office.
+e: Ein Großteil der Bevölkerung ist dagegen. | A large part of the population is against it.
+@ ersatzteil
+u: Neuter noun "spare part".
+e: Für alte Autos gibt es kaum Ersatzteile. | There are hardly any spare parts for old cars.
+e: Das Ersatzteil kostet 50 Euro. | The spare part costs 50 euros.
+@ abteil
+u: Neuter noun "compartment (train)".
+e: Ist in diesem Abteil noch ein Platz frei? | Is there a free seat in this compartment?
+e: Das Abteil war voll mit Schülern. | The compartment was full of pupils.
+@ einteilen
+u: Separable verb "to divide (up), to classify; to plan, to budget (time, money); to assign (to a shift)".
+e: Teil dir das Geld gut ein! | Budget your money carefully!
+e: Ich bin für die Nachtschicht eingeteilt. | I've been put on the night shift.
+@ fast
+u: Adverb "almost, nearly". False friend: "fast" in English = schnell.
+e: Fast alle waren da. | Almost everyone was there.
+e: Ich wäre fast hingefallen. | I nearly fell over.
+@ fasten
+u: Regular verb "to fast"; Fastenzeit = Lent.
+e: Sie fastet einmal im Jahr eine Woche lang. | She fasts for a week once a year.
+e: In der Fastenzeit verzichte ich auf Süßes. | During Lent I give up sweets.
+@ fest
+u: Adjective "firm, solid, fixed, permanent"; adverb "firmly, tightly". "Fest angestellt" = permanently employed; das Fest = party, festival (separate word).
+e: Sie hat eine feste Stelle. | She has a permanent job.
+e: Ich bin fest davon überzeugt. | I'm firmly convinced of it.
+@ festigen
+u: Regular verb "to consolidate, to strengthen".
+e: Übung festigt das Wissen. | Practice consolidates knowledge.
+e: Die Freundschaft hat sich gefestigt. | The friendship has grown stronger.
+@ festlegen
+u: Separable verb "to fix, to set, to lay down"; sich festlegen = to commit oneself.
+e: Ich will mich noch nicht festlegen. | I don't want to commit myself yet.
+e: Die Regeln sind im Vertrag festgelegt. | The rules are set out in the contract.
+@ festung
+u: Feminine noun "fortress".
+e: Die Festung wurde nie erobert. | The fortress was never captured.
+e: Von der Festung hat man einen tollen Blick. | There's a great view from the fortress.
+@ befestigen
+u: Inseparable verb "to fasten, to attach, to fix; to fortify".
+e: Befestige das Bild mit zwei Schrauben. | Fix the picture with two screws.
+e: Das Schild ist an der Wand befestigt. | The sign is attached to the wall.
+@ geld
+u: Neuter noun "money" (uncountable in this sense; plural Gelder = funds). "Geld abheben" = to withdraw money.
+e: Ich muss Geld abheben. | I need to withdraw some money.
+e: Zeit ist Geld. | Time is money.
+@ bargeld
+u: Neuter noun "cash".
+e: Zahlen Sie mit Karte oder in bar? – Mit Bargeld. | Card or cash? – Cash.
+e: In Deutschland zahlt man oft mit Bargeld. | In Germany people often pay in cash.
+@ geldstrafe
+u: Feminine noun "fine (penalty)".
+e: Für Falschparken gibt es eine Geldstrafe. | There's a fine for illegal parking.
+e: Das Gericht verhängte eine hohe Geldstrafe. | The court imposed a heavy fine.
+@ taschengeld
+u: Neuter noun "pocket money, allowance".
+e: Wie viel Taschengeld bekommst du? | How much pocket money do you get?
+e: Er spart sein Taschengeld für ein Fahrrad. | He's saving his pocket money for a bike.
+@ trinkgeld
+u: Neuter noun "tip (gratuity)". In Germany about 5–10% is usual; you say the total when paying ("Machen Sie 20").
+e: Wie viel Trinkgeld gibt man in Deutschland? | How much do you tip in Germany?
+e: Das Trinkgeld ist im Preis enthalten. | The tip is included in the price.
+@ geldboerse
+u: Feminine noun "purse, wallet" (formal; colloquially Portemonnaie, Geldbeutel).
+e: Er zog seine Geldbörse aus der Tasche. | He took his wallet out of his pocket.
+e: In der Geldbörse waren 100 Euro. | There were 100 euros in the purse.
+@ geldbeutel
+u: Masculine noun "purse, wallet" (common in southern Germany).
+e: Hast du deinen Geldbeutel dabei? | Have you got your wallet with you?
+e: Das schont den Geldbeutel. | That's easy on the wallet.
+@ kleingeld
+u: Neuter noun "(small) change, coins".
+e: Ich habe kein Kleingeld für den Automaten. | I've no change for the machine.
+e: Kannst du mir zehn Euro in Kleingeld wechseln? | Can you give me change for ten euros?
+@ geldautomat
+u: Masculine noun "cash machine, ATM" (n-noun: den/dem Geldautomaten).
+e: Der Geldautomat hat meine Karte geschluckt. | The cash machine swallowed my card.
+e: Am Geldautomaten ist eine Schlange. | There's a queue at the ATM.
+@ geldanlage
+u: Feminine noun "investment".
+e: Immobilien sind eine beliebte Geldanlage. | Property is a popular investment.
+e: Er berät Kunden zur Geldanlage. | He advises clients on investments.
+@ problem
+u: Neuter noun "problem". "Kein Problem!" = no problem; "Probleme haben mit" = to have problems with.
+e: Ich habe ein Problem mit meinem Laptop. | I have a problem with my laptop.
+e: Das ist nicht mein Problem. | That's not my problem.
+@ problematisch
+u: Adjective "problematic, difficult".
+e: Das Verhältnis zu seinem Vater ist problematisch. | His relationship with his father is difficult.
+e: Ich finde das problematisch. | I find that problematic.
+@ problemlos
+u: Adjective/adverb "without any problems, easily".
+e: Die Reise verlief problemlos. | The journey went smoothly.
+e: Man kann problemlos mit Karte zahlen. | You can easily pay by card.
+@ problematik
+u: Feminine noun "problem(s), difficulty, issue" (formal; the complex of problems around a topic).
+e: Er kennt die Problematik aus eigener Erfahrung. | He knows the issue from his own experience.
+e: Die Problematik des Klimawandels ist komplex. | The problems of climate change are complex.
+@ kennen
+u: Mixed verb (kannte, gekannt) "to know, to be acquainted with" (people, places, things). Compare wissen (to know a fact).
+e: Ich kenne Berlin sehr gut. | I know Berlin very well.
+e: Woher kennt ihr euch? | How do you know each other?
+@ auskennen
+u: Separable mixed verb "sich auskennen" = to know one's way around, to be knowledgeable (in/mit + dative).
+e: Er kennt sich mit Computern gut aus. | He knows a lot about computers.
+e: Ich kenne mich in München nicht aus. | I don't know my way around Munich.
+@ kennenlernen
+u: Separable verb "to get to know, to meet (for the first time)". Also spelled kennen lernen.
+e: Ich möchte dich besser kennenlernen. | I'd like to get to know you better.
+e: Freut mich, Sie kennenzulernen! | Pleased to meet you!
+@ bekannt
+u: Adjective "known, well-known, famous; familiar". "Bekannt für" = known for; "jemandem bekannt vorkommen" = to seem familiar.
+e: Die Stadt ist bekannt für ihr Bier. | The town is known for its beer.
+e: Du kommst mir bekannt vor. | You look familiar.
+@ bekannte
+u: Noun declined like an adjective "acquaintance": der/die Bekannte, ein Bekannter. Less close than a Freund.
+e: Eine Bekannte hat mir die Wohnung vermittelt. | An acquaintance found me the flat.
+e: Wir haben viele Bekannte, aber wenige Freunde. | We have many acquaintances but few friends.
+@ bekanntlich
+u: Adverb "as is well known, as everyone knows".
+e: Übung macht bekanntlich den Meister. | As everyone knows, practice makes perfect.
+e: Bekanntlich regnet es in Hamburg oft. | As is well known, it often rains in Hamburg.
+@ unbekannt
+u: Adjective "unknown, unfamiliar". "Empfänger unbekannt" = addressee unknown.
+e: Der Absender ist unbekannt. | The sender is unknown.
+e: Mir ist das Wort unbekannt. | I don't know this word.
+@ bekanntgeben
+u: Separable irregular verb "to announce, to make public" (also bekannt geben).
+e: Die Firma gab ihre Pläne bekannt. | The company announced its plans.
+e: Wann wird der Termin bekanntgegeben? | When will the date be announced?
+@ bekanntgabe
+u: Feminine noun "announcement, publication".
+e: Nach Bekanntgabe der Ergebnisse jubelten alle. | Everyone cheered after the results were announced.
+e: Die Bekanntgabe erfolgt im Internet. | The announcement will be made online.
+@ bekanntschaft
+u: Feminine noun "acquaintance (the relationship); circle of acquaintances". "Bekanntschaft machen mit" = to make the acquaintance of.
+e: Wir haben eine nette Bekanntschaft gemacht. | We made a nice new acquaintance.
+e: Im Urlaub machte er Bekanntschaft mit einem Hai. | On holiday he had an encounter with a shark.
+@ erkennen
+u: Inseparable mixed verb "to recognise; to realise, to see; to identify".
+e: Er erkannte seinen Fehler. | He realised his mistake.
+e: Ich erkenne dich auf dem Foto kaum. | I can hardly recognise you in the photo.
+@ erkennbar
+u: Adjective "recognisable, discernible, visible".
+e: Es ist kein Muster erkennbar. | No pattern is discernible.
+e: Die Schrift ist gut erkennbar. | The writing is easy to make out.
+@ erkenntnis
+u: Feminine noun "realisation, insight, finding" (plural Erkenntnisse).
+e: Ich kam zu der Erkenntnis, dass ich mich ändern muss. | I came to the realisation that I need to change.
+e: Nach neuesten Erkenntnissen ist das gesund. | According to the latest findings that's healthy.
+@ anerkennen
+u: Separable mixed verb "to recognise (officially), to acknowledge, to appreciate".
+e: Man muss anerkennen, dass er sich bemüht. | You have to acknowledge that he's trying.
+e: Das Land wurde international anerkannt. | The country was recognised internationally.
+@ anerkannt
+u: Adjective "recognised, acknowledged, accredited, respected".
+e: Das ist eine staatlich anerkannte Schule. | That's a state-accredited school.
+e: Die Methode ist wissenschaftlich anerkannt. | The method is scientifically recognised.
+@ anerkennung
+u: Feminine noun "recognition, acknowledgement, appreciation".
+e: In Anerkennung ihrer Verdienste bekam sie einen Preis. | In recognition of her services she received an award.
+e: Die Anerkennung ausländischer Abschlüsse dauert lange. | Recognition of foreign qualifications takes a long time.
+@ kenntnis
+u: Feminine noun "knowledge" (usually plural Kenntnisse = skills, knowledge). "Zur Kenntnis nehmen" = to take note of; "in Kenntnis setzen" = to inform.
+e: Ich habe Ihren Einwand zur Kenntnis genommen. | I've taken note of your objection.
+e: Sie hat gute Kenntnisse in Excel. | She has good Excel skills.
+@ kennzeichnen
+u: Inseparable verb "to mark, to label; to characterise".
+e: Der Weg ist gut gekennzeichnet. | The path is well marked.
+e: Humor kennzeichnet seine Bücher. | Humour characterises his books.
+@ kennzeichen
+u: Neuter noun "characteristic, mark; number plate (car)".
+e: Ein Kennzeichen dieser Pflanze sind die roten Blätter. | A characteristic of this plant is its red leaves.
+e: Hast du das Kennzeichen gesehen? | Did you see the number plate?
+@ kennzeichnung
+u: Feminine noun "labelling, marking, identification".
+e: Die Kennzeichnung der Inhaltsstoffe ist unvollständig. | The labelling of ingredients is incomplete.
+e: Die Kennzeichnung der Notausgänge ist gut sichtbar. | The emergency exits are clearly marked.
+@ bekennen
+u: Inseparable mixed verb "to confess, to admit"; "sich bekennen zu" = to profess, to declare support for; "sich schuldig bekennen" = to plead guilty.
+e: Sie bekennt sich offen zu ihrem Glauben. | She openly professes her faith.
+e: Eine Gruppe bekannte sich zu dem Anschlag. | A group claimed responsibility for the attack.
+@ bekenntnis
+u: Neuter noun "confession; commitment, declaration (zu + dative); religious denomination".
+e: Er legte ein Bekenntnis ab. | He made a confession.
+e: Welches Bekenntnis haben Sie? | What's your religious denomination?
+@ kenner
+u: Masculine noun "connoisseur, expert" (feminine Kennerin).
+e: Sie ist eine Kennerin der Region. | She's an expert on the region.
+e: Für Kenner ist das ein Geheimtipp. | For connoisseurs this is an insider tip.
+@ kennwort
+u: Neuter noun "password; code word" (= Passwort).
+e: Ich habe mein Kennwort vergessen. | I've forgotten my password.
+e: Ändern Sie regelmäßig Ihr Kennwort. | Change your password regularly.
+@ setzen
+u: Regular verb "to put, to place (in a sitting position); to set"; sich setzen = to sit down (movement, + accusative). Compare sitzen (to be sitting). "Setzen auf" = to bet on.
+e: Setz dich zu mir! | Come and sit with me!
+e: Ich setze auf Sieg. | I'm betting on a win.
+@ durchsetzung
+u: Feminine noun "enforcement, implementation, assertion".
+e: Die Durchsetzung des Rauchverbots wird kontrolliert. | Enforcement of the smoking ban is monitored.
+e: Es geht um die Durchsetzung unserer Interessen. | It's about asserting our interests.
+@ festsetzen
+u: Separable verb "to fix, to set (price, date); to detain"; sich festsetzen = to settle, to take hold.
+e: Die Polizei setzte den Verdächtigen fest. | The police detained the suspect.
+e: Der Schmutz setzt sich in den Ritzen fest. | The dirt gets stuck in the cracks.
+@ vorgesetzte
+u: Noun declined like an adjective "superior, boss": der/die Vorgesetzte, ein Vorgesetzter.
+e: Sprich mit deiner Vorgesetzten darüber. | Talk to your boss about it.
+e: Mein Vorgesetzter hat den Urlaub genehmigt. | My superior approved the leave.
+@ aufsetzen
+u: Separable verb "to put on (hat, glasses); to draft (a document); to put on (to boil); to land (plane)".
+e: Ich setze Wasser für Tee auf. | I'll put the kettle on for tea.
+e: Der Anwalt setzt einen Vertrag auf. | The lawyer is drafting a contract.
+@ ansetzen
+u: Separable verb "to schedule, to fix; to attach; to start (to do something); to put on (weight, rust)".
+e: Er setzte zum Sprung an. | He got ready to jump.
+e: Das Fahrrad hat Rost angesetzt. | The bike has started to rust.
+@ einsetzen
+u: Separable verb "to insert; to use, to deploy; to appoint; to start (rain, etc.)"; "sich einsetzen für" = to stand up for, to campaign for.
+e: Am Abend setzte Regen ein. | Rain set in in the evening.
+e: Die Polizei setzte Hunde ein. | The police used dogs.
+@ einsatz
+u: Masculine noun "commitment, effort; use, deployment; operation, mission; stake (bet)". "Im Einsatz" = on duty.
+e: Die Feuerwehr war die ganze Nacht im Einsatz. | The fire brigade was in action all night.
+e: Der Einsatz von Handys ist verboten. | The use of mobile phones is prohibited.
+@ ersetzen
+u: Inseparable verb "to replace (durch = with); to reimburse, to compensate".
+e: Die Versicherung ersetzt den Schaden. | The insurance covers the damage.
+e: Wir ersetzen das alte Fenster durch ein neues. | We're replacing the old window with a new one.
+@ ersatz
+u: Masculine noun "replacement, substitute; compensation". Borrowed into English as "ersatz" (inferior substitute).
+e: Als Ersatz bekommen Sie einen Gutschein. | As compensation you'll get a voucher.
+e: Es gibt keinen Ersatz für Erfahrung. | There's no substitute for experience.
+@ besetzen
+u: Inseparable verb "to occupy; to fill (a post, role); to cast".
+e: Die Stelle wurde neu besetzt. | The post has been filled.
+e: Studenten besetzten das Gebäude. | Students occupied the building.
+@ besetzt
+u: Adjective "occupied, taken; engaged (phone, toilet); busy".
+e: Die Leitung ist besetzt. | The line is engaged.
+e: Die Toilette ist besetzt. | The toilet is occupied.
+@ besatzung
+u: Feminine noun "crew; occupation (military), occupying forces".
+e: Die Besatzung begrüßt Sie an Bord. | The crew welcomes you on board.
+e: Die Stadt litt unter der Besatzung. | The city suffered under the occupation.
+@ besetzung
+u: Feminine noun "cast (film, play); line-up; filling (of a post); occupation".
+e: Die Besetzung der Stelle dauert noch. | Filling the post is taking a while.
+e: Die Band spielt in neuer Besetzung. | The band is playing with a new line-up.
+@ umsetzen
+u: Separable verb "to implement, to put into practice; to move; to turn over (sales)".
+e: Er setzt seine Pläne in die Tat um. | He puts his plans into action.
+e: Der Laden setzt viel Geld um. | The shop turns over a lot of money.
+@ umsetzung
+u: Feminine noun "implementation, realisation".
+e: Die Umsetzung der Reform dauert Jahre. | Implementing the reform takes years.
+e: Gute Idee, schlechte Umsetzung. | Good idea, poor execution.
+@ umsatz
+u: Masculine noun "turnover, sales, revenue".
+e: Der Umsatz im Dezember ist am höchsten. | Sales are highest in December.
+e: Die Firma macht 2 Millionen Euro Umsatz. | The company has a turnover of 2 million euros.
+@ voraussetzen
+u: Separable verb "to require, to presuppose; to assume". "Vorausgesetzt, dass" = provided that.
+e: Ich komme, vorausgesetzt, es regnet nicht. | I'll come, provided it doesn't rain.
+e: Die Stelle setzt Erfahrung voraus. | The job requires experience.
+@ voraussetzung
+u: Feminine noun "prerequisite, requirement, condition". "Unter der Voraussetzung, dass" = on condition that.
+e: Unter der Voraussetzung, dass du hilfst, mache ich mit. | I'll join in on condition that you help.
+e: Deutschkenntnisse sind Voraussetzung. | Knowledge of German is required.
+@ uebersetzen
+u: Inseparable verb "to translate" (aus ... in/ins = from ... into). Separable übersetzen = to ferry across.
+e: Sie übersetzt Bücher aus dem Englischen ins Deutsche. | She translates books from English into German.
+e: Wie übersetzt man dieses Wort? | How do you translate this word?
+@ uebersetzung
+u: Feminine noun "translation".
+e: Ich lese das Buch in der deutschen Übersetzung. | I'm reading the book in German translation.
+e: Die Übersetzung kostet 100 Euro. | The translation costs 100 euros.
+@ uebersetzer
+u: Masculine noun "translator" (feminine Übersetzerin). For spoken interpretation: Dolmetscher.
+e: Der Übersetzer hat einen Fehler gemacht. | The translator made a mistake.
+e: Ich benutze einen Übersetzer im Internet. | I use an online translator.
+@ versetzen
+u: Inseparable verb "to transfer, to move; to move up (school year); to stand someone up; to put into (a state)".
+e: Sie hat mich gestern versetzt. | She stood me up yesterday.
+e: Die Nachricht versetzte alle in Panik. | The news threw everyone into panic.
+@ aussetzen
+u: Separable verb "to abandon (an animal); to suspend, to interrupt; to expose (to); "etwas auszusetzen haben an" = to find fault with.
+e: Du hast immer etwas auszusetzen! | You always find something to complain about!
+e: Wer setzt einen Hund an der Autobahn aus? | Who abandons a dog by the motorway?
+@ fortsetzen
+u: Separable verb "to continue, to resume".
+e: Nach der Pause setzen wir den Unterricht fort. | After the break we'll continue the lesson.
+e: Die Reise wurde am nächsten Tag fortgesetzt. | The journey was resumed the next day.
+@ fortsetzung
+u: Feminine noun "continuation; sequel; instalment". "Fortsetzung folgt" = to be continued.
+e: Fortsetzung folgt. | To be continued.
+e: Die Fortsetzung ist besser als der erste Teil. | The sequel is better than the first part.
+@ absetzen
+u: Separable verb "to drop off (passenger); to take off (hat, glasses); to set down; to dismiss; to stop taking (medicine); to deduct (tax)".
+e: Setz deine Brille ab! | Take your glasses off!
+e: Die Kosten kann man von der Steuer absetzen. | The costs are tax-deductible.
+@ zusammensetzen
+u: Separable verb "to put together, to assemble"; sich zusammensetzen = to sit down together; "sich zusammensetzen aus" = to consist of.
+e: Setzen wir uns zusammen und reden darüber. | Let's sit down together and talk about it.
+e: Er setzt das Puzzle zusammen. | He's putting the jigsaw together.
+@ zusammensetzung
+u: Feminine noun "composition, make-up; ingredients".
+e: Die Zusammensetzung der Gruppe ist gemischt. | The group has a mixed composition.
+e: Die chemische Zusammensetzung ist bekannt. | The chemical composition is known.
+@ gesetz
+u: Neuter noun "law, act (statute)". "Gegen das Gesetz verstoßen" = to break the law.
+e: Er hat gegen das Gesetz verstoßen. | He broke the law.
+e: Das Parlament hat das Gesetz beschlossen. | Parliament passed the law.
+@ gesetzlich
+u: Adjective/adverb "legal(ly), statutory": gesetzlicher Feiertag = public holiday; gesetzliche Krankenversicherung = statutory health insurance.
+e: Der 3. Oktober ist ein gesetzlicher Feiertag. | 3 October is a public holiday.
+e: Die Firma ist gesetzlich verpflichtet, das zu melden. | The company is legally obliged to report it.
+@ satz
+u: Masculine noun "sentence; set (tennis); movement (music); rate; leap". "Ein Satz Reifen" = a set of tyres.
+e: Er gewann den ersten Satz 6:3. | He won the first set 6–3.
+e: Der Satz ist grammatisch falsch. | The sentence is grammatically wrong.
+@ ansatz
+u: Masculine noun "approach; beginning, first sign; base (hair)".
+e: Im Ansatz ist die Idee gut. | The idea is good in principle.
+e: Wir brauchen einen neuen Ansatz. | We need a new approach.
+@ absatz
+u: Masculine noun "paragraph; heel (shoe); sales (goods); landing (stairs)".
+e: Sie trägt Schuhe mit hohen Absätzen. | She's wearing high-heeled shoes.
+e: Der Absatz von E-Autos steigt. | Sales of electric cars are rising.
+@ aufsatz
+u: Masculine noun "essay, composition (school); article; top part (furniture)".
+e: Der Aufsatz soll 300 Wörter haben. | The essay should be 300 words long.
+e: Er schrieb einen Aufsatz über seine Ferien. | He wrote an essay about his holidays.
+@ grundsatz
+u: Masculine noun "principle".
+e: Er hat seine Grundsätze. | He has his principles.
+e: Es ist mein Grundsatz, nie zu lügen. | It's a principle of mine never to lie.
+@ grundsaetzlich
+u: Adjective/adverb "fundamental(ly), in principle; as a rule". Often implies "but": Grundsätzlich ja, aber ...
+e: Ich trinke grundsätzlich keinen Alkohol. | As a rule I don't drink alcohol.
+e: Das ist ein grundsätzliches Problem. | That's a fundamental problem.
+@ entsetzen
+u: Neuter noun "horror, dismay"; also verb entsetzen = to horrify.
+e: Mit Entsetzen sahen wir die Bilder. | We watched the pictures in horror.
+e: Die Tat entsetzte das ganze Land. | The crime horrified the whole country.
+@ entsetzt
+u: Adjective "horrified, appalled" (über + accusative).
+e: Er sah mich entsetzt an. | He looked at me in horror.
+e: Wir sind entsetzt über den Preis. | We're appalled at the price.
+@ tun
+u: Irregular verb (tat, getan) "to do; to put (colloquial)". "Zu tun haben" = to be busy / to have to do with; "so tun, als ob" = to pretend; "Es tut mir leid" = I'm sorry.
+e: Er tut so, als ob er schläft. | He's pretending to be asleep.
+e: Das hat nichts mit dir zu tun. | That has nothing to do with you.
+@ antun
+u: Separable irregular verb "to do (something) to someone" (dative person); usually negative.
+e: Tu dir das nicht an! | Don't put yourself through that!
+e: Was hat er dir angetan? | What did he do to you?
+@ tun-noun
+u: Neuter noun "actions, doings, activity" (formal).
+e: Sein Tun und Lassen interessiert mich nicht. | I'm not interested in what he does.
+e: Sie beobachtete sein Tun genau. | She watched his actions closely.
+@ sicher
+u: Adjective "safe, secure; sure, certain"; adverb "certainly, surely". "Sich (dative) sicher sein" = to be sure; "auf Nummer sicher gehen" = to play it safe.
+e: Hier bist du sicher. | You're safe here.
+e: Er kommt sicher gleich. | He's sure to come any minute.
+@ verunsichern
+u: Inseparable verb "to unsettle, to make insecure, to confuse".
+e: Seine Frage hat mich verunsichert. | His question unsettled me.
+e: Die Kunden sind verunsichert. | Customers are unsure.
+@ absichern
+u: Separable verb "to secure, to protect, to safeguard"; sich absichern = to cover oneself.
+e: Der Unfallort wurde abgesichert. | The scene of the accident was secured.
+e: Ich will mich rechtlich absichern. | I want to cover myself legally.
+@ sicherheit
+u: Feminine noun "safety, security; certainty; collateral". "In Sicherheit" = safe; "mit Sicherheit" = certainly.
+e: Das weiß ich mit Sicherheit. | I know that for certain.
+e: Die Kinder sind in Sicherheit. | The children are safe.
+@ sicherlich
+u: Adverb "certainly, surely, no doubt".
+e: Sie haben sicherlich davon gehört. | You've no doubt heard about it.
+e: Das war sicherlich nicht einfach. | That certainly wasn't easy.
+@ sichern
+u: Regular verb "to secure, to safeguard; to save (data), to back up".
+e: Die Mannschaft sicherte sich den Titel. | The team secured the title.
+e: Sicher regelmäßig deine Daten! | Back up your data regularly!
+@ sicherung
+u: Feminine noun "fuse; backup (data); safeguarding; safety catch".
+e: Mach eine Sicherung deiner Fotos. | Make a backup of your photos.
+e: Ziel ist die Sicherung der Arbeitsplätze. | The aim is to safeguard jobs.
+@ unsicher
+u: Adjective "unsafe; insecure; uncertain, unsure".
+e: Die Gegend ist nachts unsicher. | The area is unsafe at night.
+e: Er wirkt unsicher. | He seems insecure.
+@ unsicherheit
+u: Feminine noun "insecurity, uncertainty".
+e: Die politische Unsicherheit schadet der Wirtschaft. | Political uncertainty harms the economy.
+e: Er überspielt seine Unsicherheit. | He covers up his insecurity.
+@ versichern
+u: Inseparable verb "to insure; to assure (dative person)".
+e: Ich habe mein Fahrrad gegen Diebstahl versichert. | I've insured my bike against theft.
+e: Er versicherte mir, dass alles in Ordnung ist. | He assured me everything was fine.
+@ versicherung
+u: Feminine noun "insurance; insurance company; assurance".
+e: Ich habe eine Versicherung abgeschlossen. | I've taken out an insurance policy.
+e: Er arbeitet bei einer Versicherung. | He works for an insurance company.
+@ krankenversicherung
+u: Feminine noun "health insurance" (compulsory in Germany: gesetzlich or privat).
+e: Die Krankenversicherung übernimmt die Kosten. | Health insurance covers the costs.
+e: Er ist privat in der Krankenversicherung. | He has private health insurance.
+@ sicherheitsgurt
+u: Masculine noun "seat belt" (colloquially Gurt).
+e: Der Sicherheitsgurt hat ihm das Leben gerettet. | The seat belt saved his life.
+e: Bitte legen Sie den Sicherheitsgurt an. | Please fasten your seat belt.
+@ aufsicht
+u: Feminine noun "supervision; supervisor, person in charge".
+e: Wer hat heute die Aufsicht? | Who's on supervision duty today?
+e: Die Bank steht unter staatlicher Aufsicht. | The bank is under state supervision.
+@ aufsichtsrat
+u: Masculine noun "supervisory board" (of a German company); also a member of it.
+e: Sie sitzt im Aufsichtsrat von drei Firmen. | She sits on the supervisory boards of three companies.
+e: Der Aufsichtsrat hat den Chef entlassen. | The supervisory board dismissed the CEO.
+@ beabsichtigen
+u: Inseparable verb "to intend, to plan" (formal; = vorhaben).
+e: Das war nicht beabsichtigt. | That wasn't intentional.
+e: Was beabsichtigen Sie damit? | What do you intend by that?
+@ bild
+u: Neuter noun "picture, image, painting, photo". "Sich ein Bild machen" = to get an idea; "im Bilde sein" = to be in the picture.
+e: Ich muss mir erst ein Bild von der Lage machen. | First I need to get an idea of the situation.
+e: Bist du im Bilde? | Are you in the picture?
+@ bilden
+u: Regular verb "to form, to make up; to educate"; sich bilden = to form; to educate oneself.
+e: Es bildet sich eine Schlange. | A queue is forming.
+e: Reisen bildet. | Travel broadens the mind.
+@ bildung
+u: Feminine noun "education (in a broad sense); formation". Compare Ausbildung (vocational training).
+e: Jeder hat ein Recht auf Bildung. | Everyone has a right to education.
+e: Die Bildung einer neuen Regierung dauert. | Forming a new government takes time.
+@ gebildet
+u: Adjective "educated, cultured".
+e: Er ist ein gebildeter Mann. | He's an educated man.
+e: Gebildete Leute lesen viel. | Cultured people read a lot.
+@ ausbildung
+u: Feminine noun "training, vocational training, apprenticeship; education".
+e: Sie hat eine Ausbildung zur Bankkauffrau gemacht. | She trained as a bank clerk.
+e: Die Ausbildung dauert drei Jahre. | The training takes three years.
+@ ausbilden
+u: Separable verb "to train, to educate, to develop".
+e: Sie wurde in London ausgebildet. | She was trained in London.
+e: Er bildet Piloten aus. | He trains pilots.
+@ auszubildende
+u: Noun declined like an adjective "trainee, apprentice": der/die Auszubildende (short: Azubi).
+e: Die Azubis bekommen ein Gehalt. | The apprentices get paid.
+e: Wir suchen eine Auszubildende für das Büro. | We're looking for a trainee for the office.
+@ fortbildung
+u: Feminine noun "further training, professional development".
+e: Die Firma bezahlt die Fortbildung. | The company pays for further training.
+e: Lehrer müssen regelmäßig Fortbildungen machen. | Teachers have to do regular training courses.
+@ vorbild
+u: Neuter noun "role model, example, model". "Sich (dative) ein Vorbild nehmen an" = to follow someone's example.
+e: Nimm dir ein Vorbild an deiner Schwester! | Follow your sister's example!
+e: Das Gebäude ist nach dem Vorbild eines Tempels gebaut. | The building is modelled on a temple.
+@ vorbildlich
+u: Adjective "exemplary, model".
+e: Der Service war vorbildlich. | The service was exemplary.
+e: Er hat sich vorbildlich verhalten. | He behaved in an exemplary way.
+@ abbildung
+u: Feminine noun "illustration, figure, picture (in a book)".
+e: Die Abbildung zeigt den Aufbau einer Zelle. | The illustration shows the structure of a cell.
+e: Das Buch hat viele Abbildungen. | The book has many illustrations.
+@ bildschirm
+u: Masculine noun "screen, monitor".
+e: Der Bildschirm ist schwarz. | The screen is black.
+e: Er kaufte einen größeren Bildschirm. | He bought a bigger monitor.
+@ bildend
+u: Adjective "educational"; "die bildende Kunst" = the fine arts / visual arts.
+e: Malerei gehört zur bildenden Kunst. | Painting is one of the visual arts.
+e: Reisen ist sehr bildend. | Travel is very educational.
+@ einbilden
+u: Separable reflexive verb "sich (dative) etwas einbilden" = to imagine (falsely); "sich etwas einbilden auf" = to be conceited about.
+e: Er bildet sich viel auf sein Aussehen ein. | He's very vain about his looks.
+e: Ich habe mir das nicht eingebildet! | I didn't imagine it!
+@ einbildung
+u: Feminine noun "imagination, fancy; conceit, arrogance".
+e: Die Schmerzen sind keine Einbildung. | The pain isn't imaginary.
+e: Seine Einbildung ist unerträglich. | His conceit is unbearable.
+@ klein
+u: Adjective "small, little; short (person); young". "Von klein auf" = from childhood.
+e: Von klein auf liebte sie Musik. | She loved music from childhood.
+e: Mein kleiner Bruder ist sechs. | My little brother is six.
+@ kleine
+u: Noun declined like an adjective "little one, child": der/die Kleine, ein Kleiner; "die Kleinen" = the little ones.
+e: Na, Kleiner, wie heißt du? | Hey, little one, what's your name?
+e: Die Kleinen spielen im Garten. | The little ones are playing in the garden.
+@ kleinlich
+u: Adjective "petty, small-minded, pedantic".
+e: Er ist beim Geld sehr kleinlich. | He's very petty about money.
+e: Das ist eine kleinliche Kritik. | That's petty criticism.
+@ verkleinern
+u: Inseparable verb "to reduce, to make smaller, to shrink"; sich verkleinern = to get smaller.
+e: Kannst du das Foto verkleinern? | Can you make the photo smaller?
+e: Wir wollen uns wohnungsmäßig verkleinern. | We want to downsize our flat.
+@ alt
+u: Adjective "old". Comparative älter, superlative am ältesten. "Wie alt bist du?" = how old are you?
+e: Ich bin 30 Jahre alt. | I'm 30 years old.
+e: Alles beim Alten. | Nothing has changed.
+@ alter
+u: Neuter noun "age; old age". "Im Alter von" = at the age of. Also colloquial masculine "Alter!" = dude!
+e: Im Alter von zehn Jahren zog sie nach Berlin. | At the age of ten she moved to Berlin.
+e: Im Alter wird man weiser. | You get wiser with age.
+@ aelter
+u: Comparative of alt "older"; also "elderly" (ein älterer Herr = an elderly gentleman, younger than ein alter Herr).
+e: Ein älterer Herr half mir. | An elderly gentleman helped me.
+e: Er ist zwei Jahre älter als ich. | He's two years older than me.
+@ eltern
+u: Plural noun "parents" (no singular; use Elternteil).
+e: Ich wohne noch bei meinen Eltern. | I still live with my parents.
+e: Liebe Eltern, am Freitag ist Elternabend. | Dear parents, there's a parents' evening on Friday.
+@ elternteil
+u: Masculine noun "parent (one of the two)".
+e: Das Kind lebt bei einem Elternteil. | The child lives with one parent.
+e: Jeder Elternteil hat Anspruch auf Elternzeit. | Each parent is entitled to parental leave.
+@ mittelalter
+u: Neuter noun "Middle Ages".
+e: Im Mittelalter waren die Städte klein. | In the Middle Ages towns were small.
+e: Das Buch spielt im Mittelalter. | The book is set in the Middle Ages.
+@ mittelalterlich
+u: Adjective "medieval".
+e: Wir besuchen einen mittelalterlichen Markt. | We're visiting a medieval market.
+e: Seine Ansichten sind mittelalterlich. | His views are medieval.
+@ altersgruppe
+u: Feminine noun "age group".
+e: In dieser Altersgruppe ist das Risiko hoch. | The risk is high in this age group.
+e: Die Teilnehmer sind nach Altersgruppen sortiert. | The participants are sorted by age group.
+@ altersvorsorge
+u: Feminine noun "provision for old age, retirement planning, pension".
+e: Die private Altersvorsorge wird immer wichtiger. | Private pension provision is increasingly important.
+e: Er investiert in Aktien zur Altersvorsorge. | He invests in shares for his retirement.
+@ veraltet
+u: Adjective "outdated, obsolete, old-fashioned".
+e: Das Wort ist veraltet. | The word is obsolete.
+e: Die Technik ist längst veraltet. | The technology has long been outdated.
+@ altenheim
+u: Neuter noun "old people's home, retirement home" (also Seniorenheim, Pflegeheim).
+e: Sie arbeitet als Pflegerin im Altenheim. | She works as a carer in a retirement home.
+e: Wir besuchen Oma im Altenheim. | We visit Grandma in the old people's home.
+@ uralt
+u: Adjective "ancient, very old".
+e: Im Garten steht eine uralte Eiche. | There's an ancient oak in the garden.
+e: Mein Handy ist uralt. | My phone is ancient.
+@ nah
+u: Adjective "near, close". Comparative näher, superlative nächst-. "Der Nahe Osten" = the Middle East; "nah am Wasser gebaut" = to cry easily.
+e: Wir wohnen nah am Meer. | We live close to the sea.
+e: Sie ist nah am Wasser gebaut. | She cries easily.
+@ nahe
+u: Adjective "near, close"; preposition with the genitive or "nahe an/bei" + dative. "Nahe stehen" = to be close to (someone).
+e: Wir stehen uns sehr nahe. | We're very close.
+e: Er war den Tränen nahe. | He was close to tears.
+@ naehe
+u: Feminine noun "proximity, vicinity, nearness". "In der Nähe" = nearby; "aus der Nähe" = from close up.
+e: Aus der Nähe sieht es anders aus. | It looks different close up.
+e: Wohnst du in der Nähe? | Do you live nearby?
+@ annaeherung
+u: Feminine noun "approach, rapprochement; approximation".
+e: Eine Annäherung der Standpunkte ist möglich. | A convergence of positions is possible.
+e: Die Zahl ist nur eine Annäherung. | The number is only an approximation.
+@ annaehern
+u: Separable reflexive verb "sich annähern" = to approach, to get closer; to converge.
+e: Langsam näherten sich die beiden an. | Slowly the two of them grew closer.
+e: Die Preise haben sich dem Niveau von 2019 angenähert. | Prices have approached 2019 levels.
+@ naeher
+u: Comparative of nah "nearer, closer; more detailed". "Näher kennen" = to know well; "nähere Informationen" = further details.
+e: Nähere Informationen finden Sie online. | Further details can be found online.
+e: Ich kenne ihn nicht näher. | I don't know him well.
+@ naechster
+u: Superlative of nah "next, nearest" (declined: der nächste, die nächste, das nächste). "Als Nächstes" = next; "nächste Woche" = next week.
+e: Was machen wir als Nächstes? | What shall we do next?
+e: Wo ist die nächste Tankstelle? | Where's the nearest petrol station?
+@ naehern
+u: Regular reflexive verb "sich nähern" + dative = to approach, to come closer.
+e: Wir nähern uns dem Ziel. | We're approaching our destination.
+e: Ein Auto näherte sich langsam. | A car was slowly approaching.
+@ annaehernd
+u: Adverb "approximately, nearly"; "nicht annähernd" = not nearly.
+e: Das ist nicht annähernd genug. | That's not nearly enough.
+e: Annähernd 1000 Menschen kamen. | Nearly 1,000 people came.
+@ naheliegend
+u: Adjective "obvious, natural, close at hand".
+e: Es ist naheliegend, dass er sauer ist. | It's understandable that he's annoyed.
+e: Aus naheliegenden Gründen sage ich nichts. | For obvious reasons I'm not saying anything.
+@ beinahe
+u: Adverb "almost, nearly" (= fast); often with the subjunctive for near misses.
+e: Beinahe hätte ich es vergessen. | I almost forgot.
+e: Es ist beinahe Mitternacht. | It's nearly midnight.
