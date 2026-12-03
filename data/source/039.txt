@@ -1,0 +1,391 @@
+#- Nord, anti, Antifa, Atlantik, Konstantin, Pack, Bord, komplizieren, life, love, Lover, Carl, Carlos, carlo, Carla, Meyer, Chat, abschätzen, Geschätzte, durchatmen, schätzungsweise, Porno, miranda, Reicher, Business, Dieter, Dietrich, Dietmar, dietz, Ff, Helmut, Mario, Marion, Nato, Summer, Fritz, Thüringen, Thüringer, thüringisch, Beschluß, Ulrich, day, Horst, Thorsten, Sebastian, Vw, we, Zdf, Würzburg, Magdeburg, Duisburg, Luxemburg, Mecklenburg, Wagner, Mädel, Girl, Ben, Mini, aussenminister, Innenminister, Update, Bmw, fuer, füsse, Füssen, Matthias, Süd, gladbach, Steinbach, Ansbach, Sulzbach, Marie, Marina, marius, Sigmaringen, gamescom, Out, Pop, Gabriel, Gabriele, Schuß, Ausschuß, Überschuß, Untersuchungsausschuß, Beschuß, V, Cup, zähnen, liegend, fliegend, Harry, Kassel, Kevin, Basel, beamten, Beamter, Polizeibeamter, Ferner, inwiefern, fernhalten, Fernando, eifern, einliefern, gehts, Go, plays, Ss, Rostock, Stockholm, Hamm, Mohammed, Albert, Alberto, halberstadt, feinden, em, Felix, from, Jean, Jeanne, lol, or, Tanzen, Preussen, preussisch, preuss, Finanz, Abgeordneter, Vincent, Central, Centre, Sevilla, Village, Boy, Konstanz, aufgebraucht, unbrauchbar, Strauch, Wächter, laufend, verlaufend, Datei, Indie, indie, Gameplay
+# root=Päckchen | theme=Comunicación y lenguaje
+das Päckchen|n|small parcel, packet|Ich schicke dir ein **Päckchen**.|I'm sending you a small parcel.|
+# root=Lifestyle | theme=Arte, cultura y ocio
+der Lifestyle|n|lifestyle|Er pflegt einen teuren **Lifestyle**.|He has an expensive lifestyle.|
+# root=Pullover | theme=Ropa y aspecto
+der Pullover|n|jumper, sweater|Zieh einen warmen **Pullover** an.|Put on a warm jumper.|
+der Pulli|n|jumper|Der **Pulli** ist zu klein.|The jumper is too small.|
+# root=wach | theme=Cuerpo y salud
+wach|adj|awake|Bist du schon **wach**?|Are you awake yet?|
+aufwachen|v|to wake up|Ich bin um sechs **aufgewacht**.|I woke up at six.|
+wachen|v|to keep watch|Sie **wacht** am Bett ihres Kindes.|She keeps watch by her child's bed.|
+überwachen|v|to monitor, to watch|Das Gebäude wird **überwacht**.|The building is under surveillance.|
+die Überwachung|n|surveillance, monitoring|Die **Überwachung** des Internets ist umstritten.|Internet surveillance is controversial.|
+die Wache|n|guard; police station|Er wurde zur **Wache** gebracht.|He was taken to the police station.|
+der Wächter|n|guard, watchman|Der **Wächter** schläft.|The guard is asleep.|
+erwachen|v|to awaken|Die Natur **erwacht** im Frühling.|Nature awakens in spring.|
+# root=Krone | theme=Sociedad, política y ley
+die Krone|n|crown|Der König trägt eine **Krone**.|The king wears a crown.|👑
+krönen|v|to crown|Er wurde zum König **gekrönt**.|He was crowned king.|
+# root=Löwe | theme=Naturaleza y animales
+der Löwe|n|lion|Der **Löwe** brüllt.|The lion roars.|🦁
+# root=Hölle | theme=Arte, cultura y ocio
+die Hölle|n|hell|Das war die **Hölle**!|That was hell!|🔥
+höllisch|adj|hellish, infernal|Es tut **höllisch** weh.|It hurts like hell.|
+# root=Pilot | theme=Movimiento y viajes
+der Pilot|n|pilot|Der **Pilot** landet das Flugzeug.|The pilot lands the plane.|👨‍✈️
+# root=Schnee | theme=Naturaleza y animales
+der Schnee|n|snow|Es liegt viel **Schnee**.|There's a lot of snow.|❄️
+schneien|v|to snow|Es **schneit**!|It's snowing!|🌨️
+der Schneemann|n|snowman|Die Kinder bauen einen **Schneemann**.|The children are building a snowman.|⛄
+# root=Schnecke | theme=Naturaleza y animales
+die Schnecke|n|snail|Die **Schnecke** ist sehr langsam.|The snail is very slow.|🐌
+# root=Kapitel | theme=Arte, cultura y ocio
+das Kapitel|n|chapter|Lies das erste **Kapitel**.|Read the first chapter.|
+# root=kreativ | theme=Arte, cultura y ocio
+kreativ|adj|creative|Sie ist sehr **kreativ**.|She's very creative.|
+die Kreativität|n|creativity|Der Job erfordert **Kreativität**.|The job requires creativity.|
+kreieren|v|to create|Der Koch hat ein neues Gericht **kreiert**.|The chef has created a new dish.|
+# root=stehlen | theme=Sociedad, política y ley
+stehlen|v|to steal|Jemand hat mein Fahrrad **gestohlen**.|Someone has stolen my bike.|
+der Diebstahl|n|theft|Er wurde wegen **Diebstahls** verhaftet.|He was arrested for theft.|
+der Dieb|n|thief|Der **Dieb** ist geflohen.|The thief has fled.|
+# root=Iran | theme=Sociedad, política y ley
+der Iran|n|Iran|Er kommt aus dem **Iran**.|He comes from Iran.|
+iranisch|adj|Iranian|Ich mag die **iranische** Küche.|I like Iranian food.|
+# root=Teufel | theme=Arte, cultura y ocio
+der Teufel|n|devil|Wenn man vom **Teufel** spricht!|Speak of the devil!|😈
+# root=täuschen | theme=Emociones y carácter
+enttäuscht|adj|disappointed|Ich bin sehr **enttäuscht**.|I'm very disappointed.|
+enttäuschen|v|to disappoint|Er hat mich **enttäuscht**.|He disappointed me.|
+die Enttäuschung|n|disappointment|Das war eine große **Enttäuschung**.|That was a big disappointment.|
+täuschen|v|to deceive; (sich) to be mistaken|Da **täuschst** du dich.|You're mistaken there.|
+die Täuschung|n|deception, illusion|Das ist eine optische **Täuschung**.|That's an optical illusion.|
+# root=Last | theme=Trabajo y economía
+die Last|n|load, burden|Das ist eine große **Last**.|That's a heavy burden.|
+belasten|v|to burden, to strain|Die Situation **belastet** mich.|The situation is weighing on me.|
+die Belastung|n|burden, strain|Die **Belastung** ist zu groß.|The strain is too great.|
+entlasten|v|to relieve; to exonerate|Die neue Kollegin **entlastet** uns.|The new colleague takes some of the load off us.|
+die Entlastung|n|relief|Das ist eine große **Entlastung**.|That's a great relief.|
+lasten|v|to weigh on|Die Verantwortung **lastet** auf ihm.|The responsibility weighs on him.|
+belastbar|adj|resilient; reliable|Die Daten sind nicht **belastbar**.|The data isn't reliable.|
+# root=Palast | theme=Ciudad y lugares
+der Palast|n|palace|Der König wohnt im **Palast**.|The king lives in the palace.|
+# root=Plastik | theme=Ciencia y tecnología
+das Plastik|n|plastic|Die Tüte ist aus **Plastik**.|The bag is made of plastic.|
+# root=belästigen | theme=Sociedad, política y ley
+belästigen|v|to harass, to bother|Er hat sie **belästigt**.|He harassed her.|
+die Belästigung|n|harassment, nuisance|Das ist sexuelle **Belästigung**.|That's sexual harassment.|
+lästig|adj|annoying, tiresome|Die Mücken sind **lästig**.|The mosquitoes are annoying.|
+# root=Senat | theme=Sociedad, política y ley
+der Senator|n|senator|Der **Senator** stimmt dagegen.|The senator votes against.|
+der Senat|n|senate|Der **Senat** hat entschieden.|The senate has decided.|
+# root=Anatomie | theme=Cuerpo y salud
+die Anatomie|n|anatomy|Medizinstudenten lernen **Anatomie**.|Medical students learn anatomy.|
+# root=Summe | theme=Números y cantidades
+die Summe|n|sum, total|Die **Summe** beträgt 100 Euro.|The total is 100 euros.|
+summen|v|to hum, to buzz|Sie **summt** ein Lied.|She's humming a song.|
+# root=Emotion | theme=Emociones y carácter
+emotional|adj|emotional|Er ist sehr **emotional**.|He's very emotional.|
+die Emotion|n|emotion|Er zeigt keine **Emotionen**.|He shows no emotions.|
+# root=glatt | theme=Cualidades y descripciones
+glatt|adj|smooth; slippery|Die Straße ist **glatt**.|The road is slippery.|
+die Glatze|n|bald head|Mein Vater hat eine **Glatze**.|My father is bald.|
+# root=Tanz | theme=Arte, cultura y ocio
+tanzen|v|to dance|Wollen wir **tanzen**?|Shall we dance?|💃
+der Tanz|n|dance|Darf ich um diesen **Tanz** bitten?|May I have this dance?|
+der Tänzer|n|dancer|Der **Tänzer** ist sehr elegant.|The dancer is very elegant.|
+die Tanzschule|n|dance school|Wir gehen in die **Tanzschule**.|We're going to dance school.|
+# root=Distanz | theme=Espacio y posición
+die Distanz|n|distance|Halten Sie **Distanz**!|Keep your distance!|
+distanzieren|v|(sich) to distance oneself|Er **distanziert** sich von der Aussage.|He distances himself from the statement.|
+# root=Substanz | theme=Ciencia y tecnología
+die Substanz|n|substance|Das ist eine gefährliche **Substanz**.|That's a dangerous substance.|
+# root=Instanz | theme=Sociedad, política y ley
+die Instanz|n|authority; instance (court)|Das Urteil der ersten **Instanz** wurde aufgehoben.|The first-instance judgement was overturned.|
+# root=absolvieren | theme=Educación y conocimiento
+absolvieren|v|to complete; to graduate|Er hat sein Studium **absolviert**.|He completed his degree.|
+der Absolvent|n|graduate|Die **Absolventen** feiern.|The graduates are celebrating.|
+# root=Provinz | theme=Ciudad y lugares
+die Provinz|n|province|Er lebt in der **Provinz**.|He lives in the provinces.|
+# root=Kredit | theme=Trabajo y economía
+der Kredit|n|loan, credit|Wir haben einen **Kredit** aufgenommen.|We took out a loan.|
+# root=Indien | theme=Sociedad, política y ley
+Indien|x|India|Sie reist nach **Indien**.|She's travelling to India.|🇮🇳
+indisch|adj|Indian|Ich koche heute **indisch**.|I'm cooking Indian food today.|
+der Indianer|n|Native American|Die Kinder spielen **Indianer**.|The children are playing at Native Americans.|
+# root=Indiz | theme=Sociedad, política y ley
+das Indiz|n|indication, circumstantial evidence|Es gibt nur **Indizien**.|There's only circumstantial evidence.|
+der Indikator|n|indicator|Das ist ein wichtiger **Indikator**.|That's an important indicator.|
+# root=Rad | theme=Movimiento y viajes
+das Rad|n|wheel; bike|Ich fahre **Rad**.|I cycle.|🚲
+# root=Chor | theme=Arte, cultura y ocio
+der Chor|n|choir|Sie singt im **Chor**.|She sings in a choir.|
+# root=Schornstein | theme=Casa y hogar
+der Schornstein|n|chimney|Aus dem **Schornstein** kommt Rauch.|Smoke is coming out of the chimney.|
+# root=inklusive | theme=Trabajo y economía
+inklusive|prep|including|Der Preis ist **inklusive** Frühstück.|The price includes breakfast.|
+# root=Burg | theme=Ciudad y lugares
+die Burg|n|castle|Auf dem Berg steht eine alte **Burg**.|There's an old castle on the mountain.|🏰
+der Burger|n|burger|Ich esse einen **Burger**.|I'm eating a burger.|🍔
+# root=Arabien | theme=Sociedad, política y ley
+arabisch|adj|Arabic, Arab|Er spricht **arabisch**.|He speaks Arabic.|
+der Araber|n|Arab|Der **Araber** lebt in Berlin.|The Arab lives in Berlin.|
+Saudi-Arabien|x|Saudi Arabia|Er arbeitet in **Saudi-Arabien**.|He works in Saudi Arabia.|
+# root=Portal | theme=Ciencia y tecnología
+das Portal|n|portal|Melden Sie sich im **Portal** an.|Log in to the portal.|
+# root=Loch | theme=Espacio y posición
+das Loch|n|hole|Die Socke hat ein **Loch**.|The sock has a hole in it.|
+# root=Dialog | theme=Comunicación y lenguaje
+der Dialog|n|dialogue|Wir müssen den **Dialog** suchen.|We have to seek dialogue.|
+# root=Minister2 | theme=Sociedad, política y ley
+der Außenminister|n|foreign minister|Der **Außenminister** reist nach China.|The foreign minister is travelling to China.|
+der Innenminister|n|interior minister|Der **Innenminister** spricht über Sicherheit.|The interior minister talks about security.|
+# root=dominieren | theme=Sociedad, política y ley
+dominieren|v|to dominate|Die Mannschaft **dominiert** das Spiel.|The team dominates the game.|
+# root=nominieren | theme=Arte, cultura y ocio
+nominieren|v|to nominate|Der Film wurde für einen Oscar **nominiert**.|The film was nominated for an Oscar.|
+die Nominierung|n|nomination|Er freut sich über die **Nominierung**.|He's delighted with the nomination.|
+# root=diskriminieren | theme=Sociedad, política y ley
+diskriminieren|v|to discriminate|Niemand darf **diskriminiert** werden.|No one may be discriminated against.|
+die Diskriminierung|n|discrimination|Wir kämpfen gegen **Diskriminierung**.|We fight against discrimination.|
+# root=wehren | theme=Sociedad, política y ley
+wehren|v|(sich) to defend oneself, to resist|Er **wehrt** sich gegen die Vorwürfe.|He's fighting the accusations.|
+die Abwehr|n|defence|Die **Abwehr** stand sicher.|The defence was solid.|
+abwehren|v|to fend off|Der Torwart **wehrte** den Ball **ab**.|The goalkeeper fended off the ball.|
+das Gewehr|n|rifle, gun|Der Jäger hat ein **Gewehr**.|The hunter has a rifle.|
+verwehren|v|to deny, to refuse|Man **verwehrte** ihm den Zutritt.|He was refused entry.|
+die Notwehr|n|self-defence|Er handelte in **Notwehr**.|He acted in self-defence.|
+# root=Schild | theme=Ciudad y lugares
+das Schild|n|sign|Das **Schild** zeigt nach links.|The sign points left.|
+der Schild|n|shield|Der Ritter trägt einen **Schild**.|The knight carries a shield.|🛡️
+schildern|v|to describe|Er **schilderte** den Unfall.|He described the accident.|
+die Schilderung|n|description, account|Ihre **Schilderung** ist sehr genau.|Her account is very precise.|
+die Schildkröte|n|tortoise, turtle|Die **Schildkröte** ist 80 Jahre alt.|The tortoise is 80 years old.|🐢
+# root=küssen | theme=Personas y relaciones
+küssen|v|to kiss|Er **küsst** sie.|He kisses her.|💋
+der Kuss|n|kiss|Gib mir einen **Kuss**!|Give me a kiss!|
+# root=Zone | theme=Espacio y posición
+die Zone|n|zone|Das ist eine verbotene **Zone**.|That's a prohibited zone.|
+# root=mischen | theme=Comida y bebida
+mischen|v|to mix|**Misch** die Farben!|Mix the colours!|
+die Mischung|n|mixture, mix|Das ist eine gute **Mischung**.|That's a good mix.|
+einmischen|v|(sich) to interfere|**Misch** dich nicht **ein**!|Don't interfere!|
+vermischen|v|to mix, to blend|Man darf das nicht **vermischen**.|You mustn't mix those up.|
+# root=Chemie | theme=Ciencia y tecnología
+die Chemie|n|chemistry|Zwischen uns stimmt die **Chemie**.|We have good chemistry.|
+chemisch|adj|chemical|Das ist eine **chemische** Reaktion.|That's a chemical reaction.|
+die Chemikalie|n|chemical|Die **Chemikalien** sind gefährlich.|The chemicals are dangerous.|
+der Chemiker|n|chemist|Er ist **Chemiker**.|He's a chemist.|
+# root=Ökonomie | theme=Trabajo y economía
+ökonomisch|adj|economic|Das ist **ökonomisch** sinnvoll.|That makes economic sense.|
+die Ökonomie|n|economy, economics|Er studiert **Ökonomie**.|He's studying economics.|
+# root=heimisch | theme=Ciudad y lugares
+heimisch|adj|native, at home|Ich fühle mich hier **heimisch**.|I feel at home here.|
+einheimisch|adj|local, native|Wir kaufen **einheimische** Produkte.|We buy local products.|
+der Einheimische|n|local (person)|Frag einen **Einheimischen**!|Ask a local!|
+# root=Akademie | theme=Educación y conocimiento
+die Akademie|n|academy|Sie studiert an der **Akademie** der Künste.|She studies at the Academy of Arts.|
+akademisch|adj|academic|Er hat einen **akademischen** Titel.|He has an academic title.|
+der Akademiker|n|graduate, academic|Sie ist **Akademikerin**, er ist kein **Akademiker**.|She's a graduate, he isn't.|
+# root=Dynamik | theme=Ciencia y tecnología
+dynamisch|adj|dynamic|Sie ist sehr **dynamisch**.|She's very dynamic.|
+die Dynamik|n|dynamics, momentum|Die **Dynamik** der Entwicklung ist beeindruckend.|The momentum of the development is impressive.|
+# root=installieren | theme=Ciencia y tecnología
+installieren|v|to install|Ich **installiere** das Programm.|I'm installing the program.|
+die Installation|n|installation|Die **Installation** dauert zehn Minuten.|Installation takes ten minutes.|
+# root=sauer | theme=Comida y bebida
+sauer|adj|sour; angry|Die Zitrone ist **sauer**.|The lemon is sour.|🍋
+die Säure|n|acid|Die **Säure** ist gefährlich.|The acid is dangerous.|
+# root=Fett | theme=Comida y bebida
+das Fett|n|fat; grease|Das Essen hat viel **Fett**.|The food has a lot of fat.|
+fett|adj|fat; bold|Der Titel ist **fett** gedruckt.|The title is printed in bold.|
+# root=Mauer | theme=Ciudad y lugares
+die Mauer|n|wall|Die Berliner **Mauer** fiel 1989.|The Berlin Wall fell in 1989.|🧱
+mauern|v|to build (with bricks); to stonewall|Die Abwehr **mauert**.|The defence is stonewalling.|
+untermauern|v|to back up, to support|Er **untermauert** seine These mit Fakten.|He backs up his thesis with facts.|
+die Stadtmauer|n|city wall|Die **Stadtmauer** ist 800 Jahre alt.|The city wall is 800 years old.|
+# root=Zucker | theme=Comida y bebida
+der Zucker|n|sugar|Nimmst du **Zucker** in den Kaffee?|Do you take sugar in your coffee?|
+# root=zucken | theme=Cuerpo y salud
+zucken|v|to twitch; to flinch|Er **zuckt** mit den Schultern.|He shrugs his shoulders.|
+# root=Bach | theme=Naturaleza y animales
+der Bach|n|stream, brook|Der **Bach** fließt durch das Dorf.|The stream flows through the village.|
+# root=Bachelor | theme=Educación y conocimiento
+der Bachelor|n|bachelor's degree|Sie macht ihren **Bachelor** in Biologie.|She's doing her bachelor's in biology.|
+# root=Marine | theme=Sociedad, política y ley
+die Marine|n|navy|Er dient bei der **Marine**.|He serves in the navy.|
+# root=Marihuana | theme=Cuerpo y salud
+das Marihuana|n|marijuana|Er raucht **Marihuana**.|He smokes marijuana.|
+# root=Lippe | theme=Cuerpo y salud
+die Lippe|n|lip|Sie hat rote **Lippen**.|She has red lips.|👄
+der Lippenstift|n|lipstick|Sie trägt roten **Lippenstift**.|She's wearing red lipstick.|💄
+# root=Klippe | theme=Naturaleza y animales
+die Klippe|n|cliff|Das Haus steht auf einer **Klippe**.|The house stands on a cliff.|
+# root=übel | theme=Cuerpo y salud
+übel|adj|bad, nasty; sick|Mir ist **übel**.|I feel sick.|🤢
+das Übel|n|evil|Das ist das kleinere **Übel**.|That's the lesser evil.|
+die Übelkeit|n|nausea|Ich leide unter **Übelkeit**.|I suffer from nausea.|
+# root=Game | theme=Arte, cultura y ocio
+das Game|n|game (video)|Er spielt ein neues **Game**.|He's playing a new game.|
+der Gamer|n|gamer|Die **Gamer** treffen sich online.|The gamers meet online.|
+# root=Jäger | theme=Naturaleza y animales
+der Jäger|n|hunter|Der **Jäger** geht in den Wald.|The hunter goes into the woods.|
+jagen|v|to hunt; to chase|Die Katze **jagt** eine Maus.|The cat chases a mouse.|
+die Jagd|n|hunt, hunting|Er geht auf die **Jagd**.|He goes hunting.|
+# root=Kapitän | theme=Movimiento y viajes
+der Kapitän|n|captain|Der **Kapitän** steuert das Schiff.|The captain steers the ship.|
+# root=Kampagne | theme=Sociedad, política y ley
+die Kampagne|n|campaign|Die Partei startet eine neue **Kampagne**.|The party is launching a new campaign.|
+# root=Pop | theme=Arte, cultura y ocio
+die Popmusik|n|pop music|Ich höre gern **Popmusik**.|I like listening to pop music.|
+# root=Ei | theme=Comida y bebida
+das Ei|n|egg|Ich esse ein **Ei** zum Frühstück.|I'm having an egg for breakfast.|🥚
+das Spiegelei|n|fried egg|Ich mache ein **Spiegelei**.|I'm making a fried egg.|🍳
+# root=sexy | theme=Ropa y aspecto
+sexy|adj|sexy|Das Kleid ist sehr **sexy**.|The dress is very sexy.|
+# root=verwirren | theme=Pensamiento y percepción
+verwirren|v|to confuse|Das **verwirrt** mich.|That confuses me.|
+verwirrt|adj|confused|Ich bin völlig **verwirrt**.|I'm completely confused.|
+die Verwirrung|n|confusion|Es gab viel **Verwirrung**.|There was a lot of confusion.|
+# root=Cup | theme=Arte, cultura y ocio
+der Cup|n|cup (competition)|Sie haben den **Cup** gewonnen.|They won the cup.|
+# root=jeglich | theme=Básicos y gramática
+jeglich|pron|any, all|Er lehnt **jegliche** Verantwortung ab.|He rejects any responsibility.|
+# root=Zahn | theme=Cuerpo y salud
+der Zahn|n|tooth|Mir tut ein **Zahn** weh.|I have toothache.|🦷
+die Zahnbürste|n|toothbrush|Ich brauche eine neue **Zahnbürste**.|I need a new toothbrush.|🪥
+die Zahnpasta|n|toothpaste|Die **Zahnpasta** ist leer.|The toothpaste is empty.|
+# root=Virus | theme=Cuerpo y salud
+das Virus|n|virus|Das **Virus** verbreitet sich schnell.|The virus is spreading quickly.|🦠
+# root=schlicht | theme=Cualidades y descripciones
+schlicht|adj|simple, plain|Das Kleid ist **schlicht** und elegant.|The dress is simple and elegant.|
+schlichtweg|adv|simply|Das ist **schlichtweg** falsch.|That's simply wrong.|
+# root=Koalition | theme=Sociedad, política y ley
+die Koalition|n|coalition|Die **Koalition** ist zerbrochen.|The coalition has broken up.|
+der Koalitionsvertrag|n|coalition agreement|Der **Koalitionsvertrag** wurde unterschrieben.|The coalition agreement was signed.|
+# root=Kasse | theme=Trabajo y economía
+die Kasse|n|till, checkout; cash desk|Bitte zahlen Sie an der **Kasse**.|Please pay at the checkout.|
+kassieren|v|to collect (money); to take|Der Kellner **kassiert**.|The waiter takes the money.|
+der Kassierer|n|cashier|Der **Kassierer** gibt mir das Wechselgeld.|The cashier gives me my change.|
+die Kassette|n|cassette|Er hört noch **Kassetten**.|He still listens to cassettes.|
+# root=Ritter | theme=Sociedad, política y ley
+der Ritter|n|knight|Der **Ritter** kämpft gegen den Drachen.|The knight fights the dragon.|
+der Ritt|n|ride (on horseback)|Der **Ritt** dauerte zwei Stunden.|The ride lasted two hours.|
+reiten|v|to ride (a horse)|Sie **reitet** jeden Tag.|She rides every day.|🐎
+# root=Kriterium | theme=Pensamiento y percepción
+das Kriterium|n|criterion|Welche **Kriterien** sind wichtig?|Which criteria are important?|
+# root=Polizei2 | theme=Sociedad, política y ley
+# root=Play | theme=Arte, cultura y ocio
+der Player|n|player (device; gamer)|Der **Player** spielt die Datei ab.|The player plays the file.|
+das Display|n|display, screen|Das **Display** ist kaputt.|The display is broken.|
+die Playlist|n|playlist|Ich erstelle eine **Playlist**.|I'm making a playlist.|
+# root=Rassismus | theme=Sociedad, política y ley
+der Rassismus|n|racism|Wir sagen Nein zu **Rassismus**.|We say no to racism.|
+rassistisch|adj|racist|Das ist eine **rassistische** Äußerung.|That's a racist remark.|
+die Rasse|n|race; breed|Welche **Rasse** ist dein Hund?|What breed is your dog?|
+# root=Date | theme=Personas y relaciones
+das Date|n|date (romantic)|Ich habe heute ein **Date**.|I have a date today.|
+# root=Grab | theme=Arte, cultura y ocio
+das Grab|n|grave|Sie legt Blumen auf das **Grab**.|She puts flowers on the grave.|
+graben|v|to dig|Der Hund **gräbt** ein Loch.|The dog is digging a hole.|
+der Graben|n|ditch|Das Auto landete im **Graben**.|The car ended up in the ditch.|
+begraben|v|to bury|Er wurde in seiner Heimatstadt **begraben**.|He was buried in his hometown.|
+ausgraben|v|to dig up, to excavate|Die Forscher **graben** eine alte Stadt **aus**.|The researchers are excavating an ancient city.|
+die Ausgrabung|n|excavation|Die **Ausgrabungen** dauern Jahre.|The excavations take years.|
+der Grabstein|n|gravestone|Auf dem **Grabstein** steht sein Name.|His name is on the gravestone.|
+# root=Stock | theme=Casa y hogar
+der Stock|n|stick; floor, storey|Wir wohnen im dritten **Stock**.|We live on the third floor.|
+stocken|v|to falter, to stall|Der Verkehr **stockt**.|The traffic is slow-moving.|
+aufstocken|v|to increase, to top up|Das Budget wird **aufgestockt**.|The budget is being increased.|
+# root=Experiment | theme=Ciencia y tecnología
+das Experiment|n|experiment|Das **Experiment** ist gelungen.|The experiment was successful.|
+experimentieren|v|to experiment|Er **experimentiert** gern in der Küche.|He likes experimenting in the kitchen.|
+experimentell|adj|experimental|Die Musik ist sehr **experimentell**.|The music is very experimental.|
+# root=Hammer | theme=Casa y hogar
+der Hammer|n|hammer|Gib mir mal den **Hammer**.|Pass me the hammer.|🔨
+hämmern|v|to hammer|Er **hämmert** gegen die Tür.|He's hammering on the door.|
+# root=Immobilie | theme=Casa y hogar
+die Immobilie|n|property, real estate|Er investiert in **Immobilien**.|He invests in property.|
+# root=Frucht | theme=Comida y bebida
+die Frucht|n|fruit|Die **Frucht** ist reif.|The fruit is ripe.|
+fruchtbar|adj|fertile; fruitful|Der Boden ist sehr **fruchtbar**.|The soil is very fertile.|
+das Obst|n|fruit|Ich esse viel **Obst**.|I eat a lot of fruit.|🍎
+# root=Logo | theme=Arte, cultura y ocio
+das Logo|n|logo|Das **Logo** ist neu.|The logo is new.|
+# root=Atmosphäre | theme=Pensamiento y percepción
+die Atmosphäre|n|atmosphere|Die **Atmosphäre** war entspannt.|The atmosphere was relaxed.|
+# root=gehen2 | theme=Espacio y posición
+zugänglich|adj|accessible|Das Museum ist für alle **zugänglich**.|The museum is accessible to everyone.|
+# root=Edition | theme=Arte, cultura y ocio
+die Edition|n|edition|Das ist eine limitierte **Edition**.|That's a limited edition.|
+die Expedition|n|expedition|Die **Expedition** zum Südpol war gefährlich.|The expedition to the South Pole was dangerous.|
+# root=Mode | theme=Ropa y aspecto
+die Mode|n|fashion|Sie interessiert sich für **Mode**.|She's interested in fashion.|
+modisch|adj|fashionable|Er ist immer **modisch** gekleidet.|He's always fashionably dressed.|
+# root=Saal | theme=Ciudad y lugares
+der Saal|n|hall|Der **Saal** ist voll.|The hall is full.|
+# root=Galerie | theme=Arte, cultura y ocio
+die Galerie|n|gallery|Die **Galerie** zeigt moderne Kunst.|The gallery shows modern art.|
+die Bildergalerie|n|picture gallery|Sieh dir die **Bildergalerie** an.|Look at the picture gallery.|
+# root=Gen | theme=Ciencia y tecnología
+das Gen|n|gene|Das liegt in den **Genen**.|It's in the genes.|
+genetisch|adj|genetic|Die Krankheit ist **genetisch** bedingt.|The disease is genetic.|
+# root=Exemplar | theme=Números y cantidades
+das Exemplar|n|copy; specimen|Das Buch wurde eine Million **Exemplare** verkauft.|The book sold a million copies.|
+exemplarisch|adj|exemplary, illustrative|Das ist ein **exemplarisches** Beispiel.|That's an illustrative example.|
+# root=These | theme=Pensamiento y percepción
+die These|n|thesis, theory|Seine **These** ist umstritten.|His thesis is controversial.|
+die Hypothese|n|hypothesis|Das ist nur eine **Hypothese**.|That's only a hypothesis.|
+die Synthese|n|synthesis|Die **Synthese** beider Ideen ist interessant.|The synthesis of both ideas is interesting.|
+# root=albern | theme=Emociones y carácter
+albern|adj|silly|Sei nicht so **albern**!|Don't be so silly!|
+# root=Brust | theme=Cuerpo y salud
+die Brust|n|chest; breast|Er hat Schmerzen in der **Brust**.|He has chest pains.|
+# root=nähren | theme=Comida y bebida
+die Ernährung|n|diet, nutrition|Gesunde **Ernährung** ist wichtig.|A healthy diet is important.|
+ernähren|v|to feed; (sich) to eat|Er **ernährt** sich vegan.|He eats a vegan diet.|
+nähren|v|to nourish, to feed|Die Mutter **nährt** ihr Baby.|The mother feeds her baby.|
+# root=fromm | theme=Arte, cultura y ocio
+fromm|adj|pious, devout|Sie ist sehr **fromm**.|She's very devout.|
+# root=Jeans | theme=Ropa y aspecto
+die Jeans|n|jeans|Ich trage eine blaue **Jeans**.|I'm wearing blue jeans.|👖
+# root=Blatt | theme=Naturaleza y animales
+das Blatt|n|leaf; sheet|Im Herbst fallen die **Blätter**.|The leaves fall in autumn.|🍃
+blättern|v|to leaf, to flick through|Er **blättert** in einer Zeitschrift.|He's flicking through a magazine.|
+das Flugblatt|n|leaflet|Sie verteilen **Flugblätter**.|They're handing out leaflets.|
+# root=Zoll | theme=Trabajo y economía
+der Zoll|n|customs; duty; inch|Wir müssen durch den **Zoll**.|We have to go through customs.|
+# root=Seminar | theme=Educación y conocimiento
+das Seminar|n|seminar|Ich besuche ein **Seminar** über Kunst.|I'm attending a seminar on art.|
+# root=Terror | theme=Sociedad, política y ley
+der Terror|n|terror|Das Land leidet unter **Terror**.|The country is suffering from terror.|
+der Terrorist|n|terrorist|Die **Terroristen** wurden gefasst.|The terrorists were caught.|
+der Terrorismus|n|terrorism|Der Kampf gegen den **Terrorismus** geht weiter.|The fight against terrorism continues.|
+terroristisch|adj|terrorist|Das war ein **terroristischer** Anschlag.|That was a terrorist attack.|
+# root=genial | theme=Cualidades y descripciones
+genial|adj|brilliant, great|Das ist eine **geniale** Idee!|That's a brilliant idea!|
+das Genie|n|genius|Er ist ein **Genie**.|He's a genius.|
+# root=rauchen | theme=Cuerpo y salud
+rauchen|v|to smoke|Hier darf man nicht **rauchen**.|You can't smoke here.|🚭
+der Rauch|n|smoke|Der **Rauch** kommt aus der Küche.|The smoke is coming from the kitchen.|
+der Raucher|n|smoker|Er ist starker **Raucher**.|He's a heavy smoker.|
+# root=registrieren | theme=Ciencia y tecnología
+registrieren|v|to register|Sie müssen sich zuerst **registrieren**.|You have to register first.|
+die Registrierung|n|registration|Die **Registrierung** ist kostenlos.|Registration is free.|
+# root=Cent | theme=Trabajo y economía
+der Cent|n|cent|Das kostet 50 **Cent**.|That costs 50 cents.|
+das Center|n|centre|Wir gehen ins Shopping-**Center**.|We're going to the shopping centre.|
+das Jobcenter|n|job centre|Er muss zum **Jobcenter**.|He has to go to the job centre.|
+# root=Villa | theme=Casa y hogar
+die Villa|n|villa|Sie wohnen in einer **Villa**.|They live in a villa.|
+# root=Kumpel | theme=Personas y relaciones
+der Kumpel|n|mate, pal; miner|Er ist mein bester **Kumpel**.|He's my best mate.|
+# root=Tal | theme=Naturaleza y animales
+das Tal|n|valley|Das Dorf liegt im **Tal**.|The village is in the valley.|
+# root=Australien | theme=Sociedad, política y ley
+Australien|x|Australia|Sie fliegt nach **Australien**.|She's flying to Australia.|🇦🇺
+australisch|adj|Australian|Er hat einen **australischen** Akzent.|He has an Australian accent.|
+# root=Akte | theme=Trabajo y economía
+die Akte|n|file|Die **Akte** liegt auf dem Tisch.|The file is on the table.|
+der Akteur|n|actor, player|Wichtige **Akteure** fehlen bei den Gesprächen.|Key players are missing from the talks.|
+# root=Bakterie | theme=Cuerpo y salud
+die Bakterie|n|bacterium|**Bakterien** sind überall.|Bacteria are everywhere.|
+das Antibiotikum|n|antibiotic|Der Arzt verschreibt ein **Antibiotikum**.|The doctor prescribes an antibiotic.|
+# root=relevant | theme=Pensamiento y percepción
+relevant|adj|relevant|Das ist nicht **relevant**.|That's not relevant.|
+die Relevanz|n|relevance|Das hat keine **Relevanz**.|That has no relevance.|
+irrelevant|adj|irrelevant|Das ist völlig **irrelevant**.|That's completely irrelevant.|
+# root=allzu | theme=Números y cantidades
+allzu|adv|all too|Das ist **allzu** einfach.|That's all too easy.|

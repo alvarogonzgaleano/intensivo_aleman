@@ -89,9 +89,10 @@ die Freundlichkeit|n|friendliness, kindness|Danke für Ihre **Freundlichkeit**.|
 die Gastfreundschaft|n|hospitality|Danke für eure **Gastfreundschaft**!|Thanks for your hospitality!|
 # root=Kopf | theme=Cuerpo y salud
 der Kopf|n|head|Mir tut der **Kopf** weh.|My head hurts.|🧠
-die Kopfschmerzen|n|headache|Ich habe **Kopfschmerzen**.|I have a headache.|🤕
-der Kopfhörer|n|headphones|Er hört Musik mit **Kopfhörern**.|He listens to music with headphones.|🎧
+köpfen|v|to head (ball); to behead|Er **köpfte** den Ball ins Tor.|He headed the ball into the goal.|
 das Kopftuch|n|headscarf|Sie trägt ein **Kopftuch**.|She wears a headscarf.|
+der Kopfhörer|n|headphones|Ich höre Musik mit **Kopfhörern**.|I listen to music with headphones.|🎧
+die Kopfschmerzen|n|headache|Ich habe **Kopfschmerzen**.|I have a headache.|🤕
 der Kopfsalat|n|lettuce|Wir brauchen einen **Kopfsalat**.|We need a lettuce.|🥬
 # root=Partei | theme=Sociedad, política y ley
 die Partei|n|(political) party|Welche **Partei** wählst du?|Which party do you vote for?|🗳️
