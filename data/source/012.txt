@@ -4,6 +4,7 @@ im|prep|in the (in dem)|Wir sitzen **im** Wohnzimmer.|We're sitting in the livin
 ins|prep|into the (in das)|Wir gehen heute Abend **ins** Kino.|We're going to the cinema tonight.|🎬
 # root=Teil | theme=Números y cantidades
 der Teil|n|part, portion|Der erste **Teil** des Films war besser.|The first part of the film was better.|🧩
+aufteilen|v|to divide up, to split|Wir **teilen** die Kosten **auf**.|We split the costs.|
 die Teilzeit|n|part-time|Sie arbeitet in **Teilzeit**.|She works part-time.|
 teilen|v|to share; to divide|Wir **teilen** uns eine Pizza.|We're sharing a pizza.|
 die Pressemitteilung|n|press release|Die Firma hat eine **Pressemitteilung** veröffentlicht.|The company has published a press release.|
@@ -97,6 +98,7 @@ die Alternative|n|alternative|Es gibt keine **Alternative**.|There is no alterna
 alternativ|adj|alternative|Er sucht **alternative** Wege.|He's looking for alternative ways.|
 # root=ziehen | theme=Movimiento y viajes
 ziehen|v|to pull; to move (house)|**Zieh** an der Tür, nicht drücken!|Pull the door, don't push!|
+der Einzug|n|moving in; entry|Der **Einzug** ist am Montag.|Moving in is on Monday.|
 der Zug|n|train; draught; move|Der **Zug** fährt um acht ab.|The train leaves at eight.|🚆
 beziehen|v|to cover (bed); to obtain; (sich auf) to refer to|Ich **beziehe** mich auf Ihre E-Mail.|I'm referring to your email.|
 die Beziehung|n|relationship; connection|Sie haben eine gute **Beziehung**.|They have a good relationship.|
@@ -149,7 +151,8 @@ unfreundlich|adj|unfriendly|Der Kellner war **unfreundlich**.|The waiter was unf
 die Freundschaft|n|friendship|Unsere **Freundschaft** ist mir wichtig.|Our friendship is important to me.|
 die Freude|n|joy, pleasure|Es war mir eine **Freude**.|It was a pleasure.|
 freuen|v|(sich) to be glad; (auf) to look forward|Ich **freue** mich auf den Urlaub.|I'm looking forward to the holiday.|😄
-erfreulich|adj|pleasing, gratifying|Das ist eine **erfreuliche** Nachricht.|That's pleasing news.|
+erfreut|adj|pleased|Ich bin sehr **erfreut**, Sie kennenzulernen.|I'm very pleased to meet you.|
+erfreulich|adj|pleasing, welcome|Das ist eine **erfreuliche** Nachricht.|That's welcome news.|
 der Friede|n|peace (also: Frieden)|Wir wollen in **Frieden** leben.|We want to live in peace.|☮️
 friedlich|adj|peaceful|Die Demonstration blieb **friedlich**.|The demonstration remained peaceful.|
 zufrieden|adj|satisfied, content|Ich bin mit dem Ergebnis **zufrieden**.|I'm satisfied with the result.|

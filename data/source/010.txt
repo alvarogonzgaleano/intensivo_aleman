@@ -138,6 +138,8 @@ verspäten|v|(sich) to be late|Entschuldigung, ich habe mich **verspätet**.|Sor
 der Spätsommer|n|late summer|Im **Spätsommer** sind die Abende mild.|In late summer the evenings are mild.|
 # root=kurz | theme=Tiempo y calendario
 kurz|adj|short, brief|Ich habe nur eine **kurze** Frage.|I just have a short question.|
+verkürzen|v|to shorten|Die Arbeitszeit wird **verkürzt**.|Working hours are being shortened.|
+die Kürze|n|shortness, brevity|In der **Kürze** liegt die Würze.|Brevity is the soul of wit.|
 kürzlich|adv|recently|Ich habe **kürzlich** einen tollen Film gesehen.|I recently saw a great film.|
 kurzfristig|adj|short-term, at short notice|Der Termin wurde **kurzfristig** abgesagt.|The appointment was cancelled at short notice.|
 kurzzeitig|adj|brief, for a short time|Die Straße war **kurzzeitig** gesperrt.|The road was briefly closed.|

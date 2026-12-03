@@ -193,6 +193,7 @@ grandios|adj|magnificent, superb|Das Konzert war **grandios**.|The concert was s
 verpflichten|v|to oblige, to commit|Ich bin **verpflichtet**, das zu melden.|I'm obliged to report it.|
 die Verpflichtung|n|obligation, commitment|Er hat viele **Verpflichtungen**.|He has a lot of commitments.|
 die Pflicht|n|duty|Es ist meine **Pflicht**, zu helfen.|It's my duty to help.|
+die Wehrpflicht|n|compulsory military service|Die **Wehrpflicht** wurde ausgesetzt.|Compulsory military service was suspended.|
 pflichtbewusst|adj|conscientious|Sie ist sehr **pflichtbewusst**.|She's very conscientious.|
 # root=Ohr | theme=Cuerpo y salud
 das Ohr|n|ear|Mir tun die **Ohren** weh.|My ears hurt.|👂

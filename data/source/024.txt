@@ -65,6 +65,8 @@ unverbindlich|adj|non-binding, without obligation|Das Angebot ist **unverbindlic
 die Verbindlichkeit|n|liability, obligation|Die Firma hat hohe **Verbindlichkeiten**.|The company has high liabilities.|
 die Bindung|n|bond, attachment|Sie hat eine enge **Bindung** zu ihrer Oma.|She has a close bond with her grandma.|
 der Bund|n|federation; federal government; bunch|Der **Bund** zahlt die Hälfte.|The federal government pays half.|
+verbünden|v|(sich) to ally|Die beiden Länder **verbünden** sich.|The two countries are forming an alliance.|
+der Verbündete|n|ally|Er ist unser wichtigster **Verbündeter**.|He's our most important ally.|
 das Bündnis|n|alliance|Die Länder schließen ein **Bündnis**.|The countries form an alliance.|
 verbunden|adj|connected; obliged|Ich fühle mich mit ihr **verbunden**.|I feel connected to her.|
 die Bundesrepublik|n|Federal Republic|Die **Bundesrepublik** wurde 1949 gegründet.|The Federal Republic was founded in 1949.|

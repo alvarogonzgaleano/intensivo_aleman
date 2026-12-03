@@ -113,6 +113,7 @@ ganzjährig|adj|all year round|Das Freibad ist nicht **ganzjährig** geöffnet.|
 # root=gut | theme=Cualidades y descripciones
 gut|adj|good; well|Das Essen schmeckt sehr **gut**.|The food tastes very good.|👍
 besser|adj|better|Heute geht es mir **besser**.|I'm feeling better today.|
+die Besserung|n|improvement, recovery|Gute **Besserung**!|Get well soon!|
 best|adj|best|Sie ist meine **beste** Freundin.|She's my best friend.|🥇
 bessern|v|(sich) to improve, to get better|Das Wetter soll sich morgen **bessern**.|The weather is supposed to improve tomorrow.|
 verbessern|v|to improve; to correct|Ich will mein Deutsch **verbessern**.|I want to improve my German.|

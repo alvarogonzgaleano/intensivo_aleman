@@ -146,6 +146,8 @@ bewundern|v|to admire|Ich **bewundere** deine Geduld.|I admire your patience.|
 die Bewunderung|n|admiration|Sie sprach mit **Bewunderung** von ihm.|She spoke of him with admiration.|
 # root=fangen | theme=Acciones cotidianas
 fangen|v|to catch|Kannst du den Ball **fangen**?|Can you catch the ball?|⚾
+der Fang|n|catch|Der Fischer ist mit seinem **Fang** zufrieden.|The fisherman is happy with his catch.|
+einfangen|v|to catch, to capture|Das Foto **fängt** die Stimmung gut **ein**.|The photo captures the mood well.|
 der Anfang|n|beginning, start|Am **Anfang** war alles schwer.|At the beginning everything was difficult.|
 anfangen|v|to begin, to start|Wann **fängt** der Film **an**?|When does the film start?|
 anfangs|adv|at first|**Anfangs** verstand ich nichts.|At first I didn't understand anything.|

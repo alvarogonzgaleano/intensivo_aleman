@@ -60,6 +60,7 @@ zusammenfassen|v|to summarise|Kannst du das kurz **zusammenfassen**?|Can you sum
 die Zusammenfassung|n|summary|Lies die **Zusammenfassung**.|Read the summary.|
 verfassen|v|to write, to compose|Er hat einen Brief **verfasst**.|He wrote a letter.|
 die Verfassung|n|constitution; condition|Er ist in guter **Verfassung**.|He's in good shape.|
+der Verfassungsschutz|n|domestic intelligence service|Der **Verfassungsschutz** beobachtet die Gruppe.|The domestic intelligence service is monitoring the group.|
 der Verfasser|n|author|Wer ist der **Verfasser** des Textes?|Who's the author of the text?|
 die Fassung|n|version; composure|Sie hat die **Fassung** verloren.|She lost her composure.|
 die Auffassung|n|view, opinion|Ich bin anderer **Auffassung**.|I take a different view.|
@@ -109,6 +110,7 @@ komisch|adj|funny, strange|Das ist **komisch**.|That's strange.|
 die Komik|n|comedy|Der Film lebt von seiner **Komik**.|The film lives off its comedy.|
 # root=Feld | theme=Naturaleza y animales
 das Feld|n|field|Auf dem **Feld** wächst Weizen.|Wheat is growing in the field.|🌾
+das Vorfeld|n|run-up|Im **Vorfeld** der Wahl gab es Streit.|There was a dispute in the run-up to the election.|
 das Umfeld|n|environment, surroundings|Er kommt aus einem schwierigen **Umfeld**.|He comes from a difficult background.|
 im Vorfeld|x|in the run-up, beforehand|Im **Vorfeld** gab es viel Kritik.|There was a lot of criticism beforehand.|
 das Mittelfeld|n|midfield|Er spielt im **Mittelfeld**.|He plays in midfield.|

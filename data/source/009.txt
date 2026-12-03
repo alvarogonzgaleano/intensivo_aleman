@@ -147,6 +147,8 @@ wichtig|adj|important|Das ist sehr **wichtig** für mich.|That's very important 
 unwichtig|adj|unimportant|Das ist doch **unwichtig**.|That's unimportant.|
 die Wichtigkeit|n|importance|Ich verstehe die **Wichtigkeit** des Themas.|I understand the importance of the topic.|
 das Gewicht|n|weight|Mein **Gewicht** ist gleich geblieben.|My weight has stayed the same.|⚖️
+wiegen|v|to weigh|Wie viel **wiegst** du?|How much do you weigh?|⚖️
+schwerwiegend|adj|serious, grave|Das ist ein **schwerwiegender** Fehler.|That's a serious mistake.|
 das Übergewicht|n|overweight; excess baggage|**Übergewicht** ist ungesund.|Being overweight is unhealthy.|
 # root=während | theme=Tiempo y calendario
 während|prep|during; while|**Während** des Essens klingelte das Telefon.|The phone rang during the meal.|

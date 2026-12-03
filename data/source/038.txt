@@ -329,6 +329,7 @@ peinlich|adj|embarrassing|Das ist mir **peinlich**.|I'm embarrassed.|😳
 ausstatten|v|to equip, to furnish|Die Wohnung ist gut **ausgestattet**.|The flat is well equipped.|
 # root=Mangel | theme=Números y cantidades
 der Mangel|n|lack, shortage; defect|Es gibt einen **Mangel** an Lehrern.|There's a shortage of teachers.|
+mangelnd|adj|lacking, insufficient|Er scheiterte an **mangelnder** Erfahrung.|He failed due to lack of experience.|
 mangeln|v|to be lacking|Es **mangelt** an Geld.|There's a lack of money.|
 mangelhaft|adj|deficient, poor|Die Note ist **mangelhaft**.|The mark is "poor".|
 mangels|prep|for lack of|Er wurde **mangels** Beweisen freigesprochen.|He was acquitted for lack of evidence.|

@@ -145,6 +145,8 @@ der Arbeitskollege|n|colleague, workmate|Ich gehe mit meinen **Arbeitskollegen**
 das Kollegium|n|staff (of teachers)|Das **Kollegium** trifft sich montags.|The staff meet on Mondays.|
 # root=Organisation | theme=Sociedad, política y ley
 die Organisation|n|organisation|Sie arbeitet für eine internationale **Organisation**.|She works for an international organisation.|
+organisch|adj|organic|Das ist **organischer** Abfall.|That's organic waste.|
+der Organismus|n|organism|Der menschliche **Organismus** ist komplex.|The human organism is complex.|
 organisieren|v|to organise|Wer **organisiert** die Party?|Who's organising the party?|
 die Hilfsorganisation|n|aid organisation|Die **Hilfsorganisation** schickt Wasser.|The aid organisation is sending water.|
 der Organisator|n|organiser|Die **Organisatoren** sind zufrieden.|The organisers are satisfied.|

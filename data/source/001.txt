@@ -53,6 +53,8 @@ euer|pron|your (plural informal)|Wo ist **euer** Auto?|Where is your car?|
 # root=sich | theme=Básicos y gramática
 sich|pron|oneself, himself, herself, themselves|Er wäscht **sich** jeden Morgen kalt.|He washes himself with cold water every morning.|🪞
 selbst|pron|oneself; even|Das habe ich **selbst** gekocht.|I cooked that myself.|
+selbständig|adj|independent; self-employed|Sie ist seit drei Jahren **selbständig**.|She has been self-employed for three years.|
+die Selbständigkeit|n|independence|Kinder lernen **Selbständigkeit**.|Children learn independence.|
 selber|pron|oneself (colloquial)|Mach es doch **selber**!|Do it yourself!|
 selbstständig|adj|independent; self-employed|Seit letztem Jahr ist sie **selbstständig**.|She has been self-employed since last year.|
 die Selbstständigkeit|n|independence, self-employment|Kinder sollen **Selbstständigkeit** lernen.|Children should learn independence.|

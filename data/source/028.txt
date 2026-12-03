@@ -2,6 +2,7 @@
 # root=Grad | theme=Números y cantidades
 der Grad|n|degree|Es sind 30 **Grad**.|It's 30 degrees.|🌡️
 gerade|adj|straight; even|Die Straße ist **gerade**.|The road is straight.|
+geradezu|adv|almost, downright|Das ist **geradezu** lächerlich.|That's downright ridiculous.|
 gerade|adv|just, right now|Ich bin **gerade** angekommen.|I've just arrived.|
 geradeaus|adv|straight ahead|Gehen Sie immer **geradeaus**.|Keep going straight ahead.|⬆️
 der Wirkungsgrad|n|efficiency|Der Motor hat einen hohen **Wirkungsgrad**.|The engine is highly efficient.|

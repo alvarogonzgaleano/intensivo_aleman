@@ -139,6 +139,8 @@ die Zielsetzung|n|objective, goal-setting|Die **Zielsetzung** ist klar.|The obje
 offiziell|adj|official|Das ist noch nicht **offiziell**.|That's not official yet.|
 inoffiziell|adj|unofficial|Das ist nur eine **inoffizielle** Information.|That's only unofficial information.|
 speziell|adj|special, specific|Ich habe eine **spezielle** Frage.|I have a specific question.|
+spezialisieren|v|(sich) to specialise|Er hat sich auf Kinder **spezialisiert**.|He has specialised in children.|
+der Spezialist|n|specialist|Er ist **Spezialist** für alte Autos.|He's a specialist in old cars.|
 finanziell|adj|financial|Sie hat **finanzielle** Probleme.|She has financial problems.|
 kommerziell|adj|commercial|Der Film war **kommerziell** erfolgreich.|The film was commercially successful.|
 potenziell|adj|potential|Das ist ein **potenzieller** Kunde.|That's a potential customer.|

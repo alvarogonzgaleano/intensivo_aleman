@@ -192,6 +192,8 @@ begeistert|adj|enthusiastic, thrilled|Ich bin **begeistert**!|I'm thrilled!|
 begeistern|v|to inspire, to fill with enthusiasm|Der Film hat alle **begeistert**.|The film enthused everyone.|
 die Begeisterung|n|enthusiasm|Die **Begeisterung** war groß.|The enthusiasm was great.|
 der Geist|n|mind; spirit; ghost|Er hat einen wachen **Geist**.|He has an alert mind.|👻
+der Zeitgeist|n|zeitgeist, spirit of the age|Das Buch trifft den **Zeitgeist**.|The book captures the spirit of the age.|
+der Geistliche|n|clergyman|Der **Geistliche** segnet das Paar.|The clergyman blesses the couple.|
 geistig|adj|mental, intellectual|Er ist **geistig** noch fit.|He's still mentally fit.|
 geistlich|adj|spiritual, religious|Er singt **geistliche** Lieder.|He sings religious songs.|
 # root=Kaffee | theme=Comida y bebida

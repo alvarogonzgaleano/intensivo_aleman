@@ -149,6 +149,8 @@ die Serie|n|series|Ich schaue eine neue **Serie**.|I'm watching a new series.|�
 seriös|adj|reputable, serious|Die Firma ist **seriös**.|The company is reputable.|
 # root=Bau | theme=Casa y hogar
 bauen|v|to build|Wir **bauen** ein Haus.|We're building a house.|🏗️
+der Anbau|n|cultivation; extension|Der **Anbau** von Wein hat Tradition.|Growing wine has a tradition here.|
+der Abbau|n|reduction; dismantling; mining|Der **Abbau** von Stellen ist geplant.|Job cuts are planned.|
 der Bau|n|construction; building|Der **Bau** dauert zwei Jahre.|The construction takes two years.|
 das Gebäude|n|building|Das **Gebäude** ist sehr alt.|The building is very old.|
 das Schulgebäude|n|school building|Das **Schulgebäude** wird renoviert.|The school building is being renovated.|
@@ -175,6 +177,9 @@ das Hotel|n|hotel|Wir übernachten im **Hotel**.|We're staying at a hotel.|🏨
 das Hotelzimmer|n|hotel room|Das **Hotelzimmer** ist klein.|The hotel room is small.|
 # root=Licht | theme=Casa y hogar
 das Licht|n|light|Mach bitte das **Licht** an.|Please turn on the light.|💡
+leuchten|v|to shine, to glow|Die Sterne **leuchten** am Himmel.|The stars shine in the sky.|
+beleuchten|v|to illuminate; to shed light on|Der Bericht **beleuchtet** die Hintergründe.|The report sheds light on the background.|
+die Beleuchtung|n|lighting|Die **Beleuchtung** ist zu dunkel.|The lighting is too dim.|
 lichten|v|(sich) to clear, to thin out|Der Nebel **lichtet** sich.|The fog is clearing.|
 die Lichtung|n|clearing|Im Wald ist eine **Lichtung**.|There's a clearing in the forest.|
 belichten|v|to expose (film)|Das Foto ist zu lang **belichtet**.|The photo is overexposed.|
@@ -263,12 +268,14 @@ entdecken|v|to discover|Kolumbus hat Amerika **entdeckt**.|Columbus discovered A
 die Entdeckung|n|discovery|Das war eine wichtige **Entdeckung**.|That was an important discovery.|
 decken|v|to cover; to set (table)|Kannst du den Tisch **decken**?|Can you set the table?|
 die Decke|n|blanket; ceiling|Ich brauche eine warme **Decke**.|I need a warm blanket.|
+abdecken|v|to cover|Die Versicherung **deckt** den Schaden **ab**.|The insurance covers the damage.|
 der Deckel|n|lid|Wo ist der **Deckel** vom Topf?|Where's the lid of the pot?|
 bedecken|v|to cover|Der Himmel ist **bedeckt**.|The sky is overcast.|
 aufdecken|v|to uncover, to reveal|Der Journalist **deckte** den Skandal **auf**.|The journalist uncovered the scandal.|
 verdeckt|adj|hidden, undercover|Er ermittelt **verdeckt**.|He's investigating undercover.|
 # root=treiben | theme=Acciones cotidianas
 treiben|v|to drive; to do (sport)|Sie **treibt** viel Sport.|She does a lot of sport.|
+der Vertrieb|n|sales, distribution|Sie arbeitet im **Vertrieb**.|She works in sales.|
 das Treibhaus|n|greenhouse|Im **Treibhaus** wachsen Tomaten.|Tomatoes grow in the greenhouse.|
 betreiben|v|to operate, to run|Er **betreibt** ein kleines Hotel.|He runs a small hotel.|
 der Betreiber|n|operator|Der **Betreiber** der Website ist unbekannt.|The operator of the website is unknown.|

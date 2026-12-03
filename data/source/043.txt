@@ -25,6 +25,7 @@ die Wiese|n|meadow|Die Kühe stehen auf der **Wiese**.|The cows are standing in 
 die Wüste|n|desert|Die Sahara ist die größte **Wüste**.|The Sahara is the largest desert.|🏜️
 # root=Eisen | theme=Ciencia y tecnología
 das Eisen|n|iron|Das Tor ist aus **Eisen**.|The gate is made of iron.|
+eisern|adj|iron|Sie hat einen **eisernen** Willen.|She has an iron will.|
 # root=Kupfer | theme=Ciencia y tecnología
 das Kupfer|n|copper|Die Kabel sind aus **Kupfer**.|The cables are made of copper.|
 # root=Leder | theme=Ropa y aspecto

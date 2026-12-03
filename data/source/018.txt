@@ -60,6 +60,7 @@ die Presse|n|press|Die **Presse** berichtet über den Skandal.|The press is repo
 pressen|v|to press, to squeeze|Sie **presst** frischen Orangensaft.|She's squeezing fresh orange juice.|
 der Druck|n|pressure; print|Ich stehe unter großem **Druck**.|I'm under a lot of pressure.|
 drücken|v|to press, to push|**Drücken** Sie den grünen Knopf.|Press the green button.|
+eindrücken|v|to dent, to press in|Jemand hat die Tür **eingedrückt**.|Someone pushed the door in.|
 der Eindruck|n|impression|Er macht einen guten **Eindruck**.|He makes a good impression.|
 beeindrucken|v|to impress|Die Stadt hat mich sehr **beeindruckt**.|The city really impressed me.|
 beeindruckend|adj|impressive|Die Aussicht ist **beeindruckend**.|The view is impressive.|

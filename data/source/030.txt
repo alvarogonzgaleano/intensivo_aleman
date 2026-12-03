@@ -201,6 +201,7 @@ die Praktik|n|practice, method|Das sind fragwürdige **Praktiken**.|Those are qu
 der Club|n|club|Wir gehen heute in einen **Club**.|We're going to a club tonight.|
 # root=Gewalt | theme=Sociedad, política y ley
 die Gewalt|n|violence; power, force|Er lehnt **Gewalt** ab.|He rejects violence.|
+bewältigen|v|to cope with, to manage|Wir müssen die Krise **bewältigen**.|We have to cope with the crisis.|
 gewaltig|adj|enormous, tremendous|Das ist ein **gewaltiger** Unterschied.|That's an enormous difference.|
 gewaltsam|adj|violent, by force|Die Tür wurde **gewaltsam** geöffnet.|The door was forced open.|
 gewalttätig|adj|violent|Er wurde **gewalttätig**.|He became violent.|

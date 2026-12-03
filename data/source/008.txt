@@ -58,6 +58,8 @@ benachrichtigen|v|to notify, to inform|Wir **benachrichtigen** Sie per E-Mail.|W
 die Benachrichtigung|n|notification|Du hast eine neue **Benachrichtigung**.|You have a new notification.|🔔
 die Nachricht|n|message; (pl.) news|Ich habe dir eine **Nachricht** geschickt.|I sent you a message.|✉️
 richten|v|to direct, to aim; to prepare|Die Frage **richtet** sich an alle.|The question is directed at everyone.|
+die Errichtung|n|construction, establishment|Die **Errichtung** des Denkmals kostete viel.|Building the monument cost a lot.|
+anrichten|v|to cause (damage); to prepare (food)|Der Sturm hat großen Schaden **angerichtet**.|The storm caused great damage.|
 die Richtung|n|direction|In welche **Richtung** müssen wir gehen?|Which direction do we have to go?|🧭
 der Richter|n|judge|Der **Richter** sprach das Urteil.|The judge pronounced the verdict.|⚖️
 einrichten|v|to furnish; to set up|Sie haben die Wohnung schön **eingerichtet**.|They've furnished the flat nicely.|
@@ -76,6 +78,10 @@ gerichtlich|adj|judicial, legal|Sie gingen **gerichtlich** gegen ihn vor.|They t
 die Richtlinie|n|guideline|Die EU hat neue **Richtlinien** erlassen.|The EU has issued new guidelines.|
 # root=halten | theme=Acciones cotidianas
 halten|v|to hold; to stop; to keep|Der Bus **hält** direkt vor dem Haus.|The bus stops right outside the house.|✋
+die Erhaltung|n|preservation|Die **Erhaltung** der Natur ist wichtig.|The preservation of nature is important.|
+unterhaltsam|adj|entertaining|Der Film war sehr **unterhaltsam**.|The film was very entertaining.|
+vorbehalten|v|to reserve|Änderungen **vorbehalten**.|Subject to change.|
+der Vorbehalt|n|reservation|Er hat **Vorbehalte** gegen den Plan.|He has reservations about the plan.|
 der Halt|n|stop; hold, support|Nächster **Halt**: Hauptbahnhof.|Next stop: central station.|
 die Haltestelle|n|(bus/tram) stop|Wo ist die nächste **Haltestelle**?|Where's the nearest stop?|🚏
 erhalten|v|to receive; to preserve|Haben Sie meinen Brief **erhalten**?|Did you receive my letter?|
@@ -106,7 +112,6 @@ anhaltend|adj|persistent, continuing|Wegen **anhaltender** Regenfälle gab es Ho
 zurückhalten|v|to hold back|Sie konnte die Tränen nicht **zurückhalten**.|She couldn't hold back her tears.|
 zurückhaltend|adj|reserved, restrained|Er ist eher **zurückhaltend**.|He's rather reserved.|
 aushalten|v|to bear, to endure|Ich kann die Hitze nicht **aushalten**.|I can't stand the heat.|
-der Vorbehalt|n|reservation|Ich habe **Vorbehalte** gegen den Plan.|I have reservations about the plan.|
 der Zusammenhalt|n|cohesion, solidarity|Der **Zusammenhalt** im Team ist groß.|The team spirit is strong.|
 haltbar|adj|durable; non-perishable|Die Milch ist bis Freitag **haltbar**.|The milk keeps until Friday.|
 # root=Tag | theme=Tiempo y calendario

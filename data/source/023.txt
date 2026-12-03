@@ -130,6 +130,7 @@ die Beförderung|n|promotion; transport|Er hofft auf eine **Beförderung**.|He's
 die Förderung|n|support, funding|Die **Förderung** läuft drei Jahre.|The funding runs for three years.|
 # root=Zeichen | theme=Comunicación y lenguaje
 das Zeichen|n|sign, signal; character|Das ist ein gutes **Zeichen**.|That's a good sign.|
+das Anzeichen|n|sign, indication|Es gibt erste **Anzeichen** für eine Erholung.|There are first signs of a recovery.|
 zeichnen|v|to draw|Mein Kind **zeichnet** gern.|My child likes drawing.|✏️
 aufzeichnen|v|to record; to sketch|Das Gespräch wurde **aufgezeichnet**.|The conversation was recorded.|
 die Aufzeichnung|n|recording; notes|Die **Aufzeichnung** ist verschwunden.|The recording has disappeared.|
@@ -147,6 +148,8 @@ abzeichnen|v|(sich) to emerge, to become apparent|Eine Lösung **zeichnet** sich
 der Zeichentrickfilm|n|cartoon|Die Kinder schauen einen **Zeichentrickfilm**.|The children are watching a cartoon.|
 # root=nutzen | theme=Acciones cotidianas
 nutzen|v|to use, to make use of|Wir **nutzen** die Gelegenheit.|We're using the opportunity.|
+nützen|v|to be of use|Das **nützt** nichts.|That's no use.|
+unnütz|adj|useless|Das ist **unnützes** Zeug.|That's useless stuff.|
 der Nutzen|n|benefit, use|Das hat keinen **Nutzen**.|That's of no use.|
 nützlich|adj|useful|Das ist ein **nützlicher** Tipp.|That's a useful tip.|
 nutzlos|adj|useless|Das Gerät ist **nutzlos**.|The device is useless.|
