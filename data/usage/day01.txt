@@ -1,0 +1,746 @@
+# Day 1 usage notes (part 1)
+@ der
+u: The masculine definite article ("the"); it changes with case: der (nom.), den (acc.), dem (dat.), des (gen.). As die/der/das it also works as a relative pronoun ("who, which") and, stressed, as a demonstrative ("that one"). Nouns must be learnt with their article, because gender is mostly not predictable.
+e: Der Mann, den ich kenne, wohnt hier. | The man I know lives here.
+e: Gib dem Kind den Ball. | Give the child the ball.
+e: Der da ist mein Bruder. | That one there is my brother.
+@ dieser
+u: Demonstrative "this/that", declined like der: dieser, diese, dieses (nom.), diesen (acc. masc.), diesem (dat.). It can stand before a noun or alone as a pronoun. In everyday speech Germans often just stress der/die/das instead.
+e: Diese Schuhe sind zu klein. | These shoes are too small.
+e: In diesem Jahr fahren wir nach Italien. | This year we're going to Italy.
+@ jener
+u: Formal/written "that (one)", declined like dieser. In speech it is rare; people say "der da" or "dieser". It is used mainly to contrast with dieser ("this one ... that one").
+e: In jener Nacht konnte niemand schlafen. | On that night nobody could sleep.
+e: Dieses Buch ist neu, jenes ist alt. | This book is new, that one is old.
+@ derselbe
+u: "The same (one)" in the sense of identical, written as one word: derselbe, dieselbe, dasselbe; both parts are declined (demselben, denselben). Strictly, "der gleiche" means "an equal one", but in speech the two are often mixed. After a preposition that contracts, it splits: am selben Tag.
+e: Wir haben am selben Tag Geburtstag. | We have our birthday on the same day.
+e: Er trägt immer dasselbe Hemd. | He always wears the same shirt.
+@ er
+u: Third-person masculine pronoun "he", but also "it" for any masculine noun (der Tisch → er). Forms: er (nom.), ihn (acc.), ihm (dat.). Use it for things too, not only people.
+e: Wo ist der Schlüssel? Er liegt auf dem Tisch. | Where's the key? It's on the table.
+e: Ich habe ihn gestern gesehen. | I saw him yesterday.
+@ sie
+u: Lower-case sie means "she/it" (for feminine nouns) or "they"; the verb tells you which (sie ist = she is, sie sind = they are). Capitalised Sie is the polite "you", always with the plural verb form. Forms: sie/sie (acc.), ihr/ihnen (dat.).
+e: Die Lampe ist kaputt, sie geht nicht. | The lamp is broken; it doesn't work.
+e: Kommen Sie bitte herein! | Please come in.
+@ es
+u: Neuter pronoun "it", also for neuter nouns referring to people (das Mädchen → es, though sie is common in speech). It is also a dummy subject in weather and set phrases: es regnet, es gibt (there is/are), wie geht es dir?
+e: Es gibt hier kein WLAN. | There's no Wi-Fi here.
+e: Es regnet seit Stunden. | It has been raining for hours.
+@ sein
+u: The verb "to be": bin, bist, ist, sind, seid, sind; past war; perfect ist gewesen. It is also the auxiliary for the perfect tense of verbs of motion or change (ich bin gegangen). Do not confuse it with the possessive sein ("his/its").
+e: Wir sind seit drei Tagen hier. | We've been here for three days.
+e: Er ist nach Hause gegangen. | He went home.
+e: Das ist sein Auto. | That's his car.
+@ dasein
+u: Neuter noun "existence, life" (formal), written as one word with a capital. The verb "da sein" (to be there/present) is written separately. Typical phrase: "ein trauriges Dasein fristen" (to eke out a sad existence).
+e: Er führte ein einsames Dasein. | He led a lonely existence.
+e: Bist du morgen da? Ja, ich bin da. | Are you there tomorrow? Yes, I'll be there.
+@ ihr
+u: Two different words: the pronoun "you" (plural, informal: ihr seid) and the possessive "her/their" (ihr Buch). Capitalised Ihr is the polite "your". Ihr as possessive is declined like mein (ihre, ihren, ihrem).
+e: Habt ihr Hunger? | Are you (all) hungry?
+e: Sie hat ihre Tasche vergessen. | She forgot her bag.
+e: Ist das Ihr Mantel? | Is this your coat?
+@ siezen
+u: Regular verb "to address someone as Sie" (the polite form). Its opposite is duzen. Used with an accusative object or reflexively: sich siezen (to say Sie to each other).
+e: Siezen wir uns oder duzen wir uns? | Shall we use Sie or du with each other?
+e: Im Büro siezt man den Chef. | In the office you call the boss Sie.
+@ seinerseits
+u: Adverb "for his part, in turn". Formed like meinerseits, ihrerseits, unsererseits. Used to show that another person reacts or does the same.
+e: Er wartete seinerseits auf eine Antwort. | He in turn was waiting for an answer.
+e: Sie entschuldigte sich, und er seinerseits auch. | She apologised, and he did too.
+@ seinerzeit
+u: Adverb "at that time, back then" (slightly formal). Refers to a past period, similar to damals.
+e: Seinerzeit gab es noch keine Handys. | Back then there were no mobile phones.
+e: Das Haus war seinerzeit sehr modern. | The house was very modern at the time.
+@ und
+u: The basic coordinating conjunction "and". It does not change word order: the verb stays in second position in both clauses. No comma is needed before und when it joins two main clauses (it is optional).
+e: Ich koche, und du deckst den Tisch. | I'll cook and you set the table.
+e: Brot und Butter, bitte. | Bread and butter, please.
+@ oder
+u: Coordinating conjunction "or"; it does not change word order. At the end of a sentence, "..., oder?" works like a question tag ("..., isn't it?"). Entweder ... oder = either ... or.
+e: Tee oder Kaffee? | Tea or coffee?
+e: Das ist schön hier, oder? | It's nice here, isn't it?
+e: Entweder du kommst mit oder du bleibst hier. | Either you come along or you stay here.
+@ aber
+u: Coordinating conjunction "but"; it does not affect word order. As a particle it adds emphasis or surprise: Das ist aber schön! Use sondern instead of aber after a negation when you replace the first idea.
+e: Das Auto ist alt, aber es fährt gut. | The car is old, but it runs well.
+e: Du bist aber groß geworden! | My, you've grown!
+@ sondern
+u: "But (rather)": used only after a negation, to correct or replace what was negated (nicht A, sondern B). Nicht nur ... sondern auch = not only ... but also. If you don't replace the first idea, use aber.
+e: Das ist nicht rot, sondern orange. | That's not red but orange.
+e: Sie spricht nicht nur Deutsch, sondern auch Russisch. | She speaks not only German but also Russian.
+@ denn
+u: As a conjunction "because, for": it joins two main clauses and keeps normal word order (unlike weil, which sends the verb to the end). As a particle in questions it adds interest or impatience: Was ist denn los?
+e: Ich bleibe zu Hause, denn ich bin krank. | I'm staying at home because I'm ill.
+e: Wo warst du denn? | Where were you, then?
+@ ein
+u: Indefinite article "a/an": ein (masc./neut. nom.), eine (fem.), einen (masc. acc.), einem (dat.), einer (fem. dat./gen.). It has no plural: "a book" → "Bücher". Stressed, it means "one".
+e: Ich habe einen Bruder und eine Schwester. | I have a brother and a sister.
+e: Nur ein Kind hat die Antwort gewusst. | Only one child knew the answer.
+@ eins
+u: The number "one" when counting or standing alone (eins, zwei, drei; um eins = at one o'clock). Before a noun use ein/eine. Also "one thing": Noch eins ... (One more thing ...).
+e: Es ist schon eins. | It's already one o'clock.
+e: Noch eins: Vergiss den Schlüssel nicht! | One more thing: don't forget the key!
+@ einzeln
+u: Adjective/adverb "individual, single; one by one". Used for things that are separate from a group. Der/die Einzelne = the individual.
+e: Die Schüler kommen einzeln herein. | The pupils come in one at a time.
+e: Kann man die Teile auch einzeln kaufen? | Can you also buy the parts separately?
+@ kein
+u: Negative article "no, not a, not any", declined like ein but with a plural (keine). Use it to negate nouns with ein or without an article; use nicht for everything else. Ich habe kein Auto (not: nicht ein Auto).
+e: Wir haben keine Kinder. | We don't have any children.
+e: Das ist kein Problem. | That's no problem.
+@ keinerlei
+u: Indeclinable "no ... whatsoever, not any at all"; a stronger kein, often in formal or written German.
+e: Es gibt keinerlei Beweise. | There's no evidence whatsoever.
+e: Er zeigte keinerlei Interesse. | He showed no interest at all.
+@ keineswegs
+u: Adverb "by no means, not at all"; an emphatic nicht, often used as a reply. Similar to keinesfalls and überhaupt nicht.
+e: Ich bin keineswegs müde. | I'm not tired at all.
+e: Bist du sauer? Keineswegs! | Are you annoyed? Not at all!
+@ keinesfalls
+u: Adverb "under no circumstances, on no account". It is stronger than nicht and often used in warnings and instructions.
+e: Öffnen Sie keinesfalls die Tür! | Do not open the door under any circumstances!
+e: Das darf keinesfalls passieren. | That must not happen on any account.
+@ irgendein
+u: "Some ... or other, any": the speaker doesn't know or care which one. Declined like ein; the pronoun forms are irgendeiner/irgendeine/irgendeins. Irgend- also forms irgendwo, irgendwann, irgendwie.
+e: Gib mir irgendein Buch. | Give me any book.
+e: Irgendeiner hat meinen Stift genommen. | Someone or other has taken my pen.
+@ ich
+u: First-person pronoun "I"; it is not capitalised in German except at the start of a sentence. Forms: ich (nom.), mich (acc.), mir (dat.).
+e: Kannst du mir helfen? | Can you help me?
+e: Er hat mich angerufen. | He called me.
+@ mein
+u: Possessive "my", declined like ein: mein, meine, meinen, meinem, meiner. Alone it means "mine" (meiner, meine, meins).
+e: Das ist meine Mutter. | That's my mother.
+e: Ist das dein Stift oder meiner? | Is that your pen or mine?
+@ meinerseits
+u: Adverb "for my part, on my side". As a reply to "Freut mich!" it means "Likewise!" / "The pleasure is mine."
+e: Freut mich! Ganz meinerseits. | Nice to meet you! Likewise.
+e: Meinerseits gibt es keine Einwände. | There are no objections on my part.
+@ meinetwegen
+u: Adverb with two uses: "because of me / for my sake" and, very commonly, "as far as I'm concerned, fine by me" (a slightly unenthusiastic yes). Similar forms: deinetwegen, seinetwegen, unseretwegen.
+e: Meinetwegen können wir gehen. | We can go as far as I'm concerned.
+e: Du musst meinetwegen nicht warten. | You don't have to wait on my account.
+@ nicht
+u: The general negation "not". It negates verbs, adjectives, adverbs and nouns with a definite article; for nouns with ein or no article use kein. It usually goes at the end of the clause or before the part being negated.
+e: Ich komme heute nicht. | I'm not coming today.
+e: Das Wasser ist nicht kalt. | The water isn't cold.
+@ nichts
+u: Indefinite pronoun "nothing, not anything"; it never changes form. With an adjective, the adjective is capitalised: nichts Neues (nothing new). Gar nichts = nothing at all.
+e: Ich habe nichts gehört. | I didn't hear anything.
+e: Es gibt nichts Neues. | There's nothing new.
+@ vernichten
+u: Regular verb "to destroy completely, to annihilate", stronger than zerstören. It takes an accusative object and is common for documents, pests, enemies or hopes.
+e: Die Akten wurden vernichtet. | The files were destroyed.
+e: Der Frost hat die Ernte vernichtet. | The frost destroyed the harvest.
+@ vernichtung
+u: Feminine noun "destruction, annihilation" from vernichten. Often with a genitive or von: die Vernichtung der Wälder. In historical contexts it refers to the Nazi extermination of Jews.
+e: Die Vernichtung der Daten dauert eine Minute. | Deleting the data takes a minute.
+e: Die Tiere sind von der Vernichtung bedroht. | The animals are threatened with extinction.
+@ nichtsdestotrotz
+u: Adverb "nevertheless, nonetheless". Slightly formal or playful; trotzdem is the everyday equivalent. It usually starts the clause and the verb follows it.
+e: Das Hotel war teuer, nichtsdestotrotz waren wir zufrieden. | The hotel was expensive; nevertheless we were happy.
+e: Nichtsdestotrotz bleibe ich optimistisch. | Nonetheless I'm staying optimistic.
+@ nichtraucher
+u: Masculine noun "non-smoker" (feminine: die Nichtraucherin). Nichtraucher- also forms compounds such as Nichtraucherbereich (no-smoking area).
+e: Ich bin Nichtraucher. | I'm a non-smoker.
+e: Ist das ein Nichtraucherzimmer? | Is this a non-smoking room?
+@ zu
+u: Preposition with the dative: "to" a person or place (zum Arzt, zu Hause = at home). Before an adjective it means "too" (zu teuer), and before an infinitive it marks the infinitive ("to"). It is also a separable prefix and means "closed" (die Tür ist zu).
+e: Ich gehe heute zu meiner Oma. | I'm going to my grandma's today.
+e: Es ist zu spät. | It's too late.
+e: Ich habe keine Lust, zu arbeiten. | I don't feel like working.
+@ zum
+u: Contraction of zu + dem (masculine or neuter dative). Common in set phrases: zum Beispiel, zum Glück, zum ersten Mal, and with nouns from verbs (zum Essen).
+e: Zum Glück hat es nicht geregnet. | Luckily it didn't rain.
+e: Was gibt es zum Frühstück? | What's for breakfast?
+@ zur
+u: Contraction of zu + der (feminine dative). Common in zur Schule, zur Arbeit, zur Zeit (at the moment; also written zurzeit).
+e: Ich fahre mit dem Rad zur Arbeit. | I cycle to work.
+e: Sie geht noch zur Schule. | She's still at school.
+@ dazu
+u: Pronominal adverb "to it / for it / in addition". It replaces zu + a thing (Was sagst du dazu? = What do you say to that?) and can point forward to a zu-infinitive. Stress on -zu: "in addition, with it".
+e: Was sagst du dazu? | What do you say to that?
+e: Es gab Fisch und Reis dazu. | There was fish, with rice on the side.
+@ zuerst
+u: Adverb "first, at first". It orders steps (zuerst ... dann ... zuletzt). Do not confuse with "zum ersten Mal" (for the first time).
+e: Zuerst waschen wir die Hände. | First we wash our hands.
+e: Wer ist zuerst gekommen? | Who came first?
+@ zuletzt
+u: Adverb "last, finally; last time". "Nicht zuletzt" = not least. "Wann hast du ihn zuletzt gesehen?" = when did you last see him?
+e: Wann warst du zuletzt beim Arzt? | When did you last go to the doctor?
+e: Zuletzt kam der Nachtisch. | Finally came dessert.
+@ zusammen
+u: Adverb "together; altogether (in total)". As a separable prefix it forms many verbs: zusammenarbeiten, zusammenfassen. When paying: "Zusammen oder getrennt?" (one bill or separate?).
+e: Wir essen heute zusammen. | We're eating together today.
+e: Das macht zusammen zwölf Euro. | That's twelve euros altogether.
+@ zusammenhang
+u: Masculine noun "connection, context". Typical phrases: im Zusammenhang mit (in connection with), in diesem Zusammenhang (in this context), aus dem Zusammenhang gerissen (taken out of context).
+e: Es gibt einen Zusammenhang zwischen Stress und Krankheit. | There's a link between stress and illness.
+e: Das Zitat ist aus dem Zusammenhang gerissen. | The quote has been taken out of context.
+@ zusammenarbeit
+u: Feminine noun "cooperation, collaboration", usually with mit or zwischen. Common in formal letters: Wir freuen uns auf die Zusammenarbeit.
+e: Vielen Dank für die gute Zusammenarbeit. | Thank you for the good cooperation.
+e: Die Zusammenarbeit zwischen den Ländern wächst. | Cooperation between the countries is growing.
+@ zusammenarbeiten
+u: Separable verb "to work together, to cooperate", usually with mit + dative. In main clauses the prefix goes to the end: Wir arbeiten zusammen.
+e: Ich arbeite gern mit ihr zusammen. | I like working with her.
+e: Die beiden Firmen arbeiten seit Jahren zusammen. | The two companies have worked together for years.
+@ zusaetzlich
+u: Adjective/adverb "additional; in addition". It can go before a noun (zusätzliche Kosten) or modify a verb. Similar to außerdem but closer to "on top of that".
+e: Das kostet zusätzlich fünf Euro. | That costs an extra five euros.
+e: Wir brauchen zusätzliche Hilfe. | We need extra help.
+@ zusatz
+u: Masculine noun "addition, additive; supplement" (plural Zusätze). Used for food additives (Zusatzstoffe) and extra clauses in contracts.
+e: Das Brot ist ohne Zusätze. | The bread contains no additives.
+e: Im Vertrag gibt es einen Zusatz. | There's an addendum in the contract.
+@ zuvor
+u: Adverb "before, previously" (a little formal; vorher in speech). Often after a time phrase: am Tag zuvor (the day before), wie nie zuvor (as never before).
+e: Am Abend zuvor war er krank. | The evening before he had been ill.
+e: Ich habe so etwas nie zuvor gesehen. | I've never seen anything like it before.
+@ zurueck
+u: Adverb "back". As a separable prefix it forms many verbs: zurückkommen, zurückgeben, zurückrufen. "Hin und zurück" = return (ticket).
+e: Wann bist du zurück? | When will you be back?
+e: Einmal Berlin hin und zurück, bitte. | A return ticket to Berlin, please.
+@ werden
+u: Irregular verb "to become": werde, wirst, wird, werden; past wurde; perfect ist geworden. It is also the auxiliary for the future (ich werde gehen) and the passive (das Haus wird gebaut). Würde + infinitive forms the conditional.
+e: Mir wird kalt. | I'm getting cold.
+e: Es wird morgen regnen. | It will rain tomorrow.
+e: Die Brücke wurde 1990 gebaut. | The bridge was built in 1990.
+@ loswerden
+u: Separable verb "to get rid of", with an accusative object; it uses sein in the perfect (ist losgeworden). Also "to get something off one's chest" and "to lose (money)".
+e: Ich werde die Erkältung einfach nicht los. | I just can't shake off this cold.
+e: Das musste ich einfach mal loswerden. | I just had to get that off my chest.
+@ werdegang
+u: Masculine noun "career, development, background", especially someone's educational and professional path. Typical in CVs and interviews: der berufliche Werdegang.
+e: Erzählen Sie uns von Ihrem Werdegang. | Tell us about your background.
+e: Sein Werdegang ist ungewöhnlich. | His career path is unusual.
+@ von
+u: Preposition with the dative: "from, of, by". It expresses origin (von Berlin), possession in speech (das Auto von Peter), the agent in the passive (von ihm geschrieben) and the start of a range (von 9 bis 5).
+e: Das Geschenk ist von meiner Schwester. | The present is from my sister.
+e: Das Bild wurde von Picasso gemalt. | The picture was painted by Picasso.
+e: Ich arbeite von acht bis vier. | I work from eight to four.
+@ vom
+u: Contraction of von + dem (masculine or neuter dative). Used in dates (vom 1. bis 5. Mai), with origins (vom Bahnhof) and with nouns made from verbs (müde vom Laufen).
+e: Ich komme gerade vom Arzt. | I've just come from the doctor.
+e: Der Kurs geht vom 3. bis 7. Juli. | The course runs from 3 to 7 July.
+@ davon
+u: Pronominal adverb "of it, from it, about it": it replaces von + a thing. Used with verbs and phrases that take von: Ich träume davon, Ich habe davon gehört, Wie viel davon?
+e: Ich habe nichts davon gewusst. | I knew nothing about it.
+e: Möchtest du etwas davon? | Would you like some of it?
+@ mit
+u: Preposition with the dative: "with; by (means of transport)". Mit dem Bus, mit dem Auto. As a separable prefix it means "along": mitkommen, mitnehmen.
+e: Ich fahre mit dem Zug. | I'm going by train.
+e: Kommst du mit? | Are you coming along?
+@ damit
+u: Two uses: pronominal adverb "with it" (Was machst du damit?) and conjunction "so that", which sends the verb to the end. For "so that" with the same subject, um ... zu is often better.
+e: Was soll ich damit machen? | What am I supposed to do with it?
+e: Ich spreche langsam, damit du mich verstehst. | I'm speaking slowly so that you understand me.
+@ miteinander
+u: Adverb "with each other, together". Common with reden, sprechen, spielen, auskommen.
+e: Wir müssen miteinander reden. | We need to talk to each other.
+e: Die Kinder spielen schön miteinander. | The children are playing nicely together.
+@ miteinander-noun
+u: Neuter noun "togetherness, living together", from the adverb miteinander. Used in phrases about society or community: ein friedliches Miteinander.
+e: Wir wünschen uns ein gutes Miteinander. | We hope for good relations with one another.
+e: Das Miteinander im Dorf ist herzlich. | People in the village get on warmly.
+@ mittels
+u: Formal preposition "by means of", usually with the genitive (with the dative in plural when the genitive isn't visible). In everyday German use mit or durch instead.
+e: Die Tür öffnet sich mittels einer Karte. | The door opens with a card.
+e: Die Daten werden mittels Satellit übertragen. | The data is transmitted by satellite.
+@ fuer
+u: Preposition with the accusative: "for". Used for purpose, recipient, duration (für zwei Wochen) and opinion (für mich = in my opinion). Was für ein...? = what kind of...?
+e: Das Geschenk ist für dich. | The present is for you.
+e: Was für ein Auto hast du? | What kind of car do you have?
+@ dafuer
+u: Pronominal adverb "for it, for that; in favour". It replaces für + a thing, and "dafür sein" means "to be in favour". It also means "in return / on the other hand": teuer, aber dafür gut.
+e: Ich bin dafür. | I'm in favour.
+e: Das Hotel ist teuer, dafür ist es zentral. | The hotel is expensive, but on the other hand it's central.
+@ wofuer
+u: Question word or relative adverb "what for, for which": it replaces für + was. Wofür brauchst du das? Informally people also say "für was?".
+e: Wofür ist dieser Knopf? | What's this button for?
+e: Das ist etwas, wofür ich kämpfe. | That's something I fight for.
+@ haben
+u: Irregular verb "to have": habe, hast, hat, haben; past hatte. It is the main auxiliary for the perfect tense (ich habe gegessen). Many expressions use it: Hunger haben, Angst haben, recht haben.
+e: Ich habe Hunger. | I'm hungry.
+e: Wir haben den Film schon gesehen. | We've already seen the film.
+@ vorhaben
+u: Separable verb "to plan, to intend", always with an object (etwas, nichts, viel). Was hast du heute vor? = What are you up to today?
+e: Hast du am Wochenende etwas vor? | Do you have any plans for the weekend?
+e: Ich habe vor, nach Spanien zu ziehen. | I intend to move to Spain.
+@ vorhaben-noun
+u: Neuter noun "plan, project, undertaking", from vorhaben. Often with ein ehrgeiziges / ein schwieriges Vorhaben.
+e: Das Vorhaben ist leider gescheitert. | Unfortunately the plan failed.
+e: Wir unterstützen Ihr Vorhaben. | We support your plan.
+@ habe
+u: Feminine noun "belongings, possessions" (formal, singular only). Mostly in fixed phrases: Hab und Gut (all one's belongings). Not the verb form "habe".
+e: Sie verloren ihr ganzes Hab und Gut. | They lost all their worldly goods.
+e: Er trug seine ganze Habe in einem Rucksack. | He carried all his belongings in one rucksack.
+@ haben-noun
+u: Neuter noun "credit (side)" in bookkeeping, opposite of das Soll. Used in "Soll und Haben" (debit and credit) and figuratively "auf der Haben-Seite" (on the plus side).
+e: Auf der Haben-Seite steht ein neuer Kunde. | On the plus side there's a new customer.
+e: Soll und Haben müssen übereinstimmen. | Debit and credit must balance.
+@ sich
+u: Reflexive pronoun for er/sie/es/Sie and plural: "himself, herself, itself, themselves, each other". Many verbs are reflexive in German but not in English: sich freuen, sich setzen, sich erinnern.
+e: Er hat sich verletzt. | He hurt himself.
+e: Sie freuen sich auf den Urlaub. | They're looking forward to the holiday.
+@ selbst
+u: Indeclinable "-self" for emphasis (ich selbst = I myself), placed after the word it stresses. Before a noun it means "even": Selbst Kinder wissen das. Von selbst = by itself.
+e: Das habe ich selbst gemacht. | I made that myself.
+e: Selbst mein Vater hat gelacht. | Even my father laughed.
+e: Die Tür geht von selbst zu. | The door closes by itself.
+@ selbstaendig
+u: Adjective "independent; self-employed". Selbständig and selbstständig are both correct spellings. "Sich selbstständig machen" = to set up one's own business.
+e: Sie arbeitet selbständig als Grafikerin. | She works freelance as a graphic designer.
+e: Das Kind ist schon sehr selbständig. | The child is already very independent.
+@ selbstaendigkeit
+u: Feminine noun "independence; self-employment". Both spellings, Selbständigkeit and Selbstständigkeit, are correct.
+e: Die Schule fördert die Selbständigkeit der Kinder. | The school encourages children's independence.
+e: Der Schritt in die Selbständigkeit war schwer. | The step into self-employment was difficult.
+@ selber
+u: Colloquial form of selbst in the sense "myself/yourself..."; it is not used for "even". Very common in speech: Mach es doch selber!
+e: Mach das doch selber! | Do it yourself!
+e: Das weiß ich selber nicht. | I don't know that myself.
+@ selbststaendig
+u: Adjective "independent; self-employed", the spelling with -sts- preferred by the Duden. Same meaning as selbständig; pick one spelling and stay consistent.
+e: Er hat sich letztes Jahr selbstständig gemacht. | He set up his own business last year.
+e: Die Kinder lösen die Aufgabe selbstständig. | The children solve the task on their own.
+@ selbststaendigkeit
+u: Feminine noun "independence; self-employment", spelling variant of Selbständigkeit preferred by the Duden.
+e: Für viele bedeutet Selbstständigkeit Freiheit. | For many, self-employment means freedom.
+e: Sie schätzt ihre Selbstständigkeit. | She values her independence.
+@ selbstverstaendlich
+u: Adjective/adverb "of course, obviously; taken for granted". As a reply it is a polite, strong "of course". "Für selbstverständlich halten" = to take for granted.
+e: Kann ich Sie anrufen? Selbstverständlich! | May I call you? Of course!
+e: Gesundheit ist nicht selbstverständlich. | Good health isn't something to take for granted.
+@ selbstbewusstsein
+u: Neuter noun "self-confidence" (not "self-consciousness", which is Unsicherheit or Befangenheit). Typical verbs: haben, stärken, fehlen.
+e: Ihm fehlt das Selbstbewusstsein. | He lacks self-confidence.
+e: Sport stärkt das Selbstbewusstsein. | Sport boosts self-confidence.
+@ selbstbewusst
+u: Adjective "self-confident, assertive". It is a false friend: it does not mean "self-conscious" (= unsicher, gehemmt).
+e: Sie tritt sehr selbstbewusst auf. | She comes across as very self-confident.
+e: Er ist selbstbewusster geworden. | He has become more self-confident.
+@ selbstvertrauen
+u: Neuter noun "self-confidence, self-belief". Close to Selbstbewusstsein but focused on trust in one's own abilities.
+e: Nach dem Sieg hat er mehr Selbstvertrauen. | After the win he has more self-belief.
+e: Ihr fehlt das Selbstvertrauen. | She lacks confidence in herself.
+@ selbstmord
+u: Masculine noun "suicide" (plural Selbstmorde). Typical verb: Selbstmord begehen. Many people prefer the neutral terms Suizid or Freitod.
+e: Er hat Selbstmord begangen. | He committed suicide.
+e: Die Polizei schließt Selbstmord aus. | The police rule out suicide.
+@ auch
+u: Adverb "also, too, as well". It usually goes before the word it refers to or in the middle field. "Ich auch" = me too; "ich auch nicht" = me neither. As a particle it adds emphasis (Hast du auch alles?).
+e: Ich komme auch. | I'm coming too.
+e: Ich mag keinen Fisch. Ich auch nicht. | I don't like fish. Me neither.
+@ als
+u: Several uses: "than" after comparatives (größer als), "as" for a role (als Kind, als Lehrer) and the conjunction "when" for a single event in the past (sends the verb to the end). For repeated or present events use wenn.
+e: Er ist älter als ich. | He's older than me.
+e: Als Kind wohnte ich in Wien. | As a child I lived in Vienna.
+e: Als ich ankam, war niemand da. | When I arrived, nobody was there.
+@ also
+u: Adverb "so, therefore, well". It is a false friend: it does not mean "also" (= auch). It introduces a conclusion or starts an explanation: Also, ...
+e: Es regnet, also bleiben wir zu Hause. | It's raining, so we're staying at home.
+e: Also, wo waren wir? | So, where were we?
+@ dass
+u: Subordinating conjunction "that"; the verb goes to the end of the clause. It is always preceded by a comma. Don't confuse it with das (article/pronoun).
+e: Ich weiß, dass du recht hast. | I know that you're right.
+e: Schön, dass du da bist! | Nice that you're here!
+@ sodass
+u: Subordinating conjunction "so that" (expressing a result); the verb goes to the end. It can also be written "so dass".
+e: Es regnete stark, sodass das Spiel ausfiel. | It rained heavily, so the match was cancelled.
+e: Er sprach leise, sodass niemand ihn hörte. | He spoke quietly, so that nobody heard him.
+@ so
+u: Adverb "so, like this, such". So + adjective + wie = as ... as. "So ein" = such a. As a filler at the start of a sentence it means "right, OK".
+e: Er ist so groß wie sein Vater. | He's as tall as his father.
+e: So ein schöner Tag! | Such a lovely day!
+@ sogar
+u: Adverb "even", placed before the word it emphasises. It expresses that something is surprising or goes further than expected.
+e: Er hat sogar ein Geschenk mitgebracht. | He even brought a present.
+e: Im Sommer ist es hier sogar nachts warm. | In summer it's warm here even at night.
+@ sofort
+u: Adverb "immediately, right away". "Ich komme sofort!" = I'm coming right away / just a moment.
+e: Komm sofort her! | Come here at once!
+e: Ich bin sofort fertig. | I'll be ready in a moment.
+@ soeben
+u: Adverb "just (now)", formal; gerade is the everyday word. Common in announcements and news: Soeben erreicht uns die Nachricht ...
+e: Sie hat soeben das Haus verlassen. | She has just left the house.
+e: Soeben erfahren wir, dass ... | We have just learnt that ...
+@ sowie
+u: Conjunction "as well as, and also", typical in written and formal German when listing. It can also mean "as soon as" (= sobald) in speech.
+e: Eingeladen sind Schüler sowie Eltern. | Pupils as well as parents are invited.
+e: Sowie ich fertig bin, rufe ich an. | As soon as I'm done I'll call.
+@ sowohl
+u: Used in the pair "sowohl ... als auch" (both ... and). The verb agrees with the plural.
+e: Ich mag sowohl Katzen als auch Hunde. | I like both cats and dogs.
+e: Sowohl Kinder als auch Erwachsene lieben den Park. | Children and adults alike love the park.
+@ sonst
+u: Adverb "otherwise, or else; usually; else". "Sonst noch etwas?" = anything else? "Wie sonst" = as usual.
+e: Beeil dich, sonst verpassen wir den Bus. | Hurry up, or we'll miss the bus.
+e: Sonst noch etwas? | Anything else?
+@ sozusagen
+u: Adverb "so to speak, as it were". It softens a word that is not quite exact.
+e: Er ist sozusagen der Chef. | He's the boss, so to speak.
+e: Das war sozusagen ein Test. | That was a test, as it were.
+@ soweit
+u: Conjunction "as far as, insofar as" (verb to the end) and adverb "ready, at that point": "Es ist soweit" = the time has come. Soweit ich weiß = as far as I know.
+e: Soweit ich mich erinnere, war es Montag. | As far as I remember, it was Monday.
+e: Bist du soweit? | Are you ready?
+@ solange
+u: Subordinating conjunction "as long as" (time or condition); the verb goes to the end.
+e: Solange du hier wohnst, gelten meine Regeln. | As long as you live here, my rules apply.
+e: Solange es regnet, bleiben wir drinnen. | As long as it's raining we'll stay inside.
+@ sobald
+u: Subordinating conjunction "as soon as"; the verb goes to the end of its clause.
+e: Ruf mich an, sobald du da bist. | Call me as soon as you're there.
+e: Sobald es warm wird, gehen wir schwimmen. | As soon as it gets warm we'll go swimming.
+@ ebenso
+u: Adverb "just as, equally; likewise". "Ebenso ... wie" = just as ... as. As a reply it means "same here".
+e: Das Essen war ebenso gut wie letztes Mal. | The food was just as good as last time.
+e: Schönes Wochenende! Danke, ebenso! | Have a nice weekend! Thanks, you too!
+@ umso
+u: Adverb "all the more"; with je in the pattern "je ... umso/desto" (the ... the). "Umso besser!" = so much the better.
+e: Je mehr ich lerne, umso mehr verstehe ich. | The more I learn, the more I understand.
+e: Du kommst mit? Umso besser! | You're coming? All the better!
+@ solch
+u: "Such", declined like dieser (solcher, solche, solches) or after ein (ein solches Problem). In speech "so ein" is more common.
+e: Solche Leute mag ich nicht. | I don't like people like that.
+e: Ich habe noch nie ein solches Chaos gesehen. | I've never seen such chaos.
+@ wir
+u: First-person plural pronoun "we". Forms: wir (nom.), uns (acc. and dat.). The verb has the same form as the infinitive (wir gehen).
+e: Wir sind Freunde. | We're friends.
+e: Kannst du uns helfen? | Can you help us?
+@ unser
+u: Possessive "our", declined like ein: unser, unsere, unseren, unserem. The -er is part of the stem, not an ending.
+e: Unser Haus ist klein. | Our house is small.
+e: Kennst du unsere Lehrerin? | Do you know our teacher?
+@ euer
+u: Possessive "your" (plural, informal), for people you address with ihr. When an ending is added the second e usually drops: eure, euren, eurem.
+e: Ist das euer Hund? | Is that your dog?
+e: Wo sind eure Eltern? | Where are your parents?
+@ bei
+u: Preposition with the dative: "at, near, with" (at someone's home or business), and "during/while" with activities. Bei mir = at my place; beim Essen = while eating. It never expresses movement towards (use zu).
+e: Das Hotel liegt beim Bahnhof. | The hotel is near the station.
+e: Bei Regen bleiben wir zu Hause. | If it rains we stay at home.
+@ beim
+u: Contraction of bei + dem. Often with a noun made from a verb to say "while doing": beim Kochen, beim Fahren. Also at a business: beim Arzt, beim Bäcker.
+e: Ich höre Musik beim Kochen. | I listen to music while cooking.
+e: Ich war heute beim Zahnarzt. | I was at the dentist's today.
+@ dabei
+u: Pronominal adverb "with it, there, at the same time". "Dabei sein" = to be there/take part; "Ich habe kein Geld dabei" = I have no money on me. It can also mean "and yet": Dabei hatte er es versprochen.
+e: Hast du deinen Ausweis dabei? | Do you have your ID on you?
+e: Ich war bei dem Konzert dabei. | I was at the concert.
+@ nebenbei
+u: Adverb "on the side, in passing; incidentally". "Nebenbei bemerkt" = by the way.
+e: Er arbeitet nebenbei als Kellner. | He works as a waiter on the side.
+e: Nebenbei bemerkt, das war mein Kuchen. | By the way, that was my cake.
+@ vorbei
+u: Adverb "past; over, finished". As a separable prefix: vorbeikommen (to drop by), vorbeigehen (to go past). "Es ist vorbei" = it's over.
+e: Der Sommer ist vorbei. | Summer is over.
+e: Komm doch heute Abend vorbei! | Why don't you drop by this evening?
+@ wie
+u: Question word "how" and conjunction "as, like" in comparisons (so groß wie). "Wie bitte?" = pardon? It can also introduce clauses meaning "how" (indirect question, verb at the end).
+e: Wie heißt du? | What's your name?
+e: Er singt wie ein Profi. | He sings like a pro.
+@ wieso
+u: Question word "why, how come", a bit more colloquial than warum. It can also be used alone: Wieso? / Wieso nicht?
+e: Wieso lachst du? | Why are you laughing?
+e: Wieso nicht? | Why not?
+@ wieviel
+u: Question word "how much/many". The standard spelling today is two words, "wie viel"; "wie viele" for countable plurals. Wie viel Uhr ist es? = what time is it?
+e: Wie viel Zeit haben wir noch? | How much time do we have left?
+e: Wie viele Kinder haben Sie? | How many children do you have?
+@ koennen
+u: Modal verb "can, to be able to; may": kann, kannst, kann, können; past konnte. The main verb goes to the end as an infinitive. Alone it means "to know (a language/skill)": Ich kann Deutsch.
+e: Kannst du schwimmen? | Can you swim?
+e: Er kann gut Spanisch. | He speaks good Spanish.
+e: Kann ich das Fenster öffnen? | May I open the window?
+@ koennen-noun
+u: Neuter noun "ability, skill", from the verb. Used to praise someone's competence: großes Können zeigen.
+e: Das erfordert viel Können. | That takes a lot of skill.
+e: Er zeigte sein ganzes Können. | He showed all his skill.
+@ koenner
+u: Masculine noun "expert, skilled person" (feminine Könnerin). It's informal praise: "ein echter Könner".
+e: Am Klavier ist er ein echter Könner. | He's a real expert on the piano.
+e: Diese Piste ist nur für Könner. | This run is for experts only.
+# Day 1 usage notes (part 2)
+@ nach
+u: Preposition with the dative: "after" (time), "to" (cities, countries without article, directions: nach Berlin, nach links) and "according to" (often after the noun: meiner Meinung nach). Nach Hause = (going) home. Separable prefix: nachdenken, nachfragen.
+e: Wir fliegen morgen nach Spanien. | We're flying to Spain tomorrow.
+e: Meiner Meinung nach ist das falsch. | In my opinion that's wrong.
+@ danach
+u: Adverb "afterwards, after that"; also pronominal adverb for nach + thing (Ich frage danach = I ask about it). Unlike nachdem it is not a conjunction, so the verb comes right after it.
+e: Danach habe ich ihn nie wieder gesehen. | After that I never saw him again.
+e: Er hat mich danach gefragt. | He asked me about it.
+@ nachdem
+u: Subordinating conjunction "after"; the verb goes to the end. The nachdem clause is usually one tense further back (Plusquamperfekt with past, Perfekt with present).
+e: Nachdem wir gegessen haben, gehen wir spazieren. | After we've eaten we'll go for a walk.
+e: Nachdem sie angerufen hatte, fuhr er los. | After she had called, he set off.
+@ demnach
+u: Adverb "accordingly, therefore; according to that", referring back to information just given. It's mostly written or formal.
+e: Er war krank und konnte demnach nicht kommen. | He was ill and so couldn't come.
+e: Demnach ist der Vertrag ungültig. | Accordingly, the contract is invalid.
+@ nachher
+u: Adverb "later, afterwards" (later today). "Bis nachher!" = see you later! Similar to später.
+e: Bis nachher! | See you later!
+e: Nachher weiß man immer mehr. | Afterwards you always know better.
+@ wonach
+u: Question word or relative adverb "what ... for/after/by": it replaces nach + was. Wonach riecht das? = What does it smell of?
+e: Wonach riecht es hier? | What does it smell of in here?
+e: Das ist genau das, wonach ich gesucht habe. | That's exactly what I was looking for.
+@ nachteil
+u: Masculine noun "disadvantage", opposite of Vorteil. Phrases: im Nachteil sein (to be at a disadvantage), zum Nachteil von (to the detriment of).
+e: Das hat Vor- und Nachteile. | That has advantages and disadvantages.
+e: Ohne Auto ist man hier im Nachteil. | Without a car you're at a disadvantage here.
+@ nachtraeglich
+u: Adjective/adverb "subsequent, later; belated". Very common in belated birthday wishes.
+e: Die Rechnung kam nachträglich. | The bill came later.
+e: Er hat sich nachträglich entschuldigt. | He apologised afterwards.
+@ nachhaltig
+u: Adjective "sustainable; lasting". Used for the environment (nachhaltig produzieren) and for long-term effects (einen nachhaltigen Eindruck).
+e: Das Holz stammt aus nachhaltiger Forstwirtschaft. | The wood comes from sustainable forestry.
+e: Der Besuch hat mich nachhaltig beeindruckt. | The visit made a lasting impression on me.
+@ nachhaltigkeit
+u: Feminine noun "sustainability". Common in politics and business: auf Nachhaltigkeit achten (to pay attention to sustainability).
+e: Die Firma setzt auf Nachhaltigkeit. | The company is focusing on sustainability.
+e: Beim Einkaufen achte ich auf Nachhaltigkeit. | I pay attention to sustainability when I shop.
+@ nachbar
+u: Masculine weak noun "neighbour": den/dem/des Nachbarn. Feminine Nachbarin. Also used for neighbouring countries and people sitting next to you.
+e: Wir haben nette Nachbarn. | We have nice neighbours.
+e: Frag doch deinen Nachbarn! | Why don't you ask the person next to you?
+@ nachbarland
+u: Neuter noun "neighbouring country" (plural Nachbarländer). Germany has nine Nachbarländer.
+e: Deutschland hat neun Nachbarländer. | Germany has nine neighbouring countries.
+e: Viele fahren zum Tanken ins Nachbarland. | Many people drive to the neighbouring country to buy fuel.
+@ nachbarin
+u: Feminine noun "(female) neighbour" (plural Nachbarinnen).
+e: Die Nachbarin passt auf unsere Katze auf. | The neighbour looks after our cat.
+e: Unsere neue Nachbarin kommt aus Polen. | Our new neighbour is from Poland.
+@ nachbarschaft
+u: Feminine noun "neighbourhood; the neighbours". In der Nachbarschaft = nearby. Nachbarschaftshilfe = help between neighbours.
+e: Die ganze Nachbarschaft war beim Fest. | The whole neighbourhood was at the party.
+e: Wir wohnen in einer ruhigen Nachbarschaft. | We live in a quiet neighbourhood.
+@ nachdenken
+u: Separable verb "to think (about), to reflect", with über + accusative. The thing reflected on is often replaced by darüber.
+e: Denk mal darüber nach! | Think about it!
+e: Ich habe lange über deine Frage nachgedacht. | I thought about your question for a long time.
+@ nachdenklich
+u: Adjective "thoughtful, pensive". "Das macht mich nachdenklich" = that makes me think.
+e: Der Film hat mich nachdenklich gemacht. | The film made me think.
+e: Sie schaute nachdenklich aus dem Fenster. | She looked pensively out of the window.
+@ nachfrage
+u: Feminine noun "demand" (economics), with nach + dative; also "enquiry". Angebot und Nachfrage = supply and demand. "Auf Nachfrage" = on request.
+e: Angebot und Nachfrage bestimmen den Preis. | Supply and demand determine the price.
+e: Auf Nachfrage sagte er, er sei krank. | When asked, he said he was ill.
+@ nachfolger
+u: Masculine noun "successor" (feminine Nachfolgerin). Often with genitive or als: der Nachfolger des Präsidenten.
+e: Sie ist die Nachfolgerin der Chefin. | She is the boss's successor.
+e: Der Verein sucht einen Nachfolger für den Trainer. | The club is looking for a successor to the coach.
+@ nachfolgend
+u: Adjective "following, subsequent" (formal), usually in written texts: im Nachfolgenden (in what follows).
+e: Nachfolgend finden Sie die Details. | Please find the details below.
+e: Die nachfolgende Generation hat andere Probleme. | The next generation has different problems.
+@ nachweisen
+u: Separable verb "to prove, to provide evidence of"; often in the pattern jemandem etwas nachweisen (to prove someone did something).
+e: Sie müssen Ihre Deutschkenntnisse nachweisen. | You have to prove your knowledge of German.
+e: Im Blut wurde Alkohol nachgewiesen. | Alcohol was detected in the blood.
+@ nachweis
+u: Masculine noun "proof, evidence; certificate". Common in bureaucracy: Einkommensnachweis, Impfnachweis.
+e: Für den Antrag brauchen Sie einen Nachweis über Ihr Einkommen. | For the application you need proof of income.
+e: Es gibt keinen Nachweis dafür. | There's no proof of that.
+@ nachwuchs
+u: Masculine noun (singular only) "offspring; new generation, young talent". Nachwuchs bekommen = to have a baby.
+e: Unsere Nachbarn haben Nachwuchs bekommen. | Our neighbours have had a baby.
+e: Der Firma fehlt der Nachwuchs. | The company lacks young talent.
+@ nachkommen
+u: Separable verb with sein: "to follow, to come later"; with dative also "to comply with" (einer Bitte nachkommen). Der Nachkomme = descendant.
+e: Meine Frau kommt später nach. | My wife will come later.
+e: Er ist seiner Pflicht nicht nachgekommen. | He didn't fulfil his duty.
+@ nachmachen
+u: Separable verb "to copy, to imitate", often jemandem etwas nachmachen. Also "to make up (something missed)".
+e: Mach mir alles nach! | Copy everything I do!
+e: Er kann Tierstimmen nachmachen. | He can imitate animal noises.
+@ noch
+u: Adverb "still, yet; more, another". Noch nicht = not yet; noch ein(e) = another one; noch einmal = once more; weder ... noch = neither ... nor.
+e: Möchtest du noch einen Kaffee? | Would you like another coffee?
+e: Ich bin noch nicht fertig. | I'm not finished yet.
+@ dennoch
+u: Adverb "nevertheless, yet"; similar to trotzdem but a bit more formal. When it starts the clause, the verb follows directly.
+e: Er war müde, dennoch arbeitete er weiter. | He was tired, yet he kept working.
+e: Das Wetter war schlecht. Dennoch war es ein schöner Tag. | The weather was bad. Nevertheless it was a lovely day.
+@ nochmal
+u: Colloquial adverb "again, once more" (= noch einmal). Very common in speech.
+e: Ich rufe nochmal an. | I'll call again.
+e: Versuch es nochmal! | Try again!
+@ nochmals
+u: Adverb "again, once more", more formal than nochmal; typical in letters and emails.
+e: Nochmals vielen Dank für Ihre Hilfe. | Thanks again for your help.
+e: Bitte prüfen Sie die Daten nochmals. | Please check the data again.
+@ du
+u: Informal "you" (singular) for family, friends, children and, more and more, colleagues. Forms: du, dich (acc.), dir (dat.). In letters it may be written Du. Verb forms end in -st: du gehst.
+e: Ich vermisse dich. | I miss you.
+e: Wie geht es dir? | How are you?
+@ dein
+u: Possessive "your" (informal singular), declined like ein: dein, deine, deinen, deinem. Alone: deiner, deine, deins (yours).
+e: Wie heißt deine Schwester? | What's your sister's name?
+e: Ist das meins oder deins? | Is that mine or yours?
+@ duzen
+u: Regular verb "to address someone as du". Its opposite is siezen. "Wollen wir uns duzen?" is how Germans offer to switch to du; the older or higher-ranking person usually offers.
+e: Darf ich dich duzen? | May I call you du?
+e: Ich duze meine Lehrerin. | I call my teacher du.
+@ in
+u: Two-way preposition: with the dative for location (wo? im Haus) and the accusative for movement into (wohin? ins Haus). Also "in" for time (im Mai, in zwei Tagen) and with feminine/plural countries (in die Schweiz).
+e: Ich wohne in einer kleinen Stadt. | I live in a small town.
+e: Wir fahren in die Türkei. | We're going to Turkey.
+e: In zwei Wochen habe ich Urlaub. | I'll be on holiday in two weeks.
+@ innen
+u: Adverb "inside, on the inside", opposite of außen. Nach innen = inwards; von innen = from inside.
+e: Innen ist das Auto sehr sauber. | Inside, the car is very clean.
+e: Die Tür geht nach innen auf. | The door opens inwards.
+@ inner
+u: Adjective "inner, internal", only used before a noun (innere, inneren). Innere Organe = internal organs; das Innere = the interior.
+e: Er hat innere Verletzungen. | He has internal injuries.
+e: Das Innere der Kirche ist prächtig. | The interior of the church is magnificent.
+@ innerhalb
+u: Preposition with the genitive (or von + dative): "within, inside" for time and place. Opposite: außerhalb.
+e: Das Paket kommt innerhalb von drei Tagen. | The parcel arrives within three days.
+e: Innerhalb der Stadt gilt Tempo 50. | Within the town the speed limit is 50.
+@ drinnen
+u: Colloquial adverb "inside, indoors" (location), opposite of draußen. For movement inwards use rein/herein/hinein.
+e: Ist noch jemand drinnen? | Is anyone still inside?
+e: Drinnen ist es schön warm. | It's nice and warm indoors.
+@ hinein
+u: Adverb "in, into" for movement away from the speaker (hin = away). In speech often shortened to rein. Prefix in verbs like hineingehen.
+e: Geh doch hinein! | Go on in!
+e: Er schaute ins Zimmer hinein. | He looked into the room.
+@ herein
+u: Adverb "in" for movement towards the speaker (her = towards me). "Herein!" = Come in! Speech: rein.
+e: Kommen Sie doch herein! | Do come in!
+e: Die Sonne scheint ins Zimmer herein. | The sun is shining into the room.
+@ inland
+u: Neuter noun "home country, domestic market", opposite of Ausland. Im Inland = at home (in the country).
+e: Das Produkt wird im Inland hergestellt. | The product is made domestically.
+e: Die Zeitung berichtet über Nachrichten aus dem Inland. | The paper reports on domestic news.
+@ auf
+u: Two-way preposition "on (top of)": dative for position (auf dem Tisch), accusative for movement (auf den Tisch). Also used with many verbs (warten auf, sich freuen auf) and as an adverb "open" (die Tür ist auf).
+e: Leg das Buch auf den Tisch. | Put the book on the table.
+e: Ich warte auf den Bus. | I'm waiting for the bus.
+e: Der Laden ist noch auf. | The shop is still open.
+@ darauf
+u: Pronominal adverb "on it; for it; after that", replacing auf + a thing. Used with verbs that take auf: warten darauf, achten darauf, ankommen darauf (Es kommt darauf an = it depends).
+e: Es kommt darauf an. | It depends.
+e: Achte bitte darauf, die Tür zu schließen. | Please make sure you close the door.
+@ hinauf
+u: Adverb "up (there)", movement upwards away from the speaker; speech: rauf. Often after an accusative: die Treppe hinauf.
+e: Er ging die Treppe hinauf. | He went up the stairs.
+e: Wir fahren mit dem Lift hinauf. | We're going up in the lift.
+@ herauf
+u: Adverb "up (here)", movement upwards towards the speaker; speech: rauf.
+e: Kannst du die Kiste heraufbringen? | Can you bring the box up?
+e: Der Kellner kam die Treppe herauf. | The waiter came up the stairs.
+@ aufwaerts
+u: Adverb "upwards". "Es geht aufwärts" = things are looking up. Opposite: abwärts.
+e: Der Weg führt steil aufwärts. | The path goes steeply uphill.
+e: Es geht wieder aufwärts. | Things are looking up again.
+@ im
+u: Contraction of in + dem (masculine/neuter dative). Used for location and with months and seasons (im Mai, im Winter).
+e: Im Winter fahren wir Ski. | In winter we go skiing.
+e: Das Handy liegt im Auto. | The phone is in the car.
+@ ins
+u: Contraction of in + das (neuter accusative), for movement into: ins Kino, ins Bett, ins Büro.
+e: Ich gehe jetzt ins Bett. | I'm going to bed now.
+e: Wir müssen ins Krankenhaus. | We have to go to hospital.
+@ an
+u: Two-way preposition "at, on (a vertical surface), by": dative for position (an der Wand), accusative for movement (an die Wand). Used for edges and water (am Meer), dates (am Montag) and with verbs like denken an. Separable prefix: anrufen, ankommen.
+e: Wir fahren ans Meer. | We're going to the seaside.
+e: Ich denke an dich. | I'm thinking of you.
+@ am
+u: Contraction of an + dem. Used for days and dates (am Freitag, am 3. Mai), parts of the day (am Abend), places by water (am See) and the superlative (am besten).
+e: Am Abend sehen wir fern. | In the evening we watch TV.
+e: Das gefällt mir am besten. | I like that best.
+@ daran
+u: Pronominal adverb "on it, of it, about it", replacing an + a thing. Used with verbs taking an: denken an, glauben an, sich erinnern an.
+e: Erinnerst du dich daran? | Do you remember it?
+e: Ich glaube nicht daran. | I don't believe in it.
+@ heran
+u: Adverb "closer, up to", movement towards the speaker or a target; speech: ran. In verbs: herankommen, heranwachsen.
+e: Komm näher heran! | Come closer!
+e: An die Sache komme ich nicht heran. | I can't get at the thing.
+@ aus
+u: Preposition with the dative "out of, from" (origin, material: aus Holz). As an adverb "over, off" (Das Licht ist aus). Separable prefix: aussteigen, ausgehen.
+e: Der Tisch ist aus Holz. | The table is made of wood.
+e: Das Spiel ist aus. | The game is over.
+@ draussen
+u: Adverb "outside, outdoors" (location). Opposite of drinnen. For movement out use hinaus/raus.
+e: Heute essen wir draußen. | Today we're eating outside.
+e: Draußen ist es kalt. | It's cold outside.
+@ aussen
+u: Adverb "outside, on the outside", opposite of innen. Nach außen = outwardly; von außen = from outside.
+e: Außen ist das Haus weiß. | The house is white on the outside.
+e: Nach außen wirkt er ruhig. | Outwardly he seems calm.
+@ ausser
+u: Preposition with the dative "except, apart from; besides". Also "außer Betrieb" (out of order), "außer sich" (beside oneself).
+e: Außer mir war niemand da. | Apart from me, nobody was there.
+e: Der Aufzug ist außer Betrieb. | The lift is out of order.
+@ ausserdem
+u: Adverb "besides, moreover, in addition". When it begins the clause, the verb comes next.
+e: Ich habe keine Lust, und außerdem regnet es. | I don't feel like it, and besides, it's raining.
+e: Außerdem brauchen wir noch Milch. | We also need milk.
+@ ausserhalb
+u: Preposition with the genitive (or von + dative): "outside" in space or time. Opposite: innerhalb.
+e: Außerhalb der Öffnungszeiten ist niemand da. | Nobody is there outside opening hours.
+e: Er wohnt etwas außerhalb. | He lives a bit out of town.
+@ aeussern
+u: Regular verb "to express, to voice"; reflexive sich äußern zu/über = to comment on. Formal in tone.
+e: Sie äußerte ihre Bedenken. | She voiced her concerns.
+e: Der Minister will sich nicht zu dem Thema äußern. | The minister doesn't want to comment on the matter.
+@ aeusserung
+u: Feminine noun "remark, statement, comment", from äußern.
+e: Er nahm seine Äußerung zurück. | He withdrew his remark.
+e: Diese Äußerung war unpassend. | That comment was inappropriate.
+@ aeusserst
+u: Adverb "extremely" before adjectives (formal); as an adjective "utmost, extreme" (im äußersten Fall = in an extreme case).
+e: Die Lage ist äußerst ernst. | The situation is extremely serious.
+e: Das ist äußerst unwahrscheinlich. | That's extremely unlikely.
+@ aeusserlich
+u: Adjective/adverb "external, outward; on the surface". Medicine: nur äußerlich anwenden = for external use only.
+e: Nur äußerlich anwenden. | For external use only.
+e: Äußerlich hat sie sich kaum verändert. | Outwardly she has hardly changed.
+@ aeussere
+u: Adjective "outer, external", only before nouns (der äußere Ring). Das Äußere = appearance.
+e: Er achtet sehr auf sein Äußeres. | He pays a lot of attention to his appearance.
+e: Der äußere Eindruck täuscht. | The outward impression is deceptive.
+@ aussergewoehnlich
+u: Adjective "extraordinary, unusual, exceptional". Often as a strong compliment.
+e: Das war eine außergewöhnliche Leistung. | That was an exceptional achievement.
+e: Es war ein außergewöhnlich warmer Winter. | It was an unusually warm winter.
+@ ausland
+u: Neuter noun "foreign countries, abroad" (singular only). Ins Ausland = (going) abroad; im Ausland = (being) abroad.
+e: Er geht nächstes Jahr ins Ausland. | He's going abroad next year.
+e: Wir telefonieren oft mit Freunden im Ausland. | We often phone friends abroad.
+@ auslaender
+u: Masculine noun "foreigner" (feminine Ausländerin). It's neutral and administrative, but in conversation people often prefer more specific terms (Menschen aus ...).
+e: Als Ausländer braucht man ein Visum. | As a foreigner you need a visa.
+e: Ein Viertel der Einwohner sind Ausländer. | A quarter of the residents are foreigners.
+@ auslaenderbehoerde
+u: Feminine noun "immigration office", the local authority for residence permits. Many cities now call it Einwanderungsbehörde.
+e: Die Ausländerbehörde hat mein Visum verlängert. | The immigration office extended my visa.
+e: Bei der Ausländerbehörde muss man lange warten. | You have to wait a long time at the immigration office.
+@ auslaendisch
+u: Adjective "foreign". Used before nouns: ausländische Studierende, ausländisches Geld.
+e: An der Uni gibt es viele ausländische Studenten. | There are many foreign students at the university.
+e: Ich höre gern ausländische Musik. | I like listening to music from other countries.
+@ hinaus
+u: Adverb "out" for movement away from the speaker (speech: raus). Also "beyond": über ... hinaus.
+e: Er ging hinaus in den Garten. | He went out into the garden.
+e: Darüber hinaus gibt es keine Probleme. | Beyond that there are no problems.
+@ heraus
+u: Adverb "out" for movement towards the speaker (speech: raus). Many verbs: herausfinden (find out), herausgeben (publish; give change).
+e: Ich habe es endlich herausgefunden. | I've finally found out.
+e: Holen Sie bitte das Handy heraus. | Please take your phone out.
+@ mitnichten
+u: Adverb "by no means, not at all" (formal or slightly old-fashioned). It is a strong denial, similar to keineswegs; it never means "with nothing".
+e: Sein Plan ist mitnichten dumm. | His plan is by no means stupid.
+e: Er hatte mitnichten vor, aufzugeben. | He had no intention whatsoever of giving up.

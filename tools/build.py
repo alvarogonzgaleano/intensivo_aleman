@@ -22,6 +22,7 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "data", "source")
+USAGE = os.path.join(ROOT, "data", "usage")
 CACHE = os.path.join(ROOT, "tools", "cache")
 DAYS = 56  # 8 weeks
 
@@ -157,13 +158,67 @@ def order(families):
     return words
 
 
+def load_usage(words, errors):
+    """Merge optional usage notes from data/usage/*.txt.
+
+    Format (blank lines and lines starting with # are ignored):
+
+        @ <id>
+        u: <2-4 English sentences on how the word is used>
+        e: <German example> | <English translation>      (2-3 lines, different from sentence_de)
+    """
+    by_id = {m["id"]: m for m in words}
+    seen = set()
+    for path in sorted(glob.glob(os.path.join(USAGE, "*.txt"))):
+        fname = os.path.basename(path)
+        cur = None
+        for n, line in enumerate(open(path, encoding="utf-8"), 1):
+            line = line.rstrip("\n").strip()
+            if not line or line.startswith("#"):
+                continue
+            where = f"usage/{fname}:{n}"
+            if line.startswith("@ "):
+                wid = line[2:].strip()
+                cur = by_id.get(wid)
+                if cur is None:
+                    errors.append(f"{where} unknown id {wid}")
+                elif wid in seen:
+                    errors.append(f"{where} duplicate id {wid}")
+                    cur = None
+                else:
+                    seen.add(wid)
+                    cur["usage_en"], cur["examples"] = None, []
+            elif cur is None:
+                continue
+            elif line.startswith("u: "):
+                cur["usage_en"] = line[3:].strip()
+            elif line.startswith("e: "):
+                parts = [x.strip() for x in line[3:].split(" | ")]
+                if len(parts) != 2 or not all(parts):
+                    errors.append(f"{where} example needs 'German | English'")
+                    continue
+                if parts[0] == cur["sentence_de"]:
+                    errors.append(f"{where} example repeats sentence_de")
+                cur["examples"].append({"de": parts[0], "en": parts[1]})
+            else:
+                errors.append(f"{where} unknown line")
+    for wid in seen:
+        m = by_id[wid]
+        if not m.get("usage_en"):
+            errors.append(f"usage: {wid} has no u: line")
+        if not 2 <= len(m["examples"]) <= 3:
+            errors.append(f"usage: {wid} has {len(m['examples'])} examples (need 2-3)")
+    return len(seen)
+
+
 def main():
     plurals, ranks = load_cache()
     errors, families = parse(plurals, ranks)
+    words = order(families)
+    n_usage = load_usage(words, errors)
     for e in errors:
         print("ERROR", e)
-    words = order(families)
-    print(f"{len(families)} families, {len(words)} words, {len(errors)} errors")
+    print(f"{len(families)} families, {len(words)} words, {n_usage} with usage notes, {len(errors)} errors")
     if "--write" in sys.argv:
         out = {"version": 1, "count": len(words), "days": DAYS, "themes": THEMES, "words": words}
         with open(os.path.join(ROOT, "data", "words.json"), "w", encoding="utf-8") as fh:
