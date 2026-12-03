@@ -30,6 +30,10 @@ vereinigen|v|to unite, to combine|Die beiden Firmen haben sich **vereinigt**.|Th
 die Vereinigung|n|association, union|Er ist Mitglied einer **Vereinigung** von Ärzten.|He's a member of an association of doctors.|
 der Verein|n|club, association|Ich bin im Fußball**verein**.|I'm in the football club.|
 vereinbaren|v|to agree, to arrange|Wir haben einen Termin **vereinbart**.|We arranged an appointment.|
+vereinen|v|to unite|Die Vereinten Nationen **vereinen** fast alle Länder.|The United Nations unites almost all countries.|
+vereinbar|adj|compatible|Beruf und Familie sind gut **vereinbar**.|Work and family are easy to combine.|
+vereinzelt|adj|isolated, occasional|Es gibt **vereinzelt** Schauer.|There are isolated showers.|
+der Förderverein|n|support association|Der **Förderverein** sammelt Geld für die Schule.|The support association raises money for the school.|
 die Vereinbarung|n|agreement, arrangement|Wir halten uns an die **Vereinbarung**.|We stick to the agreement.|
 einzeln|adj|individual, single|Die Bücher kann man auch **einzeln** kaufen.|You can also buy the books individually.|
 der Einzelfall|n|isolated case|Das ist kein **Einzelfall**.|That's not an isolated case.|

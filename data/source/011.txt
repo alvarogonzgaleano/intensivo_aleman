@@ -98,7 +98,10 @@ kennen|v|to know (be acquainted with)|**Kennst** du diesen Mann?|Do you know thi
 kennenlernen|v|to get to know, to meet|Wir haben uns im Urlaub **kennengelernt**.|We met on holiday.|
 bekannt|adj|well-known; familiar|Der Sänger ist sehr **bekannt**.|The singer is very well known.|
 der Bekannte|n|acquaintance|Er ist ein **Bekannter** von mir.|He's an acquaintance of mine.|
-unbekannt|adj|unknown|Der Täter ist noch **unbekannt**.|The perpetrator is still unknown.|
+bekanntlich|adv|as is well known|**Bekanntlich** ist Geld nicht alles.|As everyone knows, money isn't everything.|
+unbekannt|adj|unknown|Der Täter ist noch **unbekannt**.|The offender is still unknown.|
+bekanntgeben|v|to announce|Das Ergebnis wird morgen **bekanntgegeben**.|The result will be announced tomorrow.|
+die Bekanntgabe|n|announcement|Die **Bekanntgabe** der Gewinner ist um acht.|The winners will be announced at eight.|
 die Bekanntschaft|n|acquaintance|Ich habe seine **Bekanntschaft** gemacht.|I made his acquaintance.|
 erkennen|v|to recognise|Ich habe dich sofort **erkannt**.|I recognised you immediately.|
 erkennbar|adj|recognisable|Das Gesicht ist kaum **erkennbar**.|The face is barely recognisable.|
