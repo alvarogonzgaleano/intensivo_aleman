@@ -81,7 +81,7 @@ También puedes probarla sin iPhone: elige un simulador (por ejemplo *iPhone 16*
 
 ## La lista de palabras
 
-La app lee [`IntensivoAleman/Resources/words.json`](IntensivoAleman/Resources/words.json). Ahora mismo trae **el primer lote de 1.237 palabras** (los primeros días del plan de 56), ordenadas por frecuencia, tema y raíz. La lista se amplía hasta más de 10.000 en `data/words.json`; para actualizar la app, copia ese archivo encima de `IntensivoAleman/Resources/words.json` y vuelve a pulsar ▶. Tu progreso se conserva.
+La app lee [`IntensivoAleman/Resources/words.json`](IntensivoAleman/Resources/words.json). Trae **la lista completa de 10.118 palabras** (3.451 familias, repartidas en 56 días), ordenadas por frecuencia, tema y raíz. Si la lista se corrige en `data/words.json`, para actualizar la app copia ese archivo encima de `IntensivoAleman/Resources/words.json` y vuelve a pulsar ▶. Tu progreso se conserva.
 
 Formato:
 
