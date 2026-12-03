@@ -9,6 +9,7 @@ Objetivo: 10 000 palabras en 8 semanas, unas **179 palabras nuevas al día**, ag
 - **Arriba**: la definición en inglés (Y) con un dibujo (emoji).
 - **Abajo**: tres frases en alemán en orden aleatorio. Solo una (Z) contiene la palabra X. Las otras dos (V y W) son frases de otras tarjetas, preferiblemente del mismo tema, que **no** contienen X ni palabras de su misma raíz.
 - Al pulsar una frase se marca la correcta en verde (y la tuya en rojo si fallaste), **X aparece en negrita** dentro de Z y se muestran una o dos traducciones de Z al inglés. La frase también se lee en voz alta (voz alemana del iPhone).
+- **Pulsa la palabra en negrita** para abrir una pantalla en inglés que explica cómo se usa: notas de uso (cuando la lista las trae), ejemplos con traducción (los de la lista y otras frases de la lista que contienen la palabra, cada uno con su audio) y las palabras de la misma familia. La ✕ la cierra y sigues con las tarjetas.
 - Pulsa **Siguiente** para pasar a la siguiente tarjeta.
 
 ## Cómo se ordenan las tarjetas
@@ -18,7 +19,7 @@ Todas las palabras forman una sola lista. Siempre se pregunta la primera. Delant
 | Respuesta | Qué pasa con la palabra |
 |---|---|
 | **Fallo** | `i = 0` y vuelve en la **posición 2**: sale otra vez después de una sola tarjeta. |
-| **Acierto** | `i = i + 1` y vuelve en la **posición `i*2 + 2`**: 4, 6, 8, 10… |
+| **Acierto** | `i = i + 1` y vuelve en la **posición `2^i + 2`**: 4, 6, 10, 18, 34, 66… |
 
 Así se comportan tus ejemplos (los tests del proyecto los comprueban tal cual):
 
@@ -36,7 +37,7 @@ Así se comportan tus ejemplos (los tests del proyecto los comprueban tal cual):
 
 Como lo que fallas vuelve enseguida, las palabras nuevas solo entran cuando aciertas: **para avanzar en la lista hay que acertar**.
 
-Una aclaración: en tu último ejemplo `a` aparecía en la posición 9 (`[c, b, d, e, _, _, _, _, a]`), pero con la fórmula `i*2+2` e `i=2` sale en la posición 6. La app sigue la fórmula. Para cambiarla basta con tocar `hitPosition` y `missPosition` en [`StudyQueue.swift`](IntensivoAleman/Core/StudyQueue.swift).
+Con `i = 3` volvería en la posición 10, con `i = 4` en la 18, y así cada vez más lejos: cuanto mejor te sabes una palabra, menos te la pregunta. Para cambiarla basta con tocar `hitPosition` y `missPosition` en [`StudyQueue.swift`](IntensivoAleman/Core/StudyQueue.swift).
 
 El progreso se guarda en el propio iPhone (`progress.json`) después de cada respuesta. Si se actualiza la lista de palabras, las que ya has empezado conservan su sitio y las nuevas siguen el orden del archivo nuevo.
 
@@ -81,7 +82,7 @@ También puedes probarla sin iPhone: elige un simulador (por ejemplo *iPhone 16*
 
 ## La lista de palabras
 
-La app lee [`IntensivoAleman/Resources/words.json`](IntensivoAleman/Resources/words.json). Ahora mismo trae **el primer lote de 1.237 palabras** (los primeros días del plan de 56), ordenadas por frecuencia, tema y raíz. La lista se amplía hasta más de 10.000 en `data/words.json`; para actualizar la app, copia ese archivo encima de `IntensivoAleman/Resources/words.json` y vuelve a pulsar ▶. Tu progreso se conserva.
+La app lee [`IntensivoAleman/Resources/words.json`](IntensivoAleman/Resources/words.json). Trae **la lista completa de 10.118 palabras** (3.451 familias, repartidas en 56 días), ordenadas por frecuencia, tema y raíz. Si la lista se corrige en `data/words.json`, para actualizar la app copia ese archivo encima de `IntensivoAleman/Resources/words.json` y vuelve a pulsar ▶. Tu progreso se conserva.
 
 Formato:
 
@@ -112,6 +113,7 @@ Formato:
 - `highlight` son las formas exactas de la palabra tal como aparecen en la frase (para la negrita). Los verbos separables llevan varias.
 - `root` se usa para que los distractores no sean de la misma familia.
 - Opcionales: `article`, `plural`, `pos`, `emoji`, `rank`, `day`, `family_rank`, `theme`.
+- Para la pantalla de uso (opcionales): `usage_en` (explicación en inglés de cómo se usa) y `examples` (`[{"de": "...", "en": "..."}]`).
 
 ## Para desarrolladores
 

@@ -35,7 +35,24 @@ final class StudyQueueTests: XCTestCase {
     func testHitPositionFormula() {
         XCTAssertEqual(StudyQueue.hitPosition(streak: 1), 4)
         XCTAssertEqual(StudyQueue.hitPosition(streak: 2), 6)
-        XCTAssertEqual(StudyQueue.hitPosition(streak: 3), 8)
+        XCTAssertEqual(StudyQueue.hitPosition(streak: 3), 10)
+        XCTAssertEqual(StudyQueue.hitPosition(streak: 4), 18)
+        XCTAssertEqual(StudyQueue.hitPosition(streak: 5), 34)
+    }
+
+    /// Tres aciertos seguidos: la palabra vuelve en las posiciones 4, 6 y 10 (2^i + 2).
+    func testHitIntervalsGrowAsPowersOfTwo() {
+        var q = StudyQueue(wordIDs: (0..<30).map(String.init))
+        q.answer(correct: true)
+        XCTAssertEqual(q.order.firstIndex(of: "0"), 3)
+        while q.current != "0" { q.answer(correct: true) }
+        q.answer(correct: true)
+        XCTAssertEqual(q.order.firstIndex(of: "0"), 5)
+        while q.current != "0" { q.answer(correct: true) }
+        q.answer(correct: true)
+        XCTAssertEqual(q.order.firstIndex(of: "0"), 9)
+        XCTAssertEqual(q.streak(of: "0"), 3)
+        XCTAssertEqual(StudyQueue.hitPosition(streak: 100), (1 << 30) + 2)   // sin desbordarse
     }
 
     func testMissResetsStreak() {

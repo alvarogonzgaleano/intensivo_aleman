@@ -14,6 +14,8 @@ final class StudyModel: ObservableObject {
     @Published var loadError: String?
     /// Cambia con cada tarjeta nueva (para la animación de transición).
     @Published private(set) var cardNumber = 0
+    /// Palabra cuya pantalla de uso está abierta.
+    @Published var usageWord: Word?
 
     private(set) var words: [Word] = []
     private var byID: [String: Word] = [:]
@@ -47,6 +49,10 @@ final class StudyModel: ObservableObject {
         queue.answer(correct: index == card.correctIndex)
         save()
         speak(card.word.sentenceDe)
+    }
+
+    func usage(for word: Word) -> UsageInfo {
+        UsageBuilder.info(for: word, in: words)
     }
 
     func next() {

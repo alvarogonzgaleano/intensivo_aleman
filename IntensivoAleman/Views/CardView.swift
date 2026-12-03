@@ -67,6 +67,8 @@ struct CardView: View {
             ForEach(Array(card.word.translationsEn.prefix(2).enumerated()), id: \.offset) { _, t in
                 Text("“\(t)”").foregroundStyle(.secondary)
             }
+            Text("Pulsa la palabra en negrita para ver cómo se usa.")
+                .font(.caption).foregroundStyle(.secondary)
             if !model.answeredCorrectly {
                 Text("Volverá después de \(StudyQueue.missPosition - 1) tarjeta.").font(.caption).foregroundStyle(.secondary)
             } else {
@@ -91,20 +93,32 @@ private struct OptionButton: View {
     private var isSelected: Bool { model.selected == index }
 
     var body: some View {
-        Button {
-            withAnimation(.easeOut(duration: 0.2)) { model.select(index) }
-        } label: {
-            Text(text)
-                .font(.body)
-                .multilineTextAlignment(.leading)
-                .frame(maxWidth: .infinity, alignment: .leading)
-                .padding()
-                .background(RoundedRectangle(cornerRadius: 14).fill(fill))
-                .overlay(RoundedRectangle(cornerRadius: 14).stroke(stroke, lineWidth: 2))
+        if model.answered {
+            // Ya contestada: la palabra en negrita es un enlace que abre la pantalla de uso.
+            label
+                .environment(\.openURL, OpenURLAction { _ in
+                    model.usageWord = card.word
+                    return .handled
+                })
+        } else {
+            Button {
+                withAnimation(.easeOut(duration: 0.2)) { model.select(index) }
+            } label: { label }
+            .buttonStyle(.plain)
         }
-        .buttonStyle(.plain)
-        .disabled(model.answered)
     }
+
+    private var label: some View {
+        Text(text)
+            .font(.body)
+            .multilineTextAlignment(.leading)
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding()
+            .background(RoundedRectangle(cornerRadius: 14).fill(fill))
+            .overlay(RoundedRectangle(cornerRadius: 14).stroke(stroke, lineWidth: 2))
+    }
+
+    static let usageURL = URL(string: "intensivo://usage")!
 
     /// Z con X en negrita una vez contestada la tarjeta.
     private var text: AttributedString {
@@ -116,6 +130,8 @@ private struct OptionButton: View {
             let start = s.characters.index(s.startIndex, offsetBy: lower)
             let end = s.characters.index(start, offsetBy: length)
             s[start..<end].inlinePresentationIntent = .stronglyEmphasized
+            s[start..<end].link = Self.usageURL
+            s[start..<end].underlineStyle = .single
         }
         return s
     }
