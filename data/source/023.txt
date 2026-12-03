@@ -173,6 +173,7 @@ die Gesamtschule|n|comprehensive school|Sie geht auf eine **Gesamtschule**.|She 
 das Gesamtbild|n|overall picture|Das **Gesamtbild** ist positiv.|The overall picture is positive.|
 die Gesamtzahl|n|total number|Die **Gesamtzahl** der Besucher stieg.|The total number of visitors rose.|
 sammeln|v|to collect, to gather|Er **sammelt** Briefmarken.|He collects stamps.|
+der Sammler|n|collector|Er ist ein leidenschaftlicher **Sammler**.|He's a passionate collector.|
 die Sammlung|n|collection|Das Museum hat eine große **Sammlung**.|The museum has a large collection.|
 versammeln|v|to gather, to assemble|Alle **versammeln** sich auf dem Platz.|Everyone gathers in the square.|
 die Versammlung|n|meeting, assembly|Die **Versammlung** beginnt um acht.|The meeting starts at eight.|

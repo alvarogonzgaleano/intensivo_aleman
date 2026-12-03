@@ -83,6 +83,8 @@ der Zimmermann|n|carpenter|Der **Zimmermann** baut das Dach.|The carpenter is bu
 ehrlich|adj|honest|Sei **ehrlich**!|Be honest!|
 die Ehrlichkeit|n|honesty|**Ehrlichkeit** ist mir wichtig.|Honesty is important to me.|
 die Ehre|n|honour|Es ist mir eine **Ehre**.|It's an honour for me.|
+geehrt|adj|honoured; dear (in letters)|Sehr **geehrte** Damen und Herren!|Dear Sir or Madam,|
+die Ehrung|n|honour, award|Die **Ehrung** findet im Rathaus statt.|The award ceremony is at the town hall.|
 ehren|v|to honour|Sie wurde für ihre Arbeit **geehrt**.|She was honoured for her work.|
 ehrenamtlich|adj|voluntary, unpaid|Sie arbeitet **ehrenamtlich**.|She works as a volunteer.|
 das Ehrenamt|n|voluntary work, honorary post|Er hat ein **Ehrenamt** im Verein.|He has an honorary post in the club.|
@@ -174,6 +176,8 @@ transportieren|v|to transport|Wir **transportieren** Möbel.|We transport furnit
 der Transporter|n|van|Wir mieten einen **Transporter**.|We're renting a van.|🚐
 # root=Tat | theme=Acciones cotidianas
 die Tat|n|act, deed; crime|Er hat die **Tat** gestanden.|He confessed to the crime.|
+tätigen|v|to make, to effect (a purchase)|Er hat einen großen Kauf **getätigt**.|He made a large purchase.|
+betätigen|v|to operate, to press|**Betätigen** Sie den Hebel.|Operate the lever.|
 tatsächlich|adv|actually, really|Das ist **tatsächlich** passiert.|That really happened.|
 der Täter|n|offender, culprit|Der **Täter** ist geflohen.|The culprit has fled.|
 tätig|adj|active; working|Sie ist als Ärztin **tätig**.|She works as a doctor.|

@@ -40,6 +40,8 @@ schnellstmöglich|adv|as quickly as possible|Bitte antworten Sie **schnellstmög
 der Schnellzug|n|express train|Wir nehmen den **Schnellzug** nach Hamburg.|We're taking the express train to Hamburg.|
 # root=fallen | theme=Movimiento y viajes
 fallen|v|to fall|Das Glas ist auf den Boden **gefallen**.|The glass fell on the floor.|🍂
+durchfallen|v|to fail (an exam)|Er ist durch die Prüfung **durchgefallen**.|He failed the exam.|
+wegfallen|v|to be dropped, to cease|Die Gebühr **fällt** ab Januar **weg**.|The fee will be dropped from January.|
 der Fall|n|case; fall|In diesem **Fall** hast du recht.|In this case you're right.|
 falls|conj|in case, if|**Falls** es regnet, bleiben wir zu Hause.|If it rains, we'll stay home.|
 ebenfalls|adv|likewise, also|Er war **ebenfalls** eingeladen.|He was also invited.|

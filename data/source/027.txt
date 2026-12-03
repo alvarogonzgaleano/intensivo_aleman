@@ -149,6 +149,8 @@ die Serie|n|series|Ich schaue eine neue **Serie**.|I'm watching a new series.|�
 seriös|adj|reputable, serious|Die Firma ist **seriös**.|The company is reputable.|
 # root=Bau | theme=Casa y hogar
 bauen|v|to build|Wir **bauen** ein Haus.|We're building a house.|🏗️
+baulich|adj|structural|Das Haus ist in schlechtem **baulichem** Zustand.|The house is in poor structural condition.|
+das Bauteil|n|component|Ein **Bauteil** fehlt.|A component is missing.|
 der Anbau|n|cultivation; extension|Der **Anbau** von Wein hat Tradition.|Growing wine has a tradition here.|
 der Abbau|n|reduction; dismantling; mining|Der **Abbau** von Stellen ist geplant.|Job cuts are planned.|
 der Bau|n|construction; building|Der **Bau** dauert zwei Jahre.|The construction takes two years.|
@@ -280,6 +282,8 @@ das Treibhaus|n|greenhouse|Im **Treibhaus** wachsen Tomaten.|Tomatoes grow in th
 betreiben|v|to operate, to run|Er **betreibt** ein kleines Hotel.|He runs a small hotel.|
 der Betreiber|n|operator|Der **Betreiber** der Website ist unbekannt.|The operator of the website is unknown.|
 der Betrieb|n|company, business; operation|Der **Betrieb** hat 50 Mitarbeiter.|The company has 50 employees.|
+betrieblich|adj|operational, company|Die **betriebliche** Altersvorsorge ist wichtig.|The company pension scheme is important.|
+der Betriebsrat|n|works council|Der **Betriebsrat** verhandelt mit der Firma.|The works council negotiates with the company.|
 übertreiben|v|to exaggerate|Du **übertreibst**!|You're exaggerating!|
 die Übertreibung|n|exaggeration|Das ist eine **Übertreibung**.|That's an exaggeration.|
 vertreiben|v|to drive out; to sell|Sie wurden aus ihrer Heimat **vertrieben**.|They were driven from their homeland.|

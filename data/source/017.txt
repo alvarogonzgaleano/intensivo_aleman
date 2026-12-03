@@ -13,6 +13,7 @@ der Träger|n|carrier; sponsor; strap|Der **Träger** des Projekts ist die Stadt
 der Beitrag|n|contribution; article; fee|Danke für deinen **Beitrag**!|Thanks for your contribution!|
 beitragen|v|to contribute|Jeder kann etwas **beitragen**.|Everyone can contribute something.|
 der Auftrag|n|order, assignment|Wir haben einen großen **Auftrag** bekommen.|We've received a big order.|
+der Beauftragte|n|commissioner, representative|Er ist der **Beauftragte** für Datenschutz.|He's the data protection officer.|
 beauftragen|v|to commission, to instruct|Wir haben eine Firma **beauftragt**.|We commissioned a company.|
 der Antrag|n|application; proposal|Ich habe einen **Antrag** gestellt.|I've submitted an application.|
 beantragen|v|to apply for|Ich muss einen neuen Pass **beantragen**.|I have to apply for a new passport.|

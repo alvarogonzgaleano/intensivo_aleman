@@ -65,6 +65,7 @@ die Antwort|n|answer|Ich warte noch auf eine **Antwort**.|I'm still waiting for 
 antworten|v|to answer, to reply|Bitte **antworte** mir bald.|Please answer me soon.|
 beantworten|v|to answer (a question)|Kannst du meine Frage **beantworten**?|Can you answer my question?|
 verantwortlich|adj|responsible|Wer ist dafür **verantwortlich**?|Who is responsible for that?|
+der Verantwortliche|n|person responsible|Die **Verantwortlichen** müssen zurücktreten.|Those responsible must resign.|
 die Verantwortung|n|responsibility|Sie trägt die **Verantwortung** für das Team.|She bears responsibility for the team.|
 verantworten|v|to answer for, to be accountable for|Er muss sich vor Gericht **verantworten**.|He has to answer for it in court.|
 das Stichwort|n|keyword; cue|Das **Stichwort** ist „Nachhaltigkeit“.|The keyword is "sustainability".|
@@ -140,6 +141,7 @@ erwünscht|adj|desired, welcome|Rauchen ist hier nicht **erwünscht**.|Smoking i
 unerwünscht|adj|unwanted|Das hat **unerwünschte** Folgen.|That has unwanted consequences.|
 wünschenswert|adj|desirable|Mehr Grün in der Stadt wäre **wünschenswert**.|More green in the city would be desirable.|
 das Wunder|n|miracle, wonder|Es ist ein **Wunder**, dass niemand verletzt wurde.|It's a miracle no one was hurt.|
+verwundern|v|to surprise, to astonish|Das **verwundert** mich nicht.|That doesn't surprise me.|
 wunderbar|adj|wonderful|Das Wetter ist **wunderbar**!|The weather is wonderful!|
 wundern|v|(sich) to be surprised|Ich **wundere** mich über sein Verhalten.|I'm surprised by his behaviour.|
 bewundern|v|to admire|Ich **bewundere** deine Geduld.|I admire your patience.|

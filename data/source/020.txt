@@ -11,6 +11,7 @@ bedingungslos|adj|unconditional|Sie liebt ihn **bedingungslos**.|She loves him u
 # root=Zahl | theme=Números y cantidades
 die Zahl|n|number|Nenn mir eine **Zahl** zwischen eins und zehn.|Name a number between one and ten.|🔢
 zahlen|v|to pay|Kann ich mit Karte **zahlen**?|Can I pay by card?|💳
+einzahlen|v|to pay in|Ich **zahle** Geld auf mein Konto **ein**.|I'm paying money into my account.|
 bezahlen|v|to pay (for)|Ich **bezahle** die Rechnung.|I'll pay the bill.|
 die Bezahlung|n|payment; pay|Die **Bezahlung** ist schlecht.|The pay is bad.|
 die Zahlung|n|payment|Die **Zahlung** ist eingegangen.|The payment has been received.|
@@ -32,6 +33,7 @@ fünfzig|num|fifty|Das Hemd kostet **fünfzig** Euro.|The shirt costs fifty euro
 das Fünftel|n|fifth (fraction)|Ein **Fünftel** der Bevölkerung ist über 65.|A fifth of the population is over 65.|
 # root=Form | theme=Cualidades y descripciones
 die Form|n|form, shape|Der Tisch hat eine runde **Form**.|The table has a round shape.|
+förmlich|adj|formal|Er ist immer sehr **förmlich**.|He's always very formal.|
 die Information|n|information|Danke für die **Information**.|Thanks for the information.|ℹ️
 informieren|v|to inform|Bitte **informieren** Sie mich.|Please inform me.|
 die Formel|n|formula|Kennst du die **Formel**?|Do you know the formula?|
@@ -53,6 +55,7 @@ das Regal|n|shelf|Die Bücher stehen im **Regal**.|The books are on the shelf.|
 der Artikel|n|article|Hast du den **Artikel** gelesen?|Have you read the article?|📰
 # root=Wahl | theme=Sociedad, política y ley
 die Wahl|n|election; choice|Du hast keine **Wahl**.|You have no choice.|🗳️
+das Wahlergebnis|n|election result|Das **Wahlergebnis** ist knapp.|The election result is close.|
 wählen|v|to choose; to vote; to dial|Wen **wählst** du?|Who are you voting for?|
 die Auswahl|n|selection, choice|Die **Auswahl** ist riesig.|The selection is huge.|
 auswählen|v|to select, to choose|**Wähl** eine Farbe **aus**!|Choose a colour!|

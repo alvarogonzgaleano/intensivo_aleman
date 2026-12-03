@@ -1,0 +1,651 @@
+#- verstorben, entstanden, Verrückter, gleichermassen, ergehen, Talk, Behinderter, präzis, detaillieren, Gefangener, beginnend, nachmittags, angeklagt, Dead, Erneuerbare, gewonnen, lt, Maas, nd, Ndr, only, Pa, Saarbrücken, SAP, Tonus, Xbox, yo, Let, Einheimischer, Bond, Schubert, gebacken, Claude, davis, Fabian, guy, His, Huber, Jane, Java, jh, law, lp, mb, ml, Monika, och, Olaf, Ruth, tags, Tina, Order, Cap, Bug, netzen, geführt, Beethoven, Bay, bl, Bye, Demos, Heiko, jessica, Kate, Luzern, rb, ryan, scheiben, taz, tracken, Bundesverfassungsgericht, bergisch, Page, Milf, Adrian, After, Bruce, Country, Eduard, Energy, Great, hard, HP, Inn, money, Nico, Nintendo, Nsdap, paypal, Pen, Research, Sat, Schnauz, su, tanja, Tiroler, viii, Vodafone, wei, Weser, Pussy, Walker, Benedikt, Blonde, Bäre, cam, Cottbus, Daimler, dosen, Emil, ev, Flensburg, Florenz, Gordon, Howard, key, Linda, Lorenz, moin, Neapel, our, pm, Prime, rewe, Rita, sub, Watch, when, word, wtf, Xi, Mod, geschrieben, Abraham, Double, bla, Brigitte, con, fi, Fotze, Fürth, Jimmy, Krim, mt, ram, Roy, run, Samuel, Theo, uff, Cop, Syrer, Ami, Source, Kit, funktionierend, wirkend, alliieren, Peer, Abu, AP, Bundeskanzlerin, ec, Force, Holger, Hure, Iso, Jersey, jg, Katja, Ken, Kiew, Ko, Lan, lindner, mrs, petrus, snowden, South, Sydney, Tesla, Zürcher, Thing, Tower, Nelson, arbeitend, Bush, existierend, Beta, cds, Conrad, Erstellung, Eugen, fb, gps, Heulen, ic, Phoenix, Regina, Stone, Leopold, Log, Mountain, Henning, Tip, erhöht, gebaut, Vorarlberg, Abb, aka, Armin, az, beschrieben, cat, company, dhl, Earl, Edgar, Ellen, fasziniert, FBI, Heuer, Ingrid, jason, Kap, narren, Next, Ta, strache, Luk, Holm, Penny, Vogt, pissen, Abi, Abriß, Ai, Björn, cash, come, deluxe, Doris, Ezb, gay, ihk, its, Jeff, melanie, never, niklas, Reinhold, Renault, right, Rüdiger, Stephen, tg, ts, zero, strahlend, löffeln, kloppen, gemischt, Aaron, achso, Act, Batman, cc, Deep, doctor, Edith, höcke, iq, kannste, Lidl, lte, maps, Mc, neo, potter, ra, Renate, River, Sascha, solar, stgb, true, Vo, gleisen, Bro, herrschend, kapseln, huren, traden, gebrochen, kacken, Breslau, Clark, Control, Cross, Eberhard, erzogen, Feuchte, Gattin, gt, hats, Heilbronn, Ian, ix, Krüger, magic, Mans, minden, other, read, Schmitt, stanley, th, they, trans, uefa, Vanessa, weiden, angelegt, dieben, Movie
+# root=Großbritannien | theme=Sociedad, política y ley
+Großbritannien|x|Great Britain|Sie studiert in **Großbritannien**.|She's studying in Great Britain.|🇬🇧
+# root=Holland | theme=Sociedad, política y ley
+Holland|x|Holland|Wir fahren mit dem Rad durch **Holland**.|We're cycling through Holland.|
+holländisch|adj|Dutch|Ich mag **holländischen** Käse.|I like Dutch cheese.|
+der Niederländer|n|Dutchman|Der **Niederländer** gewann das Rennen.|The Dutchman won the race.|
+# root=Dänemark | theme=Sociedad, política y ley
+Dänemark|x|Denmark|Wir machen Urlaub in **Dänemark**.|We're on holiday in Denmark.|🇩🇰
+# root=Norwegen | theme=Sociedad, política y ley
+Norwegen|x|Norway|In **Norwegen** gibt es viele Fjorde.|There are many fjords in Norway.|🇳🇴
+norwegisch|adj|Norwegian|Er lernt die **norwegische** Sprache.|He's learning the Norwegian language.|
+# root=Ungarn | theme=Sociedad, política y ley
+Ungarn|x|Hungary|Budapest ist die Hauptstadt von **Ungarn**.|Budapest is the capital of Hungary.|🇭🇺
+# root=Korea | theme=Sociedad, política y ley
+Korea|x|Korea|Sie kommt aus **Korea**.|She comes from Korea.|🇰🇷
+Südkorea|x|South Korea|**Südkorea** ist ein Technologieland.|South Korea is a technology nation.|
+koreanisch|adj|Korean|Ich liebe **koreanisches** Essen.|I love Korean food.|
+# root=USA | theme=Sociedad, política y ley
+die USA|n|USA|Er lebt seit Jahren in den **USA**.|He has lived in the USA for years.|🇺🇸
+# root=Marokko | theme=Sociedad, política y ley
+Marokko|x|Morocco|Wir reisen nach **Marokko**.|We're travelling to Morocco.|🇲🇦
+# root=Pakistan | theme=Sociedad, política y ley
+Pakistan|x|Pakistan|Er stammt aus **Pakistan**.|He comes from Pakistan.|
+# root=Venezuela | theme=Sociedad, política y ley
+Venezuela|x|Venezuela|In **Venezuela** gibt es eine Krise.|There's a crisis in Venezuela.|
+# root=Nigeria | theme=Sociedad, política y ley
+Nigeria|x|Nigeria|**Nigeria** ist das bevölkerungsreichste Land Afrikas.|Nigeria is Africa's most populous country.|
+# root=Hongkong | theme=Ciudad y lugares
+Hongkong|x|Hong Kong|Er arbeitet in **Hongkong**.|He works in Hong Kong.|
+# root=Böhmen | theme=Ciudad y lugares
+Böhmen|x|Bohemia|Prag liegt in **Böhmen**.|Prague is in Bohemia.|
+# root=schimpfen | theme=Comunicación y lenguaje
+schimpfen|v|to scold; to grumble|Die Mutter **schimpft** mit dem Kind.|The mother scolds the child.|
+das Schimpfwort|n|swear word|Sag keine **Schimpfwörter**!|Don't use swear words!|
+# root=Trost | theme=Emociones y carácter
+trösten|v|to comfort|Sie **tröstet** ihre Freundin.|She comforts her friend.|
+der Trost|n|comfort, consolation|Das ist ein schwacher **Trost**.|That's cold comfort.|
+# root=versäumen | theme=Tiempo y calendario
+versäumen|v|to miss, to neglect|Er hat den Termin **versäumt**.|He missed the appointment.|
+# root=verzeihen | theme=Personas y relaciones
+verzeihen|v|to forgive|**Verzeih** mir bitte!|Please forgive me!|
+die Verzeihung|n|forgiveness, pardon|**Verzeihung**, wo ist der Bahnhof?|Excuse me, where's the station?|
+# root=einweihen | theme=Arte, cultura y ocio
+einweihen|v|to inaugurate; to let in on|Die neue Brücke wurde **eingeweiht**.|The new bridge was inaugurated.|
+die Einweihung|n|inauguration; housewarming|Wir feiern die **Einweihung** der Wohnung.|We're having a housewarming party.|
+# root=entgegnen | theme=Comunicación y lenguaje
+entgegnen|v|to reply, to retort|„Nein", **entgegnete** sie.|"No," she replied.|
+# root=verständigen | theme=Comunicación y lenguaje
+verständigen|v|to notify; (sich) to communicate|Wir **verständigen** uns auf Englisch.|We communicate in English.|
+die Verständigung|n|communication; agreement|Die **Verständigung** war schwierig.|Communication was difficult.|
+# root=Dose | theme=Casa y hogar
+die Dose|n|can, tin|Eine **Dose** Tomaten, bitte.|A tin of tomatoes, please.|🥫
+die Dosis|n|dose|Die **Dosis** ist zu hoch.|The dose is too high.|
+# root=Tüte | theme=Casa y hogar
+die Tüte|n|bag|Brauchen Sie eine **Tüte**?|Do you need a bag?|🛍️
+# root=Schachtel | theme=Casa y hogar
+die Schachtel|n|box, packet|Eine **Schachtel** Pralinen, bitte.|A box of chocolates, please.|
+# root=Puppe | theme=Arte, cultura y ocio
+die Puppe|n|doll|Das Mädchen spielt mit der **Puppe**.|The girl is playing with the doll.|🪆
+# root=Geige | theme=Arte, cultura y ocio
+die Geige|n|violin|Sie spielt **Geige**.|She plays the violin.|🎻
+# root=Trommel | theme=Arte, cultura y ocio
+die Trommel|n|drum|Er schlägt die **Trommel**.|He beats the drum.|🥁
+trommeln|v|to drum|Der Regen **trommelt** auf das Dach.|The rain drums on the roof.|
+# root=Flöte | theme=Arte, cultura y ocio
+die Flöte|n|flute|Sie spielt **Flöte**.|She plays the flute.|
+# root=Trompete | theme=Arte, cultura y ocio
+die Trompete|n|trumpet|Er bläst die **Trompete**.|He blows the trumpet.|🎺
+# root=vegan | theme=Comida y bebida
+vegan|adj|vegan|Sie lebt **vegan**.|She lives a vegan lifestyle.|🌱
+vegetarisch|adj|vegetarian|Ich esse **vegetarisch**.|I eat vegetarian.|
+# root=Vize | theme=Sociedad, política y ley
+der Vize|n|deputy, vice|Der **Vize** übernimmt die Leitung.|The deputy takes over.|
+# root=Derby | theme=Arte, cultura y ocio
+das Derby|n|derby (match)|Am Samstag ist das **Derby**.|The derby is on Saturday.|
+# root=Syndrom | theme=Cuerpo y salud
+das Syndrom|n|syndrome|Er leidet an einem seltenen **Syndrom**.|He suffers from a rare syndrome.|
+# root=Flyer | theme=Comunicación y lenguaje
+der Flyer|n|flyer|Wir verteilen **Flyer**.|We're handing out flyers.|
+# root=niedlich | theme=Cualidades y descripciones
+niedlich|adj|cute|Das Baby ist so **niedlich**!|The baby is so cute!|🥰
+# root=visuell | theme=Arte, cultura y ocio
+visuell|adj|visual|Er ist ein **visueller** Typ.|He's a visual person.|
+# root=Clown | theme=Arte, cultura y ocio
+der Clown|n|clown|Der **Clown** bringt die Kinder zum Lachen.|The clown makes the children laugh.|🤡
+# root=Territorium | theme=Sociedad, política y ley
+das Territorium|n|territory|Das **Territorium** ist umstritten.|The territory is disputed.|
+# root=widerlegen | theme=Pensamiento y percepción
+widerlegen|v|to refute, to disprove|Die These wurde **widerlegt**.|The thesis was refuted.|
+# root=Vita | theme=Trabajo y economía
+die Vita|n|CV, résumé|Bitte schicken Sie uns Ihre **Vita**.|Please send us your CV.|
+# root=Watt | theme=Ciencia y tecnología
+das Watt|n|watt; mudflats|Die Lampe hat 60 **Watt**.|The lamp is 60 watts.|
+# root=Esel | theme=Naturaleza y animales
+der Esel|n|donkey|Der **Esel** trägt die Last.|The donkey carries the load.|🫏
+# root=schwanken | theme=Movimiento y viajes
+schwanken|v|to sway; to fluctuate|Die Preise **schwanken** stark.|Prices fluctuate strongly.|
+# root=jubeln | theme=Emociones y carácter
+jubeln|v|to cheer|Die Fans **jubeln**.|The fans are cheering.|
+der Jubel|n|cheering, jubilation|Der **Jubel** war groß.|There was great jubilation.|
+# root=gruselig | theme=Emociones y carácter
+gruselig|adj|creepy, scary|Der Film ist **gruselig**.|The film is creepy.|👻
+# root=Pater | theme=Arte, cultura y ocio
+der Pater|n|father (priest)|**Pater** Michael hält die Messe.|Father Michael says Mass.|
+# root=Gewebe | theme=Cuerpo y salud
+das Gewebe|n|tissue; fabric|Das **Gewebe** wird untersucht.|The tissue is being examined.|
+weben|v|to weave|Sie **webt** einen Teppich.|She's weaving a rug.|
+# root=clever | theme=Emociones y carácter
+clever|adj|clever, smart|Das war **clever**!|That was clever!|
+# root=Flora | theme=Naturaleza y animales
+die Flora|n|flora|Die **Flora** der Insel ist einzigartig.|The island's flora is unique.|
+# root=Inflation | theme=Trabajo y economía
+die Inflation|n|inflation|Die **Inflation** steigt.|Inflation is rising.|
+# root=Munition | theme=Sociedad, política y ley
+die Munition|n|ammunition|Die Soldaten haben keine **Munition** mehr.|The soldiers have run out of ammunition.|
+# root=Puls | theme=Cuerpo y salud
+der Puls|n|pulse|Der Arzt fühlt den **Puls**.|The doctor takes the pulse.|
+# root=Yoga | theme=Cuerpo y salud
+das Yoga|n|yoga|Ich mache jeden Morgen **Yoga**.|I do yoga every morning.|🧘
+# root=Zwerg | theme=Arte, cultura y ocio
+der Zwerg|n|dwarf, gnome|Schneewittchen und die sieben **Zwerge**.|Snow White and the Seven Dwarfs.|
+# root=fies | theme=Emociones y carácter
+fies|adj|nasty, mean|Das war echt **fies**!|That was really mean!|
+# root=Ego | theme=Emociones y carácter
+das Ego|n|ego|Er hat ein großes **Ego**.|He has a big ego.|
+egoistisch|adj|selfish|Sei nicht so **egoistisch**!|Don't be so selfish!|
+# root=Laser | theme=Ciencia y tecnología
+der Laser|n|laser|Der **Laser** schneidet Metall.|The laser cuts metal.|
+# root=Referenz | theme=Trabajo y economía
+die Referenz|n|reference|Haben Sie **Referenzen**?|Do you have references?|
+# root=Weltcup | theme=Arte, cultura y ocio
+der Weltcup|n|World Cup (skiing etc.)|Sie gewann den **Weltcup**.|She won the World Cup.|
+# root=Release | theme=Arte, cultura y ocio
+das Release|n|release|Das **Release** ist im Mai.|The release is in May.|
+# root=Verb | theme=Comunicación y lenguaje
+das Verb|n|verb|„Gehen" ist ein **Verb**.|"Gehen" is a verb.|
+das Adjektiv|n|adjective|„Schön" ist ein **Adjektiv**.|"Schön" is an adjective.|
+das Substantiv|n|noun|Jedes **Substantiv** schreibt man groß.|Every noun is capitalised.|
+# root=Dirigent | theme=Arte, cultura y ocio
+der Dirigent|n|conductor|Der **Dirigent** hebt den Stab.|The conductor raises the baton.|
+dirigieren|v|to conduct|Er **dirigiert** die Berliner Philharmoniker.|He conducts the Berlin Philharmonic.|
+# root=Alien | theme=Arte, cultura y ocio
+das Alien|n|alien|Glaubst du an **Aliens**?|Do you believe in aliens?|👽
+# root=Casino | theme=Arte, cultura y ocio
+das Casino|n|casino|Er hat im **Casino** verloren.|He lost at the casino.|🎰
+# root=variabel | theme=Cualidades y descripciones
+variabel|adj|variable|Die Kosten sind **variabel**.|The costs are variable.|
+# root=Menü | theme=Comida y bebida
+das Menü|n|set menu; menu (software)|Ich nehme das **Menü**.|I'll have the set menu.|
+# root=Sensor | theme=Ciencia y tecnología
+der Sensor|n|sensor|Der **Sensor** misst die Temperatur.|The sensor measures the temperature.|
+# root=Ruine | theme=Ciudad y lugares
+die Ruine|n|ruin|Die Burg ist nur noch eine **Ruine**.|The castle is just a ruin now.|
+ruinieren|v|to ruin|Der Regen hat das Fest **ruiniert**.|The rain ruined the party.|
+# root=Depot | theme=Trabajo y economía
+das Depot|n|depot; portfolio|Er hat Aktien im **Depot**.|He has shares in his portfolio.|
+# root=Attentat | theme=Sociedad, política y ley
+das Attentat|n|assassination (attempt)|Das **Attentat** auf den Präsidenten scheiterte.|The assassination attempt on the president failed.|
+der Attentäter|n|assassin, attacker|Der **Attentäter** wurde gefasst.|The attacker was caught.|
+# root=Majestät | theme=Sociedad, política y ley
+die Majestät|n|majesty|Ihre **Majestät**, die Königin.|Her Majesty the Queen.|
+# root=Dozent | theme=Educación y conocimiento
+der Dozent|n|lecturer|Der **Dozent** erklärt die Aufgabe.|The lecturer explains the task.|
+# root=empirisch | theme=Ciencia y tecnología
+empirisch|adj|empirical|Das ist **empirisch** belegt.|That is empirically proven.|
+# root=Predigt | theme=Arte, cultura y ocio
+predigen|v|to preach|Der Pfarrer **predigt** über Liebe.|The priest preaches about love.|
+die Predigt|n|sermon|Die **Predigt** war zu lang.|The sermon was too long.|
+der Prediger|n|preacher|Der **Prediger** spricht laut.|The preacher speaks loudly.|
+# root=pervers | theme=Emociones y carácter
+pervers|adj|perverse|Das ist doch **pervers**!|That's perverse!|
+# root=heulen | theme=Emociones y carácter
+heulen|v|to howl; (coll.) to cry|Die Wölfe **heulen**.|The wolves howl.|
+# root=Einzelheit | theme=Comunicación y lenguaje
+die Einzelheit|n|detail|Er erzählt alle **Einzelheiten**.|He tells all the details.|
+# root=Renaissance | theme=Arte, cultura y ocio
+die Renaissance|n|Renaissance; revival|Das Fahrrad erlebt eine **Renaissance**.|The bicycle is enjoying a revival.|
+# root=schweißen | theme=Ciencia y tecnología
+schweißen|v|to weld|Er **schweißt** die Teile zusammen.|He welds the parts together.|
+# root=Schraube | theme=Casa y hogar
+die Schraube|n|screw|Die **Schraube** ist locker.|The screw is loose.|🔩
+schrauben|v|to screw|Er **schraubt** die Lampe an die Decke.|He screws the lamp to the ceiling.|
+der Schraubenzieher|n|screwdriver|Gib mir mal den **Schraubenzieher**.|Pass me the screwdriver.|🪛
+# root=Container | theme=Movimiento y viajes
+der Container|n|container|Die **Container** werden auf das Schiff geladen.|The containers are being loaded onto the ship.|
+# root=legitim | theme=Sociedad, política y ley
+legitim|adj|legitimate|Das ist eine **legitime** Frage.|That's a legitimate question.|
+# root=Killer | theme=Sociedad, política y ley
+der Killer|n|killer|Der **Killer** wurde gefasst.|The killer was caught.|
+# root=Ekel | theme=Emociones y carácter
+ekelhaft|adj|disgusting|Das schmeckt **ekelhaft**!|That tastes disgusting!|🤮
+eklig|adj|disgusting, gross|Spinnen finde ich **eklig**.|I find spiders gross.|
+der Ekel|n|disgust|Er empfindet **Ekel**.|He feels disgust.|
+# root=Kombi | theme=Movimiento y viajes
+der Kombi|n|estate car|Wir fahren einen **Kombi**.|We drive an estate car.|
+# root=Futur | theme=Comunicación y lenguaje
+das Futur|n|future tense|Das **Futur** bildet man mit „werden".|The future tense is formed with "werden".|
+# root=Screenshot | theme=Ciencia y tecnología
+der Screenshot|n|screenshot|Mach einen **Screenshot**!|Take a screenshot!|
+# root=belaufen | theme=Números y cantidades
+belaufen|v|(sich) to amount to|Die Kosten **belaufen** sich auf 500 Euro.|The costs amount to 500 euros.|
+# root=Vampir | theme=Arte, cultura y ocio
+der Vampir|n|vampire|Der **Vampir** trinkt Blut.|The vampire drinks blood.|🧛
+# root=Aids | theme=Cuerpo y salud
+das Aids|n|AIDS|Der Kampf gegen **Aids** geht weiter.|The fight against AIDS continues.|
+# root=Brexit | theme=Sociedad, política y ley
+der Brexit|n|Brexit|Der **Brexit** hat Folgen.|Brexit has consequences.|
+# root=Feder | theme=Naturaleza y animales
+die Feder|n|feather; spring|Der Vogel verliert eine **Feder**.|The bird loses a feather.|🪶
+federn|v|to spring, to bounce|Das Bett **federt** gut.|The bed is nicely springy.|
+# root=Folter | theme=Sociedad, política y ley
+die Folter|n|torture|**Folter** ist verboten.|Torture is prohibited.|
+foltern|v|to torture|Die Gefangenen wurden **gefoltert**.|The prisoners were tortured.|
+# root=Forst | theme=Naturaleza y animales
+der Forst|n|forest|Der **Forst** gehört dem Staat.|The forest belongs to the state.|
+der Förster|n|forester|Der **Förster** kennt jeden Baum.|The forester knows every tree.|
+# root=Hauch | theme=Naturaleza y animales
+der Hauch|n|breath; touch|Ein **Hauch** von Frühling liegt in der Luft.|There's a touch of spring in the air.|
+# root=Monitor | theme=Ciencia y tecnología
+der Monitor|n|monitor|Der **Monitor** ist zu klein.|The monitor is too small.|🖥️
+# root=nebst | theme=Básicos y gramática
+nebst|prep|together with|Er kam **nebst** Familie.|He came with his family.|
+# root=souverän | theme=Sociedad, política y ley
+souverän|adj|sovereign; confident|Sie hat das **souverän** gemeistert.|She handled it confidently.|
+# root=Zensur | theme=Sociedad, política y ley
+die Zensur|n|censorship; mark (school)|Es gibt keine **Zensur**.|There's no censorship.|
+# root=Darm | theme=Cuerpo y salud
+der Darm|n|intestine, bowel|Er hat Probleme mit dem **Darm**.|He has bowel problems.|
+# root=Bude | theme=Casa y hogar
+die Bude|n|stall; digs|Komm doch auf meine **Bude**!|Come round to my place!|
+# root=tapfer | theme=Emociones y carácter
+tapfer|adj|brave|Du warst sehr **tapfer**.|You were very brave.|
+# root=zaubern | theme=Arte, cultura y ocio
+zaubern|v|to do magic|Der Magier kann **zaubern**.|The magician can do magic.|
+der Zauber|n|magic; spell|Der **Zauber** ist gebrochen.|The spell is broken.|
+der Zauberer|n|wizard, magician|Der **Zauberer** hat einen langen Bart.|The wizard has a long beard.|🧙
+# root=Komitee | theme=Sociedad, política y ley
+das Komitee|n|committee|Das **Komitee** tagt im Mai.|The committee meets in May.|
+# root=reiben | theme=Casa y hogar
+reiben|v|to rub; to grate|Er **reibt** sich die Augen.|He rubs his eyes.|
+die Reibung|n|friction|**Reibung** erzeugt Wärme.|Friction produces heat.|
+# root=Deck | theme=Movimiento y viajes
+das Deck|n|deck|Wir sitzen an **Deck**.|We're sitting on deck.|
+# root=Kontrast | theme=Arte, cultura y ocio
+der Kontrast|n|contrast|Der **Kontrast** ist zu stark.|The contrast is too strong.|
+# root=lesbisch | theme=Personas y relaciones
+lesbisch|adj|lesbian|Sie ist **lesbisch**.|She's a lesbian.|
+die Homosexualität|n|homosexuality|**Homosexualität** ist nicht strafbar.|Homosexuality is not a crime.|
+schwul|adj|gay|Mein Bruder ist **schwul**.|My brother is gay.|🏳️‍🌈
+# root=württembergisch | theme=Ciudad y lugares
+Baden-Württemberg|x|Baden-Württemberg|Stuttgart ist die Hauptstadt von **Baden-Württemberg**.|Stuttgart is the capital of Baden-Württemberg.|
+# root=Seil | theme=Casa y hogar
+das Seil|n|rope|Halt dich am **Seil** fest!|Hold on to the rope!|🪢
+# root=erbärmlich | theme=Emociones y carácter
+erbärmlich|adj|pitiful, wretched|Das ist **erbärmlich**!|That's pathetic!|
+# root=Draht | theme=Ciencia y tecnología
+der Draht|n|wire|Der **Draht** ist dünn.|The wire is thin.|
+drahtlos|adj|wireless|Wir sind **drahtlos** verbunden.|We're connected wirelessly.|
+# root=Atelier | theme=Arte, cultura y ocio
+das Atelier|n|studio|Die Malerin arbeitet in ihrem **Atelier**.|The painter works in her studio.|
+# root=Damm | theme=Naturaleza y animales
+der Damm|n|dam; embankment|Der **Damm** ist gebrochen.|The dam has burst.|
+# root=Angel | theme=Arte, cultura y ocio
+die Angel|n|fishing rod; hinge|Er sitzt mit der **Angel** am See.|He sits by the lake with his fishing rod.|🎣
+angeln|v|to fish|Am Wochenende gehen wir **angeln**.|At the weekend we go fishing.|
+# root=Budapest | theme=Ciudad y lugares
+Budapest|x|Budapest|Wir fahren nach **Budapest**.|We're going to Budapest.|
+# root=Soziologie | theme=Educación y conocimiento
+die Soziologie|n|sociology|Er studiert **Soziologie**.|He studies sociology.|
+# root=Bursche | theme=Personas y relaciones
+der Bursche|n|lad, fellow|Er ist ein netter **Bursche**.|He's a nice lad.|
+# root=pumpen | theme=Ciencia y tecnología
+pumpen|v|to pump|Er **pumpt** den Reifen auf.|He's pumping up the tyre.|
+die Pumpe|n|pump|Die **Pumpe** ist kaputt.|The pump is broken.|
+# root=koordinieren | theme=Trabajo y economía
+koordinieren|v|to coordinate|Sie **koordiniert** das Projekt.|She coordinates the project.|
+die Koordination|n|coordination|Die **Koordination** klappt gut.|Coordination is working well.|
+# root=Jet | theme=Movimiento y viajes
+der Jet|n|jet|Der **Jet** startet.|The jet takes off.|
+# root=Limit | theme=Números y cantidades
+das Limit|n|limit|Das **Limit** liegt bei 1000 Euro.|The limit is 1,000 euros.|
+limitiert|adj|limited|Die Auflage ist **limitiert**.|The edition is limited.|
+# root=Fluch | theme=Arte, cultura y ocio
+der Fluch|n|curse|Auf dem Haus liegt ein **Fluch**.|There's a curse on the house.|
+fluchen|v|to swear, to curse|Er **flucht** laut.|He swears loudly.|
+# root=enthüllen | theme=Comunicación y lenguaje
+enthüllen|v|to unveil, to reveal|Der Journalist **enthüllte** den Skandal.|The journalist revealed the scandal.|
+die Hülle|n|cover, case|Steck es in die **Hülle**.|Put it in the case.|
+# root=Ziege | theme=Naturaleza y animales
+die Ziege|n|goat|Die **Ziege** frisst alles.|The goat eats everything.|🐐
+# root=Klischee | theme=Pensamiento y percepción
+das Klischee|n|cliché|Das ist ein **Klischee**.|That's a cliché.|
+# root=Faschist | theme=Sociedad, política y ley
+der Faschist|n|fascist|Er wurde als **Faschist** beschimpft.|He was called a fascist.|
+# root=Satzung | theme=Sociedad, política y ley
+die Satzung|n|statutes, by-laws|Die **Satzung** des Vereins wurde geändert.|The club's statutes were changed.|
+# root=Referendum | theme=Sociedad, política y ley
+das Referendum|n|referendum|Das **Referendum** findet im Juni statt.|The referendum takes place in June.|
+# root=Investment | theme=Trabajo y economía
+das Investment|n|investment|Das **Investment** hat sich gelohnt.|The investment paid off.|
+# root=Rektor | theme=Educación y conocimiento
+der Rektor|n|head teacher; rector|Der **Rektor** begrüßt die neuen Schüler.|The head teacher welcomes the new pupils.|
+# root=Narbe | theme=Cuerpo y salud
+die Narbe|n|scar|Er hat eine **Narbe** am Kinn.|He has a scar on his chin.|
+# root=verbal | theme=Comunicación y lenguaje
+verbal|adj|verbal|Er wurde **verbal** angegriffen.|He was verbally attacked.|
+# root=Heck | theme=Movimiento y viajes
+das Heck|n|rear, stern|Der Motor ist im **Heck**.|The engine is at the rear.|
+# root=Quartier | theme=Ciudad y lugares
+das Quartier|n|quarter; accommodation|Wir suchen ein **Quartier** für die Nacht.|We're looking for somewhere to stay the night.|
+# root=bannen | theme=Sociedad, política y ley
+verbannen|v|to banish|Er wurde aus dem Land **verbannt**.|He was banished from the country.|
+der Bann|n|spell; ban|Der Film zog alle in seinen **Bann**.|The film cast its spell over everyone.|
+bannen|v|to ban; to captivate|Die Gefahr ist **gebannt**.|The danger has been averted.|
+# root=Grube | theme=Naturaleza y animales
+die Grube|n|pit, mine|Wer anderen eine **Grube** gräbt, fällt selbst hinein.|Whoever digs a pit for others falls in himself.|
+# root=Logistik | theme=Trabajo y economía
+die Logistik|n|logistics|Er arbeitet in der **Logistik**.|He works in logistics.|
+# root=Maut | theme=Movimiento y viajes
+die Maut|n|toll|Auf der Autobahn zahlt man **Maut**.|You pay a toll on the motorway.|
+# root=Pest | theme=Cuerpo y salud
+die Pest|n|plague|Die **Pest** tötete Millionen.|The plague killed millions.|
+# root=Guide | theme=Movimiento y viajes
+der Guide|n|guide|Unser **Guide** spricht fünf Sprachen.|Our guide speaks five languages.|
+# root=Tumor | theme=Cuerpo y salud
+der Tumor|n|tumour|Der **Tumor** ist gutartig.|The tumour is benign.|
+# root=Biographie | theme=Arte, cultura y ocio
+die Biographie|n|biography|Ich lese eine **Biographie** über Einstein.|I'm reading a biography of Einstein.|
+# root=Moslem | theme=Arte, cultura y ocio
+der Moslem|n|Muslim|Er ist gläubiger **Moslem**.|He's a devout Muslim.|
+# root=Aufschwung | theme=Trabajo y economía
+der Aufschwung|n|upturn, boom|Die Wirtschaft erlebt einen **Aufschwung**.|The economy is booming.|
+der Schwung|n|momentum, swing|Er hat neuen **Schwung** in die Firma gebracht.|He has brought new momentum to the company.|
+# root=Zertifikat | theme=Educación y conocimiento
+das Zertifikat|n|certificate|Nach dem Kurs bekommt man ein **Zertifikat**.|You get a certificate after the course.|
+# root=Prämie | theme=Trabajo y economía
+die Prämie|n|bonus; premium|Er bekommt eine **Prämie**.|He's getting a bonus.|
+# root=Latte | theme=Comida y bebida
+der Latte macchiato|n|latte macchiato|Einen **Latte macchiato**, bitte!|A latte macchiato, please!|☕
+die Latte|n|slat; bar (sport)|Der Ball trifft die **Latte**.|The ball hits the bar.|
+# root=Allee | theme=Ciudad y lugares
+die Allee|n|avenue|Wir gehen die **Allee** entlang.|We're walking along the avenue.|
+# root=Genosse | theme=Sociedad, política y ley
+die Genossenschaft|n|cooperative|Die Bank ist eine **Genossenschaft**.|The bank is a cooperative.|
+der Genosse|n|comrade|Er begrüßt seine **Genossen**.|He greets his comrades.|
+# root=Kollektion | theme=Ropa y aspecto
+die Kollektion|n|collection|Die neue **Kollektion** ist da.|The new collection is here.|
+kollektiv|adj|collective|Das war eine **kollektive** Entscheidung.|That was a collective decision.|
+# root=Massage | theme=Cuerpo y salud
+die Massage|n|massage|Ich gönne mir eine **Massage**.|I'm treating myself to a massage.|💆
+massieren|v|to massage|Kannst du mir den Rücken **massieren**?|Can you massage my back?|
+# root=montieren | theme=Trabajo y economía
+montieren|v|to assemble, to fit|Er **montiert** das Regal.|He's assembling the shelf.|
+die Montage|n|assembly|Die **Montage** dauert zwei Stunden.|Assembly takes two hours.|
+# root=rapide | theme=Movimiento y viajes
+rapide|adj|rapid|Die Preise steigen **rapide**.|Prices are rising rapidly.|
+# root=jucken | theme=Cuerpo y salud
+jucken|v|to itch|Mein Arm **juckt**.|My arm itches.|
+# root=zerlegen | theme=Trabajo y economía
+zerlegen|v|to dismantle|Er **zerlegt** den Motor.|He's dismantling the engine.|
+# root=Triumph | theme=Arte, cultura y ocio
+der Triumph|n|triumph|Der Sieg war ein großer **Triumph**.|The victory was a great triumph.|
+# root=Defekt | theme=Ciencia y tecnología
+der Defekt|n|defect|Das Gerät hat einen **Defekt**.|The device has a defect.|
+defekt|adj|faulty, broken|Der Automat ist **defekt**.|The machine is broken.|
+# root=Kurier | theme=Comunicación y lenguaje
+der Kurier|n|courier|Der **Kurier** bringt das Paket.|The courier brings the parcel.|
+# root=Pommes | theme=Comida y bebida
+die Pommes|n|chips, fries|Einmal **Pommes** mit Ketchup, bitte!|One portion of chips with ketchup, please!|🍟
+# root=Rassist | theme=Sociedad, política y ley
+der Rassist|n|racist|Er ist ein **Rassist**.|He's a racist.|
+# root=Cocktail | theme=Comida y bebida
+der Cocktail|n|cocktail|Wir trinken einen **Cocktail** an der Bar.|We're having a cocktail at the bar.|🍹
+# root=scheuen | theme=Emociones y carácter
+scheuen|v|to shy away from|Er **scheut** keine Mühe.|He spares no effort.|
+scheu|adj|shy, timid|Das Reh ist sehr **scheu**.|The deer is very timid.|
+# root=brüllen | theme=Comunicación y lenguaje
+brüllen|v|to roar, to yell|Der Löwe **brüllt**.|The lion roars.|
+# root=fiktiv | theme=Arte, cultura y ocio
+fiktiv|adj|fictitious|Die Geschichte ist **fiktiv**.|The story is fictitious.|
+# root=Acker | theme=Naturaleza y animales
+der Acker|n|field (arable)|Der Bauer pflügt den **Acker**.|The farmer ploughs the field.|
+# root=Manuskript | theme=Comunicación y lenguaje
+das Manuskript|n|manuscript|Er hat das **Manuskript** abgegeben.|He has submitted the manuscript.|
+# root=intellektuell | theme=Pensamiento y percepción
+intellektuell|adj|intellectual|Er ist sehr **intellektuell**.|He's very intellectual.|
+der Intellektuelle|n|intellectual|Die **Intellektuellen** diskutieren.|The intellectuals are debating.|
+# root=beugen | theme=Movimiento y viajes
+beugen|v|to bend; to conjugate|Er **beugt** sich über den Tisch.|He leans over the table.|
+vorbeugen|v|to prevent|Sport **beugt** Krankheiten **vor**.|Sport prevents illness.|
+# root=biblisch | theme=Arte, cultura y ocio
+biblisch|adj|biblical|Er hat ein **biblisches** Alter erreicht.|He's reached a ripe old age.|
+# root=Delegation | theme=Sociedad, política y ley
+die Delegation|n|delegation|Die **Delegation** reist nach Peking.|The delegation travels to Beijing.|
+# root=irritieren | theme=Emociones y carácter
+irritieren|v|to irritate; to confuse|Sein Verhalten **irritiert** mich.|His behaviour irritates me.|
+# root=Manga | theme=Arte, cultura y ocio
+der Manga|n|manga|Sie liest gern **Mangas**.|She likes reading manga.|
+# root=Ziffer | theme=Números y cantidades
+die Ziffer|n|digit, figure|Die Zahl hat drei **Ziffern**.|The number has three digits.|
+# root=Aluminium | theme=Ciencia y tecnología
+das Aluminium|n|aluminium|Die Dose ist aus **Aluminium**.|The can is made of aluminium.|
+# root=Reformation | theme=Arte, cultura y ocio
+die Reformation|n|Reformation|Luther begann die **Reformation**.|Luther started the Reformation.|
+# root=unterdrücken | theme=Sociedad, política y ley
+die Unterdrückung|n|oppression|Sie kämpfen gegen die **Unterdrückung**.|They're fighting oppression.|
+# root=vornehmlich | theme=Básicos y gramática
+vornehmlich|adv|chiefly, mainly|Wir verkaufen **vornehmlich** Bücher.|We mainly sell books.|
+# root=Broschüre | theme=Comunicación y lenguaje
+die Broschüre|n|brochure|Nehmen Sie eine **Broschüre** mit.|Take a brochure.|
+# root=Kaserne | theme=Sociedad, política y ley
+die Kaserne|n|barracks|Die Soldaten sind in der **Kaserne**.|The soldiers are in the barracks.|
+# root=Drink | theme=Comida y bebida
+der Drink|n|drink|Lass uns einen **Drink** nehmen.|Let's have a drink.|
+# root=Mineral | theme=Ciencia y tecnología
+das Mineral|n|mineral|Das Wasser enthält viele **Mineralien**.|The water contains many minerals.|
+# root=Resolution | theme=Sociedad, política y ley
+die Resolution|n|resolution|Die UN verabschiedet eine **Resolution**.|The UN adopts a resolution.|
+# root=Boom | theme=Trabajo y economía
+der Boom|n|boom|Die Branche erlebt einen **Boom**.|The industry is experiencing a boom.|
+# root=arrogant | theme=Emociones y carácter
+arrogant|adj|arrogant|Er ist sehr **arrogant**.|He's very arrogant.|
+# root=Ranking | theme=Números y cantidades
+das Ranking|n|ranking|Die Uni ist im **Ranking** gestiegen.|The university has risen in the ranking.|
+# root=Hype | theme=Arte, cultura y ocio
+der Hype|n|hype|Der **Hype** um das Handy ist riesig.|The hype around the phone is huge.|
+# root=Tabu | theme=Sociedad, política y ley
+das Tabu|n|taboo|Das Thema ist ein **Tabu**.|The topic is taboo.|
+# root=mysteriös | theme=Cualidades y descripciones
+mysteriös|adj|mysterious|Das ist sehr **mysteriös**.|That's very mysterious.|
+# root=schleifen | theme=Movimiento y viajes
+schleifen|v|to drag; to sharpen|Er **schleift** das Messer.|He sharpens the knife.|
+die Schleife|n|bow; loop|Sie bindet eine **Schleife**.|She ties a bow.|🎀
+# root=munter | theme=Emociones y carácter
+munter|adj|lively, cheerful; awake|Die Kinder sind schon **munter**.|The children are already up and about.|
+# root=initiieren | theme=Trabajo y economía
+initiieren|v|to initiate|Sie hat das Projekt **initiiert**.|She initiated the project.|
+# root=Wappen | theme=Arte, cultura y ocio
+das Wappen|n|coat of arms|Das **Wappen** der Stadt zeigt einen Bären.|The town's coat of arms shows a bear.|
+# root=ersichtlich | theme=Pensamiento y percepción
+ersichtlich|adj|apparent, evident|Daraus ist **ersichtlich**, dass er lügt.|It's evident from this that he's lying.|
+# root=Balance | theme=Cuerpo y salud
+die Balance|n|balance|Er hält die **Balance**.|He keeps his balance.|
+# root=Effizienz | theme=Trabajo y economía
+die Effizienz|n|efficiency|Die **Effizienz** muss steigen.|Efficiency must increase.|
+# root=Entertainment | theme=Arte, cultura y ocio
+das Entertainment|n|entertainment|Das ist gutes **Entertainment**.|That's good entertainment.|
+# root=halbwegs | theme=Números y cantidades
+halbwegs|adv|reasonably, more or less|Das Wetter war **halbwegs** gut.|The weather was reasonably good.|
+# root=Schnitzel | theme=Comida y bebida
+das Schnitzel|n|escalope, schnitzel|Ich nehme ein Wiener **Schnitzel**.|I'll have a Wiener schnitzel.|
+# root=Schrott | theme=Casa y hogar
+der Schrott|n|scrap; junk|Das Auto ist nur noch **Schrott**.|The car is just scrap now.|
+# root=Skala | theme=Números y cantidades
+die Skala|n|scale|Auf einer **Skala** von eins bis zehn?|On a scale of one to ten?|
+# root=Thriller | theme=Arte, cultura y ocio
+der Thriller|n|thriller|Der **Thriller** ist spannend.|The thriller is exciting.|
+# root=Zirkus | theme=Arte, cultura y ocio
+der Zirkus|n|circus|Wir gehen in den **Zirkus**.|We're going to the circus.|🎪
+# root=Zubehör | theme=Ciencia y tecnología
+das Zubehör|n|accessories|Das **Zubehör** kostet extra.|Accessories cost extra.|
+# root=nähen | theme=Ropa y aspecto
+nähen|v|to sew|Sie **näht** ein Kleid.|She's sewing a dress.|
+die Naht|n|seam|Die **Naht** ist aufgegangen.|The seam has come apart.|
+# root=Kanone | theme=Sociedad, política y ley
+die Kanone|n|cannon|Die **Kanone** feuert.|The cannon fires.|
+# root=stumm | theme=Comunicación y lenguaje
+stumm|adj|mute, silent|Er blieb **stumm**.|He remained silent.|
+# root=Defizit | theme=Trabajo y economía
+das Defizit|n|deficit|Das **Defizit** ist gestiegen.|The deficit has risen.|
+# root=bescheren | theme=Tiempo y calendario
+bescheren|v|to give (presents)|Der Erfolg **bescherte** ihm viel Geld.|The success brought him a lot of money.|
+die Bescherung|n|giving of Christmas presents|Die **Bescherung** ist am Heiligabend.|Presents are given on Christmas Eve.|
+# root=elegant | theme=Ropa y aspecto
+elegant|adj|elegant|Sie ist immer **elegant** gekleidet.|She's always elegantly dressed.|
+die Eleganz|n|elegance|Er bewegt sich mit **Eleganz**.|He moves with elegance.|
+# root=Dschungel | theme=Naturaleza y animales
+der Dschungel|n|jungle|Im **Dschungel** leben viele Tiere.|Many animals live in the jungle.|
+# root=übersteigen | theme=Números y cantidades
+übersteigen|v|to exceed|Die Kosten **übersteigen** das Budget.|The costs exceed the budget.|
+# root=humanitär | theme=Sociedad, política y ley
+humanitär|adj|humanitarian|Das ist eine **humanitäre** Katastrophe.|That's a humanitarian disaster.|
+# root=Insider | theme=Trabajo y economía
+der Insider|n|insider|Er ist ein **Insider**.|He's an insider.|
+# root=stolpern | theme=Movimiento y viajes
+stolpern|v|to trip, to stumble|Ich bin über eine Wurzel **gestolpert**.|I tripped over a root.|
+# root=Zyklus | theme=Tiempo y calendario
+der Zyklus|n|cycle|Der **Zyklus** dauert 28 Tage.|The cycle lasts 28 days.|
+# root=eilen | theme=Movimiento y viajes
+eilen|v|to hurry|Es **eilt**!|It's urgent!|
+die Eile|n|hurry|Ich bin in **Eile**.|I'm in a hurry.|
+eilig|adj|hurried, urgent|Ich habe es **eilig**.|I'm in a hurry.|
+# root=Novum | theme=Pensamiento y percepción
+das Novum|n|novelty|Das ist ein **Novum**.|That's a first.|
+# root=badisch | theme=Ciudad y lugares
+badisch|adj|from Baden|Er trinkt **badischen** Wein.|He drinks wine from Baden.|
+# root=kontrovers | theme=Comunicación y lenguaje
+kontrovers|adj|controversial|Das Thema wird **kontrovers** diskutiert.|The topic is hotly debated.|
+die Kontroverse|n|controversy|Es gab eine heftige **Kontroverse**.|There was a fierce controversy.|
+# root=Appetit | theme=Comida y bebida
+der Appetit|n|appetite|Guten **Appetit**!|Enjoy your meal!|🍽️
+# root=Copyright | theme=Arte, cultura y ocio
+das Copyright|n|copyright|Das **Copyright** liegt beim Verlag.|The publisher holds the copyright.|
+# root=ebenda | theme=Básicos y gramática
+ebenda|adv|ibid., in the same place|Das Zitat steht **ebenda**.|The quotation is in the same place.|
+# root=Schirm | theme=Ropa y aspecto
+der Schirm|n|umbrella; screen|Nimm einen **Schirm** mit!|Take an umbrella!|☂️
+# root=Spam | theme=Ciencia y tecnología
+der Spam|n|spam|Die Mail ist im **Spam** gelandet.|The email ended up in spam.|
+# root=Joint | theme=Cuerpo y salud
+der Joint|n|joint|Er raucht einen **Joint**.|He's smoking a joint.|
+# root=regulieren | theme=Sociedad, política y ley
+regulieren|v|to regulate|Der Staat **reguliert** den Markt.|The state regulates the market.|
+die Regulierung|n|regulation|Die **Regulierung** ist streng.|Regulation is strict.|
+# root=frustrieren | theme=Emociones y carácter
+frustrieren|v|to frustrate|Das **frustriert** mich.|That frustrates me.|
+frustriert|adj|frustrated|Ich bin total **frustriert**.|I'm totally frustrated.|
+der Frust|n|frustration|Er hat viel **Frust**.|He's very frustrated.|
+# root=Spa | theme=Cuerpo y salud
+das Spa|n|spa|Das Hotel hat ein **Spa**.|The hotel has a spa.|
+# root=exotisch | theme=Cualidades y descripciones
+exotisch|adj|exotic|Ich mag **exotische** Früchte.|I like exotic fruits.|
+# root=Airport | theme=Movimiento y viajes
+der Airport|n|airport|Wir treffen uns am **Airport**.|We'll meet at the airport.|
+# root=killen | theme=Sociedad, política y ley
+killen|v|to kill (coll.)|Ich könnte ihn **killen**!|I could kill him!|
+# root=Darlehen | theme=Trabajo y economía
+das Darlehen|n|loan|Die Bank gibt uns ein **Darlehen**.|The bank is giving us a loan.|
+# root=Insolvenz | theme=Trabajo y economía
+die Insolvenz|n|insolvency|Die Firma hat **Insolvenz** angemeldet.|The company has filed for insolvency.|
+# root=klammern | theme=Casa y hogar
+klammern|v|to cling; to staple|Das Kind **klammert** sich an die Mutter.|The child clings to its mother.|
+die Klammer|n|clip; bracket|Setz das Wort in **Klammern**.|Put the word in brackets.|
+# root=Massaker | theme=Sociedad, política y ley
+das Massaker|n|massacre|Das **Massaker** schockierte die Welt.|The massacre shocked the world.|
+# root=Promotion | theme=Educación y conocimiento
+die Promotion|n|doctorate; promotion|Nach der **Promotion** ging er in die Industrie.|After his doctorate he went into industry.|
+# root=Orgasmus | theme=Personas y relaciones
+der Orgasmus|n|orgasm|Sie hatte einen **Orgasmus**.|She had an orgasm.|
+# root=spirituell | theme=Arte, cultura y ocio
+spirituell|adj|spiritual|Er ist ein **spiritueller** Mensch.|He's a spiritual person.|
+# root=Bestseller | theme=Arte, cultura y ocio
+der Bestseller|n|bestseller|Das Buch wurde ein **Bestseller**.|The book became a bestseller.|
+# root=bedeutsam | theme=Pensamiento y percepción
+bedeutsam|adj|significant|Das ist ein **bedeutsamer** Schritt.|That's a significant step.|
+# root=Nische | theme=Trabajo y economía
+die Nische|n|niche|Die Firma hat eine **Nische** gefunden.|The company has found a niche.|
+# root=auftragen | theme=Casa y hogar
+auftragen|v|to apply; to serve|**Tragen** Sie die Creme dünn **auf**.|Apply the cream thinly.|
+# root=nutzbar | theme=Trabajo y economía
+nutzbar|adj|usable|Der Raum ist wieder **nutzbar**.|The room is usable again.|
+# root=Monarchie | theme=Sociedad, política y ley
+die Monarchie|n|monarchy|Großbritannien ist eine **Monarchie**.|Great Britain is a monarchy.|
+der Monarch|n|monarch|Der **Monarch** regiert seit 30 Jahren.|The monarch has reigned for 30 years.|
+# root=orthodox | theme=Arte, cultura y ocio
+orthodox|adj|orthodox|Er ist **orthodoxer** Jude.|He's an Orthodox Jew.|
+# root=Balken | theme=Casa y hogar
+der Balken|n|beam|Der **Balken** trägt das Dach.|The beam supports the roof.|
+# root=Getreide | theme=Comida y bebida
+das Getreide|n|grain, cereals|Das **Getreide** ist reif.|The grain is ripe.|🌾
+# root=Kiefer | theme=Cuerpo y salud
+der Kiefer|n|jaw|Er hat sich den **Kiefer** gebrochen.|He broke his jaw.|
+die Kiefer|n|pine|Im Wald stehen viele **Kiefern**.|There are many pines in the forest.|🌲
+# root=Lektüre | theme=Educación y conocimiento
+die Lektüre|n|reading (matter)|Das Buch ist eine spannende **Lektüre**.|The book is an exciting read.|
+# root=Nachhinein | theme=Tiempo y calendario
+im Nachhinein|adv|in retrospect|**Im Nachhinein** war es ein Fehler.|In retrospect it was a mistake.|
+# root=Spezies | theme=Naturaleza y animales
+die Spezies|n|species|Die **Spezies** ist vom Aussterben bedroht.|The species is threatened with extinction.|
+# root=Stasi | theme=Sociedad, política y ley
+die Stasi|n|Stasi (East German secret police)|Die **Stasi** überwachte die Bürger.|The Stasi spied on citizens.|
+# root=Trieb | theme=Emociones y carácter
+der Trieb|n|drive, instinct|Das ist ein natürlicher **Trieb**.|That's a natural instinct.|
+# root=Rüge | theme=Comunicación y lenguaje
+die Rüge|n|reprimand|Er bekam eine **Rüge** vom Chef.|He got a reprimand from the boss.|
+rügen|v|to reprimand|Der Lehrer **rügt** den Schüler.|The teacher reprimands the pupil.|
+# root=Synagoge | theme=Arte, cultura y ocio
+die Synagoge|n|synagogue|Die **Synagoge** wurde renoviert.|The synagogue was renovated.|🕍
+# root=hohl | theme=Cualidades y descripciones
+hohl|adj|hollow|Der Baum ist innen **hohl**.|The tree is hollow inside.|
+# root=Skizze | theme=Arte, cultura y ocio
+die Skizze|n|sketch|Er macht eine schnelle **Skizze**.|He makes a quick sketch.|
+# root=Lexikon | theme=Educación y conocimiento
+das Lexikon|n|encyclopedia|Schlag es im **Lexikon** nach.|Look it up in the encyclopedia.|
+# root=Kondom | theme=Cuerpo y salud
+das Kondom|n|condom|Benutzt ein **Kondom**!|Use a condom!|
+# root=Keramik | theme=Arte, cultura y ocio
+die Keramik|n|ceramics, pottery|Die Vase ist aus **Keramik**.|The vase is made of ceramic.|
+# root=verschwenden | theme=Trabajo y economía
+verschwenden|v|to waste|Wir sollten kein Wasser **verschwenden**.|We shouldn't waste water.|
+die Verschwendung|n|waste|Das ist reine **Verschwendung**.|That's a total waste.|
+# root=Synonym | theme=Comunicación y lenguaje
+das Synonym|n|synonym|Kennst du ein **Synonym** für „schön"?|Do you know a synonym for "schön"?|
+# root=Exil | theme=Sociedad, política y ley
+das Exil|n|exile|Er lebte zehn Jahre im **Exil**.|He lived in exile for ten years.|
+# root=abweisen | theme=Comunicación y lenguaje
+abweisen|v|to turn away, to reject|Die Klage wurde **abgewiesen**.|The lawsuit was dismissed.|
+# root=kontern | theme=Arte, cultura y ocio
+kontern|v|to counter|Die Mannschaft **kontert** schnell.|The team counter-attacks quickly.|
+der Konter|n|counter-attack|Der **Konter** führte zum Tor.|The counter-attack led to a goal.|
+# root=rational | theme=Pensamiento y percepción
+rational|adj|rational|Das ist eine **rationale** Entscheidung.|That's a rational decision.|
+# root=Trauma | theme=Cuerpo y salud
+das Trauma|n|trauma|Der Unfall war ein **Trauma**.|The accident was a trauma.|
+traumatisch|adj|traumatic|Das war eine **traumatische** Erfahrung.|That was a traumatic experience.|
+# root=sichten | theme=Pensamiento y percepción
+sichten|v|to sight; to sift through|Ein Wal wurde **gesichtet**.|A whale was sighted.|
+# root=mild | theme=Naturaleza y animales
+mild|adj|mild|Der Winter war **mild**.|The winter was mild.|
+die Milde|n|leniency, mildness|Der Richter zeigte **Milde**.|The judge showed leniency.|
+# root=Käfer | theme=Naturaleza y animales
+der Käfer|n|beetle|Ein **Käfer** krabbelt über den Tisch.|A beetle is crawling across the table.|🪲
+# root=toben | theme=Movimiento y viajes
+toben|v|to rage; to romp|Die Kinder **toben** im Garten.|The children are romping in the garden.|
+# root=verschlüsseln | theme=Ciencia y tecnología
+verschlüsseln|v|to encrypt|Die Daten sind **verschlüsselt**.|The data is encrypted.|
+die Verschlüsselung|n|encryption|Die **Verschlüsselung** ist sicher.|The encryption is secure.|
+# root=Allgäu | theme=Ciudad y lugares
+das Allgäu|n|Allgäu|Wir wandern im **Allgäu**.|We're hiking in the Allgäu.|
+# root=Anbindung | theme=Movimiento y viajes
+die Anbindung|n|connection, link|Die Wohnung hat eine gute **Anbindung** an die U-Bahn.|The flat has good underground connections.|
+# root=aneinander | theme=Espacio y posición
+aneinander|adv|to/against each other|Sie denken oft **aneinander**.|They often think of each other.|
+# root=Body | theme=Ropa y aspecto
+der Body|n|body (garment)|Das Baby trägt einen **Body**.|The baby is wearing a bodysuit.|
+# root=Eck | theme=Espacio y posición
+das Eck|n|corner (S. German)|Das Café ist gleich ums **Eck**.|The café is just round the corner.|
+# root=Fashion | theme=Ropa y aspecto
+die Fashion|n|fashion|**Fashion** ist ihr Leben.|Fashion is her life.|
+# root=Hygiene | theme=Cuerpo y salud
+die Hygiene|n|hygiene|**Hygiene** ist im Krankenhaus sehr wichtig.|Hygiene is very important in hospital.|
+# root=Leine | theme=Naturaleza y animales
+die Leine|n|lead, leash; line|Hunde bitte an der **Leine** führen.|Please keep dogs on a lead.|
+# root=Lobby | theme=Sociedad, política y ley
+die Lobby|n|lobby|Die **Lobby** hat großen Einfluss.|The lobby has great influence.|
+# root=Pfad | theme=Naturaleza y animales
+der Pfad|n|path|Ein schmaler **Pfad** führt zum See.|A narrow path leads to the lake.|
+# root=aufwändig | theme=Cualidades y descripciones
+aufwändig|adj|elaborate, costly|Die Renovierung ist sehr **aufwändig**.|The renovation is very costly.|
+# root=ambulant | theme=Cuerpo y salud
+ambulant|adj|outpatient|Die Operation wird **ambulant** gemacht.|The operation is done as an outpatient procedure.|
+# root=Folie | theme=Casa y hogar
+die Folie|n|foil; slide|Deck die Schüssel mit **Folie** ab.|Cover the bowl with foil.|
+# root=Kondition | theme=Cuerpo y salud
+die Kondition|n|stamina, fitness; condition|Er hat eine gute **Kondition**.|He has good stamina.|
+# root=Koran | theme=Arte, cultura y ocio
+der Koran|n|Koran|Er liest im **Koran**.|He reads the Koran.|
+# root=reuen | theme=Emociones y carácter
+bereuen|v|to regret|Ich **bereue** nichts.|I regret nothing.|
+die Reue|n|remorse|Er zeigt keine **Reue**.|He shows no remorse.|

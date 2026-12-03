@@ -80,6 +80,7 @@ gerichtlich|adj|judicial, legal|Sie gingen **gerichtlich** gegen ihn vor.|They t
 die Richtlinie|n|guideline|Die EU hat neue **Richtlinien** erlassen.|The EU has issued new guidelines.|
 # root=halten | theme=Acciones cotidianas
 halten|v|to hold; to stop; to keep|Der Bus **hält** direkt vor dem Haus.|The bus stops right outside the house.|✋
+die Einhaltung|n|compliance, observance|Die **Einhaltung** der Regeln wird kontrolliert.|Compliance with the rules is checked.|
 die Erhaltung|n|preservation|Die **Erhaltung** der Natur ist wichtig.|The preservation of nature is important.|
 unterhaltsam|adj|entertaining|Der Film war sehr **unterhaltsam**.|The film was very entertaining.|
 vorbehalten|v|to reserve|Änderungen **vorbehalten**.|Subject to change.|
@@ -97,6 +98,7 @@ verhalten|v|(sich) to behave|Wie soll ich mich **verhalten**?|How should I behav
 das Verhältnis|n|relationship; ratio|Ich habe ein gutes **Verhältnis** zu meinen Eltern.|I have a good relationship with my parents.|
 verhältnismäßig|adv|relatively, proportionate|Das ist **verhältnismäßig** billig.|That's relatively cheap.|
 behalten|v|to keep; to remember|Du kannst das Buch **behalten**.|You can keep the book.|
+beibehalten|v|to keep, to retain|Wir **behalten** das alte System **bei**.|We're keeping the old system.|
 der Behälter|n|container|Wirf das Glas in den richtigen **Behälter**.|Throw the glass into the right container.|🫙
 unterhalten|v|(sich) to talk; to entertain|Wir haben uns lange **unterhalten**.|We talked for a long time.|
 die Unterhaltung|n|conversation; entertainment|Das war eine nette **Unterhaltung**.|That was a nice conversation.|
@@ -175,6 +177,7 @@ das Gelände|n|grounds, terrain, site|Das **Gelände** der Uni ist riesig.|The u
 die Landwirtschaft|n|agriculture|Viele Leute arbeiten in der **Landwirtschaft**.|Many people work in agriculture.|🚜
 landwirtschaftlich|adj|agricultural|Das sind **landwirtschaftliche** Flächen.|Those are agricultural areas.|
 die Heimat|n|home, homeland|Spanien ist meine **Heimat**.|Spain is my home.|
+das Heimatland|n|homeland|Er kehrt in sein **Heimatland** zurück.|He's returning to his homeland.|
 die Niederlande|n|Netherlands|Wir fahren in die **Niederlande**.|We're going to the Netherlands.|🇳🇱
 niederländisch|adj|Dutch|Sie spricht fließend **Niederländisch**.|She speaks fluent Dutch.|
 das Festland|n|mainland|Die Fähre fährt zurück zum **Festland**.|The ferry goes back to the mainland.|
@@ -185,6 +188,7 @@ weg|adv|away, gone|Meine Schlüssel sind **weg**!|My keys are gone!|
 wegen|prep|because of|**Wegen** des Regens bleiben wir drinnen.|Because of the rain we're staying inside.|
 deswegen|adv|that's why, therefore|Ich war krank, **deswegen** war ich nicht da.|I was ill, that's why I wasn't there.|
 bewegen|v|to move|Ich kann meinen Arm nicht **bewegen**.|I can't move my arm.|
+bewegt|adj|eventful; moved|Sie hatte ein **bewegtes** Leben.|She had an eventful life.|
 die Bewegung|n|movement; exercise|Du brauchst mehr **Bewegung**.|You need more exercise.|🏃
 bewegend|adj|moving, touching|Das war eine **bewegende** Rede.|That was a moving speech.|
 der Beweggrund|n|motive|Was war sein **Beweggrund**?|What was his motive?|

@@ -92,6 +92,7 @@ folglich|adv|consequently|Er war krank, **folglich** blieb er zu Hause.|He was i
 zufolge|prep|according to|Dem Bericht **zufolge** ist niemand verletzt.|According to the report no one is injured.|
 infolge|prep|as a result of|**Infolge** des Sturms fielen Bäume um.|As a result of the storm, trees fell down.|
 der Erfolg|n|success|Viel **Erfolg** bei der Prüfung!|Good luck with the exam!|🏆
+der Misserfolg|n|failure|Das Projekt war ein **Misserfolg**.|The project was a failure.|
 erfolgreich|adj|successful|Das Projekt war sehr **erfolgreich**.|The project was very successful.|
 erfolglos|adj|unsuccessful|Die Suche blieb **erfolglos**.|The search was unsuccessful.|
 erfolgen|v|to take place, to ensue|Die Zahlung **erfolgt** per Überweisung.|Payment is made by bank transfer.|

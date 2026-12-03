@@ -16,6 +16,7 @@ der Notarzt|n|emergency doctor|Der **Notarzt** war schnell da.|The emergency doc
 die Arztpraxis|n|doctor's surgery|Die **Arztpraxis** ist heute geschlossen.|The surgery is closed today.|
 # root=werfen | theme=Acciones cotidianas
 werfen|v|to throw|**Wirf** mir den Ball zu!|Throw me the ball!|
+einwerfen|v|to post; to throw in|Kannst du den Brief **einwerfen**?|Can you post the letter?|
 der Wurf|n|throw|Das war ein guter **Wurf**.|That was a good throw.|
 entwerfen|v|to design, to draft|Sie **entwirft** Kleider.|She designs dresses.|
 der Entwurf|n|draft, design|Das ist nur ein erster **Entwurf**.|That's only a first draft.|
@@ -94,6 +95,7 @@ hunderttausend|num|hundred thousand|**Hunderttausend** Menschen demonstrierten.|
 # root=feiern | theme=Arte, cultura y ocio
 feiern|v|to celebrate|Wir **feiern** heute Geburtstag.|We're celebrating a birthday today.|🎉
 die Feier|n|celebration, party|Die **Feier** war toll.|The party was great.|
+das Fest|n|celebration, festival|Wir feiern ein großes **Fest**.|We're having a big celebration.|
 feierlich|adj|solemn, festive|Es war ein **feierlicher** Moment.|It was a solemn moment.|
 der Feierabend|n|end of the working day|Schönen **Feierabend**!|Enjoy your evening!|
 die Weihnachtsfeier|n|Christmas party|Die **Weihnachtsfeier** ist am Freitag.|The Christmas party is on Friday.|

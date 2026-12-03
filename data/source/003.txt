@@ -1,6 +1,8 @@
 # root=ander | theme=Básicos y gramática
 anderer|pron|other, different|Ich nehme lieber die **andere** Jacke.|I'd rather take the other jacket.|
 anders|adv|differently, else|Heute ist alles **anders**.|Everything is different today.|
+anderswo|adv|elsewhere|Lass uns **anderswo** hingehen.|Let's go somewhere else.|
+anderweitig|adj|other, otherwise|Er ist **anderweitig** beschäftigt.|He's otherwise occupied.|
 woanders|adv|somewhere else|Lass uns **woanders** essen gehen.|Let's go and eat somewhere else.|
 andererseits|adv|on the other hand|Einerseits ist es billig, **andererseits** ist es weit weg.|On the one hand it's cheap, on the other it's far away.|
 einander|pron|each other|Sie helfen **einander** immer.|They always help each other.|

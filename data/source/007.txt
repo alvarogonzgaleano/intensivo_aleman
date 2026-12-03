@@ -42,6 +42,9 @@ die Auflage|n|edition, print run; condition|Das Buch hat eine hohe **Auflage**.|
 die Vorlage|n|template, model; draft|Ich nutze eine **Vorlage** für den Brief.|I'm using a template for the letter.|
 die Beilage|n|side dish; supplement|Als **Beilage** gibt es Reis.|There's rice as a side dish.|🍚
 legen|v|to lay, to put (flat)|**Leg** das Handy auf den Tisch.|Put the phone on the table.|
+zurücklegen|v|to cover (distance); to put back|Wir haben 20 Kilometer **zurückgelegt**.|We covered 20 kilometres.|
+hinlegen|v|to lie down; to put down|Ich **lege** mich kurz **hin**.|I'm going to lie down for a bit.|
+darlegen|v|to set out, to explain|Er **legte** seine Gründe **dar**.|He set out his reasons.|
 einlegen|v|to insert; to lodge|Er hat Widerspruch **eingelegt**.|He lodged an objection.|
 auflegen|v|to hang up; to put on|Sie hat einfach **aufgelegt**.|She just hung up.|
 auslegen|v|to interpret; to lay out|Man kann das Gesetz unterschiedlich **auslegen**.|The law can be interpreted differently.|
@@ -55,6 +58,7 @@ der Flieger|n|plane (colloquial); aviator|Mein **Flieger** geht um sieben.|My pl
 die Fliege|n|fly; bow tie|Eine **Fliege** sitzt auf dem Kuchen.|A fly is sitting on the cake.|🪰
 der Ausflug|n|trip, excursion|Am Sonntag machen wir einen **Ausflug**.|On Sunday we're going on a trip.|🧺
 der Einfluss|n|influence|Er hat großen **Einfluss** auf sie.|He has great influence over her.|
+einflussreich|adj|influential|Sie ist eine **einflussreiche** Politikerin.|She's an influential politician.|
 auffliegen|v|to fly up; to be exposed|Der Betrug ist **aufgeflogen**.|The fraud has been exposed.|
 der Flügel|n|wing; grand piano|Der Vogel hat einen verletzten **Flügel**.|The bird has an injured wing.|🪽
 flüchtig|adj|fleeting; fugitive|Ich kenne ihn nur **flüchtig**.|I only know him slightly.|
@@ -138,6 +142,7 @@ herausbringen|v|to bring out, to publish|Die Band **bringt** ein neues Album **h
 abbringen|v|to dissuade|Niemand kann ihn davon **abbringen**.|Nobody can dissuade him from it.|
 # root=zeigen | theme=Comunicación y lenguaje
 zeigen|v|to show|Kannst du mir den Weg **zeigen**?|Can you show me the way?|👉
+zuweisen|v|to assign, to allocate|Jedem Schüler wird ein Platz **zugewiesen**.|Each pupil is assigned a seat.|
 anzeigen|v|to display; to report (to police)|Das Display **zeigt** die Uhrzeit **an**.|The display shows the time.|
 die Anzeige|n|advert; display; police report|Ich habe eine **Anzeige** in der Zeitung gesehen.|I saw an advert in the newspaper.|
 aufzeigen|v|to point out, to show|Die Studie **zeigt** die Probleme **auf**.|The study points out the problems.|

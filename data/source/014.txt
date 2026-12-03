@@ -36,6 +36,7 @@ unentgeltlich|adj|free of charge|Sie arbeitet **unentgeltlich**.|She works witho
 das Entgelt|n|payment, fee|Gegen ein kleines **Entgelt** können Sie parken.|You can park for a small fee.|
 # root=helfen | theme=Acciones cotidianas
 helfen|v|to help|Kannst du mir **helfen**?|Can you help me?|🆘
+das Hilfsmittel|n|aid, tool|Das Wörterbuch ist ein gutes **Hilfsmittel**.|The dictionary is a good aid.|
 die Hilfe|n|help|Danke für deine **Hilfe**!|Thanks for your help!|
 der Helfer|n|helper|Viele **Helfer** räumen nach dem Sturm auf.|Many helpers are cleaning up after the storm.|
 hilfreich|adj|helpful|Dein Tipp war sehr **hilfreich**.|Your tip was very helpful.|

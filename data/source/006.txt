@@ -112,6 +112,7 @@ wovon|adv|of what, from what|**Wovon** träumst du?|What do you dream about?|
 wozu|adv|what for|**Wozu** brauchst du das?|What do you need that for?|
 # root=nehmen | theme=Acciones cotidianas
 nehmen|v|to take|Ich **nehme** den Bus.|I'm taking the bus.|✋
+hinnehmen|v|to accept, to put up with|Das kann ich nicht **hinnehmen**.|I can't accept that.|
 wegnehmen|v|to take away|Er hat mir das Handy **weggenommen**.|He took my phone away.|
 übernehmen|v|to take over, to assume|Wer **übernimmt** die Kosten?|Who will cover the costs?|
 die Übernahme|n|takeover, adoption|Die **Übernahme** der Firma ist geplant.|The takeover of the company is planned.|
@@ -127,6 +128,7 @@ die Zunahme|n|increase|Es gibt eine **Zunahme** an Verkehr.|There's an increase 
 abnehmen|v|to lose weight; to take off; to answer (phone)|Er hat zehn Kilo **abgenommen**.|He has lost ten kilos.|⚖️
 die Abnahme|n|decrease; acceptance (inspection)|Man sieht eine **Abnahme** der Kriminalität.|There's a decrease in crime.|
 teilnehmen|v|to take part, to participate|Ich möchte am Kurs **teilnehmen**.|I'd like to take part in the course.|
+teilnehmend|adj|participating|Alle **teilnehmenden** Länder unterschreiben.|All participating countries sign.|
 der Teilnehmer|n|participant|Jeder **Teilnehmer** bekommt ein Zertifikat.|Every participant gets a certificate.|
 die Teilnahme|n|participation|Die **Teilnahme** ist kostenlos.|Participation is free.|
 mitnehmen|v|to take along|Darf ich dich **mitnehmen**?|Can I give you a lift?|

@@ -17,6 +17,8 @@ der Vorgänger|n|predecessor|Er ist besser als sein **Vorgänger**.|He's better 
 durchgehen|v|to go through|Lass uns den Text noch einmal **durchgehen**.|Let's go through the text once more.|
 durchgehend|adj|continuous; non-stop|Das Geschäft ist **durchgehend** geöffnet.|The shop is open all day.|
 der Gang|n|corridor; gear; course (meal)|Das Klo ist am Ende des **Ganges**.|The toilet is at the end of the corridor.|
+der Durchgang|n|passage; round|**Durchgang** verboten!|No through way!|
+der Abgang|n|exit, departure|Er hatte einen starken **Abgang**.|He made a strong exit.|
 gängig|adj|common, current|Das ist eine **gängige** Methode.|That's a common method.|
 ausgehen|v|to go out; to run out|Wir **gehen** heute Abend **aus**.|We're going out tonight.|
 der Ausgang|n|exit; outcome|Wo ist der **Ausgang**?|Where's the exit?|🚪
@@ -71,6 +73,7 @@ antun|v|to do (something to someone)|Wie konntest du mir das **antun**?|How coul
 das Tun|n|doing, actions|Er ist für sein **Tun** verantwortlich.|He's responsible for his actions.|
 # root=laufen | theme=Movimiento y viajes
 laufen|v|to run; to walk; to be on|Was **läuft** im Kino?|What's on at the cinema?|🏃
+durchlaufen|v|to go through|Das Produkt **durchläuft** viele Tests.|The product goes through many tests.|
 die Laufzeit|n|term, duration; running time|Der Vertrag hat eine **Laufzeit** von zwei Jahren.|The contract runs for two years.|
 der Lauf|n|run; course|Im **Lauf** der Zeit …|In the course of time …|
 der Läufer|n|runner|Die **Läufer** stehen am Start.|The runners are at the start.|
@@ -96,6 +99,7 @@ mehrheitlich|adv|by a majority|Der Vorschlag wurde **mehrheitlich** angenommen.|
 nimmermehr|adv|nevermore|Das tue ich **nimmermehr**!|I'll never do that again!|
 # root=schreiben | theme=Comunicación y lenguaje
 schreiben|v|to write|Ich **schreibe** einen Brief.|I'm writing a letter.|✍️
+verschreiben|v|to prescribe|Der Arzt hat mir Tabletten **verschrieben**.|The doctor prescribed me tablets.|
 das Schreiben|n|letter; writing|Wir haben Ihr **Schreiben** erhalten.|We've received your letter.|
 der Schreibtisch|n|desk|Das Buch liegt auf dem **Schreibtisch**.|The book is on the desk.|
 die Schrift|n|writing, script; font|Ich kann deine **Schrift** nicht lesen.|I can't read your writing.|
@@ -115,6 +119,7 @@ die Rechtschreibung|n|spelling|Achte auf die **Rechtschreibung**!|Mind your spel
 der Kugelschreiber|n|ballpoint pen|Hast du einen **Kugelschreiber**?|Do you have a pen?|🖊️
 # root=lesen | theme=Educación y conocimiento
 lesen|v|to read|Ich **lese** gern Krimis.|I like reading crime novels.|📖
+ablesen|v|to read (off)|Er **liest** den Zählerstand **ab**.|He reads the meter.|
 die Vorlesung|n|lecture|Die **Vorlesung** beginnt um zehn.|The lecture starts at ten.|
 vorlesen|v|to read aloud|Papa **liest** uns eine Geschichte **vor**.|Dad reads us a story.|
 der Leser|n|reader|Die **Leser** lieben das Buch.|Readers love the book.|
@@ -135,6 +140,7 @@ unsterblich|adj|immortal|Er hat sich **unsterblich** verliebt.|He fell madly in 
 versterben|v|to pass away|Sie ist im Alter von 90 Jahren **verstorben**.|She passed away at the age of 90.|
 # root=wenden | theme=Acciones cotidianas
 wenden|v|to turn; (sich) to turn to|Bitte **wenden** Sie sich an die Information.|Please contact the information desk.|
+zuwenden|v|to turn towards|Sie **wandte** sich dem Kind **zu**.|She turned to the child.|
 verwenden|v|to use|Welches Programm **verwendest** du?|Which program do you use?|
 die Verwendung|n|use|Die **Verwendung** ist einfach.|It's easy to use.|
 anwenden|v|to apply, to use|Wie **wendet** man diese Regel **an**?|How do you apply this rule?|

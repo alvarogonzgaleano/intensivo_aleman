@@ -24,6 +24,7 @@ beurteilen|v|to assess, to judge|Das kann ich nicht **beurteilen**.|I can't judg
 die Beurteilung|n|assessment, evaluation|Die **Beurteilung** fiel gut aus.|The assessment was good.|
 die Abteilung|n|department|Sie arbeitet in der **Abteilung** für Marketing.|She works in the marketing department.|
 mitteilen|v|to inform, to notify|Bitte **teilen** Sie uns Ihre Adresse **mit**.|Please let us know your address.|
+übermitteln|v|to transmit, to convey|Die Daten werden verschlüsselt **übermittelt**.|The data is transmitted in encrypted form.|
 die Mitteilung|n|message, notice|Wir haben eine **Mitteilung** von der Bank erhalten.|We received a notice from the bank.|
 erteilen|v|to give, to grant|Der Lehrer **erteilt** Unterricht in Mathe.|The teacher gives maths lessons.|
 der Großteil|n|large part, majority|Der **Großteil** der Gäste kam aus Spanien.|Most of the guests came from Spain.|
@@ -99,6 +100,8 @@ die Alternative|n|alternative|Es gibt keine **Alternative**.|There is no alterna
 alternativ|adj|alternative|Er sucht **alternative** Wege.|He's looking for alternative ways.|
 # root=ziehen | theme=Movimiento y viajes
 ziehen|v|to pull; to move (house)|**Zieh** an der Tür, nicht drücken!|Pull the door, don't push!|
+heranziehen|v|to consult, to draw on|Wir müssen einen Experten **heranziehen**.|We need to consult an expert.|
+aufziehen|v|to bring up; to wind up|Sie hat drei Kinder allein **aufgezogen**.|She brought up three children on her own.|
 überziehen|v|to put on; to overdraw|Ich habe mein Konto **überzogen**.|I've overdrawn my account.|
 unterziehen|v|to subject (to)|Er musste sich einer Operation **unterziehen**.|He had to undergo an operation.|
 der Einzug|n|moving in; entry|Der **Einzug** ist am Montag.|Moving in is on Monday.|

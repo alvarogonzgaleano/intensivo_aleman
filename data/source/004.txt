@@ -43,6 +43,7 @@ eher|adv|rather; earlier, sooner|Ich trinke **eher** Tee als Kaffee.|I'd rather 
 ehemalig|adj|former|Er ist mein **ehemaliger** Lehrer.|He's my former teacher.|
 # root=sehen | theme=Pensamiento y percepción
 sehen|v|to see|Ich kann ohne Brille nichts **sehen**.|I can't see anything without glasses.|👀
+absehbar|adj|foreseeable|Ein Ende ist nicht **absehbar**.|No end is in sight.|
 ansehen|v|to look at; to watch|Wollen wir uns den Film **ansehen**?|Shall we watch the film?|
 das Ansehen|n|reputation, prestige|Der Skandal schadete seinem **Ansehen**.|The scandal damaged his reputation.|
 angesehen|adj|respected, reputable|Sie ist eine **angesehene** Ärztin.|She is a respected doctor.|
@@ -73,6 +74,9 @@ umsehen|v|(sich) to look around|Ich **sehe** mich nur ein bisschen **um**.|I'm j
 die Sehenswürdigkeit|n|sight, place of interest|Das Tor ist die bekannteste **Sehenswürdigkeit** der Stadt.|The gate is the best-known sight in the city.|🏛️
 sehenswert|adj|worth seeing|Die Ausstellung ist sehr **sehenswert**.|The exhibition is well worth seeing.|
 die Sicht|n|view, visibility; point of view|Bei Nebel ist die **Sicht** schlecht.|Visibility is poor in fog.|🌫️
+besichtigen|v|to visit, to view|Wir **besichtigen** das Schloss.|We're visiting the castle.|
+die Besichtigung|n|visit, viewing|Die **Besichtigung** der Wohnung ist morgen.|The flat viewing is tomorrow.|
+die Sichtweise|n|point of view|Das ist eine interessante **Sichtweise**.|That's an interesting point of view.|
 sichtbar|adj|visible|Die Narbe ist kaum **sichtbar**.|The scar is barely visible.|
 unsichtbar|adj|invisible|Der Mann im Film war **unsichtbar**.|The man in the film was invisible.|👻
 die Ansicht|n|view, opinion|Meiner **Ansicht** nach ist das falsch.|In my opinion that's wrong.|
@@ -126,6 +130,8 @@ die Vorhersage|n|forecast, prediction|Die **Vorhersage** für das Wochenende ist
 unsagbar|adj|unspeakable, indescribable|Sie war **unsagbar** glücklich.|She was indescribably happy.|
 # root=Zeit | theme=Tiempo y calendario
 die Zeit|n|time|Ich habe heute keine **Zeit**.|I don't have time today.|⏰
+die Auszeit|n|time out, break|Ich brauche eine **Auszeit**.|I need a break.|
+die Schulzeit|n|school days|In meiner **Schulzeit** war ich schüchtern.|I was shy in my school days.|
 gleichzeitig|adj|simultaneous, at the same time|Ich kann nicht **gleichzeitig** reden und schreiben.|I can't talk and write at the same time.|
 derzeit|adv|currently, at present|**Derzeit** ist er im Urlaub.|He is currently on holiday.|
 derzeitig|adj|current, present|Die **derzeitige** Lage ist schwierig.|The current situation is difficult.|

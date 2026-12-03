@@ -1,6 +1,8 @@
 #- Berlin, ins, Sachsen, Niedersachsen, sächsisch, Liechtenstein, Rechter, Gerechter, Junges, Besonderes, Laufen, plätzen, Camp, Fingerna, Verhungern, bürgern, Beliebt, Geliebter, schmeissen
 # root=Arbeit | theme=Trabajo y economía
 die Arbeit|n|work, job|Ich fahre mit dem Rad zur **Arbeit**.|I cycle to work.|💼
+die Mitarbeit|n|cooperation, collaboration|Vielen Dank für Ihre **Mitarbeit**.|Thank you for your cooperation.|
+der Arbeitstag|n|working day|Das war ein langer **Arbeitstag**.|That was a long working day.|
 arbeiten|v|to work|Sie **arbeitet** als Krankenschwester.|She works as a nurse.|
 der Mitarbeiter|n|employee, colleague|Die Firma hat 50 **Mitarbeiter**.|The company has 50 employees.|
 die Mitarbeiterin|n|(female) employee, colleague|Meine **Mitarbeiterin** ist im Urlaub.|My colleague is on holiday.|
@@ -73,6 +75,7 @@ naheliegend|adj|obvious|Die Lösung ist **naheliegend**.|The solution is obvious
 beinahe|adv|almost, nearly|Ich hätte **beinahe** den Zug verpasst.|I nearly missed the train.|
 # root=sicher | theme=Sociedad, política y ley
 sicher|adj|safe; sure, certain|Bist du dir **sicher**?|Are you sure?|🔒
+absichern|v|to safeguard, to secure|Wir müssen uns finanziell **absichern**.|We need to protect ourselves financially.|
 die Sicherheit|n|safety, security|Ihre **Sicherheit** ist uns wichtig.|Your safety is important to us.|
 sicherlich|adv|certainly, surely|Das ist **sicherlich** richtig.|That's certainly right.|
 sichern|v|to secure, to save (data)|Vergiss nicht, die Datei zu **sichern**.|Don't forget to save the file.|💾
@@ -99,6 +102,7 @@ der Geldautomat|n|cash machine, ATM|Wo ist der nächste **Geldautomat**?|Where's
 die Geldanlage|n|investment|Gold gilt als sichere **Geldanlage**.|Gold is considered a safe investment.|
 # root=kennen | theme=Pensamiento y percepción
 kennen|v|to know (be acquainted with)|**Kennst** du diesen Mann?|Do you know this man?|
+auskennen|v|(sich) to know one's way around|Kennst du dich hier **aus**?|Do you know your way around here?|
 kennenlernen|v|to get to know, to meet|Wir haben uns im Urlaub **kennengelernt**.|We met on holiday.|
 bekannt|adj|well-known; familiar|Der Sänger ist sehr **bekannt**.|The singer is very well known.|
 der Bekannte|n|acquaintance|Er ist ein **Bekannter** von mir.|He's an acquaintance of mine.|
@@ -125,6 +129,7 @@ das Kennwort|n|password|Bitte geben Sie Ihr **Kennwort** ein.|Please enter your 
 solcher|pron|such|Mit **solchen** Leuten rede ich nicht.|I don't talk to people like that.|
 # root=setzen | theme=Acciones cotidianas
 setzen|v|to put, to set; (sich) to sit down|Bitte **setzen** Sie sich!|Please sit down!|🪑
+der Vorgesetzte|n|superior, boss|Er ist mein **Vorgesetzter**.|He's my superior.|
 aufsetzen|v|to put on; to draft|**Setz** deine Mütze **auf**!|Put your hat on!|
 ansetzen|v|to schedule; to start|Der Termin wurde für Montag **angesetzt**.|The appointment was scheduled for Monday.|
 einsetzen|v|to use, to deploy; (sich) to stand up for|Er **setzt** sich für den Umweltschutz **ein**.|He campaigns for environmental protection.|

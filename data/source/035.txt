@@ -350,6 +350,7 @@ verwandeln|v|to transform, to convert|Er hat den Elfmeter **verwandelt**.|He con
 die Verwandlung|n|transformation|Die **Verwandlung** war erstaunlich.|The transformation was astonishing.|
 der Klimawandel|n|climate change|Der **Klimawandel** ist real.|Climate change is real.|🌡️
 wandern|v|to hike|Wir **wandern** in den Bergen.|We hike in the mountains.|🥾
+der Wanderer|n|hiker|Die **Wanderer** machen eine Pause.|The hikers take a break.|
 die Wanderung|n|hike|Die **Wanderung** dauert vier Stunden.|The hike takes four hours.|
 auswandern|v|to emigrate|Sie sind nach Kanada **ausgewandert**.|They emigrated to Canada.|
 einwandern|v|to immigrate|Viele Menschen **wandern** nach Deutschland **ein**.|Many people immigrate to Germany.|

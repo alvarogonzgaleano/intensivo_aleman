@@ -42,6 +42,8 @@ die Vertretung|n|representation; replacement|Frau Meyer ist heute die **Vertretu
 übertreten|v|to break (a rule)|Er hat das Gesetz **übertreten**.|He broke the law.|
 # root=reisen | theme=Movimiento y viajes
 reisen|v|to travel|Ich **reise** gern.|I like travelling.|✈️
+einreisen|v|to enter (a country)|Er ist mit einem Visum **eingereist**.|He entered the country on a visa.|
+die Einreise|n|entry|Bei der **Einreise** braucht man einen Pass.|You need a passport on entry.|
 die Reise|n|trip, journey|Gute **Reise**!|Have a good trip!|
 der Reisende|n|traveller|Die **Reisenden** warten am Gleis.|The travellers are waiting on the platform.|
 die Abreise|n|departure|Am Tag der **Abreise** regnete es.|It rained on the day of departure.|

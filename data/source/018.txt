@@ -1,6 +1,7 @@
 #- stunden, U, EU, international, hoffenheim, Holding, Wedding, Trading, Offenbach, scheissegal, besoffen, Partikel, Wählen, Erzählen, gewählt, fotografiert, entsorgt, gewünscht, München, Münchner, Schreiben, Inform
 # root=voll | theme=Números y cantidades
 voll|adj|full|Das Glas ist **voll**.|The glass is full.|🥛
+die Fülle|n|abundance, wealth|Es gibt eine **Fülle** an Informationen.|There's a wealth of information.|
 völlig|adv|completely|Ich bin **völlig** fertig.|I'm completely exhausted.|
 voller|adj|full of|Der Garten ist **voller** Blumen.|The garden is full of flowers.|
 vollziehen|v|to carry out; (sich) to take place|Der Wandel **vollzieht** sich langsam.|The change is taking place slowly.|
@@ -60,6 +61,7 @@ die Presse|n|press|Die **Presse** berichtet über den Skandal.|The press is repo
 pressen|v|to press, to squeeze|Sie **presst** frischen Orangensaft.|She's squeezing fresh orange juice.|
 der Druck|n|pressure; print|Ich stehe unter großem **Druck**.|I'm under a lot of pressure.|
 drücken|v|to press, to push|**Drücken** Sie den grünen Knopf.|Press the green button.|
+der Nachdruck|n|emphasis; reprint|Er betonte es mit **Nachdruck**.|He stressed it emphatically.|
 eindrücken|v|to dent, to press in|Jemand hat die Tür **eingedrückt**.|Someone pushed the door in.|
 der Eindruck|n|impression|Er macht einen guten **Eindruck**.|He makes a good impression.|
 beeindrucken|v|to impress|Die Stadt hat mich sehr **beeindruckt**.|The city really impressed me.|
@@ -69,6 +71,7 @@ der Ausdruck|n|expression; printout|Das ist ein umgangssprachlicher **Ausdruck**
 ausdrücken|v|to express|Ich weiß nicht, wie ich das **ausdrücken** soll.|I don't know how to express this.|
 ausdrücklich|adj|explicit, expressly|Ich habe es dir **ausdrücklich** gesagt.|I told you explicitly.|
 drucken|v|to print|Kannst du das Dokument **drucken**?|Can you print the document?|🖨️
+ausdrucken|v|to print out|Kannst du das bitte **ausdrucken**?|Can you print that out, please?|
 der Drucker|n|printer|Der **Drucker** hat kein Papier mehr.|The printer is out of paper.|
 unterdrücken|v|to suppress, to oppress|Das Volk wurde **unterdrückt**.|The people were oppressed.|
 # root=Adresse | theme=Comunicación y lenguaje

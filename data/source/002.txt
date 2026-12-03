@@ -80,6 +80,8 @@ gegeben|adj|given|Unter den **gegebenen** Umständen ist das okay.|Under the giv
 gegebenenfalls|adv|if necessary, if applicable|**Gegebenenfalls** rufen wir Sie an.|If necessary we'll call you.|
 die Gegebenheit|n|condition, circumstance|Wir müssen uns den örtlichen **Gegebenheiten** anpassen.|We have to adapt to local conditions.|
 die Gabe|n|gift, talent; dose|Sie hat die **Gabe**, Menschen zu beruhigen.|She has the gift of calming people.|🎁
+begabt|adj|talented, gifted|Sie ist sehr **begabt**.|She's very talented.|
+die Begabung|n|talent, gift|Er hat eine **Begabung** für Musik.|He has a gift for music.|
 der Arbeitgeber|n|employer|Mein **Arbeitgeber** zahlt das Ticket.|My employer pays for the ticket.|
 der Gastgeber|n|host|Der **Gastgeber** begrüßte alle Gäste.|The host welcomed all the guests.|
 der Ratgeber|n|adviser; guidebook|Ich habe einen **Ratgeber** zum Thema Garten gekauft.|I bought a guidebook on gardening.|📘
@@ -118,6 +120,7 @@ das Geschäftsjahr|n|financial year|Das **Geschäftsjahr** endet im März.|The f
 das Neujahr|n|New Year's Day|An **Neujahr** sind alle Geschäfte zu.|All the shops are closed on New Year's Day.|🎆
 # root=kommen | theme=Movimiento y viajes
 kommen|v|to come|Wann **kommst** du nach Hause?|When are you coming home?|🚶
+herkömmlich|adj|conventional|Das ist günstiger als die **herkömmliche** Methode.|That's cheaper than the conventional method.|
 bekommen|v|to get, to receive|Ich habe einen Brief **bekommen**.|I received a letter.|📬
 ankommen|v|to arrive; (auf etwas) to depend on|Wann **kommt** der Zug in Berlin **an**?|When does the train arrive in Berlin?|
 die Ankunft|n|arrival|Die **Ankunft** ist um 14 Uhr geplant.|Arrival is scheduled for 2 p.m.|🛬

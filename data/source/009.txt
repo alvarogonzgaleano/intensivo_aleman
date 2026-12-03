@@ -40,6 +40,7 @@ das Ereignis|n|event, occurrence|Die Hochzeit war ein großes **Ereignis**.|The 
 aneignen|v|(sich) to acquire, to appropriate|Er hat sich viel Wissen **angeeignet**.|He acquired a lot of knowledge.|
 # root=steigen | theme=Movimiento y viajes
 steigen|v|to climb; to rise|Die Preise **steigen** jedes Jahr.|Prices rise every year.|📈
+ansteigen|v|to rise|Die Temperaturen **steigen** weiter **an**.|Temperatures continue to rise.|
 einsteigen|v|to get in/on (vehicle)|Bitte **steigen** Sie jetzt **ein**!|Please get on now!|
 aussteigen|v|to get out/off|Wir müssen an der nächsten Haltestelle **aussteigen**.|We have to get off at the next stop.|
 umsteigen|v|to change (trains etc.)|In Frankfurt müssen Sie **umsteigen**.|You have to change in Frankfurt.|🔁
@@ -67,6 +68,7 @@ die Neigung|n|inclination, tendency; slope|Sie hat eine **Neigung** zur Kunst.|S
 abgeneigt|adj|averse, disinclined|Ich bin einem Bier nicht **abgeneigt**.|I wouldn't say no to a beer.|
 # root=recht | theme=Sociedad, política y ley
 das Recht|n|right; law|Jeder hat das **Recht** auf Bildung.|Everyone has the right to education.|⚖️
+die Gesetzgebung|n|legislation|Die **Gesetzgebung** ist Sache des Parlaments.|Legislation is a matter for parliament.|
 die Menschenrechte|n|human rights|Die **Menschenrechte** gelten für alle.|Human rights apply to everyone.|
 recht|adj|right; quite|Du hast **recht**.|You're right.|
 rechts|adv|(on the) right|Biegen Sie an der Ampel **rechts** ab.|Turn right at the traffic lights.|➡️
@@ -168,6 +170,7 @@ aufwecken|v|to wake up (someone)|Sei leise, du **weckst** das Baby **auf**!|Be q
 der Wecker|n|alarm clock|Mein **Wecker** klingelt um sechs.|My alarm goes off at six.|⏰
 # root=Ende | theme=Tiempo y calendario
 das Ende|n|end|Am **Ende** des Films weinte ich.|I cried at the end of the film.|🔚
+die Beendigung|n|termination, ending|Nach **Beendigung** des Studiums zog er um.|After finishing his studies he moved.|
 enden|v|to end|Der Kurs **endet** im Juni.|The course ends in June.|
 beenden|v|to finish, to end|Ich habe mein Studium **beendet**.|I've finished my studies.|
 das Wochenende|n|weekend|Was machst du am **Wochenende**?|What are you doing at the weekend?|

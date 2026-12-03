@@ -158,7 +158,9 @@ das Model|n|(fashion) model|Sie arbeitet als **Model**.|She works as a model.|
 # root=ordnen | theme=Casa y hogar
 die Ordnung|n|order, tidiness|Alles in **Ordnung**?|Everything all right?|
 ordnen|v|to order, to arrange|Ich **ordne** meine Papiere.|I'm putting my papers in order.|
+unterordnen|v|to subordinate|Er **ordnet** sich nicht gern **unter**.|He doesn't like to subordinate himself.|
 ordentlich|adj|tidy, proper|Sein Zimmer ist immer **ordentlich**.|His room is always tidy.|
+unordentlich|adj|untidy|Sein Zimmer ist sehr **unordentlich**.|His room is very untidy.|
 der Ordner|n|folder, file|Die Dokumente sind im **Ordner**.|The documents are in the folder.|📁
 die Unordnung|n|mess, disorder|Entschuldigen Sie die **Unordnung**.|Excuse the mess.|
 anordnen|v|to arrange; to order|Der Arzt hat Bettruhe **angeordnet**.|The doctor ordered bed rest.|

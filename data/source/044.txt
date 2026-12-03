@@ -384,6 +384,7 @@ winzig|adj|tiny|Das Zimmer ist **winzig**.|The room is tiny.|
 das Eishockey|n|ice hockey|Er spielt **Eishockey**.|He plays ice hockey.|🏒
 # root=Kurve | theme=Movimiento y viajes
 die Kurve|n|bend, curve|Fahr langsam in der **Kurve**!|Drive slowly round the bend!|
+kurven|v|to drive around|Wir sind durch die ganze Stadt **gekurvt**.|We drove all around town.|
 # root=Quote | theme=Números y cantidades
 die Quote|n|rate, quota; ratings|Die **Quote** der Sendung ist gut.|The programme's ratings are good.|
 # root=Segen | theme=Arte, cultura y ocio
