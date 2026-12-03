@@ -1,0 +1,741 @@
+# Day 15 usage notes
+@ allein
+u: Adjective/adverb "alone, on one's own; by itself"; also "alone, only" (Allein der Gedanke ... = the mere thought ...). Not "lonely" (= einsam).
+e: Allein der Gedanke macht mir Angst. | The mere thought scares me.
+e: Lass mich allein! | Leave me alone!
+@ alleine
+u: Adverb "alone, by oneself" (colloquial variant of allein).
+e: Das Kind kann schon alleine laufen. | The child can already walk by itself.
+e: Ich will nicht alleine essen. | I don't want to eat alone.
+@ alleinig
+u: Adjective "sole, exclusive" (only before nouns).
+e: Sie trägt die alleinige Verantwortung. | She bears sole responsibility.
+e: Das ist der alleinige Grund. | That's the only reason.
+@ alleinerziehend
+u: Adjective "single (parent)"; der/die Alleinerziehende = single parent.
+e: Alleinerziehende brauchen mehr Unterstützung. | Single parents need more support.
+e: Er ist alleinerziehender Vater von zwei Kindern. | He's a single father of two.
+@ nacht
+u: Feminine noun "night" (plural Nächte). "In der Nacht" = at night; "heute Nacht" = tonight / last night; "über Nacht" = overnight.
+e: Heute Nacht habe ich schlecht geschlafen. | I slept badly last night.
+e: Er wurde über Nacht berühmt. | He became famous overnight.
+@ nachts
+u: Adverb "at night, during the night".
+e: Um zwei Uhr nachts klingelte das Telefon. | The phone rang at two in the morning.
+e: Nachts arbeitet er als Taxifahrer. | At night he works as a taxi driver.
+@ mitternacht
+u: Feminine noun "midnight" (usually without article: um Mitternacht).
+e: Nach Mitternacht fahren keine Busse mehr. | No buses run after midnight.
+e: Es ist schon nach Mitternacht. | It's already past midnight.
+@ uebernachten
+u: Inseparable verb "to stay overnight, to spend the night".
+e: Du kannst bei uns übernachten. | You can stay the night with us.
+e: Wir haben im Zelt übernachtet. | We spent the night in a tent.
+@ uebernachtung
+u: Feminine noun "overnight stay". "Übernachtung mit Frühstück" = bed and breakfast.
+e: Der Preis gilt für Übernachtung mit Frühstück. | The price is for bed and breakfast.
+e: Die Stadt zählt eine Million Übernachtungen im Jahr. | The city records a million overnight stays a year.
+@ weihnachten
+u: Neuter noun (usually without article) "Christmas". "An/zu Weihnachten" = at Christmas; Heiligabend (24 Dec) is the main day of celebration in Germany.
+e: Zu Weihnachten fahren wir zu meinen Eltern. | We're going to my parents' for Christmas.
+e: Was wünschst du dir zu Weihnachten? | What do you want for Christmas?
+@ weihnachtlich
+u: Adjective "Christmassy, festive".
+e: Es riecht weihnachtlich nach Zimt. | It smells Christmassy, of cinnamon.
+e: In der Wohnung herrscht weihnachtliche Stimmung. | There's a festive atmosphere in the flat.
+@ weihnachtsbaum
+u: Masculine noun "Christmas tree" (= Tannenbaum, Christbaum).
+e: Wir schmücken den Weihnachtsbaum am 24. | We decorate the Christmas tree on the 24th.
+e: Unter dem Weihnachtsbaum liegen Geschenke. | There are presents under the Christmas tree.
+@ naechtlich
+u: Adjective "nocturnal, nightly, night-time".
+e: Wir machten einen nächtlichen Spaziergang. | We went for a night-time walk.
+e: Nächtliche Ruhestörung ist verboten. | Disturbing the peace at night is prohibited.
+@ kaum
+u: Adverb "hardly, barely, scarcely"; "kaum ..., als" / "kaum dass" = no sooner ... than.
+e: Kaum war ich zu Hause, klingelte das Telefon. | No sooner had I got home than the phone rang.
+e: Er hat kaum etwas gegessen. | He hardly ate anything.
+@ genug
+u: Adverb "enough" (after adjectives: alt genug; before or after nouns). "Genug davon!" = enough of that!
+e: Du bist alt genug. | You're old enough.
+e: Jetzt habe ich genug! | I've had enough!
+@ genuegen
+u: Regular verb "to be enough, to suffice; to satisfy (requirements, + dative)".
+e: Ein kurzer Anruf genügt. | A quick call is enough.
+e: Das genügt den Anforderungen nicht. | That doesn't meet the requirements.
+@ genuegend
+u: Adjective/adverb "enough, sufficient(ly)".
+e: Trink genügend Wasser! | Drink enough water!
+e: Es gibt nicht genügend Plätze. | There aren't enough seats.
+@ vergnuegt
+u: Adjective "cheerful, merry, in high spirits".
+e: Er pfiff vergnügt vor sich hin. | He whistled cheerfully to himself.
+e: Die Gäste waren sehr vergnügt. | The guests were in high spirits.
+@ vergnuegen
+u: Neuter noun "pleasure, fun, enjoyment". "Mit Vergnügen" = with pleasure; "Viel Vergnügen!" = have fun!
+e: Mit dem größten Vergnügen! | With the greatest pleasure!
+e: Er liest nur zum Vergnügen. | He only reads for pleasure.
+@ voll
+u: Adjective "full (mit/von = of)"; colloquially "drunk"; adverb (slang) "totally". "Voll und ganz" = completely.
+e: Ich stimme dir voll und ganz zu. | I completely agree with you.
+e: Der Film war voll gut. | The film was totally great.
+@ unvollstaendig
+u: Adjective "incomplete".
+e: Ihr Antrag ist unvollständig. | Your application is incomplete.
+e: Die Angaben sind unvollständig. | The information is incomplete.
+@ fuelle
+u: Feminine noun "abundance, wealth, plenty; fullness".
+e: Der Markt bietet eine Fülle von Obst. | The market offers an abundance of fruit.
+e: Sie hat Haare in Hülle und Fülle. | She has an abundance of hair.
+@ voellig
+u: Adverb/adjective "completely, totally, entirely".
+e: Das ist völlig egal. | It doesn't matter at all.
+e: Du hast völlig recht. | You're absolutely right.
+@ voller
+u: Indeclinable adjective "full of" (followed directly by a noun without article).
+e: Das Zimmer war voller Rauch. | The room was full of smoke.
+e: Er ist voller Energie. | He's full of energy.
+@ vollziehen
+u: Inseparable irregular verb "to carry out, to execute, to perform (formal)"; sich vollziehen = to take place.
+e: Die Trauung wurde im Rathaus vollzogen. | The marriage ceremony was performed at the town hall.
+e: Das Urteil wurde vollzogen. | The sentence was carried out.
+@ nachvollziehen
+u: Separable irregular verb "to understand, to comprehend, to follow (someone's reasoning)".
+e: Das kann ich gut nachvollziehen. | I can understand that well.
+e: Seine Argumente sind schwer nachzuvollziehen. | His arguments are hard to follow.
+@ nachvollziehbar
+u: Adjective "understandable, comprehensible".
+e: Die Entscheidung ist für mich nicht nachvollziehbar. | I can't understand the decision.
+e: Das ist eine nachvollziehbare Reaktion. | That's an understandable reaction.
+@ vollzeit
+u: Feminine noun "full-time (work)". "In Vollzeit arbeiten" = to work full-time.
+e: Nach der Elternzeit arbeitet er wieder Vollzeit. | After parental leave he's working full-time again.
+e: Die Stelle ist eine Vollzeitstelle. | It's a full-time position.
+@ vollmond
+u: Masculine noun "full moon".
+e: Bei Vollmond schlafe ich schlecht. | I sleep badly when there's a full moon.
+e: Der Vollmond leuchtet über dem See. | The full moon shines over the lake.
+@ sinnvoll
+u: Adjective "sensible, meaningful, worthwhile".
+e: Es ist sinnvoll, früh zu buchen. | It makes sense to book early.
+e: Sie sucht eine sinnvolle Arbeit. | She's looking for meaningful work.
+@ wertvoll
+u: Adjective "valuable, precious".
+e: Danke für deine wertvollen Tipps. | Thanks for your valuable tips.
+e: Zeit ist wertvoll. | Time is precious.
+@ wundervoll
+u: Adjective "wonderful, marvellous" (= wunderbar).
+e: Das Konzert war wundervoll. | The concert was wonderful.
+e: Sie hat eine wundervolle Stimme. | She has a wonderful voice.
+@ eindrucksvoll
+u: Adjective "impressive".
+e: Der Blick vom Turm ist eindrucksvoll. | The view from the tower is impressive.
+e: Sie hat eindrucksvoll gezeigt, was sie kann. | She showed impressively what she can do.
+@ geheimnisvoll
+u: Adjective "mysterious".
+e: Ein geheimnisvoller Fremder kam ins Dorf. | A mysterious stranger came to the village.
+e: Das ist eine geheimnisvolle Geschichte. | That's a mysterious story.
+@ vollmacht
+u: Feminine noun "power of attorney, authorisation".
+e: Ohne Vollmacht kann ich das Paket nicht abholen. | I can't collect the parcel without authorisation.
+e: Sie hat ihrem Sohn eine Vollmacht erteilt. | She gave her son power of attorney.
+@ fuellen
+u: Regular verb "to fill; to stuff (food)"; sich füllen = to fill up.
+e: Der Saal füllte sich schnell. | The hall filled up quickly.
+e: Die Paprika werden mit Reis gefüllt. | The peppers are stuffed with rice.
+@ ausfuellen
+u: Separable verb "to fill in/out (form); to fill (time, role); to fulfil (someone)".
+e: Der Job füllt mich nicht aus. | The job doesn't fulfil me.
+e: Hast du den Fragebogen ausgefüllt? | Have you filled in the questionnaire?
+@ erfuellen
+u: Inseparable verb "to fulfil, to meet (requirements); to fill (with feelings)"; sich erfüllen = to come true.
+e: Mein Wunsch hat sich erfüllt. | My wish came true.
+e: Er erfüllt alle Voraussetzungen. | He meets all the requirements.
+@ erfuellung
+u: Feminine noun "fulfilment, realisation". "In Erfüllung gehen" = to come true.
+e: Ihr Traum ging in Erfüllung. | Her dream came true.
+e: Er findet Erfüllung in seiner Arbeit. | He finds fulfilment in his work.
+@ schule
+u: Feminine noun "school". "In die/zur Schule gehen" = to go to school; "in der Schule" = at school; "Schule machen" = to set a precedent.
+e: Was habt ihr heute in der Schule gemacht? | What did you do at school today?
+e: Das Beispiel macht Schule. | The example is catching on.
+@ schulen
+u: Regular verb "to train, to school".
+e: Das Personal ist gut geschult. | The staff are well trained.
+e: Er hat sein Gehör geschult. | He has trained his ear.
+@ schulung
+u: Feminine noun "training (course)".
+e: Die Schulung findet online statt. | The training takes place online.
+e: Alle neuen Mitarbeiter bekommen eine Schulung. | All new employees get training.
+@ schueler
+u: Masculine noun "pupil, schoolboy, student (at school)" (feminine Schülerin). University students are Studenten.
+e: Die Schüler haben heute frei. | The pupils have the day off today.
+e: Er war ein schlechter Schüler. | He was a poor pupil.
+@ mitschueler
+u: Masculine noun "classmate, fellow pupil".
+e: Ich treffe mich mit alten Mitschülern. | I'm meeting up with old classmates.
+e: Sie hilft ihren Mitschülern bei Mathe. | She helps her classmates with maths.
+@ schuelerin
+u: Feminine noun "(female) pupil, schoolgirl".
+e: Die Schülerin hat einen Preis gewonnen. | The schoolgirl won a prize.
+e: Sie war meine beste Schülerin. | She was my best pupil.
+@ schulisch
+u: Adjective "school, academic (relating to school)".
+e: Er hat schulische Probleme. | He has problems at school.
+e: Die schulische Ausbildung dauert drei Jahre. | The school-based training takes three years.
+@ realschule
+u: Feminine noun "Realschule" (German secondary school, years 5–10, between Hauptschule and Gymnasium).
+e: Nach der Realschule macht er eine Ausbildung. | After Realschule he's doing an apprenticeship.
+e: Die Realschule endet mit der mittleren Reife. | Realschule ends with the intermediate school certificate.
+@ schulkind
+u: Neuter noun "schoolchild".
+e: Unser Sohn ist jetzt ein Schulkind. | Our son is now a schoolchild.
+e: Morgens sind viele Schulkinder im Bus. | There are lots of schoolchildren on the bus in the mornings.
+@ musikschule
+u: Feminine noun "music school".
+e: Die Musikschule bietet Gitarrenkurse an. | The music school offers guitar lessons.
+e: Er unterrichtet an der Musikschule. | He teaches at the music school.
+@ ideal
+u: Adjective "ideal, perfect".
+e: Das ist der ideale Ort für ein Picknick. | It's the perfect spot for a picnic.
+e: In einer idealen Welt gäbe es keinen Krieg. | In an ideal world there would be no war.
+@ ideal-noun
+u: Neuter noun "ideal".
+e: Sie entspricht nicht dem Schönheitsideal. | She doesn't conform to the ideal of beauty.
+e: Er hat seine Ideale verraten. | He betrayed his ideals.
+@ idealerweise
+u: Adverb "ideally".
+e: Idealerweise haben Sie Erfahrung im Verkauf. | Ideally you'll have sales experience.
+e: Das Fleisch ruht idealerweise zehn Minuten. | Ideally the meat should rest for ten minutes.
+@ idealfall
+u: Masculine noun "ideal case". "Im Idealfall" = ideally.
+e: Im Idealfall ist alles bis Mai fertig. | Ideally everything will be finished by May.
+e: Das ist nicht der Idealfall. | That's not ideal.
+@ idee
+u: Feminine noun "idea". "Keine Idee" (colloquially) = no idea (better: keine Ahnung); "eine Idee" = a touch, a bit.
+e: Wer hatte die Idee? | Whose idea was it?
+e: Die Suppe braucht eine Idee mehr Salz. | The soup needs a touch more salt.
+@ leiden
+u: Irregular verb (litt, gelitten) "to suffer (an + dative = from an illness; unter + dative = from a situation)"; "jemanden (nicht) leiden können" = to (not) be able to stand someone.
+e: Sie leidet an Migräne. | She suffers from migraines.
+e: Er leidet unter dem Stress. | He's suffering from the stress.
+@ leiden-noun
+u: Neuter noun "suffering; ailment, illness".
+e: Er hat ein chronisches Leiden. | He has a chronic illness.
+e: Das Leiden der Tiere muss aufhören. | The animals' suffering must stop.
+@ leid
+u: Neuter noun "suffering, grief, sorrow"; adjective "leid sein/tun": "Es tut mir leid" = I'm sorry; "etwas leid sein" = to be fed up with.
+e: Ich bin es leid, immer zu warten. | I'm fed up with always waiting.
+e: Er tut mir leid. | I feel sorry for him.
+@ erleiden
+u: Inseparable irregular verb "to suffer (damage, loss, injury)".
+e: Die Firma hat große Verluste erlitten. | The company suffered heavy losses.
+e: Sie erlitt einen Schock. | She suffered a shock.
+@ mitleid
+u: Neuter noun "pity, compassion, sympathy" (mit + dative).
+e: Ich brauche kein Mitleid. | I don't need pity.
+e: Aus Mitleid gab sie ihm Geld. | She gave him money out of pity.
+@ leidenschaft
+u: Feminine noun "passion".
+e: Er kocht mit Leidenschaft. | He cooks with passion.
+e: Ihre Leidenschaft ist das Reisen. | Her passion is travelling.
+@ leidenschaftlich
+u: Adjective/adverb "passionate(ly)".
+e: Sie küssten sich leidenschaftlich. | They kissed passionately.
+e: Er ist ein leidenschaftlicher Fußballfan. | He's a passionate football fan.
+@ leider
+u: Adverb "unfortunately, I'm afraid".
+e: Leider ist der Chef nicht da. | Unfortunately the boss isn't here.
+e: Hast du Zeit? – Leider nicht. | Have you got time? – I'm afraid not.
+@ beleidigen
+u: Inseparable verb "to insult, to offend".
+e: Ich wollte dich nicht beleidigen. | I didn't mean to offend you.
+e: Er hat den Schiedsrichter beleidigt. | He insulted the referee.
+@ beleidigt
+u: Adjective "offended, insulted, hurt"; "die beleidigte Leberwurst spielen" = to sulk.
+e: Sei doch nicht gleich beleidigt! | Don't take offence so quickly!
+e: Er spielt die beleidigte Leberwurst. | He's sulking.
+@ beleidigung
+u: Feminine noun "insult, offence; defamation (legal)".
+e: Er wurde wegen Beleidigung angezeigt. | He was reported for defamation.
+e: Das Essen ist eine Beleidigung für jeden Koch. | The food is an insult to any chef.
+@ aktion
+u: Feminine noun "campaign, action, operation; special offer (in shops)".
+e: Im Supermarkt ist Kaffee in Aktion. | Coffee is on special offer at the supermarket.
+e: Die Aktion sammelt Geld für Kinder. | The campaign is raising money for children.
+@ reaktion
+u: Feminine noun "reaction, response" (auf + accusative).
+e: Die Reaktion auf den Film war positiv. | The reaction to the film was positive.
+e: Er hat eine allergische Reaktion. | He's having an allergic reaction.
+@ reagieren
+u: Regular verb "to react, to respond" (auf + accusative).
+e: Sie hat nicht auf meine Mail reagiert. | She didn't respond to my email.
+e: Er reagiert allergisch auf Nüsse. | He's allergic to nuts.
+@ fraktion
+u: Feminine noun "parliamentary group (of a party); faction". Not "fraction" in maths (= Bruch).
+e: Die Fraktion hat 80 Abgeordnete. | The parliamentary group has 80 members.
+e: Die Grünen-Fraktion lehnt das Gesetz ab. | The Green parliamentary group rejects the law.
+@ interaktion
+u: Feminine noun "interaction".
+e: Das Spiel lebt von der Interaktion der Spieler. | The game thrives on player interaction.
+e: Die Studie untersucht die Interaktion zwischen Medikamenten. | The study examines drug interactions.
+@ aktionaer
+u: Masculine noun "shareholder, stockholder" (feminine Aktionärin).
+e: Die Aktionäre bekommen eine Dividende. | The shareholders get a dividend.
+e: Er ist der größte Aktionär der Firma. | He's the company's largest shareholder.
+@ aktie
+u: Feminine noun "share, stock". "Seine Aktien steigen" = his stock is rising (also figuratively).
+e: Die Aktie ist um fünf Prozent gefallen. | The share price fell by five percent.
+e: Er hat seine Aktien verkauft. | He sold his shares.
+@ transaktion
+u: Feminine noun "transaction".
+e: Jede Transaktion kostet eine Gebühr. | Every transaction incurs a fee.
+e: Die Bank hat die Transaktion blockiert. | The bank blocked the transaction.
+@ attraktion
+u: Feminine noun "attraction (place, event)".
+e: Das Riesenrad ist eine Attraktion für Kinder. | The Ferris wheel is an attraction for children.
+e: Die Show ist die Attraktion des Abends. | The show is the highlight of the evening.
+@ attraktiv
+u: Adjective "attractive (person, offer, place)".
+e: Er findet sie sehr attraktiv. | He finds her very attractive.
+e: Die Stadt ist für junge Familien attraktiv. | The town is attractive to young families.
+@ aktiv
+u: Adjective/adverb "active(ly)". "Aktiv werden" = to take action.
+e: Er ist im Verein sehr aktiv. | He's very active in the club.
+e: Wir müssen jetzt aktiv werden. | We have to take action now.
+@ aktivitaet
+u: Feminine noun "activity".
+e: Das Hotel bietet viele Aktivitäten für Kinder. | The hotel offers many activities for children.
+e: Die Aktivität des Vulkans nimmt zu. | The volcano's activity is increasing.
+@ aktuell
+u: Adjective "current, topical, up-to-date". False friend: not "actual" (= tatsächlich).
+e: Die Preise sind nicht mehr aktuell. | The prices are out of date.
+e: Aktuell arbeite ich von zu Hause. | Currently I'm working from home.
+@ aktualisieren
+u: Regular verb "to update".
+e: Die Seite wird täglich aktualisiert. | The page is updated daily.
+e: Ich muss mein Handy aktualisieren. | I need to update my phone.
+@ aktualisierung
+u: Feminine noun "update".
+e: Nach der Aktualisierung läuft alles schneller. | After the update everything runs faster.
+e: Eine neue Aktualisierung ist verfügbar. | A new update is available.
+@ tragen
+u: Irregular verb (trug, getragen; trägt) "to carry; to wear; to bear (costs, responsibility)".
+e: Kannst du die Tasche tragen? | Can you carry the bag?
+e: Wer trägt die Kosten? | Who bears the costs?
+@ traeger
+u: Masculine noun "carrier, bearer; sponsor, provider (organisation); strap; beam".
+e: Der Träger des Krankenhauses ist die Kirche. | The hospital is run by the church.
+e: Das Kleid hat dünne Träger. | The dress has thin straps.
+@ beitrag
+u: Masculine noun "contribution; fee, subscription; article, post (media)".
+e: Der Beitrag für den Verein ist 50 Euro im Jahr. | The club membership fee is 50 euros a year.
+e: Ich habe deinen Beitrag auf Facebook gelesen. | I read your post on Facebook.
+@ beitragen
+u: Separable irregular verb "to contribute" (zu + dative).
+e: Sport trägt zur Gesundheit bei. | Sport contributes to good health.
+e: Was kann ich dazu beitragen? | What can I contribute?
+@ auftrag
+u: Masculine noun "order, commission; task, assignment". "Im Auftrag (i. A.)" = on behalf of.
+e: Ich rufe im Auftrag von Frau Klein an. | I'm calling on behalf of Ms Klein.
+e: Er hat den Auftrag, das Projekt zu leiten. | He's been tasked with leading the project.
+@ beauftragte
+u: Noun declined like an adjective "commissioner, representative, officer": der/die Beauftragte, ein Beauftragter.
+e: Die Beauftragte für Gleichstellung berät Mitarbeiter. | The equal opportunities officer advises staff.
+e: Ein Beauftragter der Firma kommt morgen. | A company representative is coming tomorrow.
+@ beauftragen
+u: Inseparable verb "to commission, to instruct, to task (mit = with)".
+e: Er wurde mit der Planung beauftragt. | He was put in charge of the planning.
+e: Wir beauftragen einen Anwalt. | We're instructing a lawyer.
+@ antrag
+u: Masculine noun "application, request; motion (parliament); (marriage) proposal".
+e: Er hat ihr einen Antrag gemacht. | He proposed to her.
+e: Der Antrag wurde abgelehnt. | The application was rejected.
+@ beantragen
+u: Inseparable verb "to apply for, to request (officially)".
+e: Sie hat Elterngeld beantragt. | She applied for parental allowance.
+e: Wo kann man ein Visum beantragen? | Where can you apply for a visa?
+@ betragen
+u: Inseparable irregular verb "to amount to, to come to"; sich betragen = to behave (formal).
+e: Die Miete beträgt 900 Euro warm. | The rent is 900 euros including bills.
+e: Der Abstand beträgt zwei Meter. | The distance is two metres.
+@ betrag
+u: Masculine noun "amount, sum".
+e: Der Betrag wird von Ihrem Konto abgebucht. | The amount will be debited from your account.
+e: Sie hat einen hohen Betrag gespendet. | She donated a large sum.
+@ uebertragen
+u: Inseparable irregular verb "to broadcast; to transfer; to transmit (disease); to translate".
+e: Die Krankheit wird durch Mücken übertragen. | The disease is transmitted by mosquitoes.
+e: Er hat das Haus auf seine Tochter übertragen. | He transferred the house to his daughter.
+@ uebertragung
+u: Feminine noun "broadcast, transmission; transfer".
+e: Die Übertragung von Daten ist sicher. | The data transfer is secure.
+e: Wegen Problemen fiel die Übertragung aus. | The broadcast was cancelled due to problems.
+@ vortrag
+u: Masculine noun "talk, lecture, presentation; recital".
+e: Der Vortrag war sehr interessant. | The talk was very interesting.
+e: Nach dem Vortrag gab es Fragen. | There were questions after the lecture.
+@ vortragen
+u: Separable irregular verb "to present, to recite, to perform; to put forward (argument)".
+e: Sie trug ihre Ideen dem Chef vor. | She presented her ideas to the boss.
+e: Er trägt ein Lied vor. | He's performing a song.
+@ eintrag
+u: Masculine noun "entry (in a list, diary, register)".
+e: Er hat einen Eintrag im Strafregister. | He has an entry on his criminal record.
+e: Ich habe einen Eintrag im Gästebuch geschrieben. | I wrote an entry in the guest book.
+@ eintragen
+u: Separable irregular verb "to enter, to register, to write down"; sich eintragen = to sign up.
+e: Trag den Termin in deinen Kalender ein. | Put the appointment in your calendar.
+e: Die Firma ist im Handelsregister eingetragen. | The company is registered in the commercial register.
+@ ertragen
+u: Inseparable irregular verb "to bear, to endure, to stand".
+e: Sie erträgt die Schmerzen tapfer. | She bears the pain bravely.
+e: Ich kann ihn nicht ertragen. | I can't stand him.
+@ unertraeglich
+u: Adjective "unbearable, intolerable".
+e: Sein Benehmen ist unerträglich. | His behaviour is intolerable.
+e: Der Lärm wurde unerträglich. | The noise became unbearable.
+@ ertraeglich
+u: Adjective "bearable, tolerable".
+e: Mit Musik ist die Arbeit erträglich. | With music the work is bearable.
+e: Die Schmerzen sind jetzt erträglich. | The pain is bearable now.
+@ ertrag
+u: Masculine noun "yield, return, profit, output".
+e: Die Aktie bringt einen guten Ertrag. | The share gives a good return.
+e: Der Ertrag pro Hektar ist gestiegen. | The yield per hectare has risen.
+@ vertraeglich
+u: Adjective "digestible; compatible, tolerable; easy-going (person)".
+e: Das Medikament ist gut verträglich. | The medication is well tolerated.
+e: Er ist ein verträglicher Mensch. | He's an easy-going person.
+@ austragen
+u: Separable irregular verb "to deliver (post, newspapers); to hold (competition); to carry (a baby) to term; sich austragen = to sign out".
+e: Das Turnier wird in Berlin ausgetragen. | The tournament is being held in Berlin.
+e: Der Postbote trägt die Briefe aus. | The postman delivers the letters.
+@ vertragen
+u: Inseparable irregular verb "to tolerate, to stand (food, criticism)"; sich vertragen = to get on (with); "sich wieder vertragen" = to make up.
+e: Die Kinder haben sich wieder vertragen. | The children have made up again.
+e: Er verträgt keine Kritik. | He can't take criticism.
+@ nachtrag
+u: Masculine noun "addendum, postscript, supplement".
+e: Als Nachtrag schicke ich noch ein Foto. | As an addendum I'm sending a photo.
+e: Der Vertrag bekam einen Nachtrag. | A supplement was added to the contract.
+@ tracht
+u: Feminine noun "traditional costume (Dirndl, Lederhose); a load". "Eine Tracht Prügel" = a beating.
+e: Zum Oktoberfest trägt sie eine Tracht. | She wears traditional costume to the Oktoberfest.
+e: Früher gab es eine Tracht Prügel. | In the old days you'd get a good hiding.
+@ traechtig
+u: Adjective "pregnant (animals)". For humans use schwanger.
+e: Die Kuh ist trächtig. | The cow is in calf.
+e: Trächtige Tiere brauchen Ruhe. | Pregnant animals need rest.
+@ trog
+u: Masculine noun "trough".
+e: Die Schweine fressen aus dem Trog. | The pigs eat from the trough.
+e: Der Trog ist voll Wasser. | The trough is full of water.
+@ traege
+u: Adjective "sluggish, lethargic, lazy; inert (physics)".
+e: Die Hitze macht mich träge. | The heat makes me sluggish.
+e: Der Fluss fließt träge dahin. | The river flows sluggishly.
+@ passen
+u: Regular verb "to fit; to suit (+ dative); to go with (zu); to pass (cards, sport)". "Das passt mir gut" = that suits me.
+e: Passt dir Montag? | Does Monday suit you?
+e: Der Rock passt gut zu der Bluse. | The skirt goes well with the blouse.
+@ passend
+u: Adjective "suitable, matching, appropriate; exact (money)".
+e: Haben Sie es passend? | Do you have the exact money?
+e: Mir fehlen die passenden Worte. | I can't find the right words.
+@ verpassen
+u: Inseparable verb "to miss (bus, chance); to give (someone something, colloquial)".
+e: Du hast nichts verpasst. | You didn't miss anything.
+e: Er hat ihm eine Ohrfeige verpasst. | He slapped him.
+@ anpassen
+u: Separable verb "to adapt, to adjust"; sich anpassen = to adapt, to conform (an + accusative).
+e: Wir passen die Preise an. | We're adjusting the prices.
+e: Tiere passen sich an ihre Umwelt an. | Animals adapt to their environment.
+@ anpassung
+u: Feminine noun "adaptation, adjustment".
+e: Die Anpassung an das Klima dauert. | Adapting to the climate takes time.
+e: Das System braucht eine Anpassung. | The system needs an adjustment.
+@ aufpassen
+u: Separable verb "to pay attention, to watch out; aufpassen auf + accusative = to look after".
+e: Kannst du auf die Kinder aufpassen? | Can you look after the children?
+e: Pass auf, dass du nicht fällst! | Watch out you don't fall!
+@ passieren
+u: Regular verb with sein "to happen (+ dative = to someone); to pass (through)". No ge- in the participle: passiert.
+e: Mir ist etwas Komisches passiert. | Something strange happened to me.
+e: Keine Sorge, das kann jedem passieren. | Don't worry, that can happen to anyone.
+@ pass
+u: Masculine noun "passport; (mountain) pass; pass (sport)".
+e: Mein Pass ist abgelaufen. | My passport has expired.
+e: Der Pass über die Alpen ist im Winter gesperrt. | The pass over the Alps is closed in winter.
+@ passagier
+u: Masculine noun "passenger" (feminine Passagierin).
+e: Das Schiff hat 2000 Passagiere an Bord. | The ship has 2,000 passengers on board.
+e: Ein Passagier wurde krank. | A passenger fell ill.
+@ passant
+u: Masculine n-noun "passer-by" (feminine Passantin).
+e: Passanten halfen dem Verletzten. | Passers-by helped the injured man.
+e: Der Reporter befragte Passanten. | The reporter interviewed passers-by.
+@ passage
+u: Feminine noun "passage (text, music); arcade (shopping)".
+e: Die Passage ist voller kleiner Läden. | The arcade is full of small shops.
+e: Diese Passage im Buch ist sehr bewegend. | This passage in the book is very moving.
+@ passwort
+u: Neuter noun "password" (= Kennwort).
+e: Das Passwort muss acht Zeichen haben. | The password must have eight characters.
+e: Gib niemandem dein Passwort! | Don't give anyone your password!
+@ passiv
+u: Adjective "passive"; das Passiv = passive voice (grammar).
+e: Im Passiv sagt man: Das Haus wird gebaut. | In the passive you say: the house is being built.
+e: Er spielt eine passive Rolle. | He plays a passive role.
+@ spass
+u: Masculine noun "fun; joke". "Spaß machen" = to be fun; "Spaß haben" = to have fun; "aus Spaß" = for fun; "Viel Spaß!" = have fun!
+e: Viel Spaß im Urlaub! | Have fun on holiday!
+e: Das war nur Spaß! | I was only joking!
+@ gott
+u: Masculine noun "God, god". Interjections: "Gott sei Dank!" = thank God; "Oh Gott!" = oh my God; "Grüß Gott!" = hello (S. Germ., Austria).
+e: Grüß Gott! | Hello! (southern Germany/Austria)
+e: Gott sei Dank bist du da! | Thank God you're here!
+@ gottesdienst
+u: Masculine noun "church service, worship".
+e: Am Sonntag gehen sie zum Gottesdienst. | On Sunday they go to church.
+e: Der Gottesdienst wird live übertragen. | The service is broadcast live.
+@ gottheit
+u: Feminine noun "deity, divinity".
+e: Die Sonne wurde als Gottheit verehrt. | The sun was worshipped as a deity.
+e: In Indien gibt es viele Gottheiten. | There are many deities in India.
+@ goettin
+u: Feminine noun "goddess".
+e: Venus ist die Göttin der Liebe. | Venus is the goddess of love.
+e: Auf der Bühne ist sie eine Göttin. | On stage she's a goddess.
+@ goettlich
+u: Adjective "divine, heavenly; (colloquial) wonderful".
+e: Der Wein ist göttlich. | The wine is heavenly.
+e: Sie glaubten an eine göttliche Strafe. | They believed in divine punishment.
+@ gemeinsam
+u: Adjective/adverb "common, joint, shared; together". "Etwas gemeinsam haben" = to have something in common.
+e: Wir haben viel gemeinsam. | We have a lot in common.
+e: Sie haben ein gemeinsames Konto. | They have a joint account.
+@ gemeinsamkeit
+u: Feminine noun "something in common, common ground, similarity".
+e: Die einzige Gemeinsamkeit ist die Sprache. | The only thing they have in common is the language.
+e: Wir suchen nach Gemeinsamkeiten. | We're looking for common ground.
+@ gemeinde
+u: Feminine noun "municipality, local authority; community; parish, congregation".
+e: Die Gemeinde baut einen neuen Kindergarten. | The municipality is building a new nursery.
+e: Der Pfarrer kennt jeden in seiner Gemeinde. | The priest knows everyone in his parish.
+@ gemeinderat
+u: Masculine noun "local council; councillor".
+e: Er wurde in den Gemeinderat gewählt. | He was elected to the local council.
+e: Der Gemeinderat hat das Projekt genehmigt. | The council approved the project.
+@ gemeinschaft
+u: Feminine noun "community; fellowship, togetherness".
+e: Die internationale Gemeinschaft hilft dem Land. | The international community is helping the country.
+e: In der Gemeinschaft fühlt er sich wohl. | He feels at home in the community.
+@ gemeinschaftlich
+u: Adjective/adverb "joint(ly), communal(ly)".
+e: Die Küche ist gemeinschaftlich. | The kitchen is shared.
+e: Das war eine gemeinschaftliche Entscheidung. | That was a joint decision.
+@ gemeinnuetzig
+u: Adjective "non-profit, charitable".
+e: Er arbeitet für eine gemeinnützige Organisation. | He works for a charity.
+e: Spenden an gemeinnützige Vereine sind steuerfrei. | Donations to non-profit associations are tax-free.
+@ gemein
+u: Adjective "mean, nasty; common (biology, etymology)". "Etwas gemein haben mit" = to have something in common with.
+e: Sei nicht so gemein zu deinem Bruder! | Don't be so mean to your brother!
+e: Die beiden haben nichts gemein. | The two have nothing in common.
+@ ungemein
+u: Adverb "immensely, tremendously, extremely".
+e: Das Buch ist ungemein spannend. | The book is tremendously exciting.
+e: Sie ist ungemein fleißig. | She's extremely hard-working.
+@ staat
+u: Masculine noun "state, country; government".
+e: Der Staat zahlt Kindergeld. | The state pays child benefit.
+e: Die Vereinigten Staaten liegen in Nordamerika. | The United States is in North America.
+@ staatlich
+u: Adjective/adverb "state, public, government(al)".
+e: Das Museum wird staatlich gefördert. | The museum receives state funding.
+e: Er bekommt staatliche Hilfe. | He receives government assistance.
+@ staatsanwalt
+u: Masculine noun "public prosecutor, district attorney" (feminine Staatsanwältin).
+e: Der Staatsanwalt forderte fünf Jahre Haft. | The prosecutor called for five years in prison.
+e: Die Staatsanwältin hat neue Beweise. | The prosecutor has new evidence.
+@ staatsanwaltschaft
+u: Feminine noun "public prosecutor's office".
+e: Die Staatsanwaltschaft hat Anklage erhoben. | The public prosecutor's office has brought charges.
+e: Der Fall liegt bei der Staatsanwaltschaft. | The case is with the prosecutor's office.
+@ bundesstaat
+u: Masculine noun "federal state; state (of the USA, etc.)".
+e: Kalifornien ist der bevölkerungsreichste Bundesstaat. | California is the most populous state.
+e: Deutschland ist ein Bundesstaat. | Germany is a federal state.
+@ mitgliedstaat
+u: Masculine noun "member state".
+e: Jeder Mitgliedstaat hat eine Stimme. | Every member state has one vote.
+e: Die Mitgliedstaaten müssen zustimmen. | The member states have to agree.
+@ staatsbuerger
+u: Masculine noun "citizen" (of a state).
+e: Als Staatsbürger hat man Rechte und Pflichten. | As a citizen you have rights and duties.
+e: Sie ist österreichische Staatsbürgerin. | She's an Austrian citizen.
+@ staatsangehoerigkeit
+u: Feminine noun "nationality, citizenship" (on forms).
+e: Er hat die doppelte Staatsangehörigkeit. | He has dual nationality.
+e: Staatsangehörigkeit: spanisch. | Nationality: Spanish.
+@ staatsbuergerschaft
+u: Feminine noun "citizenship".
+e: Nach acht Jahren bekam er die Staatsbürgerschaft. | After eight years he got citizenship.
+e: Die deutsche Staatsbürgerschaft ist begehrt. | German citizenship is sought after.
+@ staatssekretaer
+u: Masculine noun "state secretary, junior minister".
+e: Die Staatssekretärin vertritt die Ministerin. | The state secretary represents the minister.
+e: Er war früher Staatssekretär im Finanzministerium. | He used to be state secretary at the finance ministry.
+@ krieg
+u: Masculine noun "war". "Krieg führen" = to wage war; "im Krieg" = at war.
+e: Die beiden Länder sind im Krieg. | The two countries are at war.
+e: Nach dem Krieg wurde die Stadt wieder aufgebaut. | After the war the city was rebuilt.
+@ kriegen
+u: Regular verb "to get, to receive; to catch" (colloquial = bekommen).
+e: Ich kriege eine Erkältung. | I'm getting a cold.
+e: Wir kriegen ein Baby! | We're having a baby!
+@ hinkriegen
+u: Separable verb "to manage, to sort out, to pull off" (colloquial).
+e: Wie hast du das so schnell hingekriegt? | How did you manage that so fast?
+e: Das kriegt er nie hin. | He'll never manage it.
+@ buergerkrieg
+u: Masculine noun "civil war".
+e: Der Bürgerkrieg dauerte zehn Jahre. | The civil war lasted ten years.
+e: Viele flohen vor dem Bürgerkrieg. | Many fled the civil war.
+@ krieger
+u: Masculine noun "warrior".
+e: Er kämpfte wie ein Krieger. | He fought like a warrior.
+e: Die Wikinger waren gefürchtete Krieger. | The Vikings were feared warriors.
+@ kriegerisch
+u: Adjective "warlike, military, belligerent".
+e: Das Volk war sehr kriegerisch. | The people were very warlike.
+e: Sie wollen keinen kriegerischen Konflikt. | They don't want a military conflict.
+@ nachkriegszeit
+u: Feminine noun "post-war period".
+e: Die Nachkriegszeit war geprägt von Hunger. | The post-war period was marked by hunger.
+e: Der Roman spielt in der Nachkriegszeit. | The novel is set in the post-war period.
+@ kriegsende
+u: Neuter noun "end of the war".
+e: Das Kriegsende jährt sich zum 80. Mal. | It's the 80th anniversary of the end of the war.
+e: Bei Kriegsende war sie zehn Jahre alt. | She was ten when the war ended.
+@ kriegsverbrechen
+u: Neuter noun "war crime".
+e: Kriegsverbrechen verjähren nicht. | War crimes don't expire.
+e: Das Gericht untersucht mögliche Kriegsverbrechen. | The court is investigating possible war crimes.
+@ gewinnen
+u: Irregular verb (gewann, gewonnen) "to win; to gain; to extract (resources)".
+e: Sie hat im Lotto gewonnen. | She won the lottery.
+e: Er hat an Erfahrung gewonnen. | He has gained experience.
+@ gewinn
+u: Masculine noun "profit; prize, winnings; gain".
+e: Der Gewinn ist um zehn Prozent gestiegen. | Profit has risen by ten percent.
+e: Jedes Los ist ein Gewinn! | Every ticket wins!
+@ gewinner
+u: Masculine noun "winner" (feminine Gewinnerin).
+e: Die Gewinnerin wird per E-Mail informiert. | The winner will be informed by email.
+e: Er ist der große Gewinner des Abends. | He's the big winner of the evening.
+@ gewinnspiel
+u: Neuter noun "competition, prize draw, sweepstake".
+e: Beim Gewinnspiel kann man eine Reise gewinnen. | You can win a trip in the competition.
+e: Das Gewinnspiel endet am Freitag. | The prize draw ends on Friday.
+@ gewinnung
+u: Feminine noun "extraction, production (resources, energy)".
+e: Die Gewinnung von Strom aus Wind wächst. | Electricity generation from wind is growing.
+e: Die Gewinnung von Kohle schadet der Umwelt. | Coal mining harms the environment.
+@ internet
+u: Neuter noun "internet". "Im Internet" = on the internet.
+e: Ich habe das im Internet gelesen. | I read it on the internet.
+e: Das Internet ist heute sehr langsam. | The internet is very slow today.
+@ online
+u: Adjective/adverb "online".
+e: Kann man das Ticket online kaufen? | Can you buy the ticket online?
+e: Bist du gerade online? | Are you online right now?
+@ offline
+u: Adjective/adverb "offline".
+e: Die App funktioniert auch offline. | The app also works offline.
+e: Am Wochenende bin ich offline. | I'm offline at the weekend.
+@ sitzen
+u: Irregular verb (saß, gesessen) "to sit, to be sitting (location)"; "to fit (clothes)"; colloquially "to be in prison". Compare setzen (movement).
+e: Das Kleid sitzt perfekt. | The dress fits perfectly.
+e: Er sitzt seit zwei Jahren. | He's been in prison for two years.
+@ sitz
+u: Masculine noun "seat; headquarters, seat (of government, company)".
+e: Der Sitz ist verstellbar. | The seat is adjustable.
+e: Die Partei hat zwei Sitze verloren. | The party lost two seats.
+@ sitzung
+u: Feminine noun "meeting, session; sitting (therapy)".
+e: Die Sitzung wurde vertagt. | The meeting was adjourned.
+e: Die Therapie umfasst zehn Sitzungen. | The therapy comprises ten sessions.
+@ besitzen
+u: Inseparable irregular verb "to own, to possess, to have".
+e: Sie besitzt kein Auto. | She doesn't own a car.
+e: Er besitzt viel Talent. | He has a lot of talent.
+@ besitz
+u: Masculine noun "possession, property, ownership". "In Besitz nehmen" = to take possession of.
+e: Er ist im Besitz eines Führerscheins. | He holds a driving licence.
+e: Der Besitz von Drogen ist strafbar. | Possession of drugs is a criminal offence.
+@ besitzer
+u: Masculine noun "owner, holder" (feminine Besitzerin).
+e: Der Besitzer des Restaurants ist Italiener. | The owner of the restaurant is Italian.
+e: Die Wohnung hat den Besitzer gewechselt. | The flat has changed hands.
+@ vorsitzende
+u: Noun declined like an adjective "chairperson, chair, president (of a party)": der/die Vorsitzende, ein Vorsitzender.
+e: Sie ist die Vorsitzende des Vereins. | She's the chair of the association.
+e: Die Partei wählt einen neuen Vorsitzenden. | The party is electing a new leader.
+@ vorsitz
+u: Masculine noun "chairmanship, presidency". "Den Vorsitz führen" = to chair.
+e: Unter dem Vorsitz von Frau Weber wurde abgestimmt. | A vote was held, chaired by Ms Weber.
+e: Deutschland hat den Vorsitz im Rat. | Germany holds the presidency of the Council.
+@ wohnsitz
+u: Masculine noun "(place of) residence, domicile". "Fester Wohnsitz" = fixed abode.
+e: Er hat keinen festen Wohnsitz. | He has no fixed abode.
+e: Bitte geben Sie Ihren Wohnsitz an. | Please state your place of residence.
+@ hauptsitz
+u: Masculine noun "headquarters, head office".
+e: Die Firma verlegt ihren Hauptsitz nach München. | The company is moving its headquarters to Munich.
+e: Am Hauptsitz arbeiten 2000 Menschen. | 2,000 people work at headquarters.
+@ sessel
+u: Masculine noun "armchair, easy chair". In Austria also "chair".
+e: Er sitzt im Sessel und liest Zeitung. | He's sitting in the armchair reading the paper.
+e: Der Sessel ist sehr bequem. | The armchair is very comfortable.
+@ hinter
+u: Two-way preposition "behind" (dative = location, accusative = direction). "Hinter sich haben" = to have behind one.
+e: Stell das Fahrrad hinter das Haus. | Put the bike behind the house.
+e: Das Schlimmste haben wir hinter uns. | The worst is behind us.
+@ hinten
+u: Adverb "at the back, behind". "Nach hinten" = to the back; "von hinten" = from behind.
+e: Bitte nach hinten durchgehen! | Please move to the back!
+e: Er wurde von hinten angegriffen. | He was attacked from behind.
+@ dahinter
+u: Adverb "behind it/that"; "dahinterkommen" = to find out; "dahinterstecken" = to be behind (a plan).
+e: Ich komme schon noch dahinter. | I'll figure it out.
+e: Hinter dem Haus ist ein Garten, dahinter ein Wald. | Behind the house there's a garden, and behind that a forest.
+@ hinterher
+u: Adverb "afterwards; behind (following)".
+e: Hinterher gehen wir essen. | Afterwards we'll go and eat.
+e: Der Hund läuft ihm hinterher. | The dog runs after him.
+@ hinterlegen
+u: Inseparable verb "to deposit, to leave (with someone); to store (data)".
+e: Hinterlegen Sie eine Kaution. | Leave a deposit.
+e: Die Daten sind im System hinterlegt. | The data is stored in the system.
+@ hinterkopf
+u: Masculine noun "back of the head". "Im Hinterkopf behalten" = to bear in mind.
+e: Ich habe das im Hinterkopf. | I've got it in the back of my mind.
+e: Er wurde am Hinterkopf verletzt. | He was injured on the back of the head.
+@ hinterhof
+u: Masculine noun "back yard, courtyard (behind a building)".
+e: Die Kinder spielen im Hinterhof. | The children are playing in the courtyard.
+e: Die Wohnung geht zum Hinterhof raus. | The flat faces the back courtyard.
+@ hintertuer
+u: Feminine noun "back door"; figuratively "loophole".
+e: Das Gesetz lässt eine Hintertür offen. | The law leaves a loophole.
+e: Die Hintertür führt in den Garten. | The back door leads to the garden.
+@ hinterland
+u: Neuter noun "hinterland, interior, backcountry".
+e: Das Hinterland ist dünn besiedelt. | The hinterland is sparsely populated.
+e: Wir machen einen Ausflug ins Hinterland. | We're taking a trip into the interior.
+@ steuerhinterziehung
+u: Feminine noun "tax evasion".
+e: Steuerhinterziehung ist eine Straftat. | Tax evasion is a criminal offence.
+e: Der Fußballer musste wegen Steuerhinterziehung ins Gefängnis. | The footballer went to prison for tax evasion.
