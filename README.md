@@ -24,7 +24,7 @@ Ves una palabra en inglés y eliges, entre tres oraciones alemanas, la que la co
 | Fallo | 1, y los aciertos seguidos (`i`) vuelven a 0 |
 | Acierto | `primero + 3 · i²`: se suman 3, 12, 27, 48, 75… al menor `space` de las demás. Si pasa del mayor, es `último + 1` |
 
-**El audio.** Las oraciones de las tarjetas están grabadas en `data/audio` con la voz alemana libre [Thorsten](https://github.com/thorstenMueller/Thorsten-Voice) (CC0), así que suenan igual en todos los aparatos. `tools/build_audio.py` graba las que falten al cambiar la lista. Sin conexión, y en los textos sin grabar, lee la voz alemana del aparato, si tiene.
+**El audio.** Las oraciones y los ejemplos están grabados en `data/audio` con la voz alemana libre [Thorsten](https://github.com/thorstenMueller/Thorsten-Voice) (CC0), así que suenan igual en todos los aparatos. `tools/build_audio.py` graba las que falten al cambiar la lista. Sin conexión, y en los textos sin grabar, lee la voz alemana del aparato, si tiene.
 
 **Las cifras.** Al pulsar «Hoy 12 de 50» se ven las tarjetas y las palabras nuevas de hoy, cuántas palabras se han visto del total y los últimos 7 días.
 

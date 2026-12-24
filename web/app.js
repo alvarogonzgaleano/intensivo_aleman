@@ -29,11 +29,12 @@ function setPref(key, value) {
 
 // ---------- Audio ----------
 //
-// Cada oración de tarjeta tiene su grabación. El resto de textos, y las oraciones cuando no hay conexión, los
-// lee la voz alemana del aparato, si tiene (en Linux los navegadores no suelen traerla).
+// Las oraciones y los ejemplos están grabados. Sin conexión, o si falta una grabación, lee la voz alemana del
+// aparato, si tiene (en Linux los navegadores no suelen traerla).
 
 const player = new Audio();
-let recorded = new Set();
+let recordings = new Set();
+const recorded = (text) => recordings.has(core.audioKey(text));
 let speaking = 0;
 
 const voices = () => ('speechSynthesis' in window ? speechSynthesis.getVoices() : []);
@@ -41,7 +42,7 @@ voices(); // algunos navegadores solo cargan la lista al pedirla
 
 /** Deja la grabación descargándose para que suene al instante. */
 function preload(text) {
-  if (!recorded.has(text)) return;
+  if (!recorded(text)) return;
   const src = core.audioFile(text);
   if (player.getAttribute('src') !== src) player.src = src;
 }
@@ -55,7 +56,7 @@ function silence() {
 function speak(text) {
   silence();
   audioProblem('');
-  if (!recorded.has(text)) return speakWithDevice(text);
+  if (!recorded(text)) return speakWithDevice(text);
   const turn = speaking;
   preload(text);
   player.currentTime = 0;
@@ -507,9 +508,7 @@ async function start() {
     }));
     words = core.decodeDeck(list);
     lookup = core.formIndex(words, forms);
-    const files = new Set(audio);
-    recorded = new Set(words.flatMap((w) => [w.sentence_de, ...(w.examples || []).map((e) => e.de)])
-      .filter((text) => files.has(core.audioKey(text))));
+    recordings = new Set(audio);
   } catch (e) {
     console.error(e);
     $('main').innerHTML = '<p class="empty">No se pudo cargar la lista de palabras. Comprueba la conexión y vuelve a abrir la app.</p>';
