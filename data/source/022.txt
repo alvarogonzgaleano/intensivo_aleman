@@ -1,0 +1,158 @@
+#- schliesslich, ausschliesslich, einschliesslich, erfahrungsgemäss, Erfahrun, kraus, draus, ca, To, afd, ok, CDU, Ach, na, scheissen, scheiss, Lernen, Gelernte, gelernt, erlernt, Ford, Oxford, punkten, Königsberg, verdient, Rolling, Contro, Controller, trollen, Troll, ängsten, Gangster, elfmeterschiessen, Höhenmet, gestohlen, angestellt, Angestellter
+# root=fahren | theme=Movimiento y viajes
+fahren|v|to go, to drive, to ride|Wir **fahren** morgen nach Berlin.|We're going to Berlin tomorrow.|🚗
+fortfahren|v|to continue|Bitte **fahren** Sie **fort**.|Please continue.|
+vorfahren|v|to drive up; to drive ahead|Das Taxi **fährt** vor dem Hotel **vor**.|The taxi pulls up in front of the hotel.|
+die Fahrt|n|journey, drive, ride|Die **Fahrt** dauert zwei Stunden.|The journey takes two hours.|
+anfahren|v|to start (moving); to hit|Ein Auto hat den Radfahrer **angefahren**.|A car hit the cyclist.|
+befahren|v|to drive on, to use|Die Straße ist stark **befahren**.|The road is very busy.|
+einfahren|v|to pull in|Der Zug **fährt** auf Gleis 2 **ein**.|The train is arriving at platform 2.|
+die Hinfahrt|n|outward journey|Die **Hinfahrt** dauert drei Stunden.|The outward journey takes three hours.|
+der Fahrer|n|driver|Der **Fahrer** hat sich verfahren.|The driver got lost.|
+das Fahrzeug|n|vehicle|Das **Fahrzeug** wurde abgeschleppt.|The vehicle was towed away.|
+das Fahrrad|n|bicycle|Ich fahre mit dem **Fahrrad** zur Uni.|I cycle to university.|🚲
+der Radfahrer|n|cyclist|Pass auf die **Radfahrer** auf!|Watch out for the cyclists!|
+die Fahrkarte|n|ticket|Ich brauche eine **Fahrkarte** nach Köln.|I need a ticket to Cologne.|🎫
+der Fahrplan|n|timetable|Laut **Fahrplan** kommt der Zug um zehn.|According to the timetable the train comes at ten.|
+der Fahrgast|n|passenger|Die **Fahrgäste** steigen aus.|The passengers are getting off.|
+die Abfahrt|n|departure|Die **Abfahrt** ist um 8:15 Uhr.|Departure is at 8:15.|🚉
+abfahren|v|to depart, to leave|Der Bus **fährt** gleich **ab**.|The bus is about to leave.|
+die Einfahrt|n|entrance (for vehicles), driveway|Bitte die **Einfahrt** freihalten!|Please keep the driveway clear!|
+die Ausfahrt|n|exit (motorway)|Nehmen Sie die nächste **Ausfahrt**.|Take the next exit.|
+die Rückfahrt|n|return journey|Die **Rückfahrt** war sehr lang.|The return journey was very long.|
+die Anfahrt|n|journey there, approach|Die **Anfahrt** dauert eine Stunde.|The journey there takes an hour.|
+die Vorfahrt|n|right of way|Wer hat hier **Vorfahrt**?|Who has right of way here?|
+überfahren|v|to run over; to go through (red light)|Er hat eine rote Ampel **überfahren**.|He went through a red light.|
+verfahren|v|(sich) to get lost (driving)|Wir haben uns **verfahren**.|We got lost.|
+das Verfahren|n|procedure; proceedings|Das **Verfahren** dauert Monate.|The procedure takes months.|
+das Strafverfahren|n|criminal proceedings|Gegen ihn läuft ein **Strafverfahren**.|Criminal proceedings are under way against him.|
+erfahren|v|to find out, to learn; to experience|Ich habe es aus der Zeitung **erfahren**.|I found out from the newspaper.|
+erfahren|adj|experienced|Sie ist eine **erfahrene** Ärztin.|She's an experienced doctor.|
+die Erfahrung|n|experience|Ich habe viel **Erfahrung** mit Kindern.|I have a lot of experience with children.|
+unerfahren|adj|inexperienced|Er ist noch jung und **unerfahren**.|He's still young and inexperienced.|
+die Berufserfahrung|n|work experience|Haben Sie **Berufserfahrung**?|Do you have work experience?|
+widerfahren|v|to happen to, to befall|Ihm ist großes Unrecht **widerfahren**.|A great injustice was done to him.|
+die Gefahr|n|danger|Achtung, **Gefahr**!|Caution, danger!|⚠️
+gefährlich|adj|dangerous|Die Straße ist **gefährlich**.|The road is dangerous.|
+ungefährlich|adj|harmless, safe|Die Schlange ist **ungefährlich**.|The snake is harmless.|
+gefährden|v|to endanger|Rauchen **gefährdet** die Gesundheit.|Smoking endangers your health.|
+die Gefährdung|n|danger, threat|Es besteht keine **Gefährdung**.|There's no danger.|
+ungefähr|adv|approximately, about|Das kostet **ungefähr** zehn Euro.|That costs about ten euros.|
+der Gefährte|n|companion|Er war ihr treuer **Gefährte**.|He was her loyal companion.|
+die Fähre|n|ferry|Wir nehmen die **Fähre** zur Insel.|We're taking the ferry to the island.|⛴️
+die Furt|n|ford|Die Kühe gehen durch die **Furt**.|The cows walk through the ford.|
+der Vorfahre|n|ancestor|Meine **Vorfahren** kamen aus Polen.|My ancestors came from Poland.|
+# root=holen | theme=Acciones cotidianas
+holen|v|to fetch, to get|Ich **hole** schnell Brot.|I'll quickly get some bread.|
+abholen|v|to pick up, to collect|Ich **hole** dich vom Bahnhof **ab**.|I'll pick you up from the station.|
+überholen|v|to overtake|Hier darf man nicht **überholen**.|You can't overtake here.|
+erholen|v|(sich) to recover, to relax|Im Urlaub habe ich mich gut **erholt**.|I relaxed well on holiday.|
+die Erholung|n|rest, recovery|Ich brauche dringend **Erholung**.|I urgently need a rest.|
+einholen|v|to catch up with; to obtain|Wir müssen eine Genehmigung **einholen**.|We have to obtain a permit.|
+nachholen|v|to make up for, to catch up on|Wir **holen** die Party nächste Woche **nach**.|We'll make up the party next week.|
+aufholen|v|to catch up|Das Team hat stark **aufgeholt**.|The team caught up strongly.|
+# root=erinnern | theme=Pensamiento y percepción
+erinnern|v|to remind; (sich) to remember|Ich **erinnere** mich an unseren ersten Tag.|I remember our first day.|
+die Erinnerung|n|memory; reminder|Ich habe schöne **Erinnerungen** an Paris.|I have lovely memories of Paris.|
+# root=schlagen | theme=Acciones cotidianas
+schlagen|v|to hit, to beat|Er hat den Gegner klar **geschlagen**.|He clearly beat his opponent.|
+die Schlägerei|n|brawl|Vor der Disco gab es eine **Schlägerei**.|There was a brawl outside the disco.|
+zerschlagen|v|to smash; to break up|Die Polizei hat die Bande **zerschlagen**.|The police broke up the gang.|
+aufschlagen|v|to open (a book); to hit|**Schlagt** die Bücher auf Seite 20 **auf**.|Open your books at page 20.|
+der Schlaganfall|n|stroke|Er hatte einen **Schlaganfall**.|He had a stroke.|
+niederschlagen|v|to knock down; to suppress|Der Aufstand wurde **niedergeschlagen**.|The uprising was suppressed.|
+anschlagen|v|to post; to strike|Der Hund **schlägt** **an**, wenn jemand kommt.|The dog barks when someone comes.|
+der Schläger|n|racket, bat; thug|Ich brauche einen neuen **Schläger**.|I need a new racket.|
+der Schlag|n|blow, hit; stroke|Das war ein schwerer **Schlag** für ihn.|That was a heavy blow for him.|
+vorschlagen|v|to suggest, to propose|Ich **schlage** vor, wir gehen essen.|I suggest we go out to eat.|
+der Vorschlag|n|suggestion, proposal|Das ist ein guter **Vorschlag**.|That's a good suggestion.|
+der Anschlag|n|attack; notice|Bei dem **Anschlag** starben drei Menschen.|Three people died in the attack.|
+einschlagen|v|to smash; to strike; to take (a path)|Der Blitz hat im Baum **eingeschlagen**.|Lightning struck the tree.|
+der Niederschlag|n|precipitation, rainfall|Morgen gibt es kaum **Niederschlag**.|There will be hardly any rain tomorrow.|🌧️
+der Ratschlag|n|piece of advice|Danke für deinen **Ratschlag**.|Thanks for your advice.|
+zuschlagen|v|to slam; to strike|Er hat die Tür **zugeschlagen**.|He slammed the door.|
+einschlägig|adj|relevant|Er hat **einschlägige** Erfahrung.|He has relevant experience.|
+beschlagnahmen|v|to confiscate|Die Polizei hat das Auto **beschlagnahmt**.|The police confiscated the car.|
+die Schlagzeile|n|headline|Die **Schlagzeile** war schockierend.|The headline was shocking.|
+das Schlagzeug|n|drums|Er spielt **Schlagzeug** in einer Band.|He plays drums in a band.|🥁
+der Umschlag|n|envelope; cover|Steck den Brief in den **Umschlag**.|Put the letter in the envelope.|✉️
+erschlagen|v|to slay, to kill|Er wurde von einem Baum **erschlagen**.|He was killed by a falling tree.|
+nachschlagen|v|to look up|Ich **schlage** das Wort im Wörterbuch **nach**.|I'll look the word up in the dictionary.|
+die Schlacht|n|battle|Die **Schlacht** dauerte drei Tage.|The battle lasted three days.|
+schlachten|v|to slaughter|Das Schwein wird **geschlachtet**.|The pig is being slaughtered.|
+# root=ziemlich | theme=Números y cantidades
+ziemlich|adv|quite, rather, fairly|Es ist **ziemlich** kalt heute.|It's quite cold today.|
+# root=Wert | theme=Trabajo y economía
+der Wert|n|value, worth|Der **Wert** des Hauses ist gestiegen.|The value of the house has risen.|
+wert|adj|worth|Das ist die Mühe **wert**.|It's worth the effort.|
+werten|v|to rate, to judge|Das **werte** ich als Erfolg.|I consider that a success.|
+die Wertung|n|rating, score|In der **Wertung** liegt sie vorne.|She's ahead in the rankings.|
+bewerten|v|to evaluate, to rate|Wie **bewerten** Sie das Hotel?|How would you rate the hotel?|
+die Bewertung|n|evaluation, review|Das Restaurant hat gute **Bewertungen**.|The restaurant has good reviews.|⭐
+auswerten|v|to analyse, to evaluate|Wir **werten** die Daten **aus**.|We're analysing the data.|
+die Auswertung|n|analysis, evaluation|Die **Auswertung** dauert eine Woche.|The analysis takes a week.|
+bemerkenswert|adj|remarkable|Das ist eine **bemerkenswerte** Leistung.|That's a remarkable achievement.|
+empfehlenswert|adj|recommendable|Das Buch ist sehr **empfehlenswert**.|The book is highly recommended.|
+der Stellenwert|n|importance, status|Bildung hat einen hohen **Stellenwert**.|Education has high importance.|
+die Wertschätzung|n|appreciation, esteem|Er zeigt große **Wertschätzung** für seine Mitarbeiter.|He shows great appreciation for his staff.|
+wertlos|adj|worthless|Das alte Geld ist **wertlos**.|The old money is worthless.|
+aufwerten|v|to upgrade, to revalue|Die Renovierung **wertet** das Haus **auf**.|The renovation adds value to the house.|
+der Mehrwert|n|added value|Das bringt keinen **Mehrwert**.|That doesn't add any value.|
+die Mehrwertsteuer|n|value added tax, VAT|Die **Mehrwertsteuer** beträgt 19 Prozent.|VAT is 19 percent.|
+# root=häufig | theme=Tiempo y calendario
+häufig|adj|frequent; often|Das passiert **häufig**.|That happens often.|
+die Häufigkeit|n|frequency|Die **Häufigkeit** der Unfälle ist gestiegen.|The frequency of accidents has risen.|
+der Haufen|n|heap, pile|Auf dem Tisch liegt ein **Haufen** Papier.|There's a pile of paper on the table.|
+häufen|v|(sich) to accumulate, to pile up|Die Beschwerden **häufen** sich.|The complaints are piling up.|
+# root=Projekt | theme=Trabajo y economía
+das Projekt|n|project|Das **Projekt** ist fast fertig.|The project is almost finished.|
+der Projektleiter|n|project manager|Der **Projektleiter** plant alles.|The project manager plans everything.|
+das Forschungsprojekt|n|research project|Sie leitet ein **Forschungsprojekt**.|She leads a research project.|
+die Projektion|n|projection|Die **Projektion** an der Wand ist unscharf.|The projection on the wall is blurry.|
+# root=fühlen | theme=Emociones y carácter
+fühlen|v|to feel|Ich **fühle** mich heute gut.|I feel good today.|
+das Gefühl|n|feeling|Ich habe ein gutes **Gefühl**.|I have a good feeling.|
+das Mitgefühl|n|sympathy, compassion|Mein **Mitgefühl**!|My sympathy!|
+anfühlen|v|(sich) to feel (to the touch)|Der Stoff **fühlt** sich weich **an**.|The fabric feels soft.|
+wohlfühlen|v|(sich) to feel comfortable|Ich **fühle** mich hier **wohl**.|I feel comfortable here.|
+gefühlvoll|adj|sensitive, emotional|Sie singt sehr **gefühlvoll**.|She sings with great feeling.|
+# root=aus2 | theme=Espacio y posición
+raus|adv|out (colloquial)|**Raus** hier!|Get out of here!|
+daraus|adv|from it, out of it|Was machst du **daraus**?|What are you making out of it?|
+überaus|adv|extremely, exceedingly|Er war **überaus** freundlich.|He was extremely friendly.|
+die Herausforderung|n|challenge|Das ist eine große **Herausforderung**.|That's a big challenge.|
+herausragend|adj|outstanding|Sie hat **herausragende** Noten.|She has outstanding grades.|
+herausstellen|v|(sich) to turn out|Es hat sich **herausgestellt**, dass er lügt.|It turned out that he was lying.|
+herauskommen|v|to come out|Was ist dabei **herausgekommen**?|What came of it?|
+rausholen|v|to get out (colloquial)|Wir müssen ihn da **rausholen**!|We have to get him out of there!|
+herausholen|v|to get out, to extract|Sie **holte** das Beste aus der Situation **heraus**.|She made the best of the situation.|
+# root=Geräusch | theme=Pensamiento y percepción
+das Geräusch|n|noise, sound|Hast du das **Geräusch** gehört?|Did you hear that noise?|
+rauschen|v|to rush, to roar; to rustle|Das Meer **rauscht**.|The sea is roaring.|
+der Rausch|n|intoxication, rush|Er schlief seinen **Rausch** aus.|He slept off his drunkenness.|
+# root=grausam | theme=Emociones y carácter
+grausam|adj|cruel|Das ist **grausam**!|That's cruel!|
+grauenhaft|adj|horrible, dreadful|Das Essen war **grauenhaft**.|The food was dreadful.|
+# root=super | theme=Cualidades y descripciones
+super|adj|super, great|Das war ein **super** Abend!|That was a great evening!|
+der Supermarkt|n|supermarket|Ich gehe in den **Supermarkt**.|I'm going to the supermarket.|🛒
+der Superstar|n|superstar|Sie ist ein echter **Superstar**.|She's a real superstar.|🌟
+der Superheld|n|superhero|Mein Sohn liebt **Superhelden**.|My son loves superheroes.|🦸
+# root=Chance | theme=Pensamiento y percepción
+die Chance|n|chance, opportunity|Das ist deine große **Chance**!|This is your big chance!|
+# root=Ziel | theme=Pensamiento y percepción
+das Ziel|n|goal, aim; destination|Was ist dein **Ziel**?|What's your goal?|🎯
+zielen|v|to aim|Er **zielte** auf das Tor.|He aimed at the goal.|
+erzielen|v|to achieve, to score|Wir haben gute Ergebnisse **erzielt**.|We achieved good results.|
+gezielt|adj|targeted, specific|Wir suchen **gezielt** nach Fachkräften.|We're specifically looking for skilled workers.|
+die Zielsetzung|n|objective, goal-setting|Die **Zielsetzung** ist klar.|The objective is clear.|
+# root=-iell | theme=Cualidades y descripciones
+offiziell|adj|official|Das ist noch nicht **offiziell**.|That's not official yet.|
+inoffiziell|adj|unofficial|Das ist nur eine **inoffizielle** Information.|That's only unofficial information.|
+speziell|adj|special, specific|Ich habe eine **spezielle** Frage.|I have a specific question.|
+spezialisieren|v|(sich) to specialise|Er hat sich auf Kinder **spezialisiert**.|He has specialised in children.|
+der Spezialist|n|specialist|Er ist **Spezialist** für alte Autos.|He's a specialist in old cars.|
+finanziell|adj|financial|Sie hat **finanzielle** Probleme.|She has financial problems.|
+kommerziell|adj|commercial|Der Film war **kommerziell** erfolgreich.|The film was commercially successful.|
+potenziell|adj|potential|Das ist ein **potenzieller** Kunde.|That's a potential customer.|
+tendenziell|adv|tending, generally|Die Preise steigen **tendenziell**.|Prices tend to rise.|

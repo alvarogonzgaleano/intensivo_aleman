@@ -1,0 +1,156 @@
+#- dingen, Lebensbedingung, and, ii, All, Wiener, Jugoslawien, Hamburger, Hamburg, Wien, Bayern, Bayer, Oberbayern, Ruhrgebiet, Drehmoment, fernseh, Bernstein, Hole, Fahren, Sterben, Strauss, Krause, superman, Superior, supercup, Früh, gerinnen, schlagzeilen, Ernst, Fernsehsender
+# root=bieten | theme=Trabajo y economía
+bieten|v|to offer|Die Stadt **bietet** viele Möglichkeiten.|The city offers many opportunities.|
+anbieten|v|to offer|Darf ich Ihnen etwas zu trinken **anbieten**?|May I offer you something to drink?|
+das Angebot|n|offer; range|Das **Angebot** gilt nur heute.|The offer is only valid today.|🏷️
+das Stellenangebot|n|job offer, vacancy|Ich habe ein gutes **Stellenangebot** bekommen.|I've had a good job offer.|
+geboten|adj|called for, advisable|Hier ist Vorsicht **geboten**.|Caution is called for here.|
+das Aufgebot|n|contingent, squad|Der Trainer hat das **Aufgebot** bekannt gegeben.|The coach has announced the squad.|
+der Anbieter|n|provider, supplier|Ich wechsle den Strom**anbieter**.|I'm switching electricity provider.|
+verbieten|v|to forbid, to ban|Rauchen ist hier **verboten**.|Smoking is forbidden here.|🚭
+das Verbot|n|ban, prohibition|Es gibt ein **Verbot** für Plastiktüten.|There's a ban on plastic bags.|
+das Gebot|n|commandment; bid|Die zehn **Gebote** stehen in der Bibel.|The Ten Commandments are in the Bible.|
+gebieten|v|to command, to demand|Die Lage **gebietet** Vorsicht.|The situation calls for caution.|
+das Gebiet|n|area, region, field|In diesem **Gebiet** gibt es Wölfe.|There are wolves in this area.|
+das Stadtgebiet|n|urban area|Im **Stadtgebiet** gilt Tempo 50.|The speed limit in the urban area is 50.|
+das Fachgebiet|n|field, specialist area|Was ist Ihr **Fachgebiet**?|What's your field?|
+das Wohngebiet|n|residential area|Wir wohnen in einem ruhigen **Wohngebiet**.|We live in a quiet residential area.|
+das Gewerbegebiet|n|industrial estate|Die Firma liegt im **Gewerbegebiet**.|The company is on the industrial estate.|
+der Bote|n|messenger, courier|Ein **Bote** brachte das Paket.|A courier brought the parcel.|
+die Botschaft|n|message; embassy|Die spanische **Botschaft** ist in Berlin.|The Spanish embassy is in Berlin.|
+der Botschafter|n|ambassador|Der **Botschafter** traf den Minister.|The ambassador met the minister.|
+# root=Glück | theme=Emociones y carácter
+das Glück|n|luck; happiness|Viel **Glück**!|Good luck!|🍀
+glücklich|adj|happy; lucky|Ich bin sehr **glücklich**.|I'm very happy.|😊
+unglücklich|adj|unhappy; unfortunate|Sie sieht **unglücklich** aus.|She looks unhappy.|
+das Unglück|n|misfortune; disaster|Das Zug**unglück** forderte viele Opfer.|The train disaster claimed many victims.|
+glücklicherweise|adv|fortunately|**Glücklicherweise** war niemand zu Hause.|Fortunately nobody was at home.|
+der Glückwunsch|n|congratulations|Herzlichen **Glückwunsch** zum Geburtstag!|Happy birthday!|🎉
+verunglücken|v|to have an accident|Er ist mit dem Auto **verunglückt**.|He had a car accident.|
+# root=sozial | theme=Sociedad, política y ley
+sozial|adj|social|Er engagiert sich **sozial**.|He's socially engaged.|
+der Sozialismus|n|socialism|Der **Sozialismus** ist eine politische Idee.|Socialism is a political idea.|
+sozialistisch|adj|socialist|Das Land war früher **sozialistisch**.|The country used to be socialist.|
+der Nationalsozialismus|n|National Socialism, Nazism|Der **Nationalsozialismus** endete 1945.|National Socialism ended in 1945.|
+der Sozialdemokrat|n|social democrat|Er ist **Sozialdemokrat**.|He's a social democrat.|
+sozialdemokratisch|adj|social democratic|Die **sozialdemokratische** Partei gewann.|The social democratic party won.|
+die Sozialhilfe|n|social welfare|Er lebt von **Sozialhilfe**.|He lives on welfare.|
+# root=nächst | theme=Tiempo y calendario
+zunächst|adv|first, at first|**Zunächst** müssen wir einkaufen.|First we have to go shopping.|
+demnächst|adv|soon, shortly|Der Film kommt **demnächst** ins Kino.|The film is coming to cinemas soon.|
+# root=wickeln | theme=Ciencia y tecnología
+entwickeln|v|to develop|Die Firma **entwickelt** neue Software.|The company develops new software.|
+die Entwicklung|n|development|Die **Entwicklung** der Stadt ist positiv.|The city's development is positive.|
+der Entwickler|n|developer|Er arbeitet als **Entwickler** bei Google.|He works as a developer at Google.|
+das Entwicklungsland|n|developing country|Viele **Entwicklungsländer** brauchen Hilfe.|Many developing countries need help.|
+die Entwicklungshilfe|n|development aid|Deutschland zahlt viel **Entwicklungshilfe**.|Germany pays a lot of development aid.|
+wickeln|v|to wrap; to change (nappy)|Die Mutter **wickelt** das Baby.|The mother is changing the baby.|
+verwickeln|v|to involve, to entangle|Er war in einen Unfall **verwickelt**.|He was involved in an accident.|
+abwickeln|v|to handle, to process|Wir **wickeln** die Bestellung schnell **ab**.|We process the order quickly.|
+# root=schließen | theme=Acciones cotidianas
+schließen|v|to close, to shut|Bitte **schließen** Sie die Tür.|Please close the door.|🔒
+der Ausschluss|n|exclusion|Die Sitzung findet unter **Ausschluss** der Öffentlichkeit statt.|The meeting is held behind closed doors.|
+verschlossen|adj|locked; reserved|Die Tür ist **verschlossen**.|The door is locked.|
+schließlich|adv|finally; after all|**Schließlich** hat er doch zugestimmt.|In the end he agreed after all.|
+ausschließlich|adv|exclusively, solely|Er isst **ausschließlich** Gemüse.|He eats only vegetables.|
+einschließlich|prep|including|Der Preis ist **einschließlich** Frühstück.|The price includes breakfast.|
+anschließend|adv|afterwards, subsequently|**Anschließend** gehen wir essen.|Afterwards we'll go and eat.|
+anschließen|v|to connect; (sich) to join|Kannst du den Drucker **anschließen**?|Can you connect the printer?|
+der Anschluss|n|connection|Ich habe meinen **Anschluss** verpasst.|I missed my connection.|
+abschließen|v|to lock; to complete|Hast du die Tür **abgeschlossen**?|Did you lock the door?|
+der Abschluss|n|conclusion; degree|Sie hat einen **Abschluss** in Biologie.|She has a degree in biology.|
+abschließend|adv|in conclusion, finally|**Abschließend** möchte ich Danke sagen.|In conclusion I'd like to say thank you.|
+ausschließen|v|to exclude, to rule out|Das kann ich nicht **ausschließen**.|I can't rule that out.|
+erschließen|v|to develop, to open up|Das Gebiet wird neu **erschlossen**.|The area is being newly developed.|
+einschließen|v|to lock in; to include|Er hat sich im Bad **eingeschlossen**.|He locked himself in the bathroom.|
+entschließen|v|(sich) to decide|Sie hat sich **entschlossen**, zu kündigen.|She has decided to quit.|
+entschlossen|adj|determined|Er wirkt sehr **entschlossen**.|He seems very determined.|
+der Entschluss|n|decision|Das war ein mutiger **Entschluss**.|That was a brave decision.|
+verschließen|v|to lock, to seal|Das Glas gut **verschließen**.|Seal the jar well.|
+der Schluss|n|end, conclusion|Zum **Schluss** gab es Applaus.|At the end there was applause.|
+der Schlüssel|n|key|Wo ist mein **Schlüssel**?|Where's my key?|🔑
+der Beschluss|n|decision, resolution|Der **Beschluss** fiel einstimmig.|The decision was unanimous.|
+das Schloss|n|castle; lock|Das **Schloss** liegt auf einem Hügel.|The castle stands on a hill.|🏰
+geschlossen|adj|closed|Das Geschäft ist sonntags **geschlossen**.|The shop is closed on Sundays.|
+die Schließung|n|closure|Die **Schließung** der Fabrik ist beschlossen.|The closure of the factory has been decided.|
+# root=Kirche | theme=Sociedad, política y ley
+die Kirche|n|church|Die **Kirche** ist sehr alt.|The church is very old.|⛪
+kirchlich|adj|church, ecclesiastical|Sie haben **kirchlich** geheiratet.|They had a church wedding.|
+die Pfarrkirche|n|parish church|Die **Pfarrkirche** steht im Dorfzentrum.|The parish church stands in the village centre.|
+der Pfarrer|n|priest, pastor|Der **Pfarrer** hält die Predigt.|The priest gives the sermon.|
+# root=ähnlich | theme=Cualidades y descripciones
+ähnlich|adj|similar|Die beiden Schwestern sehen sich **ähnlich**.|The two sisters look similar.|
+die Ähnlichkeit|n|similarity|Es gibt eine große **Ähnlichkeit**.|There's a strong similarity.|
+# root=Klasse | theme=Educación y conocimiento
+die Klasse|n|class|In meiner **Klasse** sind 25 Schüler.|There are 25 pupils in my class.|
+klassisch|adj|classical; classic|Sie hört gern **klassische** Musik.|She likes listening to classical music.|🎻
+der Klassiker|n|classic|Dieser Film ist ein **Klassiker**.|This film is a classic.|
+die Klassik|n|classical period/music|Er ist ein Fan der **Klassik**.|He's a fan of classical music.|
+erstklassig|adj|first-class|Der Service war **erstklassig**.|The service was first-class.|
+das Klassenzimmer|n|classroom|Das **Klassenzimmer** ist hell.|The classroom is bright.|
+die Schulklasse|n|school class|Eine **Schulklasse** besucht das Museum.|A school class is visiting the museum.|
+der Klassenerhalt|n|avoiding relegation|Das Team kämpft um den **Klassenerhalt**.|The team is fighting to avoid relegation.|
+die Mittelklasse|n|middle class|Die **Mittelklasse** schrumpft.|The middle class is shrinking.|
+# root=schlimm | theme=Cualidades y descripciones
+schlimm|adj|bad, terrible|Das ist nicht so **schlimm**.|That's not so bad.|
+verschlimmern|v|to make worse|Das **verschlimmert** die Lage.|That makes the situation worse.|
+# root=warten | theme=Tiempo y calendario
+warten|v|to wait|Ich **warte** auf den Bus.|I'm waiting for the bus.|⏳
+erwarten|v|to expect|Wir **erwarten** viele Gäste.|We're expecting a lot of guests.|
+die Erwartung|n|expectation|Das Hotel hat meine **Erwartungen** übertroffen.|The hotel exceeded my expectations.|
+unerwartet|adj|unexpected|Das kam völlig **unerwartet**.|That came completely unexpectedly.|
+abwarten|v|to wait (and see)|Wir müssen **abwarten**.|We'll have to wait and see.|
+die Wartezeit|n|waiting time|Die **Wartezeit** beträgt eine Stunde.|The waiting time is one hour.|
+die Wartung|n|maintenance|Das Auto muss zur **Wartung**.|The car needs servicing.|
+der Torwart|n|goalkeeper|Der **Torwart** hielt den Elfmeter.|The goalkeeper saved the penalty.|🧤
+das Wartezimmer|n|waiting room|Bitte nehmen Sie im **Wartezimmer** Platz.|Please take a seat in the waiting room.|
+# root=wärts | theme=Espacio y posición
+vorwärts|adv|forwards|Wir müssen **vorwärts** schauen.|We have to look forward.|
+rückwärts|adv|backwards|Er fährt **rückwärts** in die Garage.|He's reversing into the garage.|
+auswärts|adv|away (from home)|Wir essen heute **auswärts**.|We're eating out today.|
+auswärtig|adj|external; foreign|Das **Auswärtige** Amt ist das Außenministerium.|The Federal Foreign Office is the foreign ministry.|
+das Auswärtsspiel|n|away match|Das **Auswärtsspiel** haben wir verloren.|We lost the away match.|
+# root=Prozent | theme=Números y cantidades
+das Prozent|n|percent|Die Preise sind um fünf **Prozent** gestiegen.|Prices have risen by five percent.|
+der Prozentsatz|n|percentage|Ein hoher **Prozentsatz** der Leute ist dafür.|A high percentage of people are in favour.|
+prozentual|adj|percentage, proportional|**Prozentual** ist das wenig.|In percentage terms that's not much.|
+der Prozentpunkt|n|percentage point|Die Partei verlor drei **Prozentpunkte**.|The party lost three percentage points.|
+# root=Magd | theme=Personas y relaciones
+das Mädchen|n|girl|Das **Mädchen** spielt Geige.|The girl is playing the violin.|👧
+die Magd|n|maid (historical)|Die **Magd** arbeitete auf dem Hof.|The maid worked on the farm.|
+# root=hören | theme=Pensamiento y percepción
+hören|v|to hear; to listen|Ich **höre** gern Radio.|I like listening to the radio.|👂
+gehören|v|to belong|Wem **gehört** das Auto?|Who does the car belong to?|
+aufhören|v|to stop|**Hör** endlich **auf**!|Stop it!|
+anhören|v|to listen to|Hör dir dieses Lied **an**!|Listen to this song!|
+zuhören|v|to listen|Du **hörst** mir nicht **zu**!|You're not listening to me!|
+der Zuhörer|n|listener|Die **Zuhörer** klatschten.|The listeners clapped.|
+der Hörer|n|listener; receiver (phone)|Er nahm den **Hörer** ab.|He picked up the receiver.|
+das Gehör|n|hearing|Sie hat ein gutes **Gehör**.|She has good hearing.|
+angehören|v|to belong to, to be a member|Er **gehört** der Partei **an**.|He's a member of the party.|
+der Angehörige|n|relative|Die **Angehörigen** wurden informiert.|The relatives were informed.|
+angehörig|adj|belonging to|Die der Gruppe **angehörigen** Personen wurden befragt.|The people belonging to the group were questioned.|
+die Zugehörigkeit|n|belonging, membership|Die **Zugehörigkeit** zur Familie ist ihm wichtig.|Belonging to the family matters to him.|
+zugehörig|adj|associated, belonging|Das Haus und der **zugehörige** Garten.|The house and the garden that belongs to it.|
+gehörig|adj|proper, good (thorough)|Er bekam eine **gehörige** Strafe.|He got a proper punishment.|
+abhören|v|to tap, to eavesdrop|Das Telefon wurde **abgehört**.|The phone was tapped.|
+verhören|v|to interrogate; (sich) to mishear|Die Polizei **verhört** den Zeugen.|The police are interrogating the witness.|
+das Verhör|n|interrogation|Das **Verhör** dauerte die ganze Nacht.|The interrogation lasted all night.|
+die Behörde|n|authority, agency|Wenden Sie sich an die zuständige **Behörde**.|Contact the relevant authority.|
+gehorchen|v|to obey|Der Hund **gehorcht** nicht.|The dog doesn't obey.|
+der Gehorsam|n|obedience|Er verlangt absoluten **Gehorsam**.|He demands absolute obedience.|
+# root=früh | theme=Tiempo y calendario
+früh|adj|early|Ich stehe **früh** auf.|I get up early.|🌄
+früher|adv|earlier; formerly|**Früher** wohnte ich in Madrid.|I used to live in Madrid.|
+frühestens|adv|at the earliest|Ich komme **frühestens** um acht.|I'll come at eight at the earliest.|
+das Frühstück|n|breakfast|Was gibt es zum **Frühstück**?|What's for breakfast?|🥐
+frühstücken|v|to have breakfast|Wir **frühstücken** um acht.|We have breakfast at eight.|
+der Frühling|n|spring|Im **Frühling** wird es wärmer.|It gets warmer in spring.|🌷
+# root=Moment | theme=Tiempo y calendario
+der Moment|n|moment|Einen **Moment**, bitte!|One moment, please!|
+momentan|adj|at the moment, current|**Momentan** habe ich keine Zeit.|I don't have time at the moment.|
+# root=ernst | theme=Emociones y carácter
+ernst|adj|serious|Das ist ein **ernstes** Problem.|That's a serious problem.|
+der Ernst|n|seriousness|Ist das dein **Ernst**?|Are you serious?|
+ernsthaft|adj|serious, earnest|Wir müssen **ernsthaft** reden.|We need to have a serious talk.|
+der Ernstfall|n|emergency|Im **Ernstfall** rufen Sie diese Nummer an.|In an emergency call this number.|

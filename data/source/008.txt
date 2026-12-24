@@ -1,0 +1,232 @@
+#- Kennedy, the, de, Lateinamerika, Ornament, bussgeld, grossteil, Tagesschau, Tagesspiegel, Vintage, Montage, Mietwagen, Russland, England, Griechenland, Island, Holland, Norwegen, Ausgebildete, Kleiner, Klein, Norddeutscher, Personalie
+# root=spielen | theme=Arte, cultura y ocio
+spielen|v|to play|Die Kinder **spielen** im Park.|The children are playing in the park.|🎲
+das Spiel|n|game, match|Das **Spiel** endete unentschieden.|The match ended in a draw.|⚽
+ausspielen|v|to play off|Er **spielt** die beiden gegeneinander **aus**.|He plays the two off against each other.|
+die Spielerin|n|player (female)|Die **Spielerin** schießt ein Tor.|The player scores a goal.|
+das Endspiel|n|final (match)|Wir stehen im **Endspiel**!|We're in the final!|
+der Spieler|n|player|Er ist der beste **Spieler** im Team.|He's the best player on the team.|
+das Beispiel|n|example|Kannst du mir ein **Beispiel** geben?|Can you give me an example?|
+beispielsweise|adv|for example|Wir könnten **beispielsweise** ins Kino gehen.|We could go to the cinema, for example.|
+das Schauspiel|n|play, drama; spectacle|Der Sonnenuntergang war ein tolles **Schauspiel**.|The sunset was a great spectacle.|
+der Schauspieler|n|actor|Der **Schauspieler** hat einen Oscar gewonnen.|The actor won an Oscar.|🎭
+die Schauspielerin|n|actress|Sie ist eine bekannte **Schauspielerin**.|She is a well-known actress.|
+der Spieltag|n|match day|Am letzten **Spieltag** wurde es spannend.|It got exciting on the last match day.|
+das Spielzeug|n|toy(s)|Das Kind räumt sein **Spielzeug** auf.|The child is tidying up their toys.|🧸
+das Heimspiel|n|home game|Am Samstag haben wir ein **Heimspiel**.|We have a home game on Saturday.|
+mitspielen|v|to play along, to join in|Darf ich **mitspielen**?|Can I play too?|
+abspielen|v|to play (a recording); (sich) to happen|Die Szene **spielt** sich in Paris **ab**.|The scene takes place in Paris.|
+der Spielplatz|n|playground|Wir gehen auf den **Spielplatz**.|We're going to the playground.|🛝
+die Anspielung|n|allusion, hint|Das war eine **Anspielung** auf seinen Fehler.|That was an allusion to his mistake.|
+das Videospiel|n|video game|Er spielt jeden Abend **Videospiele**.|He plays video games every evening.|🎮
+spielerisch|adj|playful|Kinder lernen **spielerisch**.|Children learn through play.|
+das Länderspiel|n|international match|Heute Abend gibt es ein **Länderspiel**.|There's an international match tonight.|
+das Glücksspiel|n|gambling, game of chance|**Glücksspiel** kann süchtig machen.|Gambling can be addictive.|🎰
+# root=ein | theme=Números y cantidades
+einige|pron|some, a few|Ich habe **einige** Fragen.|I have a few questions.|
+einigermaßen|adv|reasonably, fairly|Mir geht es **einigermaßen** gut.|I'm reasonably well.|
+einigen|v|(sich) to agree|Wir haben uns auf einen Preis **geeinigt**.|We agreed on a price.|🤝
+die Einigung|n|agreement|Es gab keine **Einigung**.|No agreement was reached.|
+einig|adj|agreed, in agreement|Darüber sind wir uns **einig**.|We're agreed on that.|
+die Einigkeit|n|unity, agreement|**Einigkeit** und Recht und Freiheit.|Unity and justice and freedom.|
+vereinigen|v|to unite, to combine|Die beiden Firmen haben sich **vereinigt**.|The two companies have merged.|
+die Vereinigung|n|association, union|Er ist Mitglied einer **Vereinigung** von Ärzten.|He's a member of an association of doctors.|
+der Verein|n|club, association|Ich bin im Fußball**verein**.|I'm in the football club.|
+vereinbaren|v|to agree, to arrange|Wir haben einen Termin **vereinbart**.|We arranged an appointment.|
+vereinen|v|to unite|Die Vereinten Nationen **vereinen** fast alle Länder.|The United Nations unites almost all countries.|
+vereinbar|adj|compatible|Beruf und Familie sind gut **vereinbar**.|Work and family are easy to combine.|
+vereinzelt|adj|isolated, occasional|Es gibt **vereinzelt** Schauer.|There are isolated showers.|
+der Förderverein|n|support association|Der **Förderverein** sammelt Geld für die Schule.|The support association raises money for the school.|
+die Vereinbarung|n|agreement, arrangement|Wir halten uns an die **Vereinbarung**.|We stick to the agreement.|
+der Einzelfall|n|isolated case|Das ist kein **Einzelfall**.|That's not an isolated case.|
+einzig|adj|only, sole|Du bist die **einzige**, die mich versteht.|You're the only one who understands me.|
+einzigartig|adj|unique|Die Landschaft ist **einzigartig**.|The landscape is unique.|
+einst|adv|once, formerly|Hier stand **einst** eine Burg.|A castle once stood here.|
+einsam|adj|lonely, solitary|Ohne dich fühle ich mich **einsam**.|I feel lonely without you.|
+die Einsamkeit|n|loneliness|Viele alte Menschen leiden unter **Einsamkeit**.|Many old people suffer from loneliness.|
+die Einheit|n|unit; unity|Der Tag der Deutschen **Einheit** ist am 3. Oktober.|German Unity Day is on 3 October.|
+einheitlich|adj|uniform, standardised|Wir brauchen eine **einheitliche** Lösung.|We need a uniform solution.|
+die Kleinigkeit|n|small thing, trifle|Das ist nur eine **Kleinigkeit**.|That's only a small thing.|
+# root=rein | theme=Casa y hogar
+rein|adj|pure, clean|Das Hemd ist aus **reiner** Baumwolle.|The shirt is made of pure cotton.|
+reinigen|v|to clean|Wir lassen den Anzug **reinigen**.|We're having the suit cleaned.|🧽
+die Reinigung|n|cleaning; dry cleaner's|Ich bringe die Jacke in die **Reinigung**.|I'm taking the jacket to the dry cleaner's.|
+bereinigen|v|to settle, to clean up|Wir müssen die Sache **bereinigen**.|We have to settle the matter.|
+die Verunreinigung|n|contamination, pollution|Das Wasser zeigt **Verunreinigungen**.|The water shows contamination.|
+# root=richtig | theme=Cualidades y descripciones
+richtig|adj|right, correct; really|Die Antwort ist **richtig**.|The answer is correct.|✅
+die Richtigkeit|n|correctness|Ich bestätige die **Richtigkeit** der Angaben.|I confirm the accuracy of the information.|
+aufrichtig|adj|sincere, honest|Er hat sich **aufrichtig** entschuldigt.|He apologised sincerely.|
+benachrichtigen|v|to notify, to inform|Wir **benachrichtigen** Sie per E-Mail.|We'll notify you by email.|
+die Benachrichtigung|n|notification|Du hast eine neue **Benachrichtigung**.|You have a new notification.|🔔
+die Nachricht|n|message; (pl.) news|Ich habe dir eine **Nachricht** geschickt.|I sent you a message.|✉️
+richten|v|to direct, to aim; to prepare|Die Frage **richtet** sich an alle.|The question is directed at everyone.|
+die Hinrichtung|n|execution|Die **Hinrichtung** wurde verschoben.|The execution was postponed.|
+hinrichten|v|to execute|Der Gefangene wurde **hingerichtet**.|The prisoner was executed.|
+die Errichtung|n|construction, establishment|Die **Errichtung** des Denkmals kostete viel.|Building the monument cost a lot.|
+anrichten|v|to cause (damage); to prepare (food)|Der Sturm hat großen Schaden **angerichtet**.|The storm caused great damage.|
+die Richtung|n|direction|In welche **Richtung** müssen wir gehen?|Which direction do we have to go?|🧭
+der Richter|n|judge|Der **Richter** sprach das Urteil.|The judge pronounced the verdict.|⚖️
+einrichten|v|to furnish; to set up|Sie haben die Wohnung schön **eingerichtet**.|They've furnished the flat nicely.|
+die Einrichtung|n|furnishings; institution, facility|Die **Einrichtung** ist modern.|The furnishings are modern.|
+errichten|v|to erect, to build|Hier wird ein neues Hotel **errichtet**.|A new hotel is being built here.|
+berichten|v|to report|Die Zeitung **berichtet** über den Unfall.|The newspaper is reporting on the accident.|
+der Bericht|n|report|Ich muss einen **Bericht** schreiben.|I have to write a report.|📝
+die Berichterstattung|n|reporting, coverage|Die **Berichterstattung** war einseitig.|The coverage was one-sided.|
+der Unterricht|n|lesson(s), teaching|Der **Unterricht** beginnt um acht.|Lessons start at eight.|🏫
+unterrichten|v|to teach; to inform|Sie **unterrichtet** Mathe an einer Schule.|She teaches maths at a school.|
+ausrichten|v|to pass on (message); to align; to host|Kannst du ihm etwas **ausrichten**?|Can you give him a message?|
+die Ausrichtung|n|orientation, alignment|Die politische **Ausrichtung** der Zeitung ist klar.|The newspaper's political orientation is clear.|
+verrichten|v|to perform, to carry out|Er **verrichtet** seine Arbeit gewissenhaft.|He carries out his work conscientiously.|
+das Gericht|n|court; dish (meal)|Der Fall kommt vor **Gericht**.|The case is going to court.|
+das Amtsgericht|n|local court|Der Fall liegt beim **Amtsgericht**.|The case is at the local court.|
+der Gerichtshof|n|court of justice|Der Europäische **Gerichtshof** hat entschieden.|The European Court of Justice has ruled.|
+gerichtlich|adj|judicial, legal|Sie gingen **gerichtlich** gegen ihn vor.|They took legal action against him.|
+die Richtlinie|n|guideline|Die EU hat neue **Richtlinien** erlassen.|The EU has issued new guidelines.|
+# root=halten | theme=Acciones cotidianas
+halten|v|to hold; to stop; to keep|Der Bus **hält** direkt vor dem Haus.|The bus stops right outside the house.|✋
+vorhalten|v|to reproach; to hold up|Er **hält** mir meine Fehler **vor**.|He reproaches me for my mistakes.|
+mithalten|v|to keep up|Ich kann mit ihm nicht **mithalten**.|I can't keep up with him.|
+die Einhaltung|n|compliance, observance|Die **Einhaltung** der Regeln wird kontrolliert.|Compliance with the rules is checked.|
+die Erhaltung|n|preservation|Die **Erhaltung** der Natur ist wichtig.|The preservation of nature is important.|
+unterhaltsam|adj|entertaining|Der Film war sehr **unterhaltsam**.|The film was very entertaining.|
+vorbehalten|v|to reserve|Änderungen **vorbehalten**.|Subject to change.|
+der Vorbehalt|n|reservation|Er hat **Vorbehalte** gegen den Plan.|He has reservations about the plan.|
+der Halt|n|stop; hold, support|Nächster **Halt**: Hauptbahnhof.|Next stop: central station.|
+die Haltestelle|n|(bus/tram) stop|Wo ist die nächste **Haltestelle**?|Where's the nearest stop?|🚏
+erhalten|v|to receive; to preserve|Haben Sie meinen Brief **erhalten**?|Did you receive my letter?|
+erhältlich|adj|available, obtainable|Das Buch ist überall **erhältlich**.|The book is available everywhere.|
+enthalten|v|to contain|Das Getränk **enthält** viel Zucker.|The drink contains a lot of sugar.|
+der Inhalt|n|content(s)|Der **Inhalt** des Pakets war kaputt.|The contents of the parcel were broken.|
+inhaltlich|adj|in terms of content|**Inhaltlich** ist der Text gut.|In terms of content, the text is good.|
+beinhalten|v|to include, to contain|Der Preis **beinhaltet** das Frühstück.|The price includes breakfast.|
+das Verhalten|n|behaviour|Sein **Verhalten** war seltsam.|His behaviour was strange.|
+verhalten|v|(sich) to behave|Wie soll ich mich **verhalten**?|How should I behave?|
+die Verhaltensweise|n|behaviour|Diese **Verhaltensweise** ist typisch.|This behaviour is typical.|
+das Verhältnis|n|relationship; ratio|Ich habe ein gutes **Verhältnis** zu meinen Eltern.|I have a good relationship with my parents.|
+verhältnismäßig|adv|relatively, proportionate|Das ist **verhältnismäßig** billig.|That's relatively cheap.|
+behalten|v|to keep; to remember|Du kannst das Buch **behalten**.|You can keep the book.|
+beibehalten|v|to keep, to retain|Wir **behalten** das alte System **bei**.|We're keeping the old system.|
+der Behälter|n|container|Wirf das Glas in den richtigen **Behälter**.|Throw the glass into the right container.|🫙
+unterhalten|v|(sich) to talk; to entertain|Wir haben uns lange **unterhalten**.|We talked for a long time.|
+die Unterhaltung|n|conversation; entertainment|Das war eine nette **Unterhaltung**.|That was a nice conversation.|
+die Haltung|n|attitude; posture|Er hat eine aufrechte **Haltung**.|He has an upright posture.|
+das Gehalt|n|salary|Sie bekommt ein gutes **Gehalt**.|She gets a good salary.|💶
+aufhalten|v|to stop, to delay; (sich) to stay|Ich will dich nicht **aufhalten**.|I don't want to hold you up.|
+der Aufenthalt|n|stay|Wir wünschen einen schönen **Aufenthalt**!|We wish you a pleasant stay!|
+die Aufenthaltserlaubnis|n|residence permit|Er hat eine **Aufenthaltserlaubnis** beantragt.|He has applied for a residence permit.|
+der Haushalt|n|household; budget|Wer macht bei euch den **Haushalt**?|Who does the housework at your place?|
+abhalten|v|to hold (meeting); to keep from|Der Regen hat uns nicht **abgehalten**.|The rain didn't stop us.|
+festhalten|v|to hold on to; to record|**Halt** dich gut **fest**!|Hold on tight!|
+einhalten|v|to keep to, to observe|Bitte **halten** Sie die Regeln **ein**.|Please observe the rules.|
+anhalten|v|to stop; to continue (last)|Das Auto **hielt** an der Ampel **an**.|The car stopped at the traffic lights.|
+anhaltend|adj|persistent, continuing|Wegen **anhaltender** Regenfälle gab es Hochwasser.|Due to persistent rain there was flooding.|
+zurückhalten|v|to hold back|Sie konnte die Tränen nicht **zurückhalten**.|She couldn't hold back her tears.|
+zurückhaltend|adj|reserved, restrained|Er ist eher **zurückhaltend**.|He's rather reserved.|
+aushalten|v|to bear, to endure|Ich kann die Hitze nicht **aushalten**.|I can't stand the heat.|
+der Zusammenhalt|n|cohesion, solidarity|Der **Zusammenhalt** im Team ist groß.|The team spirit is strong.|
+haltbar|adj|durable; non-perishable|Die Milch ist bis Freitag **haltbar**.|The milk keeps until Friday.|
+# root=Tag | theme=Tiempo y calendario
+der Tag|n|day|Ich wünsche dir einen schönen **Tag**.|Have a nice day.|☀️
+täglich|adj|daily|Ich gehe **täglich** spazieren.|I go for a walk every day.|
+tagen|v|to meet, to be in session|Der Ausschuss **tagt** morgen.|The committee meets tomorrow.|
+die Tagung|n|conference, meeting|Sie fährt zu einer **Tagung** nach Bonn.|She's going to a conference in Bonn.|
+tagsüber|adv|during the day|**Tagsüber** ist es hier sehr ruhig.|It's very quiet here during the day.|
+tagelang|adj|for days|Es hat **tagelang** geregnet.|It rained for days.|
+das Tagebuch|n|diary|Sie schreibt jeden Abend in ihr **Tagebuch**.|She writes in her diary every evening.|📔
+die Tageszeitung|n|daily newspaper|Er liest zwei **Tageszeitungen**.|He reads two daily newspapers.|
+die Tagesordnung|n|agenda|Was steht heute auf der **Tagesordnung**?|What's on the agenda today?|
+das Tageslicht|n|daylight|Bei **Tageslicht** sieht das anders aus.|It looks different in daylight.|
+der Alltag|n|everyday life|Im **Alltag** spreche ich viel Deutsch.|I speak a lot of German in everyday life.|
+alltäglich|adj|everyday, ordinary|Das ist ein **alltägliches** Problem.|That's an everyday problem.|
+der Mittag|n|midday, noon|Zu **Mittag** esse ich in der Kantine.|At lunchtime I eat in the canteen.|🕛
+das Mittagessen|n|lunch|Was gibt es zum **Mittagessen**?|What's for lunch?|🍲
+der Nachmittag|n|afternoon|Am **Nachmittag** gehen wir schwimmen.|We're going swimming in the afternoon.|
+der Vormittag|n|morning (before noon)|Am **Vormittag** arbeite ich im Büro.|In the morning I work in the office.|
+der Geburtstag|n|birthday|Alles Gute zum **Geburtstag**!|Happy birthday!|🎂
+der Feiertag|n|public holiday|Morgen ist ein **Feiertag**.|Tomorrow is a public holiday.|
+der Montag|n|Monday|Am **Montag** fange ich an.|I start on Monday.|
+der Dienstag|n|Tuesday|Der Kurs ist jeden **Dienstag**.|The course is every Tuesday.|
+der Donnerstag|n|Thursday|Wir treffen uns am **Donnerstag**.|We'll meet on Thursday.|
+der Freitag|n|Friday|Am **Freitag** gehen wir aus.|We're going out on Friday.|
+der Samstag|n|Saturday|Am **Samstag** gehe ich auf den Markt.|On Saturday I go to the market.|
+der Sonntag|n|Sunday|Am **Sonntag** sind die Geschäfte zu.|On Sunday the shops are closed.|
+der Wochentag|n|weekday|Welcher **Wochentag** ist heute?|What day of the week is it today?|
+der Bundestag|n|Bundestag (German parliament)|Der **Bundestag** hat das Gesetz beschlossen.|The Bundestag passed the law.|
+der Landtag|n|state parliament|Im **Landtag** wird heute diskutiert.|There's a debate in the state parliament today.|
+der Vertrag|n|contract|Ich habe den **Vertrag** unterschrieben.|I've signed the contract.|
+der Arbeitsvertrag|n|employment contract|Ich habe den **Arbeitsvertrag** unterschrieben.|I've signed the employment contract.|
+# root=Stadt | theme=Ciudad y lugares
+die Stadt|n|town, city|Ich wohne in einer kleinen **Stadt**.|I live in a small town.|🏙️
+städtisch|adj|urban, municipal|Das ist ein **städtisches** Krankenhaus.|That's a municipal hospital.|
+die Hauptstadt|n|capital (city)|Berlin ist die **Hauptstadt** Deutschlands.|Berlin is the capital of Germany.|
+die Innenstadt|n|city centre, downtown|In der **Innenstadt** gibt es viele Geschäfte.|There are many shops in the city centre.|
+der Stadtteil|n|district, quarter|In welchem **Stadtteil** wohnst du?|Which district do you live in?|
+die Altstadt|n|old town|Die **Altstadt** ist wunderschön.|The old town is gorgeous.|
+der Stadtrat|n|city council; councillor|Der **Stadtrat** hat den Plan abgelehnt.|The city council rejected the plan.|
+die Kleinstadt|n|small town|Sie kommt aus einer **Kleinstadt**.|She comes from a small town.|
+die Heimatstadt|n|home town|Meine **Heimatstadt** liegt am Meer.|My home town is by the sea.|
+die Stadtverwaltung|n|city administration|Die **Stadtverwaltung** ist im Rathaus.|The city administration is in the town hall.|
+das Stadtzentrum|n|city centre|Das Hotel liegt im **Stadtzentrum**.|The hotel is in the city centre.|
+die Stätte|n|place, site|Das ist eine historische **Stätte**.|That's a historic site.|
+die Werkstätte|n|workshop|Er arbeitet in einer **Werkstätte** für Möbel.|He works in a furniture workshop.|
+statt|prep|instead of|**Statt** zu arbeiten, schläft er.|Instead of working, he's sleeping.|
+stattdessen|adv|instead|Ich hatte keine Zeit, **stattdessen** habe ich angerufen.|I didn't have time, so I phoned instead.|
+das Stadion|n|stadium|Das **Stadion** war voll.|The stadium was full.|🏟️
+# root=Land | theme=Naturaleza y animales
+das Land|n|country; land; countryside|Wir wohnen auf dem **Land**.|We live in the countryside.|🌾
+ländlich|adj|rural|Die Gegend ist sehr **ländlich**.|The area is very rural.|
+die Landschaft|n|landscape|Die **Landschaft** in Bayern ist schön.|The landscape in Bavaria is beautiful.|🏞️
+landen|v|to land|Das Flugzeug ist sicher **gelandet**.|The plane landed safely.|🛬
+die Landung|n|landing|Die **Landung** war etwas unruhig.|The landing was a bit bumpy.|
+der Landkreis|n|district|Der **Landkreis** hat 200.000 Einwohner.|The district has 200,000 inhabitants.|
+das Bundesland|n|federal state|Bayern ist das größte **Bundesland**.|Bavaria is the largest federal state.|
+das Gelände|n|grounds, terrain, site|Das **Gelände** der Uni ist riesig.|The university grounds are huge.|
+die Landwirtschaft|n|agriculture|Viele Leute arbeiten in der **Landwirtschaft**.|Many people work in agriculture.|🚜
+landwirtschaftlich|adj|agricultural|Das sind **landwirtschaftliche** Flächen.|Those are agricultural areas.|
+die Heimat|n|home, homeland|Spanien ist meine **Heimat**.|Spain is my home.|
+das Heimatland|n|homeland|Er kehrt in sein **Heimatland** zurück.|He's returning to his homeland.|
+die Niederlande|n|Netherlands|Wir fahren in die **Niederlande**.|We're going to the Netherlands.|🇳🇱
+niederländisch|adj|Dutch|Sie spricht fließend **Niederländisch**.|She speaks fluent Dutch.|
+das Festland|n|mainland|Die Fähre fährt zurück zum **Festland**.|The ferry goes back to the mainland.|
+das Landgericht|n|regional court|Der Fall wird vor dem **Landgericht** verhandelt.|The case is being heard at the regional court.|
+# root=Weg | theme=Movimiento y viajes
+der Weg|n|way, path|Kannst du mir den **Weg** zum Bahnhof zeigen?|Can you show me the way to the station?|🛤️
+weg|adv|away, gone|Meine Schlüssel sind **weg**!|My keys are gone!|
+wegen|prep|because of|**Wegen** des Regens bleiben wir drinnen.|Because of the rain we're staying inside.|
+deswegen|adv|that's why, therefore|Ich war krank, **deswegen** war ich nicht da.|I was ill, that's why I wasn't there.|
+bewegen|v|to move|Ich kann meinen Arm nicht **bewegen**.|I can't move my arm.|
+beweglich|adj|mobile, flexible|Er ist nach der Operation wieder **beweglich**.|He's mobile again after the operation.|
+bewegt|adj|eventful; moved|Sie hatte ein **bewegtes** Leben.|She had an eventful life.|
+die Bewegung|n|movement; exercise|Du brauchst mehr **Bewegung**.|You need more exercise.|🏃
+bewegend|adj|moving, touching|Das war eine **bewegende** Rede.|That was a moving speech.|
+der Beweggrund|n|motive|Was war sein **Beweggrund**?|What was his motive?|
+wegfahren|v|to drive away, to go away|Wir **fahren** übers Wochenende **weg**.|We're going away for the weekend.|
+weggehen|v|to go away, to leave|Geh nicht **weg**, ich bin gleich zurück!|Don't go away, I'll be right back!|
+wegwerfen|v|to throw away|**Wirf** das alte Brot nicht **weg**!|Don't throw the old bread away!|🗑️
+der Umweg|n|detour|Wir haben einen **Umweg** gemacht.|We made a detour.|
+der Radweg|n|cycle path|Fahr bitte auf dem **Radweg**!|Please ride on the cycle path!|🚲
+der Ausweg|n|way out|Es gibt immer einen **Ausweg**.|There's always a way out.|
+# root=drei | theme=Números y cantidades
+drei|num|three|Wir haben **drei** Kinder.|We have three children.|3️⃣
+dreimal|adv|three times|Ich habe **dreimal** geklingelt.|I rang three times.|
+dreißig|num|thirty|Sie ist **dreißig** Jahre alt.|She's thirty years old.|
+dreizehn|num|thirteen|Freitag, der **Dreizehnte**, bringt Unglück.|Friday the thirteenth brings bad luck.|
+das Dreieck|n|triangle|Zeichne ein **Dreieck**.|Draw a triangle.|🔺
+dritte|adj|third|Das ist mein **dritter** Kaffee heute.|That's my third coffee today.|
+das Drittel|n|third (fraction)|Ein **Drittel** der Schüler war krank.|A third of the pupils were ill.|
+drittens|adv|thirdly|**Drittens** ist es zu teuer.|Thirdly, it's too expensive.|
+# root=leicht | theme=Cualidades y descripciones
+vielleicht|adv|perhaps, maybe|**Vielleicht** komme ich später.|Maybe I'll come later.|🤷
+leicht|adj|light; easy|Der Koffer ist ganz **leicht**.|The suitcase is quite light.|🪶
+die Leichtigkeit|n|ease, lightness|Sie löst die Aufgabe mit **Leichtigkeit**.|She solves the task with ease.|
+erleichtern|v|to make easier; to relieve|Das neue Programm **erleichtert** die Arbeit.|The new program makes the work easier.|
+erleichtert|adj|relieved|Ich bin so **erleichtert**!|I'm so relieved!|😮‍💨
+die Erleichterung|n|relief|Das war eine große **Erleichterung**.|That was a great relief.|
+leichtsinnig|adj|careless, reckless|Das war ganz schön **leichtsinnig**.|That was pretty reckless.|
+die Leichtathletik|n|athletics|Sie trainiert **Leichtathletik**.|She trains in athletics.|🏃
+# root=genau | theme=Cualidades y descripciones
+genau|adj|exact, precise; exactly|Das ist **genau** richtig.|That's exactly right.|🎯
+genauso|adv|just as, exactly the same|Ich sehe das **genauso**.|I see it exactly the same way.|
+die Genauigkeit|n|accuracy, precision|Die Uhr läuft mit großer **Genauigkeit**.|The clock runs with great precision.|
+ungenau|adj|inaccurate, imprecise|Die Angaben sind zu **ungenau**.|The information is too imprecise.|

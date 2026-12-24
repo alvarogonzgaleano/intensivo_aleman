@@ -1,0 +1,731 @@
+# Day 2 usage notes
+@ nur
+u: Adverb "only, just". It goes right before the word it limits. "Nicht nur ... sondern auch" = not only ... but also. In wishes and commands it adds urgency: Komm nur herein!
+e: Das kostet nur drei Euro. | That only costs three euros.
+e: Wenn ich nur mehr Zeit hätte! | If only I had more time!
+@ wenn
+u: Subordinating conjunction "if; when(ever)"; the verb goes to the end. Use wenn for conditions, present/future events and repeated past events; use als for a single past event. "Wenn ... dann" is a common pair.
+e: Wenn du Zeit hast, ruf mich an. | If you have time, call me.
+e: Immer wenn ich ihn sehe, lacht er. | Whenever I see him, he laughs.
+@ wenngleich
+u: Formal conjunction "although, even though" (= obwohl); verb at the end. Mostly written.
+e: Das Essen war gut, wenngleich etwas teuer. | The food was good, though a little expensive.
+e: Wenngleich es regnete, gingen wir spazieren. | Although it was raining, we went for a walk.
+@ was
+u: Question word "what" and relative pronoun "what/which" after alles, nichts, etwas, das or a whole clause (Er kam zu spät, was mich ärgerte). In speech it also replaces etwas: Ich habe was gehört.
+e: Alles, was du sagst, stimmt. | Everything you say is true.
+e: Was ist das? | What's that?
+@ etwas
+u: Indefinite pronoun "something, anything" and adverb "a little, somewhat". It doesn't change form; in speech it's often shortened to was. With adjectives: etwas Schönes (something nice).
+e: Ich habe dir etwas mitgebracht. | I've brought you something.
+e: Kannst du etwas langsamer sprechen? | Can you speak a bit more slowly?
+@ irgendwas
+u: Colloquial "something or other, anything" (= irgendetwas). It shows the speaker doesn't care or know what.
+e: Ich muss irgendwas essen. | I need to eat something.
+e: Ist irgendwas passiert? | Has something happened?
+@ warum
+u: Question word "why"; also starts indirect questions (verb at the end). The neutral, most common way to ask why. Answer with weil or denn.
+e: Warum bist du so müde? | Why are you so tired?
+e: Ich weiß nicht, warum er geht. | I don't know why he's leaving.
+@ weshalb
+u: Question word "why, for what reason", a little more formal than warum. Also relative: der Grund, weshalb ...
+e: Weshalb fragst du? | Why do you ask?
+e: Das ist der Grund, weshalb ich gekündigt habe. | That's the reason why I quit.
+@ weswegen
+u: Question word "why, on account of what"; like weshalb, slightly formal. Also used as a relative: ..., weswegen er ging.
+e: Weswegen hast du dich beschwert? | What did you complain about?
+e: Er war krank, weswegen er absagen musste. | He was ill, which is why he had to cancel.
+@ man
+u: Indefinite pronoun "one, you, people", always with a third-person singular verb. Forms: man (nom.), einen (acc.), einem (dat.). Do not confuse with der Mann (man).
+e: Wie sagt man das auf Deutsch? | How do you say that in German?
+e: Das sieht man sofort. | You can see that straight away.
+@ jemand
+u: Indefinite pronoun "someone, anyone". In writing the endings -en/-em (acc./dat.) are optional. With adjectives: jemand Neues (someone new).
+e: Kennst du jemanden in Berlin? | Do you know anyone in Berlin?
+e: Da ist jemand an der Tür. | There's someone at the door.
+@ niemand
+u: Indefinite pronoun "nobody, no one", the negative of jemand. Endings -en/-em are optional. Don't add nicht to it: one negation is enough.
+e: Ich habe niemanden gesehen. | I didn't see anyone.
+e: Niemand weiß es. | Nobody knows.
+@ jedermann
+u: Pronoun "everyone, everybody" (old-fashioned or formal; jeder is more common). Mostly in fixed phrases: nicht jedermanns Sache (not everyone's cup of tea).
+e: Das ist nicht jedermanns Sache. | That's not everyone's cup of tea.
+e: Der Kurs steht jedermann offen. | The course is open to everyone.
+@ um
+u: Preposition with the accusative: "around" (um den Tisch), "at" with clock times (um 8 Uhr), and "by" with amounts (um 10 % gestiegen). "Um ... zu" + infinitive = in order to. Separable prefix: umsteigen, umziehen.
+e: Wir sitzen um den Tisch herum. | We're sitting around the table.
+e: Ich lerne Deutsch, um in Berlin zu arbeiten. | I'm learning German in order to work in Berlin.
+@ darum
+u: Pronominal adverb "about it, for it" (bitten um → darum bitten) and adverb "that's why" (= deshalb). "Es geht darum, ..." = it's about ...
+e: Es geht darum, Zeit zu sparen. | The point is to save time.
+e: Ich hatte Hunger, darum habe ich gegessen. | I was hungry, so I ate.
+@ herum
+u: Adverb "around, about" (speech: rum). Often with um: um ... herum. In verbs: herumlaufen, herumliegen. It also means "over, finished": Die Zeit ist herum.
+e: Um den See herum gibt es einen Weg. | There's a path around the lake.
+e: Die Ferien sind schon herum. | The holidays are already over.
+@ rundherum
+u: Adverb "all around; completely". Speech often: rundum.
+e: Rundherum war alles still. | All around, everything was quiet.
+e: Ich bin rundherum zufrieden. | I'm completely satisfied.
+@ da
+u: Adverb "there; here; then" and conjunction "since, as" (giving a known reason; verb at the end). "Da sein" = to be present.
+e: Da kommt der Bus! | There's the bus!
+e: Da ich kein Auto habe, fahre ich Rad. | Since I don't have a car, I cycle.
+@ dort
+u: Adverb "there" (location, more precise than da). "Dort drüben" = over there. For movement use dorthin.
+e: Dort wohnt meine Tante. | My aunt lives there.
+e: Wir waren letztes Jahr dort. | We were there last year.
+@ dortig
+u: Adjective "local, (of) there", only before nouns, slightly formal: die dortigen Behörden.
+e: Die dortigen Preise sind niedrig. | Prices there are low.
+e: Er sprach mit den dortigen Bewohnern. | He spoke with the local residents.
+@ dorthin
+u: Adverb "there" for movement (wohin?). Opposite of dort (location). Can be split: Dort will ich hin.
+e: Ich fahre morgen dorthin. | I'm going there tomorrow.
+e: Der Weg dorthin ist lang. | The way there is long.
+@ daher
+u: Adverb "therefore, that's why" (= deshalb) and "from there". When it starts the clause, the verb follows. "Daher kommt das" = that's where it comes from.
+e: Daher kommt der Name. | That's where the name comes from.
+e: Es ist spät, daher gehe ich jetzt. | It's late, so I'm leaving now.
+@ dahin
+u: Adverb "there" (movement), and in "bis dahin" (until then / by then). "Dahin sein" = to be gone.
+e: Bis dahin bin ich fertig. | I'll be finished by then.
+e: Wie komme ich dahin? | How do I get there?
+@ damals
+u: Adverb "back then, at that time" for a completed past period. It's usually with the simple past or perfect.
+e: Damals war ich noch jung. | I was still young back then.
+e: Wir haben uns damals in Paris kennengelernt. | We met in Paris back then.
+@ dabeihaben
+u: Separable verb "to have on/with you": Ich habe kein Geld dabei. It's usually used about things you carry.
+e: Ich habe meinen Pass nicht dabei. | I don't have my passport with me.
+e: Hast du Kleingeld dabei? | Do you have any change on you?
+@ nein
+u: "No" as an answer; it stands alone, before the sentence. It doesn't negate words inside a sentence (use nicht/kein). "Nein danke" = no thanks.
+e: Nein, das stimmt nicht. | No, that's not right.
+e: Hast du Hunger? Nein, gar nicht. | Are you hungry? No, not at all.
+@ verneinen
+u: Regular verb "to say no to, to deny; to negate (grammar)". Opposite: bejahen.
+e: Sie verneinte jede Schuld. | She denied any guilt.
+e: Wie verneint man diesen Satz? | How do you make this sentence negative?
+@ ja
+u: "Yes" as an answer. As a particle inside a sentence it expresses something known or surprising: Das ist ja toll! (That's great!). After a negative question answer with doch, not ja.
+e: Ja, gerne! | Yes, please!
+e: Du bist ja schon da! | Oh, you're already here!
+@ jawohl
+u: Emphatic "yes, certainly", military or formal-sounding; also used jokingly.
+e: Jawohl, wird gemacht! | Yes sir, will do!
+e: Jawohl, so ist es. | Yes indeed, that's how it is.
+@ dann
+u: Adverb "then, after that; in that case". In sequences: erst ... dann. After wenn: Wenn ..., dann ... "Bis dann!" = see you then!
+e: Wenn du keine Zeit hast, dann komme ich allein. | If you don't have time, then I'll come alone.
+e: Bis dann! | See you then!
+@ wann
+u: Question word "when" (time questions); also in indirect questions with the verb at the end. Don't confuse it with wenn (conjunction) or als.
+e: Wann hast du Geburtstag? | When's your birthday?
+e: Weißt du, wann der Film anfängt? | Do you know when the film starts?
+@ irgendwann
+u: Adverb "sometime, at some point". The speaker doesn't know or say exactly when.
+e: Irgendwann verstehst du das. | One day you'll understand.
+e: Lass uns irgendwann mal essen gehen. | Let's go out for a meal sometime.
+@ schon
+u: Adverb "already, yet; ever". As a particle it reassures or concedes: Das klappt schon (it'll work out). "Schon wieder" = yet again.
+e: Ich habe schon gegessen. | I've already eaten.
+e: Keine Sorge, das wird schon. | Don't worry, it'll be fine.
+@ schonmal
+u: Colloquial "ever, before" (= schon einmal), in questions about experience. Also "already, in the meantime": Fang schonmal an!
+e: Hast du schonmal Sushi gegessen? | Have you ever eaten sushi?
+e: Fang schonmal an, ich komme gleich. | Start without me, I'll be right there.
+@ schonen
+u: Regular verb "to spare, to take care of, to go easy on" + accusative; sich schonen = to take it easy. Not the adverb schon.
+e: Du solltest dich mehr schonen. | You should take it easier.
+e: Das Programm schont den Akku. | The program saves the battery.
+@ verschonen
+u: Regular verb "to spare" (from harm or annoyance), with mit + dative for what is spared. Often passive: verschont bleiben.
+e: Das Dorf blieb vom Sturm verschont. | The village was spared by the storm.
+e: Verschone mich mit den Details! | Spare me the details!
+@ schonung
+u: Feminine noun "rest, protection; consideration"; also a fenced plantation of young trees in a forest.
+e: Nach der Operation braucht er Schonung. | After the operation he needs rest.
+e: Betreten der Schonung verboten. | No entry to the tree plantation.
+@ jahr
+u: Neuter noun "year" (plural Jahre). Dates: im Jahr 2020 or just 2020 (never "in 2020"). Age: Er ist zehn Jahre alt. "Seit Jahren" = for years.
+e: Frohes neues Jahr! | Happy New Year!
+e: Er ist 30 Jahre alt. | He's 30 years old.
+@ jaehrlich
+u: Adjective/adverb "annual, yearly". Similar: monatlich, wöchentlich, täglich.
+e: Die Miete steigt jährlich um zwei Prozent. | The rent rises by two percent a year.
+e: Das ist sein jährlicher Urlaub. | That's his annual holiday.
+@ jahrhundert
+u: Neuter noun "century". Written with an ordinal: im 19. Jahrhundert (neunzehnten). Abbreviation Jh.
+e: Das Haus wurde im 18. Jahrhundert gebaut. | The house was built in the 18th century.
+e: Das war das Spiel des Jahrhunderts! | That was the match of the century!
+@ jahrzehnt
+u: Neuter noun "decade". Decades by name: die Achtzigerjahre (the eighties).
+e: Das war das Jahrzehnt der Computer. | That was the decade of the computer.
+e: Seit Jahrzehnten streiten sie. | They've been arguing for decades.
+@ jahrtausend
+u: Neuter noun "millennium" (plural Jahrtausende).
+e: Die Stadt ist zwei Jahrtausende alt. | The town is two thousand years old.
+e: Zur Jahrtausendwende war ich zehn. | I was ten at the turn of the millennium.
+@ jahrelang
+u: Adjective/adverb "for years, years-long".
+e: Er hat jahrelang im Ausland gelebt. | He lived abroad for years.
+e: Nach jahrelangem Streit haben sie sich geeinigt. | After years of dispute they reached an agreement.
+@ jahrzehntelang
+u: Adjective/adverb "for decades".
+e: Sie waren jahrzehntelang befreundet. | They were friends for decades.
+e: Nach jahrzehntelanger Arbeit ging er in Rente. | After decades of work he retired.
+@ langjaehrig
+u: Adjective "long-standing, of many years", only before nouns: langjährige Erfahrung.
+e: Er hat langjährige Erfahrung im Verkauf. | He has many years of experience in sales.
+e: Wir danken unseren langjährigen Kunden. | We thank our long-standing customers.
+@ jaehrig
+u: Suffix "-year-old / -year", added to numbers: zweijährig, zehnjährig. Written as one word with digits using a hyphen: 3-jährig.
+e: Das 5-jährige Mädchen kann schon lesen. | The 5-year-old girl can already read.
+e: Der Vertrag ist zweijährig. | The contract runs for two years.
+@ diesjaehrig
+u: Adjective "this year's", only before nouns. Similar: letztjährig, nächstjährig.
+e: Die diesjährige Ernte war gut. | This year's harvest was good.
+e: Er ist der diesjährige Gewinner. | He's this year's winner.
+@ alljaehrlich
+u: Adjective/adverb "annual, every year" (a bit more emphatic than jährlich).
+e: Das Fest findet alljährlich im Mai statt. | The festival takes place every year in May.
+e: Wir freuen uns auf das alljährliche Treffen. | We're looking forward to the annual meeting.
+@ minderjaehrig
+u: Adjective "underage, minor". Der/die Minderjährige = a minor (declined like an adjective).
+e: Der Täter ist noch minderjährig. | The offender is still a minor.
+e: Für Minderjährige brauchen wir die Unterschrift der Eltern. | For minors we need the parents' signature.
+@ volljaehrig
+u: Adjective "of age, adult (in law)"; in Germany at 18. Opposite: minderjährig.
+e: Wenn ich volljährig bin, ziehe ich aus. | When I come of age, I'll move out.
+e: Sind alle Teilnehmer volljährig? | Are all participants over 18?
+@ jahrgang
+u: Masculine noun "year group, age group; vintage (wine); volume (magazine)". "Jahrgang 1985" = born in 1985.
+e: Das ist ein guter Jahrgang. | That's a good vintage.
+e: Welcher Jahrgang bist du? | What year were you born?
+@ fruehjahr
+u: Neuter noun "spring" (= der Frühling, slightly more formal or practical). Im Frühjahr = in spring.
+e: Im Frühjahr renovieren wir das Haus. | In the spring we're renovating the house.
+e: Das Frühjahr war sehr nass. | The spring was very wet.
+@ vorjahr
+u: Neuter noun "previous year", often in statistics: im Vergleich zum Vorjahr.
+e: Im Vorjahr waren es weniger Besucher. | There were fewer visitors in the previous year.
+e: Die Preise sind im Vergleich zum Vorjahr gestiegen. | Prices have risen compared with last year.
+@ halbjahr
+u: Neuter noun "half-year; school term (semester)". Im zweiten Halbjahr = in the second half of the year.
+e: Im zweiten Halbjahr wird es besser. | It'll get better in the second half of the year.
+e: Das Zeugnis gibt es am Ende des Halbjahres. | You get the report at the end of the term.
+@ lebensjahr
+u: Neuter noun "year of one's life". "Im 30. Lebensjahr" means aged 29; "das 18. Lebensjahr vollenden" = to turn 18.
+e: Kinder ab dem dritten Lebensjahr dürfen mitmachen. | Children from the age of two may take part.
+e: Nach Vollendung des 18. Lebensjahres darf man wählen. | You can vote after your 18th birthday.
+@ jahreszeit
+u: Feminine noun "season". The four seasons: Frühling, Sommer, Herbst, Winter, all masculine.
+e: Für die Jahreszeit ist es zu warm. | It's too warm for the time of year.
+e: Welche Jahreszeit magst du am liebsten? | Which season do you like best?
+@ schuljahr
+u: Neuter noun "school year"; also a grade: im fünften Schuljahr = in fifth grade.
+e: Am Ende des Schuljahres gibt es Zeugnisse. | At the end of the school year there are reports.
+e: Sie ist im dritten Schuljahr. | She's in third grade.
+@ jahrestag
+u: Masculine noun "anniversary" (of an event or a relationship). Hochzeitstag = wedding anniversary.
+e: Heute ist der Jahrestag der Revolution. | Today is the anniversary of the revolution.
+e: Zum Jahrestag schenkt er ihr Blumen. | For their anniversary he gives her flowers.
+@ jahresende
+u: Neuter noun "end of the year". Zum Jahresende = at the end of the year.
+e: Zum Jahresende gibt es einen Bonus. | There's a bonus at the end of the year.
+e: Der Vertrag läuft bis Jahresende. | The contract runs until the end of the year.
+@ geschaeftsjahr
+u: Neuter noun "financial year, business year".
+e: Das Geschäftsjahr war erfolgreich. | The financial year was successful.
+e: Im neuen Geschäftsjahr wollen wir wachsen. | We want to grow in the new financial year.
+@ neujahr
+u: Neuter noun "New Year's Day", usually without article: an Neujahr, zu Neujahr. "Prost Neujahr!" = Happy New Year!
+e: Prost Neujahr! | Happy New Year!
+e: Zu Neujahr schicken wir Karten. | We send cards at New Year.
+@ alle
+u: "All, everyone": plural of all-/jeder. Before a noun with article: alle meine Freunde. "Alle zwei Tage" = every two days. Colloquially "alle sein" = to be used up.
+e: Ich gehe alle zwei Wochen schwimmen. | I go swimming every two weeks.
+e: Die Milch ist alle. | The milk has run out.
+@ alles
+u: Pronoun "everything, all". With adjectives: alles Gute (all the best). "Alles klar?" = everything OK? / got it?
+e: Alles Gute zum Geburtstag! | Happy birthday!
+e: Alles klar, bis morgen. | All right, see you tomorrow.
+@ allerdings
+u: Adverb "however, though" (a restriction) and, as a reply, "certainly, indeed".
+e: Das Hotel ist schön, allerdings laut. | The hotel is nice, but noisy.
+e: Hat es dir gefallen? Allerdings! | Did you like it? I certainly did!
+@ allesamt
+u: Adverb "all of them, without exception", after the noun or pronoun.
+e: Die Bewerber waren allesamt gut. | The applicants were all good.
+e: Sie sind allesamt nach Hause gegangen. | They all went home.
+@ allenfalls
+u: Adverb "at most, at best". It limits a number or quality.
+e: Er bekommt allenfalls eine kleine Strafe. | At most he'll get a small fine.
+e: Das Ergebnis ist allenfalls mittelmäßig. | The result is mediocre at best.
+@ allemal
+u: Colloquial adverb "certainly, easily, any time". "Ein für allemal" = once and for all.
+e: Das schaffen wir allemal. | We can easily manage that.
+e: Ich sage es dir ein für allemal. | I'm telling you once and for all.
+@ allerlei
+u: Indeclinable "all kinds of, various".
+e: Wir haben allerlei erlebt. | We experienced all sorts of things.
+e: In der Kiste liegt allerlei Krimskrams. | There's all kinds of junk in the box.
+@ allgemein
+u: Adjective/adverb "general, generally". "Im Allgemeinen" (capitalised) = in general. Allgemeinbildung = general knowledge.
+e: Das ist allgemein bekannt. | That's common knowledge.
+e: Allgemein gesagt ist das richtig. | Generally speaking, that's correct.
+@ allgemeinheit
+u: Feminine noun "the general public, the community; generality".
+e: Die Kosten trägt die Allgemeinheit. | The general public bears the costs.
+e: Das dient der Allgemeinheit. | That serves the community.
+@ ueberall
+u: Adverb "everywhere". For movement "everywhere (to)" you can also use überallhin.
+e: Überall liegt Schnee. | There's snow everywhere.
+e: Er nimmt seinen Hund überallhin mit. | He takes his dog everywhere.
+@ weltall
+u: Neuter noun "outer space, universe" (singular). Also das All.
+e: Im Weltall gibt es keine Luft. | There's no air in outer space.
+e: Sind wir allein im Weltall? | Are we alone in the universe?
+@ mehr
+u: "More", indeclinable comparative of viel. "Nicht mehr" = no longer; "kein ... mehr" = no more. "Mehr als" = more than.
+e: Ich wohne nicht mehr in Bonn. | I don't live in Bonn any more.
+e: Wir haben keine Milch mehr. | We have no more milk.
+@ mehrere
+u: "Several", declined like an adjective in the plural (mehrere Tage, mit mehreren Leuten). It means more than two but not many.
+e: Ich war mehrere Male in Wien. | I've been to Vienna several times.
+e: Er spricht mehrere Sprachen. | He speaks several languages.
+@ mehrheit
+u: Feminine noun "majority". In politics: die absolute Mehrheit, mit knapper Mehrheit (by a narrow majority). Opposite: Minderheit.
+e: Die Partei hat die absolute Mehrheit. | The party has an absolute majority.
+e: Die Mehrheit der Deutschen fährt Rad. | Most Germans ride a bike.
+@ vermehren
+u: Regular verb "to increase, to multiply"; reflexive sich vermehren = to reproduce, to breed.
+e: Kaninchen vermehren sich sehr schnell. | Rabbits breed very quickly.
+e: Er wollte sein Vermögen vermehren. | He wanted to increase his wealth.
+@ vermehrt
+u: Adjective/adverb "increasingly, more often; increased". Typical in news reports.
+e: Im Winter gibt es vermehrt Unfälle. | There are more accidents in winter.
+e: Wir setzen vermehrt auf Digitales. | We're increasingly focusing on digital.
+@ mehrheitlich
+u: Adverb "by a majority, mostly". Formal, common in votes and surveys.
+e: Die Bürger stimmten mehrheitlich dagegen. | The majority of citizens voted against it.
+e: Die Gäste kamen mehrheitlich aus Bayern. | Most of the guests came from Bavaria.
+@ nimmermehr
+u: Old or poetic adverb "never again, nevermore". You meet it in literature and fixed phrases, almost never in conversation.
+e: Nun und nimmermehr! | Never ever!
+e: Er kehrte nimmermehr zurück. | He never returned.
+@ kommen
+u: Irregular verb "to come": kam, ist gekommen. "Kommen aus" = to come from (origin). Many separable compounds: ankommen, mitkommen, zurückkommen. In the perfect it uses sein.
+e: Ich komme aus Mexiko. | I'm from Mexico.
+e: Der Bus ist nicht gekommen. | The bus didn't come.
+@ herkoemmlich
+u: Adjective "conventional, traditional". Often contrasted with new or alternative methods.
+e: Herkömmliche Glühbirnen verbrauchen viel Strom. | Conventional light bulbs use a lot of electricity.
+e: Das Gemüse ist nicht bio, sondern herkömmlich. | The vegetables aren't organic but conventionally grown.
+@ bekommen
+u: Irregular verb "to get, to receive" (bekam, hat bekommen). False friend: it does not mean "become" (= werden). "Hunger bekommen" = to get hungry; "Was bekommen Sie?" = what would you like?
+e: Was bekommen Sie? | What can I get you?
+e: Sie hat ein Baby bekommen. | She's had a baby.
+@ hinbekommen
+u: Separable colloquial verb "to manage, to get something done (right)".
+e: Wie hast du das so schnell hinbekommen? | How did you manage that so quickly?
+e: Ich bekomme die Frisur nicht hin. | I can't get my hair right.
+@ ankommen
+u: Separable verb with sein: "to arrive" (in + dative / an + dative). Also "to go down (well)": gut ankommen. "Es kommt darauf an" = it depends.
+e: Wir sind spät angekommen. | We arrived late.
+e: Der Witz kam gut an. | The joke went down well.
+@ ankunft
+u: Feminine noun "arrival"; opposite: Abfahrt (departure by land) or Abflug (by air). Common on timetables.
+e: Nach der Ankunft rufe ich dich an. | I'll call you after I arrive.
+e: Die Ankunft verzögert sich. | The arrival is delayed.
+@ willkommen
+u: Adjective "welcome". "Herzlich willkommen!" = a warm welcome! Jemanden willkommen heißen = to welcome someone. Das Willkommen = the welcome.
+e: Du bist hier immer willkommen. | You're always welcome here.
+e: Wir heißen Sie herzlich willkommen. | We extend a warm welcome to you.
+@ vollkommen
+u: Adjective/adverb "completely, totally; perfect". As an adverb it intensifies like völlig.
+e: Das ist vollkommen egal. | That doesn't matter at all.
+e: Niemand ist vollkommen. | Nobody is perfect.
+@ vorkommen
+u: Separable verb with sein: "to happen, to occur; to seem" (mir kommt es vor = it seems to me). Also "to be found" (of animals, minerals).
+e: Das kommt mir komisch vor. | That seems strange to me.
+e: Wölfe kommen hier wieder vor. | Wolves are found here again.
+@ vorkommen-noun
+u: Neuter noun "deposit (of minerals); occurrence". Often plural: Vorkommen an Öl.
+e: Hier gibt es reiche Vorkommen an Kohle. | There are rich coal deposits here.
+e: Das Vorkommen dieser Pflanze ist selten. | This plant occurs rarely.
+@ einkommen
+u: Neuter noun "income". Brutto-/Nettoeinkommen = gross/net income.
+e: Er hat ein hohes Einkommen. | He has a high income.
+e: Die Steuer hängt vom Einkommen ab. | The tax depends on income.
+@ abkommen
+u: Neuter noun "agreement, treaty" between states or organisations; also separable verb "vom Weg abkommen" (to stray from the path).
+e: Das Abkommen tritt im Januar in Kraft. | The agreement comes into force in January.
+e: Das Auto ist von der Straße abgekommen. | The car came off the road.
+@ zukommen
+u: Separable verb with sein "to come towards" (auf + accusative); also "to be in store for". "Etwas auf sich zukommen lassen" = to wait and see.
+e: Lass es einfach auf dich zukommen. | Just wait and see what happens.
+e: Auf uns kommt viel Arbeit zu. | There's a lot of work ahead of us.
+@ zukunft
+u: Feminine noun "future" (singular). "In Zukunft" = in future, from now on. Grammar: das Futur.
+e: Niemand kennt die Zukunft. | Nobody knows the future.
+e: In Zukunft passe ich besser auf. | In future I'll be more careful.
+@ zukuenftig
+u: Adjective/adverb "future, prospective; in future".
+e: Zukünftig gelten neue Regeln. | New rules will apply in future.
+e: Das ist meine zukünftige Frau. | That's my future wife.
+@ mitbekommen
+u: Separable verb "to notice, to catch, to hear about"; also "to be given (to take along)".
+e: Ich habe nichts davon mitbekommen. | I didn't notice any of it.
+e: Die Kinder bekommen ein Pausenbrot mit. | The children get a packed snack to take with them.
+@ herkommen
+u: Separable verb with sein "to come here"; "Wo kommst du her?" = where are you from?
+e: Wo kommst du eigentlich her? | Where are you from, actually?
+e: Kannst du bitte herkommen? | Can you come here, please?
+@ herkunft
+u: Feminine noun "origin, background, descent".
+e: Die Herkunft der Waren ist unklar. | The origin of the goods is unclear.
+e: Sie ist italienischer Herkunft. | She's of Italian descent.
+@ mitkommen
+u: Separable verb with sein "to come along"; also "to keep up" (in class).
+e: Kommst du mit zum Bäcker? | Are you coming to the bakery with me?
+e: In Mathe komme ich nicht mit. | I can't keep up in maths.
+@ vorbeikommen
+u: Separable verb with sein "to drop by, to pass by" (bei + dative = at someone's place).
+e: Ich komme morgen bei dir vorbei. | I'll drop by your place tomorrow.
+e: Wir sind an einer schönen Kirche vorbeigekommen. | We passed a beautiful church.
+@ zurueckkommen
+u: Separable verb with sein "to come back, to return"; also "auf etwas zurückkommen" = to come back to a topic.
+e: Ich komme gleich zurück. | I'll be right back.
+e: Darauf komme ich später zurück. | I'll come back to that later.
+@ umkommen
+u: Separable verb with sein "to die, to be killed" (in an accident or disaster). Colloquially "vor Hitze umkommen" = to be dying of heat.
+e: Ich komme um vor Hunger! | I'm starving!
+e: Viele Tiere kamen im Feuer um. | Many animals died in the fire.
+@ auskommen
+u: Separable verb with sein: "mit jemandem auskommen" = to get on with someone; "mit etwas auskommen" = to manage on something.
+e: Wir kommen mit wenig Geld aus. | We manage on very little money.
+e: Ohne Kaffee komme ich nicht aus. | I can't do without coffee.
+@ auskommen-noun
+u: Neuter noun "livelihood, adequate income". "Mit ihm ist kein Auskommen" = he's impossible to get on with.
+e: Die Bauern haben kaum ein Auskommen. | The farmers can barely make a living.
+e: Mit ihr ist kein Auskommen. | It's impossible to get along with her.
+@ entkommen
+u: Inseparable verb with sein "to escape (from)" + dative.
+e: Er ist der Polizei entkommen. | He escaped from the police.
+e: Dem Lärm kann man nicht entkommen. | There's no escaping the noise.
+@ weiterkommen
+u: Separable verb with sein "to make progress, to get further". In sport: "to go through to the next round".
+e: Mit dieser Methode kommst du schneller weiter. | You'll progress faster with this method.
+e: Die Mannschaft ist ins Finale weitergekommen. | The team has made it to the final.
+@ reinkommen
+u: Colloquial separable verb with sein "to come in" (= hereinkommen).
+e: Darf ich reinkommen? | May I come in?
+e: Wie bist du hier reingekommen? | How did you get in here?
+@ rauskommen
+u: Colloquial separable verb with sein "to come out; to be released; to come to light".
+e: Komm raus, wir wissen, dass du da bist! | Come out, we know you're there!
+e: Am Ende kam die Wahrheit raus. | In the end the truth came out.
+@ hinzukommen
+u: Separable verb with sein "to be added, to join". "Hinzu kommt, dass ..." = on top of that ...
+e: Hinzu kommt, dass es regnet. | On top of that, it's raining.
+e: Später kamen noch zwei Freunde hinzu. | Later two more friends joined.
+@ nachkommend
+u: Adjective "following, subsequent, future", mostly about generations.
+e: Wir schulden das den nachkommenden Generationen. | We owe it to future generations.
+e: Die nachkommenden Läufer waren langsamer. | The runners behind were slower.
+@ nachkomme
+u: Masculine weak noun "descendant": den/dem/des Nachkommen. Plural often "offspring".
+e: Sie haben viele Nachkommen. | They have many descendants.
+e: Die Nachkommen der Einwanderer sprechen Deutsch. | The descendants of the immigrants speak German.
+@ unterkunft
+u: Feminine noun "accommodation, lodging" (plural Unterkünfte). "Unterkunft und Verpflegung" = board and lodging.
+e: Die Unterkunft war sauber und günstig. | The accommodation was clean and cheap.
+e: Unterkunft und Verpflegung sind inklusive. | Board and lodging are included.
+@ auskunft
+u: Feminine noun "information, enquiry" (plural Auskünfte); also the information desk. "Auskunft geben über" = to give information about.
+e: Fragen Sie an der Auskunft. | Ask at the information desk.
+e: Er wollte keine Auskunft geben. | He didn't want to give any information.
+@ zusammenkunft
+u: Feminine noun "meeting, gathering" (formal). In speech: Treffen.
+e: Die Zusammenkunft fand im Rathaus statt. | The meeting took place at the town hall.
+e: Es war eine fröhliche Zusammenkunft. | It was a cheerful get-together.
+@ kommend
+u: Adjective "coming, next", from the present participle of kommen. Used before nouns: kommendes Jahr = next year.
+e: Kommendes Jahr ziehen wir um. | We're moving next year.
+e: Er gilt als kommender Star. | He's considered an up-and-coming star.
+@ bequem
+u: Adjective "comfortable; convenient; lazy". Sich bequem machen = to make oneself comfortable.
+e: Mach es dir bequem! | Make yourself comfortable!
+e: Er ist einfach zu bequem, um aufzustehen. | He's simply too lazy to get up.
+@ unbequem
+u: Adjective "uncomfortable; awkward, inconvenient". Also about people or truths that are inconvenient.
+e: Die Schuhe sind unbequem. | The shoes are uncomfortable.
+e: Das ist eine unbequeme Wahrheit. | That's an inconvenient truth.
+@ geben
+u: Irregular verb "to give": gibt, gab, hat gegeben; takes dative (person) + accusative (thing). "Es gibt" + accusative = there is/are.
+e: Es gibt hier ein gutes Café. | There's a good café here.
+e: Gib mir bitte deine Nummer. | Please give me your number.
+@ vorgegeben
+u: Adjective (past participle) "specified, set, predetermined".
+e: Halten Sie sich an das vorgegebene Format. | Stick to the specified format.
+e: Die Route ist vorgegeben. | The route is fixed.
+@ angeben
+u: Separable verb "to state, to give (details); to show off" (mit + dative).
+e: Er gibt immer mit seinem Auto an. | He's always showing off about his car.
+e: Bitte geben Sie den Grund an. | Please state the reason.
+@ angabe
+u: Feminine noun "information, details; statement". Plural Angaben is common: persönliche Angaben. Also "showing off" in speech.
+e: Bitte überprüfen Sie Ihre Angaben. | Please check your details.
+e: Das ist doch nur Angabe! | That's just showing off!
+@ aufgeben
+u: Separable verb "to give up; to post (a parcel); to place (an ad)".
+e: Er hat das Rauchen aufgegeben. | He's given up smoking.
+e: Ich muss noch ein Paket aufgeben. | I still need to post a parcel.
+@ aufgabe
+u: Feminine noun "task, job; exercise; giving up". Hausaufgaben = homework.
+e: Hast du deine Hausaufgaben gemacht? | Have you done your homework?
+e: Das ist nicht meine Aufgabe. | That's not my job.
+@ ergeben
+u: Irregular verb "to result in, to produce"; sich ergeben = to arise; to surrender.
+e: Die Soldaten haben sich ergeben. | The soldiers surrendered.
+e: Daraus ergibt sich ein Problem. | That gives rise to a problem.
+@ ergebnis
+u: Neuter noun "result, outcome" (plural Ergebnisse). Zu einem Ergebnis kommen = to reach a conclusion.
+e: Wir sind zu keinem Ergebnis gekommen. | We didn't reach a conclusion.
+e: Das Spiel endete mit einem Ergebnis von 2:1. | The match ended 2–1.
+@ ausgeben
+u: Separable verb "to spend (money); to hand out; to treat (someone)": einen ausgeben = to buy a round. Sich ausgeben als = to pretend to be.
+e: Heute gebe ich einen aus! | Drinks are on me today!
+e: Er gab sich als Arzt aus. | He passed himself off as a doctor.
+@ ausgabe
+u: Feminine noun "expense; edition, issue; output". Plural Ausgaben = expenses.
+e: Das ist die neueste Ausgabe der Zeitschrift. | That's the latest issue of the magazine.
+e: Wir müssen unsere Ausgaben senken. | We need to cut our expenses.
+@ abgeben
+u: Separable verb "to hand in, to give up, to deliver"; sich abgeben mit = to bother with.
+e: Bitte geben Sie den Schlüssel an der Rezeption ab. | Please hand in the key at reception.
+e: Mit so etwas gebe ich mich nicht ab. | I don't bother with things like that.
+@ abgabe
+u: Feminine noun "handing in, submission; levy, tax". Abgabetermin = deadline.
+e: Der Abgabetermin ist Freitag. | The deadline is Friday.
+e: Auf Tabak gibt es hohe Abgaben. | There are high duties on tobacco.
+@ vergeben
+u: Irregular inseparable verb "to forgive" (+ dative person) and "to award, to give away". "Vergeben sein" = to be taken (a seat; a person in a relationship).
+e: Der Platz ist leider schon vergeben. | I'm afraid the seat is already taken.
+e: Ich habe ihm längst vergeben. | I forgave him long ago.
+@ zugeben
+u: Separable verb "to admit, to confess; to add (cooking)".
+e: Gib es zu, du hast den Kuchen gegessen! | Admit it, you ate the cake!
+e: Zum Schluss etwas Salz zugeben. | Add a little salt at the end.
+@ uebergeben
+u: Inseparable verb "to hand over" (dative + accusative); sich übergeben = to vomit (polite).
+e: Er übergab ihr den Schlüssel. | He handed her the key.
+e: Mir ist schlecht, ich muss mich übergeben. | I feel sick, I'm going to throw up.
+@ uebergabe
+u: Feminine noun "handover, transfer". Used for keys, flats, power or a ceremony.
+e: Bei der Übergabe der Wohnung war alles in Ordnung. | Everything was fine at the handover of the flat.
+e: Die Übergabe der Macht verlief friedlich. | The transfer of power was peaceful.
+@ vorgeben
+u: Separable verb "to pretend, to claim (falsely)" + zu-infinitive; also "to set, to specify" (a target).
+e: Sie gab vor, mich nicht zu kennen. | She pretended not to know me.
+e: Der Chef gibt die Ziele vor. | The boss sets the targets.
+@ vorgabe
+u: Feminine noun "guideline, specification, target"; in sport "head start".
+e: Die Vorgaben sind sehr streng. | The guidelines are very strict.
+e: Wir haben die Vorgabe erfüllt. | We met the target.
+@ begeben
+u: Formal reflexive verb "sich begeben" = to go, to proceed (to a place).
+e: Er begab sich sofort nach Hause. | He went home immediately.
+e: Die Passagiere begeben sich zum Gate. | The passengers proceed to the gate.
+@ begebenheit
+u: Feminine noun "event, incident, occurrence" (literary). "Nach einer wahren Begebenheit" = based on a true story.
+e: Er erzählte eine lustige Begebenheit aus seiner Jugend. | He told a funny incident from his youth.
+e: Das ist eine seltsame Begebenheit. | That's a strange occurrence.
+@ umgeben
+u: Inseparable verb "to surround" (umgab, hat umgeben); passive "umgeben sein von" = to be surrounded by.
+e: Er umgibt sich gern mit Künstlern. | He likes to surround himself with artists.
+e: Das Haus ist von einem Garten umgeben. | The house is surrounded by a garden.
+@ umgebung
+u: Feminine noun "surroundings, vicinity; environment". In der Umgebung von = in the area around.
+e: Wir erkunden die Umgebung. | We're exploring the surrounding area.
+e: Kinder brauchen eine sichere Umgebung. | Children need a safe environment.
+@ herausgeben
+u: Separable verb "to publish, to edit; to hand over; to give change".
+e: Können Sie auf 50 Euro herausgeben? | Do you have change for 50 euros?
+e: Die Polizei forderte ihn auf, die Waffe herauszugeben. | The police told him to hand over the weapon.
+@ herausgeber
+u: Masculine noun "editor, publisher" (feminine Herausgeberin) of a book, series or newspaper.
+e: Die Herausgeberin des Buches ist Professorin. | The book's editor is a professor.
+e: Der Herausgeber hat den Artikel gestrichen. | The publisher cut the article.
+@ weitergeben
+u: Separable verb "to pass on" (an + accusative).
+e: Kannst du das Salz weitergeben? | Can you pass the salt?
+e: Bitte geben Sie meine Nummer nicht weiter. | Please don't pass on my number.
+@ zurueckgeben
+u: Separable verb "to give back, to return" (dative person + accusative thing).
+e: Hast du ihm das Geld zurückgegeben? | Did you give him the money back?
+e: Ich möchte diese Hose zurückgeben. | I'd like to return these trousers.
+@ freigeben
+u: Separable verb "to release, to open (to the public); to approve". "Jemandem freigeben" = to give someone time off.
+e: Der Chef hat mir einen Tag freigegeben. | The boss gave me a day off.
+e: Die Daten wurden zur Veröffentlichung freigegeben. | The data was released for publication.
+@ wiedergeben
+u: Separable verb "to reproduce, to render; to give back; to play back (audio/video)".
+e: Kannst du das Gespräch wörtlich wiedergeben? | Can you repeat the conversation word for word?
+e: Der Text gibt seine Meinung nicht wieder. | The text doesn't reflect his opinion.
+@ wiedergabe
+u: Feminine noun "playback; reproduction, rendering". Wiedergabeliste = playlist.
+e: Die Wiedergabe des Videos ruckelt. | The video playback is jerky.
+e: Erstell eine neue Wiedergabeliste. | Create a new playlist.
+@ eingeben
+u: Separable verb "to enter, to input (data)"; old: to give (medicine).
+e: Gib die Adresse ins Navi ein. | Enter the address into the satnav.
+e: Ich habe die falsche Nummer eingegeben. | I entered the wrong number.
+@ eingabe
+u: Feminine noun "input, entry (data); petition (to an authority)". Eingabetaste = Enter key.
+e: Drück die Eingabetaste. | Press Enter.
+e: Bitte bestätigen Sie Ihre Eingabe. | Please confirm your entry.
+@ nachgeben
+u: Separable verb "to give in, to yield" (+ dative); also "to give way" physically.
+e: Der Boden gab unter ihm nach. | The floor gave way under him.
+e: Gib ihm nicht immer nach! | Don't always give in to him!
+@ gegeben
+u: Past participle of geben used as adjective "given; appropriate". "Unter den gegebenen Umständen" = under the circumstances; "zu gegebener Zeit" = in due course.
+e: Wir melden uns zu gegebener Zeit. | We'll be in touch in due course.
+e: Das ist eine gegebene Tatsache. | That's a given fact.
+@ gegebenenfalls
+u: Formal adverb "if necessary, where applicable" (abbreviation ggf.).
+e: Bringen Sie gegebenenfalls Ihren Pass mit. | Bring your passport if necessary.
+e: Gegebenenfalls verschieben wir den Termin. | If need be, we'll postpone the appointment.
+@ gegebenheit
+u: Feminine noun "circumstance, condition, given fact", usually plural: die Gegebenheiten.
+e: Wir richten uns nach den Gegebenheiten. | We adapt to the circumstances.
+e: Die baulichen Gegebenheiten erlauben keinen Aufzug. | The structure of the building doesn't allow a lift.
+@ gabe
+u: Feminine noun "gift, talent; dose". "Milde Gabe" = alms.
+e: Musik ist eine Gabe Gottes. | Music is a gift from God.
+e: Er bittet um eine milde Gabe. | He's asking for a donation.
+@ begabt
+u: Adjective "talented, gifted" (für + accusative).
+e: Er ist musikalisch sehr begabt. | He's very musically gifted.
+e: Begabte Schüler bekommen extra Aufgaben. | Gifted pupils get extra tasks.
+@ begabung
+u: Feminine noun "talent, gift" (für + accusative).
+e: Sie hat eine Begabung für Sprachen. | She has a gift for languages.
+e: Seine Begabung zeigte sich früh. | His talent showed early.
+@ arbeitgeber
+u: Masculine noun "employer" (feminine Arbeitgeberin). Opposite: Arbeitnehmer (employee).
+e: Der Arbeitgeber zahlt die Hälfte der Versicherung. | The employer pays half of the insurance.
+e: Sie ist ein beliebter Arbeitgeber. | It's a popular employer.
+@ gastgeber
+u: Masculine noun "host" (feminine Gastgeberin); also for host countries in sport.
+e: Deutschland war 2006 Gastgeber der WM. | Germany hosted the World Cup in 2006.
+e: Die Gastgeberin hat toll gekocht. | The hostess cooked wonderfully.
+@ ratgeber
+u: Masculine noun "adviser; guidebook, self-help book".
+e: Er ist mein wichtigster Ratgeber. | He's my most important adviser.
+e: Im Ratgeber stehen viele Tipps. | There are lots of tips in the guide.
+@ auftraggeber
+u: Masculine noun "client, customer (who commissions work)".
+e: Wer ist der Auftraggeber dieser Studie? | Who commissioned this study?
+e: Wir haben einen neuen Auftraggeber. | We have a new client.
+@ gesetzgeber
+u: Masculine noun "legislator, legislature".
+e: Der Gesetzgeber hat die Regeln geändert. | The legislator has changed the rules.
+e: Das muss der Gesetzgeber klären. | The legislature has to clarify that.
+@ ueber
+u: Two-way preposition "over, above": dative for position, accusative for movement across (über die Straße). Also "about" a topic (+ accusative), "via" (über Köln) and "more than" (über 100).
+e: Wir gehen über die Brücke. | We're walking over the bridge.
+e: Wir sprechen über das Wetter. | We're talking about the weather.
+e: Der Zug fährt über Frankfurt. | The train goes via Frankfurt.
+@ darueber
+u: Pronominal adverb "about it; over it; above it", replacing über + thing. "Darüber hinaus" = furthermore.
+e: Darüber hinaus gibt es ein Problem. | Furthermore, there's a problem.
+e: Ich freue mich sehr darüber. | I'm very happy about it.
+@ drueber
+u: Colloquial short form of darüber.
+e: Mach dir keinen Kopf drüber. | Don't worry about it.
+e: Wir reden später drüber. | We'll talk about it later.
+@ ueberhaupt
+u: Adverb "at all, in general". With negation: überhaupt nicht/kein = not at all. In questions: "anyway, actually".
+e: Das ist überhaupt kein Problem. | That's no problem at all.
+e: Was willst du überhaupt? | What do you want anyway?
+@ oben
+u: Adverb "up, above, upstairs". "Nach oben" = upwards/upstairs; "von oben" = from above; "oben genannt" = above-mentioned.
+e: Geh nach oben in dein Zimmer! | Go upstairs to your room!
+e: Siehe oben. | See above.
+@ ober
+u: Adjective "upper, top", only before nouns (der obere Teil). Used in compounds like Oberarm, Oberschicht.
+e: Das obere Fach ist voll. | The top shelf is full.
+e: Er wohnt im oberen Stockwerk. | He lives on the upper floor.
+@ oberflaeche
+u: Feminine noun "surface; user interface (computing)". "An der Oberfläche" = on the surface (also figuratively).
+e: Das Problem liegt nicht an der Oberfläche. | The problem doesn't lie on the surface.
+e: Die Oberfläche der App ist neu. | The app's interface is new.
+@ obergeschoss
+u: Neuter noun "upper floor". Erdgeschoss = ground floor; Dachgeschoss = attic floor.
+e: Die Büros sind im Obergeschoss. | The offices are on the upper floor.
+e: Das Obergeschoss hat drei Zimmer. | The upper floor has three rooms.
+@ vor
+u: Two-way preposition "in front of" (dative: position; accusative: movement). With time + dative: "ago, before" (vor zwei Jahren). Also "with, from" for causes (vor Angst zittern). Separable prefix: vorstellen.
+e: Ich war vor drei Jahren in Rom. | I was in Rome three years ago.
+e: Stell das Auto vor das Haus. | Put the car in front of the house.
+e: Sie zitterte vor Kälte. | She was shivering with cold.
+@ vorher
+u: Adverb "before, beforehand". Opposite: nachher.
+e: Das hättest du mir vorher sagen müssen. | You should have told me beforehand.
+e: Ich war noch nie vorher hier. | I've never been here before.
+@ vorherig
+u: Adjective "previous, prior", only before nouns.
+e: Ohne vorherige Anmeldung geht es nicht. | It's not possible without prior registration.
+e: Die vorherige Version war besser. | The previous version was better.
+@ vorder
+u: Adjective "front", only before nouns: vordere Reihe, Vorderseite.
+e: Die vorderen Plätze sind reserviert. | The front seats are reserved.
+e: Das vordere Rad ist platt. | The front wheel is flat.
+@ vorerst
+u: Adverb "for the time being, for now".
+e: Das bleibt vorerst so. | That will stay that way for now.
+e: Vorerst gibt es keine Änderungen. | There are no changes for the time being.
+@ vorhin
+u: Adverb "just now, a little while ago" (earlier today).
+e: Vorhin hat jemand für dich angerufen. | Someone called for you a little while ago.
+e: Wie ich vorhin gesagt habe, ... | As I said earlier, ...
+@ voraus
+u: Adverb "ahead, in front". "Im Voraus" = in advance; "jemandem voraus sein" = to be ahead of someone.
+e: Bitte im Voraus bezahlen. | Please pay in advance.
+e: Sie ist ihrer Zeit voraus. | She's ahead of her time.
+@ vorne
+u: Adverb "at the front, in front" (= vorn). "Nach vorne" = forward; "von vorne" = from the beginning.
+e: Wir fangen nochmal von vorne an. | We'll start again from the beginning.
+e: Bitte nach vorne gehen. | Please move to the front.
+@ vorn
+u: Adverb "at the front", same as vorne, slightly more written.
+e: Er steht ganz vorn in der Schlange. | He's right at the front of the queue.
+e: Von vorn sieht das Haus kleiner aus. | From the front the house looks smaller.
+@ vorueber
+u: Adverb "over, past" (= vorbei, a bit literary). Separable prefix: vorübergehen.
+e: Der Sturm ist vorüber. | The storm is over.
+e: Die schöne Zeit ist vorüber. | The good times are over.
+@ bevor
+u: Subordinating conjunction "before"; the verb goes to the end. Don't confuse with the preposition vor (+ noun).
+e: Bevor wir gehen, trinken wir noch einen Kaffee. | Before we go, let's have another coffee.
+e: Ruf an, bevor du kommst. | Call before you come.
+@ davor
+u: Pronominal adverb "in front of it; before that; of it" (Angst davor haben = to be afraid of it).
+e: Ich habe Angst davor. | I'm afraid of it.
+e: Vor dem Haus ist ein Baum, und davor steht ein Auto. | There's a tree in front of the house, and a car in front of it.
+@ zuvorkommend
+u: Adjective "courteous, obliging, helpful".
+e: Er ist immer sehr zuvorkommend. | He's always very obliging.
+e: Wir wurden zuvorkommend behandelt. | We were treated courteously.
+@ vorteil
+u: Masculine noun "advantage"; opposite Nachteil. "Im Vorteil sein" = to be at an advantage; "von Vorteil sein" = to be an advantage.
+e: Deutschkenntnisse sind von Vorteil. | Knowledge of German is an advantage.
+e: Er hat den Vorteil, dass er schnell ist. | He has the advantage of being fast.
+@ vorteilhaft
+u: Adjective "advantageous, favourable; flattering (clothes)".
+e: Die Farbe ist für dich sehr vorteilhaft. | That colour really suits you.
+e: Das wäre für beide Seiten vorteilhaft. | That would be beneficial for both sides.

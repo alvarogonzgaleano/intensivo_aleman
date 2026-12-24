@@ -1,0 +1,183 @@
+#- forest, Prestige, Bukarest, Wrestling, Entfernen, Drängen, Bettina, betty, better, Kolleg, Max, Top, On, Prozeß, Oswald, Ewald, Greifswald, Waldeck, Waldemar, Odenwald, Amerikanisch, Russisch, Französisch, Schade, Minderjähriger, Zweijährige, abgeordnet, redaktionell, Aktionstag, Normal
+# root=Frankreich | theme=Sociedad, política y ley
+französisch|adj|French|Ich lerne **französisch**.|I'm learning French.|🇫🇷
+der Franzose|n|Frenchman|Er ist **Franzose**.|He's French.|
+die Französin|n|Frenchwoman|Meine Frau ist **Französin**.|My wife is French.|
+# root=Amerika | theme=Sociedad, política y ley
+amerikanisch|adj|American|Er fährt ein **amerikanisches** Auto.|He drives an American car.|🇺🇸
+der Amerikaner|n|American (person)|Der **Amerikaner** spricht gut Deutsch.|The American speaks German well.|
+die Amerikanerin|n|American (woman)|Sie ist **Amerikanerin**.|She's American.|
+Amerika|x|America|Er ist nach **Amerika** ausgewandert.|He emigrated to America.|
+Südamerika|x|South America|Sie reist durch **Südamerika**.|She's travelling through South America.|
+Nordamerika|x|North America|In **Nordamerika** ist es jetzt Nacht.|It's night now in North America.|
+# root=Chef | theme=Trabajo y economía
+der Chef|n|boss|Mein **Chef** ist im Urlaub.|My boss is on holiday.|
+die Chefin|n|boss (female)|Die **Chefin** will dich sprechen.|The boss wants to talk to you.|
+der Chefredakteur|n|editor-in-chief|Der **Chefredakteur** hat den Artikel gestoppt.|The editor-in-chief stopped the article.|
+der Cheftrainer|n|head coach|Der **Cheftrainer** wurde entlassen.|The head coach was sacked.|
+der Chefarzt|n|senior consultant, head physician|Der **Chefarzt** operiert selbst.|The head physician operates himself.|
+# root=Nummer | theme=Números y cantidades
+die Nummer|n|number|Wie ist deine **Nummer**?|What's your number?|
+die Telefonnummer|n|phone number|Gib mir deine **Telefonnummer**.|Give me your phone number.|📱
+die Hausnummer|n|house number|Welche **Hausnummer** hat das Haus?|What's the house number?|
+die Rufnummer|n|telephone number|Die **Rufnummer** ist kostenlos.|The number is free to call.|
+nummerieren|v|to number|Die Seiten sind **nummeriert**.|The pages are numbered.|
+# root=Rest | theme=Números y cantidades
+der Rest|n|rest, remainder|Den **Rest** essen wir morgen.|We'll eat the rest tomorrow.|
+restlich|adj|remaining|Was machen wir mit dem **restlichen** Geld?|What shall we do with the remaining money?|
+restlos|adv|completely|Ich bin **restlos** begeistert.|I'm completely thrilled.|
+der Überrest|n|remains|Man fand **Überreste** einer Burg.|The remains of a castle were found.|
+# root=Restaurant | theme=Comida y bebida
+das Restaurant|n|restaurant|Wir gehen heute ins **Restaurant**.|We're going to a restaurant today.|🍴
+restaurieren|v|to restore|Das alte Haus wird **restauriert**.|The old house is being restored.|
+die Restaurierung|n|restoration|Die **Restaurierung** dauert zwei Jahre.|The restoration takes two years.|
+# root=fügen | theme=Acciones cotidianas
+fügen|v|to join; (sich) to comply|Er **fügt** sich den Regeln.|He complies with the rules.|
+die Verfügung|n|disposal; order|Ich stehe Ihnen zur **Verfügung**.|I'm at your disposal.|
+verfügen|v|to have (at one's disposal); to order|Die Firma **verfügt** über viel Geld.|The company has a lot of money.|
+verfügbar|adj|available|Das Produkt ist sofort **verfügbar**.|The product is available immediately.|
+die Verfügbarkeit|n|availability|Die **Verfügbarkeit** ist begrenzt.|Availability is limited.|
+hinzufügen|v|to add|Ich möchte noch etwas **hinzufügen**.|I'd like to add something.|
+einfügen|v|to insert, to paste|Kopieren und **einfügen**.|Copy and paste.|
+zufügen|v|to inflict|Er hat ihr Schmerzen **zugefügt**.|He caused her pain.|
+beifügen|v|to enclose|Ich **füge** meinen Lebenslauf **bei**.|I enclose my CV.|
+das Gefüge|n|structure, fabric|Das soziale **Gefüge** ist gestört.|The social fabric is disrupted.|
+# root=Not | theme=Sociedad, política y ley
+die Not|n|need, distress; emergency|In der **Not** hilft er immer.|He always helps in an emergency.|
+notwendig|adj|necessary|Ist das wirklich **notwendig**?|Is that really necessary?|
+die Notwendigkeit|n|necessity|Ich sehe keine **Notwendigkeit**.|I don't see any need.|
+der Notruf|n|emergency call; emergency number|Wähle den **Notruf**!|Dial the emergency number!|
+der Notausgang|n|emergency exit|Der **Notausgang** ist hinten.|The emergency exit is at the back.|
+die Notaufnahme|n|A&E, emergency room|Er liegt in der **Notaufnahme**.|He's in A&E.|
+notfalls|adv|if necessary|**Notfalls** fahren wir mit dem Taxi.|If necessary we'll take a taxi.|
+die Notlage|n|emergency, plight|Sie sind in einer **Notlage**.|They're in a difficult situation.|
+nötig|adj|necessary|Das ist nicht **nötig**.|That's not necessary.|
+unnötig|adj|unnecessary|Mach dir keine **unnötigen** Sorgen.|Don't worry unnecessarily.|
+benötigen|v|to need, to require|Wir **benötigen** Ihre Unterschrift.|We need your signature.|
+nötigen|v|to force, to coerce|Er wurde zur Unterschrift **genötigt**.|He was forced to sign.|
+die Nötigung|n|coercion|Er wurde wegen **Nötigung** angezeigt.|He was reported for coercion.|
+die Notiz|n|note|Ich mache mir eine **Notiz**.|I'm making a note.|
+# root=schreiten | theme=Movimiento y viajes
+der Schritt|n|step|Das ist ein wichtiger **Schritt**.|That's an important step.|👣
+schrittweise|adv|step by step|Wir gehen **schrittweise** vor.|We're proceeding step by step.|
+der Fortschritt|n|progress|Du machst gute **Fortschritte**.|You're making good progress.|
+fortschrittlich|adj|progressive|Das ist eine **fortschrittliche** Idee.|That's a progressive idea.|
+fortgeschritten|adj|advanced|Der Kurs ist für **Fortgeschrittene**.|The course is for advanced learners.|
+schreiten|v|to stride|Sie **schreitet** über den roten Teppich.|She strides across the red carpet.|
+überschreiten|v|to exceed; to cross|Er hat das Tempolimit **überschritten**.|He exceeded the speed limit.|
+einschreiten|v|to intervene|Die Polizei musste **einschreiten**.|The police had to intervene.|
+# root=dran | theme=Espacio y posición
+dran|adv|on it; one's turn|Wer ist **dran**?|Whose turn is it?|
+# root=drängen | theme=Acciones cotidianas
+drängen|v|to push, to urge|Er **drängt** mich, schneller zu machen.|He's urging me to hurry up.|
+verdrängen|v|to displace; to repress|Sie hat die Erinnerung **verdrängt**.|She repressed the memory.|
+der Drang|n|urge|Er hat einen starken **Drang** nach Freiheit.|He has a strong urge for freedom.|
+bedrängen|v|to press, to harass|Die Journalisten **bedrängten** ihn.|The journalists pressed him.|
+dringend|adj|urgent|Ich brauche **dringend** Hilfe.|I urgently need help.|
+eindringen|v|to break in, to penetrate|Diebe sind ins Haus **eingedrungen**.|Thieves broke into the house.|
+# root=Norm | theme=Cualidades y descripciones
+normal|adj|normal|Das ist ganz **normal**.|That's quite normal.|
+die Normalität|n|normality|Langsam kehrt **Normalität** zurück.|Normality is slowly returning.|
+der Normalfall|n|normal case|Im **Normalfall** dauert es eine Woche.|Normally it takes a week.|
+die Norm|n|norm, standard|Das entspricht nicht der **Norm**.|That doesn't meet the standard.|
+enorm|adj|enormous|Der Druck ist **enorm**.|The pressure is enormous.|
+# root=Amt | theme=Sociedad, política y ley
+das Amt|n|office; authority|Er muss aufs **Amt**.|He has to go to the authorities.|
+amtierend|adj|incumbent, reigning|Sie ist die **amtierende** Weltmeisterin.|She's the reigning world champion.|
+amtlich|adj|official|Das ist jetzt **amtlich**.|That's official now.|
+der Beamte|n|civil servant, official|Mein Vater ist **Beamter**.|My father is a civil servant.|
+die Beamtin|n|civil servant (female)|Die **Beamtin** prüft den Pass.|The official checks the passport.|
+das Bürgeramt|n|citizens' office|Ich melde mich beim **Bürgeramt** an.|I'm registering at the citizens' office.|
+das Finanzamt|n|tax office|Das **Finanzamt** hat geschrieben.|The tax office has written.|
+das Standesamt|n|registry office|Sie heiraten auf dem **Standesamt**.|They're getting married at the registry office.|
+# root=Schaden | theme=Acciones cotidianas
+der Schaden|n|damage|Der **Schaden** ist groß.|The damage is great.|
+schade|adj|a pity|Wie **schade**!|What a pity!|
+schaden|v|to harm, to damage|Rauchen **schadet** der Gesundheit.|Smoking damages your health.|
+schädlich|adj|harmful|Zucker ist **schädlich** für die Zähne.|Sugar is harmful to teeth.|
+beschädigen|v|to damage|Das Auto wurde **beschädigt**.|The car was damaged.|
+die Beschädigung|n|damage|Es gibt keine **Beschädigungen**.|There's no damage.|
+schädigen|v|to harm|Das **schädigt** die Umwelt.|That harms the environment.|
+die Entschädigung|n|compensation|Er bekam eine **Entschädigung**.|He received compensation.|
+der Sachschaden|n|damage to property|Es entstand nur **Sachschaden**.|There was only damage to property.|
+die Sachbeschädigung|n|criminal damage, vandalism|Er wurde wegen **Sachbeschädigung** angezeigt.|He was charged with criminal damage.|
+# root=Schädel | theme=Cuerpo y salud
+der Schädel|n|skull|Er hat sich den **Schädel** gebrochen.|He fractured his skull.|💀
+# root=jährig | theme=Tiempo y calendario
+einjährig|adj|one-year, one-year-old|Ein **einjähriges** Kind schläft viel.|A one-year-old child sleeps a lot.|
+dreijährig|adj|three-year, three-year-old|Die Ausbildung ist **dreijährig**.|The training lasts three years.|
+mehrjährig|adj|several years'; perennial|Er hat **mehrjährige** Erfahrung.|He has several years' experience.|
+# root=Aktion | theme=Acciones cotidianas
+die Aktion|n|action, campaign; special offer|Die **Aktion** läuft bis Sonntag.|The special offer runs until Sunday.|
+die Reaktion|n|reaction|Seine **Reaktion** war seltsam.|His reaction was strange.|
+reagieren|v|to react|Wie hat er **reagiert**?|How did he react?|
+die Fraktion|n|parliamentary group|Die **Fraktion** stimmt dagegen.|The parliamentary group votes against.|
+die Interaktion|n|interaction|Die **Interaktion** mit den Kunden ist wichtig.|Interaction with customers is important.|
+der Aktionär|n|shareholder|Die **Aktionäre** sind zufrieden.|The shareholders are satisfied.|
+die Aktie|n|share|Er kauft **Aktien**.|He buys shares.|📈
+die Transaktion|n|transaction|Die **Transaktion** war erfolgreich.|The transaction was successful.|
+die Attraktion|n|attraction|Der Turm ist die größte **Attraktion** der Stadt.|The tower is the city's biggest attraction.|
+attraktiv|adj|attractive|Das Angebot ist sehr **attraktiv**.|The offer is very attractive.|
+aktiv|adj|active|Sie ist politisch **aktiv**.|She's politically active.|
+die Aktivität|n|activity|Wir planen viele **Aktivitäten**.|We're planning lots of activities.|
+aktuell|adj|current|Das ist das **aktuelle** Programm.|That's the current programme.|
+aktualisieren|v|to update|Bitte **aktualisieren** Sie die App.|Please update the app.|
+die Aktualisierung|n|update|Die **Aktualisierung** dauert ein paar Minuten.|The update takes a few minutes.|
+# root=cool | theme=Cualidades y descripciones
+cool|adj|cool|Das ist echt **cool**!|That's really cool!|😎
+# root=top | theme=Cualidades y descripciones
+top|adj|top, excellent|Das Hotel ist **top**.|The hotel is excellent.|
+# root=Prozess | theme=Sociedad, política y ley
+der Prozess|n|process; trial|Der **Prozess** beginnt im Mai.|The trial begins in May.|
+die Prozession|n|procession|Die **Prozession** zieht durch die Stadt.|The procession moves through the town.|
+# root=Bett | theme=Casa y hogar
+das Bett|n|bed|Ich gehe ins **Bett**.|I'm going to bed.|🛏️
+betten|v|to bed, to lay|Der Patient wird ins Bett **gebettet**.|The patient is laid in bed.|
+einbetten|v|to embed|Das Video ist in die Seite **eingebettet**.|The video is embedded in the page.|
+die Bettwäsche|n|bed linen|Ich wechsle die **Bettwäsche**.|I'm changing the bed linen.|
+das Doppelbett|n|double bed|Das Zimmer hat ein **Doppelbett**.|The room has a double bed.|
+# root=betteln | theme=Sociedad, política y ley
+betteln|v|to beg|Er **bettelt** um Geld.|He's begging for money.|
+der Bettler|n|beggar|Ein **Bettler** sitzt vor der Kirche.|A beggar is sitting in front of the church.|
+# root=Kollege | theme=Trabajo y economía
+der Kollege|n|colleague|Mein **Kollege** ist krank.|My colleague is ill.|
+die Kollegin|n|colleague (female)|Meine **Kollegin** hilft mir.|My colleague is helping me.|
+der Arbeitskollege|n|colleague, workmate|Ich gehe mit meinen **Arbeitskollegen** essen.|I'm going for a meal with my workmates.|
+das Kollegium|n|staff (of teachers)|Das **Kollegium** trifft sich montags.|The staff meet on Mondays.|
+# root=Organisation | theme=Sociedad, política y ley
+die Organisation|n|organisation|Sie arbeitet für eine internationale **Organisation**.|She works for an international organisation.|
+organisatorisch|adj|organisational|Es gab **organisatorische** Probleme.|There were organisational problems.|
+organisch|adj|organic|Das ist **organischer** Abfall.|That's organic waste.|
+der Organismus|n|organism|Der menschliche **Organismus** ist komplex.|The human organism is complex.|
+organisieren|v|to organise|Wer **organisiert** die Party?|Who's organising the party?|
+die Hilfsorganisation|n|aid organisation|Die **Hilfsorganisation** schickt Wasser.|The aid organisation is sending water.|
+der Organisator|n|organiser|Die **Organisatoren** sind zufrieden.|The organisers are satisfied.|
+das Organ|n|organ|Das Herz ist ein **Organ**.|The heart is an organ.|
+# root=Modell | theme=Trabajo y economía
+das Modell|n|model|Das neue **Modell** kommt im Herbst.|The new model comes out in autumn.|
+das Geschäftsmodell|n|business model|Das **Geschäftsmodell** funktioniert nicht.|The business model doesn't work.|
+das Model|n|(fashion) model|Sie arbeitet als **Model**.|She works as a model.|
+# root=ordnen | theme=Casa y hogar
+die Ordnung|n|order, tidiness|Alles in **Ordnung**?|Everything all right?|
+ordnen|v|to order, to arrange|Ich **ordne** meine Papiere.|I'm putting my papers in order.|
+unterordnen|v|to subordinate|Er **ordnet** sich nicht gern **unter**.|He doesn't like to subordinate himself.|
+ordentlich|adj|tidy, proper|Sein Zimmer ist immer **ordentlich**.|His room is always tidy.|
+unordentlich|adj|untidy|Sein Zimmer ist sehr **unordentlich**.|His room is very untidy.|
+der Ordner|n|folder, file|Die Dokumente sind im **Ordner**.|The documents are in the folder.|📁
+die Unordnung|n|mess, disorder|Entschuldigen Sie die **Unordnung**.|Excuse the mess.|
+anordnen|v|to arrange; to order|Der Arzt hat Bettruhe **angeordnet**.|The doctor ordered bed rest.|
+die Anordnung|n|arrangement; order|Das geschah auf **Anordnung** des Chefs.|That happened on the boss's orders.|
+zuordnen|v|to assign|Ordnen Sie die Wörter den Bildern **zu**.|Match the words to the pictures.|
+die Zuordnung|n|assignment, classification|Die **Zuordnung** ist nicht klar.|The classification isn't clear.|
+einordnen|v|to classify; (sich) to get in lane|Bitte rechts **einordnen**.|Please get in the right-hand lane.|
+verordnen|v|to prescribe|Der Arzt hat mir Tabletten **verordnet**.|The doctor prescribed me tablets.|
+die Verordnung|n|regulation; prescription|Die neue **Verordnung** gilt ab Mai.|The new regulation applies from May.|
+der Abgeordnete|n|member of parliament|Der **Abgeordnete** stimmte dagegen.|The MP voted against.|
+die Abgeordnete|n|member of parliament (female)|Die **Abgeordnete** stellt eine Frage.|The MP asks a question.|
+untergeordnet|adj|subordinate, secondary|Das spielt nur eine **untergeordnete** Rolle.|That plays only a secondary role.|
+ordnungsgemäß|adj|proper, in due order|Die Ware wurde **ordnungsgemäß** geliefert.|The goods were delivered properly.|
+# root=Wald | theme=Naturaleza y animales
+der Wald|n|forest, woods|Wir gehen im **Wald** spazieren.|We're going for a walk in the woods.|🌲
+der Regenwald|n|rainforest|Der **Regenwald** wird abgeholzt.|The rainforest is being cut down.|
+der Schwarzwald|n|Black Forest|Wir wandern im **Schwarzwald**.|We're hiking in the Black Forest.|
+der Urwald|n|jungle, primeval forest|Im **Urwald** leben viele Tiere.|Many animals live in the jungle.|

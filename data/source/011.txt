@@ -1,0 +1,171 @@
+#- Berlin, ins, Sachsen, Niedersachsen, sächsisch, Liechtenstein, Rechter, Gerechter, Junges, Besonderes, Laufen, plätzen, Camp, Fingerna, Verhungern, bürgern, Beliebt, Geliebter, schmeissen
+# root=Arbeit | theme=Trabajo y economía
+die Arbeit|n|work, job|Ich fahre mit dem Rad zur **Arbeit**.|I cycle to work.|💼
+ausarbeiten|v|to work out, to draw up|Wir **arbeiten** einen Plan **aus**.|We're drawing up a plan.|
+die Mitarbeit|n|cooperation, collaboration|Vielen Dank für Ihre **Mitarbeit**.|Thank you for your cooperation.|
+der Arbeitstag|n|working day|Das war ein langer **Arbeitstag**.|That was a long working day.|
+arbeiten|v|to work|Sie **arbeitet** als Krankenschwester.|She works as a nurse.|
+der Mitarbeiter|n|employee, colleague|Die Firma hat 50 **Mitarbeiter**.|The company has 50 employees.|
+die Mitarbeiterin|n|(female) employee, colleague|Meine **Mitarbeiterin** ist im Urlaub.|My colleague is on holiday.|
+der Arbeiter|n|worker|Die **Arbeiter** streiken für mehr Lohn.|The workers are striking for higher pay.|👷
+der Arbeitsplatz|n|workplace; job|Viele **Arbeitsplätze** sind in Gefahr.|Many jobs are at risk.|
+bearbeiten|v|to process, to edit, to deal with|Wir **bearbeiten** Ihren Antrag.|We're processing your application.|
+die Bearbeitung|n|processing, editing|Die **Bearbeitung** dauert zwei Wochen.|Processing takes two weeks.|
+verarbeiten|v|to process; to come to terms with|Ich muss das erst **verarbeiten**.|I need to process that first.|
+erarbeiten|v|to work out, to develop|Wir haben gemeinsam ein Konzept **erarbeitet**.|We developed a concept together.|
+überarbeiten|v|to revise; (sich) to overwork|Ich muss den Text noch **überarbeiten**.|I still have to revise the text.|
+der Arbeitsmarkt|n|labour market|Die Lage auf dem **Arbeitsmarkt** ist gut.|The situation on the labour market is good.|
+arbeitslos|adj|unemployed|Er ist seit drei Monaten **arbeitslos**.|He has been unemployed for three months.|
+die Arbeitslosigkeit|n|unemployment|Die **Arbeitslosigkeit** ist gesunken.|Unemployment has fallen.|
+der Arbeitslose|n|unemployed person|Die Zahl der **Arbeitslosen** sinkt.|The number of unemployed people is falling.|
+das Arbeitslosengeld|n|unemployment benefit|Sie bekommt **Arbeitslosengeld**.|She receives unemployment benefit.|
+die Hausarbeit|n|housework; term paper|Ich muss noch meine **Hausarbeit** schreiben.|I still have to write my term paper.|
+die Bauarbeit|n|construction work|Wegen **Bauarbeiten** ist die Straße gesperrt.|The road is closed because of construction work.|🚧
+die Arbeitsgemeinschaft|n|working group|Wir haben eine **Arbeitsgemeinschaft** gegründet.|We've set up a working group.|
+# root=Woche | theme=Tiempo y calendario
+die Woche|n|week|Nächste **Woche** habe ich Urlaub.|I'm on holiday next week.|🗓️
+wöchentlich|adj|weekly|Die Zeitschrift erscheint **wöchentlich**.|The magazine comes out weekly.|
+der Mittwoch|n|Wednesday|Am **Mittwoch** gehe ich zum Arzt.|I'm going to the doctor on Wednesday.|
+mittwochs|adv|on Wednesdays|**Mittwochs** habe ich frei.|I'm off on Wednesdays.|
+# root=stark | theme=Cualidades y descripciones
+stark|adj|strong; heavy|Er ist sehr **stark**.|He's very strong.|💪
+die Stärke|n|strength|Was sind deine **Stärken**?|What are your strengths?|
+stärken|v|to strengthen|Sport **stärkt** das Immunsystem.|Sport strengthens the immune system.|
+die Stärkung|n|strengthening; refreshment|Nach der Wanderung brauchen wir eine **Stärkung**.|After the hike we need a snack.|
+verstärken|v|to reinforce, to amplify|Die Polizei hat ihre Kontrollen **verstärkt**.|The police have stepped up their checks.|
+verstärkt|adj|increased, intensified|Es gibt **verstärkt** Probleme mit dem Netz.|There are increasing problems with the network.|
+die Verstärkung|n|reinforcement|Wir brauchen **Verstärkung**!|We need backup!|
+lautstark|adj|loud, vociferous|Sie protestierten **lautstark**.|They protested loudly.|
+die Lautstärke|n|volume|Mach bitte die **Lautstärke** leiser.|Please turn the volume down.|🔊
+# root=Bild | theme=Arte, cultura y ocio
+das Bild|n|picture, image|An der Wand hängt ein schönes **Bild**.|A beautiful picture hangs on the wall.|🖼️
+bilden|v|to form; to educate|Die Schüler **bilden** einen Kreis.|The pupils form a circle.|
+die Bildung|n|education; formation|**Bildung** ist der Schlüssel zum Erfolg.|Education is the key to success.|
+gebildet|adj|educated, cultured|Sie ist sehr **gebildet**.|She's very well educated.|
+die Ausbildung|n|training, apprenticeship|Er macht eine **Ausbildung** als Koch.|He's training as a chef.|
+ausbilden|v|to train|Die Firma **bildet** jedes Jahr zehn Lehrlinge **aus**.|The company trains ten apprentices every year.|
+der Auszubildende|n|apprentice, trainee (Azubi)|Der **Auszubildende** lernt schnell.|The apprentice learns quickly.|
+die Fortbildung|n|further training|Ich mache eine **Fortbildung** in Marketing.|I'm doing further training in marketing.|
+das Vorbild|n|role model|Meine Mutter ist mein **Vorbild**.|My mother is my role model.|
+vorbildlich|adj|exemplary|Ihr Verhalten war **vorbildlich**.|Her behaviour was exemplary.|
+die Abbildung|n|illustration, figure|Siehe **Abbildung** 3.|See figure 3.|
+der Bildschirm|n|screen, monitor|Ich sitze den ganzen Tag vor dem **Bildschirm**.|I sit in front of the screen all day.|🖥️
+bildend|adj|(bildende Kunst) fine/visual arts|Sie studiert **bildende** Kunst.|She studies fine art.|
+einbilden|v|(sich) to imagine; to be conceited|Das **bildest** du dir nur **ein**.|You're just imagining it.|
+die Einbildung|n|imagination; conceit|Das ist reine **Einbildung**.|That's pure imagination.|
+# root=etwa | theme=Números y cantidades
+etwa|adv|about, approximately; perhaps|Das dauert **etwa** zwei Stunden.|That takes about two hours.|
+irgendetwas|pron|something, anything|Hast du **irgendetwas** gehört?|Did you hear anything?|
+etwaig|adj|any, possible|**Etwaige** Fragen beantworte ich gern.|I'm happy to answer any questions.|
+# root=Problem | theme=Pensamiento y percepción
+das Problem|n|problem|Kein **Problem**!|No problem!|
+problematisch|adj|problematic|Die Situation ist **problematisch**.|The situation is problematic.|
+problemlos|adj|without any problem|Das hat **problemlos** funktioniert.|That worked without any problem.|
+die Problematik|n|problems, issues|Die **Problematik** ist bekannt.|The issues are well known.|
+# root=nah | theme=Espacio y posición
+nah|adj|near, close|Der Bahnhof ist ganz **nah**.|The station is very close.|
+nahe|prep|near (to)|Das Dorf liegt **nahe** der Grenze.|The village is near the border.|
+die Nähe|n|proximity, vicinity|Gibt es hier in der **Nähe** eine Apotheke?|Is there a pharmacy near here?|
+die Annäherung|n|rapprochement, approach|Es gibt eine **Annäherung** zwischen beiden Ländern.|There's a rapprochement between the two countries.|
+annähern|v|(sich) to approach, to get closer|Die Positionen haben sich **angenähert**.|The positions have moved closer.|
+näher|adj|closer, nearer; more detailed|Komm ein bisschen **näher**!|Come a little closer!|
+nächster|adj|next; nearest|Wann fährt der **nächste** Bus?|When does the next bus leave?|
+nähern|v|(sich) to approach|Der Sturm **nähert** sich der Küste.|The storm is approaching the coast.|
+annähernd|adv|approximately, nearly|Das Stadion war **annähernd** voll.|The stadium was nearly full.|
+naheliegend|adj|obvious|Die Lösung ist **naheliegend**.|The solution is obvious.|
+beinahe|adv|almost, nearly|Ich hätte **beinahe** den Zug verpasst.|I nearly missed the train.|
+# root=sicher | theme=Sociedad, política y ley
+sicher|adj|safe; sure, certain|Bist du dir **sicher**?|Are you sure?|🔒
+verunsichern|v|to unsettle|Die Nachricht hat viele **verunsichert**.|The news unsettled many people.|
+absichern|v|to safeguard, to secure|Wir müssen uns finanziell **absichern**.|We need to protect ourselves financially.|
+die Sicherheit|n|safety, security|Ihre **Sicherheit** ist uns wichtig.|Your safety is important to us.|
+sicherlich|adv|certainly, surely|Das ist **sicherlich** richtig.|That's certainly right.|
+sichern|v|to secure, to save (data)|Vergiss nicht, die Datei zu **sichern**.|Don't forget to save the file.|💾
+die Sicherung|n|fuse; backup; safeguarding|Die **Sicherung** ist rausgeflogen.|The fuse has blown.|
+unsicher|adj|unsure, insecure; unsafe|Ich bin mir **unsicher**.|I'm unsure.|
+die Unsicherheit|n|uncertainty, insecurity|Es herrscht große **Unsicherheit**.|There's great uncertainty.|
+versichern|v|to insure; to assure|Ich **versichere** dir, es stimmt.|I assure you it's true.|
+die Versicherung|n|insurance|Die **Versicherung** zahlt den Schaden.|The insurance pays for the damage.|
+die Krankenversicherung|n|health insurance|Hast du eine **Krankenversicherung**?|Do you have health insurance?|
+der Sicherheitsgurt|n|seatbelt|Schnall dich mit dem **Sicherheitsgurt** an!|Put your seatbelt on!|
+die Aufsicht|n|supervision|Die Kinder spielen unter **Aufsicht**.|The children play under supervision.|
+der Aufsichtsrat|n|supervisory board|Der **Aufsichtsrat** tagt heute.|The supervisory board meets today.|
+beabsichtigen|v|to intend|Ich **beabsichtige**, nächstes Jahr umzuziehen.|I intend to move next year.|
+# root=Geld | theme=Trabajo y economía
+das Geld|n|money|Ich habe kein **Geld** mehr.|I have no money left.|💰
+das Bargeld|n|cash|Hast du **Bargeld** dabei?|Have you got cash on you?|💵
+die Geldstrafe|n|fine|Er musste eine **Geldstrafe** zahlen.|He had to pay a fine.|
+das Taschengeld|n|pocket money|Die Kinder bekommen zehn Euro **Taschengeld**.|The children get ten euros pocket money.|
+das Trinkgeld|n|tip|Wir haben dem Kellner **Trinkgeld** gegeben.|We gave the waiter a tip.|
+die Geldbörse|n|purse, wallet|Ich habe meine **Geldbörse** verloren.|I've lost my wallet.|👛
+der Geldbeutel|n|purse, wallet|Der **Geldbeutel** ist leer.|The purse is empty.|
+das Kleingeld|n|small change|Haben Sie **Kleingeld**?|Have you got any change?|🪙
+der Geldautomat|n|cash machine, ATM|Wo ist der nächste **Geldautomat**?|Where's the nearest cash machine?|🏧
+die Geldanlage|n|investment|Gold gilt als sichere **Geldanlage**.|Gold is considered a safe investment.|
+# root=kennen | theme=Pensamiento y percepción
+kennen|v|to know (be acquainted with)|**Kennst** du diesen Mann?|Do you know this man?|
+auskennen|v|(sich) to know one's way around|Kennst du dich hier **aus**?|Do you know your way around here?|
+kennenlernen|v|to get to know, to meet|Wir haben uns im Urlaub **kennengelernt**.|We met on holiday.|
+bekannt|adj|well-known; familiar|Der Sänger ist sehr **bekannt**.|The singer is very well known.|
+der Bekannte|n|acquaintance|Er ist ein **Bekannter** von mir.|He's an acquaintance of mine.|
+bekanntlich|adv|as is well known|**Bekanntlich** ist Geld nicht alles.|As everyone knows, money isn't everything.|
+unbekannt|adj|unknown|Der Täter ist noch **unbekannt**.|The offender is still unknown.|
+bekanntgeben|v|to announce|Das Ergebnis wird morgen **bekanntgegeben**.|The result will be announced tomorrow.|
+die Bekanntgabe|n|announcement|Die **Bekanntgabe** der Gewinner ist um acht.|The winners will be announced at eight.|
+die Bekanntschaft|n|acquaintance|Ich habe seine **Bekanntschaft** gemacht.|I made his acquaintance.|
+erkennen|v|to recognise|Ich habe dich sofort **erkannt**.|I recognised you immediately.|
+erkennbar|adj|recognisable|Das Gesicht ist kaum **erkennbar**.|The face is barely recognisable.|
+die Erkenntnis|n|finding, insight|Die Studie bringt neue **Erkenntnisse**.|The study brings new findings.|
+anerkennen|v|to recognise, to acknowledge|Sein Abschluss wird hier nicht **anerkannt**.|His degree isn't recognised here.|
+anerkannt|adj|recognised, acknowledged|Er ist ein **anerkannter** Experte.|He's a recognised expert.|
+die Anerkennung|n|recognition|Sie bekam viel **Anerkennung** für ihre Arbeit.|She received a lot of recognition for her work.|
+die Kenntnis|n|knowledge (pl. skills)|Gute Deutsch**kenntnisse** sind erforderlich.|Good knowledge of German is required.|
+kennzeichnen|v|to mark, to label|Allergene müssen **gekennzeichnet** werden.|Allergens must be labelled.|
+das Kennzeichen|n|number plate; characteristic|Das Auto hat ein Münchner **Kennzeichen**.|The car has a Munich number plate.|
+die Kennzeichnung|n|labelling, marking|Die **Kennzeichnung** der Produkte ist Pflicht.|Labelling the products is compulsory.|
+bekennen|v|to confess; (sich) to profess|Er **bekannte** sich schuldig.|He pleaded guilty.|
+das Bekenntnis|n|confession, commitment|Das ist ein klares **Bekenntnis** zu Europa.|That's a clear commitment to Europe.|
+der Kenner|n|connoisseur, expert|Er ist ein **Kenner** guter Weine.|He's a connoisseur of good wines.|
+das Kennwort|n|password|Bitte geben Sie Ihr **Kennwort** ein.|Please enter your password.|🔑
+# root=solch | theme=Básicos y gramática
+solcher|pron|such|Mit **solchen** Leuten rede ich nicht.|I don't talk to people like that.|
+# root=setzen | theme=Acciones cotidianas
+setzen|v|to put, to set; (sich) to sit down|Bitte **setzen** Sie sich!|Please sit down!|🪑
+die Durchsetzung|n|enforcement|Die **Durchsetzung** der Regeln ist schwierig.|Enforcing the rules is difficult.|
+festsetzen|v|to fix, to set|Der Preis wurde **festgesetzt**.|The price was fixed.|
+der Vorgesetzte|n|superior, boss|Er ist mein **Vorgesetzter**.|He's my superior.|
+aufsetzen|v|to put on; to draft|**Setz** deine Mütze **auf**!|Put your hat on!|
+ansetzen|v|to schedule; to start|Der Termin wurde für Montag **angesetzt**.|The appointment was scheduled for Monday.|
+einsetzen|v|to use, to deploy; (sich) to stand up for|Er **setzt** sich für den Umweltschutz **ein**.|He campaigns for environmental protection.|
+der Einsatz|n|use, deployment; commitment; stake|Danke für deinen **Einsatz**!|Thanks for your commitment!|
+ersetzen|v|to replace|Niemand kann dich **ersetzen**.|No one can replace you.|
+der Ersatz|n|replacement, substitute|Wir brauchen **Ersatz** für den kranken Kollegen.|We need a substitute for the sick colleague.|
+besetzen|v|to occupy; to fill (a role)|Ist dieser Platz **besetzt**?|Is this seat taken?|
+besetzt|adj|occupied, taken; engaged|Ist der Platz **besetzt**?|Is this seat taken?|
+die Besatzung|n|crew; occupation|Die **Besatzung** des Schiffes ist gerettet.|The ship's crew has been rescued.|
+die Besetzung|n|cast; occupation|Der Film hat eine tolle **Besetzung**.|The film has a great cast.|
+umsetzen|v|to implement, to put into practice|Wir wollen die Idee schnell **umsetzen**.|We want to implement the idea quickly.|
+die Umsetzung|n|implementation|Die **Umsetzung** des Plans ist schwierig.|Implementing the plan is difficult.|
+der Umsatz|n|turnover, sales|Der **Umsatz** ist um zehn Prozent gestiegen.|Sales have risen by ten percent.|
+voraussetzen|v|to presuppose, to require|Der Kurs **setzt** Grundkenntnisse **voraus**.|The course requires basic knowledge.|
+die Voraussetzung|n|prerequisite, condition|Gute Noten sind keine **Voraussetzung**.|Good grades aren't a prerequisite.|
+übersetzen|v|to translate|Kannst du diesen Text **übersetzen**?|Can you translate this text?|
+die Übersetzung|n|translation|Die **Übersetzung** ist sehr gut.|The translation is very good.|
+der Übersetzer|n|translator|Sie arbeitet als **Übersetzerin**.|She works as a translator.|
+versetzen|v|to transfer; to move up (school); to stand up|Er wurde nach Hamburg **versetzt**.|He was transferred to Hamburg.|
+aussetzen|v|to suspend; to expose; to abandon|Der Prozess wurde **ausgesetzt**.|The trial was suspended.|
+fortsetzen|v|to continue|Wir **setzen** das Gespräch morgen **fort**.|We'll continue the conversation tomorrow.|
+die Fortsetzung|n|continuation, sequel|Die **Fortsetzung** des Films kommt nächstes Jahr.|The sequel to the film comes out next year.|
+absetzen|v|to take off; to drop off; to deduct|Kannst du mich am Bahnhof **absetzen**?|Can you drop me off at the station?|
+zusammensetzen|v|to put together; (sich) to consist of|Das Team **setzt** sich aus fünf Leuten **zusammen**.|The team consists of five people.|
+die Zusammensetzung|n|composition|Die **Zusammensetzung** des Produkts steht hinten.|The product's composition is on the back.|
+das Gesetz|n|law|Das neue **Gesetz** tritt im Mai in Kraft.|The new law comes into force in May.|📜
+gesetzlich|adj|legal, statutory|Das ist **gesetzlich** vorgeschrieben.|That's required by law.|
+der Satz|n|sentence; set; rate|Bilde einen **Satz** mit diesem Wort.|Make a sentence with this word.|
+der Ansatz|n|approach; beginning|Das ist ein interessanter **Ansatz**.|That's an interesting approach.|
+der Absatz|n|paragraph; heel; sales|Lies bitte den ersten **Absatz**.|Please read the first paragraph.|
+der Aufsatz|n|essay|Wir müssen einen **Aufsatz** schreiben.|We have to write an essay.|
+der Grundsatz|n|principle|Das ist eine Frage des **Grundsatzes**.|It's a matter of principle.|
+grundsätzlich|adj|fundamental; in principle|**Grundsätzlich** bin ich einverstanden.|In principle I agree.|
+das Entsetzen|n|horror|Zu meinem **Entsetzen** war die Tür offen.|To my horror the door was open.|
+entsetzt|adj|horrified|Sie war **entsetzt** über die Nachricht.|She was horrified by the news.|😱

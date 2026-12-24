@@ -1,0 +1,348 @@
+#- John, Johnson, Johnny, co, etc, gmbh, hey, it, Oliver, liverpool, Olive, Olivenöl, Pariser, Paris, Leipzig, Leipziger, Karl, Karlsruhe, Karlsruher, Karlheinz, bloss, eh, Siegfried, Goldman, Philadelphia, Nix, No, Chinas, Nierderlande, verdecken, erden, Verderben, überdenken, werdend, unterdessen, Herder, verder, Neugierde, Düsseldorf, Düsseldorfer, Mönchengladbach, english, engl, hartzen, Hartmut, Chart, Charta, York, Yorker, fenstern, Waffel, Holstein, steil, Steiner, steinmeier, Steig, Gucke, Total, Positiv, Böses, postet, poste, Posting, Apostel, wachsend, Schwachstelle, gewachsen, sinnen, Irrsinn, sinngemäss, Lade, Ballade, Pinsel, Verbreiten, abreißen, abreissen, Hart, sonnen, Erwachsener, Waffenstillstand, mitgebracht, Bedacht, umgebracht, Schacht, Achtelfinale, stammend, aufs, cm, App
+# root=vermuten | theme=Pensamiento y percepción
+vermuten|v|to suspect, to presume|Ich **vermute**, er kommt nicht.|I suspect he isn't coming.|
+vermutlich|adv|presumably, probably|Er ist **vermutlich** krank.|He's presumably ill.|
+die Vermutung|n|assumption, suspicion|Meine **Vermutung** war richtig.|My assumption was right.|
+# root=überraschen | theme=Emociones y carácter
+überraschen|v|to surprise|Das **überrascht** mich nicht.|That doesn't surprise me.|
+die Überraschung|n|surprise|Was für eine **Überraschung**!|What a surprise!|🎁
+überrascht|adj|surprised|Ich bin **überrascht**.|I'm surprised.|😮
+überraschend|adj|surprising, unexpected|Er kam **überraschend** früh.|He came surprisingly early.|
+rasch|adj|quick, rapid|Wir brauchen eine **rasche** Lösung.|We need a quick solution.|
+# root=live | theme=Arte, cultura y ocio
+live|adv|live|Das Konzert wird **live** übertragen.|The concert is being broadcast live.|
+der Livestream|n|livestream|Ich schaue den **Livestream**.|I'm watching the livestream.|
+der Liveticker|n|live ticker|Im **Liveticker** sieht man alle Tore.|You can see all the goals on the live ticker.|
+# root=reparieren | theme=Acciones cotidianas
+reparieren|v|to repair|Kannst du mein Fahrrad **reparieren**?|Can you repair my bike?|🔧
+die Reparatur|n|repair|Die **Reparatur** kostet 100 Euro.|The repair costs 100 euros.|
+# root=Dollar | theme=Trabajo y economía
+der Dollar|n|dollar|Das kostet zehn **Dollar**.|That costs ten dollars.|💵
+# root=Ruhe | theme=Emociones y carácter
+die Ruhe|n|quiet, calm, rest|Lass mich in **Ruhe**!|Leave me alone!|
+ruhig|adj|quiet, calm|Die Gegend ist sehr **ruhig**.|The area is very quiet.|
+unruhig|adj|restless, uneasy|Das Kind schläft **unruhig**.|The child is sleeping restlessly.|
+die Unruhe|n|unrest, restlessness|In der Stadt gibt es **Unruhen**.|There's unrest in the city.|
+beruhigen|v|to calm down|**Beruhige** dich!|Calm down!|
+beruhigend|adj|reassuring, soothing|Das ist **beruhigend** zu wissen.|That's reassuring to know.|
+beunruhigen|v|to worry, to disturb|Das **beunruhigt** mich.|That worries me.|
+ruhen|v|to rest|Die Arbeit **ruht** am Wochenende.|Work rests at the weekend.|
+ausruhen|v|(sich) to rest|Ich muss mich kurz **ausruhen**.|I need to rest for a moment.|
+der Ruhestand|n|retirement|Mein Vater ist im **Ruhestand**.|My father is retired.|
+die Waffenruhe|n|ceasefire|Die **Waffenruhe** hält.|The ceasefire is holding.|
+beruhen|v|to be based on|Das **beruht** auf einem Missverständnis.|That's based on a misunderstanding.|
+# root=eng | theme=Espacio y posición
+eng|adj|narrow, tight; close|Die Hose ist zu **eng**.|The trousers are too tight.|
+die Enge|n|narrowness; confinement|Er hasst die **Enge** in der Stadt.|He hates the cramped conditions in the city.|
+der Engpass|n|bottleneck; shortage|Es gibt einen **Engpass** bei Medikamenten.|There's a shortage of medicines.|
+# root=treffen | theme=Personas y relaciones
+treffen|v|to meet; to hit|Wir **treffen** uns um acht.|We're meeting at eight.|
+das Treffen|n|meeting|Das **Treffen** war kurz.|The meeting was short.|
+betreffen|v|to concern, to affect|Das **betrifft** uns alle.|That concerns us all.|
+betreffend|adj|concerned, relevant|Die **betreffende** Person ist nicht da.|The person concerned isn't here.|
+der Betreff|n|subject (of email)|Was steht im **Betreff**?|What's in the subject line?|
+übertreffen|v|to surpass, to exceed|Das **übertrifft** alle Erwartungen.|That exceeds all expectations.|
+zutreffen|v|to be true, to apply|Das **trifft** auf mich nicht **zu**.|That doesn't apply to me.|
+zutreffend|adj|accurate, correct|Die Beschreibung ist **zutreffend**.|The description is accurate.|
+eintreffen|v|to arrive|Der Zug **trifft** um 9 Uhr **ein**.|The train arrives at 9 o'clock.|
+der Treffer|n|hit; goal|Das war ein **Treffer**!|That was a hit!|🎯
+vortrefflich|adj|excellent, splendid|Das Essen war **vortrefflich**.|The food was excellent.|
+# root=böse | theme=Emociones y carácter
+böse|adj|evil, bad; angry|Bist du mir **böse**?|Are you angry with me?|😠
+der Bösewicht|n|villain|Der **Bösewicht** stirbt am Ende.|The villain dies at the end.|
+# root=Gunst | theme=Trabajo y economía
+günstig|adj|cheap; favourable|Das Hotel ist sehr **günstig**.|The hotel is very cheap.|
+ungünstig|adj|unfavourable, inconvenient|Der Zeitpunkt ist **ungünstig**.|The timing is inconvenient.|
+begünstigen|v|to favour, to encourage|Das warme Wetter **begünstigt** das Wachstum.|The warm weather encourages growth.|
+die Gunst|n|favour|Er versucht, ihre **Gunst** zu gewinnen.|He's trying to win her favour.|
+zugunsten|prep|in favour of|Er verzichtet **zugunsten** seiner Schwester.|He renounces in favour of his sister.|
+# root=total | theme=Cualidades y descripciones
+total|adj|total; totally|Ich bin **total** müde.|I'm totally tired.|
+totalitär|adj|totalitarian|Das war ein **totalitäres** Regime.|That was a totalitarian regime.|
+# root=Zentrum | theme=Ciudad y lugares
+das Zentrum|n|centre|Das Hotel liegt im **Zentrum**.|The hotel is in the centre.|
+zentral|adj|central|Die Wohnung liegt sehr **zentral**.|The flat is very central.|
+dezentral|adj|decentralised|Die Energie wird **dezentral** erzeugt.|The energy is produced locally.|
+die Zentrale|n|head office; switchboard|Ruf bitte die **Zentrale** an.|Please call head office.|
+# root=breit | theme=Espacio y posición
+breit|adj|wide, broad|Die Straße ist sehr **breit**.|The road is very wide.|
+die Breite|n|width|Wie ist die **Breite** des Zimmers?|What's the width of the room?|
+verbreiten|v|to spread|Die Nachricht **verbreitete** sich schnell.|The news spread quickly.|
+die Verbreitung|n|spread, distribution|Die **Verbreitung** des Virus ist gestiegen.|The spread of the virus has increased.|
+verbreitet|adj|widespread|Diese Meinung ist weit **verbreitet**.|This opinion is widespread.|
+ausbreiten|v|to spread out|Das Feuer **breitete** sich schnell **aus**.|The fire spread quickly.|
+die Ausbreitung|n|spread|Man versucht, die **Ausbreitung** zu stoppen.|They're trying to stop the spread.|
+# root=teuer | theme=Trabajo y economía
+teuer|adj|expensive|Das Auto ist zu **teuer**.|The car is too expensive.|
+verteuern|v|to make more expensive|Die Steuer **verteuert** das Benzin.|The tax makes petrol more expensive.|
+# root=Abenteuer | theme=Arte, cultura y ocio
+das Abenteuer|n|adventure|Die Reise war ein großes **Abenteuer**.|The trip was a big adventure.|
+abenteuerlich|adj|adventurous; risky|Das klingt ziemlich **abenteuerlich**.|That sounds pretty risky.|
+# root=Steuer | theme=Trabajo y economía
+die Steuer|n|tax|Wir zahlen zu viele **Steuern**.|We pay too many taxes.|
+das Steuer|n|steering wheel; helm|Wer sitzt am **Steuer**?|Who's at the wheel?|
+steuern|v|to steer; to control|Er **steuert** das Schiff in den Hafen.|He steers the ship into the harbour.|
+die Steuerung|n|control, steering|Die **Steuerung** funktioniert nicht.|The controls aren't working.|
+steuerlich|adj|tax, fiscal|Das hat **steuerliche** Vorteile.|That has tax advantages.|
+die Besteuerung|n|taxation|Die **Besteuerung** von Erbschaften ist umstritten.|The taxation of inheritances is controversial.|
+der Steuerberater|n|tax adviser|Mein **Steuerberater** macht die Steuererklärung.|My tax adviser does my tax return.|
+das Steuergeld|n|taxpayers' money|Das ist Verschwendung von **Steuergeld**.|That's a waste of taxpayers' money.|
+# root=Patient | theme=Cuerpo y salud
+der Patient|n|patient|Der **Patient** wartet im Wartezimmer.|The patient is waiting in the waiting room.|
+die Patientin|n|patient (female)|Die **Patientin** hat Fieber.|The patient has a fever.|
+# root=Nation | theme=Sociedad, política y ley
+national|adj|national|Das ist ein **nationales** Problem.|That's a national problem.|
+die Nation|n|nation|Die ganze **Nation** schaut zu.|The whole nation is watching.|
+international|adj|international|Das ist eine **internationale** Schule.|That's an international school.|
+die Nationalität|n|nationality|Welche **Nationalität** haben Sie?|What's your nationality?|
+der Nationalpark|n|national park|Wir wandern im **Nationalpark**.|We're hiking in the national park.|
+der Nationalspieler|n|international (player)|Er ist **Nationalspieler**.|He plays for the national team.|
+der Nationalismus|n|nationalism|Der **Nationalismus** nimmt zu.|Nationalism is on the rise.|
+nationalistisch|adj|nationalist|Das sind **nationalistische** Parolen.|Those are nationalist slogans.|
+der Nationalrat|n|National Council (Austria, Switzerland)|Der **Nationalrat** hat das Gesetz beschlossen.|The National Council passed the law.|
+# root=positiv | theme=Cualidades y descripciones
+positiv|adj|positive|Bleib **positiv**!|Stay positive!|➕
+negativ|adj|negative|Der Test war **negativ**.|The test was negative.|➖
+# root=Sieg | theme=Arte, cultura y ocio
+der Sieg|n|victory|Das war ein wichtiger **Sieg**.|That was an important victory.|🏆
+siegen|v|to win|Am Ende **siegte** die Vernunft.|In the end, reason prevailed.|
+der Sieger|n|winner|Der **Sieger** bekommt einen Pokal.|The winner gets a cup.|
+besiegen|v|to defeat|Sie haben den Gegner **besiegt**.|They defeated the opponent.|
+siegreich|adj|victorious|Die Mannschaft kehrte **siegreich** zurück.|The team returned victorious.|
+der Olympiasieger|n|Olympic champion|Er ist zweifacher **Olympiasieger**.|He's a two-time Olympic champion.|
+der Heimsieg|n|home win|Das war der dritte **Heimsieg** in Folge.|That was the third home win in a row.|
+der Auswärtssieg|n|away win|Ein **Auswärtssieg** ist immer schwer.|An away win is always hard.|
+# root=Siegel | theme=Sociedad, política y ley
+das Siegel|n|seal|Das Dokument hat ein offizielles **Siegel**.|The document has an official seal.|
+besiegeln|v|to seal|Sie haben den Vertrag mit einem Handschlag **besiegelt**.|They sealed the deal with a handshake.|
+# root=Post | theme=Comunicación y lenguaje
+die Post|n|post, mail; post office|Ist **Post** für mich da?|Is there any post for me?|📮
+die Postkarte|n|postcard|Ich schreibe dir eine **Postkarte**.|I'll write you a postcard.|
+das Postfach|n|PO box; inbox|Mein **Postfach** ist voll.|My inbox is full.|
+der Posten|n|post, position; item|Er hat einen wichtigen **Posten**.|He has an important position.|
+posten|v|to post (online)|Sie **postet** jeden Tag Fotos.|She posts photos every day.|
+das Poster|n|poster|An der Wand hängt ein **Poster**.|There's a poster on the wall.|
+die Postleitzahl|n|postcode|Wie ist die **Postleitzahl**?|What's the postcode?|
+# root=wachsen | theme=Naturaleza y animales
+wachsen|v|to grow|Die Kinder **wachsen** so schnell.|The children grow so fast.|🌱
+das Wachstum|n|growth|Das **Wachstum** ist gering.|Growth is low.|
+erwachsen|adj|grown-up, adult|Meine Kinder sind schon **erwachsen**.|My children are already grown up.|
+der Erwachsene|n|adult|Der Eintritt für **Erwachsene** kostet zehn Euro.|Admission for adults costs ten euros.|
+aufwachsen|v|to grow up|Ich bin in Spanien **aufgewachsen**.|I grew up in Spain.|
+der Zuwachs|n|increase, growth|Die Partei verzeichnet einen **Zuwachs**.|The party is recording growth.|
+anwachsen|v|to grow, to increase|Die Zahl der Besucher **wächst** stetig **an**.|The number of visitors is growing steadily.|
+gewachsen|adj|up to (sth)|Er ist der Aufgabe nicht **gewachsen**.|He's not up to the task.|
+# root=greifen | theme=Acciones cotidianas
+greifen|v|to grab, to reach for|Er **greift** nach dem Glas.|He reaches for the glass.|
+aufgreifen|v|to take up, to pick up|Wir **greifen** das Thema später wieder **auf**.|We'll take up the topic again later.|
+der Griff|n|handle; grip|Der **Griff** ist abgebrochen.|The handle has broken off.|
+begreifen|v|to understand, to grasp|Ich **begreife** das nicht.|I don't understand that.|
+der Begriff|n|term, concept|Kennst du diesen **Begriff**?|Do you know this term?|
+angreifen|v|to attack|Der Hund hat ihn **angegriffen**.|The dog attacked him.|
+der Angriff|n|attack|Der **Angriff** kam überraschend.|The attack came as a surprise.|
+der Angreifer|n|attacker; striker|Der **Angreifer** schoss ein Tor.|The striker scored a goal.|
+eingreifen|v|to intervene|Die Polizei musste **eingreifen**.|The police had to intervene.|
+der Eingriff|n|intervention; operation|Der **Eingriff** dauert eine Stunde.|The operation takes an hour.|
+zugreifen|v|to help oneself; to access|Bitte **greifen** Sie **zu**!|Please help yourself!|
+der Zugriff|n|access|Ich habe keinen **Zugriff** auf die Daten.|I don't have access to the data.|
+ergreifen|v|to seize, to take|Wir müssen Maßnahmen **ergreifen**.|We have to take measures.|
+übergreifen|v|to spread|Das Feuer **griff** auf das Nachbarhaus **über**.|The fire spread to the neighbouring house.|
+der Übergriff|n|assault, attack|Es gab mehrere **Übergriffe**.|There were several assaults.|
+zurückgreifen|v|to fall back on|Wir **greifen** auf alte Daten **zurück**.|We're falling back on old data.|
+vergreifen|v|(sich) to lay hands on; to pick the wrong|Er hat sich im Ton **vergriffen**.|He took the wrong tone.|
+vergriffen|adj|out of print, sold out|Das Buch ist **vergriffen**.|The book is out of print.|
+greifbar|adj|tangible; within reach|Der Sieg ist **greifbar** nah.|Victory is within reach.|
+# root=modern | theme=Cualidades y descripciones
+modern|adj|modern|Die Wohnung ist sehr **modern**.|The flat is very modern.|
+die Moderne|n|modern age, modernism|Das ist ein Klassiker der **Moderne**.|That's a classic of modernism.|
+modernisieren|v|to modernise|Die Fabrik wird **modernisiert**.|The factory is being modernised.|
+die Modernisierung|n|modernisation|Die **Modernisierung** kostet viel Geld.|Modernisation costs a lot of money.|
+# root=moderieren | theme=Arte, cultura y ocio
+moderieren|v|to present, to host|Sie **moderiert** eine Talkshow.|She hosts a talk show.|
+der Moderator|n|presenter, host|Der **Moderator** begrüßt die Gäste.|The presenter welcomes the guests.|
+die Moderatorin|n|presenter (female)|Die **Moderatorin** ist sehr witzig.|The presenter is very funny.|
+die Moderation|n|presentation, moderation|Die **Moderation** übernimmt Anna.|Anna is presenting.|
+moderat|adj|moderate|Die Preise sind **moderat**.|The prices are moderate.|
+# root=Gold | theme=Ciencia y tecnología
+das Gold|n|gold|Der Ring ist aus **Gold**.|The ring is made of gold.|🥇
+golden|adj|golden|Sie trägt eine **goldene** Kette.|She's wearing a gold necklace.|
+die Goldmedaille|n|gold medal|Sie gewann die **Goldmedaille**.|She won the gold medal.|
+# root=Grenze | theme=Sociedad, política y ley
+die Grenze|n|border; limit|Wir fahren über die **Grenze**.|We're crossing the border.|
+grenzen|v|to border|Deutschland **grenzt** an Frankreich.|Germany borders France.|
+begrenzen|v|to limit|Die Zahl der Teilnehmer ist **begrenzt**.|The number of participants is limited.|
+begrenzt|adj|limited|Die Zeit ist **begrenzt**.|Time is limited.|
+unbegrenzt|adj|unlimited|Der Zugang ist **unbegrenzt**.|Access is unlimited.|
+die Begrenzung|n|limit, restriction|Es gibt eine **Begrenzung** auf 50 Personen.|There's a limit of 50 people.|
+angrenzend|adj|adjacent|Das **angrenzende** Grundstück ist zu verkaufen.|The adjacent plot is for sale.|
+abgrenzen|v|to separate, to distinguish|Er **grenzt** sich von seinen Eltern **ab**.|He distances himself from his parents.|
+die Abgrenzung|n|demarcation, distinction|Die **Abgrenzung** ist schwierig.|The distinction is difficult.|
+grenzenlos|adj|boundless, unlimited|Ihre Freude war **grenzenlos**.|Her joy was boundless.|
+der Grenzwert|n|limit (value)|Der **Grenzwert** wurde überschritten.|The limit was exceeded.|
+# root=laden | theme=Acciones cotidianas
+laden|v|to load; to charge|Mein Handy **lädt** gerade.|My phone is charging.|🔋
+einladen|v|to invite|Ich **lade** dich zum Essen **ein**.|I'm inviting you to dinner.|
+die Einladung|n|invitation|Danke für die **Einladung**!|Thanks for the invitation!|💌
+aufladen|v|to charge; to load up|Ich muss den Akku **aufladen**.|I need to charge the battery.|
+beladen|v|to load|Der LKW ist schwer **beladen**.|The lorry is heavily loaded.|
+die Ladung|n|load, cargo; charge|Das Schiff hat eine gefährliche **Ladung**.|The ship has a dangerous cargo.|
+der Laden|n|shop|Der **Laden** macht um acht auf.|The shop opens at eight.|🏪
+die Schublade|n|drawer|Die Schere ist in der **Schublade**.|The scissors are in the drawer.|
+# root=Schokolade | theme=Comida y bebida
+die Schokolade|n|chocolate|Ich liebe **Schokolade**.|I love chocolate.|🍫
+die Marmelade|n|jam|Ich esse Brot mit **Marmelade**.|I eat bread with jam.|
+# root=praktisch | theme=Trabajo y economía
+praktisch|adj|practical; practically|Das ist sehr **praktisch**.|That's very practical.|
+die Praxis|n|practice; surgery|In der **Praxis** sieht das anders aus.|In practice it looks different.|
+das Praktikum|n|internship|Ich mache ein **Praktikum** bei einer Bank.|I'm doing an internship at a bank.|
+der Praktikant|n|intern|Der **Praktikant** kocht Kaffee.|The intern makes coffee.|
+praktizieren|v|to practise|Er **praktiziert** als Arzt in Berlin.|He practises as a doctor in Berlin.|
+die Praktik|n|practice, method|Das sind fragwürdige **Praktiken**.|Those are questionable practices.|
+# root=Club | theme=Arte, cultura y ocio
+der Club|n|club|Wir gehen heute in einen **Club**.|We're going to a club tonight.|
+# root=Gewalt | theme=Sociedad, política y ley
+die Gewalt|n|violence; power, force|Er lehnt **Gewalt** ab.|He rejects violence.|
+bewältigen|v|to cope with, to manage|Wir müssen die Krise **bewältigen**.|We have to cope with the crisis.|
+gewaltig|adj|enormous, tremendous|Das ist ein **gewaltiger** Unterschied.|That's an enormous difference.|
+gewaltsam|adj|violent, by force|Die Tür wurde **gewaltsam** geöffnet.|The door was forced open.|
+gewalttätig|adj|violent|Er wurde **gewalttätig**.|He became violent.|
+die Gewalttat|n|act of violence|Die **Gewalttat** schockierte alle.|The act of violence shocked everyone.|
+die Vergewaltigung|n|rape|Er wurde wegen **Vergewaltigung** verurteilt.|He was convicted of rape.|
+verwalten|v|to manage, to administer|Sie **verwaltet** das Geld der Familie.|She manages the family's money.|
+die Verwaltung|n|administration|Er arbeitet in der **Verwaltung**.|He works in administration.|
+der Anwalt|n|lawyer|Ich will mit meinem **Anwalt** sprechen.|I want to speak to my lawyer.|⚖️
+die Anwältin|n|lawyer (female)|Die **Anwältin** verteidigt ihn.|The lawyer is defending him.|
+walten|v|to prevail, to hold sway|Lass Gnade **walten**!|Show mercy!|
+# root=kalt | theme=Naturaleza y animales
+kalt|adj|cold|Mir ist **kalt**.|I'm cold.|🥶
+die Kälte|n|cold|Bei dieser **Kälte** bleibe ich zu Hause.|In this cold I'm staying at home.|
+eiskalt|adj|ice-cold|Das Wasser ist **eiskalt**.|The water is ice-cold.|
+erkälten|v|(sich) to catch a cold|Ich habe mich **erkältet**.|I've caught a cold.|
+die Erkältung|n|cold (illness)|Ich habe eine **Erkältung**.|I have a cold.|🤧
+erkältet|adj|having a cold|Ich bin **erkältet**.|I have a cold.|
+# root=springen | theme=Movimiento y viajes
+springen|v|to jump|Der Hund **springt** über den Zaun.|The dog jumps over the fence.|
+entspringen|v|to rise (river); to originate|Der Rhein **entspringt** in der Schweiz.|The Rhine rises in Switzerland.|
+der Sprung|n|jump|Das war ein großer **Sprung**.|That was a big jump.|
+der Ursprung|n|origin|Der **Ursprung** des Wortes ist lateinisch.|The origin of the word is Latin.|
+ursprünglich|adj|original; originally|**Ursprünglich** wollte ich Arzt werden.|Originally I wanted to be a doctor.|
+einspringen|v|to step in, to stand in|Kannst du für mich **einspringen**?|Can you stand in for me?|
+überspringen|v|to skip; to jump over|Ich **überspringe** dieses Kapitel.|I'm skipping this chapter.|
+der Vorsprung|n|lead, head start|Wir haben zwei Tore **Vorsprung**.|We have a two-goal lead.|
+der Springbrunnen|n|fountain|Die Kinder spielen am **Springbrunnen**.|The children are playing at the fountain.|⛲
+# root=China | theme=Sociedad, política y ley
+China|x|China|Sie hat ein Jahr in **China** gelebt.|She lived in China for a year.|
+chinesisch|adj|Chinese|Wir essen heute **chinesisch**.|We're eating Chinese today.|
+der Chinese|n|Chinese (person)|Sein Nachbar ist **Chinese**.|His neighbour is Chinese.|
+# root=Erde | theme=Naturaleza y animales
+die Erde|n|earth, soil; the Earth|Die **Erde** dreht sich um die Sonne.|The Earth revolves around the sun.|🌍
+die Erderwärmung|n|global warming|Die **Erderwärmung** schreitet voran.|Global warming is advancing.|
+beerdigen|v|to bury|Er wurde gestern **beerdigt**.|He was buried yesterday.|
+die Beerdigung|n|funeral|Die **Beerdigung** ist am Freitag.|The funeral is on Friday.|
+irdisch|adj|earthly|Das ist kein **irdisches** Vergnügen.|That's no earthly pleasure.|
+die Erdbeere|n|strawberry|Ich esse gern **Erdbeeren**.|I like eating strawberries.|🍓
+die Erdkunde|n|geography (school)|In **Erdkunde** lernen wir über Flüsse.|In geography we learn about rivers.|
+geographisch|adj|geographical|Die **geographische** Lage ist günstig.|The geographical location is favourable.|
+die Geographie|n|geography|Er unterrichtet **Geographie**.|He teaches geography.|
+das Erdöl|n|petroleum, crude oil|Das Land exportiert **Erdöl**.|The country exports crude oil.|
+die Erdnuss|n|peanut|Er ist allergisch gegen **Erdnüsse**.|He's allergic to peanuts.|🥜
+# root=Waffe | theme=Sociedad, política y ley
+die Waffe|n|weapon|Er trug eine **Waffe**.|He was carrying a weapon.|
+bewaffnen|v|to arm|Die Rebellen sind schwer **bewaffnet**.|The rebels are heavily armed.|
+bewaffnet|adj|armed|Der Täter ist **bewaffnet**.|The offender is armed.|
+die Schusswaffe|n|firearm|Er hat eine **Schusswaffe** gezogen.|He drew a firearm.|
+die Atomwaffe|n|nuclear weapon|Wie viele Länder haben **Atomwaffen**?|How many countries have nuclear weapons?|
+der Waffenstillstand|n|armistice, ceasefire|Sie haben einen **Waffenstillstand** vereinbart.|They agreed an armistice.|
+# root=App | theme=Ciencia y tecnología
+die App|n|app|Lade dir die **App** herunter.|Download the app.|📱
+# root=raten | theme=Comunicación y lenguaje
+der Rat|n|advice; council|Kannst du mir einen **Rat** geben?|Can you give me some advice?|
+raten|v|to advise; to guess|**Rate** mal, wer da ist!|Guess who's here!|
+beraten|v|to advise; to discuss|Lassen Sie sich gut **beraten**.|Get good advice.|
+die Beratung|n|advice, consultation|Die **Beratung** ist kostenlos.|The consultation is free.|
+der Berater|n|adviser, consultant|Er arbeitet als **Berater**.|He works as a consultant.|
+verraten|v|to betray; to reveal|**Verrat** mir dein Geheimnis!|Tell me your secret!|
+der Verrat|n|betrayal, treason|Das ist **Verrat**!|That's betrayal!|
+der Verräter|n|traitor|Er gilt als **Verräter**.|He's considered a traitor.|
+abraten|v|to advise against|Ich **rate** dir davon **ab**.|I advise you against it.|
+das Rätsel|n|puzzle, riddle|Das ist mir ein **Rätsel**.|That's a mystery to me.|🧩
+rätselhaft|adj|mysterious|Der Fall ist **rätselhaft**.|The case is mysterious.|
+das Gerät|n|device, appliance|Das **Gerät** ist kaputt.|The device is broken.|
+geraten|v|to get (into); to turn out|Wir sind in einen Stau **geraten**.|We got stuck in a traffic jam.|
+der Vorrat|n|supply, stock|Wir haben einen **Vorrat** an Wasser.|We have a supply of water.|
+die Heirat|n|marriage|Nach der **Heirat** zogen sie um.|After the wedding they moved.|
+heiraten|v|to marry|Wir **heiraten** im Sommer.|We're getting married in the summer.|💍
+verheiratet|adj|married|Sind Sie **verheiratet**?|Are you married?|💍
+# root=Dorf | theme=Ciudad y lugares
+das Dorf|n|village|Ich wohne in einem kleinen **Dorf**.|I live in a small village.|🏘️
+der Dorfbewohner|n|villager|Die **Dorfbewohner** feiern ein Fest.|The villagers are celebrating.|
+# root=Szene | theme=Arte, cultura y ocio
+die Szene|n|scene|Die letzte **Szene** war traurig.|The last scene was sad.|
+inszenieren|v|to stage, to direct|Er **inszeniert** ein Stück von Shakespeare.|He's staging a Shakespeare play.|
+die Inszenierung|n|production, staging|Die **Inszenierung** war modern.|The production was modern.|
+das Szenario|n|scenario|Das ist das schlimmste **Szenario**.|That's the worst-case scenario.|
+# root=Energie | theme=Ciencia y tecnología
+die Energie|n|energy|Ich habe heute keine **Energie**.|I have no energy today.|⚡
+energisch|adj|energetic, forceful|Sie widersprach **energisch**.|She protested forcefully.|
+die Energiewende|n|energy transition|Die **Energiewende** kostet viel Geld.|The energy transition costs a lot of money.|
+die Windenergie|n|wind energy|**Windenergie** ist sauber.|Wind energy is clean.|
+die Energieversorgung|n|energy supply|Die **Energieversorgung** ist gesichert.|The energy supply is secure.|
+# root=England | theme=Sociedad, política y ley
+englisch|adj|English|Sprichst du **englisch**?|Do you speak English?|🇬🇧
+das Englisch|n|English (language)|Sein **Englisch** ist sehr gut.|His English is very good.|
+der Engländer|n|Englishman|Er ist **Engländer**.|He's English.|
+englischsprachig|adj|English-speaking|Das ist ein **englischsprachiges** Land.|That's an English-speaking country.|
+England|x|England|Wir fliegen nach **England**.|We're flying to England.|
+# root=hart | theme=Cualidades y descripciones
+hart|adj|hard|Das Brot ist **hart**.|The bread is hard.|
+die Härte|n|hardness; severity|Die **Härte** der Strafe überrascht.|The severity of the punishment is surprising.|
+hartnäckig|adj|stubborn, persistent|Er ist sehr **hartnäckig**.|He's very persistent.|
+knallhart|adj|tough, ruthless|Sie verhandelt **knallhart**.|She's a tough negotiator.|
+# root=stören | theme=Acciones cotidianas
+stören|v|to disturb|Darf ich kurz **stören**?|Sorry to disturb you, may I?|
+die Störung|n|disruption; fault|Es gibt eine **Störung** im Netz.|There's a fault in the network.|
+zerstören|v|to destroy|Das Feuer hat das Haus **zerstört**.|The fire destroyed the house.|
+die Zerstörung|n|destruction|Die **Zerstörung** war enorm.|The destruction was enormous.|
+gestört|adj|disturbed; disrupted|Die Verbindung ist **gestört**.|The connection is disrupted.|
+ungestört|adj|undisturbed|Hier kannst du **ungestört** arbeiten.|You can work undisturbed here.|
+# root=Fenster | theme=Casa y hogar
+das Fenster|n|window|Mach bitte das **Fenster** auf.|Please open the window.|🪟
+# root=legen | theme=Acciones cotidianas
+überlegen|v|to think about, to consider|Ich muss es mir **überlegen**.|I have to think about it.|
+überlegen|adj|superior|Sie ist ihm geistig **überlegen**.|She's intellectually superior to him.|
+vorlegen|v|to present, to submit|Er muss ein Attest **vorlegen**.|He has to present a doctor's note.|
+ablegen|v|to put down; to take (an exam)|Sie hat die Prüfung **abgelegt**.|She has taken the exam.|
+verlegen|v|to move; to mislay; to publish|Ich habe meine Brille **verlegt**.|I've mislaid my glasses.|
+verlegen|adj|embarrassed|Er lächelte **verlegen**.|He smiled sheepishly.|
+der Verlag|n|publishing house|Das Buch erscheint im **Verlag** Rowohlt.|The book is published by Rowohlt.|
+die Überlegung|n|consideration, thought|Nach langer **Überlegung** …|After long consideration …|
+die Überlegenheit|n|superiority|Die **Überlegenheit** des Teams war deutlich.|The team's superiority was clear.|
+# root=Sonne | theme=Naturaleza y animales
+die Sonne|n|sun|Die **Sonne** scheint.|The sun is shining.|☀️
+die Sonnencreme|n|sun cream|Vergiss die **Sonnencreme** nicht!|Don't forget the sun cream!|🧴
+die Solarenergie|n|solar energy|Wir nutzen **Solarenergie**.|We use solar energy.|☀️
+sonnig|adj|sunny|Morgen wird es **sonnig**.|It'll be sunny tomorrow.|
+der Sonnenuntergang|n|sunset|Der **Sonnenuntergang** war wunderschön.|The sunset was beautiful.|🌅
+der Sonnenaufgang|n|sunrise|Wir stehen vor **Sonnenaufgang** auf.|We get up before sunrise.|
+die Sonnenbrille|n|sunglasses|Wo ist meine **Sonnenbrille**?|Where are my sunglasses?|🕶️
+das Sonnenlicht|n|sunlight|Pflanzen brauchen **Sonnenlicht**.|Plants need sunlight.|
+der Sonnenstrahl|n|sunbeam|Ein **Sonnenstrahl** fällt ins Zimmer.|A sunbeam falls into the room.|
+der Sonnabend|n|Saturday|Am **Sonnabend** ist Markt.|There's a market on Saturday.|
+sonntags|adv|on Sundays|**Sonntags** schlafe ich lange.|On Sundays I sleep late.|
+# root=Insel | theme=Naturaleza y animales
+die Insel|n|island|Wir machen Urlaub auf einer **Insel**.|We're holidaying on an island.|🏝️
+die Halbinsel|n|peninsula|Italien ist eine **Halbinsel**.|Italy is a peninsula.|
+# root=Stein | theme=Naturaleza y animales
+der Stein|n|stone|Er wirft einen **Stein** ins Wasser.|He throws a stone into the water.|🪨
+der Baustein|n|building block|Das ist ein wichtiger **Baustein** für den Erfolg.|That's an important building block for success.|
+der Meilenstein|n|milestone|Das ist ein **Meilenstein** in der Geschichte.|That's a milestone in history.|
+steinig|adj|stony|Der Weg ist **steinig**.|The path is stony.|
+# root=Stamm | theme=Naturaleza y animales
+stammen|v|to come from, to originate|Das Wort **stammt** aus dem Lateinischen.|The word comes from Latin.|
+der Stamm|n|trunk; tribe; stem|Der **Stamm** des Baumes ist dick.|The trunk of the tree is thick.|
+die Abstammung|n|descent, ancestry|Sie ist italienischer **Abstammung**.|She's of Italian descent.|
+der Stammtisch|n|regulars' table|Er geht jeden Freitag zum **Stammtisch**.|He goes to the regulars' table every Friday.|
+der Baumstamm|n|tree trunk|Wir sitzen auf einem **Baumstamm**.|We're sitting on a tree trunk.|
+# root=gucken | theme=Pensamiento y percepción
+gucken|v|to look (colloquial)|**Guck** mal!|Look!|👀
+angucken|v|to look at|Wollen wir uns einen Film **angucken**?|Shall we watch a film?|

@@ -1,0 +1,215 @@
+# root=ander | theme=Básicos y gramática
+anderer|pron|other, different|Ich nehme lieber die **andere** Jacke.|I'd rather take the other jacket.|
+anders|adv|differently, else|Heute ist alles **anders**.|Everything is different today.|
+anderswo|adv|elsewhere|Lass uns **anderswo** hingehen.|Let's go somewhere else.|
+anderweitig|adj|other, otherwise|Er ist **anderweitig** beschäftigt.|He's otherwise occupied.|
+woanders|adv|somewhere else|Lass uns **woanders** essen gehen.|Let's go and eat somewhere else.|
+andererseits|adv|on the other hand|Einerseits ist es billig, **andererseits** ist es weit weg.|On the one hand it's cheap, on the other it's far away.|
+einander|pron|each other|Sie helfen **einander** immer.|They always help each other.|
+aufeinander|adv|on top of each other; at each other|Wir haben lange **aufeinander** gewartet.|We waited for each other for a long time.|
+voneinander|adv|from each other|Die Zwillinge sind kaum **voneinander** zu unterscheiden.|The twins can hardly be told apart.|
+untereinander|adv|among each other|Das klären wir **untereinander**.|We'll sort that out among ourselves.|
+hintereinander|adv|one after another|Es hat drei Tage **hintereinander** geregnet.|It rained for three days in a row.|
+nacheinander|adv|one after the other|Bitte kommt **nacheinander** herein.|Please come in one after the other.|
+zueinander|adv|to each other|Seid nett **zueinander**!|Be nice to each other!|
+gegeneinander|adv|against each other|Die beiden Teams spielen heute **gegeneinander**.|The two teams play against each other today.|
+das Durcheinander|n|mess, confusion|In seinem Zimmer herrscht ein großes **Durcheinander**.|His room is a big mess.|
+auseinander|adv|apart|Das Paar hat sich **auseinander** gelebt.|The couple has drifted apart.|
+auseinandersetzen|v|(sich) to deal with, to argue|Wir müssen uns mit dem Problem **auseinandersetzen**.|We have to deal with the problem.|
+die Auseinandersetzung|n|argument, dispute; examination|Es gab eine heftige **Auseinandersetzung**.|There was a fierce argument.|
+ändern|v|to change, to alter|Ich kann das leider nicht **ändern**.|Unfortunately I can't change that.|
+die Änderung|n|change, alteration|Es gibt eine **Änderung** im Fahrplan.|There's a change in the timetable.|
+verändern|v|to change (transform)|Die Stadt hat sich sehr **verändert**.|The city has changed a lot.|
+die Veränderung|n|change, transformation|Wir brauchen eine **Veränderung**.|We need a change.|🔄
+unverändert|adj|unchanged|Die Lage ist **unverändert**.|The situation is unchanged.|
+abändern|v|to modify, to amend|Der Vertrag wurde leicht **abgeändert**.|The contract was slightly amended.|
+# root=machen | theme=Acciones cotidianas
+machen|v|to make, to do|Was **machst** du heute?|What are you doing today?|🛠️
+ausmachen|v|to turn off; to agree on; to matter|**Mach** bitte das Licht **aus**.|Please turn off the light.|💡
+mitmachen|v|to join in, to take part|Willst du beim Spiel **mitmachen**?|Do you want to join in the game?|
+aufmachen|v|to open|Kannst du bitte das Fenster **aufmachen**?|Can you open the window, please?|🪟
+zumachen|v|to close, to shut|**Mach** die Tür **zu**, es zieht!|Shut the door, there's a draught!|🚪
+anmachen|v|to switch on; to chat up|**Mach** doch mal das Radio **an**.|Turn the radio on.|📻
+weitermachen|v|to carry on, to continue|Wir **machen** morgen **weiter**.|We'll carry on tomorrow.|
+durchmachen|v|to go through (hardship)|Sie hat viel **durchgemacht**.|She has been through a lot.|
+klarmachen|v|to make clear|Ich habe ihm **klargemacht**, dass das nicht geht.|I made it clear to him that it's not possible.|
+machbar|adj|feasible, doable|Das Projekt ist durchaus **machbar**.|The project is quite feasible.|
+der Macher|n|doer, maker|Er ist kein Redner, er ist ein **Macher**.|He's not a talker, he's a doer.|
+der Filmemacher|n|filmmaker|Der junge **Filmemacher** gewann einen Preis.|The young filmmaker won a prize.|🎬
+hausgemacht|adj|homemade|Die Marmelade ist **hausgemacht**.|The jam is homemade.|
+die Bekanntmachung|n|announcement, notice|Die **Bekanntmachung** hängt am Rathaus.|The notice is posted at the town hall.|
+die Machenschaft|n|machination, scheme|Er war in dunkle **Machenschaften** verwickelt.|He was involved in shady schemes.|
+# root=Macht | theme=Sociedad, política y ley
+die Macht|n|power, might|Die Partei ist seit zehn Jahren an der **Macht**.|The party has been in power for ten years.|👑
+mächtig|adj|powerful, mighty|Er ist ein sehr **mächtiger** Mann.|He's a very powerful man.|
+machtlos|adj|powerless|Gegen das Wetter sind wir **machtlos**.|We're powerless against the weather.|
+allmächtig|adj|almighty, all-powerful|Er glaubt, er sei **allmächtig**.|He thinks he's all-powerful.|
+der Machthaber|n|ruler, those in power|Die **Machthaber** ignorierten die Proteste.|Those in power ignored the protests.|
+der Machtkampf|n|power struggle|In der Partei tobt ein **Machtkampf**.|A power struggle is raging in the party.|
+die Ohnmacht|n|faint; powerlessness|Sie fiel vor Schreck in **Ohnmacht**.|She fainted from shock.|😵
+ohnmächtig|adj|unconscious; powerless|Er wurde plötzlich **ohnmächtig**.|He suddenly passed out.|
+das Vermächtnis|n|legacy, bequest|Das Haus ist das **Vermächtnis** seines Vaters.|The house is his father's legacy.|
+# root=durch | theme=Espacio y posición
+durch|prep|through; by|Wir gehen **durch** den Park.|We're walking through the park.|
+dadurch|adv|thereby, as a result|**Dadurch** hat sich alles verzögert.|As a result everything was delayed.|
+wodurch|adv|whereby, how|**Wodurch** ist der Schaden entstanden?|How did the damage come about?|
+durchs|prep|through the (durch das)|Er schaut **durchs** Fenster.|He's looking through the window.|
+hindurch|adv|through; throughout|Die ganze Nacht **hindurch** hat es geregnet.|It rained throughout the night.|
+durchaus|adv|quite, absolutely|Das ist **durchaus** möglich.|That's quite possible.|
+durchweg|adv|consistently, without exception|Die Kritiken waren **durchweg** positiv.|The reviews were consistently positive.|
+zwischendurch|adv|in between, now and then|**Zwischendurch** esse ich gern einen Apfel.|I like to eat an apple in between.|
+der Durchschnitt|n|average|Im **Durchschnitt** schlafe ich sieben Stunden.|On average I sleep seven hours.|
+durchschnittlich|adj|average, on average|Er verdient **durchschnittlich** 3000 Euro.|He earns 3,000 euros on average.|
+überdurchschnittlich|adj|above average|Ihre Noten sind **überdurchschnittlich**.|Her grades are above average.|
+durchführen|v|to carry out, to conduct|Die Ärzte **führen** einen Test **durch**.|The doctors are carrying out a test.|
+die Durchführung|n|implementation, execution|Die **Durchführung** des Plans dauert Monate.|Implementing the plan will take months.|
+durchsetzen|v|to enforce; (sich) to prevail|Am Ende hat sie sich **durchgesetzt**.|In the end she prevailed.|
+der Durchmesser|n|diameter|Der Kreis hat einen **Durchmesser** von zehn Zentimetern.|The circle has a diameter of ten centimetres.|⭕
+durchsuchen|v|to search (thoroughly)|Die Polizei hat die Wohnung **durchsucht**.|The police searched the flat.|
+der Durchbruch|n|breakthrough|Den Forschern gelang ein **Durchbruch**.|The researchers made a breakthrough.|
+durchhalten|v|to hold out, to persevere|Noch zehn Minuten, **halte durch**!|Ten more minutes, hang in there!|
+durchsichtig|adj|transparent, see-through|Die Bluse ist ziemlich **durchsichtig**.|The blouse is quite see-through.|
+# root=hier | theme=Espacio y posición
+hier|adv|here|Ich wohne **hier** seit drei Jahren.|I've lived here for three years.|📍
+hierdurch|adv|hereby, through this|**Hierdurch** wird alles einfacher.|This makes everything easier.|
+hierbei|adv|in this, in doing so|**Hierbei** handelt es sich um einen Fehler.|This is a mistake.|
+hierzu|adv|to this, on this|**Hierzu** habe ich eine Frage.|I have a question about this.|
+hierfür|adv|for this|**Hierfür** brauchen wir mehr Zeit.|We need more time for this.|
+hiermit|adv|herewith, hereby|**Hiermit** kündige ich meinen Vertrag.|I hereby cancel my contract.|
+hierher|adv|here, to this place|Wie bist du **hierher** gekommen?|How did you get here?|
+hierzulande|adv|in this country, here|**Hierzulande** isst man spät zu Abend.|In this country people have dinner late.|
+hiervon|adv|of this, from this|**Hiervon** wusste ich nichts.|I knew nothing about this.|
+# root=bis | theme=Tiempo y calendario
+bis|prep|until; by; to|Der Laden ist **bis** 20 Uhr geöffnet.|The shop is open until 8 p.m.|⏳
+bisher|adv|so far, until now|**Bisher** ist alles gut gelaufen.|So far everything has gone well.|
+bisherig|adj|previous, existing|Der **bisherige** Chef geht in Rente.|The previous boss is retiring.|
+bislang|adv|so far, up to now|**Bislang** hat sich niemand gemeldet.|So far nobody has got in touch.|
+# root=doch | theme=Básicos y gramática
+doch|adv|but; yes (contradicting); after all|Du kommst nicht mit? – **Doch**, ich komme!|You're not coming? – Yes, I am!|
+jedoch|adv|however|Er wollte kommen, **jedoch** war er krank.|He wanted to come, however he was ill.|
+# root=immer | theme=Tiempo y calendario
+immer|adv|always|Sie ist **immer** pünktlich.|She's always on time.|♾️
+immerhin|adv|at least, after all|Wir haben verloren, aber **immerhin** ein Tor geschossen.|We lost, but at least we scored a goal.|
+nimmer|adv|never (more)|Er kommt **nimmer** zurück.|He'll never come back.|
+# root=neu | theme=Cualidades y descripciones
+neu|adj|new|Ich habe ein **neues** Handy.|I have a new mobile phone.|✨
+erneuerbar|adj|renewable|Wir setzen auf **erneuerbare** Energien.|We rely on renewable energy.|
+neulich|adv|recently, the other day|Ich habe sie **neulich** im Supermarkt getroffen.|I met her in the supermarket the other day.|
+erneut|adv|again, once more|Der Zug hat **erneut** Verspätung.|The train is delayed again.|
+erneuern|v|to renew, to replace|Wir müssen das Dach **erneuern**.|We have to renew the roof.|
+die Erneuerung|n|renewal|Die **Erneuerung** der Brücke dauert ein Jahr.|The renewal of the bridge takes a year.|
+die Neuigkeit|n|news, novelty|Ich habe eine tolle **Neuigkeit** für dich!|I've got great news for you!|
+neugierig|adj|curious, nosy|Sei nicht so **neugierig**!|Don't be so nosy!|🧐
+die Neugier|n|curiosity|Aus **Neugier** habe ich die Tür geöffnet.|I opened the door out of curiosity.|
+neuerdings|adv|recently, lately|**Neuerdings** fährt er mit dem Rad zur Arbeit.|Lately he's been cycling to work.|
+die Neuerung|n|innovation, change|Das Gesetz bringt einige **Neuerungen**.|The law brings some changes.|
+neuartig|adj|novel, new kind of|Das ist ein **neuartiges** Material.|That's a new kind of material.|
+der Neubau|n|new building|Wir wohnen in einem **Neubau**.|We live in a new building.|🏗️
+# root=ganz | theme=Números y cantidades
+ganz|adj|whole, entire; quite|Ich habe den **ganzen** Tag gearbeitet.|I worked the whole day.|
+gänzlich|adv|completely, entirely|Das ist **gänzlich** unmöglich.|That's completely impossible.|
+insgesamt|adv|in total, altogether|**Insgesamt** waren es 50 Gäste.|Altogether there were 50 guests.|
+ergänzen|v|to add to, to complete|Bitte **ergänzen** Sie die fehlenden Wörter.|Please fill in the missing words.|
+die Ergänzung|n|addition, supplement|Das ist eine gute **Ergänzung** zum Kurs.|That's a good supplement to the course.|
+ganzheitlich|adj|holistic|Der Arzt arbeitet **ganzheitlich**.|The doctor works holistically.|
+ganzjährig|adj|all year round|Das Freibad ist nicht **ganzjährig** geöffnet.|The outdoor pool isn't open all year round.|
+# root=gut | theme=Cualidades y descripciones
+gut|adj|good; well|Das Essen schmeckt sehr **gut**.|The food tastes very good.|👍
+zugute|adv|to one's benefit|Das kommt allen **zugute**.|That benefits everyone.|
+besser|adj|better|Heute geht es mir **besser**.|I'm feeling better today.|
+die Besserung|n|improvement, recovery|Gute **Besserung**!|Get well soon!|
+best|adj|best|Sie ist meine **beste** Freundin.|She's my best friend.|🥇
+bessern|v|(sich) to improve, to get better|Das Wetter soll sich morgen **bessern**.|The weather is supposed to improve tomorrow.|
+verbessern|v|to improve; to correct|Ich will mein Deutsch **verbessern**.|I want to improve my German.|
+die Verbesserung|n|improvement; correction|Das ist eine deutliche **Verbesserung**.|That's a clear improvement.|
+das Gut|n|good, asset; estate|Gesundheit ist das höchste **Gut**.|Health is the greatest asset.|
+das Guthaben|n|credit, balance|Ich habe kein **Guthaben** mehr auf dem Handy.|I have no credit left on my phone.|
+gütig|adj|kind, benevolent|Sie war eine **gütige** alte Dame.|She was a kind old lady.|
+die Güte|n|quality; kindness|Ach du meine **Güte**!|Oh my goodness!|
+gültig|adj|valid|Ihr Pass ist nicht mehr **gültig**.|Your passport is no longer valid.|
+ungültig|adj|invalid|Der Pass ist **ungültig**.|The passport is invalid.|
+endgültig|adj|final, definitive|Das ist meine **endgültige** Entscheidung.|That's my final decision.|
+gleichgültig|adj|indifferent|Das ist mir völlig **gleichgültig**.|I'm completely indifferent to that.|
+die Gültigkeit|n|validity|Das Ticket hat eine **Gültigkeit** von drei Tagen.|The ticket is valid for three days.|
+die Wiedergutmachung|n|compensation, reparation|Er bot eine **Wiedergutmachung** an.|He offered compensation.|
+# root=wieder | theme=Tiempo y calendario
+wieder|adv|again; back|Wann sehen wir uns **wieder**?|When will we see each other again?|🔁
+wiederum|adv|in turn; on the other hand|Er **wiederum** war anderer Meinung.|He, on the other hand, was of a different opinion.|
+wiederholen|v|to repeat; to revise|Können Sie das bitte **wiederholen**?|Could you repeat that, please?|
+wiederholt|adj|repeated(ly)|Ich habe ihn **wiederholt** gewarnt.|I warned him repeatedly.|
+die Wiederholung|n|repetition; revision; replay|Die **Wiederholung** hilft beim Lernen.|Repetition helps with learning.|
+das Wiedersehen|n|reunion; (Auf Wiedersehen) goodbye|Auf **Wiedersehen** und bis bald!|Goodbye and see you soon!|👋
+wiederherstellen|v|to restore|Die Daten konnten **wiederhergestellt** werden.|The data could be restored.|
+die Wiederherstellung|n|restoration, recovery|Die **Wiederherstellung** des Systems dauert lange.|Restoring the system takes a long time.|
+die Wiedervereinigung|n|reunification|Die **Wiedervereinigung** Deutschlands war 1990.|The reunification of Germany was in 1990.|
+der Wiederaufbau|n|reconstruction|Der **Wiederaufbau** der Stadt dauerte Jahre.|The reconstruction of the city took years.|
+wiederfinden|v|to find again|Ich habe meinen Schlüssel **wiedergefunden**.|I found my key again.|
+wiederkommen|v|to come back|**Komm** bald **wieder**!|Come back soon!|
+wiedererkennen|v|to recognise|Ich hätte dich fast nicht **wiedererkannt**.|I almost didn't recognise you.|
+wiederkehrend|adj|recurring|Das ist ein **wiederkehrendes** Problem.|That's a recurring problem.|
+die Wiederaufnahme|n|resumption|Die **Wiederaufnahme** der Gespräche ist geplant.|The resumption of talks is planned.|
+die Wiederwahl|n|re-election|Sie kandidiert zur **Wiederwahl**.|She is standing for re-election.|
+die Wiederbelebung|n|resuscitation; revival|Er lernte im Kurs die **Wiederbelebung**.|He learned resuscitation in the course.|
+wider|prep|against, contrary to|Das geschah **wider** meinen Willen.|That happened against my will.|
+der Widerspruch|n|contradiction; objection|Das ist ein klarer **Widerspruch**.|That's a clear contradiction.|
+widersprechen|v|to contradict|Ich muss dir leider **widersprechen**.|I'm afraid I have to contradict you.|
+der Widerstand|n|resistance|Der Plan stieß auf großen **Widerstand**.|The plan met with great resistance.|
+widerstehen|v|to resist|Ich konnte dem Kuchen nicht **widerstehen**.|I couldn't resist the cake.|🍰
+widerlich|adj|disgusting, repulsive|Der Geruch ist **widerlich**.|The smell is disgusting.|🤢
+widmen|v|to dedicate, to devote|Sie **widmet** das Buch ihrer Mutter.|She dedicates the book to her mother.|
+# root=sehr | theme=Básicos y gramática
+sehr|adv|very, very much|Das ist **sehr** nett von dir.|That's very kind of you.|
+unversehrt|adj|unhurt, intact|Alle Passagiere blieben **unversehrt**.|All the passengers were unhurt.|
+# root=finden | theme=Pensamiento y percepción
+finden|v|to find; to think (opinion)|Ich kann meine Brille nicht **finden**.|I can't find my glasses.|🔍
+befinden|v|(sich) to be located|Das Hotel **befindet** sich im Zentrum.|The hotel is located in the centre.|
+das Befinden|n|(state of) health, condition|Wie ist sein **Befinden** heute?|How is his condition today?|
+befindlich|adj|located, situated|Das im Keller **befindliche** Lager ist voll.|The storeroom located in the basement is full.|
+das Wohlbefinden|n|well-being|Sport fördert das **Wohlbefinden**.|Sport promotes well-being.|
+stattfinden|v|to take place|Das Konzert **findet** im Park **statt**.|The concert takes place in the park.|
+erfinden|v|to invent; to make up|Wer hat das Telefon **erfunden**?|Who invented the telephone?|
+die Erfindung|n|invention|Das Rad ist eine alte **Erfindung**.|The wheel is an old invention.|💡
+der Erfinder|n|inventor|Der **Erfinder** wurde reich.|The inventor became rich.|
+empfinden|v|to feel, to perceive|Wie **empfindest** du die Situation?|How do you feel about the situation?|
+das Empfinden|n|feeling, sense|Nach meinem **Empfinden** ist es zu kalt.|To my mind it's too cold.|
+empfindlich|adj|sensitive, delicate|Meine Haut ist sehr **empfindlich**.|My skin is very sensitive.|
+die Empfindung|n|sensation, feeling|Er hatte keine **Empfindung** mehr in den Fingern.|He had no feeling left in his fingers.|
+herausfinden|v|to find out|Wir müssen **herausfinden**, was passiert ist.|We have to find out what happened.|
+rausfinden|v|to find out (colloquial)|Ich werde es schon **rausfinden**.|I'll find out.|
+auffinden|v|to find, to locate|Der Wagen wurde im Wald **aufgefunden**.|The car was found in the forest.|
+ausfindig|adj|(ausfindig machen) to track down|Sie hat seine Adresse **ausfindig** gemacht.|She tracked down his address.|
+vorfinden|v|to find (on arrival)|Wir haben ein Chaos **vorgefunden**.|We found chaos when we arrived.|
+abfinden|v|(sich) to come to terms with; to pay off|Ich habe mich damit **abgefunden**.|I've come to terms with it.|
+die Abfindung|n|severance pay, settlement|Er bekam eine hohe **Abfindung**.|He received a large severance payment.|
+der Pfadfinder|n|scout (boy/girl scout)|Als Kind war ich bei den **Pfadfindern**.|As a child I was in the scouts.|⛺
+der Fund|n|find, discovery|Der **Fund** ist 2000 Jahre alt.|The find is 2,000 years old.|
+# root=sollen | theme=Básicos y gramática
+sollen|v|to be supposed to, should|Was **soll** ich jetzt machen?|What am I supposed to do now?|
+das Soll|n|target, debit|Wir haben das **Soll** erfüllt.|We've met the target.|
+# root=unter | theme=Espacio y posición
+unter|prep|under, below; among|Die Katze schläft **unter** dem Bett.|The cat is sleeping under the bed.|⬇️
+darunter|adv|underneath; among them|Viele Gäste kamen, **darunter** der Bürgermeister.|Many guests came, among them the mayor.|
+runter|adv|down (colloquial)|Komm sofort da **runter**!|Get down from there right now!|
+herunter|adv|down (towards speaker)|Er kam die Treppe **herunter**.|He came down the stairs.|
+hinunter|adv|down (away from speaker)|Wir gingen den Hügel **hinunter**.|We walked down the hill.|
+unten|adv|below, downstairs|Die Küche ist **unten**.|The kitchen is downstairs.|
+unterwegs|adv|on the way, out and about|Ich bin gerade **unterwegs**.|I'm out and about right now.|
+herunterladen|v|to download|Du kannst die App kostenlos **herunterladen**.|You can download the app for free.|⬇️
+der Unterschied|n|difference|Was ist der **Unterschied** zwischen den beiden?|What's the difference between the two?|
+unterschiedlich|adj|different, various|Die Preise sind sehr **unterschiedlich**.|The prices vary a lot.|
+unterscheiden|v|to distinguish, to differ|Ich kann die Zwillinge nicht **unterscheiden**.|I can't tell the twins apart.|
+die Unterscheidung|n|distinction|Die **Unterscheidung** ist nicht einfach.|The distinction isn't easy.|
+unterstützen|v|to support|Meine Eltern **unterstützen** mich.|My parents support me.|🤝
+die Unterstützung|n|support|Danke für deine **Unterstützung**!|Thanks for your support!|
+untersuchen|v|to examine, to investigate|Der Arzt **untersucht** das Kind.|The doctor is examining the child.|🩺
+die Untersuchung|n|examination, investigation|Die **Untersuchung** hat nichts ergeben.|The examination found nothing.|
+unterliegen|v|to be subject to; to lose|Die Daten **unterliegen** dem Datenschutz.|The data is subject to data protection.|
+der Untergang|n|downfall, sinking|Der **Untergang** der Titanic war 1912.|The sinking of the Titanic was in 1912.|
+untergehen|v|to sink; to set (sun)|Die Sonne **geht** um acht Uhr **unter**.|The sun sets at eight o'clock.|🌅
+unterbrechen|v|to interrupt|Bitte **unterbrich** mich nicht!|Please don't interrupt me!|
+die Unterbrechung|n|interruption, break|Nach einer kurzen **Unterbrechung** ging es weiter.|After a short break it continued.|
+unterbringen|v|to accommodate, to put up|Wir können die Gäste im Hotel **unterbringen**.|We can put the guests up in the hotel.|
+die Unterlage|n|document; base, mat|Bitte bringen Sie alle **Unterlagen** mit.|Please bring all your documents.|📂
+der Untertitel|n|subtitle|Ich schaue Filme mit **Untertiteln**.|I watch films with subtitles.|
+unterwerfen|v|to subjugate; (sich) to submit|Das Volk wurde **unterworfen**.|The people were subjugated.|
+die Unterwäsche|n|underwear|Ich packe frische **Unterwäsche** ein.|I'm packing fresh underwear.|🩲

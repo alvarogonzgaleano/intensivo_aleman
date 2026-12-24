@@ -1,0 +1,200 @@
+#- Muß, Hab, Gut, Soll, Würde, Macht, Viel, würd, machts, heut, weils, swiss, bewissen, kindle, frauke, fraunhofer, message, Classic, Mannheim, Hermann, Hoffmann, Hartmann, Neumann, Hofmann, Lehmann, Herrmann, Schumann, Bergmann, Baumann, Bachmann, Schottland, Schotte, schottisch, Deutschlandfunk, Bundesagentur, Zweitligist, zweitgrösster, weiteressen, aussenseit
+# root=werden | theme=Básicos y gramática
+werden|v|to become; (auxiliary) will|Er will Arzt **werden**.|He wants to become a doctor.|
+loswerden|v|to get rid of|Ich muss diesen alten Schrank **loswerden**.|I have to get rid of this old wardrobe.|
+der Werdegang|n|career, development|Erzählen Sie uns von Ihrem beruflichen **Werdegang**.|Tell us about your professional career.|
+# root=auch | theme=Básicos y gramática
+auch|adv|also, too|Ich komme **auch** mit.|I'm coming too.|
+# root=all | theme=Números y cantidades
+alle|pron|all, everyone|**Alle** waren pünktlich.|Everyone was on time.|
+alles|pron|everything|**Alles** ist gut gegangen.|Everything went well.|
+allerdings|adv|however; certainly|Das Essen war gut, **allerdings** etwas teuer.|The food was good, though a bit expensive.|
+allesamt|adv|all (of them) together|Die Gäste waren **allesamt** begeistert.|The guests were all thrilled.|
+allenfalls|adv|at most, if anything|Das dauert **allenfalls** zehn Minuten.|That will take ten minutes at most.|
+allemal|adv|any time, certainly|Das ist **allemal** besser als nichts.|That's certainly better than nothing.|
+allerlei|adj|all kinds of|Auf dem Markt gibt es **allerlei** Obst.|There are all kinds of fruit at the market.|
+allgemein|adj|general, common|Im **Allgemeinen** bin ich zufrieden.|In general I'm satisfied.|
+die Allgemeinheit|n|general public|Der Park ist für die **Allgemeinheit** offen.|The park is open to the general public.|
+überall|adv|everywhere|Ich habe **überall** nach dir gesucht.|I looked for you everywhere.|
+das Weltall|n|space, universe|Die Rakete fliegt ins **Weltall**.|The rocket is flying into space.|🚀
+# root=allein | theme=Personas y relaciones
+allein|adv|alone; only|Sie wohnt **allein** in einer großen Wohnung.|She lives alone in a large flat.|🧍
+alleine|adv|alone (colloquial)|Ich schaffe das **alleine**.|I can manage that on my own.|
+alleinig|adj|sole, exclusive|Er ist der **alleinige** Besitzer.|He is the sole owner.|
+alleinerziehend|adj|single (parent)|Sie ist **alleinerziehende** Mutter.|She's a single mother.|
+# root=über | theme=Espacio y posición
+über|prep|over, above; about|Die Lampe hängt **über** dem Tisch.|The lamp hangs above the table.|⬆️
+darüber|adv|about it; above it|Wir haben lange **darüber** gesprochen.|We talked about it for a long time.|
+drüber|adv|over it, about it (colloquial)|Lass uns morgen **drüber** reden.|Let's talk about it tomorrow.|
+überhaupt|adv|at all; in general|Ich habe **überhaupt** keine Lust.|I don't feel like it at all.|
+oben|adv|above, upstairs|Das Schlafzimmer ist **oben**.|The bedroom is upstairs.|🔝
+ober|adj|upper, top|Die Gläser stehen im **oberen** Regal.|The glasses are on the upper shelf.|
+die Oberfläche|n|surface|Die **Oberfläche** des Tisches ist glatt.|The surface of the table is smooth.|
+das Obergeschoss|n|upper floor|Im **Obergeschoss** sind zwei Bäder.|There are two bathrooms on the upper floor.|
+# root=da | theme=Básicos y gramática
+da|adv|there; then; since (because)|Ist jemand **da**?|Is anybody there?|
+dort|adv|there|**Dort** drüben ist der Bahnhof.|The station is over there.|👉
+dortig|adj|there, local|Die **dortige** Polizei ermittelt.|The local police are investigating.|
+dorthin|adv|(to) there|Wie komme ich **dorthin**?|How do I get there?|
+daher|adv|therefore; from there|Ich war krank, **daher** konnte ich nicht kommen.|I was ill, so I couldn't come.|
+dahin|adv|there, to that place|Bis **dahin** ist noch viel Zeit.|There's still plenty of time until then.|
+damals|adv|back then, at that time|**Damals** gab es hier noch keine Häuser.|Back then there were no houses here.|
+dabeihaben|v|to have with one|Hast du einen Regenschirm **dabei**?|Do you have an umbrella with you?|☂️
+# root=dann | theme=Tiempo y calendario
+dann|adv|then|Erst essen wir, **dann** gehen wir.|First we eat, then we leave.|
+wann|adv|when (question)|**Wann** fährt der nächste Zug?|When does the next train leave?|❓
+irgendwann|adv|sometime, at some point|**Irgendwann** fahre ich nach Japan.|Someday I'll go to Japan.|
+# root=geben | theme=Acciones cotidianas
+geben|v|to give; (es gibt) there is/are|Kannst du mir bitte das Salz **geben**?|Can you give me the salt, please?|🤲
+vorgegeben|adj|given, predetermined|Die Zeit ist **vorgegeben**.|The time is set.|
+angeben|v|to state, to indicate; to show off|Bitte **geben** Sie Ihre Adresse **an**.|Please state your address.|
+die Angabe|n|statement, information, detail|Alle **Angaben** sind ohne Gewähr.|All information is without guarantee.|
+aufgeben|v|to give up; to post (a letter)|Gib nicht **auf**, du schaffst das!|Don't give up, you can do it!|
+die Aufgabe|n|task, exercise, job|Das ist eine schwierige **Aufgabe**.|That's a difficult task.|📝
+ergeben|v|to result in, to yield; (sich) to surrender|Die Umfrage **ergab** ein klares Bild.|The survey produced a clear picture.|
+das Ergebnis|n|result|Das **Ergebnis** der Prüfung kommt nächste Woche.|The exam result comes next week.|📊
+ausgeben|v|to spend (money); to hand out|Wie viel Geld **gibst** du im Monat für Essen **aus**?|How much money do you spend on food per month?|💸
+die Ausgabe|n|expense; edition, issue|Die **Ausgaben** sind höher als die Einnahmen.|The expenses are higher than the income.|
+abgeben|v|to hand in, to give away|Die Hausarbeit muss man bis Freitag **abgeben**.|The essay has to be handed in by Friday.|
+die Abgabe|n|submission; levy, tax|Die **Abgabe** der Arbeit ist am Montag.|The submission of the paper is on Monday.|
+vergeben|v|to forgive; to award, to assign|Kannst du mir **vergeben**?|Can you forgive me?|
+zugeben|v|to admit; to add|Er wollte seinen Fehler nicht **zugeben**.|He didn't want to admit his mistake.|
+übergeben|v|to hand over; (sich) to vomit|Der Dieb wurde der Polizei **übergeben**.|The thief was handed over to the police.|
+die Übergabe|n|handover|Die **Übergabe** der Schlüssel ist morgen.|The handover of the keys is tomorrow.|
+vorgeben|v|to pretend; to set, to prescribe|Er **gibt vor**, krank zu sein.|He pretends to be ill.|
+die Vorgabe|n|guideline, specification|Wir halten uns an die **Vorgaben**.|We stick to the guidelines.|
+begeben|v|(sich) to go, to proceed|Bitte **begeben** Sie sich zum Ausgang.|Please proceed to the exit.|
+die Begebenheit|n|occurrence, event|Der Film beruht auf einer wahren **Begebenheit**.|The film is based on a true event.|
+umgeben|v|to surround|Das Dorf ist von Wäldern **umgeben**.|The village is surrounded by forests.|
+die Umgebung|n|surroundings, area|In der **Umgebung** gibt es schöne Seen.|There are beautiful lakes in the surrounding area.|🏞️
+herausgeben|v|to publish, to edit; to give change|Der Verlag **gibt** das Buch im Herbst **heraus**.|The publisher is bringing out the book in autumn.|
+der Herausgeber|n|editor, publisher|Der **Herausgeber** der Zeitung ist bekannt.|The editor of the newspaper is well known.|
+weitergeben|v|to pass on|Bitte **gib** die Information an alle **weiter**.|Please pass the information on to everyone.|
+zurückgeben|v|to give back, to return|Ich **gebe** dir das Buch morgen **zurück**.|I'll give you the book back tomorrow.|
+freigeben|v|to release, to clear|Die Straße wurde wieder **freigegeben**.|The road has been reopened.|
+wiedergeben|v|to reproduce, to render; to give back|Das Foto **gibt** die Stimmung gut **wieder**.|The photo captures the mood well.|
+die Wiedergabe|n|playback, reproduction|Drück auf **Wiedergabe**, um das Video zu starten.|Press play to start the video.|▶️
+eingeben|v|to enter, to input|**Geben** Sie Ihr Passwort **ein**.|Enter your password.|⌨️
+die Eingabe|n|input, entry|Die **Eingabe** war fehlerhaft.|The input was incorrect.|
+nachgeben|v|to give in, to yield|Am Ende hat er **nachgegeben**.|In the end he gave in.|
+gegeben|adj|given|Unter den **gegebenen** Umständen ist das okay.|Under the given circumstances that's okay.|
+gegebenenfalls|adv|if necessary, if applicable|**Gegebenenfalls** rufen wir Sie an.|If necessary we'll call you.|
+die Gegebenheit|n|condition, circumstance|Wir müssen uns den örtlichen **Gegebenheiten** anpassen.|We have to adapt to local conditions.|
+die Gabe|n|gift, talent; dose|Sie hat die **Gabe**, Menschen zu beruhigen.|She has the gift of calming people.|🎁
+begabt|adj|talented, gifted|Sie ist sehr **begabt**.|She's very talented.|
+die Begabung|n|talent, gift|Er hat eine **Begabung** für Musik.|He has a gift for music.|
+der Arbeitgeber|n|employer|Mein **Arbeitgeber** zahlt das Ticket.|My employer pays for the ticket.|
+der Gastgeber|n|host|Der **Gastgeber** begrüßte alle Gäste.|The host welcomed all the guests.|
+der Ratgeber|n|adviser; guidebook|Ich habe einen **Ratgeber** zum Thema Garten gekauft.|I bought a guidebook on gardening.|📘
+der Auftraggeber|n|client, customer (who commissions)|Der **Auftraggeber** war mit der Arbeit zufrieden.|The client was satisfied with the work.|
+der Gesetzgeber|n|legislator, legislature|Der **Gesetzgeber** muss hier handeln.|The legislature has to act here.|
+# root=schon | theme=Tiempo y calendario
+schon|adv|already; surely|Bist du **schon** fertig?|Are you finished already?|
+schonmal|adv|ever, before (colloquial)|Warst du **schonmal** in Berlin?|Have you ever been to Berlin?|
+schonen|v|to spare, to take care of|Du musst dein Knie **schonen**.|You have to rest your knee.|
+verschonen|v|to spare|Bitte **verschone** mich mit deinen Witzen.|Please spare me your jokes.|
+die Schonung|n|rest, care; protection|Der Arzt hat ihm **Schonung** verordnet.|The doctor prescribed rest for him.|
+# root=Jahr | theme=Tiempo y calendario
+das Jahr|n|year|Ich lerne seit einem **Jahr** Deutsch.|I've been learning German for a year.|📅
+jährlich|adj|annual, yearly|Die Messe findet **jährlich** statt.|The fair takes place every year.|
+das Jahrhundert|n|century|Das Schloss stammt aus dem 16. **Jahrhundert**.|The castle dates from the 16th century.|🏰
+das Jahrzehnt|n|decade|Seit einem **Jahrzehnt** wohnt er hier.|He has lived here for a decade.|
+das Jahrtausend|n|millennium|Wir leben im dritten **Jahrtausend**.|We live in the third millennium.|
+jahrelang|adj|for years|Sie haben **jahrelang** gespart.|They saved for years.|
+jahrzehntelang|adj|for decades|Er hat **jahrzehntelang** in der Fabrik gearbeitet.|He worked in the factory for decades.|
+langjährig|adj|long-standing|Sie ist eine **langjährige** Freundin.|She's a long-standing friend.|
+-jährig|adj|-year-old (suffix, e.g. dreijährig)|Ihr **dreijähriger** Sohn spielt im Sand.|Her three-year-old son is playing in the sand.|
+diesjährig|adj|this year's|Das **diesjährige** Festival war ein Erfolg.|This year's festival was a success.|
+alljährlich|adj|annual, every year|Das **alljährliche** Stadtfest beginnt heute.|The annual town festival begins today.|
+minderjährig|adj|underage, minor|**Minderjährige** dürfen hier keinen Alkohol kaufen.|Minors can't buy alcohol here.|🔞
+volljährig|adj|of age, adult|Mit 18 ist man in Deutschland **volljährig**.|In Germany you come of age at 18.|
+der Jahrgang|n|year group; vintage|Wir sind beide **Jahrgang** 1990.|We were both born in 1990.|
+das Frühjahr|n|spring|Im **Frühjahr** blühen die Bäume.|In spring the trees blossom.|🌸
+das Vorjahr|n|previous year|Der Umsatz ist höher als im **Vorjahr**.|Sales are higher than in the previous year.|
+das Halbjahr|n|half-year, semester|Im ersten **Halbjahr** lief alles gut.|In the first half of the year everything went well.|
+das Lebensjahr|n|year of life|Er starb im 90. **Lebensjahr**.|He died in his 90th year.|
+die Jahreszeit|n|season|Der Herbst ist meine liebste **Jahreszeit**.|Autumn is my favourite season.|🍂
+das Schuljahr|n|school year|Das neue **Schuljahr** beginnt im September.|The new school year starts in September.|
+der Jahrestag|n|anniversary|Heute ist unser zehnter **Jahrestag**.|Today is our tenth anniversary.|
+das Jahresende|n|end of the year|Bis zum **Jahresende** ist das Projekt fertig.|The project will be finished by the end of the year.|
+das Geschäftsjahr|n|financial year|Das **Geschäftsjahr** endet im März.|The financial year ends in March.|
+das Neujahr|n|New Year's Day|An **Neujahr** sind alle Geschäfte zu.|All the shops are closed on New Year's Day.|🎆
+# root=kommen | theme=Movimiento y viajes
+kommen|v|to come|Wann **kommst** du nach Hause?|When are you coming home?|🚶
+herkömmlich|adj|conventional|Das ist günstiger als die **herkömmliche** Methode.|That's cheaper than the conventional method.|
+bekommen|v|to get, to receive|Ich habe einen Brief **bekommen**.|I received a letter.|📬
+hinbekommen|v|to manage|Das **bekommen** wir schon **hin**.|We'll manage that.|
+ankommen|v|to arrive; (auf etwas) to depend on|Wann **kommt** der Zug in Berlin **an**?|When does the train arrive in Berlin?|
+die Ankunft|n|arrival|Die **Ankunft** ist um 14 Uhr geplant.|Arrival is scheduled for 2 p.m.|🛬
+willkommen|adj|welcome|Herzlich **willkommen** in Hamburg!|A warm welcome to Hamburg!|👋
+vollkommen|adj|perfect, complete|Du hast **vollkommen** recht.|You're completely right.|
+vorkommen|v|to occur, to happen; to seem|So etwas **kommt** leider oft **vor**.|Unfortunately that sort of thing happens often.|
+das Vorkommen|n|occurrence; deposit (of minerals)|Das Land hat große **Vorkommen** an Gas.|The country has large gas deposits.|
+das Einkommen|n|income|Ihr **Einkommen** reicht kaum für die Miete.|Her income is barely enough for the rent.|💰
+das Abkommen|n|agreement, treaty|Die Länder haben ein **Abkommen** unterzeichnet.|The countries signed an agreement.|
+zukommen|v|to approach; to be due to|Er **kam** mit einem Lächeln auf mich **zu**.|He came towards me with a smile.|
+die Zukunft|n|future|In **Zukunft** will ich mehr Sport machen.|In future I want to do more sport.|🔮
+zukünftig|adj|future|Das ist mein **zukünftiger** Chef.|That's my future boss.|
+mitbekommen|v|to notice, to catch (hear)|Hast du die Nachricht **mitbekommen**?|Did you catch the news?|
+herkommen|v|to come here; to come from|**Komm** mal **her**!|Come here!|
+die Herkunft|n|origin, background|Seine **Herkunft** spielt keine Rolle.|His background doesn't matter.|
+mitkommen|v|to come along|Willst du ins Kino **mitkommen**?|Do you want to come to the cinema?|
+vorbeikommen|v|to drop by, to come past|**Komm** doch heute Abend **vorbei**!|Why don't you drop by this evening?|
+zurückkommen|v|to come back|Wann **kommst** du aus dem Urlaub **zurück**?|When are you coming back from holiday?|
+umkommen|v|to die, to perish|Bei dem Unfall sind drei Menschen **umgekommen**.|Three people died in the accident.|
+auskommen|v|to get by; to get along|Mit meinem Bruder **komme** ich gut **aus**.|I get along well with my brother.|
+das Auskommen|n|livelihood|Er hat ein gutes **Auskommen**.|He makes a decent living.|
+entkommen|v|to escape|Der Gefangene konnte **entkommen**.|The prisoner managed to escape.|
+weiterkommen|v|to get on, to make progress|So **kommen** wir nicht **weiter**.|We won't get anywhere like this.|
+reinkommen|v|to come in (colloquial)|**Komm** doch **rein**!|Come on in!|
+rauskommen|v|to come out (colloquial)|Wann **kommt** der neue Film **raus**?|When is the new film coming out?|
+hinzukommen|v|to be added; to join|Dazu **kommt** noch die Miete **hinzu**.|On top of that comes the rent.|
+nachkommend|adj|following, later|**Nachkommende** Generationen werden das bezahlen.|Following generations will pay for that.|
+der Nachkomme|n|descendant|Er ist ein **Nachkomme** des Königs.|He's a descendant of the king.|
+die Unterkunft|n|accommodation, lodging|Wir suchen eine günstige **Unterkunft**.|We're looking for cheap accommodation.|🛏️
+die Auskunft|n|information; information desk|Können Sie mir eine **Auskunft** geben?|Can you give me some information?|ℹ️
+die Zusammenkunft|n|meeting, gathering|Die nächste **Zusammenkunft** ist im Mai.|The next meeting is in May.|
+kommend|adj|coming, next|In der **kommenden** Woche habe ich Urlaub.|I'm on holiday in the coming week.|
+bequem|adj|comfortable|Das Sofa ist sehr **bequem**.|The sofa is very comfortable.|🛋️
+unbequem|adj|uncomfortable|Der Stuhl ist **unbequem**.|The chair is uncomfortable.|
+# root=vor | theme=Espacio y posición
+vor|prep|in front of; before; ago|Ich warte **vor** dem Kino.|I'll wait in front of the cinema.|
+vorher|adv|before, beforehand|Ruf bitte **vorher** an.|Please call beforehand.|
+vorherig|adj|previous|Am **vorherigen** Tag hat es geregnet.|It rained the previous day.|
+vorder|adj|front|Er sitzt in der **vorderen** Reihe.|He sits in the front row.|
+vorerst|adv|for the time being|Wir bleiben **vorerst** hier.|We're staying here for the time being.|
+vorhin|adv|a little while ago|Ich habe ihn **vorhin** gesehen.|I saw him a little while ago.|
+voraus|adv|ahead, in advance|Vielen Dank im **Voraus**!|Many thanks in advance!|
+vorne|adv|at the front|Wir sitzen ganz **vorne**.|We're sitting right at the front.|
+vorn|adv|in front|Der Eingang ist **vorn** links.|The entrance is at the front on the left.|
+vorüber|adv|past, over|Das Gewitter ist **vorüber**.|The storm is over.|
+bevor|conj|before (conjunction)|Wasch dir die Hände, **bevor** du isst.|Wash your hands before you eat.|
+davor|adv|in front of it; before that|**Davor** habe ich in Wien gewohnt.|Before that I lived in Vienna.|
+zuvorkommend|adj|obliging, courteous|Das Personal war sehr **zuvorkommend**.|The staff were very courteous.|
+der Vorteil|n|advantage|Ein großer **Vorteil** ist die Lage.|A big advantage is the location.|➕
+vorteilhaft|adj|advantageous, favourable|Das Angebot ist sehr **vorteilhaft**.|The offer is very favourable.|
+# root=wollen | theme=Pensamiento y percepción
+wollen|v|to want|Ich **will** heute nicht kochen.|I don't want to cook today.|
+ungewollt|adj|unintended, unwanted|Das war ein **ungewollter** Fehler.|That was an unintentional mistake.|
+der Wille|n|will|Er hat einen starken **Willen**.|He has a strong will.|💪
+freiwillig|adj|voluntary|Sie arbeitet **freiwillig** im Tierheim.|She volunteers at the animal shelter.|
+willig|adj|willing|Die Schüler waren alle **willig** mitzuhelfen.|The pupils were all willing to help.|
+willkürlich|adj|arbitrary|Die Entscheidung wirkt **willkürlich**.|The decision seems arbitrary.|
+um ... willen|prep|for the sake of|Um Himmels **willen**, was ist passiert?|For heaven's sake, what happened?|
+# root=Mal | theme=Tiempo y calendario
+das Mal|n|time (occasion)|Das war das erste **Mal**, dass ich geflogen bin.|That was the first time I'd flown.|
+mal|adv|times; once; just (softener)|Komm **mal** her!|Come here a sec!|✖️
+einmal|adv|once|Ich war **einmal** in Paris.|I was in Paris once.|
+manchmal|adv|sometimes|**Manchmal** gehe ich joggen.|Sometimes I go jogging.|
+diesmal|adv|this time|**Diesmal** zahle ich.|This time I'm paying.|
+zweimal|adv|twice|Ich habe ihn **zweimal** angerufen.|I called him twice.|
+mehrmals|adv|several times|Ich habe es **mehrmals** versucht.|I tried several times.|
+erstmals|adv|for the first time|Das Fest fand **erstmals** 1950 statt.|The festival took place for the first time in 1950.|
+erstmal|adv|first, first of all (colloquial)|Ich trinke **erstmal** einen Kaffee.|First I'm going to have a coffee.|
+damalig|adj|then, of that time|Der **damalige** Bürgermeister war sehr beliebt.|The mayor at that time was very popular.|
+abermals|adv|once again|Er wurde **abermals** gewählt.|He was elected once again.|
+jemals|adv|ever|Hast du **jemals** so etwas gesehen?|Have you ever seen anything like it?|
+niemals|adv|never|Das werde ich **niemals** vergessen.|I'll never forget that.|
+zumal|conj|especially since|Ich bleibe zu Hause, **zumal** es regnet.|I'm staying home, especially since it's raining.|
+ehemals|adv|formerly|Hier stand **ehemals** eine Kirche.|A church formerly stood here.|
+mehrmalig|adj|repeated|Nach **mehrmaliger** Warnung wurde er entlassen.|He was dismissed after repeated warnings.|

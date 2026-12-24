@@ -1,0 +1,729 @@
+# Day 18 usage notes
+@ trotzdem
+u: Adverb "nevertheless, anyway, all the same" (verb follows directly). Colloquially also a conjunction "even though".
+e: Ich bin müde, trotzdem gehe ich mit. | I'm tired, but I'll come anyway.
+e: Danke trotzdem! | Thanks anyway!
+@ trotz
+u: Preposition with the genitive (colloquially dative) "despite, in spite of". Also masculine noun "defiance".
+e: Trotz aller Probleme sind wir glücklich. | Despite all the problems we're happy.
+e: Er tat es aus Trotz. | He did it out of defiance.
+@ trotzig
+u: Adjective "defiant, stubborn, obstinate".
+e: Er antwortete trotzig: „Nein!“ | He answered defiantly: "No!"
+e: Mit zwei Jahren werden Kinder oft trotzig. | Children often get stubborn at two.
+@ sohn
+u: Masculine noun "son" (plural Söhne).
+e: Sie haben zwei Söhne und eine Tochter. | They have two sons and a daughter.
+e: Er ist der Sohn eines Arztes. | He's a doctor's son.
+@ schwiegersohn
+u: Masculine noun "son-in-law".
+e: Mein Schwiegersohn ist sehr nett. | My son-in-law is very nice.
+e: Sie wünscht sich einen reichen Schwiegersohn. | She'd like a rich son-in-law.
+@ tochter
+u: Feminine noun "daughter" (plural Töchter); also "subsidiary" (business, short for Tochtergesellschaft).
+e: Wie alt ist Ihre Tochter? | How old is your daughter?
+e: Die Bank ist eine Tochter des Konzerns. | The bank is a subsidiary of the group.
+@ tochtergesellschaft
+u: Feminine noun "subsidiary (company)".
+e: Die Tochtergesellschaft wurde verkauft. | The subsidiary was sold.
+e: Wir gründen eine Tochtergesellschaft in Spanien. | We're setting up a subsidiary in Spain.
+@ bruder
+u: Masculine noun "brother" (plural Brüder).
+e: Hast du Geschwister? – Ja, einen Bruder. | Do you have siblings? – Yes, a brother.
+e: Mein kleiner Bruder nervt. | My little brother is annoying.
+@ maedchen
+u: Neuter noun "girl" (neuter because of the diminutive -chen; pronouns often follow natural gender in speech).
+e: Das Mädchen heißt Lena. | The girl's name is Lena.
+e: Sie haben ein Mädchen bekommen. | They've had a girl.
+@ magd
+u: Feminine noun "maid, farmhand (historical)".
+e: Früher hatten Bauern Knechte und Mägde. | Farmers used to have farmhands and maids.
+e: Die Magd melkte die Kühe. | The maid milked the cows.
+@ zunaechst
+u: Adverb "first (of all), at first, initially; for the time being".
+e: Zunächst einmal: Danke! | First of all: thank you!
+e: Zunächst dachte ich, es sei ein Witz. | At first I thought it was a joke.
+@ demnaechst
+u: Adverb "soon, shortly, in the near future".
+e: Wir ziehen demnächst um. | We're moving soon.
+e: Demnächst im Kino! | Coming soon to a cinema near you!
+@ warten
+u: Regular verb "to wait (auf + accusative = for); to service (machines)".
+e: Worauf wartest du? | What are you waiting for?
+e: Warte mal! | Hang on!
+@ erwarten
+u: Inseparable verb "to expect, to await". "Ein Kind erwarten" = to be expecting; "Ich kann es kaum erwarten" = I can't wait.
+e: Ich kann es kaum erwarten! | I can't wait!
+e: Sie erwartet ihr zweites Kind. | She's expecting her second child.
+@ erwartung
+u: Feminine noun "expectation". "Wider Erwarten" = contrary to expectations.
+e: Wider Erwarten hat es geklappt. | Contrary to expectations, it worked.
+e: Er hat hohe Erwartungen an sich selbst. | He has high expectations of himself.
+@ unerwartet
+u: Adjective/adverb "unexpected(ly)".
+e: Er kam unerwartet früh nach Hause. | He came home unexpectedly early.
+e: Wir hatten unerwarteten Besuch. | We had an unexpected visitor.
+@ abwarten
+u: Separable verb "to wait (and see), to wait for (the outcome)". "Abwarten und Tee trinken" = wait and see.
+e: Abwarten und Tee trinken! | Let's wait and see!
+e: Wir warten das Ergebnis ab. | We'll wait for the result.
+@ wartezeit
+u: Feminine noun "waiting time, wait".
+e: Die Wartezeit beim Arzt ist lang. | The wait at the doctor's is long.
+e: Für einen Kitaplatz gibt es eine lange Wartezeit. | There's a long waiting list for a nursery place.
+@ wartung
+u: Feminine noun "maintenance, servicing".
+e: Die Heizung braucht jährliche Wartung. | The heating needs annual servicing.
+e: Wegen Wartung ist die Seite offline. | The site is offline for maintenance.
+@ torwart
+u: Masculine noun "goalkeeper" (= Torhüter).
+e: Der Torwart ist der beste Spieler des Teams. | The goalkeeper is the team's best player.
+e: Sie spielt als Torwart. | She plays in goal.
+@ wartezimmer
+u: Neuter noun "waiting room".
+e: Das Wartezimmer ist voll. | The waiting room is full.
+e: Im Wartezimmer liegen alte Zeitschriften. | There are old magazines in the waiting room.
+@ frueh
+u: Adjective/adverb "early". "Heute früh" = this morning; "morgen früh" = tomorrow morning; "von früh bis spät" = from morning till night.
+e: Sie arbeitet von früh bis spät. | She works from morning till night.
+e: Heute früh hat es geschneit. | It snowed this morning.
+@ frueher
+u: Adverb "earlier; formerly, in the past, used to"; adjective "former".
+e: Früher habe ich geraucht. | I used to smoke.
+e: Er ist mein früherer Chef. | He's my former boss.
+@ fruehestens
+u: Adverb "at the earliest". Opposite: spätestens.
+e: Das Paket kommt frühestens Montag. | The parcel will arrive Monday at the earliest.
+e: Frühestens in zwei Jahren ist der Bau fertig. | The building won't be finished for two years at least.
+@ fruehstueck
+u: Neuter noun "breakfast". "Zum Frühstück" = for breakfast.
+e: Das Frühstück ist im Preis inbegriffen. | Breakfast is included in the price.
+e: Zum Frühstück esse ich Müsli. | I have muesli for breakfast.
+@ fruehstuecken
+u: Regular verb "to have breakfast".
+e: Wollen wir zusammen frühstücken? | Shall we have breakfast together?
+e: Am Sonntag frühstücken wir lange. | On Sundays we have a long breakfast.
+@ fruehling
+u: Masculine noun "spring" (= Frühjahr).
+e: Im Frühling blühen die Bäume. | The trees blossom in spring.
+e: Der Frühling kommt dieses Jahr spät. | Spring is late this year.
+@ moment
+u: Masculine noun "moment". "Moment mal!" = wait a minute!; "im Moment" = at the moment. Das Moment (neuter) = factor, element.
+e: Moment mal, das stimmt nicht! | Wait a minute, that's not right!
+e: Im Moment ist er nicht da. | He's not here at the moment.
+@ momentan
+u: Adverb/adjective "at the moment, currently; momentary".
+e: Die momentane Lage ist schwierig. | The current situation is difficult.
+e: Ich bin momentan arbeitslos. | I'm currently unemployed.
+@ prozent
+u: Neuter noun "percent" (plural Prozent after numbers). "Zehn Prozent Rabatt" = ten percent off.
+e: Heute gibt es 20 Prozent Rabatt. | There's 20 percent off today.
+e: Der Akku hat nur noch fünf Prozent. | The battery is down to five percent.
+@ prozentsatz
+u: Masculine noun "percentage, rate".
+e: Der Prozentsatz der Raucher sinkt. | The percentage of smokers is falling.
+e: Ein kleiner Prozentsatz hat nicht abgestimmt. | A small percentage didn't vote.
+@ prozentual
+u: Adjective/adverb "percentage, in percentage terms, proportional".
+e: Der prozentuale Anteil ist gestiegen. | The percentage share has risen.
+e: Prozentual gesehen ist der Verlust gering. | In percentage terms the loss is small.
+@ prozentpunkt
+u: Masculine noun "percentage point".
+e: Die Arbeitslosigkeit sank um einen Prozentpunkt. | Unemployment fell by one percentage point.
+e: Die Zinsen steigen um 0,5 Prozentpunkte. | Interest rates are rising by 0.5 percentage points.
+@ fahren
+u: Irregular verb (fuhr, gefahren; fährt) "to go (by vehicle), to travel (with sein); to drive (with haben when there's an object)". "Rad/Auto fahren" = to cycle/drive.
+e: Ich habe das Auto in die Garage gefahren. | I drove the car into the garage.
+e: Fährst du mit dem Zug oder dem Auto? | Are you going by train or by car?
+@ fortfahren
+u: Separable irregular verb "to continue (speaking, doing)" (formal; with haben or sein); also "to drive off".
+e: Fahren Sie bitte mit Ihrem Bericht fort. | Please continue with your report.
+e: Nach der Pause fuhr er fort zu sprechen. | After the pause he continued speaking.
+@ vorfahren
+u: Separable irregular verb with sein "to drive up (to the front); to drive on ahead".
+e: Fahr schon mal vor, ich komme nach. | Go on ahead, I'll follow.
+e: Eine Limousine fuhr vor. | A limousine drew up.
+@ fahrt
+u: Feminine noun "journey, trip, ride, drive". "Gute Fahrt!" = have a good trip; "in voller Fahrt" = at full speed.
+e: Gute Fahrt! | Have a safe trip!
+e: Die Fahrt nach Hamburg war angenehm. | The journey to Hamburg was pleasant.
+@ anfahren
+u: Separable irregular verb "to hit, to run into (vehicle); to start (moving); to snap at (someone)".
+e: Der Zug fuhr langsam an. | The train slowly started moving.
+e: Sie hat mich grundlos angefahren. | She snapped at me for no reason.
+@ befahren
+u: Inseparable irregular verb "to drive on/along, to use (a road)"; adjective "befahren" = busy (road).
+e: Die Brücke darf nicht befahren werden. | The bridge is closed to traffic.
+e: Die Route wird von vielen Schiffen befahren. | The route is used by many ships.
+@ einfahren
+u: Separable irregular verb with sein "to come in, to arrive (train)"; with haben "to bring in (harvest); to run in (car)".
+e: Achtung, ein Zug fährt ein! | Attention, a train is arriving!
+e: Die Bauern fahren die Ernte ein. | The farmers are bringing in the harvest.
+@ hinfahrt
+u: Feminine noun "outward journey". Opposite: Rückfahrt.
+e: Auf der Hinfahrt hatten wir Stau. | We hit traffic on the way there.
+e: Die Hinfahrt kostet 30 Euro. | The outward journey costs 30 euros.
+@ fahrer
+u: Masculine noun "driver" (feminine Fahrerin).
+e: Der Fahrer stieg aus und half uns. | The driver got out and helped us.
+e: Sie ist eine sichere Fahrerin. | She's a safe driver.
+@ fahrzeug
+u: Neuter noun "vehicle" (formal).
+e: Bitte stellen Sie das Fahrzeug ab. | Please switch off the vehicle.
+e: Elektrofahrzeuge sind leise. | Electric vehicles are quiet.
+@ fahrrad
+u: Neuter noun "bicycle, bike" (= Rad). "Fahrrad fahren" = to cycle.
+e: Mein Fahrrad wurde gestohlen. | My bike was stolen.
+e: Kannst du Fahrrad fahren? | Can you ride a bike?
+@ radfahrer
+u: Masculine noun "cyclist" (feminine Radfahrerin).
+e: Radfahrer müssen auf dem Radweg fahren. | Cyclists have to use the cycle path.
+e: Ein Radfahrer wurde schwer verletzt. | A cyclist was seriously injured.
+@ fahrkarte
+u: Feminine noun "ticket (transport)" (= Fahrschein, Ticket).
+e: Die Fahrkarte muss man vorher entwerten. | You have to validate the ticket beforehand.
+e: Fahrkarten gibt es am Automaten. | Tickets are available from the machine.
+@ fahrplan
+u: Masculine noun "timetable, schedule".
+e: Der neue Fahrplan gilt ab Dezember. | The new timetable applies from December.
+e: Ich schaue auf den Fahrplan. | I'll check the timetable.
+@ fahrgast
+u: Masculine noun "passenger (bus, train, taxi)".
+e: Der Fahrgast hatte kein Ticket. | The passenger had no ticket.
+e: Die Bahn hat Millionen Fahrgäste im Jahr. | The railway has millions of passengers a year.
+@ abfahrt
+u: Feminine noun "departure; downhill run (skiing); exit".
+e: Wir treffen uns zehn Minuten vor Abfahrt. | We'll meet ten minutes before departure.
+e: Die Abfahrt ist sehr steil. | The downhill run is very steep.
+@ abfahren
+u: Separable irregular verb with sein "to depart, to leave"; colloquially "abfahren auf" = to be crazy about.
+e: Wann fährt der Zug nach Wien ab? | When does the train to Vienna leave?
+e: Sie fährt total auf ihn ab. | She's totally into him.
+@ einfahrt
+u: Feminine noun "entrance, driveway; arrival (train)".
+e: Parken vor der Einfahrt verboten. | No parking in front of the driveway.
+e: Der Zug hat Einfahrt auf Gleis 5. | The train is arriving at platform 5.
+@ ausfahrt
+u: Feminine noun "exit (motorway, garage); drive, outing".
+e: Ausfahrt freihalten! | Keep exit clear!
+e: Wir haben die Ausfahrt verpasst. | We missed the exit.
+@ rueckfahrt
+u: Feminine noun "return journey".
+e: Auf der Rückfahrt schliefen alle. | Everyone slept on the way back.
+e: Hin- und Rückfahrt kosten 50 Euro. | The return trip costs 50 euros.
+@ anfahrt
+u: Feminine noun "journey (there), approach; directions".
+e: Eine Beschreibung der Anfahrt finden Sie online. | You'll find directions online.
+e: Die Anfahrt mit dem Auto ist einfach. | It's easy to get there by car.
+@ vorfahrt
+u: Feminine noun "right of way, priority". "Vorfahrt achten" = give way/yield.
+e: Er hat mir die Vorfahrt genommen. | He failed to give way to me.
+e: Vorfahrt achten! | Give way!
+@ ueberfahren
+u: Inseparable irregular verb "to run over; to go through (red light)"; separable überfahren = to cross (by ferry).
+e: Der Hund wurde überfahren. | The dog was run over.
+e: Der Fährmann fuhr uns über. | The ferryman took us across.
+@ verfahren
+u: Inseparable irregular verb "sich verfahren" = to get lost (driving); "verfahren" = to proceed, to act.
+e: Wie sollen wir mit ihm verfahren? | How should we deal with him?
+e: Ohne Navi verfahre ich mich immer. | Without satnav I always get lost.
+@ verfahren-noun
+u: Neuter noun "procedure, process, method; (legal) proceedings".
+e: Das ist ein neues Verfahren zur Reinigung von Wasser. | It's a new process for purifying water.
+e: Das Verfahren wurde eingestellt. | The proceedings were dropped.
+@ strafverfahren
+u: Neuter noun "criminal proceedings".
+e: Das Strafverfahren endete mit einem Freispruch. | The criminal proceedings ended in an acquittal.
+e: Die Polizei leitete ein Strafverfahren ein. | The police initiated criminal proceedings.
+@ erfahren
+u: Inseparable irregular verb "to find out, to learn, to hear (about); to experience".
+e: Wann hast du davon erfahren? | When did you find out about it?
+e: Sie hat viel Leid erfahren. | She has experienced much suffering.
+@ erfahren-adj
+u: Adjective "experienced".
+e: Wir suchen einen erfahrenen Koch. | We're looking for an experienced cook.
+e: Sie ist im Umgang mit Kindern sehr erfahren. | She's very experienced with children.
+@ erfahrung
+u: Feminine noun "experience". "In Erfahrung bringen" = to find out; "aus Erfahrung" = from experience.
+e: Aus Erfahrung weiß ich, dass das nicht klappt. | I know from experience that won't work.
+e: Das war eine wichtige Erfahrung. | That was an important experience.
+@ unerfahren
+u: Adjective "inexperienced".
+e: Die unerfahrene Fahrerin machte einen Fehler. | The inexperienced driver made a mistake.
+e: Er ist im Beruf noch unerfahren. | He's still inexperienced in the job.
+@ berufserfahrung
+u: Feminine noun "work experience, professional experience".
+e: Für die Stelle braucht man fünf Jahre Berufserfahrung. | The job requires five years' experience.
+e: Ohne Berufserfahrung ist es schwer. | It's hard without work experience.
+@ widerfahren
+u: Inseparable irregular verb with sein "to happen to, to befall" + dative (formal).
+e: Ihr ist etwas Schreckliches widerfahren. | Something terrible happened to her.
+e: Jedem soll Gerechtigkeit widerfahren. | Everyone should receive justice.
+@ gefahr
+u: Feminine noun "danger, risk". "In Gefahr" = in danger; "Gefahr laufen" = to run the risk; "auf eigene Gefahr" = at one's own risk.
+e: Betreten auf eigene Gefahr. | Enter at your own risk.
+e: Die Tiere sind in Gefahr. | The animals are in danger.
+@ gefaehrlich
+u: Adjective "dangerous".
+e: Es ist gefährlich, nachts allein zu gehen. | It's dangerous to walk alone at night.
+e: Das ist ein gefährliches Spiel. | That's a dangerous game.
+@ ungefaehrlich
+u: Adjective "harmless, safe, not dangerous".
+e: Das Medikament ist nicht ungefährlich. | The medication isn't without risk.
+e: Der Hund ist völlig ungefährlich. | The dog is completely harmless.
+@ gefaehrden
+u: Inseparable verb "to endanger, to jeopardise, to put at risk".
+e: Er gefährdet andere Autofahrer. | He's endangering other drivers.
+e: Die Krise gefährdet Arbeitsplätze. | The crisis is putting jobs at risk.
+@ gefaehrdung
+u: Feminine noun "endangerment, threat, risk".
+e: Er wurde wegen Gefährdung des Straßenverkehrs angezeigt. | He was reported for endangering road traffic.
+e: Die Gefährdung der Kinder ist groß. | The risk to the children is high.
+@ ungefaehr
+u: Adverb "about, approximately, roughly". "Nicht von ungefähr" = not by chance.
+e: Wie viel kostet das ungefähr? | Roughly how much does it cost?
+e: Das kommt nicht von ungefähr. | That's no coincidence.
+@ gefaehrte
+u: Masculine n-noun "companion" (literary; feminine Gefährtin).
+e: Der Hund ist sein treuer Gefährte. | The dog is his faithful companion.
+e: Sie war seine Lebensgefährtin. | She was his partner.
+@ faehre
+u: Feminine noun "ferry".
+e: Die Fähre fährt jede Stunde. | The ferry runs every hour.
+e: Wir haben die letzte Fähre verpasst. | We missed the last ferry.
+@ furt
+u: Feminine noun "ford" (found in place names: Frankfurt, Erfurt).
+e: Frankfurt bedeutet „Furt der Franken“. | Frankfurt means "ford of the Franks".
+e: An der Furt ist das Wasser flach. | The water is shallow at the ford.
+@ vorfahre
+u: Masculine n-noun "ancestor, forefather" (feminine Vorfahrin).
+e: Seine Vorfahren waren Bauern. | His ancestors were farmers.
+e: Ich forsche nach meinen Vorfahren. | I'm researching my ancestors.
+@ bieten
+u: Irregular verb (bot, geboten) "to offer; to bid"; sich bieten = to present itself.
+e: Die Gelegenheit bot sich plötzlich. | The opportunity suddenly presented itself.
+e: Was bieten Sie für das Bild? | What are you bidding for the picture?
+@ anbieten
+u: Separable irregular verb "to offer"; sich anbieten = to offer, to volunteer; to be a good option.
+e: Er bot mir seine Hilfe an. | He offered me his help.
+e: Es bietet sich an, mit dem Zug zu fahren. | Going by train is the obvious option.
+@ angebot
+u: Neuter noun "offer; range (of goods); special offer". "Im Angebot" = on offer.
+e: Butter ist diese Woche im Angebot. | Butter is on offer this week.
+e: Ich nehme Ihr Angebot gerne an. | I'm happy to accept your offer.
+@ stellenangebot
+u: Neuter noun "job offer, job vacancy (advertisement)".
+e: Ich lese täglich die Stellenangebote. | I read the job ads every day.
+e: Die Firma hat ein Stellenangebot veröffentlicht. | The company has posted a job vacancy.
+@ geboten
+u: Adjective/participle "necessary, called for, advisable (formal)".
+e: Eile ist geboten. | Haste is called for.
+e: Es ist geboten, die Regeln zu ändern. | It's necessary to change the rules.
+@ aufgebot
+u: Neuter noun "squad, contingent; banns (marriage)".
+e: Ein großes Aufgebot an Polizei war vor Ort. | A large contingent of police was on site.
+e: Er steht nicht im Aufgebot für die WM. | He's not in the World Cup squad.
+@ anbieter
+u: Masculine noun "provider, supplier".
+e: Der Anbieter hat die Preise erhöht. | The provider has raised prices.
+e: Vergleichen Sie die Anbieter! | Compare providers!
+@ verbieten
+u: Inseparable irregular verb "to forbid, to prohibit, to ban" (dative person + accusative/zu + infinitive).
+e: Meine Eltern verbieten mir, auszugehen. | My parents forbid me to go out.
+e: Das Buch wurde verboten. | The book was banned.
+@ verbot
+u: Neuter noun "ban, prohibition".
+e: Das Verbot gilt ab Januar. | The ban applies from January.
+e: Hier herrscht absolutes Halteverbot. | Stopping is strictly prohibited here.
+@ gebot
+u: Neuter noun "commandment; requirement; bid (auction)".
+e: Das oberste Gebot ist Sicherheit. | Safety is the first priority.
+e: Wer macht das höchste Gebot? | Who'll make the highest bid?
+@ gebieten
+u: Inseparable irregular verb "to command, to call for, to demand" (formal).
+e: Die Höflichkeit gebietet es, zu antworten. | Politeness demands a reply.
+e: Er gebot ihnen zu schweigen. | He commanded them to be silent.
+@ gebiet
+u: Neuter noun "area, region, territory; field (of expertise)".
+e: Auf diesem Gebiet ist sie Expertin. | She's an expert in this field.
+e: Das Gebiet steht unter Naturschutz. | The area is a nature reserve.
+@ stadtgebiet
+u: Neuter noun "urban area, city limits".
+e: Das Stadtgebiet wächst jedes Jahr. | The urban area grows every year.
+e: Im ganzen Stadtgebiet gab es Stromausfall. | There was a power cut across the city.
+@ fachgebiet
+u: Neuter noun "field, area of expertise, specialist area".
+e: Das gehört nicht zu meinem Fachgebiet. | That's not my area of expertise.
+e: Er ist führend auf seinem Fachgebiet. | He's a leader in his field.
+@ wohngebiet
+u: Neuter noun "residential area".
+e: Im Wohngebiet gilt Tempo 30. | The speed limit in the residential area is 30.
+e: Das neue Wohngebiet hat einen Spielplatz. | The new residential area has a playground.
+@ gewerbegebiet
+u: Neuter noun "industrial estate, business park".
+e: Im Gewerbegebiet gibt es viele Lagerhallen. | There are lots of warehouses on the industrial estate.
+e: Der Baumarkt ist im Gewerbegebiet. | The DIY store is in the business park.
+@ bote
+u: Masculine n-noun "messenger, courier".
+e: Der Bote klingelte zweimal. | The courier rang twice.
+e: Schick einen Boten mit dem Brief. | Send a messenger with the letter.
+@ botschaft
+u: Feminine noun "embassy; message".
+e: Der Film hat eine wichtige Botschaft. | The film has an important message.
+e: Ich muss zur Botschaft wegen meines Visums. | I have to go to the embassy about my visa.
+@ botschafter
+u: Masculine noun "ambassador" (feminine Botschafterin).
+e: Die Botschafterin überreichte ihr Beglaubigungsschreiben. | The ambassador presented her credentials.
+e: Er ist Botschafter für UNICEF. | He's an ambassador for UNICEF.
+@ lesen
+u: Irregular verb (las, gelesen; liest) "to read". "Laut lesen" = to read aloud; "lesen über" = to read about.
+e: Ich habe über den Unfall gelesen. | I read about the accident.
+e: Kannst du das laut lesen? | Can you read that aloud?
+@ ablesen
+u: Separable irregular verb "to read (off) (meter, notes); to tell from".
+e: Er las die Rede vom Zettel ab. | He read the speech from a note.
+e: Man kann ihm alles vom Gesicht ablesen. | You can read everything on his face.
+@ vorlesung
+u: Feminine noun "lecture (university)".
+e: Die Vorlesung fällt heute aus. | The lecture is cancelled today.
+e: Ich gehe in die Vorlesung über Geschichte. | I'm going to the history lecture.
+@ vorlesen
+u: Separable irregular verb "to read aloud (to someone)" (dative person).
+e: Kannst du mir den Brief vorlesen? | Can you read me the letter?
+e: Die Lehrerin liest ein Märchen vor. | The teacher is reading a fairy tale aloud.
+@ leser
+u: Masculine noun "reader".
+e: Die Zeitung hat eine Million Leser. | The newspaper has a million readers.
+e: Liebe Leser, ... | Dear readers, ...
+@ leserin
+u: Feminine noun "(female) reader".
+e: Sie ist eine begeisterte Leserin. | She's an avid reader.
+e: Die Leserin beschwerte sich über den Artikel. | The reader complained about the article.
+@ lesung
+u: Feminine noun "(public) reading; reading (of a bill in parliament)".
+e: Zur Lesung kamen 100 Leute. | 100 people came to the reading.
+e: Das Gesetz ist in zweiter Lesung. | The bill is in its second reading.
+@ leserlich
+u: Adjective "legible, readable".
+e: Seine Unterschrift ist kaum leserlich. | His signature is barely legible.
+e: Schreib bitte leserlicher! | Please write more legibly!
+@ auslesen
+u: Separable irregular verb "to finish reading; to select; to read out (data)".
+e: Ich habe den Roman in einer Nacht ausgelesen. | I finished the novel in one night.
+e: Die Daten werden automatisch ausgelesen. | The data is read out automatically.
+@ nachlesen
+u: Separable irregular verb "to look up, to read up (on)".
+e: Die Regeln kann man auf der Webseite nachlesen. | You can look up the rules on the website.
+e: Ich muss das noch mal nachlesen. | I need to read up on that again.
+@ verlesen
+u: Inseparable irregular verb "to read out (officially)"; sich verlesen = to misread.
+e: Der Richter verlas das Urteil. | The judge read out the verdict.
+e: Entschuldigung, ich habe mich verlesen. | Sorry, I misread that.
+@ auslese
+u: Feminine noun "selection, the pick; Auslese (late-harvest wine)".
+e: Die natürliche Auslese bestimmt die Evolution. | Natural selection determines evolution.
+e: Zum Dessert trinken wir eine Auslese. | We're having an Auslese with dessert.
+@ weinlese
+u: Feminine noun "grape harvest, vintage".
+e: Bei der Weinlese helfen viele Studenten. | Many students help with the grape harvest.
+e: Die Weinlese war dieses Jahr gut. | This year's vintage was good.
+@ klasse
+u: Feminine noun "class (school, social, quality); form, year". Colloquial adjective "Klasse!" = great!
+e: Das war echt Klasse! | That was really great!
+e: Sie geht in die vierte Klasse. | She's in year four.
+@ klassisch
+u: Adjective "classical; classic".
+e: Das ist ein klassischer Fehler. | That's a classic mistake.
+e: Er trägt einen klassischen Anzug. | He's wearing a classic suit.
+@ klassiker
+u: Masculine noun "classic (work, author)".
+e: „Faust“ ist ein Klassiker der deutschen Literatur. | "Faust" is a classic of German literature.
+e: Der Song ist ein Klassiker. | The song is a classic.
+@ klassik
+u: Feminine noun "classical music; classical period (Weimar Classicism)".
+e: Goethe und Schiller gehören zur Weimarer Klassik. | Goethe and Schiller belong to Weimar Classicism.
+e: Im Radio läuft Klassik. | There's classical music on the radio.
+@ erstklassig
+u: Adjective "first-class, first-rate, top-notch".
+e: Das Hotel ist erstklassig. | The hotel is first-class.
+e: Sie hat erstklassige Arbeit geleistet. | She did first-rate work.
+@ klassenzimmer
+u: Neuter noun "classroom".
+e: Im Klassenzimmer hängt eine Landkarte. | There's a map hanging in the classroom.
+e: Die Schüler gehen ins Klassenzimmer. | The pupils are going into the classroom.
+@ schulklasse
+u: Feminine noun "school class, form".
+e: Die Schulklasse macht einen Ausflug. | The school class is going on a trip.
+e: In jeder Schulklasse gibt es einen Klassensprecher. | Every school class has a class representative.
+@ klassenerhalt
+u: Masculine noun "avoiding relegation, staying up (sport)".
+e: Der Klassenerhalt ist geschafft! | We've avoided relegation!
+e: Das Ziel ist der Klassenerhalt. | The aim is to stay in the league.
+@ mittelklasse
+u: Feminine noun "middle class; mid-range (products, cars)".
+e: Er fährt ein Auto der Mittelklasse. | He drives a mid-range car.
+e: Die Mittelklasse leidet unter den Steuern. | The middle class is suffering from taxes.
+@ deutsch-noun
+u: Neuter noun "German (language)". "Auf Deutsch" = in German; "Deutsch sprechen" = to speak German.
+e: Wie sagt man das auf Deutsch? | How do you say that in German?
+e: Sein Deutsch ist sehr gut. | His German is very good.
+@ schauen
+u: Regular verb "to look (S. Germ., Austria = sehen/gucken)"; "schauen nach" = to check on; "Schau mal!" = look!
+e: Ich schaue mal, ob er da ist. | I'll see if he's there.
+e: Schau mir in die Augen. | Look me in the eye.
+@ schau
+u: Feminine noun "show, exhibition" (= Show). "Zur Schau stellen" = to display, to show off.
+e: Er stellt seinen Reichtum zur Schau. | He flaunts his wealth.
+e: Die Modenschau beginnt um acht. | The fashion show starts at eight.
+@ zuschauer
+u: Masculine noun "spectator, viewer" (feminine Zuschauerin).
+e: Die Zuschauer jubelten. | The spectators cheered.
+e: Die Sendung hat viele Zuschauer. | The programme has many viewers.
+@ anschauen
+u: Separable verb "to look at, to watch"; "sich (dative) etwas anschauen" = to have a look at, to watch.
+e: Schau mich an! | Look at me!
+e: Ich schaue mir den Film an. | I'm watching the film.
+@ zuschauen
+u: Separable verb "to watch, to look on" + dative.
+e: Darf ich zuschauen? | May I watch?
+e: Er schaute den Kindern beim Spielen zu. | He watched the children playing.
+@ nachschauen
+u: Separable verb "to check, to look up, to look (and see)".
+e: Schau mal im Wörterbuch nach. | Look it up in the dictionary.
+e: Ich schaue nach, ob noch Milch da ist. | I'll check if there's any milk left.
+@ vorbeischauen
+u: Separable verb "to drop by, to drop in".
+e: Ich schaue morgen kurz vorbei. | I'll drop by briefly tomorrow.
+e: Schau doch mal bei Oma vorbei! | Why don't you drop in on Grandma?
+@ anschaulich
+u: Adjective/adverb "vivid, clear, illustrative".
+e: Das Buch ist anschaulich geschrieben. | The book is vividly written.
+e: Er gab ein anschauliches Beispiel. | He gave a clear example.
+@ ueberschaubar
+u: Adjective "manageable, clear, limited in size".
+e: Die Gruppe ist klein und überschaubar. | The group is small and manageable.
+e: Das Risiko ist überschaubar. | The risk is limited.
+@ schaufenster
+u: Neuter noun "shop window".
+e: Sie bleibt vor jedem Schaufenster stehen. | She stops in front of every shop window.
+e: Das Kleid im Schaufenster gefällt mir. | I like the dress in the window.
+@ glueck
+u: Neuter noun "luck; happiness". "Glück haben" = to be lucky; "zum Glück" = luckily; "Viel Glück!" = good luck!
+e: Zum Glück war ich zu Hause. | Luckily I was at home.
+e: Da hast du Glück gehabt! | You were lucky there!
+@ gluecklich
+u: Adjective "happy; lucky, fortunate".
+e: Sie sind glücklich verheiratet. | They're happily married.
+e: Das war ein glücklicher Zufall. | That was a lucky coincidence.
+@ ungluecklich
+u: Adjective "unhappy; unfortunate, unlucky".
+e: Er ist unglücklich verliebt. | He's in love but it's not returned.
+e: Das war eine unglückliche Bemerkung. | That was an unfortunate remark.
+@ unglueck
+u: Neuter noun "accident, disaster; misfortune, bad luck".
+e: Ein Unglück kommt selten allein. | It never rains but it pours.
+e: Schwarze Katzen bringen Unglück. | Black cats bring bad luck.
+@ gluecklicherweise
+u: Adverb "fortunately, luckily".
+e: Glücklicherweise wurde niemand verletzt. | Fortunately no one was injured.
+e: Ich hatte glücklicherweise einen Schirm dabei. | Luckily I had an umbrella with me.
+@ glueckwunsch
+u: Masculine noun "congratulations" (usually plural). "Herzlichen Glückwunsch!" = congratulations!
+e: Herzlichen Glückwunsch zur bestandenen Prüfung! | Congratulations on passing your exam!
+e: Wir haben viele Glückwünsche bekommen. | We received many congratulations.
+@ verungluecken
+u: Inseparable verb with sein "to have an accident; to go wrong (colloquial)".
+e: Der Kuchen ist mir verunglückt. | My cake went wrong.
+e: Zwei Bergsteiger sind tödlich verunglückt. | Two climbers were killed in an accident.
+@ fuehlen
+u: Regular verb "to feel"; sich fühlen = to feel (state). "Sich wohl fühlen" = to feel comfortable.
+e: Ich fühle mich nicht wohl. | I don't feel well.
+e: Fühl mal, wie weich das ist! | Feel how soft that is!
+@ gefuehl
+u: Neuter noun "feeling, emotion; sense". "Ein Gefühl für" = a feel for.
+e: Ich habe das Gefühl, dass etwas nicht stimmt. | I have a feeling something's wrong.
+e: Sie hat ein gutes Gefühl für Sprache. | She has a good feel for language.
+@ mitgefuehl
+u: Neuter noun "sympathy, compassion". "Mein (herzliches) Mitgefühl" = my condolences.
+e: Ich spreche Ihnen mein Mitgefühl aus. | I offer you my sympathy.
+e: Er zeigt kein Mitgefühl. | He shows no compassion.
+@ anfuehlen
+u: Separable reflexive verb "sich anfühlen" = to feel (to the touch, as an experience).
+e: Wie fühlt sich das an? | How does that feel?
+e: Es fühlt sich an wie Urlaub. | It feels like a holiday.
+@ wohlfuehlen
+u: Separable reflexive verb "sich wohlfühlen" = to feel good, to feel at home (also sich wohl fühlen).
+e: Fühlst du dich in der neuen Wohnung wohl? | Do you feel at home in the new flat?
+e: Die Gäste sollen sich wohlfühlen. | The guests should feel comfortable.
+@ gefuehlvoll
+u: Adjective/adverb "sensitive, emotional, with feeling".
+e: Er spielt gefühlvoll Klavier. | He plays the piano with feeling.
+e: Das ist ein gefühlvolles Lied. | That's an emotional song.
+@ ernst
+u: Adjective/adverb "serious(ly)". "Ernst nehmen" = to take seriously; "es ernst meinen" = to be serious.
+e: Nimm das nicht so ernst! | Don't take it so seriously!
+e: Meinst du das ernst? | Are you serious?
+@ ernst-noun
+u: Masculine noun "seriousness, earnestness". "Ist das dein Ernst?" = are you serious?; "im Ernst" = seriously.
+e: Im Ernst, ich habe keine Ahnung. | Seriously, I've no idea.
+e: Der Ernst der Lage wird unterschätzt. | The seriousness of the situation is underestimated.
+@ ernsthaft
+u: Adjective/adverb "serious(ly), earnest(ly)".
+e: Er ist ernsthaft krank. | He's seriously ill.
+e: Denkst du ernsthaft darüber nach? | Are you seriously thinking about it?
+@ ernstfall
+u: Masculine noun "emergency, real thing".
+e: Für den Ernstfall üben wir regelmäßig. | We practise regularly for an emergency.
+e: Im Ernstfall muss alles schnell gehen. | In an emergency everything has to happen fast.
+@ holen
+u: Regular verb "to fetch, to get, to go and get"; "sich (dative) etwas holen" = to get (oneself) something, to catch (a cold).
+e: Hol bitte den Arzt! | Please fetch the doctor!
+e: Ich habe mir eine Erkältung geholt. | I've caught a cold.
+@ abholen
+u: Separable verb "to pick up, to collect".
+e: Kannst du das Paket von der Post abholen? | Can you collect the parcel from the post office?
+e: Ich hole die Kinder um vier ab. | I'll pick the children up at four.
+@ ueberholen
+u: Inseparable verb "to overtake, to pass; to overhaul".
+e: Rechts überholen ist verboten. | Overtaking on the right is prohibited.
+e: Der Motor wurde komplett überholt. | The engine was completely overhauled.
+@ erholen
+u: Inseparable reflexive verb "sich erholen (von)" = to recover (from), to rest, to relax.
+e: Er hat sich von der Grippe erholt. | He has recovered from the flu.
+e: Erhol dich gut! | Have a good rest!
+@ erholung
+u: Feminine noun "rest, relaxation, recovery".
+e: Gute Erholung! | Have a good rest!
+e: Die Wirtschaft zeigt Zeichen der Erholung. | The economy is showing signs of recovery.
+@ einholen
+u: Separable verb "to catch up with; to obtain (advice, permission); to make up (lost time)".
+e: Lauf schneller, sonst holen sie uns ein! | Run faster or they'll catch us!
+e: Ich hole mir eine zweite Meinung ein. | I'm getting a second opinion.
+@ nachholen
+u: Separable verb "to make up for, to catch up on; to fetch later".
+e: Ich muss viel Schlaf nachholen. | I need to catch up on a lot of sleep.
+e: Die Prüfung kann nachgeholt werden. | The exam can be retaken later.
+@ aufholen
+u: Separable verb "to catch up, to make up (ground, time)".
+e: Der Zug hat die Verspätung aufgeholt. | The train made up the delay.
+e: Sie muss in Mathe viel aufholen. | She has a lot of catching up to do in maths.
+@ gruppe
+u: Feminine noun "group".
+e: Die Gruppe trifft sich jeden Dienstag. | The group meets every Tuesday.
+e: Wir reisen in einer kleinen Gruppe. | We're travelling in a small group.
+@ zielgruppe
+u: Feminine noun "target group, target audience".
+e: Die Werbung erreicht die Zielgruppe nicht. | The ad isn't reaching the target audience.
+e: Wer ist eure Zielgruppe? | Who's your target group?
+@ gruppierung
+u: Feminine noun "grouping, faction, group (political)".
+e: Die Gruppierung wird vom Verfassungsschutz beobachtet. | The group is being monitored by the domestic intelligence service.
+e: Die Gruppierung der Daten ist sinnvoll. | Grouping the data makes sense.
+@ arbeitsgruppe
+u: Feminine noun "working group, task force; study group".
+e: Eine Arbeitsgruppe soll Vorschläge machen. | A working group is to make proposals.
+e: Wir lernen in einer Arbeitsgruppe. | We study in a study group.
+@ bevoelkerungsgruppe
+u: Feminine noun "section of the population, population group".
+e: Ältere Menschen sind eine wachsende Bevölkerungsgruppe. | Older people are a growing section of the population.
+e: Diese Bevölkerungsgruppe ist besonders arm. | This population group is particularly poor.
+@ sozial
+u: Adjective/adverb "social(ly)". "Soziale Medien" = social media; "sozial schwach" = socially disadvantaged.
+e: Er ist in den sozialen Medien sehr aktiv. | He's very active on social media.
+e: Sie arbeitet mit sozial schwachen Familien. | She works with disadvantaged families.
+@ sozialismus
+u: Masculine noun "socialism".
+e: Die DDR nannte sich ein Land des Sozialismus. | The GDR called itself a socialist country.
+e: Er glaubt an den Sozialismus. | He believes in socialism.
+@ sozialistisch
+u: Adjective "socialist".
+e: Die sozialistische Partei verlor Stimmen. | The socialist party lost votes.
+e: Er hat sozialistische Ideen. | He has socialist ideas.
+@ nationalsozialismus
+u: Masculine noun "National Socialism, Nazism".
+e: Im Nationalsozialismus wurden Millionen ermordet. | Millions were murdered under National Socialism.
+e: Das Museum dokumentiert die Zeit des Nationalsozialismus. | The museum documents the Nazi era.
+@ sozialdemokrat
+u: Masculine n-noun "social democrat" (feminine Sozialdemokratin).
+e: Die Sozialdemokraten stellen den Kanzler. | The Social Democrats provide the chancellor.
+e: Sie ist überzeugte Sozialdemokratin. | She's a committed social democrat.
+@ sozialdemokratisch
+u: Adjective "social democratic".
+e: Er wählt seit Jahren sozialdemokratisch. | He's voted social democrat for years.
+e: Die SPD ist eine sozialdemokratische Partei. | The SPD is a social democratic party.
+@ sozialhilfe
+u: Feminine noun "social welfare, social assistance (benefit)".
+e: Ohne Sozialhilfe könnte sie die Miete nicht zahlen. | Without welfare she couldn't pay the rent.
+e: Er hat Sozialhilfe beantragt. | He applied for social assistance.
+@ bayerisch
+u: Adjective "Bavarian".
+e: Er spricht mit bayerischem Akzent. | He speaks with a Bavarian accent.
+e: Der Bayerische Wald ist ein Nationalpark. | The Bavarian Forest is a national park.
+@ bayern
+u: Neuter proper noun "Bavaria" (no article: in Bayern). FC Bayern = Munich football club.
+e: In Bayern gibt es viele Seen. | There are many lakes in Bavaria.
+e: Bayern hat das Spiel gewonnen. | Bayern won the match.
+@ kirche
+u: Feminine noun "church". "In die Kirche gehen" = to go to church.
+e: Sonntags gehen sie in die Kirche. | They go to church on Sundays.
+e: Er ist aus der Kirche ausgetreten. | He left the church.
+@ kirchlich
+u: Adjective/adverb "church, ecclesiastical; in church".
+e: Sie wollen kirchlich heiraten. | They want a church wedding.
+e: Das ist ein kirchlicher Feiertag. | That's a church holiday.
+@ pfarrkirche
+u: Feminine noun "parish church".
+e: Die Pfarrkirche wurde renoviert. | The parish church has been renovated.
+e: Die Hochzeit war in der Pfarrkirche. | The wedding was in the parish church.
+@ pfarrer
+u: Masculine noun "priest, pastor, vicar" (feminine Pfarrerin).
+e: Die Pfarrerin hat uns getraut. | The vicar married us.
+e: Der Pfarrer besucht die Kranken. | The priest visits the sick.
+@ entwickeln
+u: Inseparable verb "to develop"; sich entwickeln = to develop, to evolve.
+e: Die Stadt hat sich stark entwickelt. | The city has developed a lot.
+e: Sie entwickelt Apps für Handys. | She develops apps for phones.
+@ entwicklung
+u: Feminine noun "development, trend; developing (film)".
+e: Die Entwicklung des neuen Medikaments dauerte Jahre. | Developing the new drug took years.
+e: Wir beobachten die Entwicklung. | We're watching developments.
+@ entwickler
+u: Masculine noun "developer (software, product)".
+e: Die Entwickler arbeiten an einem Update. | The developers are working on an update.
+e: Sie ist Entwicklerin für Spiele. | She's a game developer.
+@ entwicklungsland
+u: Neuter noun "developing country".
+e: In vielen Entwicklungsländern fehlt sauberes Wasser. | Many developing countries lack clean water.
+e: Das Land ist kein Entwicklungsland mehr. | The country is no longer a developing country.
+@ entwicklungshilfe
+u: Feminine noun "development aid".
+e: Die Entwicklungshilfe wurde gekürzt. | Development aid was cut.
+e: Er arbeitet in der Entwicklungshilfe in Afrika. | He works in development aid in Africa.
+@ wickeln
+u: Regular verb "to wind, to wrap; to change (a baby's nappy)".
+e: Sie wickelte das Geschenk in Papier. | She wrapped the present in paper.
+e: Er wickelte sich einen Schal um den Hals. | He wrapped a scarf round his neck.
+@ verwickeln
+u: Inseparable verb "to involve, to embroil (in + accusative)"; sich verwickeln = to get tangled.
+e: Er wurde in einen Skandal verwickelt. | He was embroiled in a scandal.
+e: Sie verwickelte ihn in ein Gespräch. | She drew him into a conversation.
+@ abwickeln
+u: Separable verb "to handle, to process, to carry out; to unwind; to wind up (business)".
+e: Die Zahlung wird über PayPal abgewickelt. | Payment is processed via PayPal.
+e: Die Firma wird abgewickelt. | The company is being wound up.
+@ aehnlich
+u: Adjective "similar (to: + dative)". "Das sieht dir ähnlich!" = that's typical of you!
+e: Das sieht dir ähnlich! | That's just like you!
+e: Wir haben einen ähnlichen Geschmack. | We have similar taste.
+@ aehnlichkeit
+u: Feminine noun "similarity, resemblance" (mit + dative).
+e: Er hat große Ähnlichkeit mit seinem Vater. | He bears a strong resemblance to his father.
+e: Die Ähnlichkeit ist verblüffend. | The resemblance is striking.
+@ schlimm
+u: Adjective "bad, terrible, serious". "Halb so schlimm" = not that bad; "Das ist nicht schlimm" = it doesn't matter.
+e: Entschuldigung! – Nicht schlimm. | Sorry! – No problem.
+e: Es ist halb so schlimm. | It's not as bad as it seems.
+@ verschlimmern
+u: Inseparable verb "to make worse, to aggravate"; sich verschlimmern = to get worse.
+e: Die Schmerzen haben sich verschlimmert. | The pain has got worse.
+e: Du verschlimmerst alles nur. | You're only making things worse.

@@ -1,0 +1,737 @@
+# Day 21 usage notes
+@ selten
+u: Adjective/adverb "rare(ly), seldom".
+e: Das ist eine seltene Krankheit. | That's a rare disease.
+e: Er ruft nur selten an. | He rarely calls.
+@ seltenheit
+u: Feminine noun "rarity".
+e: Solche Briefmarken sind eine Seltenheit. | Stamps like that are a rarity.
+e: Pünktliche Züge sind leider eine Seltenheit. | Punctual trains are sadly a rarity.
+@ seltsam
+u: Adjective "strange, odd, peculiar".
+e: Er benimmt sich seltsam. | He's behaving oddly.
+e: Was für ein seltsamer Zufall! | What a strange coincidence!
+@ datum
+u: Neuter noun "date (calendar)"; plural Daten. Not a romantic date (that's Verabredung or Date).
+e: Bitte Datum und Unterschrift eintragen. | Please enter the date and your signature.
+e: Das Datum steht oben rechts. | The date is at the top right.
+@ daten
+u: Plural noun "data; dates (plural of Datum)".
+e: Die Daten werden verschlüsselt. | The data is encrypted.
+e: Wir müssen die persönlichen Daten schützen. | We need to protect personal data.
+@ datenschutz
+u: Masculine noun "data protection, privacy".
+e: Aus Gründen des Datenschutzes darf ich nichts sagen. | I can't say anything for data protection reasons.
+e: Lesen Sie unsere Datenschutzerklärung. | Read our privacy policy.
+@ datenbank
+u: Feminine noun "database".
+e: Der Name ist nicht in der Datenbank. | The name isn't in the database.
+e: Wir speichern die Kunden in einer Datenbank. | We store customers in a database.
+@ sechs
+u: Number "six"; die Sechs = the number six; also the worst school grade in Germany.
+e: Er hat eine Sechs in Mathe bekommen. | He got a six (fail) in maths.
+e: Wir sind sechs Personen. | There are six of us.
+@ sechst
+u: Ordinal number "sixth" (takes adjective endings: der sechste, am sechsten).
+e: Heute ist der sechste Mai. | Today is the sixth of May.
+e: Er hat einen sechsten Sinn für Gefahr. | He has a sixth sense for danger.
+@ sechzehn
+u: Number "sixteen" (note: sech-, not sechs-).
+e: Mit sechzehn darf man Bier trinken. | At sixteen you're allowed to drink beer.
+e: Der Bus kommt um sechzehn Uhr. | The bus comes at four pm.
+@ sechzig
+u: Number "sixty" (note: sech-, not sechs-). "Die Sechziger" = the sixties.
+e: Das Lied ist aus den Sechzigern. | The song is from the sixties.
+e: Hier gilt Tempo sechzig. | The speed limit here is sixty.
+@ gering
+u: Adjective "small, low, slight, minor". "Nicht im Geringsten" = not in the least.
+e: Das interessiert mich nicht im Geringsten. | That doesn't interest me in the least.
+e: Er verdient nur ein geringes Gehalt. | He earns only a small salary.
+@ geringfuegig
+u: Adjective/adverb "slight(ly), minor, marginal"; "geringfügige Beschäftigung" = mini-job.
+e: Die Preise sind geringfügig gestiegen. | Prices have risen slightly.
+e: Sie hat eine geringfügige Beschäftigung. | She has a mini-job.
+@ verringern
+u: Inseparable verb "to reduce, to decrease"; sich verringern = to decrease.
+e: Der Abstand hat sich verringert. | The gap has narrowed.
+e: Sport verringert das Risiko. | Exercise reduces the risk.
+@ stueck
+u: Neuter noun "piece, bit; play (theatre); piece of music". After numbers it stays singular: drei Stück. "Am Stück" = in one piece / non-stop.
+e: Die Eier kosten 30 Cent das Stück. | The eggs cost 30 cents each.
+e: Ich habe zehn Stunden am Stück gearbeitet. | I worked ten hours straight.
+@ stueckchen
+u: Neuter diminutive noun "small piece, little bit".
+e: Gehen wir ein Stückchen spazieren. | Let's go for a little walk.
+e: Gib dem Hund ein Stückchen Wurst. | Give the dog a bit of sausage.
+@ theaterstueck
+u: Neuter noun "(stage) play".
+e: Sie hat ein Theaterstück geschrieben. | She wrote a play.
+e: Das Theaterstück dauert drei Stunden. | The play lasts three hours.
+@ kleidungsstueck
+u: Neuter noun "item/piece of clothing, garment".
+e: Ein Mantel ist ein warmes Kleidungsstück. | A coat is a warm garment.
+e: Sie packt nur fünf Kleidungsstücke ein. | She's only packing five items of clothing.
+@ schmuckstueck
+u: Neuter noun "piece of jewellery; gem, jewel (figurative)".
+e: Die Kette ist ihr liebstes Schmuckstück. | The necklace is her favourite piece of jewellery.
+e: Die Altstadt ist ein Schmuckstück. | The old town is a gem.
+@ gegenstueck
+u: Neuter noun "counterpart, opposite number; match".
+e: Der deutsche Minister traf sein französisches Gegenstück. | The German minister met his French counterpart.
+e: Zu dem Schlüssel fehlt das Gegenstück. | The matching piece for the key is missing.
+@ stueckzahl
+u: Feminine noun "number of units, quantity (produced/sold)".
+e: Das Modell wird in hoher Stückzahl produziert. | The model is produced in large quantities.
+e: Die Stückzahlen sind gestiegen. | Unit sales have risen.
+@ treten
+u: Irregular verb (trat, getreten; tritt) "to kick (haben); to step, to tread (sein)".
+e: Er ist mir auf den Fuß getreten. | He stepped on my foot.
+e: Treten Sie bitte zur Seite. | Please step aside.
+@ auftretend
+u: Present participle/adjective "occurring, arising".
+e: Bei auftretenden Fragen rufen Sie uns an. | Call us if any questions arise.
+e: Selten auftretende Nebenwirkungen stehen im Beipackzettel. | Rare side effects are listed in the leaflet.
+@ tritt
+u: Masculine noun "kick; step, footstep; pace".
+e: Ich hörte Tritte auf der Treppe. | I heard footsteps on the stairs.
+e: Er bekam einen Tritt gegen das Bein. | He got a kick in the leg.
+@ zutritt
+u: Masculine noun "access, admission, entry".
+e: Nur Mitarbeiter haben Zutritt. | Only employees have access.
+e: Kinder haben keinen Zutritt zum Casino. | Children aren't admitted to the casino.
+@ betreten
+u: Inseparable irregular verb "to enter, to step onto"; adjective "embarrassed, sheepish".
+e: Er betrat das Zimmer ohne zu klopfen. | He entered the room without knocking.
+e: Alle schwiegen betreten. | Everyone fell into an awkward silence.
+@ eintreten
+u: Separable irregular verb with sein "to enter, to come in; to occur; to join (in + accusative)"; "eintreten für" = to stand up for.
+e: Er tritt für die Rechte der Frauen ein. | He stands up for women's rights.
+e: Der Fall ist nicht eingetreten. | That didn't happen.
+@ eintritt
+u: Masculine noun "admission, entry (fee); joining; onset".
+e: Was kostet der Eintritt? | How much is admission?
+e: Kinder unter sechs haben freien Eintritt. | Children under six get in free.
+@ auftreten
+u: Separable irregular verb with sein "to appear, to perform; to occur; to behave".
+e: Er tritt sehr selbstbewusst auf. | He comes across as very self-confident.
+e: Solche Fehler treten selten auf. | Such errors rarely occur.
+@ auftritt
+u: Masculine noun "appearance, performance; entrance (stage)".
+e: Vor dem Auftritt ist sie nervös. | She's nervous before the performance.
+e: Sein Auftritt im Fernsehen war peinlich. | His TV appearance was embarrassing.
+@ antreten
+u: Separable irregular verb "to take up (job), to start (journey); to compete (gegen = against); to line up (sein)".
+e: Morgen treten wir die Heimreise an. | Tomorrow we set off home.
+e: Deutschland tritt gegen Spanien an. | Germany is playing against Spain.
+@ zuruecktreten
+u: Separable irregular verb with sein "to resign; to step back; to withdraw (from a contract)".
+e: Bitte von der Bahnsteigkante zurücktreten! | Please stand back from the platform edge!
+e: Sie können vom Vertrag zurücktreten. | You can withdraw from the contract.
+@ ruecktritt
+u: Masculine noun "resignation; withdrawal; back-pedal brake".
+e: Die Opposition fordert ihren Rücktritt. | The opposition is calling for her resignation.
+e: Der Rücktritt kam überraschend. | The resignation came as a surprise.
+@ beitreten
+u: Separable irregular verb with sein "to join (+ dative)".
+e: Willst du unserem Club beitreten? | Do you want to join our club?
+e: Polen ist der EU 2004 beigetreten. | Poland joined the EU in 2004.
+@ beitritt
+u: Masculine noun "joining, accession, membership (zu + dative)".
+e: Er erklärte seinen Beitritt zur Partei. | He announced he was joining the party.
+e: Die Türkei verhandelt über einen Beitritt. | Turkey is negotiating accession.
+@ austreten
+u: Separable irregular verb with sein "to leave (organisation); to escape, to leak; to go to the toilet (euphemism)".
+e: Aus dem Tank tritt Öl aus. | Oil is leaking from the tank.
+e: Ich muss mal austreten. | I need to go to the loo.
+@ austritt
+u: Masculine noun "leaving, withdrawal, exit (aus = from); leak".
+e: Er erklärte seinen Austritt aus dem Verein. | He announced he was leaving the club.
+e: Der Austritt von Gas war gefährlich. | The gas leak was dangerous.
+@ vertreten
+u: Inseparable irregular verb "to represent; to stand in for; to hold (an opinion)"; sich den Fuß vertreten = to sprain one's ankle.
+e: Ich vertrete die Meinung, dass das falsch ist. | I hold the view that it's wrong.
+e: Ich habe mir den Fuß vertreten. | I've twisted my ankle.
+@ vertreter
+u: Masculine noun "representative; deputy, substitute; sales rep" (feminine Vertreterin).
+e: Vertreter aller Parteien waren da. | Representatives of all parties were there.
+e: Er ist mein Vertreter während des Urlaubs. | He's my stand-in while I'm on holiday.
+@ vertretung
+u: Feminine noun "substitute, stand-in, deputy; representation; agency".
+e: Ich übernehme die Vertretung für ihn. | I'm standing in for him.
+e: Die deutsche Vertretung in Paris ist die Botschaft. | Germany's mission in Paris is the embassy.
+@ uebertreten
+u: Inseparable irregular verb "to break, to violate (law, rule)"; separable "übertreten" (sein) = to convert (zu = to).
+e: Wer die Regeln übertritt, wird bestraft. | Anyone who breaks the rules will be punished.
+e: Er ist zum Islam übergetreten. | He converted to Islam.
+@ reisen
+u: Regular verb with sein "to travel".
+e: Wir reisen mit dem Zug nach Italien. | We're travelling to Italy by train.
+e: Sie ist viel in der Welt gereist. | She has travelled a lot around the world.
+@ einreisen
+u: Separable verb with sein "to enter (a country)".
+e: Für die USA brauchen Sie eine Erlaubnis, um einzureisen. | You need authorisation to enter the USA.
+e: Sie durfte nicht einreisen. | She wasn't allowed into the country.
+@ einreise
+u: Feminine noun "entry (into a country)".
+e: Ihm wurde die Einreise verweigert. | He was refused entry.
+e: Die Einreise ist ohne Visum möglich. | Entry is possible without a visa.
+@ reise
+u: Feminine noun "journey, trip, travel". "Auf Reisen sein" = to be travelling.
+e: Wir machen eine Reise nach Spanien. | We're going on a trip to Spain.
+e: Wie war die Reise? | How was the trip?
+@ reisende
+u: Masculine/feminine noun declined like an adjective "traveller, passenger" (ein Reisender, die Reisende).
+e: Ein Reisender hat seinen Koffer vergessen. | A traveller has left his suitcase behind.
+e: Reisende nach München steigen bitte um. | Passengers for Munich please change trains.
+@ abreise
+u: Feminine noun "departure".
+e: Vor der Abreise müssen wir packen. | We have to pack before we leave.
+e: Die Abreise ist am Sonntag. | Departure is on Sunday.
+@ anreise
+u: Feminine noun "journey there, arrival".
+e: Die Anreise dauerte acht Stunden. | The journey there took eight hours.
+e: Bei Anreise zahlen Sie die Hälfte. | You pay half on arrival.
+@ anreisen
+u: Separable verb with sein "to arrive, to travel there".
+e: Viele Fans sind aus England angereist. | Many fans travelled over from England.
+e: Bitte reisen Sie mit der Bahn an. | Please come by train.
+@ reisebuero
+u: Neuter noun "travel agency".
+e: Sie arbeitet in einem Reisebüro. | She works in a travel agency.
+e: Das Reisebüro hat uns ein Hotel empfohlen. | The travel agency recommended a hotel to us.
+@ reisepass
+u: Masculine noun "passport".
+e: Mein Reisepass läuft bald ab. | My passport will expire soon.
+e: Für die Reise brauchst du einen gültigen Reisepass. | You need a valid passport for the trip.
+@ region
+u: Feminine noun "region, area".
+e: In der Region gibt es viel Arbeitslosigkeit. | There's high unemployment in the region.
+e: Das Unwetter traf mehrere Regionen. | The storm hit several regions.
+@ regional
+u: Adjective/adverb "regional(ly), local".
+e: Das Wetter ist regional unterschiedlich. | The weather varies from region to region.
+e: Er arbeitet für eine regionale Zeitung. | He works for a regional newspaper.
+@ ueberregional
+u: Adjective "national, supra-regional (beyond one region)".
+e: Die Nachricht ging durch die überregionale Presse. | The news went through the national press.
+e: Das Festival ist überregional bekannt. | The festival is known nationwide.
+@ plan
+u: Masculine noun "plan; map (of a town); timetable". "Nach Plan" = according to plan.
+e: Alles läuft nach Plan. | Everything's going according to plan.
+e: Was hast du für Pläne am Wochenende? | What are your plans for the weekend?
+@ planen
+u: Regular verb "to plan".
+e: Sie planen, nächstes Jahr zu heiraten. | They're planning to get married next year.
+e: Das Fest ist gut geplant. | The party is well planned.
+@ planung
+u: Feminine noun "planning; plan".
+e: Das Projekt ist noch in der Planung. | The project is still in the planning stage.
+e: Gute Planung ist alles. | Good planning is everything.
+@ geplant
+u: Adjective/participle "planned, scheduled".
+e: Die Eröffnung ist für Mai geplant. | The opening is scheduled for May.
+e: Alles lief wie geplant. | Everything went as planned.
+@ zeitplan
+u: Masculine noun "schedule, timetable".
+e: Der Zeitplan ist sehr eng. | The schedule is very tight.
+e: Wir haben den Zeitplan geändert. | We've changed the schedule.
+@ planmaessig
+u: Adjective/adverb "scheduled, according to plan; systematic".
+e: Alles verlief planmäßig. | Everything went according to plan.
+e: Die planmäßige Ankunft ist 14:30 Uhr. | The scheduled arrival is 2:30 pm.
+@ lehrplan
+u: Masculine noun "curriculum, syllabus".
+e: Informatik ist jetzt auf dem Lehrplan. | Computing is now on the curriculum.
+e: Der Lehrplan wird überarbeitet. | The curriculum is being revised.
+@ einplanen
+u: Separable verb "to plan for, to allow for, to factor in".
+e: Plane für die Fahrt zwei Stunden ein. | Allow two hours for the journey.
+e: Das Geld ist schon eingeplant. | The money is already earmarked.
+@ spielplan
+u: Masculine noun "programme (theatre); fixture list (sport)".
+e: Was steht diesen Monat auf dem Spielplan? | What's on this month?
+e: Laut Spielplan spielen wir am Samstag. | According to the fixture list we play on Saturday.
+@ stadtplan
+u: Masculine noun "city map, street map".
+e: Auf dem Stadtplan ist der Bahnhof markiert. | The station is marked on the map.
+e: Heute nutzt man das Handy statt eines Stadtplans. | Today people use their phone instead of a city map.
+@ planet
+u: Masculine n-noun "planet" (den Planeten).
+e: Wir müssen unseren Planeten schützen. | We must protect our planet.
+e: Mars ist der rote Planet. | Mars is the red planet.
+@ leisten
+u: Regular verb "to achieve, to perform, to accomplish"; "sich etwas leisten" = to afford something; "Hilfe leisten" = to give help.
+e: Sie hat viel geleistet. | She's achieved a lot.
+e: Wir leisten uns einen Urlaub. | We're treating ourselves to a holiday.
+@ leistung
+u: Feminine noun "performance, achievement; output, power; service, benefit".
+e: Seine Leistungen in der Schule sind besser geworden. | His school performance has improved.
+e: Der Motor hat eine Leistung von 100 PS. | The engine has an output of 100 horsepower.
+@ leistungsfaehig
+u: Adjective "efficient, powerful, capable, high-performance".
+e: Die Wirtschaft ist sehr leistungsfähig. | The economy is very productive.
+e: Im Alter ist man weniger leistungsfähig. | You're less fit when you're older.
+@ leistungsfaehigkeit
+u: Feminine noun "performance, capability, efficiency, capacity".
+e: Schlafmangel senkt die Leistungsfähigkeit. | Lack of sleep reduces performance.
+e: Die Leistungsfähigkeit des Akkus lässt nach. | The battery's capacity is declining.
+@ dienstleistung
+u: Feminine noun "service (economic)".
+e: Der Dienstleistungssektor wächst. | The service sector is growing.
+e: Die Firma verkauft Dienstleistungen, keine Waren. | The company sells services, not goods.
+@ dienstleister
+u: Masculine noun "service provider".
+e: Wir suchen einen neuen Dienstleister für die Reinigung. | We're looking for a new cleaning service provider.
+e: Der Dienstleister hat den Vertrag gekündigt. | The service provider terminated the contract.
+@ sozialleistung
+u: Feminine noun "social benefit, welfare benefit" (often plural).
+e: Die Regierung kürzt die Sozialleistungen. | The government is cutting social benefits.
+e: Wer hat Anspruch auf Sozialleistungen? | Who is entitled to social benefits?
+@ gewaehrleistung
+u: Feminine noun "warranty, guarantee (statutory)".
+e: Die Reparatur fällt unter die Gewährleistung. | The repair is covered by the warranty.
+e: Für gebrauchte Waren gibt es keine Gewährleistung. | There's no warranty on used goods.
+@ hilfeleistung
+u: Feminine noun "assistance, help, aid (given)".
+e: Er wurde für seine Hilfeleistung gelobt. | He was praised for the help he gave.
+e: Die Hilfeleistung für die Opfer läuft an. | Aid for the victims is getting under way.
+@ loesen
+u: Regular verb "to solve; to loosen, to undo; to buy (a ticket)"; sich lösen = to come loose; to dissolve.
+e: Lösen Sie die Fahrkarte am Automaten. | Buy your ticket from the machine.
+e: Die Schraube hat sich gelöst. | The screw has come loose.
+@ loesung
+u: Feminine noun "solution, answer; (chemical) solution".
+e: Die Lösung steht hinten im Buch. | The answer is at the back of the book.
+e: Das ist keine Lösung. | That's no solution.
+@ aufloesen
+u: Separable verb "to dissolve; to break up, to disband; to solve (riddle)"; sich auflösen = to dissolve.
+e: Die Band hat sich aufgelöst. | The band has broken up.
+e: Er löste das Rätsel auf. | He solved the riddle.
+@ aufloesung
+u: Feminine noun "resolution (image); dissolution, break-up; solution (puzzle)".
+e: Die Auflösung des Rätsels steht auf Seite 20. | The solution to the puzzle is on page 20.
+e: Die Auflösung des Parlaments wurde beschlossen. | The dissolution of parliament was decided.
+@ abloesen
+u: Separable verb "to relieve, to take over from; to replace; to peel off, to remove".
+e: Der Euro löste die D-Mark ab. | The euro replaced the Deutschmark.
+e: Er löst das Etikett ab. | He peels off the label.
+@ abloesung
+u: Feminine noun "relief (person taking over); replacement; transfer fee (football)".
+e: Der Verein zahlte eine hohe Ablösung. | The club paid a high transfer fee.
+e: Die Ablösung der Regierung kam schnell. | The government was soon replaced.
+@ erloesen
+u: Inseparable verb "to release, to deliver, to redeem (from suffering)".
+e: Der Tod erlöste ihn von seinen Schmerzen. | Death released him from his pain.
+e: Erlöse uns von dem Bösen. | Deliver us from evil.
+@ erloesung
+u: Feminine noun "relief, release; salvation, redemption".
+e: Der Regen war eine Erlösung nach der Hitze. | The rain was a relief after the heat.
+e: Die Menschen hoffen auf Erlösung. | People hope for salvation.
+@ ausloesen
+u: Separable verb "to trigger, to set off, to cause; to release (shutter)".
+e: Die Rede löste eine Debatte aus. | The speech triggered a debate.
+e: Das Erdbeben löste einen Tsunami aus. | The earthquake set off a tsunami.
+@ ausloeser
+u: Masculine noun "trigger, cause; shutter release (camera)".
+e: Der Auslöser des Streits war eine Kleinigkeit. | The fight was triggered by a trifle.
+e: Drück auf den Auslöser! | Press the shutter button!
+@ wenden
+u: Verb "to turn (over), to turn round (car)"; "sich wenden an" + accusative = to turn to, to contact. Mixed forms wandte/gewandt in the sense "turn to".
+e: Hier kann man nicht wenden. | You can't turn round here.
+e: An wen kann ich mich wenden? | Who can I turn to?
+@ zuwendung
+u: Feminine noun "attention, affection, care; grant, allowance".
+e: Der Verein bekommt staatliche Zuwendungen. | The club receives state grants.
+e: Alte Menschen brauchen Zuwendung. | Old people need attention.
+@ zuwenden
+u: Separable verb "to turn towards"; sich zuwenden + dative = to turn to, to devote oneself to.
+e: Wir wenden uns jetzt dem nächsten Thema zu. | Let's turn now to the next topic.
+e: Er wandte ihr das Gesicht zu. | He turned his face towards her.
+@ verwenden
+u: Inseparable verb "to use, to employ" (more formal than benutzen).
+e: Verwenden Sie nur frische Zutaten. | Use only fresh ingredients.
+e: Das Wort wird selten verwendet. | The word is rarely used.
+@ verwendung
+u: Feminine noun "use, application".
+e: Hast du dafür Verwendung? | Can you use it?
+e: Die Verwendung von Plastik soll sinken. | The use of plastic is to be reduced.
+@ anwenden
+u: Separable verb "to apply, to use (a method, rule, force)".
+e: Die Polizei musste Gewalt anwenden. | The police had to use force.
+e: Die Salbe zweimal täglich anwenden. | Apply the ointment twice a day.
+@ anwendung
+u: Feminine noun "application, use; app (software)".
+e: Die Regel findet hier keine Anwendung. | The rule doesn't apply here.
+e: Vor der Anwendung den Arzt fragen. | Consult a doctor before use.
+@ wende
+u: Feminine noun "turn, turning point"; "die Wende" = the fall of the Berlin Wall and German reunification (1989/90).
+e: Vor der Wende lebte sie in der DDR. | Before reunification she lived in East Germany.
+e: Das Spiel nahm eine überraschende Wende. | The match took a surprising turn.
+@ wendung
+u: Feminine noun "turn, twist; expression, idiom (Redewendung)".
+e: Das ist eine typisch deutsche Redewendung. | That's a typically German expression.
+e: Die Sache nahm eine positive Wendung. | Things took a turn for the better.
+@ aufwenden
+u: Separable verb "to spend, to expend (time, money, effort)" (formal).
+e: Die Stadt hat viel Geld für das Stadion aufgewendet. | The city spent a lot of money on the stadium.
+e: Er musste all seine Kraft aufwenden. | He had to use all his strength.
+@ aufwand
+u: Masculine noun "effort, expense, outlay".
+e: Mit wenig Aufwand kann man viel erreichen. | You can achieve a lot with little effort.
+e: Der Aufwand war enorm. | The effort was enormous.
+@ aufwendig
+u: Adjective "elaborate, costly, time-consuming" (also spelled aufwändig).
+e: Das Kleid ist aufwendig bestickt. | The dress is elaborately embroidered.
+e: Die Herstellung ist sehr aufwendig. | Production is very costly.
+@ einwenden
+u: Separable verb "to object (gegen = to)".
+e: Was hast du dagegen einzuwenden? | What objection do you have?
+e: Er wandte ein, dass es zu teuer sei. | He objected that it was too expensive.
+@ einwand
+u: Masculine noun "objection".
+e: Gibt es Einwände? | Any objections?
+e: Ihr Einwand ist berechtigt. | Your objection is justified.
+@ abwenden
+u: Separable verb "to avert, to prevent; to turn away"; sich abwenden = to turn away.
+e: Sie wandte sich enttäuscht ab. | She turned away, disappointed.
+e: Die Gefahr ist noch nicht abgewendet. | The danger hasn't been averted yet.
+@ praesident
+u: Masculine n-noun "president" (den Präsidenten).
+e: Sie hat dem Präsidenten die Hand gegeben. | She shook hands with the president.
+e: Er wurde zum Präsidenten gewählt. | He was elected president.
+@ praesidium
+u: Neuter noun "presidium, executive committee; police headquarters (Polizeipräsidium)".
+e: Das Präsidium des Vereins tagt heute. | The club's executive committee meets today.
+e: Der Verdächtige sitzt im Polizeipräsidium. | The suspect is at police headquarters.
+@ praesidentin
+u: Feminine noun "(female) president".
+e: Sie ist die erste Präsidentin des Landes. | She's the country's first female president.
+e: Die Präsidentin der Uni hält eine Rede. | The university president is giving a speech.
+@ ministerpraesident
+u: Masculine n-noun "minister-president (head of a German federal state); prime minister".
+e: Die Ministerpräsidentin von NRW gab ein Interview. | The Premier of North Rhine-Westphalia gave an interview.
+e: Der israelische Ministerpräsident reist nach Berlin. | The Israeli prime minister is travelling to Berlin.
+@ bundespraesident
+u: Masculine n-noun "Federal President (German head of state)".
+e: Der Bundespräsident hat vor allem repräsentative Aufgaben. | The Federal President has mainly ceremonial duties.
+e: Die Rede des Bundespräsidenten war bewegend. | The President's speech was moving.
+@ vizepraesident
+u: Masculine n-noun "vice president".
+e: Sie wurde zur Vizepräsidentin gewählt. | She was elected vice president.
+e: Der Vizepräsident übernimmt die Geschäfte. | The vice president takes over.
+@ praesidentschaft
+u: Feminine noun "presidency".
+e: Deutschland hat die EU-Präsidentschaft übernommen. | Germany has taken over the EU presidency.
+e: Seine Präsidentschaft endet im Januar. | His presidency ends in January.
+@ praesidentschaftswahl
+u: Feminine noun "presidential election".
+e: Wer gewinnt die Präsidentschaftswahl? | Who will win the presidential election?
+e: Die Präsidentschaftswahl in Frankreich findet alle fünf Jahre statt. | The French presidential election takes place every five years.
+@ privat
+u: Adjective/adverb "private(ly), personal".
+e: Darf ich Sie privat etwas fragen? | May I ask you something personal?
+e: Er ist privat versichert. | He has private health insurance.
+@ privatsphaere
+u: Feminine noun "privacy, private sphere".
+e: Soziale Netzwerke bedrohen die Privatsphäre. | Social networks threaten privacy.
+e: Stars haben wenig Privatsphäre. | Stars have little privacy.
+@ privatisierung
+u: Feminine noun "privatisation".
+e: Die Gewerkschaft ist gegen die Privatisierung. | The union is against privatisation.
+e: Nach der Privatisierung stiegen die Preise. | After privatisation prices rose.
+@ privatschule
+u: Feminine noun "private school".
+e: Privatschulen kosten Schulgeld. | Private schools charge fees.
+e: Er war auf einer Privatschule in England. | He went to a private school in England.
+@ kunst
+u: Feminine noun "art; skill, knack"; plural Künste. "Das ist keine Kunst" = that's easy.
+e: Das ist keine Kunst! | There's nothing to it!
+e: Sie studiert Kunst in Berlin. | She studies art in Berlin.
+@ kuenstler
+u: Masculine noun "artist; performer".
+e: Die Künstler treten heute Abend auf. | The performers are on tonight.
+e: Er lebt als freier Künstler. | He lives as a freelance artist.
+@ kuenstlerin
+u: Feminine noun "(female) artist".
+e: Sie ist eine vielseitige Künstlerin. | She's a versatile artist.
+e: Die Künstlerin malt mit Öl. | The artist paints in oils.
+@ kuenstlerisch
+u: Adjective/adverb "artistic(ally)".
+e: Der Film hat einen hohen künstlerischen Wert. | The film has great artistic value.
+e: Sie hat die künstlerische Leitung. | She's the artistic director.
+@ kuenstlich
+u: Adjective "artificial, synthetic; fake". "Sich künstlich aufregen" = to get worked up over nothing.
+e: Er wird künstlich ernährt. | He's being fed artificially.
+e: Reg dich nicht künstlich auf! | Don't make such a fuss!
+@ kuenstliche-intelligenz
+u: Noun phrase (feminine) "artificial intelligence, AI" (abbreviation KI). The adjective declines: der künstlichen Intelligenz.
+e: Viele Firmen setzen auf künstliche Intelligenz. | Many companies are betting on AI.
+e: Die Risiken der künstlichen Intelligenz werden diskutiert. | The risks of artificial intelligence are being debated.
+@ kunstwerk
+u: Neuter noun "work of art".
+e: Im Museum hängen viele Kunstwerke. | Many works of art hang in the museum.
+e: Die Torte ist ein echtes Kunstwerk. | The cake is a real work of art.
+@ kunststoff
+u: Masculine noun "plastic, synthetic material".
+e: Kunststoff zerfällt sehr langsam. | Plastic breaks down very slowly.
+e: Die Stühle sind aus Kunststoff. | The chairs are made of plastic.
+@ kunstvoll
+u: Adjective/adverb "artistic, ornate, elaborate(ly)".
+e: Die Decke ist kunstvoll bemalt. | The ceiling is ornately painted.
+e: Ein kunstvoller Garten umgibt das Schloss. | An elaborate garden surrounds the castle.
+@ kunsthalle
+u: Feminine noun "art gallery, exhibition hall (for temporary exhibitions)".
+e: Die Kunsthalle Hamburg ist sehr bekannt. | Hamburg's Kunsthalle is very well known.
+e: Wir treffen uns vor der Kunsthalle. | We'll meet in front of the art gallery.
+@ kraft
+u: Feminine noun "strength, power, force"; plural Kräfte. "In Kraft treten" = to come into force.
+e: Das Gesetz tritt im Januar in Kraft. | The law comes into force in January.
+e: Er hat viel Kraft in den Armen. | He has a lot of strength in his arms.
+@ windkraft
+u: Feminine noun "wind power".
+e: Im Norden wird viel Windkraft genutzt. | A lot of wind power is used in the north.
+e: Die Windkraft liefert ein Drittel des Stroms. | Wind power supplies a third of the electricity.
+@ atomkraft
+u: Feminine noun "nuclear power". "Atomkraft? Nein danke!" = famous anti-nuclear slogan.
+e: Viele protestierten gegen Atomkraft. | Many people protested against nuclear power.
+e: Atomkraft? Nein danke! | Nuclear power? No thanks!
+@ kraeftig
+u: Adjective/adverb "strong, powerful, hearty, vigorous".
+e: Es hat kräftig geregnet. | It rained heavily.
+e: Ich brauche ein kräftiges Frühstück. | I need a hearty breakfast.
+@ fachkraft
+u: Feminine noun "skilled worker, specialist, qualified employee"; plural Fachkräfte. "Fachkräftemangel" = skills shortage.
+e: In der Pflege fehlen Fachkräfte. | There's a shortage of skilled workers in care.
+e: Er ist eine Fachkraft für IT. | He's an IT specialist.
+@ kraftwerk
+u: Neuter noun "power station, power plant".
+e: Das Kraftwerk produziert Strom für 100.000 Haushalte. | The power station produces electricity for 100,000 homes.
+e: Die alten Kohlekraftwerke werden geschlossen. | The old coal-fired power stations are being closed.
+@ arbeitskraft
+u: Feminine noun "worker; workforce, manpower; capacity for work".
+e: Die Firma sucht billige Arbeitskräfte. | The company is looking for cheap labour.
+e: Er bringt seine ganze Arbeitskraft ein. | He puts all his energy into his work.
+@ streitkraefte
+u: Plural noun "armed forces".
+e: Die Streitkräfte wurden verstärkt. | The armed forces were strengthened.
+e: Er ist Oberbefehlshaber der Streitkräfte. | He's commander-in-chief of the armed forces.
+@ fuehrungskraft
+u: Feminine noun "manager, executive, leader".
+e: Führungskräfte tragen viel Verantwortung. | Managers carry a lot of responsibility.
+e: Die Firma sucht neue Führungskräfte. | The company is looking for new executives.
+@ lehrkraft
+u: Feminine noun "teacher (official/gender-neutral term)".
+e: Die Lehrkraft muss die Eltern informieren. | The teacher has to inform the parents.
+e: Jede Lehrkraft hat zwanzig Schüler. | Each teacher has twenty pupils.
+@ bekraeftigen
+u: Inseparable verb "to confirm, to reaffirm, to reinforce".
+e: Die Regierung bekräftigt ihre Position. | The government reaffirms its position.
+e: Das bekräftigt meinen Verdacht. | That confirms my suspicion.
+@ kraftvoll
+u: Adjective/adverb "powerful, vigorous".
+e: Er schoss kraftvoll aufs Tor. | He shot powerfully at goal.
+e: Das Auto hat einen kraftvollen Motor. | The car has a powerful engine.
+@ rechtskraeftig
+u: Adjective "final, legally binding (of a court decision)".
+e: Er ist rechtskräftig verurteilt. | He has been finally convicted.
+e: Die Scheidung ist noch nicht rechtskräftig. | The divorce isn't final yet.
+@ kraftfahrzeug
+u: Neuter noun "motor vehicle" (official term; abbreviation Kfz).
+e: Für jedes Kraftfahrzeug zahlt man Steuern. | You pay tax on every motor vehicle.
+e: Die Kfz-Werkstatt ist um die Ecke. | The car repair shop is round the corner.
+@ funktionieren
+u: Regular verb "to work, to function".
+e: Wie funktioniert das? | How does that work?
+e: Unser Plan hat funktioniert. | Our plan worked.
+@ funktion
+u: Feminine noun "function, role; office, position".
+e: Die Kamera hat eine Nachtfunktion. | The camera has a night mode.
+e: In seiner Funktion als Bürgermeister sprach er. | He spoke in his capacity as mayor.
+@ funktionaer
+u: Masculine noun "official, functionary (of a party, union, sports federation)".
+e: Die Funktionäre der FIFA wurden verhaftet. | The FIFA officials were arrested.
+e: Sie ist Gewerkschaftsfunktionärin. | She's a union official.
+@ funktional
+u: Adjective/adverb "functional, practical".
+e: Das Design ist funktional. | The design is functional.
+e: Die Küche ist funktional eingerichtet. | The kitchen is practically furnished.
+@ funktionalitaet
+u: Feminine noun "functionality".
+e: Die Funktionalität des Geräts ist eingeschränkt. | The device's functionality is limited.
+e: Wir testen die Funktionalität der Software. | We're testing the software's functionality.
+@ funktionsweise
+u: Feminine noun "mode of operation, how something works".
+e: Die Funktionsweise ist einfach erklärt. | How it works is easy to explain.
+e: Die Funktionsweise des Gehirns ist komplex. | The way the brain works is complex.
+@ technik
+u: Feminine noun "technology, engineering; technique".
+e: Er hat eine gute Technik beim Schwimmen. | He has a good swimming technique.
+e: Moderne Technik macht das Leben leichter. | Modern technology makes life easier.
+@ technisch
+u: Adjective/adverb "technical(ly), technological".
+e: Technisch ist das kein Problem. | Technically that's no problem.
+e: Sie studiert an einer Technischen Universität. | She studies at a technical university.
+@ techniker
+u: Masculine noun "technician, engineer" (feminine Technikerin).
+e: Ein Techniker repariert die Heizung. | A technician is repairing the heating.
+e: Sie arbeitet als Technikerin beim Fernsehen. | She works as a technician in television.
+@ technologie
+u: Feminine noun "technology".
+e: Deutschland ist führend in der Umwelttechnologie. | Germany is a leader in environmental technology.
+e: Die Technologie ist noch neu. | The technology is still new.
+@ technologisch
+u: Adjective/adverb "technological(ly)".
+e: Das Land ist technologisch weit entwickelt. | The country is technologically advanced.
+e: Der technologische Wandel ist schnell. | Technological change is rapid.
+@ elektrotechnik
+u: Feminine noun "electrical engineering".
+e: Elektrotechnik ist ein schwieriges Studium. | Electrical engineering is a difficult degree.
+e: Er arbeitet in der Elektrotechnik. | He works in electrical engineering.
+@ gentechnik
+u: Feminine noun "genetic engineering".
+e: Die Lebensmittel sind ohne Gentechnik. | The food is GM-free.
+e: Gentechnik ist ein umstrittenes Thema. | Genetic engineering is a controversial topic.
+@ programm
+u: Neuter noun "programme, schedule; (computer) program; TV channel".
+e: Was steht heute auf dem Programm? | What's on the agenda today?
+e: Das Programm stürzt ständig ab. | The program keeps crashing.
+@ programmieren
+u: Regular verb "to program; to programme (a device)".
+e: Er kann in Python programmieren. | He can program in Python.
+e: Ich habe den Wecker auf sechs Uhr programmiert. | I've set the alarm for six.
+@ programmierer
+u: Masculine noun "programmer" (feminine Programmiererin).
+e: Programmierer verdienen gut. | Programmers earn well.
+e: Sie ist Programmiererin bei einer Bank. | She's a programmer at a bank.
+@ programmierung
+u: Feminine noun "programming".
+e: Die Programmierung der Webseite ist fertig. | The programming of the website is finished.
+e: Er macht einen Kurs in Programmierung. | He's doing a programming course.
+@ programmiersprache
+u: Feminine noun "programming language".
+e: Python ist eine beliebte Programmiersprache. | Python is a popular programming language.
+e: Er kann fünf Programmiersprachen. | He knows five programming languages.
+@ wahlprogramm
+u: Neuter noun "election manifesto, party platform".
+e: Im Wahlprogramm stehen Steuersenkungen. | The manifesto promises tax cuts.
+e: Hast du die Wahlprogramme gelesen? | Have you read the manifestos?
+@ mitte
+u: Feminine noun "middle, centre". "Mitte Mai" = in mid-May; "Mitte dreißig" = in one's mid-thirties.
+e: Wir fahren Mitte Juli in Urlaub. | We're going on holiday in mid-July.
+e: Er ist Mitte vierzig. | He's in his mid-forties.
+@ mitten
+u: Adverb "in the middle of" (usually with in, auf, durch): mitten in der Nacht = in the middle of the night.
+e: Er rief mitten in der Nacht an. | He called in the middle of the night.
+e: Der Ball landete mitten auf der Straße. | The ball landed in the middle of the road.
+@ mittler
+u: Adjective (attributive) "middle, central; average, medium". "Der Mittlere Osten" = the Middle East.
+e: Er wohnt im mittleren Haus. | He lives in the middle house.
+e: Sie hat einen mittleren Schulabschluss. | She has an intermediate school-leaving certificate.
+@ inmitten
+u: Preposition with the genitive (or von + dative) "in the middle of, amid".
+e: Inmitten der Menge stand sie. | She stood in the middle of the crowd.
+e: Die Kirche steht inmitten des Dorfes. | The church stands in the middle of the village.
+@ mittelpunkt
+u: Masculine noun "centre, focal point".
+e: Der Kunde steht im Mittelpunkt. | The customer is the focus.
+e: Der Marktplatz ist der Mittelpunkt der Stadt. | The market square is the centre of the town.
+@ mittelmeer
+u: Neuter noun "Mediterranean (Sea)".
+e: Im Sommer fahren wir ans Mittelmeer. | In summer we go to the Mediterranean.
+e: Das Mittelmeer ist sehr warm. | The Mediterranean is very warm.
+@ mittelstand
+u: Masculine noun "small and medium-sized businesses (SMEs); middle class".
+e: Der Mittelstand leidet unter der Bürokratie. | Small businesses are suffering from red tape.
+e: Die Steuer trifft vor allem den Mittelstand. | The tax mainly hits the middle class.
+@ mittelstaendisch
+u: Adjective "medium-sized (business)".
+e: Viele mittelständische Firmen sind Familienbetriebe. | Many medium-sized companies are family businesses.
+e: Sie arbeitet bei einem mittelständischen Betrieb. | She works for a medium-sized company.
+@ mittel
+u: Neuter noun "means, way; remedy, medicine; agent". "Mittel zum Zweck" = means to an end.
+e: Das ist ein gutes Mittel gegen Husten. | That's a good cough remedy.
+e: Für ihn ist Geld nur Mittel zum Zweck. | For him money is just a means to an end.
+@ mittel-noun
+u: Plural noun "funds, means, resources".
+e: Die Stadt hat keine Mittel für neue Schulen. | The city has no funds for new schools.
+e: Er lebt über seine Mittel. | He lives beyond his means.
+@ unmittelbar
+u: Adjective/adverb "immediate(ly), direct(ly)".
+e: Unmittelbar danach klingelte das Telefon. | Immediately afterwards the phone rang.
+e: Es besteht keine unmittelbare Gefahr. | There's no immediate danger.
+@ vermitteln
+u: Inseparable verb "to mediate; to arrange, to find (a job, flat); to convey (knowledge, an impression)".
+e: Die Agentur hat mir eine Wohnung vermittelt. | The agency found me a flat.
+e: Der Lehrer vermittelt Wissen. | The teacher imparts knowledge.
+@ vermittlung
+u: Feminine noun "mediation; placement, arrangement; switchboard; imparting".
+e: Durch Vermittlung eines Freundes fand er die Stelle. | He found the job through a friend.
+e: Die Vermittlung von Wissen ist ihr Ziel. | Their aim is to impart knowledge.
+@ ermitteln
+u: Inseparable verb "to investigate (gegen = against); to determine, to establish".
+e: Der Gewinner wird per Los ermittelt. | The winner is determined by lottery.
+e: Die Staatsanwaltschaft ermittelt. | The public prosecutor is investigating.
+@ ermittlung
+u: Feminine noun "investigation (usually plural: Ermittlungen); determination".
+e: Die Polizei hat die Ermittlungen eingestellt. | The police have dropped the investigation.
+e: Die Ermittlung der Kosten ist schwierig. | Determining the costs is difficult.
+@ ermittler
+u: Masculine noun "investigator, detective" (feminine Ermittlerin).
+e: Die Ermittler haben eine neue Spur. | The investigators have a new lead.
+e: Sie ist verdeckte Ermittlerin. | She's an undercover investigator.
+@ verkehrsmittel
+u: Neuter noun "means of transport". "Öffentliche Verkehrsmittel" = public transport.
+e: Das Fahrrad ist mein liebstes Verkehrsmittel. | The bike is my favourite way to get around.
+e: Mit öffentlichen Verkehrsmitteln dauert es länger. | It takes longer by public transport.
+@ arzneimittel
+u: Neuter noun "medicine, drug, medication" (formal; = Medikament).
+e: Arzneimittel für Kinder unzugänglich aufbewahren. | Keep medicines out of the reach of children.
+e: Das Arzneimittel hat Nebenwirkungen. | The medication has side effects.
+@ kreis
+u: Masculine noun "circle; district (administrative unit); group (of people)". "Im Kreis der Familie" = with the family.
+e: Er feiert im Kreis der Familie. | He's celebrating with his family.
+e: Wir drehen uns im Kreis. | We're going round in circles.
+@ kreisen
+u: Regular verb "to circle, to revolve (um = around)".
+e: Die Erde kreist um die Sonne. | The Earth revolves around the sun.
+e: Seine Gedanken kreisen nur um Geld. | His thoughts revolve only around money.
+@ umkreis
+u: Masculine noun "vicinity, radius, surrounding area".
+e: Im Umkreis gibt es viele Restaurants. | There are lots of restaurants in the vicinity.
+e: Die Polizei sucht im Umkreis von 10 Kilometern. | The police are searching within a 10 km radius.
+@ kreislauf
+u: Masculine noun "circulation (blood); cycle".
+e: Wasser bewegt sich in einem Kreislauf. | Water moves in a cycle.
+e: Sport bringt den Kreislauf in Schwung. | Exercise gets your circulation going.
+@ arbeitskreis
+u: Masculine noun "working group, study group".
+e: Sie leitet den Arbeitskreis Umwelt. | She chairs the environmental working group.
+e: Ein Arbeitskreis soll Vorschläge machen. | A working group is to make proposals.
+@ kreisverkehr
+u: Masculine noun "roundabout, traffic circle".
+e: Im Kreisverkehr hat man Vorfahrt. | You have right of way on the roundabout.
+e: Nehmen Sie die zweite Ausfahrt im Kreisverkehr. | Take the second exit at the roundabout.
+@ links
+u: Adverb "(on the) left, to the left; left-wing". "Links liegen lassen" = to ignore.
+e: Die Bank ist links neben der Post. | The bank is to the left of the post office.
+e: Sie hat mich einfach links liegen lassen. | She just ignored me.
+@ link
+u: Adjective (attributive only) "left; left-wing": der linke Fuß, die linke Seite. "Mit dem linken Fuß aufstehen" = to get out of bed on the wrong side.
+e: Er schreibt mit der linken Hand. | He writes with his left hand.
+e: Heute bin ich mit dem linken Fuß aufgestanden. | I got out of bed on the wrong side today.
+@ linke
+u: Feminine noun declined like an adjective "left hand; the left (politics)"; "Die Linke" = name of a German party.
+e: Er nahm das Glas in die Linke. | He took the glass in his left hand.
+e: Die politische Linke ist gespalten. | The political left is divided.
+@ linksherum
+u: Adverb "anticlockwise, to the left; inside out (clothes)".
+e: Du hast den Pullover linksherum an. | You've got your jumper on inside out.
+e: Die Schraube dreht man linksherum auf. | You turn the screw anticlockwise to loosen it.
+@ linkshaender
+u: Masculine noun "left-hander, left-handed person" (feminine Linkshänderin).
+e: Für Linkshänder gibt es spezielle Scheren. | There are special scissors for left-handers.
+e: Sie ist Linkshänderin. | She's left-handed.
+@ link-noun
+u: Masculine noun "link (internet)"; plural Links.
+e: Klick auf den Link unten. | Click the link below.
+e: Der Link funktioniert nicht. | The link doesn't work.

@@ -1,0 +1,729 @@
+# Day 26 usage notes
+@ patient
+u: Masculine n-noun "patient" (den Patienten). Not an adjective: "patient" in English is geduldig.
+e: Die Ärztin untersucht den Patienten. | The doctor examines the patient.
+e: Der Patient darf nach Hause. | The patient can go home.
+@ patientin
+u: Feminine noun "(female) patient".
+e: Die Patientin wird operiert. | The patient is having an operation.
+e: Die Patientin liegt auf Station 3. | The patient is on ward 3.
+@ ordnung
+u: Feminine noun "order, tidiness; system". "In Ordnung" = OK, all right; "Ordnung muss sein" = there must be order.
+e: Das geht in Ordnung. | That's fine.
+e: Ordnung muss sein! | Everything in its place!
+@ ordnen
+u: Regular verb "to arrange, to sort, to put in order".
+e: Die Bücher sind nach Farben geordnet. | The books are arranged by colour.
+e: Ich muss meine Gedanken ordnen. | I need to sort out my thoughts.
+@ unterordnen
+u: Separable verb "to subordinate"; sich unterordnen = to submit, to accept a subordinate role.
+e: Er muss sich dem Team unterordnen. | He has to put the team first.
+e: Persönliche Wünsche werden dem Projekt untergeordnet. | Personal wishes take second place to the project.
+@ ordentlich
+u: Adjective/adverb "tidy, orderly; proper, decent; (colloquial) really, a lot".
+e: Wir haben ordentlich gefeiert. | We had a real party.
+e: Er hat eine ordentliche Arbeit. | He has a decent job.
+@ unordentlich
+u: Adjective "untidy, messy".
+e: Seine Schrift ist sehr unordentlich. | His handwriting is very messy.
+e: Sie ist ein unordentlicher Mensch. | She's an untidy person.
+@ ordner
+u: Masculine noun "file, folder, binder; steward (at events)".
+e: Speicher die Datei im Ordner „Fotos“. | Save the file in the "Photos" folder.
+e: Ordner kontrollieren die Fans am Eingang. | Stewards check the fans at the entrance.
+@ unordnung
+u: Feminine noun "untidiness, mess, disorder". "In Unordnung bringen" = to mess up.
+e: Im Büro herrscht totale Unordnung. | The office is a complete mess.
+e: Der Wind hat meine Haare in Unordnung gebracht. | The wind messed up my hair.
+@ anordnen
+u: Separable verb "to order, to decree; to arrange".
+e: Die Stühle sind im Kreis angeordnet. | The chairs are arranged in a circle.
+e: Die Regierung ordnete Neuwahlen an. | The government ordered new elections.
+@ anordnung
+u: Feminine noun "order, instruction; arrangement".
+e: Die Anordnung der Möbel ist praktisch. | The arrangement of the furniture is practical.
+e: Er handelte gegen die Anordnung. | He acted against orders.
+@ zuordnen
+u: Separable verb "to assign, to classify, to match (+ dative = to)".
+e: Ich kann die Stimme nicht zuordnen. | I can't place the voice.
+e: Jedem Kind wird ein Betreuer zugeordnet. | Each child is assigned a carer.
+@ zuordnung
+u: Feminine noun "assignment, allocation, classification".
+e: Die Zuordnung der Kosten ist schwierig. | Allocating the costs is difficult.
+e: Die Zuordnung der Schüler zu den Klassen ist fertig. | The pupils have been assigned to classes.
+@ einordnen
+u: Separable verb "to classify, to place, to put in context; to file"; sich einordnen = to get in lane; to fit in.
+e: Wie würdest du das historisch einordnen? | How would you put that in historical context?
+e: Er kann sich nicht in die Gruppe einordnen. | He can't fit into the group.
+@ verordnen
+u: Inseparable verb "to prescribe (medical); to decree".
+e: Die Ärztin verordnete eine Physiotherapie. | The doctor prescribed physiotherapy.
+e: Die Regierung verordnete Sparmaßnahmen. | The government decreed austerity measures.
+@ verordnung
+u: Feminine noun "regulation, decree, ordinance; prescription".
+e: Laut Verordnung ist das Rauchen hier verboten. | Under the regulations smoking is banned here.
+e: Die EU hat eine Verordnung zum Datenschutz erlassen. | The EU has passed a data protection regulation.
+@ abgeordnete
+u: Masculine noun declined like an adjective "member of parliament, deputy" (ein Abgeordneter).
+e: Der Bundestag hat über 700 Abgeordnete. | The Bundestag has over 700 MPs.
+e: Ein Abgeordneter der Grünen hielt eine Rede. | A Green MP gave a speech.
+@ abgeordnete-noun
+u: Feminine noun declined like an adjective "(female) member of parliament" (eine Abgeordnete).
+e: Sie ist Abgeordnete im Landtag. | She's a member of the state parliament.
+e: Die Abgeordnete aus Hamburg trat zurück. | The MP from Hamburg resigned.
+@ untergeordnet
+u: Adjective "subordinate, secondary, minor".
+e: Geld ist für sie von untergeordneter Bedeutung. | Money is of secondary importance to her.
+e: Er arbeitet in einer untergeordneten Position. | He works in a junior position.
+@ ordnungsgemaess
+u: Adjective/adverb "proper(ly), in due form, in accordance with the rules".
+e: Der Müll muss ordnungsgemäß entsorgt werden. | The rubbish must be disposed of properly.
+e: Die Wahl verlief ordnungsgemäß. | The election was conducted properly.
+@ springen
+u: Irregular verb with sein (sprang, gesprungen) "to jump, to leap; to crack (glass)".
+e: Sie ist ins Wasser gesprungen. | She jumped into the water.
+e: Die Ampel springt auf Rot. | The lights change to red.
+@ entspringen
+u: Inseparable irregular verb with sein "to rise, to have its source (river); to spring from, to arise from".
+e: Die Donau entspringt im Schwarzwald. | The Danube rises in the Black Forest.
+e: Die Idee entsprang einem Zufall. | The idea arose by chance.
+@ sprung
+u: Masculine noun "jump, leap; crack". "Auf einen Sprung vorbeikommen" = to pop in.
+e: Komm doch auf einen Sprung vorbei! | Pop round for a bit!
+e: Das Glas hat einen Sprung. | The glass has a crack.
+@ ursprung
+u: Masculine noun "origin, source".
+e: Der Ursprung des Virus ist unklar. | The origin of the virus is unclear.
+e: Der Käse hat seinen Ursprung in Holland. | The cheese originates from Holland.
+@ urspruenglich
+u: Adjective/adverb "original(ly), initially; natural, unspoilt".
+e: Der ursprüngliche Plan war besser. | The original plan was better.
+e: Die Landschaft ist noch sehr ursprünglich. | The landscape is still very unspoilt.
+@ einspringen
+u: Separable irregular verb with sein "to stand in, to step in (für = for)".
+e: Eine Kollegin ist für mich eingesprungen. | A colleague stood in for me.
+e: Die Stadt springt mit Geld ein. | The city is stepping in with money.
+@ ueberspringen
+u: Inseparable irregular verb "to skip, to jump over, to leave out"; separable (sein) "to spread, to jump across (spark)".
+e: Sie hat eine Klasse übersprungen. | She skipped a year at school.
+e: Der Funke sprang auf das Publikum über. | The enthusiasm spread to the audience.
+@ vorsprung
+u: Masculine noun "lead, advantage, head start; ledge".
+e: Die Firma hat einen technologischen Vorsprung. | The company has a technological lead.
+e: Er hat fünf Minuten Vorsprung. | He has a five-minute head start.
+@ springbrunnen
+u: Masculine noun "fountain".
+e: Auf dem Marktplatz steht ein alter Springbrunnen. | There's an old fountain in the market square.
+e: Im Winter ist der Springbrunnen abgestellt. | The fountain is turned off in winter.
+@ zentrum
+u: Neuter noun "centre"; plural Zentren. "Im Zentrum" = in the town centre.
+e: Wie komme ich ins Zentrum? | How do I get to the town centre?
+e: Sie steht im Zentrum der Aufmerksamkeit. | She's the centre of attention.
+@ zentral
+u: Adjective/adverb "central(ly); key, crucial".
+e: Das ist eine zentrale Frage. | That's a key question.
+e: Die Heizung wird zentral gesteuert. | The heating is centrally controlled.
+@ dezentral
+u: Adjective/adverb "decentralised, local".
+e: Die Daten werden dezentral gespeichert. | The data is stored in a decentralised way.
+e: Die Firma ist dezentral organisiert. | The company is organised on a decentralised basis.
+@ zentrale
+u: Feminine noun "head office, headquarters; switchboard, control centre".
+e: Die Zentrale der Firma ist in München. | The company's head office is in Munich.
+e: Die Zentrale verbindet Sie weiter. | The switchboard will put you through.
+@ wald
+u: Masculine noun "wood, forest"; plural Wälder. "Den Wald vor lauter Bäumen nicht sehen" = can't see the wood for the trees.
+e: Er sieht den Wald vor lauter Bäumen nicht. | He can't see the wood for the trees.
+e: Im Wald kann man Pilze sammeln. | You can pick mushrooms in the forest.
+@ regenwald
+u: Masculine noun "rainforest".
+e: Der Regenwald ist die Lunge der Erde. | The rainforest is the lung of the Earth.
+e: Viele Arten im Regenwald sind bedroht. | Many species in the rainforest are endangered.
+@ schwarzwald
+u: Masculine noun "Black Forest" (region in south-west Germany).
+e: Die Kuckucksuhr kommt aus dem Schwarzwald. | The cuckoo clock comes from the Black Forest.
+e: Schwarzwälder Kirschtorte ist sehr bekannt. | Black Forest gateau is very well known.
+@ urwald
+u: Masculine noun "primeval forest, jungle".
+e: Der Urwald ist fast undurchdringlich. | The jungle is almost impenetrable.
+e: In Europa gibt es kaum noch Urwald. | There's hardly any primeval forest left in Europe.
+@ wachsen
+u: Irregular verb with sein (wuchs, gewachsen; wächst) "to grow, to increase". Also regular "wachsen" = to wax (skis).
+e: Die Stadt wächst jedes Jahr. | The city grows every year.
+e: Ich lasse mir die Haare wachsen. | I'm growing my hair.
+@ wachstum
+u: Neuter noun "growth".
+e: Die Pflanze braucht Licht für ihr Wachstum. | The plant needs light to grow.
+e: Die Firma setzt auf Wachstum. | The company is focused on growth.
+@ erwachsen
+u: Adjective "adult, grown-up"; "erwachsen werden" = to grow up. Also verb "erwachsen aus" = to arise from.
+e: Werd endlich erwachsen! | Grow up!
+e: Daraus erwachsen neue Probleme. | New problems arise from that.
+@ erwachsene
+u: Masculine/feminine noun declined like an adjective "adult, grown-up" (ein Erwachsener).
+e: Der Film ist nur für Erwachsene. | The film is for adults only.
+e: Kinder lernen von Erwachsenen. | Children learn from adults.
+@ aufwachsen
+u: Separable irregular verb with sein "to grow up".
+e: Sie ist zweisprachig aufgewachsen. | She grew up bilingual.
+e: Wo bist du aufgewachsen? | Where did you grow up?
+@ zuwachs
+u: Masculine noun "increase, growth"; "Familienzuwachs" = addition to the family.
+e: Wir haben Familienzuwachs bekommen. | We've had an addition to the family.
+e: Der Zuwachs an Touristen ist enorm. | The increase in tourists is enormous.
+@ anwachsen
+u: Separable irregular verb with sein "to grow, to increase; to take root".
+e: Der Lärm wuchs immer mehr an. | The noise kept getting louder.
+e: Die Schulden sind auf eine Million angewachsen. | The debts have grown to a million.
+@ gewachsen
+u: Adjective "equal to, up to (+ dative)"; also participle of wachsen.
+e: Sie ist der Situation gewachsen. | She's equal to the situation.
+e: Er ist in einem Jahr 10 cm gewachsen. | He grew 10 cm in a year.
+@ kalt
+u: Adjective "cold". "Mir ist kalt" = I'm cold (not "Ich bin kalt"); "kalt lassen" = to leave cold.
+e: Das lässt mich kalt. | That leaves me cold.
+e: Draußen ist es bitterkalt. | It's bitterly cold outside.
+@ kaelte
+u: Feminine noun "cold, coldness".
+e: Die Pflanzen sind bei der Kälte erfroren. | The plants froze in the cold.
+e: Sie zitterte vor Kälte. | She was shivering with cold.
+@ eiskalt
+u: Adjective/adverb "ice-cold, freezing; cold-blooded(ly)".
+e: Er hat sie eiskalt angelogen. | He lied to her in cold blood.
+e: Ich hätte gern ein eiskaltes Bier. | I'd like an ice-cold beer.
+@ erkaelten
+u: Inseparable reflexive verb "sich erkälten" = to catch a cold.
+e: Zieh eine Jacke an, sonst erkältest du dich! | Put on a jacket or you'll catch cold!
+e: Im Winter erkälte ich mich oft. | I often catch colds in winter.
+@ erkaeltung
+u: Feminine noun "cold (illness)".
+e: Gegen Erkältung hilft Tee mit Honig. | Tea with honey helps against a cold.
+e: Wegen einer Erkältung blieb sie zu Hause. | She stayed at home because of a cold.
+@ erkaeltet
+u: Adjective/participle "having a cold".
+e: Er ist stark erkältet. | He has a bad cold.
+e: Erkältet sollte man nicht zur Arbeit gehen. | You shouldn't go to work with a cold.
+@ dollar
+u: Masculine noun "dollar"; after numbers it stays singular: zehn Dollar.
+e: Der Euro ist gegenüber dem Dollar gestiegen. | The euro has risen against the dollar.
+e: Ein Liter Benzin kostet einen Dollar. | A litre of petrol costs one dollar.
+@ guenstig
+u: Adjective/adverb "cheap, inexpensive; favourable, convenient".
+e: Wir haben das Sofa günstig gekauft. | We bought the sofa cheaply.
+e: Jetzt ist ein günstiger Moment. | Now is a good moment.
+@ unguenstig
+u: Adjective/adverb "unfavourable, inconvenient, bad (timing)".
+e: Das Wetter ist ungünstig für einen Ausflug. | The weather isn't good for an outing.
+e: Du hast mich in einem ungünstigen Moment erwischt. | You've caught me at a bad time.
+@ beguenstigen
+u: Inseparable verb "to favour, to encourage, to promote; to benefit".
+e: Die Reform begünstigt die Reichen. | The reform benefits the rich.
+e: Stress kann Krankheiten begünstigen. | Stress can encourage illness.
+@ gunst
+u: Feminine noun "favour, goodwill". "Zu jemandes Gunsten" = in someone's favour.
+e: Die Entscheidung fiel zu unseren Gunsten. | The decision went in our favour.
+e: Sie genießt die Gunst des Publikums. | She enjoys the audience's favour.
+@ zugunsten
+u: Preposition with the genitive "in favour of, for the benefit of".
+e: Das Konzert ist zugunsten der Flutopfer. | The concert is for the benefit of the flood victims.
+e: Das Gericht entschied zugunsten des Angeklagten. | The court ruled in favour of the defendant.
+@ teuer
+u: Adjective "expensive; dear (beloved, literary)". Drops the e when declined: ein teures Auto.
+e: Das war ein teurer Spaß. | That was an expensive bit of fun.
+e: Leben in München ist teuer. | Living in Munich is expensive.
+@ verteuern
+u: Inseparable verb "to make more expensive"; sich verteuern = to become more expensive.
+e: Lebensmittel haben sich stark verteuert. | Food has become much more expensive.
+e: Die Krise verteuert die Energie. | The crisis is making energy more expensive.
+@ praktisch
+u: Adjective/adverb "practical; practically, virtually".
+e: Ich bin praktisch fertig. | I'm practically finished.
+e: Die Tasche ist klein, aber praktisch. | The bag is small but practical.
+@ praxis
+u: Feminine noun "practice (vs theory); (doctor's/lawyer's) practice, surgery".
+e: Die Praxis ist montags geschlossen. | The surgery is closed on Mondays.
+e: Er hat viel Erfahrung in der Praxis. | He has a lot of practical experience.
+@ praktikum
+u: Neuter noun "internship, work placement"; plural Praktika.
+e: Das Praktikum ist leider unbezahlt. | Unfortunately the internship is unpaid.
+e: Er sucht einen Platz für ein Praktikum. | He's looking for a work placement.
+@ praktikant
+u: Masculine n-noun "intern, trainee" (feminine Praktikantin).
+e: Die Praktikantin lernt sehr schnell. | The intern learns very quickly.
+e: Wir suchen einen Praktikanten für drei Monate. | We're looking for an intern for three months.
+@ praktizieren
+u: Regular verb "to practise (a profession, religion); to put into practice".
+e: Er ist katholisch, aber praktiziert nicht. | He's Catholic but not practising.
+e: Die Methode wird seit Jahren praktiziert. | The method has been used for years.
+@ praktik
+u: Feminine noun "practice, procedure (usually plural, often negative)".
+e: Die Firma wurde für ihre Geschäftspraktiken kritisiert. | The company was criticised for its business practices.
+e: Diese Praktik ist in Europa verboten. | This practice is banned in Europe.
+@ post
+u: Feminine noun "mail, post; post office". "Mit der Post" = by post.
+e: Ich schicke es dir mit der Post. | I'll send it to you by post.
+e: Die Post macht um neun auf. | The post office opens at nine.
+@ postkarte
+u: Feminine noun "postcard".
+e: Danke für die Postkarte aus Italien! | Thanks for the postcard from Italy!
+e: Sie sammelt alte Postkarten. | She collects old postcards.
+@ postfach
+u: Neuter noun "PO box; inbox (email)".
+e: Schicken Sie die Unterlagen an unser Postfach. | Send the documents to our PO box.
+e: In meinem Postfach sind 200 ungelesene Mails. | There are 200 unread emails in my inbox.
+@ posten
+u: Masculine noun "post, position (job); item (on a list); lot; guard post".
+e: Die Rechnung hat zehn Posten. | The invoice has ten items.
+e: Der Wachposten schlief ein. | The guard fell asleep.
+@ posten-verb
+u: Regular verb "to post (on social media)".
+e: Er hat ein Video von dem Unfall gepostet. | He posted a video of the accident.
+e: Poste das bloß nicht! | Whatever you do, don't post that!
+@ poster
+u: Neuter noun "poster".
+e: Als Teenager hatte ich Poster von Bands. | As a teenager I had posters of bands.
+e: Das Poster kostet fünf Euro. | The poster costs five euros.
+@ postleitzahl
+u: Feminine noun "postcode, ZIP code" (abbreviation PLZ).
+e: Die Postleitzahl von Berlin-Mitte ist 10115. | The postcode of Berlin-Mitte is 10115.
+e: Ohne Postleitzahl kommt der Brief nicht an. | Without a postcode the letter won't arrive.
+@ diskutieren
+u: Regular verb "to discuss (über + accusative = about)".
+e: Darüber lässt sich diskutieren. | That's open to discussion.
+e: Wir haben stundenlang diskutiert. | We discussed it for hours.
+@ diskussion
+u: Feminine noun "discussion, debate".
+e: Das steht nicht zur Diskussion. | That's not up for discussion.
+e: Nach dem Vortrag gibt es eine Diskussion. | There's a discussion after the talk.
+@ vermuten
+u: Inseparable verb "to suspect, to assume, to presume".
+e: Die Polizei vermutet einen Einbruch. | The police suspect a burglary.
+e: Wo vermutest du ihn? | Where do you think he is?
+@ vermutlich
+u: Adverb/adjective "presumably, probably; suspected".
+e: Vermutlich regnet es morgen. | It'll probably rain tomorrow.
+e: Der vermutliche Täter ist geflohen. | The suspected perpetrator has fled.
+@ vermutung
+u: Feminine noun "assumption, supposition, suspicion".
+e: Das ist nur eine Vermutung. | That's just a guess.
+e: Die Vermutung liegt nahe, dass er lügt. | It seems likely that he's lying.
+@ ueberraschen
+u: Inseparable verb "to surprise; to catch (unawares)".
+e: Wir wurden vom Regen überrascht. | We got caught in the rain.
+e: Lass dich überraschen! | Wait and see!
+@ ueberraschung
+u: Feminine noun "surprise".
+e: Zu meiner Überraschung hat er gewonnen. | To my surprise, he won.
+e: Wir planen eine Überraschung für sie. | We're planning a surprise for her.
+@ ueberrascht
+u: Adjective/participle "surprised (über + accusative = at, by)".
+e: Ich war überrascht über seine Reaktion. | I was surprised by his reaction.
+e: Sie sah mich überrascht an. | She looked at me in surprise.
+@ ueberraschend
+u: Adjective/adverb "surprising(ly), unexpected(ly)".
+e: Das Ergebnis war überraschend. | The result was surprising.
+e: Er ist überraschend gestorben. | He died unexpectedly.
+@ rasch
+u: Adjective/adverb "quick(ly), rapid(ly), swift(ly)" (more formal than schnell).
+e: Die Lage änderte sich rasch. | The situation changed quickly.
+e: Er traf eine rasche Entscheidung. | He made a swift decision.
+@ ruhe
+u: Feminine noun "quiet, peace, calm; rest". "Ruhe!" = quiet!; "in aller Ruhe" = calmly, at leisure.
+e: Ich brauche ein bisschen Ruhe. | I need a bit of peace and quiet.
+e: Lies den Vertrag in aller Ruhe. | Read the contract at your leisure.
+@ ruhig
+u: Adjective "quiet, calm"; as a particle "feel free to, go ahead and".
+e: Bleib ruhig! | Stay calm!
+e: Du kannst ruhig fragen. | Feel free to ask.
+@ unruhig
+u: Adjective "restless, uneasy; turbulent".
+e: Er wird unruhig, wenn sie spät kommt. | He gets uneasy when she's late.
+e: Die See ist heute unruhig. | The sea is rough today.
+@ unruhe
+u: Feminine noun "unrest, restlessness, anxiety"; plural Unruhen = riots, unrest.
+e: Die Nachricht sorgte für Unruhe. | The news caused unease.
+e: Bei den Unruhen gab es Verletzte. | People were injured in the riots.
+@ beruhigen
+u: Inseparable verb "to calm (down), to reassure"; sich beruhigen = to calm down.
+e: Die Mutter beruhigt das Baby. | The mother calms the baby.
+e: Die Lage hat sich beruhigt. | The situation has calmed down.
+@ beruhigend
+u: Adjective/adverb "reassuring, soothing, calming".
+e: Die Musik wirkt beruhigend. | The music is calming.
+e: Er sprach beruhigend auf sie ein. | He spoke to her soothingly.
+@ beunruhigen
+u: Inseparable verb "to worry, to disturb, to alarm".
+e: Die Zahlen sind beunruhigend. | The figures are worrying.
+e: Ihr Schweigen beunruhigt mich. | Her silence worries me.
+@ ruhen
+u: Regular verb "to rest; to lie (still); to be suspended". "Ruhe in Frieden" = rest in peace.
+e: Ruhe in Frieden. | Rest in peace.
+e: Der Fall ruht, bis neue Beweise kommen. | The case is on hold until new evidence comes in.
+@ ausruhen
+u: Separable reflexive verb "sich ausruhen" = to rest, to have a rest.
+e: Ruh dich erst mal aus! | Have a rest first!
+e: Nach der Wanderung haben wir uns ausgeruht. | After the hike we rested.
+@ ruhestand
+u: Masculine noun "retirement". "In den Ruhestand gehen" = to retire.
+e: Sie geht nächstes Jahr in den Ruhestand. | She's retiring next year.
+e: Im Ruhestand hat er endlich Zeit für den Garten. | In retirement he finally has time for the garden.
+@ waffenruhe
+u: Feminine noun "ceasefire, truce".
+e: Die Waffenruhe wurde gebrochen. | The ceasefire was broken.
+e: Beide Seiten haben einer Waffenruhe zugestimmt. | Both sides agreed to a ceasefire.
+@ beruhen
+u: Inseparable verb "beruhen auf" + dative = to be based on, to rest on. "Auf Gegenseitigkeit beruhen" = to be mutual.
+e: Der Film beruht auf einer wahren Geschichte. | The film is based on a true story.
+e: Die Abneigung beruht auf Gegenseitigkeit. | The feeling is mutual.
+@ boese
+u: Adjective "bad, evil, wicked; angry (auf/mit = with); nasty".
+e: Sei mir nicht böse! | Don't be angry with me!
+e: Das war eine böse Überraschung. | That was a nasty surprise.
+@ boesewicht
+u: Masculine noun "villain, baddie".
+e: In jedem Märchen gibt es einen Bösewicht. | Every fairy tale has a villain.
+e: Er spielt immer den Bösewicht. | He always plays the villain.
+@ greifen
+u: Irregular verb (griff, gegriffen) "to grab, to grasp, to reach (nach = for); to take effect".
+e: Die Maßnahmen greifen langsam. | The measures are slowly taking effect.
+e: Sie griff zum Telefon. | She reached for the phone.
+@ aufgreifen
+u: Separable irregular verb "to pick up, to take up (idea, topic); to pick up (person, by police)".
+e: Die Polizei griff den Jungen am Bahnhof auf. | The police picked the boy up at the station.
+e: Die Medien haben die Geschichte aufgegriffen. | The media picked up the story.
+@ griff
+u: Masculine noun "handle; grip, grasp". "Im Griff haben" = to have under control.
+e: Sie hat die Lage im Griff. | She has the situation under control.
+e: Er hielt das Seil mit festem Griff. | He held the rope with a firm grip.
+@ begreifen
+u: Inseparable irregular verb "to understand, to grasp, to comprehend".
+e: Er begreift schnell. | He's quick on the uptake.
+e: Ich kann nicht begreifen, wie das passieren konnte. | I can't understand how that could happen.
+@ begriff
+u: Masculine noun "term, concept; idea". "Im Begriff sein, ... zu" = to be about to.
+e: Ich war gerade im Begriff zu gehen. | I was just about to leave.
+e: Sie ist ein Begriff in der Modewelt. | She's a big name in the fashion world.
+@ angreifen
+u: Separable irregular verb "to attack; to affect, to damage (health, material)".
+e: Säure greift das Metall an. | Acid attacks the metal.
+e: Die Armee griff im Morgengrauen an. | The army attacked at dawn.
+@ angriff
+u: Masculine noun "attack; offence (sport)". "In Angriff nehmen" = to tackle.
+e: Wir nehmen das Projekt im Januar in Angriff. | We'll tackle the project in January.
+e: Angriff ist die beste Verteidigung. | Attack is the best form of defence.
+@ angreifer
+u: Masculine noun "attacker, aggressor; forward (sport)".
+e: Der Angreifer flüchtete. | The attacker fled.
+e: Der Verein sucht einen neuen Angreifer. | The club is looking for a new striker.
+@ eingreifen
+u: Separable irregular verb "to intervene, to step in".
+e: Niemand griff ein, als er geschlagen wurde. | Nobody intervened when he was beaten.
+e: Der Staat sollte nicht in den Markt eingreifen. | The state shouldn't intervene in the market.
+@ eingriff
+u: Masculine noun "intervention; (surgical) operation, procedure".
+e: Das ist ein Eingriff in meine Privatsphäre. | That's an invasion of my privacy.
+e: Der Eingriff verlief ohne Komplikationen. | The operation went without complications.
+@ zugreifen
+u: Separable irregular verb "to help oneself, to grab (an offer); to access (auf + accusative)".
+e: Bei dem Preis muss man zugreifen. | At that price you have to snap it up.
+e: Von zu Hause kann ich auf den Server zugreifen. | I can access the server from home.
+@ zugriff
+u: Masculine noun "access (auf + accusative = to)".
+e: Nur der Chef hat Zugriff auf die Konten. | Only the boss has access to the accounts.
+e: Die Polizei hatte schnellen Zugriff. | The police struck quickly.
+@ ergreifen
+u: Inseparable irregular verb "to seize, to grasp, to take (opportunity, measures); to move (emotionally)".
+e: Sie ergriff die Gelegenheit. | She seized the opportunity.
+e: Der Film hat mich tief ergriffen. | The film moved me deeply.
+@ uebergreifen
+u: Separable irregular verb "to spread (auf + accusative = to)"; adjective "übergreifend" = overarching, cross-.
+e: Die Proteste griffen auf andere Städte über. | The protests spread to other cities.
+e: Es ist ein fächerübergreifendes Projekt. | It's a cross-subject project.
+@ uebergriff
+u: Masculine noun "assault, attack; encroachment, infringement".
+e: Es gab sexuelle Übergriffe auf dem Fest. | There were sexual assaults at the festival.
+e: Die Polizei ermittelt wegen des Übergriffs. | The police are investigating the attack.
+@ zurueckgreifen
+u: Separable irregular verb "zurückgreifen auf" + accusative = to fall back on, to resort to.
+e: Im Notfall greifen wir auf unsere Ersparnisse zurück. | In an emergency we'll fall back on our savings.
+e: Die Firma greift auf Leiharbeiter zurück. | The company resorts to agency workers.
+@ vergreifen
+u: Inseparable irregular reflexive verb "sich vergreifen" = to make a wrong choice; "sich vergreifen an" + dative = to assault, to lay hands on.
+e: Er hat sich an fremdem Eigentum vergriffen. | He misappropriated other people's property.
+e: Da hast du dich im Ton vergriffen. | You struck the wrong tone there.
+@ vergriffen
+u: Adjective "out of print, sold out".
+e: Die erste Auflage ist längst vergriffen. | The first edition has long been out of print.
+e: Das Modell ist leider vergriffen. | The model is unfortunately sold out.
+@ greifbar
+u: Adjective "tangible; within reach; available".
+e: Es gibt noch keine greifbaren Ergebnisse. | There are no tangible results yet.
+e: Hast du die Unterlagen greifbar? | Do you have the documents to hand?
+@ laden
+u: Irregular verb (lud, geladen; lädt) "to load; to charge (battery); to download (data)". Also "to summon (court)".
+e: Die Seite lädt sehr langsam. | The page is loading very slowly.
+e: Sie laden die Möbel in den LKW. | They're loading the furniture into the lorry.
+@ einladen
+u: Separable irregular verb "to invite (zu = to); to treat (someone); to load in".
+e: Ich lade dich ein – ich zahle! | It's my treat – I'll pay!
+e: Wir haben 50 Gäste zur Hochzeit eingeladen. | We've invited 50 guests to the wedding.
+@ einladung
+u: Feminine noun "invitation".
+e: Ich habe eine Einladung zur Hochzeit bekommen. | I've received a wedding invitation.
+e: Vielen Dank für die nette Einladung. | Thank you very much for the kind invitation.
+@ aufladen
+u: Separable irregular verb "to charge (battery); to top up (card); to load (onto)".
+e: Ich lade die Fahrkarte online auf. | I top up the travel card online.
+e: Das E-Auto lädt man an der Steckdose auf. | You charge the e-car at a socket.
+@ beladen
+u: Inseparable irregular verb "to load (up)"; adjective "loaded, laden".
+e: Sie kam schwer beladen vom Einkaufen. | She came back from shopping weighed down with bags.
+e: Der Wagen wird mit Holz beladen. | The cart is being loaded with wood.
+@ ladung
+u: Feminine noun "load, cargo; charge (electric); summons".
+e: Der Akku hält eine Ladung zwei Tage. | The battery lasts two days on one charge.
+e: Er bekam eine Ladung vor Gericht. | He received a court summons.
+@ laden-noun
+u: Masculine noun "shop, store"; plural Läden. "Den Laden schmeißen" = to run the show.
+e: Der kleine Laden an der Ecke hat zu. | The little shop on the corner has closed.
+e: Sie schmeißt den ganzen Laden allein. | She runs the whole show on her own.
+@ schublade
+u: Feminine noun "drawer".
+e: Die Idee liegt schon lange in der Schublade. | The idea has been gathering dust for ages.
+e: Mach die Schublade zu! | Close the drawer!
+@ grenze
+u: Feminine noun "border, frontier; limit, boundary".
+e: Alles hat seine Grenzen. | Everything has its limits.
+e: An der Grenze gab es lange Staus. | There were long queues at the border.
+@ grenzen
+u: Regular verb "grenzen an" + accusative = to border on, to be adjacent to.
+e: Das grenzt an ein Wunder. | That's little short of a miracle.
+e: Der Garten grenzt an einen Wald. | The garden borders a forest.
+@ begrenzen
+u: Inseparable verb "to limit, to restrict".
+e: Die Geschwindigkeit ist auf 30 begrenzt. | The speed is limited to 30.
+e: Wir müssen die Kosten begrenzen. | We have to limit the costs.
+@ begrenzt
+u: Adjective/participle "limited, restricted".
+e: Die Plätze sind begrenzt. | Places are limited.
+e: Das Angebot ist zeitlich begrenzt. | The offer is for a limited time.
+@ unbegrenzt
+u: Adjective/adverb "unlimited, unrestricted".
+e: Der Tarif bietet unbegrenztes Datenvolumen. | The plan offers unlimited data.
+e: Die Möglichkeiten sind nicht unbegrenzt. | The possibilities aren't unlimited.
+@ begrenzung
+u: Feminine noun "limit, limitation, restriction; boundary".
+e: Die Begrenzung der Mieten soll helfen. | The rent cap is supposed to help.
+e: Auf der Autobahn gibt es keine allgemeine Begrenzung. | There's no general speed limit on the motorway.
+@ angrenzend
+u: Adjective "adjacent, neighbouring, adjoining".
+e: In den angrenzenden Ländern regnet es auch. | It's raining in the neighbouring countries too.
+e: Das Feuer erreichte das angrenzende Haus. | The fire reached the adjoining house.
+@ abgrenzen
+u: Separable verb "to demarcate, to delimit; to distinguish"; sich abgrenzen (von) = to distance oneself (from); to set boundaries.
+e: Man muss sich auch mal abgrenzen können. | You have to be able to set boundaries.
+e: Die Partei grenzt sich von Extremisten ab. | The party distances itself from extremists.
+@ abgrenzung
+u: Feminine noun "demarcation, distinction; dissociation; boundary".
+e: Die Abgrenzung zwischen Arbeit und Freizeit fällt ihr schwer. | She finds it hard to separate work and free time.
+e: Die Abgrenzung zur Konkurrenz ist wichtig. | Standing out from the competition is important.
+@ grenzenlos
+u: Adjective/adverb "boundless, limitless, unbounded".
+e: Er hat ein grenzenloses Vertrauen in sie. | He has boundless trust in her.
+e: Die Freiheit ist nicht grenzenlos. | Freedom isn't unlimited.
+@ grenzwert
+u: Masculine noun "limit (value), threshold".
+e: Die Grenzwerte für Feinstaub sind streng. | The limits for particulate matter are strict.
+e: Der Wert liegt unter dem Grenzwert. | The value is below the threshold.
+@ gewalt
+u: Feminine noun "violence, force; power, control". "Mit Gewalt" = by force; "in der Gewalt haben" = to have in one's power.
+e: Die Tür ließ sich nur mit Gewalt öffnen. | The door could only be opened by force.
+e: Er hatte sich nicht mehr in der Gewalt. | He lost his self-control.
+@ bewaeltigen
+u: Inseparable verb "to cope with, to manage, to overcome, to master".
+e: Allein kann ich die Arbeit nicht bewältigen. | I can't cope with the work alone.
+e: Sie hat die Trauer gut bewältigt. | She coped well with her grief.
+@ gewaltig
+u: Adjective/adverb "huge, enormous, tremendous, mighty".
+e: Da irrst du dich gewaltig. | You're very much mistaken there.
+e: Der Sturm hat gewaltige Schäden angerichtet. | The storm caused enormous damage.
+@ gewaltsam
+u: Adjective/adverb "violent(ly), by force, forcible".
+e: Die Demo wurde gewaltsam aufgelöst. | The demo was forcibly broken up.
+e: Er starb eines gewaltsamen Todes. | He died a violent death.
+@ gewalttaetig
+u: Adjective "violent".
+e: Der Mann ist schon öfter gewalttätig geworden. | The man has turned violent before.
+e: Die Proteste verliefen nicht gewalttätig. | The protests were not violent.
+@ gewalttat
+u: Feminine noun "act of violence, violent crime".
+e: Die Zahl der Gewalttaten ist gesunken. | The number of violent crimes has fallen.
+e: Er hat die Gewalttat gestanden. | He confessed to the act of violence.
+@ vergewaltigung
+u: Feminine noun "rape".
+e: Die Frau zeigte die Vergewaltigung an. | The woman reported the rape.
+e: Vergewaltigung in der Ehe ist seit 1997 strafbar. | Marital rape has been a criminal offence since 1997.
+@ verwalten
+u: Inseparable verb "to manage, to administer, to run".
+e: Die Hausverwaltung verwaltet 200 Wohnungen. | The property management company manages 200 flats.
+e: Er verwaltet das Vermögen seiner Mutter. | He manages his mother's assets.
+@ verwaltung
+u: Feminine noun "administration, management".
+e: Die Verwaltung der Uni ist sehr bürokratisch. | The university administration is very bureaucratic.
+e: Die Stadtverwaltung ist im Rathaus. | The town administration is in the town hall.
+@ anwalt
+u: Masculine noun "lawyer, solicitor, attorney"; plural Anwälte.
+e: Ohne Anwalt sage ich nichts. | I'm not saying anything without a lawyer.
+e: Er arbeitet als Anwalt für Familienrecht. | He works as a family lawyer.
+@ anwaeltin
+u: Feminine noun "(female) lawyer".
+e: Meine Anwältin rät mir zu klagen. | My lawyer advises me to sue.
+e: Sie ist Anwältin in einer großen Kanzlei. | She's a lawyer at a big firm.
+@ walten
+u: Regular verb "to prevail, to reign, to be at work" (literary). "Gnade walten lassen" = to show mercy; "Vorsicht walten lassen" = to exercise caution.
+e: Bitte lassen Sie Vorsicht walten. | Please exercise caution.
+e: Hier walten dunkle Mächte. | Dark forces are at work here.
+@ china
+u: Neuter proper noun "China" (no article: in China, nach China).
+e: China hat über eine Milliarde Einwohner. | China has over a billion inhabitants.
+e: Viele Produkte werden in China hergestellt. | Many products are made in China.
+@ chinesisch
+u: Adjective "Chinese"; Chinesisch = the Chinese language.
+e: Sie lernt Chinesisch. | She's learning Chinese.
+e: Das chinesische Neujahr ist im Februar. | Chinese New Year is in February.
+@ chinese
+u: Masculine n-noun "Chinese (man)"; colloquially "Chinese restaurant": "zum Chinesen gehen".
+e: Wollen wir zum Chinesen gehen? | Shall we go to the Chinese restaurant?
+e: Viele Chinesen studieren in Deutschland. | Many Chinese people study in Germany.
+@ live
+u: Adjective/adverb "live" (broadcast, performance).
+e: Die Band spielt heute live. | The band is playing live tonight.
+e: Wir sind live auf Sendung. | We're live on air.
+@ livestream
+u: Masculine noun "livestream".
+e: Der Livestream startet um 20 Uhr. | The livestream starts at 8 pm.
+e: Den Gottesdienst gibt es auch im Livestream. | The church service is also available as a livestream.
+@ liveticker
+u: Masculine noun "live ticker, live blog (minute-by-minute updates)".
+e: Den Wahlabend verfolge ich im Liveticker. | I'm following election night on the live blog.
+e: Der Liveticker wird ständig aktualisiert. | The live ticker is constantly updated.
+@ sieg
+u: Masculine noun "victory, win".
+e: Die Fans feierten den Sieg die ganze Nacht. | The fans celebrated the victory all night.
+e: Der Sieg ist zum Greifen nah. | Victory is within reach.
+@ siegen
+u: Regular verb "to win, to triumph (über + accusative = over)" (more formal than gewinnen).
+e: Das Gute siegt über das Böse. | Good triumphs over evil.
+e: Die Mannschaft siegte mit 2:0. | The team won 2-0.
+@ sieger
+u: Masculine noun "winner, victor" (feminine Siegerin).
+e: Die Siegerin wurde gefeiert. | The winner was celebrated.
+e: Es gibt keinen klaren Sieger. | There's no clear winner.
+@ besiegen
+u: Inseparable verb "to defeat, to beat, to conquer".
+e: Er hat seine Angst besiegt. | He conquered his fear.
+e: Die Armee wurde besiegt. | The army was defeated.
+@ siegreich
+u: Adjective/adverb "victorious, triumphant".
+e: Die siegreiche Mannschaft feiert. | The victorious team is celebrating.
+e: Sie ging siegreich aus dem Streit hervor. | She emerged victorious from the dispute.
+@ olympiasieger
+u: Masculine noun "Olympic champion" (feminine Olympiasiegerin).
+e: Die Olympiasiegerin wurde zu Hause gefeiert. | The Olympic champion was celebrated at home.
+e: Er wurde 2012 Olympiasieger im Schwimmen. | He became Olympic swimming champion in 2012.
+@ heimsieg
+u: Masculine noun "home win".
+e: Die Fans hoffen auf einen Heimsieg. | The fans are hoping for a home win.
+e: Nach dem Heimsieg steht das Team auf Platz eins. | After the home win the team is top.
+@ auswaertssieg
+u: Masculine noun "away win".
+e: Der Auswärtssieg in München war eine Sensation. | The away win in Munich was a sensation.
+e: Das Team feierte den ersten Auswärtssieg der Saison. | The team celebrated its first away win of the season.
+@ club
+u: Masculine noun "club (nightclub; also association, = Klub/Verein)".
+e: Der Club macht erst um Mitternacht auf. | The club only opens at midnight.
+e: Er ist Mitglied in einem Golfclub. | He's a member of a golf club.
+@ gold
+u: Neuter noun "gold". "Gold wert sein" = to be worth one's weight in gold.
+e: Sie hat Gold im 100-Meter-Lauf gewonnen. | She won gold in the 100 metres.
+e: Ein guter Freund ist Gold wert. | A good friend is worth their weight in gold.
+@ golden
+u: Adjective "golden; gold".
+e: Sie haben ihre goldene Hochzeit gefeiert. | They celebrated their golden wedding.
+e: Das Feld leuchtet golden in der Sonne. | The field glows golden in the sun.
+@ goldmedaille
+u: Feminine noun "gold medal".
+e: Deutschland holte drei Goldmedaillen. | Germany won three gold medals.
+e: Er hat die Goldmedaille knapp verpasst. | He narrowly missed the gold medal.
+@ total
+u: Adjective/adverb "total(ly), complete(ly); (colloquial) really".
+e: Das ist total verrückt! | That's totally crazy!
+e: Der Wagen hat einen Totalschaden. | The car is a write-off.
+@ totalitaer
+u: Adjective "totalitarian".
+e: Totalitäre Staaten kontrollieren alles. | Totalitarian states control everything.
+e: Das Buch beschreibt ein totalitäres System. | The book describes a totalitarian system.
+@ positiv
+u: Adjective/adverb "positive(ly)".
+e: Sie hat mich positiv überrascht. | She pleasantly surprised me.
+e: Er wurde positiv auf Corona getestet. | He tested positive for Covid.
+@ negativ
+u: Adjective/adverb "negative(ly)".
+e: Er sieht alles negativ. | He sees everything negatively.
+e: Die Nachricht hatte negative Folgen. | The news had negative consequences.
+@ modern
+u: Adjective/adverb "modern; fashionable". (Verb "modern" with stress on the first syllable = to rot.)
+e: Das Krankenhaus ist sehr modern ausgestattet. | The hospital has very modern equipment.
+e: Lange Röcke sind wieder modern. | Long skirts are back in fashion.
+@ moderne
+u: Feminine noun "the modern age, modernity; modernism (art)".
+e: Das Museum zeigt Kunst der Moderne. | The museum shows modern art.
+e: Die Moderne begann um 1900. | Modernism began around 1900.
+@ modernisieren
+u: Regular verb "to modernise, to update".
+e: Das Bad muss modernisiert werden. | The bathroom needs modernising.
+e: Die Partei will sich modernisieren. | The party wants to modernise itself.
+@ modernisierung
+u: Feminine noun "modernisation".
+e: Nach der Modernisierung stieg die Miete. | The rent went up after the modernisation.
+e: Die Modernisierung der Bahn dauert Jahre. | Modernising the railway will take years.
+@ eng
+u: Adjective/adverb "narrow, tight, close". "Eng befreundet" = close friends; "das wird eng" = that'll be tight.
+e: Mit der Zeit wird es eng. | Time is getting tight.
+e: Wir sind eng befreundet. | We're close friends.
+@ enge
+u: Feminine noun "narrowness, confinement; tight spot". "In die Enge treiben" = to corner.
+e: Er fühlte sich in die Enge getrieben. | He felt cornered.
+e: Die Enge der Gassen ist typisch für die Altstadt. | The narrow alleys are typical of the old town.
+@ engpass
+u: Masculine noun "bottleneck, shortage; narrow pass".
+e: Bei der Lieferung gibt es Engpässe. | There are bottlenecks in deliveries.
+e: Im Winter kann es zu Engpässen bei Gas kommen. | There may be gas shortages in winter.
+@ breit
+u: Adjective "wide, broad"; "weit und breit" = far and wide.
+e: Weit und breit war niemand zu sehen. | There was no one to be seen far and wide.
+e: Er hat breite Schultern. | He has broad shoulders.
+@ breite
+u: Feminine noun "width, breadth; latitude".
+e: Der Schrank hat eine Breite von zwei Metern. | The wardrobe is two metres wide.
+e: Berlin liegt auf dem 52. Breitengrad. | Berlin lies on the 52nd parallel.
+@ verbreiten
+u: Inseparable verb "to spread, to disseminate"; sich verbreiten = to spread.
+e: Er verbreitet Gerüchte über sie. | He's spreading rumours about her.
+e: Die Krankheit verbreitet sich in Europa. | The disease is spreading in Europe.
+@ verbreitung
+u: Feminine noun "spread, distribution, circulation".
+e: Die Zeitung hat eine große Verbreitung. | The newspaper has a large circulation.
+e: Die Verbreitung von Falschnachrichten ist ein Problem. | The spread of fake news is a problem.
+@ verbreitet
+u: Adjective "widespread, common".
+e: Die Krankheit ist in Afrika verbreitet. | The disease is widespread in Africa.
+e: Das ist ein verbreiteter Irrtum. | That's a common misconception.
+@ ausbreiten
+u: Separable verb "to spread out, to lay out"; sich ausbreiten = to spread, to extend.
+e: Sie breitete die Decke auf dem Gras aus. | She spread the blanket out on the grass.
+e: Die Nachricht breitete sich wie ein Lauffeuer aus. | The news spread like wildfire.
+@ ausbreitung
+u: Feminine noun "spread, expansion".
+e: Die Ausbreitung der Wüste bedroht die Region. | The spread of the desert threatens the region.
+e: Masken bremsen die Ausbreitung von Viren. | Masks slow the spread of viruses.

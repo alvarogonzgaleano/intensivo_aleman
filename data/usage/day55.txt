@@ -1,0 +1,717 @@
+# Day 55 usage notes
+@ jeglich
+u: Determiner (formal) "any, any kind of, all" — mostly with abstract nouns, often in negative contexts.
+e: Es fehlt jeglicher Beweis. | There's no evidence whatsoever.
+e: Er hat jeglichen Kontakt abgebrochen. | He broke off all contact.
+@ sonstig
+u: Adjective "other, further, miscellaneous". "Sonstiges" = miscellaneous (in lists, forms).
+e: Unter „Sonstiges" kann man Kommentare eintragen. | You can enter comments under "Other".
+e: Bücher, Zeitschriften und sonstige Medien. | Books, magazines and other media.
+@ geschweige-denn
+u: Conjunction "let alone, never mind" — after a negative statement.
+e: Ich habe keine Zeit zum Essen, geschweige denn zum Schlafen. | I don't have time to eat, let alone sleep.
+e: Er spricht kein Englisch, geschweige denn Chinesisch. | He doesn't speak English, never mind Chinese.
+@ eingliederung
+u: Feminine noun "integration, incorporation".
+e: Die Eingliederung von Flüchtlingen braucht Zeit. | Integrating refugees takes time.
+e: Nach der Krankheit folgt die berufliche Wiedereingliederung. | After the illness comes the return to work.
+@ stiefvater
+u: Masculine noun "stepfather".
+e: Sie wuchs bei ihrem Stiefvater auf. | She grew up with her stepfather.
+e: Er versteht sich gut mit seinem Stiefvater. | He gets on well with his stepfather.
+@ stiefmutter
+u: Feminine noun "stepmother". Also "Stiefmütterchen" = pansy.
+e: Ihre Stiefmutter ist nur zehn Jahre älter als sie. | Her stepmother is only ten years older than her.
+e: Aschenputtel wird von der Stiefmutter schlecht behandelt. | Cinderella is badly treated by her stepmother.
+@ kauen
+u: Regular verb "to chew". "An etwas zu kauen haben" = to have something to chew over.
+e: An dieser Niederlage hat er lange zu kauen. | He'll be chewing over this defeat for a long time.
+e: Sie kaut an ihren Fingernägeln. | She bites her fingernails.
+@ kaugummi
+u: Masculine or neuter noun "chewing gum".
+e: Möchtest du einen Kaugummi? | Would you like a piece of gum?
+e: Unter dem Tisch klebt ein Kaugummi. | There's chewing gum stuck under the table.
+@ zeh
+u: Masculine noun "toe" (plural Zehen). "Auf Zehenspitzen" = on tiptoe; "jemandem auf die Zehen treten" = to tread on someone's toes.
+e: Sie schlich auf Zehenspitzen ins Zimmer. | She crept into the room on tiptoe.
+e: Mit der Kritik ist er vielen auf die Zehen getreten. | He trod on a lot of toes with his criticism.
+@ schnupfen
+u: Masculine noun "cold, runny nose".
+e: Ich habe mir einen Schnupfen geholt. | I've caught a cold.
+e: Mit Schnupfen gehe ich trotzdem arbeiten. | I still go to work with a cold.
+@ salbe
+u: Feminine noun "ointment, cream".
+e: Die Apotheke hat mir eine Salbe gegen den Ausschlag gegeben. | The pharmacy gave me an ointment for the rash.
+e: Die Salbe kühlt und lindert den Schmerz. | The ointment cools and soothes the pain.
+@ schoss
+u: Masculine noun "lap; womb (literary)". "Die Hände in den Schoß legen" = to sit back and do nothing.
+e: Wir dürfen jetzt nicht die Hände in den Schoß legen. | We mustn't just sit back and do nothing now.
+e: Das Kind sitzt auf dem Schoß der Oma. | The child is sitting on grandma's lap.
+@ niesen
+u: Regular verb "to sneeze". After a sneeze Germans say "Gesundheit!".
+e: Wenn jemand niest, sagt man „Gesundheit!". | When someone sneezes you say "Bless you!".
+e: Bei Katzenhaaren muss er niesen. | Cat hair makes him sneeze.
+@ beissen
+u: Strong verb "to bite" (biss, gebissen). "In den sauren Apfel beißen" = to bite the bullet.
+e: Wir müssen in den sauren Apfel beißen. | We'll have to bite the bullet.
+e: Mich hat eine Mücke gebissen. | A mosquito has bitten me.
+@ biss
+u: Masculine noun "bite; (figurative) bite, punch, edge".
+e: Der Mannschaft fehlte der Biss. | The team lacked bite.
+e: Nudeln sollten noch etwas Biss haben. | Pasta should still have some bite.
+@ bissig
+u: Adjective "vicious (dog); biting, cutting (remark)".
+e: Er machte eine bissige Bemerkung. | He made a cutting remark.
+e: Der Nachbarhund ist bissig. | The neighbour's dog bites.
+@ gefaess
+u: Neuter noun "vessel, container; blood vessel".
+e: Rauchen schädigt die Gefäße. | Smoking damages the blood vessels.
+e: Die Römer bewahrten Öl in großen Gefäßen auf. | The Romans kept oil in large vessels.
+@ rippe
+u: Feminine noun "rib". "Bei ihm kann man die Rippen zählen" = he's all skin and bone.
+e: Ich habe mir beim Sturz die Rippen geprellt. | I bruised my ribs in the fall.
+e: Der Hund ist so dünn, man sieht seine Rippen. | The dog is so thin you can see its ribs.
+@ kaution
+u: Feminine noun "deposit (rent); bail".
+e: Er wurde gegen Kaution freigelassen. | He was released on bail.
+e: Der Vermieter will die Kaution nicht zurückzahlen. | The landlord won't pay back the deposit.
+@ schachtel
+u: Feminine noun "box, packet (cardboard)". "Alte Schachtel" = old bag (rude).
+e: Er raucht eine Schachtel am Tag. | He smokes a packet a day.
+e: Die Fotos liegen in einer Schachtel auf dem Dachboden. | The photos are in a box in the attic.
+@ besen
+u: Masculine noun "broom". "Neue Besen kehren gut" = a new broom sweeps clean.
+e: Neue Besen kehren gut. | A new broom sweeps clean.
+e: Die Hexe fliegt auf einem Besen. | The witch flies on a broomstick.
+@ kanne
+u: Feminine noun "pot (tea, coffee), jug, can".
+e: Ich koche eine Kanne Kaffee. | I'll make a pot of coffee.
+e: Die Gießkanne steht im Garten. | The watering can is in the garden.
+@ schornstein
+u: Masculine noun "chimney". "Schornsteinfeger" = chimney sweep (a lucky symbol).
+e: Der Schornsteinfeger bringt Glück. | The chimney sweep brings good luck.
+e: Er raucht wie ein Schornstein. | He smokes like a chimney.
+@ buegeln
+u: Regular verb "to iron".
+e: Ich bügle nicht gern. | I don't like ironing.
+e: Das Hemd ist frisch gebügelt. | The shirt is freshly ironed.
+@ buegeleisen
+u: Neuter noun "iron (for clothes)".
+e: Hast du das Bügeleisen ausgeschaltet? | Did you switch off the iron?
+e: Das Bügeleisen hat ein Loch in die Bluse gebrannt. | The iron burnt a hole in the blouse.
+@ giessen
+u: Strong verb "to pour; to water (plants); to cast (metal)" (goss, gegossen). "Es gießt" = it's pouring.
+e: Es gießt in Strömen. | It's pouring with rain.
+e: Sie gießt Wasser in die Gläser. | She pours water into the glasses.
+@ guss
+u: Masculine noun "downpour; icing, glaze; casting".
+e: Der Kuchen hat einen Guss aus Schokolade. | The cake has chocolate icing.
+e: Die Glocke ist aus einem Guss. | The bell is cast in one piece.
+@ gabel
+u: Feminine noun "fork".
+e: Messer und Gabel liegen neben dem Teller. | The knife and fork are next to the plate.
+e: An der Weggabelung biegen wir links ab. | At the fork in the road we turn left.
+@ loeffel
+u: Masculine noun "spoon". "Den Löffel abgeben" = to kick the bucket.
+e: Die Suppe isst man mit dem Löffel. | You eat soup with a spoon.
+e: Er hat schließlich den Löffel abgegeben. | He finally kicked the bucket.
+@ becher
+u: Masculine noun "cup, mug, beaker (no saucer, often paper/plastic)".
+e: Der Joghurtbecher kommt in den gelben Sack. | The yoghurt pot goes in the recycling bag.
+e: Sie trinkt Tee aus einem großen Becher. | She drinks tea from a big mug.
+@ raeumlichkeiten
+u: Plural noun "premises, rooms".
+e: Die Firma sucht neue Räumlichkeiten. | The company is looking for new premises.
+e: Die Feier findet in den Räumlichkeiten der Schule statt. | The party is being held on the school premises.
+@ kuerbis
+u: Masculine noun "pumpkin, squash".
+e: Im Herbst koche ich gern Kürbissuppe. | In autumn I like making pumpkin soup.
+e: Der größte Kürbis wog 1000 Kilo. | The biggest pumpkin weighed 1,000 kilos.
+@ kirsche
+u: Feminine noun "cherry". "Mit ihm ist nicht gut Kirschen essen" = he's difficult to get on with.
+e: Mit dem Chef ist nicht gut Kirschen essen. | The boss is not easy to get on with.
+e: Die Schwarzwälder Kirschtorte ist berühmt. | Black Forest cherry gateau is famous.
+@ karotte
+u: Feminine noun "carrot" (= Möhre, Mohrrübe, Gelbe Rübe regionally).
+e: Ich reibe Karotten für den Salat. | I'm grating carrots for the salad.
+e: Karotten sind gut für die Augen. | Carrots are good for your eyes.
+@ moehre
+u: Feminine noun "carrot" (common in northern Germany).
+e: Möhren schälen und klein schneiden. | Peel the carrots and chop them up.
+e: Das Pferd frisst eine Möhre. | The horse is eating a carrot.
+@ essig
+u: Masculine noun "vinegar". "Mit dem Plan ist es Essig" = the plan's gone down the drain.
+e: Mit unserem Urlaub ist es Essig. | Our holiday plans have fallen through.
+e: Mit Essig kann man Fenster putzen. | You can clean windows with vinegar.
+@ zwiebel
+u: Feminine noun "onion; bulb".
+e: Beim Zwiebelschneiden muss ich weinen. | Chopping onions makes me cry.
+e: Die Tulpenzwiebeln kommen im Herbst in die Erde. | Tulip bulbs go in the ground in autumn.
+@ ananas
+u: Feminine noun "pineapple" (plural Ananas or Ananasse).
+e: Die Ananas ist reif, wenn sie gut riecht. | The pineapple is ripe when it smells good.
+e: Ich kaufe eine frische Ananas. | I'm buying a fresh pineapple.
+@ bonbon
+u: Neuter (or masculine) noun "sweet, candy (hard)".
+e: Der Arzt gab dem Kind ein Bonbon. | The doctor gave the child a sweet.
+e: Hustenbonbons helfen bei Halsschmerzen. | Cough sweets help with a sore throat.
+@ spinat
+u: Masculine noun "spinach".
+e: Popeye isst Spinat und wird stark. | Popeye eats spinach and gets strong.
+e: Zum Fisch gibt es Spinat und Kartoffeln. | The fish comes with spinach and potatoes.
+@ gurke
+u: Feminine noun "cucumber; gherkin (saure Gurke)".
+e: Saure Gurken passen gut zum Brot. | Pickled gherkins go well with bread.
+e: Im Gurkensalat ist Dill. | There's dill in the cucumber salad.
+@ melone
+u: Feminine noun "melon; bowler hat".
+e: Die Wassermelone hat viele Kerne. | The watermelon has lots of seeds.
+e: Der Mann mit der Melone sieht aus wie Charlie Chaplin. | The man in the bowler hat looks like Charlie Chaplin.
+@ pfirsich
+u: Masculine noun "peach".
+e: Die Pfirsiche kommen aus Spanien. | The peaches come from Spain.
+e: Ich mag Pfirsichkuchen. | I like peach cake.
+@ nudel
+u: Feminine noun "noodle"; Nudeln = pasta.
+e: Heute gibt es Nudeln mit Tomatensoße. | Today we're having pasta with tomato sauce.
+e: Die Nudeln müssen zehn Minuten kochen. | The pasta needs to cook for ten minutes.
+@ suess
+u: Adjective "sweet; cute". "Wie süß!" = how cute!
+e: Wie süß! Ist das dein Hund? | How cute! Is that your dog?
+e: Ich mag nichts Süßes zum Frühstück. | I don't like anything sweet for breakfast.
+@ suessigkeiten
+u: Plural noun "sweets, confectionery, candy".
+e: Vor dem Essen gibt es keine Süßigkeiten. | No sweets before dinner.
+e: An der Kasse liegen immer Süßigkeiten. | There are always sweets at the checkout.
+@ suessen
+u: Regular verb "to sweeten".
+e: Der Joghurt ist mit Zucker gesüßt. | The yoghurt is sweetened with sugar.
+e: Die Limonade ist nur leicht gesüßt. | The lemonade is only lightly sweetened.
+@ pflaume
+u: Feminine noun "plum". "Du Pflaume!" = you idiot!
+e: Im September gibt es Pflaumenkuchen. | In September there's plum cake.
+e: Getrocknete Pflaumen helfen bei Verstopfung. | Prunes help with constipation.
+@ limonade
+u: Feminine noun "lemonade, soft drink"; colloquial "Limo".
+e: Zitronenlimonade ist mein Lieblingsgetränk. | Lemonade is my favourite drink.
+e: Möchtest du eine Limo? | Would you like a soft drink?
+@ sosse
+u: Feminine noun "sauce, gravy" (also Sauce).
+e: Möchtest du mehr Soße zum Braten? | Would you like more gravy with the roast?
+e: Die Soße ist mir zu scharf. | The sauce is too spicy for me.
+@ thailaendisch
+u: Adjective "Thai".
+e: Das thailändische Curry ist sehr scharf. | The Thai curry is very hot.
+e: Sie hat einen thailändischen Kochkurs gemacht. | She took a Thai cooking class.
+@ strumpf
+u: Masculine noun "stocking, sock".
+e: Er hat ein Loch im Strumpf. | He has a hole in his sock.
+e: Die Kinder hängen Strümpfe für den Nikolaus auf. | The children hang up stockings for St Nicholas.
+@ strumpfhose
+u: Feminine noun "tights, pantyhose".
+e: Die Strumpfhose hat eine Laufmasche. | The tights have a ladder.
+e: Im Winter trägt sie eine dicke Strumpfhose. | In winter she wears thick tights.
+@ trumpf
+u: Masculine noun "trump (card)". "Einen Trumpf in der Hand haben" = to hold a trump card.
+e: Wir haben noch einen Trumpf in der Hand. | We still have a trump card up our sleeve.
+e: Seine Erfahrung ist sein größter Trumpf. | His experience is his biggest asset.
+@ diamant
+u: Masculine weak noun "diamond" (gem).
+e: Diamanten sind härter als jedes andere Material. | Diamonds are harder than any other material.
+e: Sie bekam einen Ring mit drei Diamanten. | She got a ring with three diamonds.
+@ bluse
+u: Feminine noun "blouse".
+e: Zur Hose trägt sie eine weiße Bluse. | She's wearing a white blouse with the trousers.
+e: Die Bluse ist zu eng. | The blouse is too tight.
+@ leder
+u: Neuter noun "leather".
+e: Er trägt eine Jacke aus schwarzem Leder. | He's wearing a black leather jacket.
+e: Die Schuhe sind aus echtem Leder. | The shoes are genuine leather.
+@ klamotten
+u: Plural noun (colloquial) "clothes, stuff".
+e: Pack deine Klamotten ein, wir fahren! | Pack your stuff, we're off!
+e: Sie kauft ihre Klamotten im Secondhandladen. | She buys her clothes in a second-hand shop.
+@ aufknoepfen
+u: Separable verb "to unbutton".
+e: Knöpf dir den Mantel auf, es ist warm hier. | Unbutton your coat, it's warm in here.
+e: Der Arzt bat ihn, das Hemd aufzuknöpfen. | The doctor asked him to unbutton his shirt.
+@ zuknoepfen
+u: Separable verb "to button up". "Zugeknöpft" = buttoned-up, reserved.
+e: Er ist ziemlich zugeknöpft. | He's rather reserved.
+e: Das Kind kann die Jacke schon selbst zuknöpfen. | The child can already button up the jacket alone.
+@ im-nachhinein
+u: Adverbial phrase "in retrospect, with hindsight, afterwards".
+e: Im Nachhinein ist man immer klüger. | Hindsight is twenty-twenty.
+e: Das habe ich erst im Nachhinein erfahren. | I only found out afterwards.
+@ von-vornherein
+u: Adverbial phrase "from the outset, from the start".
+e: Das Projekt war von vornherein zum Scheitern verurteilt. | The project was doomed from the outset.
+e: Ich habe dir von vornherein gesagt, dass es schwierig wird. | I told you from the start it would be difficult.
+@ seit-jeher
+u: Adverbial phrase "always, from time immemorial".
+e: Menschen erzählen seit jeher Geschichten. | People have always told stories.
+e: Die Familie lebt seit jeher in diesem Dorf. | The family has always lived in this village.
+@ auf-anhieb
+u: Adverbial phrase "straight away, at the first attempt".
+e: Sie hat die Prüfung auf Anhieb bestanden. | She passed the exam at the first attempt.
+e: Wir haben uns auf Anhieb verstanden. | We got on straight away.
+@ hinreichend
+u: Adjective/adverb (formal) "sufficient(ly), adequate(ly)".
+e: Das Problem ist hinreichend bekannt. | The problem is well enough known.
+e: Für eine Verurteilung gibt es keinen hinreichenden Verdacht. | There isn't sufficient suspicion for a conviction.
+@ sieben
+u: Numeral "seven"; also regular verb "to sieve, to sift".
+e: Die sieben Zwerge wohnen hinter den Bergen. | The seven dwarfs live beyond the mountains.
+e: Mehl durch ein Sieb sieben. | Sift the flour through a sieve.
+@ siebt
+u: Ordinal "seventh" (der siebte); also "zu siebt" = the seven of us/them.
+e: Wir waren zu siebt im Auto. | There were seven of us in the car.
+e: Sie wohnt im siebten Stock. | She lives on the seventh floor.
+@ siebzehn
+u: Numeral "seventeen".
+e: Mit siebzehn darf man schon Auto fahren, aber nur in Begleitung. | At seventeen you can drive, but only accompanied.
+e: Der Zug fährt um siebzehn Uhr. | The train leaves at 5 pm.
+@ siebzig
+u: Numeral "seventy". "Die Siebziger" = the seventies.
+e: In den Siebzigern trug man Schlaghosen. | In the seventies people wore flares.
+e: Das kostet siebzig Euro. | That costs seventy euros.
+@ vorwiegend
+u: Adverb "predominantly, mainly".
+e: Die Kunden sind vorwiegend junge Leute. | The customers are mainly young people.
+e: Sie arbeitet vorwiegend von zu Hause. | She works mostly from home.
+@ wucht
+u: Feminine noun "force, impact". "Das ist eine Wucht!" (colloquial) = that's terrific!
+e: Der Sturm traf die Küste mit voller Wucht. | The storm hit the coast with full force.
+e: Das Konzert war eine Wucht! | The concert was terrific!
+@ matrose
+u: Masculine weak noun "sailor, seaman".
+e: Die Matrosen tragen blaue Uniformen. | The sailors wear blue uniforms.
+e: Er fuhr als Matrose zur See. | He went to sea as a sailor.
+@ hupen
+u: Regular verb "to honk, to sound the horn".
+e: Nach dem Sieg hupten die Fans die ganze Nacht. | After the win the fans honked all night.
+e: Hier darf man nicht hupen. | You're not allowed to sound your horn here.
+@ hupe
+u: Feminine noun "horn (car)".
+e: Die Hupe funktioniert nicht. | The horn doesn't work.
+e: Er drückte wütend auf die Hupe. | He angrily leaned on the horn.
+@ an-bord
+u: Adverbial phrase "on board, aboard".
+e: An Bord sind 200 Passagiere. | There are 200 passengers on board.
+e: Wir holen einen neuen Experten an Bord. | We're bringing a new expert on board.
+@ einbahnstrasse
+u: Feminine noun "one-way street". Also figurative: one-sided relationship.
+e: Freundschaft ist keine Einbahnstraße. | Friendship is not a one-way street.
+e: Er fuhr falsch herum in die Einbahnstraße. | He drove the wrong way up the one-way street.
+@ rapide
+u: Adjective/adverb "rapid(ly)".
+e: Die Zahl der Fälle nimmt rapide zu. | The number of cases is rising rapidly.
+e: Es gab einen rapiden Anstieg der Mieten. | There was a rapid rise in rents.
+@ strasse
+u: Feminine noun "street, road". "Auf der Straße" = in the street; "auf die Straße gehen" = to take to the streets (protest).
+e: Tausende gingen gegen den Krieg auf die Straße. | Thousands took to the streets against the war.
+e: Die Kinder spielen auf der Straße. | The children are playing in the street.
+@ hauptstrasse
+u: Feminine noun "main road, high street".
+e: Auf der Hauptstraße ist viel Verkehr. | There's a lot of traffic on the main road.
+e: Das Café liegt an der Hauptstraße. | The café is on the high street.
+@ landstrasse
+u: Feminine noun "country road, B-road" (not motorway).
+e: Auf der Landstraße darf man 100 fahren. | You can drive at 100 on country roads.
+e: Wir nehmen die Landstraße statt der Autobahn. | We'll take the country road instead of the motorway.
+@ baden-wuerttemberg
+u: Neuter proper noun "Baden-Württemberg (south-western German state)" (no article).
+e: In Baden-Württemberg spricht man Schwäbisch und Badisch. | In Baden-Württemberg people speak Swabian and Baden dialects.
+e: Mercedes und Porsche kommen aus Baden-Württemberg. | Mercedes and Porsche come from Baden-Württemberg.
+@ taube
+u: Feminine noun "pigeon, dove". As adjective: "taub" = deaf.
+e: Die Friedenstaube ist ein Symbol von Picasso. | The dove of peace is a symbol by Picasso.
+e: Auf dem Markusplatz gibt es viele Tauben. | There are lots of pigeons in St Mark's Square.
+@ ueberschwemmung
+u: Feminine noun "flood, flooding".
+e: Die Überschwemmung zerstörte hunderte Häuser. | The flood destroyed hundreds of houses.
+e: Im Bad gab es eine kleine Überschwemmung. | There was a small flood in the bathroom.
+@ hagel
+u: Masculine noun "hail; (figurative) hail, barrage".
+e: Ein Hagel von Steinen traf die Polizei. | A hail of stones hit the police.
+e: Für morgen ist Gewitter mit Hagel angesagt. | Storms with hail are forecast for tomorrow.
+@ hageln
+u: Impersonal verb "to hail"; figuratively "Kritik hagelt" = criticism rains down.
+e: Nach der Rede hagelte es Kritik. | After the speech criticism rained down.
+e: Gestern hat es stark gehagelt. | It hailed heavily yesterday.
+@ recycling
+u: Neuter noun "recycling".
+e: Glas eignet sich gut für das Recycling. | Glass is well suited to recycling.
+e: Das Papier ist aus Recycling-Material. | The paper is made from recycled material.
+@ kamel
+u: Neuter noun "camel; (colloquial) idiot".
+e: Wir sind auf Kamelen durch die Wüste geritten. | We rode camels through the desert.
+e: Ich Kamel habe den Schlüssel vergessen! | Idiot that I am, I forgot the key!
+@ abgas
+u: Neuter noun "exhaust (fumes), emissions"; usually plural.
+e: Der Abgasskandal kostete VW Milliarden. | The emissions scandal cost VW billions.
+e: Elektroautos haben keine Abgase. | Electric cars have no exhaust fumes.
+@ duerre
+u: Feminine noun "drought".
+e: Die Dürre dauert schon drei Jahre. | The drought has been going on for three years.
+e: Wegen der Dürre ist Wasser knapp. | Water is scarce because of the drought.
+@ duerr
+u: Adjective "skinny, scrawny; dry, arid; meagre". "Dürre Worte" = few words.
+e: Er erklärte es in dürren Worten. | He explained it in a few curt words.
+e: Das dürre Gras brennt leicht. | The dry grass burns easily.
+@ delfin
+u: Masculine noun "dolphin" (also Delphin).
+e: Delfine sind sehr intelligent. | Dolphins are very intelligent.
+e: Vom Boot aus sahen wir Delfine. | We saw dolphins from the boat.
+@ zebra
+u: Neuter noun "zebra".
+e: Die Zebras trinken am Fluss. | The zebras are drinking at the river.
+e: Hat das Zebra schwarze oder weiße Streifen? | Does the zebra have black or white stripes?
+@ zebrastreifen
+u: Masculine noun "zebra crossing, crosswalk".
+e: Am Zebrastreifen müssen Autos halten. | Cars must stop at zebra crossings.
+e: Das Kind überquert die Straße am Zebrastreifen. | The child crosses the road at the zebra crossing.
+@ gefluegel
+u: Neuter noun "poultry".
+e: Geflügel muss gut durchgebraten werden. | Poultry must be well cooked through.
+e: Auf dem Hof gibt es Hühner, Enten und anderes Geflügel. | On the farm there are chickens, ducks and other poultry.
+@ giraffe
+u: Feminine noun "giraffe".
+e: Die Giraffe ist das höchste Tier der Welt. | The giraffe is the tallest animal in the world.
+e: Im Zoo wurde eine Giraffe geboren. | A giraffe was born at the zoo.
+@ papagei
+u: Masculine noun "parrot". "Etwas wie ein Papagei nachplappern" = to parrot something.
+e: Er plappert alles nach wie ein Papagei. | He parrots everything.
+e: Der Papagei sagt „Hallo". | The parrot says "hello".
+@ aushoehlen
+u: Separable verb "to hollow out; to undermine, to erode".
+e: Wir höhlen den Kürbis aus. | We're hollowing out the pumpkin.
+e: Steter Tropfen höhlt den Stein. | Constant dripping wears away the stone.
+@ zins
+u: Masculine noun "interest" (usually plural Zinsen); also (regional) rent.
+e: Die Bank zahlt kaum noch Zinsen. | The bank hardly pays any interest any more.
+e: Er hat es ihm mit Zinsen zurückgezahlt. | He paid him back with interest.
+@ zinssatz
+u: Masculine noun "interest rate".
+e: Die EZB hat den Zinssatz erhöht. | The ECB has raised the interest rate.
+e: Der Kredit hat einen festen Zinssatz. | The loan has a fixed interest rate.
+@ quittung
+u: Feminine noun "receipt; (figurative) comeuppance".
+e: Die Quittung für seine Faulheit bekam er bei der Prüfung. | He paid the price for his laziness in the exam.
+e: Heb die Quittung auf! | Keep the receipt!
+@ unbefristet
+u: Adjective "permanent, open-ended, unlimited".
+e: Sie hat eine unbefristete Stelle bekommen. | She's got a permanent position.
+e: Die Gewerkschaft droht mit einem unbefristeten Streik. | The union is threatening an indefinite strike.
+@ fleissig
+u: Adjective/adverb "hard-working, diligent; (colloquial) a lot".
+e: Er hat fleißig gelernt. | He studied hard.
+e: Die Bienen sind fleißig. | The bees are busy.
+@ fleiss
+u: Masculine noun "diligence, hard work".
+e: Mit Fleiß und Geduld hat sie es geschafft. | She made it through hard work and patience.
+e: Sein Erfolg ist das Ergebnis von Fleiß. | His success is the result of hard work.
+@ klempner
+u: Masculine noun "plumber".
+e: Wir müssen den Klempner rufen, das Rohr ist undicht. | We need to call the plumber, the pipe is leaking.
+e: Ein Klempner kostet am Wochenende extra. | A plumber costs extra at weekends.
+@ wechselgeld
+u: Neuter noun "change (money given back)".
+e: Stimmt so, Sie können das Wechselgeld behalten. | Keep the change.
+e: Der Automat gibt kein Wechselgeld. | The machine doesn't give change.
+@ einkuenfte
+u: Plural noun "income, earnings".
+e: Die Einkünfte müssen versteuert werden. | Income has to be taxed.
+e: Sie hat Einkünfte aus Vermietung. | She has income from letting property.
+@ freiwillige
+u: Masculine/feminine noun declined like an adjective "volunteer" (ein Freiwilliger).
+e: Die Freiwillige Feuerwehr besteht aus Freiwilligen. | The volunteer fire brigade is made up of volunteers.
+e: Gibt es einen Freiwilligen? | Are there any volunteers?
+@ aufwendungen
+u: Plural noun "expenses, expenditure".
+e: Die Firma erstattet alle Aufwendungen. | The company reimburses all expenses.
+e: Die Aufwendungen für Forschung sind gestiegen. | Expenditure on research has risen.
+@ bleistift
+u: Masculine noun "pencil".
+e: Der Bleistift ist stumpf, ich muss ihn spitzen. | The pencil is blunt, I need to sharpen it.
+e: Die Skizze ist mit Bleistift gezeichnet. | The sketch is drawn in pencil.
+@ kuli
+u: Masculine noun (colloquial) "ballpoint pen, biro" (from Kugelschreiber).
+e: Der Kuli schreibt nicht mehr. | The biro doesn't write any more.
+e: Unterschreiben Sie bitte mit blauem Kuli. | Please sign in blue ballpoint pen.
+@ fueller
+u: Masculine noun "fountain pen" (short for Füllfederhalter).
+e: In der Grundschule schreiben Kinder mit Füller. | In primary school children write with a fountain pen.
+e: Die Patrone im Füller ist leer. | The cartridge in the fountain pen is empty.
+@ radiergummi
+u: Masculine noun "rubber, eraser".
+e: Mit dem Radiergummi kann man Bleistift wegradieren. | You can rub out pencil with an eraser.
+e: Kann ich mir deinen Radiergummi leihen? | Can I borrow your rubber?
+@ lineal
+u: Neuter noun "ruler".
+e: Das Lineal ist 30 Zentimeter lang. | The ruler is 30 centimetres long.
+e: Miss die Seite mit dem Lineal. | Measure the side with the ruler.
+@ philologie
+u: Feminine noun "philology (study of language and literature)".
+e: Er ist Professor für klassische Philologie. | He's a professor of classics.
+e: Die Philologie untersucht alte Texte. | Philology studies old texts.
+@ fundiert
+u: Adjective "well-founded, sound, solid".
+e: Die Kritik ist gut fundiert. | The criticism is well founded.
+e: Wir brauchen eine fundierte Analyse. | We need a sound analysis.
+@ stundenplan
+u: Masculine noun "timetable, schedule (school)".
+e: Mathe steht dreimal pro Woche auf dem Stundenplan. | Maths is on the timetable three times a week.
+e: Ich habe einen vollen Stundenplan. | I have a packed schedule.
+@ freudsch
+u: Adjective "Freudian". "Ein freudscher Versprecher" = a Freudian slip.
+e: Er sagte „Ex-Frau" statt „Frau" – ein freudscher Versprecher. | He said "ex-wife" instead of "wife" – a Freudian slip.
+e: Das ist eine freudsche Deutung des Traums. | That's a Freudian interpretation of the dream.
+@ journalistisch
+u: Adjective/adverb "journalistic(ally)".
+e: Sie hat ihre journalistische Laufbahn bei einer Lokalzeitung begonnen. | She began her journalistic career at a local paper.
+e: Der Artikel ist journalistisch sauber recherchiert. | The article is thoroughly researched from a journalistic point of view.
+@ silbe
+u: Feminine noun "syllable". "Keine Silbe" = not a word.
+e: Die Betonung liegt auf der zweiten Silbe. | The stress is on the second syllable.
+e: Davon hat er keine Silbe gesagt. | He didn't say a word about it.
+@ vokabel
+u: Feminine noun "(vocabulary) word"; plural Vokabeln = vocabulary.
+e: Vor dem Test lerne ich die Vokabeln. | I learn the vocabulary before the test.
+e: Diese Vokabel kenne ich nicht. | I don't know this word.
+@ entgegnen
+u: Inseparable verb "to reply, to retort" (+ dative person).
+e: Darauf entgegnete er nichts. | He made no reply to that.
+e: Sie entgegnete ihm, dass sie keine Zeit habe. | She replied that she had no time.
+@ gruessen
+u: Regular verb "to greet, to say hello to". "Grüß Gott" = hello (southern Germany/Austria).
+e: In Bayern sagt man „Grüß Gott". | In Bavaria people say "Grüß Gott".
+e: Er grüßt mich nie auf der Straße. | He never says hello to me in the street.
+@ gruss
+u: Masculine noun "greeting". "Mit freundlichen Grüßen" = Yours sincerely.
+e: Mit freundlichen Grüßen, Anna Schmidt | Yours sincerely, Anna Schmidt
+e: Sag ihr einen schönen Gruß von mir! | Say hello to her from me!
+@ begruessen
+u: Inseparable verb "to welcome, to greet; to welcome (approve of)".
+e: Wir begrüßen die Entscheidung der Regierung. | We welcome the government's decision.
+e: Der Gastgeber begrüßte jeden Gast persönlich. | The host greeted each guest personally.
+@ begruessung
+u: Feminine noun "welcome, greeting".
+e: Zur Begrüßung gab es ein Glas Sekt. | There was a glass of sparkling wine as a welcome.
+e: Zur Begrüßung umarmte sie mich. | She hugged me in greeting.
+@ raffen
+u: Regular verb "to grab, to amass; (colloquial) to get, to understand".
+e: Ich raff das nicht. | I don't get it.
+e: Er hat ein Vermögen zusammengerafft. | He amassed a fortune.
+@ in-anbetracht-prep
+u: Preposition with genitive (formal) "in view of, considering".
+e: In Anbetracht der Umstände war das eine gute Leistung. | Considering the circumstances, that was a good performance.
+e: In Anbetracht seines Alters ist er sehr fit. | He's very fit for his age.
+@ im-endeffekt-adv
+u: Adverbial phrase (colloquial) "in the end, ultimately".
+e: Im Endeffekt hat es mehr gekostet als geplant. | In the end it cost more than planned.
+e: Im Endeffekt zahlt der Kunde. | Ultimately the customer pays.
+@ traene
+u: Feminine noun "tear (from crying)". "Tränen lachen" = to laugh till one cries.
+e: Wir haben Tränen gelacht. | We laughed till we cried.
+e: Ihm kamen die Tränen. | He was moved to tears.
+@ manieren
+u: Plural noun "manners".
+e: Wo sind deine Manieren? | Where are your manners?
+e: Sie hat gute Manieren. | She has good manners.
+@ stossen
+u: Strong verb "to push, to bump; to come across (auf); to join (zu)" (stieß, gestoßen).
+e: Wir sind auf ein Problem gestoßen. | We've come across a problem.
+e: Später stieß noch ein Freund zu uns. | Later a friend joined us.
+@ stoss
+u: Masculine noun "push, shove, blow; pile, stack".
+e: Auf dem Tisch liegt ein Stoß Akten. | There's a pile of files on the desk.
+e: Ein Stoß von hinten warf ihn um. | A shove from behind knocked him over.
+@ verstossen
+u: Inseparable strong verb "to violate (gegen = against); to disown, to cast out".
+e: Die Firma hat gegen den Datenschutz verstoßen. | The company violated data protection rules.
+e: Der Vater hat seinen Sohn verstoßen. | The father disowned his son.
+@ verstoss
+u: Masculine noun "violation, infringement (gegen = of)".
+e: Bei Verstößen droht eine Strafe. | Violations are subject to a fine.
+e: Das ist ein klarer Verstoß gegen die Menschenrechte. | That's a clear violation of human rights.
+@ anstossen
+u: Separable strong verb "to clink glasses, to toast (auf = to); to initiate; to bump".
+e: Wir stoßen auf das neue Jahr an! | Let's toast the New Year!
+e: Er hat eine wichtige Debatte angestoßen. | He sparked an important debate.
+@ anstoss
+u: Masculine noun "kick-off; impetus; offence". "Anstoß nehmen an" = to take offence at.
+e: Viele nahmen Anstoß an seiner Rede. | Many took offence at his speech.
+e: Der Bericht gab den Anstoß zu Reformen. | The report provided the impetus for reform.
+@ ausstossen
+u: Separable strong verb "to emit, to give off; to let out (cry); to expel".
+e: Sie stieß einen Schrei aus. | She let out a scream.
+e: Er wurde aus der Gruppe ausgestoßen. | He was expelled from the group.
+@ ausstoss
+u: Masculine noun "emission(s), output".
+e: Der Ausstoß des Werks liegt bei 1000 Autos am Tag. | The plant's output is 1,000 cars a day.
+e: Das Gesetz begrenzt den Ausstoß von Schadstoffen. | The law limits emissions of pollutants.
+@ freistoss
+u: Masculine noun "free kick".
+e: Der Schiedsrichter gab einen Freistoß. | The referee awarded a free kick.
+e: Er hat das Tor per Freistoß erzielt. | He scored from a free kick.
+@ zustossen
+u: Separable strong verb "to happen to (+ dative; sein); to stab, to thrust (haben)".
+e: Was ist dir zugestoßen? | What happened to you?
+e: Der Täter stieß mit dem Messer zu. | The attacker lunged with the knife.
+@ fahndung
+u: Feminine noun "manhunt, search (police)".
+e: Die Fahndung nach dem Mörder läuft. | The hunt for the murderer is under way.
+e: Er steht auf der Fahndungsliste. | He's on the wanted list.
+@ fahnden
+u: Regular verb "to search, to hunt (nach = for)" (police).
+e: Interpol fahndet weltweit nach ihm. | Interpol is searching for him worldwide.
+e: Die Ermittler fahnden nach Zeugen. | The investigators are looking for witnesses.
+@ krawall
+u: Masculine noun "riot; racket, din". "Krawall machen" = to kick up a racket.
+e: Die Nachbarn machen jede Nacht Krawall. | The neighbours make a racket every night.
+e: Bei den Krawallen wurden Autos angezündet. | Cars were set on fire during the riots.
+@ vorstandsvorsitzende
+u: Masculine/feminine noun declined like an adjective "chief executive, CEO, chair of the board".
+e: Sie ist die erste Vorstandsvorsitzende des Konzerns. | She's the group's first female CEO.
+e: Der Vorstandsvorsitzende verdient zehn Millionen im Jahr. | The CEO earns ten million a year.
+@ landesvorsitzende
+u: Masculine/feminine noun declined like an adjective "state party leader".
+e: Sie wurde zur Landesvorsitzenden gewählt. | She was elected state party leader.
+e: Die Landesvorsitzende der Grünen kritisierte den Plan. | The Greens' state leader criticised the plan.
+@ ungarn
+u: Neuter proper noun "Hungary" (no article).
+e: Ungarn ist Mitglied der EU. | Hungary is a member of the EU.
+e: Der Plattensee liegt in Ungarn. | Lake Balaton is in Hungary.
+@ prozess
+u: Masculine noun "process; trial, lawsuit". "Kurzen Prozess machen" = to make short work of.
+e: Lernen ist ein langer Prozess. | Learning is a long process.
+e: Mit dem Gegner machte er kurzen Prozess. | He made short work of his opponent.
+@ prozession
+u: Feminine noun "procession (religious)".
+e: An Fronleichnam gibt es Prozessionen. | There are processions on Corpus Christi.
+e: Eine lange Prozession von Autos folgte dem Sarg. | A long procession of cars followed the coffin.
+@ verueben
+u: Inseparable verb "to commit (crime, attack)".
+e: Die Gruppe verübte mehrere Anschläge. | The group carried out several attacks.
+e: Der Einbruch wurde in der Nacht verübt. | The burglary was committed at night.
+@ grossbritannien
+u: Neuter proper noun "Great Britain" (no article).
+e: In Großbritannien fährt man links. | In Great Britain people drive on the left.
+e: Großbritannien hat die EU 2020 verlassen. | Britain left the EU in 2020.
+@ unabhaengige
+u: Masculine/feminine noun declined like an adjective "independent (candidate)".
+e: Bei der Wahl treten drei Unabhängige an. | Three independents are standing in the election.
+e: Als Unabhängige gehört sie keiner Partei an. | As an independent she doesn't belong to any party.
+@ gazastreifen
+u: Masculine proper noun "the Gaza Strip" (always der Gazastreifen).
+e: Im Gazastreifen leben über zwei Millionen Menschen. | Over two million people live in the Gaza Strip.
+e: Hilfsgüter wurden in den Gazastreifen gebracht. | Aid was brought into the Gaza Strip.
+@ apokalypse
+u: Feminine noun "apocalypse".
+e: Manche fürchten eine Klima-Apokalypse. | Some fear a climate apocalypse.
+e: In Zombiefilmen geht es oft um die Apokalypse. | Zombie films are often about the apocalypse.
+@ geige
+u: Feminine noun "violin, fiddle". "Die erste Geige spielen" = to call the tune.
+e: In der Familie spielt sie die erste Geige. | She calls the tune in the family.
+e: Er übt jeden Tag zwei Stunden Geige. | He practises the violin two hours a day.
+@ floete
+u: Feminine noun "flute; recorder (Blockflöte)".
+e: In der Grundschule lernen viele Kinder Blockflöte. | Many children learn the recorder in primary school.
+e: Die Zauberflöte ist eine Oper von Mozart. | The Magic Flute is an opera by Mozart.
+@ game
+u: Neuter noun (colloquial) "video game".
+e: Das Game hat Millionen Spieler. | The game has millions of players.
+e: Er entwickelt Games für Smartphones. | He develops games for smartphones.
+@ gamer
+u: Masculine noun "gamer" (feminine Gamerin).
+e: Die Gamescom ist ein Treffen für Gamer. | Gamescom is a meeting for gamers.
+e: Viele Gamer streamen ihre Spiele live. | Many gamers stream their games live.
+@ trompete
+u: Feminine noun "trumpet".
+e: Louis Armstrong spielte Trompete. | Louis Armstrong played the trumpet.
+e: Er spielt Trompete in einer Jazzband. | He plays trumpet in a jazz band.
+@ popmusik
+u: Feminine noun "pop music".
+e: ABBA hat die Popmusik geprägt. | ABBA shaped pop music.
+e: Im Radio läuft nur Popmusik. | The radio only plays pop music.
+@ fuss
+u: Masculine noun "foot; base". "Auf eigenen Füßen stehen" = to stand on one's own two feet.
+e: Mit 18 will er auf eigenen Füßen stehen. | At 18 he wants to stand on his own two feet.
+e: Wir wohnen am Fuß des Berges. | We live at the foot of the mountain.
+@ zu-fuss
+u: Adverbial phrase "on foot".
+e: Zum Bahnhof sind es zu Fuß zehn Minuten. | It's ten minutes on foot to the station.
+e: Wir sind den ganzen Weg zu Fuß gegangen. | We walked the whole way.
+@ fussgaenger
+u: Masculine noun "pedestrian" (feminine Fußgängerin).
+e: Ein Auto hat einen Fußgänger angefahren. | A car hit a pedestrian.
+e: Für Fußgänger ist die Brücke gesperrt. | The bridge is closed to pedestrians.
+@ fussgaengerzone
+u: Feminine noun "pedestrian zone, pedestrian precinct".
+e: In der Fußgängerzone dürfen keine Autos fahren. | No cars are allowed in the pedestrian zone.
+e: Wir treffen uns am Brunnen in der Fußgängerzone. | Let's meet at the fountain in the pedestrian zone.
+@ fussweg
+u: Masculine noun "footpath; walk (distance)".
+e: Das Hotel liegt fünf Minuten Fußweg vom Strand. | The hotel is a five-minute walk from the beach.
+e: Ein schmaler Fußweg führt zum See. | A narrow footpath leads to the lake.
+@ barfuss
+u: Adjective/adverb "barefoot".
+e: Barfuß über die Wiese laufen ist herrlich. | Walking barefoot through the meadow is wonderful.
+e: Er stand barfuß in der Küche. | He stood barefoot in the kitchen.
+@ fussball
+u: Masculine noun "football, soccer; football (ball)".
+e: Fußball ist in Deutschland Volkssport Nummer eins. | Football is Germany's number one sport.
+e: Der Junge kickt den Fußball gegen die Wand. | The boy kicks the football against the wall.
+@ fussballspiel
+u: Neuter noun "football match".
+e: Das Fußballspiel endete unentschieden. | The football match ended in a draw.
+e: Wir gehen am Samstag zum Fußballspiel. | We're going to the football match on Saturday.
+@ fussballfan
+u: Masculine noun "football fan".
+e: Er ist ein großer Fußballfan. | He's a big football fan.
+e: Tausende Fußballfans feierten auf dem Platz. | Thousands of football fans celebrated in the square.
+@ fixieren
+u: Regular verb "to fix, to fasten; to stare at; to set down (in writing)". "Fixiert auf" = fixated on.
+e: Der Fuchs fixierte die Hühner. | The fox stared intently at the chickens.
+e: Die Vereinbarung wurde schriftlich fixiert. | The agreement was set down in writing.
+@ schall
+u: Masculine noun "sound". "Schall und Rauch" = meaningless, nothing but words.
+e: Name ist Schall und Rauch. | A name is just a name.
+e: Das Flugzeug fliegt schneller als der Schall. | The plane flies faster than sound.
+@ schallplatte
+u: Feminine noun "record (vinyl)".
+e: Schallplatten sind wieder in Mode. | Vinyl records are back in fashion.
+e: Er legt eine Schallplatte auf. | He puts on a record.
+@ schweissen
+u: Regular verb "to weld". "Zusammenschweißen" = to bond (people).
+e: Die schwere Zeit hat uns zusammengeschweißt. | The hard times bonded us together.
+e: Er lässt den Auspuff schweißen. | He's having the exhaust welded.
+@ flatrate
+u: Feminine noun "flat rate (phone, internet)".
+e: Mit der Flatrate kann man unbegrenzt telefonieren. | With the flat rate you can make unlimited calls.
+e: Die Internet-Flatrate kostet 30 Euro im Monat. | The internet flat rate costs 30 euros a month.
+@ gescheit
+u: Adjective/adverb "clever, sensible; (colloquial) proper, decent".
+e: Sei gescheit und hör auf damit! | Be sensible and stop it!
+e: Ich habe seit Tagen nichts Gescheites gegessen. | I haven't eaten anything decent for days.
+@ weiss
+u: Adjective "white"; also "ich/er weiß" from wissen = to know.
+e: Ich weiß nicht, wo er ist. | I don't know where he is.
+e: Das Weiße Haus liegt in Washington. | The White House is in Washington.
+@ praezise
+u: Adjective/adverb "precise(ly)".
+e: Kannst du das präziser formulieren? | Can you put that more precisely?
+e: Die Uhr geht präzise. | The clock keeps precise time.
+@ knicken
+u: Regular verb "to fold, to crease; to snap, to bend". "Das kannst du knicken" (colloquial) = forget it.
+e: Den Plan kannst du knicken. | You can forget that plan.
+e: Der Sturm hat die Bäume geknickt. | The storm snapped the trees.
+@ picknick
+u: Neuter noun "picnic".
+e: Wir haben einen Korb fürs Picknick gepackt. | We've packed a basket for the picnic.
+e: Das Picknick fiel wegen Regen aus. | The picnic was rained off.
+@ vertikal
+u: Adjective/adverb "vertical(ly)".
+e: Die Streifen verlaufen vertikal. | The stripes run vertically.
+e: Das Video ist im vertikalen Format. | The video is in vertical format.

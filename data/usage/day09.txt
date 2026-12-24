@@ -1,0 +1,765 @@
+# Day 9 usage notes
+@ eigen
+u: Adjective "own; peculiar, particular". Always declined before a noun (mein eigenes Auto). "Auf eigene Faust" = on one's own initiative.
+e: Er hat seinen eigenen Kopf. | He has a mind of his own.
+e: Sie macht alles auf eigene Faust. | She does everything off her own bat.
+@ eigentlich
+u: Adverb "actually, really, in fact"; as a particle it softens questions or adds surprise. Adjective "real, actual" (der eigentliche Grund).
+e: Eigentlich habe ich keine Zeit. | Actually, I don't have time.
+e: Was ist der eigentliche Grund? | What's the real reason?
+@ eigenschaft
+u: Feminine noun "quality, characteristic, property". "In seiner Eigenschaft als" = in his capacity as.
+e: Wasser hat besondere Eigenschaften. | Water has special properties.
+e: In ihrer Eigenschaft als Ärztin half sie sofort. | In her capacity as a doctor she helped immediately.
+@ eigentum
+u: Neuter noun "property, ownership".
+e: Das ist fremdes Eigentum, nicht anfassen! | That's someone else's property, don't touch!
+e: Geistiges Eigentum muss geschützt werden. | Intellectual property must be protected.
+@ eigentuemer
+u: Masculine noun "owner, proprietor" (feminine Eigentümerin).
+e: Wer ist der Eigentümer dieses Autos? | Who's the owner of this car?
+e: Die Eigentümerin wohnt im Erdgeschoss. | The owner lives on the ground floor.
+@ eigentumswohnung
+u: Feminine noun "owner-occupied flat, condominium" (as opposed to a rented Mietwohnung).
+e: Eine Eigentumswohnung ist hier sehr teuer. | An owner-occupied flat is very expensive here.
+e: Sie vermieten ihre Eigentumswohnung. | They rent out their flat.
+@ eigenstaendig
+u: Adjective/adverb "independent(ly), autonomous(ly)".
+e: Die Kinder lernen, eigenständig zu denken. | The children learn to think independently.
+e: Das ist ein eigenständiges Unternehmen. | That's an independent company.
+@ eigenartig
+u: Adjective "strange, peculiar, odd" (= seltsam).
+e: Er hat einen eigenartigen Humor. | He has a peculiar sense of humour.
+e: Das finde ich eigenartig. | I find that strange.
+@ eignen
+u: Reflexive verb "sich eignen für/als" = to be suitable for/as.
+e: Dieser Stoff eignet sich als Geschenk. | This fabric makes a good present.
+e: Er eignet sich nicht für den Job. | He's not suited to the job.
+@ geeignet
+u: Adjective "suitable, appropriate" (für + accusative).
+e: Jetzt ist nicht der geeignete Moment. | Now isn't the right moment.
+e: Wir suchen einen geeigneten Kandidaten. | We're looking for a suitable candidate.
+@ ereignen
+u: Reflexive verb "sich ereignen" = to happen, to occur (formal; usually events, accidents).
+e: Wo hat sich das ereignet? | Where did that happen?
+e: Seitdem hat sich nichts ereignet. | Nothing has happened since.
+@ ereignis
+u: Neuter noun "event, occurrence" (plural Ereignisse).
+e: Das Ereignis wurde live übertragen. | The event was broadcast live.
+e: Die Ereignisse überschlugen sich. | Events came thick and fast.
+@ aneignen
+u: Separable reflexive verb "sich (dative) etwas aneignen" = to acquire (knowledge, skills); to appropriate.
+e: Ich habe mir die Sprache selbst angeeignet. | I taught myself the language.
+e: Er hat sich das Geld unrechtmäßig angeeignet. | He appropriated the money unlawfully.
+@ lang
+u: Adjective "long" (space and time). After time expressions: "drei Jahre lang" = for three years. Comparative länger, superlative am längsten.
+e: Sie hat lange blonde Haare. | She has long blonde hair.
+e: Ich habe zwei Jahre lang in Bonn gewohnt. | I lived in Bonn for two years.
+@ lange
+u: Adverb "(for) a long time". "Schon lange" = for a long time already; "noch lange nicht" = not by a long way.
+e: Wie lange dauert der Film? | How long is the film?
+e: Das ist noch lange nicht fertig. | That's far from finished.
+@ langsam
+u: Adjective/adverb "slow(ly)"; colloquially "gradually, about time": Langsam reicht's!
+e: Langsam wird es dunkel. | It's gradually getting dark.
+e: Er ist ein langsamer Esser. | He's a slow eater.
+@ laengst
+u: Adverb "long ago, for a long time; by far". "Längst nicht" = not nearly.
+e: Er ist längst nach Hause gegangen. | He went home long ago.
+e: Das ist längst nicht alles. | That's not nearly everything.
+@ laenge
+u: Feminine noun "length; longitude". "In die Länge ziehen" = to drag out.
+e: Er zieht die Diskussion in die Länge. | He drags the discussion out.
+e: Der Film hat einige Längen. | The film has a few slow parts.
+@ verlaengern
+u: Inseparable verb "to extend, to lengthen, to renew".
+e: Mein Pass muss verlängert werden. | My passport needs to be renewed.
+e: Wir verlängern unseren Urlaub um eine Woche. | We're extending our holiday by a week.
+@ verlaengerung
+u: Feminine noun "extension; extra time (sport); extension cable (Verlängerungskabel)".
+e: Ich habe eine Verlängerung der Frist beantragt. | I've requested an extension of the deadline.
+e: Wir brauchen eine Verlängerung für die Lampe. | We need an extension lead for the lamp.
+@ langfristig
+u: Adjective/adverb "long-term; in the long run". Opposite: kurzfristig.
+e: Langfristig wird sich das lohnen. | That will pay off in the long run.
+e: Wir planen langfristig. | We plan for the long term.
+@ entlang
+u: Preposition "along", usually after the noun with the accusative (die Straße entlang) or with an + dative + entlang.
+e: Gehen Sie die Straße entlang bis zur Kirche. | Go along the street to the church.
+e: Entlang der Küste gibt es viele Hotels. | There are many hotels along the coast.
+@ verlangen
+u: Inseparable verb "to demand, to require, to ask for"; "verlangen nach" = to long for, to ask for.
+e: Das ist zu viel verlangt. | That's asking too much.
+e: Am Telefon wird nach dir verlangt. | You're wanted on the phone.
+@ verlangen-noun
+u: Neuter noun "desire, longing (nach + dative); demand". "Auf Verlangen" = on request.
+e: Auf Verlangen zeigen Sie bitte Ihren Ausweis. | Please show your ID on request.
+e: Sie spürte ein Verlangen nach Ruhe. | She felt a longing for peace.
+@ gelangen
+u: Inseparable verb with sein "to reach, to get to, to arrive at" (formal); "zu einer Einsicht gelangen" = to come to a realisation.
+e: Wir gelangten zu dem Schluss, dass er recht hatte. | We came to the conclusion that he was right.
+e: Die Informationen gelangten an die Presse. | The information reached the press.
+@ erlangen
+u: Inseparable verb "to attain, to obtain, to achieve" (formal).
+e: Sie erlangte großen Ruhm. | She achieved great fame.
+e: Er hat das Bewusstsein wieder erlangt. | He regained consciousness.
+@ belangen
+u: Inseparable verb "to prosecute, to sue, to hold liable" (legal).
+e: Dafür kann man Sie gerichtlich belangen. | You could be prosecuted for that.
+e: Der Fahrer wurde nicht belangt. | The driver wasn't held liable.
+@ belang
+u: Masculine noun "importance"; plural Belange = interests, concerns. "Von/ohne Belang" = relevant/irrelevant.
+e: Seine Meinung ist ohne Belang. | His opinion is of no importance.
+e: Die Belange der Bürger müssen berücksichtigt werden. | The citizens' concerns must be taken into account.
+@ stundenlang
+u: Adjective/adverb "for hours (on end)".
+e: Sie telefoniert stundenlang. | She's on the phone for hours.
+e: Nach stundenlanger Suche fanden wir ihn. | After hours of searching we found him.
+@ monatelang
+u: Adjective/adverb "for months".
+e: Wir haben monatelang gespart. | We saved for months.
+e: Nach monatelangem Streit gab es eine Lösung. | After months of dispute there was a solution.
+@ wochenlang
+u: Adjective/adverb "for weeks".
+e: Es hat wochenlang nicht geregnet. | It hasn't rained for weeks.
+e: Die wochenlange Hitze war schlimm. | The weeks-long heat was bad.
+@ waehrend
+u: Preposition with the genitive "during" (colloquially also dative); conjunction "while, whereas" (verb at the end).
+e: Während ich koche, deckst du den Tisch. | While I cook, you lay the table.
+e: Er ist groß, während sie klein ist. | He's tall, whereas she's short.
+@ waehrenddessen
+u: Adverb "meanwhile, in the meantime".
+e: Ich kaufe ein, währenddessen kannst du aufräumen. | I'll go shopping; meanwhile you can tidy up.
+e: Währenddessen schliefen die Kinder. | Meanwhile the children were asleep.
+@ gewaehren
+u: Inseparable verb "to grant, to give (formal)". "Jemanden gewähren lassen" = to let someone do as they please.
+e: Wir gewähren Ihnen zehn Prozent Rabatt. | We'll give you a ten percent discount.
+e: Lass ihn gewähren! | Let him do as he likes!
+@ gewaehrleisten
+u: Inseparable verb "to guarantee, to ensure".
+e: Die Qualität ist nicht gewährleistet. | Quality isn't guaranteed.
+e: Wie wollen Sie das gewährleisten? | How do you intend to ensure that?
+@ waehrung
+u: Feminine noun "currency".
+e: Der Euro ist eine gemeinsame Währung. | The euro is a common currency.
+e: In welcher Währung zahlen Sie? | In which currency are you paying?
+@ bewaehren
+u: Inseparable reflexive verb "sich bewähren" = to prove oneself, to prove its worth.
+e: Er hat sich als Chef bewährt. | He has proved himself as a boss.
+e: Das ist ein bewährtes Rezept. | That's a tried and tested recipe.
+@ bewaehrung
+u: Feminine noun "probation (legal); proving oneself". "Auf Bewährung" = on probation, suspended.
+e: Die Strafe wurde zur Bewährung ausgesetzt. | The sentence was suspended.
+e: Er steht unter Bewährung. | He's on probation.
+@ uhr
+u: Feminine noun "clock, watch; o'clock". "Wie viel Uhr ist es?" = what time is it?; "rund um die Uhr" = round the clock. Note: "Stunde" is an hour (duration).
+e: Wie viel Uhr ist es? | What time is it?
+e: Die Apotheke ist rund um die Uhr geöffnet. | The pharmacy is open round the clock.
+@ armbanduhr
+u: Feminine noun "wristwatch".
+e: Meine Armbanduhr geht nach. | My watch is slow.
+e: Sie bekam eine Armbanduhr zum Abitur. | She got a wristwatch for passing her final exams.
+@ ende
+u: Neuter noun "end". "Zu Ende" = over; "am Ende" = in the end; "Ende Mai" = at the end of May (no preposition).
+e: Die Ferien sind zu Ende. | The holidays are over.
+e: Ende Mai ziehen wir um. | We're moving at the end of May.
+@ beendigung
+u: Feminine noun "ending, termination, completion" (formal).
+e: Nach Beendigung der Arbeit gehen alle nach Hause. | When the work is completed, everyone goes home.
+e: Die Beendigung des Vertrags kostet Geld. | Terminating the contract costs money.
+@ enden
+u: Intransitive verb "to end, to finish". Compare beenden (transitive: to end something).
+e: Wie endet die Geschichte? | How does the story end?
+e: Das Wort endet auf -ung. | The word ends in -ung.
+@ beenden
+u: Inseparable transitive verb "to end, to finish, to complete (something)".
+e: Er beendete das Gespräch. | He ended the conversation.
+e: Bitte beenden Sie alle Programme. | Please close all programs.
+@ wochenende
+u: Neuter noun "weekend". "Am Wochenende" = at the weekend; "Schönes Wochenende!" = have a nice weekend!
+e: Schönes Wochenende! | Have a nice weekend!
+e: Am Wochenende schlafe ich aus. | At the weekend I have a lie-in.
+@ vollenden
+u: Inseparable verb "to complete, to finish, to accomplish" (formal); "vollendet" = perfect, completed.
+e: Er hat das 60. Lebensjahr vollendet. | He has turned sixty.
+e: Das Bild wurde nie vollendet. | The painting was never completed.
+@ endlich
+u: Adverb "finally, at last"; adjective "finite". Not "endlessly" (= endlos).
+e: Na endlich! | Finally!
+e: Hör endlich auf zu reden! | Stop talking, for heaven's sake!
+@ unendlich
+u: Adjective/adverb "infinite, endless; immensely".
+e: Ich bin dir unendlich dankbar. | I'm immensely grateful to you.
+e: Das Universum ist vielleicht unendlich. | The universe may be infinite.
+@ endung
+u: Feminine noun "ending (grammar)".
+e: Adjektive haben verschiedene Endungen. | Adjectives have different endings.
+e: Die Endung zeigt den Kasus. | The ending shows the case.
+@ drei
+u: Number "three". "Nicht bis drei zählen können" = to be very stupid.
+e: Es ist drei Uhr. | It's three o'clock.
+e: Aller guten Dinge sind drei. | Third time lucky.
+@ dreimal
+u: Adverb "three times".
+e: Ich war schon dreimal in Rom. | I've been to Rome three times.
+e: Nimm die Tabletten dreimal täglich. | Take the tablets three times a day.
+@ dreissig
+u: Number "thirty"; "die Dreißiger" = one's thirties / the thirties.
+e: Das kostet dreißig Euro. | That costs thirty euros.
+e: Sie ist Anfang dreißig. | She's in her early thirties.
+@ dreizehn
+u: Number "thirteen".
+e: Er ist dreizehn Jahre alt. | He's thirteen years old.
+e: Das Hotel hat keinen dreizehnten Stock. | The hotel has no thirteenth floor.
+@ dreieck
+u: Neuter noun "triangle"; also the warning triangle in a car (Warndreieck).
+e: Ein Dreieck hat drei Ecken. | A triangle has three corners.
+e: Stell das Warndreieck auf! | Put out the warning triangle!
+@ dritte
+u: Ordinal "third" (declined). "Der Dritte Weg" = the third way; "Dritte" (plural) = third parties.
+e: Sie wohnt im dritten Stock. | She lives on the third floor.
+e: Die Daten werden nicht an Dritte weitergegeben. | Data won't be passed on to third parties.
+@ drittel
+u: Neuter noun "third (fraction)".
+e: Ein Drittel des Kuchens ist weg. | A third of the cake is gone.
+e: Zwei Drittel stimmten dafür. | Two thirds voted in favour.
+@ drittens
+u: Adverb "thirdly" (after erstens, zweitens).
+e: Erstens bin ich müde, zweitens hungrig, drittens schlecht gelaunt. | Firstly I'm tired, secondly hungry, thirdly in a bad mood.
+e: Und drittens hast du es versprochen. | And thirdly, you promised.
+@ weg
+u: Masculine noun "way, path, route". "Auf dem Weg" = on the way; "sich auf den Weg machen" = to set off; "im Weg sein" = to be in the way.
+e: Ich bin schon auf dem Weg. | I'm already on my way.
+e: Geh mir aus dem Weg! | Get out of my way!
+@ weg-adv
+u: Adverb "away, gone, off"; also a prefix of separable verbs (weggehen, wegwerfen). "Weg da!" = get out of the way!
+e: Der Zug ist schon weg. | The train has already gone.
+e: Hände weg! | Hands off!
+@ wegen
+u: Preposition with the genitive (colloquially dative) "because of, on account of". "Meinetwegen" = for my sake / I don't mind.
+e: Wegen dir haben wir den Bus verpasst. | Because of you we missed the bus.
+e: Meinetwegen kannst du gehen. | You can go as far as I'm concerned.
+@ deswegen
+u: Adverb "that's why, therefore" (= deshalb); verb comes right after it.
+e: Deswegen rufe ich an. | That's why I'm calling.
+e: Es regnet, deswegen bleibe ich zu Hause. | It's raining, so I'm staying home.
+@ bewegen
+u: Inseparable verb "to move" (regular); sich bewegen = to move (oneself), to exercise. Irregular bewegen (bewog, bewogen) = to induce, to persuade.
+e: Du solltest dich mehr bewegen. | You should exercise more.
+e: Was hat ihn dazu bewogen? | What made him do it?
+@ beweglich
+u: Adjective "movable; flexible, agile".
+e: Ostern ist ein beweglicher Feiertag. | Easter is a movable holiday.
+e: Im Alter wird man weniger beweglich. | You become less agile with age.
+@ bewegt
+u: Adjective "moved (emotionally); eventful; choppy (sea)".
+e: Sie war sichtlich bewegt. | She was visibly moved.
+e: Die See ist heute bewegt. | The sea is choppy today.
+@ bewegung
+u: Feminine noun "movement, motion; exercise; (political) movement". "In Bewegung setzen" = to set in motion.
+e: Der Zug setzte sich in Bewegung. | The train started moving.
+e: Die Bewegung kämpft für Frauenrechte. | The movement campaigns for women's rights.
+@ bewegend
+u: Adjective "moving, touching".
+e: Der Film ist sehr bewegend. | The film is very moving.
+e: Es war ein bewegender Abschied. | It was a moving farewell.
+@ beweggrund
+u: Masculine noun "motive, reason".
+e: Ihre Beweggründe sind nachvollziehbar. | Her motives are understandable.
+e: Der wahre Beweggrund blieb geheim. | The real motive remained secret.
+@ wegfahren
+u: Separable irregular verb with sein "to drive away, to leave; to go away (on holiday)".
+e: Fahrt ihr im Sommer weg? | Are you going away this summer?
+e: Der Bus ist gerade weggefahren. | The bus has just left.
+@ weggehen
+u: Separable irregular verb with sein "to leave, to go away; to go out (in the evening); to go away (pain)".
+e: Gehen wir heute Abend weg? | Shall we go out tonight?
+e: Die Kopfschmerzen gehen nicht weg. | The headache won't go away.
+@ wegwerfen
+u: Separable irregular verb "to throw away".
+e: Ich werfe die alten Zeitungen weg. | I'm throwing the old newspapers away.
+e: Man sollte kein Essen wegwerfen. | You shouldn't throw food away.
+@ umweg
+u: Masculine noun "detour". "Auf Umwegen" = indirectly, in a roundabout way.
+e: Das ist ein großer Umweg. | That's a big detour.
+e: Ich habe es auf Umwegen erfahren. | I heard about it in a roundabout way.
+@ radweg
+u: Masculine noun "cycle path, bike lane".
+e: Der Radweg führt am See entlang. | The cycle path runs along the lake.
+e: Auf dem Radweg parken Autos. | Cars are parked on the bike lane.
+@ ausweg
+u: Masculine noun "way out, solution".
+e: Ich sehe keinen Ausweg. | I see no way out.
+e: Der letzte Ausweg war ein Kredit. | The last resort was a loan.
+@ welt
+u: Feminine noun "world". "Auf die Welt kommen" = to be born; "die ganze Welt" = the whole world.
+e: Sie kam 1990 auf die Welt. | She was born in 1990.
+e: Das ist nicht das Ende der Welt. | It's not the end of the world.
+@ umwelt
+u: Feminine noun "environment" (nature); also one's surroundings.
+e: Plastik schadet der Umwelt. | Plastic harms the environment.
+e: Kinder lernen von ihrer Umwelt. | Children learn from their surroundings.
+@ umweltschutz
+u: Masculine noun "environmental protection".
+e: Die Firma investiert in den Umweltschutz. | The company invests in environmental protection.
+e: Umweltschutz beginnt zu Hause. | Environmental protection begins at home.
+@ umweltfreundlich
+u: Adjective "environmentally friendly, eco-friendly".
+e: Wir verwenden umweltfreundliche Verpackungen. | We use eco-friendly packaging.
+e: Bahnfahren ist umweltfreundlicher als Fliegen. | Rail travel is more eco-friendly than flying.
+@ weltkrieg
+u: Masculine noun "world war". "Der Erste/Zweite Weltkrieg".
+e: Der Erste Weltkrieg begann 1914. | The First World War began in 1914.
+e: Die Stadt wurde im Zweiten Weltkrieg zerstört. | The city was destroyed in the Second World War.
+@ weltmeister
+u: Masculine noun "world champion" (feminine Weltmeisterin).
+e: Sie ist dreifache Weltmeisterin. | She's a three-time world champion.
+e: Er ist Weltmeister im Schach. | He's the world chess champion.
+@ weltmeisterschaft
+u: Feminine noun "world championship; (football) World Cup" (abbreviation WM).
+e: Wer gewinnt die Weltmeisterschaft? | Who'll win the World Cup?
+e: Die WM wird im Fernsehen übertragen. | The World Cup is broadcast on TV.
+@ weltbild
+u: Neuter noun "world view, conception of the world".
+e: Er hat ein sehr einfaches Weltbild. | He has a very simple world view.
+e: Das passt nicht in ihr Weltbild. | That doesn't fit her world view.
+@ weltlich
+u: Adjective "secular, worldly" (as opposed to religious).
+e: Der Staat ist weltlich. | The state is secular.
+e: Er interessiert sich nicht für weltliche Dinge. | He's not interested in worldly things.
+@ weltanschauung
+u: Feminine noun "world view, ideology, philosophy of life". Also borrowed into English.
+e: Religion ist Teil seiner Weltanschauung. | Religion is part of his world view.
+e: Man darf niemanden wegen seiner Weltanschauung benachteiligen. | No one may be discriminated against because of their beliefs.
+@ arbeitswelt
+u: Feminine noun "world of work, working life".
+e: Die Digitalisierung prägt die Arbeitswelt. | Digitalisation is shaping the world of work.
+e: Der Einstieg in die Arbeitswelt ist schwer. | Getting into working life is hard.
+@ weltrekord
+u: Masculine noun "world record". "Einen Weltrekord aufstellen/brechen" = to set/break a world record.
+e: Der Weltrekord hielt zwanzig Jahre. | The world record stood for twenty years.
+e: Er brach den Weltrekord. | He broke the world record.
+@ weltwirtschaft
+u: Feminine noun "world economy, global economy".
+e: Die Krise trifft die Weltwirtschaft hart. | The crisis hits the global economy hard.
+e: China spielt eine große Rolle in der Weltwirtschaft. | China plays a big role in the world economy.
+@ weltberuehmt
+u: Adjective "world-famous".
+e: Er ist ein weltberühmter Pianist. | He's a world-famous pianist.
+e: Das Bier aus Bayern ist weltberühmt. | Bavarian beer is world-famous.
+@ bitten
+u: Irregular verb (bat, gebeten) "to ask, to request": jemanden um etwas bitten. Compare fragen (to ask a question).
+e: Ich bitte um Ruhe! | Quiet, please!
+e: Sie bat mich, das Fenster zu schließen. | She asked me to close the window.
+@ bitte
+u: Particle "please; you're welcome (reply to danke); pardon? (Wie bitte?); here you are (handing something over)".
+e: Danke! – Bitte! | Thank you! – You're welcome!
+e: Wie bitte? | Pardon?
+@ bitte-noun
+u: Feminine noun "request" (um etwas = for something).
+e: Er erfüllte ihr jede Bitte. | He granted her every request.
+e: Ich habe nur eine Bitte: Sei pünktlich! | I have just one request: be on time!
+@ erbitten
+u: Inseparable irregular verb "to request (formal)". "Um Antwort wird gebeten" (u. A. w. g.) = RSVP.
+e: Wir erbitten Ihre Rückmeldung bis Freitag. | We request your reply by Friday.
+e: Er erbat sich Bedenkzeit. | He asked for time to think it over.
+@ fragen
+u: Regular verb "to ask (a question)": jemanden etwas fragen; "fragen nach" = to ask about/for; sich fragen = to wonder.
+e: Er fragte nach dem Weg. | He asked for directions.
+e: Ich frage mich, ob das stimmt. | I wonder whether that's true.
+@ frage
+u: Feminine noun "question". "Eine Frage stellen" = to ask a question; "in Frage/infrage kommen" = to be an option; "ohne Frage" = without doubt.
+e: Darf ich eine Frage stellen? | May I ask a question?
+e: Das ist ohne Frage richtig. | That's undoubtedly correct.
+@ anfrage
+u: Feminine noun "inquiry, request". "Auf Anfrage" = on request.
+e: Preise auf Anfrage. | Prices on request.
+e: Ich habe eine Anfrage an die Firma geschickt. | I've sent an inquiry to the company.
+@ umfrage
+u: Feminine noun "survey, poll".
+e: Wir machen eine Umfrage unter den Kunden. | We're conducting a customer survey.
+e: In Umfragen liegt die Partei vorne. | The party is ahead in the polls.
+@ befragen
+u: Inseparable verb "to question, to interview, to survey; to consult".
+e: Wir haben 1000 Menschen befragt. | We surveyed 1,000 people.
+e: Befragen Sie Ihren Arzt oder Apotheker. | Consult your doctor or pharmacist.
+@ befragung
+u: Feminine noun "survey, questioning, interview".
+e: An der Befragung nahmen 500 Personen teil. | 500 people took part in the survey.
+e: Die Befragung der Zeugen ergab nichts. | Questioning the witnesses produced nothing.
+@ nachfragen
+u: Separable verb "to inquire, to ask (again), to follow up".
+e: Wenn du etwas nicht verstehst, frag nach! | If you don't understand something, ask!
+e: Ich habe dreimal nachgefragt. | I followed up three times.
+@ fraglich
+u: Adjective "questionable, doubtful, uncertain; in question".
+e: Es ist fraglich, ob das Wetter hält. | It's uncertain whether the weather will hold.
+e: Zum fraglichen Zeitpunkt war er zu Hause. | At the time in question he was at home.
+@ fragwuerdig
+u: Adjective "dubious, questionable" (negative connotation).
+e: Das ist ein fragwürdiges Geschäft. | That's a dubious deal.
+e: Ich finde seine Argumente fragwürdig. | I find his arguments questionable.
+@ fragestellung
+u: Feminine noun "question, issue, research question".
+e: Die Arbeit hat eine klare Fragestellung. | The paper has a clear research question.
+e: Die Fragestellung ist falsch. | The question is wrongly framed.
+@ fragebogen
+u: Masculine noun "questionnaire, form".
+e: Der Fragebogen hat zehn Seiten. | The questionnaire is ten pages long.
+e: Schicken Sie den Fragebogen zurück. | Send the questionnaire back.
+@ hinterfragen
+u: Inseparable verb "to question, to scrutinise, to examine critically".
+e: Er hinterfragt nie die Meinung seines Chefs. | He never questions his boss's opinion.
+e: Diese Regel sollten wir hinterfragen. | We should scrutinise this rule.
+@ infrage
+u: Adverb in "infrage kommen" (to be an option) and "infrage stellen" (to call into question); also written "in Frage".
+e: Er stellt alles infrage. | He questions everything.
+e: Welche Termine kommen infrage? | Which dates are possible?
+@ fragezeichen
+u: Neuter noun "question mark".
+e: Vergiss das Fragezeichen nicht! | Don't forget the question mark!
+e: Hinter dem Projekt steht ein großes Fragezeichen. | There's a big question mark over the project.
+@ abfragen
+u: Separable verb "to test, to quiz (someone on something); to query (data)".
+e: Die Lehrerin fragt die Hausaufgaben ab. | The teacher checks the homework orally.
+e: Man kann den Kontostand online abfragen. | You can check your account balance online.
+@ hoeren
+u: Regular verb "to hear; to listen to". "Hören auf" = to listen to, to heed; "von jemandem hören" = to hear from someone.
+e: Hör auf deine Mutter! | Listen to your mother!
+e: Ich habe lange nichts von ihm gehört. | I haven't heard from him for a long time.
+@ gehoeren
+u: Inseparable verb "to belong to" (+ dative person); "gehören zu" = to be part of; "sich gehören" = to be proper.
+e: Das gehört sich nicht! | That's not done!
+e: Er gehört zur Familie. | He's part of the family.
+@ aufhoeren
+u: Separable verb "to stop, to end"; "aufhören zu" + infinitive / "aufhören mit" + dative.
+e: Ich habe mit dem Rauchen aufgehört. | I've stopped smoking.
+e: Der Regen hört gleich auf. | The rain is about to stop.
+@ anhoeren
+u: Separable verb "sich (dative) etwas anhören" = to listen to; "sich anhören" = to sound.
+e: Das hört sich gut an! | That sounds good!
+e: Ich höre mir die Nachrichten an. | I'm listening to the news.
+@ zuhoeren
+u: Separable verb "to listen (to)" + dative; focus on paying attention.
+e: Hör gut zu! | Listen carefully!
+e: Sie kann gut zuhören. | She's a good listener.
+@ zuhoerer
+u: Masculine noun "listener"; plural = audience.
+e: Er ist ein guter Zuhörer. | He's a good listener.
+e: Die Zuhörer stellten viele Fragen. | The audience asked a lot of questions.
+@ hoerer
+u: Masculine noun "(telephone) receiver; listener (radio)".
+e: Liebe Hörerinnen und Hörer! | Dear listeners!
+e: Leg den Hörer auf! | Hang up the phone!
+@ gehoer
+u: Neuter noun "hearing; ear (for music)". "Gehör finden" = to get a hearing; "nach Gehör spielen" = to play by ear.
+e: Er spielt Klavier nach Gehör. | He plays the piano by ear.
+e: Ihre Bitte fand kein Gehör. | Her request fell on deaf ears.
+@ angehoeren
+u: Separable verb "to belong to, to be a member of" (+ dative), more formal than gehören zu. "Der Vergangenheit angehören" = to be a thing of the past.
+e: Das gehört der Vergangenheit an. | That's a thing of the past.
+e: Sie gehört dem Vorstand an. | She's a member of the board.
+@ angehoerige
+u: Noun declined like an adjective "relative; member": der/die Angehörige, ein Angehöriger.
+e: Nur Angehörige dürfen ihn besuchen. | Only relatives may visit him.
+e: Er ist ein Angehöriger der Armee. | He's a member of the army.
+@ angehoerig
+u: Adjective "belonging to, being a member of" (+ dative), formal and rare.
+e: Alle der Kirche angehörigen Personen zahlen Steuern. | All people belonging to the church pay tax.
+e: Die dem Verein angehörigen Spieler trainieren täglich. | The players belonging to the club train daily.
+@ zugehoerigkeit
+u: Feminine noun "membership, belonging, affiliation" (zu + dative).
+e: Er fühlt keine Zugehörigkeit zu diesem Land. | He feels no sense of belonging to this country.
+e: Die Partei-Zugehörigkeit spielt keine Rolle. | Party affiliation doesn't matter.
+@ zugehoerig
+u: Adjective "belonging (to), associated, accompanying".
+e: Ich fühle mich der Gruppe zugehörig. | I feel I belong to the group.
+e: Die zugehörigen Unterlagen fehlen. | The associated documents are missing.
+@ gehoerig
+u: Adjective/adverb "proper(ly), thorough(ly), considerable" (colloquial intensifier).
+e: Ich habe mich gehörig erschrocken. | I got a real fright.
+e: Er hat ihm gehörig die Meinung gesagt. | He gave him a proper piece of his mind.
+@ abhoeren
+u: Separable verb "to tap, to bug, to eavesdrop on; to listen to (with a stethoscope)".
+e: Der Arzt hört die Lunge ab. | The doctor listens to the lungs.
+e: Der Geheimdienst hört Gespräche ab. | The secret service taps conversations.
+@ verhoeren
+u: Inseparable verb "to interrogate"; sich verhören = to mishear.
+e: Ich habe mich wohl verhört. | I must have misheard.
+e: Der Verdächtige wurde stundenlang verhört. | The suspect was interrogated for hours.
+@ verhoer
+u: Neuter noun "interrogation, questioning". "Ins Verhör nehmen" = to interrogate (also jokingly).
+e: Meine Mutter nahm mich ins Verhör. | My mother gave me the third degree.
+e: Beim Verhör schwieg er. | He remained silent during the interrogation.
+@ behoerde
+u: Feminine noun "authority, (government) office, agency".
+e: Die Behörden ermitteln. | The authorities are investigating.
+e: Der Gang zur Behörde dauert lange. | Dealing with the authorities takes a long time.
+@ gehorchen
+u: Inseparable verb "to obey" + dative.
+e: Die Kinder gehorchen ihr aufs Wort. | The children obey her instantly.
+e: Meine Beine gehorchten mir nicht mehr. | My legs wouldn't obey me any more.
+@ gehorsam
+u: Masculine noun "obedience"; also adjective gehorsam = obedient.
+e: Der Hund ist sehr gehorsam. | The dog is very obedient.
+e: Ziviler Ungehorsam kann legitim sein. | Civil disobedience can be legitimate.
+@ recht
+u: Neuter noun "right; law". "Recht haben" (now also recht haben) = to be right; "zu Recht" = rightly; "das Recht auf" + accusative = the right to.
+e: Sie studiert Recht in Köln. | She's studying law in Cologne.
+e: Er wurde zu Recht bestraft. | He was rightly punished.
+@ ungerechtigkeit
+u: Feminine noun "injustice, unfairness".
+e: Er kämpft gegen soziale Ungerechtigkeit. | He fights social injustice.
+e: Die Ungerechtigkeit macht mich wütend. | The unfairness makes me angry.
+@ rechtswidrig
+u: Adjective "unlawful, illegal" (formal/legal).
+e: Das Verhalten der Polizei war rechtswidrig. | The police's conduct was unlawful.
+e: Rechtswidrige Inhalte werden gelöscht. | Illegal content is deleted.
+@ gesetzgebung
+u: Feminine noun "legislation".
+e: Die neue Gesetzgebung tritt im Januar in Kraft. | The new legislation comes into force in January.
+e: Die Gesetzgebung zum Datenschutz ist streng. | Data protection legislation is strict.
+@ menschenrechte
+u: Plural noun "human rights" (singular das Menschenrecht).
+e: Das Land verletzt die Menschenrechte. | The country violates human rights.
+e: Sie arbeitet für eine Menschenrechtsorganisation. | She works for a human rights organisation.
+@ recht-adj
+u: Adjective/adverb "right; quite, rather": recht haben (to be right), recht gut (quite good), "Das ist mir recht" (that suits me), "Es allen recht machen" (to please everyone).
+e: Ist dir das recht? | Is that OK with you?
+e: Das Essen war recht gut. | The food was quite good.
+@ rechts
+u: Adverb "on the right, to the right". Politically "right-wing". "Rechts vor links" = priority to the right (traffic rule).
+e: Das Bad ist die zweite Tür rechts. | The bathroom is the second door on the right.
+e: In Deutschland gilt rechts vor links. | In Germany traffic from the right has priority.
+@ rechtlich
+u: Adjective/adverb "legal(ly)".
+e: Wir prüfen die rechtliche Lage. | We're checking the legal situation.
+e: Rechtlich gesehen hat er nichts falsch gemacht. | Legally speaking he did nothing wrong.
+@ gerecht
+u: Adjective "fair, just"; "jemandem/etwas gerecht werden" = to do justice to, to meet (expectations).
+e: Wir teilen das Geld gerecht. | We'll share the money fairly.
+e: Er wird den Erwartungen nicht gerecht. | He doesn't live up to the expectations.
+@ gerechtigkeit
+u: Feminine noun "justice, fairness".
+e: Die Opfer wollen Gerechtigkeit. | The victims want justice.
+e: Es gibt keine Gerechtigkeit auf der Welt! | There's no justice in the world!
+@ ungerecht
+u: Adjective "unfair, unjust".
+e: Das Leben ist manchmal ungerecht. | Life is sometimes unfair.
+e: Die Strafe ist ungerecht. | The punishment is unjust.
+@ unrecht
+u: Neuter noun "wrong, injustice". "Unrecht haben" = to be wrong; "zu Unrecht" = wrongly.
+e: Da hast du unrecht. | You're wrong there.
+e: Er wurde zu Unrecht verdächtigt. | He was wrongly suspected.
+@ berechtigen
+u: Inseparable verb "to entitle, to authorise" (zu + dative).
+e: Was berechtigt dich zu dieser Kritik? | What entitles you to that criticism?
+e: Der Ausweis berechtigt zum Eintritt. | The pass entitles you to admission.
+@ berechtigt
+u: Adjective "justified, legitimate; entitled".
+e: Er ist berechtigt, Geld abzuheben. | He's authorised to withdraw money.
+e: Ihre Sorge ist berechtigt. | Your concern is justified.
+@ berechtigung
+u: Feminine noun "authorisation, entitlement; justification".
+e: Für die Datei fehlt Ihnen die Berechtigung. | You don't have permission for this file.
+e: Diese Regel hat ihre Berechtigung. | This rule has its justification.
+@ rechtfertigen
+u: Inseparable verb "to justify"; sich rechtfertigen = to justify oneself.
+e: Ich muss mich vor niemandem rechtfertigen. | I don't have to justify myself to anyone.
+e: Der Preis ist nicht zu rechtfertigen. | The price can't be justified.
+@ rechtsanwalt
+u: Masculine noun "lawyer, attorney" (feminine Rechtsanwältin; short: Anwalt).
+e: Sie braucht einen guten Rechtsanwalt. | She needs a good lawyer.
+e: Er arbeitet als Rechtsanwalt in Berlin. | He works as a lawyer in Berlin.
+@ zurecht
+u: Adverb "rightly, justifiably" (also written zu Recht); also a separable prefix (zurechtkommen, zurechtfinden).
+e: Sie hat sich zurecht beschwert. | She rightly complained.
+e: Er wurde zurecht befördert. | He was deservedly promoted.
+@ zurechtkommen
+u: Separable irregular verb with sein "to cope, to manage, to get along" (mit + dative).
+e: Kommst du mit dem neuen Handy zurecht? | Are you getting on with the new phone?
+e: Mit ihm komme ich nicht zurecht. | I can't get along with him.
+@ aufrecht
+u: Adjective/adverb "upright, erect; honest".
+e: Sie ist ein aufrechter Mensch. | She's an upright person.
+e: Er ging aufrecht durch den Raum. | He walked upright through the room.
+@ aufrechterhalten
+u: Separable irregular verb "to maintain, to keep up, to uphold".
+e: Die Polizei hält die Ordnung aufrecht. | The police maintain order.
+e: Er hält seine Aussage aufrecht. | He stands by his statement.
+@ senkrecht
+u: Adjective "vertical, perpendicular". In crosswords "senkrecht" = down.
+e: Die Linie steht senkrecht zur Achse. | The line is perpendicular to the axis.
+e: Der Fels fällt senkrecht ab. | The rock drops vertically.
+@ waagerecht
+u: Adjective "horizontal, level". In crosswords "waagerecht" = across.
+e: Die Linie ist waagerecht. | The line is horizontal.
+e: Zehn waagerecht: Hauptstadt von Italien. | Ten across: capital of Italy.
+@ rechtsstaat
+u: Masculine noun "constitutional state, state under the rule of law".
+e: In einem Rechtsstaat gilt das Gesetz für alle. | In a state under the rule of law, the law applies to everyone.
+e: Die Reform gefährdet den Rechtsstaat. | The reform endangers the rule of law.
+@ urheberrecht
+u: Neuter noun "copyright".
+e: Das Urheberrecht gilt 70 Jahre nach dem Tod. | Copyright lasts 70 years after death.
+e: Er hat das Urheberrecht verletzt. | He infringed copyright.
+@ wahlrecht
+u: Neuter noun "right to vote, suffrage; electoral law".
+e: Frauen erhielten 1918 das Wahlrecht. | Women got the vote in 1918.
+e: Ausländer haben kein Wahlrecht bei der Bundestagswahl. | Foreigners have no right to vote in federal elections.
+@ vielleicht
+u: Adverb "perhaps, maybe"; as a particle it expresses emphasis or surprise: Du bist vielleicht dumm! = you really are stupid!
+e: Vielleicht hast du recht. | Maybe you're right.
+e: Das war vielleicht ein Tag! | What a day that was!
+@ leicht
+u: Adjective "light (weight); easy; slight". "Leicht fallen" = to come easily; "leichter gesagt als getan".
+e: Das ist leichter gesagt als getan. | That's easier said than done.
+e: Mathe fällt mir leicht. | Maths comes easily to me.
+@ leichtigkeit
+u: Feminine noun "ease; lightness".
+e: Er sprang mit Leichtigkeit über den Zaun. | He jumped over the fence with ease.
+e: Die Leichtigkeit des Sommers fehlt mir. | I miss the lightness of summer.
+@ erleichtern
+u: Inseparable verb "to make easier, to ease, to relieve".
+e: Das erleichtert mir die Entscheidung. | That makes the decision easier for me.
+e: Er wollte sein Gewissen erleichtern. | He wanted to ease his conscience.
+@ erleichtert
+u: Adjective "relieved".
+e: Sie atmete erleichtert auf. | She breathed a sigh of relief.
+e: Wir waren erleichtert, als er anrief. | We were relieved when he called.
+@ erleichterung
+u: Feminine noun "relief; facilitation".
+e: Zu meiner Erleichterung war alles in Ordnung. | To my relief everything was fine.
+e: Die Tabletten bringen schnell Erleichterung. | The tablets bring quick relief.
+@ leichtsinnig
+u: Adjective "careless, reckless".
+e: Fahr nicht so leichtsinnig! | Don't drive so recklessly!
+e: Es war leichtsinnig, ohne Jacke zu gehen. | It was careless to go without a jacket.
+@ leichtathletik
+u: Feminine noun "athletics, track and field".
+e: Leichtathletik ist meine Lieblingssportart. | Athletics is my favourite sport.
+e: Die Leichtathletik-WM findet in Tokio statt. | The World Athletics Championships are in Tokyo.
+@ genau
+u: Adjective/adverb "exact(ly), precise(ly)"; as an answer "Genau!" = exactly, right. "Genau genommen" = strictly speaking.
+e: Genau! | Exactly!
+e: Weißt du das genau? | Do you know that for sure?
+@ genauso
+u: Adverb "just as, exactly the same (way)": genauso ... wie = just as ... as.
+e: Er ist genauso groß wie sein Vater. | He's just as tall as his father.
+e: Mir geht es genauso. | I feel the same.
+@ genauigkeit
+u: Feminine noun "accuracy, precision".
+e: Bei dieser Arbeit ist Genauigkeit wichtig. | Precision is important in this work.
+e: Die Genauigkeit der Daten ist fraglich. | The accuracy of the data is questionable.
+@ ungenau
+u: Adjective "inaccurate, imprecise, vague".
+e: Die Waage ist ungenau. | The scales are inaccurate.
+e: Er drückt sich oft ungenau aus. | He often expresses himself vaguely.
+@ hoch
+u: Adjective "high, tall"; before a noun it becomes hoh-: ein hoher Berg. Comparative höher, superlative am höchsten.
+e: Das ist ein hohes Gebäude. | That's a tall building.
+e: Die Preise sind zu hoch. | Prices are too high.
+@ hoch-noun
+u: Neuter noun "high-pressure area (weather); cheer, toast". "Ein Hoch auf ..." = three cheers for ...
+e: Ein Hoch auf das Brautpaar! | Three cheers for the bride and groom!
+e: Das Hoch bleibt bis zum Wochenende. | The high will stay until the weekend.
+@ hoechst
+u: Adverb "extremely, highly" (formal); also the stem of the superlative höchste.
+e: Die Lage ist höchst gefährlich. | The situation is extremely dangerous.
+e: Das ist der höchste Berg Europas. | That's the highest mountain in Europe.
+@ hoechstens
+u: Adverb "at most, at the most; at best".
+e: Er ist höchstens zwanzig. | He's twenty at the most.
+e: Ich trinke höchstens ein Glas. | I'll have one glass at most.
+@ hoehe
+u: Feminine noun "height, altitude; amount, level". "In Höhe von" = in the amount of; "Das ist die Höhe!" = that's the limit!
+e: Er hat Schulden in Höhe von 5000 Euro. | He has debts of 5,000 euros.
+e: Das ist ja die Höhe! | That's outrageous!
+@ erhoehen
+u: Inseparable verb "to raise, to increase"; sich erhöhen = to rise.
+e: Die Zahl der Fälle hat sich erhöht. | The number of cases has risen.
+e: Der Staat erhöht die Steuern. | The state is raising taxes.
+@ erhoehung
+u: Feminine noun "increase, rise".
+e: Die Erhöhung der Preise ärgert die Kunden. | The price increase annoys customers.
+e: Er hat eine Gehaltserhöhung bekommen. | He got a pay rise.
+@ hoehepunkt
+u: Masculine noun "climax, high point, peak, highlight".
+e: Die Krise hat ihren Höhepunkt erreicht. | The crisis has reached its peak.
+e: Der Höhepunkt der Reise war Venedig. | The highlight of the trip was Venice.
+@ hochschule
+u: Feminine noun "university, college, institution of higher education" (umbrella term). Not "high school" (= Gymnasium/Oberschule)!
+e: Sie arbeitet als Professorin an einer Hochschule. | She works as a professor at a university.
+e: Die Hochschule hat 20.000 Studierende. | The university has 20,000 students.
+@ fachhochschule
+u: Feminine noun "university of applied sciences" (abbreviation FH), more practice-oriented than a Universität.
+e: An der Fachhochschule gibt es viele Praktika. | There are many internships at a university of applied sciences.
+e: Er studiert Informatik an der Fachhochschule. | He's studying computer science at a university of applied sciences.
+@ volkshochschule
+u: Feminine noun "adult education centre" (abbreviation VHS), offering evening classes.
+e: Die Volkshochschule bietet Deutschkurse an. | The adult education centre offers German courses.
+e: Der Kurs an der VHS ist günstig. | The course at the adult education centre is cheap.
+@ hochwertig
+u: Adjective "high-quality".
+e: Wir verkaufen nur hochwertige Produkte. | We only sell high-quality products.
+e: Das Essen ist hochwertig, aber teuer. | The food is high-quality but expensive.
+@ hochladen
+u: Separable irregular verb "to upload". Opposite: herunterladen (to download).
+e: Das Video wurde gestern hochgeladen. | The video was uploaded yesterday.
+e: Laden Sie bitte Ihren Lebenslauf hoch. | Please upload your CV.
+@ hochhaus
+u: Neuter noun "high-rise building, tower block".
+e: Frankfurt hat viele Hochhäuser. | Frankfurt has many high-rise buildings.
+e: Das Hochhaus hat 40 Stockwerke. | The tower block has 40 floors.
+@ hochwasser
+u: Neuter noun "flood, high water; high tide".
+e: Das Hochwasser hat viele Häuser zerstört. | The flood destroyed many houses.
+e: Bei Hochwasser ist die Straße gesperrt. | The road is closed during floods.
+@ hochburg
+u: Feminine noun "stronghold, centre, hotbed".
+e: Bayern ist eine Hochburg der CSU. | Bavaria is a CSU stronghold.
+e: Berlin ist eine Hochburg der Techno-Szene. | Berlin is a centre of the techno scene.
+@ hochrangig
+u: Adjective "high-ranking, high-level".
+e: Es gab ein Treffen hochrangiger Diplomaten. | There was a meeting of high-ranking diplomats.
+e: Die Konferenz ist hochrangig besetzt. | The conference has high-level participants.
+@ hochnaesig
+u: Adjective "stuck-up, snooty, arrogant" (literally "high-nosed").
+e: Sei nicht so hochnäsig! | Don't be so stuck-up!
+e: Die Verkäuferin war hochnäsig. | The shop assistant was snooty.
+@ huegel
+u: Masculine noun "hill" (smaller than a Berg).
+e: Hinter dem Hügel liegt ein See. | Behind the hill there's a lake.
+e: Die Kinder rollen den Hügel hinunter. | The children roll down the hill.
+@ wichtig
+u: Adjective "important". "Sich wichtig machen/tun" = to be self-important; "Wichtig ist, dass ..." = what matters is that ...
+e: Wichtig ist, dass du gesund bist. | What matters is that you're healthy.
+e: Er macht sich immer wichtig. | He's always showing off.
+@ unwichtig
+u: Adjective "unimportant, irrelevant".
+e: Das Alter ist unwichtig. | Age doesn't matter.
+e: Er erzählt viele unwichtige Details. | He tells lots of irrelevant details.
+@ wichtigkeit
+u: Feminine noun "importance".
+e: Das ist von größter Wichtigkeit. | That's of the utmost importance.
+e: Er übertreibt die Wichtigkeit seiner Arbeit. | He exaggerates the importance of his work.
+@ gewicht
+u: Neuter noun "weight; importance". "Ins Gewicht fallen" = to matter; "Gewicht legen auf" = to attach importance to.
+e: Wir legen großes Gewicht auf Qualität. | We attach great importance to quality.
+e: Das fällt kaum ins Gewicht. | That hardly matters.
+@ gewichten
+u: Inseparable verb "to weight, to prioritise" (formal).
+e: Die Noten werden unterschiedlich gewichtet. | The grades are weighted differently.
+e: Wie gewichten Sie diese Argumente? | How do you weigh these arguments?
+@ wiegen
+u: Irregular verb (wog, gewogen) "to weigh"; regular wiegen (wiegte) = to rock (a baby).
+e: Das Paket wiegt zwei Kilo. | The parcel weighs two kilos.
+e: Sie wiegte das Baby in den Schlaf. | She rocked the baby to sleep.
+@ schwerwiegend
+u: Adjective "serious, grave, weighty".
+e: Er hat schwerwiegende Verletzungen. | He has serious injuries.
+e: Es gibt schwerwiegende Gründe dagegen. | There are weighty reasons against it.
+@ uebergewicht
+u: Neuter noun "excess weight, overweight; excess baggage".
+e: Er hat zehn Kilo Übergewicht. | He's ten kilos overweight.
+e: Mein Koffer hat Übergewicht. | My suitcase is over the weight limit.

@@ -1,0 +1,729 @@
+# Day 27 usage notes
+@ schwester
+u: Feminine noun "sister; nurse (short for Krankenschwester); nun".
+e: Ich habe zwei Schwestern. | I have two sisters.
+e: Schwester, können Sie mir helfen? | Nurse, can you help me?
+@ geschwister
+u: Plural noun "siblings, brothers and sisters".
+e: Ich habe keine Geschwister. | I don't have any brothers or sisters.
+e: Die Geschwister streiten sich oft. | The siblings often argue.
+@ krankenschwester
+u: Feminine noun "nurse" (official term now Pflegefachkraft / Krankenpfleger for men).
+e: Sie arbeitet als Krankenschwester im Nachtdienst. | She works as a nurse on night shifts.
+e: Die Krankenschwester bringt das Essen. | The nurse brings the food.
+@ trennen
+u: Regular verb "to separate, to divide; to sort (rubbish)"; sich trennen = to split up, to part.
+e: In Deutschland trennt man den Müll. | In Germany people separate their rubbish.
+e: Er kann sich nicht von seinen alten Sachen trennen. | He can't part with his old things.
+@ trennung
+u: Feminine noun "separation, break-up; division".
+e: Die Trennung war für die Kinder schwer. | The break-up was hard for the children.
+e: Die Trennung von Kirche und Staat ist wichtig. | The separation of church and state is important.
+@ getrennt
+u: Adjective/participle "separate(ly), apart". "Getrennt oder zusammen?" = separately or together? (paying the bill).
+e: Zusammen oder getrennt? | Together or separately?
+e: Sie leben seit einem Jahr getrennt. | They've been living apart for a year.
+@ abtrennen
+u: Separable verb "to detach, to cut off, to separate (off)".
+e: Die Küche ist durch eine Wand abgetrennt. | The kitchen is separated off by a wall.
+e: Er hat sich bei dem Unfall einen Finger abgetrennt. | He cut off a finger in the accident.
+@ partner
+u: Masculine noun "partner (relationship, business, game)".
+e: Bring doch deinen Partner mit! | Bring your partner along!
+e: Wir suchen einen Partner für das Projekt. | We're looking for a partner for the project.
+@ partnerin
+u: Feminine noun "(female) partner".
+e: Seine Partnerin arbeitet als Ärztin. | His partner works as a doctor.
+e: Im Tanzkurs brauche ich eine Partnerin. | I need a partner for the dance class.
+@ partnerschaft
+u: Feminine noun "partnership, relationship".
+e: Die beiden Städte haben eine Partnerschaft. | The two towns are twinned.
+e: Eine gute Partnerschaft braucht Vertrauen. | A good relationship needs trust.
+@ geschaeftspartner
+u: Masculine noun "business partner, associate".
+e: Wir haben Geschäftspartner in Asien. | We have business partners in Asia.
+e: Er hat seinen Geschäftspartner betrogen. | He cheated his business partner.
+@ gesund
+u: Adjective "healthy, well"; comparative gesünder. "Gesund werden" = to get well.
+e: Werd bald wieder gesund! | Get well soon!
+e: Sie ernährt sich sehr gesund. | She eats very healthily.
+@ gesundheit
+u: Feminine noun "health"; "Gesundheit!" = bless you! (after a sneeze).
+e: Rauchen gefährdet die Gesundheit. | Smoking damages your health.
+e: Auf deine Gesundheit! | Cheers! (To your health!)
+@ gesundheitlich
+u: Adjective/adverb "health, relating to health".
+e: Gesundheitlich geht es ihm besser. | His health is better.
+e: Aus gesundheitlichen Gründen hat er aufgehört. | He stopped for health reasons.
+@ ungesund
+u: Adjective "unhealthy".
+e: Zu viel Zucker ist ungesund. | Too much sugar is unhealthy.
+e: Er sieht ungesund aus. | He looks unwell.
+@ gesundheitswesen
+u: Neuter noun "health care system, health service".
+e: Im Gesundheitswesen fehlt Personal. | The health service is short-staffed.
+e: Das deutsche Gesundheitswesen ist gut, aber teuer. | The German health system is good but expensive.
+@ gesundheitszustand
+u: Masculine noun "state of health, condition".
+e: Der Gesundheitszustand des Patienten ist kritisch. | The patient's condition is critical.
+e: Sein Gesundheitszustand hat sich verschlechtert. | His health has deteriorated.
+@ bein
+u: Neuter noun "leg". "Auf den Beinen sein" = to be on one's feet; "jemandem ein Bein stellen" = to trip someone up.
+e: Ich bin seit sechs Uhr auf den Beinen. | I've been on my feet since six.
+e: Lügen haben kurze Beine. | Lies don't get you far.
+@ fenster
+u: Neuter noun "window". "Weg vom Fenster sein" = to be out of the picture.
+e: Das Zimmer hat zwei große Fenster. | The room has two large windows.
+e: Schließ das Fenster, es zieht! | Close the window, there's a draught!
+@ rechnen
+u: Regular verb "to calculate, to do sums"; "rechnen mit" = to expect, to count on.
+e: Mit Regen habe ich nicht gerechnet. | I wasn't expecting rain.
+e: Sie kann gut rechnen. | She's good at maths.
+@ errechnen
+u: Inseparable verb "to calculate, to work out".
+e: Der Computer errechnet die beste Route. | The computer calculates the best route.
+e: Die Forscher errechneten ein hohes Risiko. | The researchers calculated a high risk.
+@ rechnung
+u: Feminine noun "bill, invoice; calculation". "Auf Rechnung" = on account; "die Rechnung geht nicht auf" = it doesn't work out.
+e: Die Rechnung ist noch nicht bezahlt. | The invoice hasn't been paid yet.
+e: Seine Rechnung ging nicht auf. | His plan didn't work out.
+@ berechnen
+u: Inseparable verb "to calculate, to compute; to charge".
+e: Für den Service berechnen wir zehn Euro. | We charge ten euros for the service.
+e: Wie berechnet man die Fläche? | How do you calculate the area?
+@ berechnung
+u: Feminine noun "calculation; calculating nature".
+e: Die Berechnung war falsch. | The calculation was wrong.
+e: Er tat es aus reiner Berechnung. | He did it out of pure self-interest.
+@ rechner
+u: Masculine noun "computer; calculator".
+e: Der Rechner ist zu langsam. | The computer is too slow.
+e: Nimm doch den Taschenrechner. | Use the calculator.
+@ abrechnen
+u: Separable verb "to settle up, to bill; to deduct"; "abrechnen mit" = to settle accounts with.
+e: Am Ende des Abends rechnen wir ab. | We'll settle up at the end of the evening.
+e: Mit dir rechne ich noch ab! | I'll get even with you!
+@ abrechnung
+u: Feminine noun "statement, bill, settlement; reckoning".
+e: Ich prüfe die Abrechnung der Nebenkosten. | I'm checking the utilities statement.
+e: Die Abrechnung erfolgt monatlich. | Billing is monthly.
+@ ausrechnen
+u: Separable verb "to calculate, to work out"; "sich etwas ausrechnen" = to reckon on (chances).
+e: Ich habe mir gute Chancen ausgerechnet. | I reckoned I had a good chance.
+e: Rechne mal aus, was das kostet. | Work out what it costs.
+@ verrechnen
+u: Inseparable verb "to offset, to settle"; sich verrechnen = to miscalculate, to make a mistake.
+e: Die Kosten werden mit dem Gehalt verrechnet. | The costs are offset against the salary.
+e: Wenn du denkst, ich helfe dir, hast du dich verrechnet. | If you think I'll help you, you've got another thing coming.
+@ drin
+u: Adverb (colloquial for darin/drinnen) "in it, inside". "Das ist nicht drin" = that's not possible.
+e: Ein neues Auto ist dieses Jahr nicht drin. | A new car isn't on the cards this year.
+e: Im Kühlschrank ist nichts mehr drin. | There's nothing left in the fridge.
+@ mittendrin
+u: Adverb "right in the middle (of it)".
+e: Ich bin gerade mittendrin in der Arbeit. | I'm right in the middle of work.
+e: Der Film hörte mittendrin auf. | The film stopped halfway through.
+@ dringen
+u: Irregular verb (drang, gedrungen) "to penetrate, to get through (sein); to insist (auf + accusative, haben)".
+e: Lärm dringt durch die dünnen Wände. | Noise comes through the thin walls.
+e: Sie drang auf eine schnelle Antwort. | She pressed for a quick answer.
+@ eindringlich
+u: Adjective/adverb "urgent(ly), insistent(ly), forceful".
+e: Der Arzt riet ihm eindringlich, aufzuhören. | The doctor strongly urged him to stop.
+e: Sie hielt eine eindringliche Rede. | She gave a forceful speech.
+@ aufdringlich
+u: Adjective "pushy, intrusive, obtrusive".
+e: Er wird schnell aufdringlich. | He soon gets pushy.
+e: Das Parfüm ist zu aufdringlich. | The perfume is too overpowering.
+@ vordringen
+u: Separable irregular verb with sein "to advance, to push forward, to penetrate".
+e: Die Forscher drangen in unbekannte Gebiete vor. | The researchers pushed into unknown territory.
+e: Ich bin bis zum Chef vorgedrungen. | I got through to the boss.
+@ durchdringen
+u: Inseparable irregular verb "to penetrate, to permeate"; separable (sein) "to get through, to prevail".
+e: Die Kälte durchdrang die Kleidung. | The cold penetrated our clothes.
+e: Die Nachricht ist bis zu ihm durchgedrungen. | The news has reached him.
+@ schiff
+u: Neuter noun "ship; nave (church)".
+e: Das Schiff legt um zehn Uhr ab. | The ship leaves at ten.
+e: Wir sind mit dem Schiff nach Schweden gefahren. | We went to Sweden by ship.
+@ schifffahrt
+u: Feminine noun "shipping, navigation; boat trip (also Schiffsfahrt)". Three f's: Schiff + Fahrt.
+e: Wegen Niedrigwasser ruht die Schifffahrt. | Shipping is suspended because of low water.
+e: Die Schifffahrt ist wichtig für den Handel. | Shipping is important for trade.
+@ raumschiff
+u: Neuter noun "spaceship, spacecraft".
+e: Das Raumschiff kehrt zur Erde zurück. | The spaceship is returning to Earth.
+e: Im Film reist ein Raumschiff zu fremden Planeten. | In the film a spaceship travels to alien planets.
+@ kriegsschiff
+u: Neuter noun "warship".
+e: Die Marine schickte zwei Kriegsschiffe. | The navy sent two warships.
+e: Das alte Kriegsschiff ist jetzt ein Museum. | The old warship is now a museum.
+@ dorf
+u: Neuter noun "village"; plural Dörfer. "Das sind böhmische Dörfer für mich" = it's all Greek to me.
+e: Im Dorf kennt jeder jeden. | Everybody knows everybody in the village.
+e: Das sind für mich böhmische Dörfer. | That's all Greek to me.
+@ dorfbewohner
+u: Masculine noun "villager".
+e: Die Dorfbewohner wehren sich gegen das Windrad. | The villagers are fighting the wind turbine.
+e: Alle Dorfbewohner kamen zum Fest. | All the villagers came to the party.
+@ erde
+u: Feminine noun "earth (soil, ground); the Earth (planet)". "Auf der Erde" = on the ground / on Earth.
+e: Die Blumen brauchen frische Erde. | The flowers need fresh soil.
+e: Das Glas fiel auf die Erde. | The glass fell to the ground.
+@ erderwaermung
+u: Feminine noun "global warming".
+e: Die Erderwärmung lässt das Eis schmelzen. | Global warming is melting the ice.
+e: Wir müssen die Erderwärmung begrenzen. | We must limit global warming.
+@ beerdigen
+u: Inseparable verb "to bury".
+e: Sie wurde neben ihrem Mann beerdigt. | She was buried next to her husband.
+e: Der Hund wurde im Garten beerdigt. | The dog was buried in the garden.
+@ beerdigung
+u: Feminine noun "funeral, burial".
+e: Zur Beerdigung kamen viele Freunde. | Many friends came to the funeral.
+e: Nach der Beerdigung gab es Kaffee und Kuchen. | After the funeral there was coffee and cake.
+@ irdisch
+u: Adjective "earthly, worldly, mortal".
+e: Er hat das irdische Leben verlassen. | He has departed this earthly life.
+e: Irdische Güter sind ihm egal. | He doesn't care about worldly goods.
+@ erdbeere
+u: Feminine noun "strawberry".
+e: Im Juni gibt es frische Erdbeeren. | There are fresh strawberries in June.
+e: Erdbeeren mit Sahne sind lecker. | Strawberries and cream are delicious.
+@ erdkunde
+u: Feminine noun "geography (school subject)".
+e: Erdkunde war mein Lieblingsfach. | Geography was my favourite subject.
+e: Wir haben morgen einen Test in Erdkunde. | We have a geography test tomorrow.
+@ geographisch
+u: Adjective/adverb "geographical(ly)" (also geografisch).
+e: Geographisch gehört die Insel zu Afrika. | Geographically the island belongs to Africa.
+e: Das ist eine geographische Besonderheit. | That's a geographical peculiarity.
+@ geographie
+u: Feminine noun "geography" (also Geografie).
+e: Sie studiert Geographie in Kiel. | She studies geography in Kiel.
+e: Seine Kenntnisse in Geographie sind schwach. | His geography is weak.
+@ erdoel
+u: Neuter noun "crude oil, petroleum".
+e: Der Preis für Erdöl ist gestiegen. | The price of crude oil has risen.
+e: Plastik wird aus Erdöl hergestellt. | Plastic is made from oil.
+@ erdnuss
+u: Feminine noun "peanut"; plural Erdnüsse.
+e: Zum Bier gibt es Erdnüsse. | Peanuts are served with the beer.
+e: Ich mag Erdnussbutter. | I like peanut butter.
+@ insel
+u: Feminine noun "island". "Reif für die Insel sein" = to be in need of a holiday.
+e: Ich bin reif für die Insel. | I'm ready for a holiday.
+e: Die Insel ist nur mit dem Boot erreichbar. | The island can only be reached by boat.
+@ halbinsel
+u: Feminine noun "peninsula".
+e: Die Iberische Halbinsel umfasst Spanien und Portugal. | The Iberian Peninsula includes Spain and Portugal.
+e: Wir wohnen auf einer Halbinsel. | We live on a peninsula.
+@ stein
+u: Masculine noun "stone, rock; stone (fruit)". "Mir fällt ein Stein vom Herzen" = that's a weight off my mind.
+e: Mir fällt ein Stein vom Herzen. | That's a weight off my mind.
+e: Das Haus ist aus Stein gebaut. | The house is built of stone.
+@ baustein
+u: Masculine noun "building block, component; brick (toy)".
+e: Die Kinder spielen mit Bausteinen. | The children are playing with building blocks.
+e: Bildung ist ein Baustein für die Zukunft. | Education is a building block for the future.
+@ meilenstein
+u: Masculine noun "milestone".
+e: Der Vertrag ist ein Meilenstein für die Firma. | The contract is a milestone for the company.
+e: Die Mondlandung war ein Meilenstein. | The moon landing was a milestone.
+@ steinig
+u: Adjective "stony, rocky; difficult (path)".
+e: Der Strand ist steinig. | The beach is stony.
+e: Der Weg zum Erfolg war steinig. | The road to success was rocky.
+@ stammen
+u: Regular verb "stammen aus/von" = to come from, to originate from, to date from.
+e: Ich stamme aus Hamburg. | I come from Hamburg.
+e: Die Kirche stammt aus dem 12. Jahrhundert. | The church dates from the 12th century.
+@ stamm
+u: Masculine noun "trunk (tree); tribe; stem (word); core (team, customers)". "Stammkunde" = regular customer.
+e: Er ist Stammkunde in der Bäckerei. | He's a regular at the bakery.
+e: Der Stamm lebt im Amazonas. | The tribe lives in the Amazon.
+@ abstammung
+u: Feminine noun "descent, origin, ancestry".
+e: Er ist türkischer Abstammung. | He's of Turkish descent.
+e: Die Abstammung des Menschen erklärte Darwin. | Darwin explained the descent of man.
+@ stammtisch
+u: Masculine noun "regulars' table (in a pub); regular get-together".
+e: Am Stammtisch wird über Politik gestritten. | They argue about politics at the regulars' table.
+e: Wir haben einen Stammtisch für Deutschlerner. | We have a regular meet-up for German learners.
+@ baumstamm
+u: Masculine noun "tree trunk".
+e: Ein Baumstamm blockiert die Straße. | A tree trunk is blocking the road.
+e: Der Baumstamm ist hohl. | The tree trunk is hollow.
+@ see
+u: Masculine noun "lake" (der See, plural Seen). Compare die See = the sea.
+e: Am See kann man gut picknicken. | The lake is a good place for a picnic.
+e: Der Bodensee ist der größte See Deutschlands. | Lake Constance is Germany's largest lake.
+@ see-noun
+u: Feminine noun "sea" (die See; = das Meer). "Auf hoher See" = on the high seas; "an die See" = to the seaside.
+e: Auf hoher See gab es einen Sturm. | There was a storm on the high seas.
+e: Die See war ruhig. | The sea was calm.
+@ nordsee
+u: Feminine noun "North Sea".
+e: An der Nordsee gibt es Ebbe und Flut. | The North Sea has strong tides.
+e: Sylt ist eine Insel in der Nordsee. | Sylt is an island in the North Sea.
+@ ostsee
+u: Feminine noun "Baltic Sea".
+e: Die Ostsee ist wärmer als die Nordsee. | The Baltic is warmer than the North Sea.
+e: Rügen ist die größte Insel in der Ostsee. | Rügen is the largest island in the Baltic.
+@ seekrank
+u: Adjective "seasick".
+e: Ich werde schnell seekrank. | I get seasick easily.
+e: Gegen Seekrankheit gibt es Tabletten. | There are tablets for seasickness.
+@ meister
+u: Masculine noun "master (craftsman); champion; master (of an art)". "Meisterbrief" = master craftsman's certificate.
+e: Bayern ist wieder deutscher Meister. | Bayern are German champions again.
+e: Er hat seinen Meister als Bäcker gemacht. | He qualified as a master baker.
+@ meistern
+u: Regular verb "to master, to cope with, to overcome".
+e: Sie meistert ihr Leben mit drei Kindern. | She copes with life with three kids.
+e: Er hat die Prüfung mit Bravour gemeistert. | He passed the exam with flying colours.
+@ meisterschaft
+u: Feminine noun "championship; mastery".
+e: Die Meisterschaft wird am letzten Spieltag entschieden. | The championship will be decided on the last matchday.
+e: Er spielt Klavier mit großer Meisterschaft. | He plays the piano with great mastery.
+@ buergermeister
+u: Masculine noun "mayor".
+e: Der Bürgermeister wird alle sechs Jahre gewählt. | The mayor is elected every six years.
+e: Wir haben einen Brief an den Bürgermeister geschrieben. | We wrote a letter to the mayor.
+@ oberbuergermeister
+u: Masculine noun "Lord Mayor, mayor (of a large city)".
+e: Der Oberbürgermeister von München ist beliebt. | The mayor of Munich is popular.
+e: Sie kandidiert als Oberbürgermeisterin. | She's running for mayor.
+@ meisterwerk
+u: Neuter noun "masterpiece".
+e: Die Mona Lisa ist ein Meisterwerk. | The Mona Lisa is a masterpiece.
+e: Der Film gilt als Meisterwerk des Kinos. | The film is considered a masterpiece of cinema.
+@ europameisterschaft
+u: Feminine noun "European Championship" (abbreviation EM).
+e: Deutschland hat die Europameisterschaft dreimal gewonnen. | Germany has won the European Championship three times.
+e: Die EM findet alle vier Jahre statt. | The Euros take place every four years.
+@ institut
+u: Neuter noun "institute".
+e: Das Goethe-Institut bietet Deutschkurse an. | The Goethe-Institut offers German courses.
+e: Er forscht am Institut für Medizin. | He does research at the Institute of Medicine.
+@ institution
+u: Feminine noun "institution".
+e: Das Café ist eine Institution in der Stadt. | The café is an institution in the town.
+e: Das Vertrauen in die Institutionen sinkt. | Trust in institutions is falling.
+@ institutionell
+u: Adjective/adverb "institutional(ly)".
+e: Die Partei ist institutionell verankert. | The party is institutionally established.
+e: Institutionelle Anleger kaufen Aktien. | Institutional investors are buying shares.
+@ kreditinstitut
+u: Neuter noun "credit institution, bank (formal)".
+e: Das Kreditinstitut hat den Antrag abgelehnt. | The bank rejected the application.
+e: Banken und andere Kreditinstitute werden kontrolliert. | Banks and other credit institutions are regulated.
+@ rat
+u: Masculine noun "advice (no plural; for one piece use Ratschlag); council". "Um Rat fragen" = to ask for advice.
+e: Ich habe ihn um Rat gefragt. | I asked him for advice.
+e: Der Rat der Stadt hat entschieden. | The town council has decided.
+@ raten
+u: Irregular verb (riet, geraten; rät) "to advise (dative person); to guess".
+e: Ich rate dir, früh zu kommen. | I advise you to come early.
+e: Dreimal darfst du raten! | I'll give you three guesses!
+@ beraten
+u: Inseparable irregular verb "to advise (accusative person); to discuss, to confer (über + accusative)".
+e: Der Verkäufer hat mich gut beraten. | The salesperson gave me good advice.
+e: Die Minister beraten über die Krise. | The ministers are conferring about the crisis.
+@ beratung
+u: Feminine noun "advice, counselling, consultation; deliberation".
+e: Sie macht eine Beratung für Paare. | She does couples' counselling.
+e: Nach langer Beratung fiel die Entscheidung. | The decision was taken after long deliberation.
+@ berater
+u: Masculine noun "adviser, consultant" (feminine Beraterin).
+e: Sein Berater hat ihm abgeraten. | His adviser advised against it.
+e: Sie arbeitet als Steuerberaterin. | She works as a tax adviser.
+@ verraten
+u: Inseparable irregular verb "to betray; to reveal, to give away (a secret)".
+e: Er hat seine Freunde verraten. | He betrayed his friends.
+e: Kannst du mir verraten, wie das geht? | Can you tell me how that works?
+@ verrat
+u: Masculine noun "betrayal, treason".
+e: Er wurde wegen Verrats verurteilt. | He was convicted of treason.
+e: Sie empfand das als Verrat. | She felt it was a betrayal.
+@ verraeter
+u: Masculine noun "traitor" (feminine Verräterin).
+e: Der Verräter wurde entlarvt. | The traitor was unmasked.
+e: Sie nannten ihn einen Verräter. | They called him a traitor.
+@ abraten
+u: Separable irregular verb "to advise against (dative person + von)".
+e: Der Arzt riet mir vom Sport ab. | The doctor advised me against doing sport.
+e: Von dieser Firma kann ich nur abraten. | I can only advise against this company.
+@ raetsel
+u: Neuter noun "puzzle, riddle; mystery".
+e: Ich löse gern Kreuzworträtsel. | I like doing crossword puzzles.
+e: Wie er das geschafft hat, bleibt ein Rätsel. | How he managed it remains a mystery.
+@ raetselhaft
+u: Adjective "mysterious, puzzling, enigmatic".
+e: Sie lächelte rätselhaft. | She smiled enigmatically.
+e: Er verschwand unter rätselhaften Umständen. | He vanished in mysterious circumstances.
+@ geraet
+u: Neuter noun "device, appliance, equipment; apparatus (gym)".
+e: Schalten Sie alle Geräte aus. | Switch off all devices.
+e: Im Fitnessstudio gibt es viele Geräte. | There's lots of equipment in the gym.
+@ geraten
+u: Irregular verb with sein (geriet, geraten; gerät) "to get (into), to end up (in); to turn out". "In Panik geraten" = to panic.
+e: Bloß nicht in Panik geraten! | Whatever you do, don't panic!
+e: Der Kuchen ist mir gut geraten. | My cake turned out well.
+@ vorrat
+u: Masculine noun "supply, stock, store"; "auf Vorrat" = in stock, as a reserve.
+e: Wir kaufen Nudeln auf Vorrat. | We buy pasta in bulk.
+e: Der Vorrat an Medikamenten ist knapp. | Medicine stocks are low.
+@ heirat
+u: Feminine noun "marriage (act of marrying)".
+e: Die Heirat findet im Mai statt. | The wedding takes place in May.
+e: Durch die Heirat wurde sie Deutsche. | She became German through marriage.
+@ heiraten
+u: Regular verb "to marry, to get married". Marry someone: "jemanden heiraten" (no preposition).
+e: Willst du mich heiraten? | Will you marry me?
+e: Sie haben in Las Vegas geheiratet. | They got married in Las Vegas.
+@ verheiratet
+u: Adjective "married (mit = to)".
+e: Er ist mit einer Spanierin verheiratet. | He's married to a Spanish woman.
+e: Wir sind seit 20 Jahren verheiratet. | We've been married for 20 years.
+@ behaupten
+u: Inseparable verb "to claim, to assert, to maintain"; sich behaupten = to hold one's own.
+e: Sie behauptet, sie hätte nichts gewusst. | She claims she knew nothing.
+e: Er konnte sich gegen die Konkurrenz behaupten. | He held his own against the competition.
+@ behauptung
+u: Feminine noun "claim, assertion, statement".
+e: Für diese Behauptung gibt es keine Beweise. | There's no proof for this claim.
+e: Er stellte eine kühne Behauptung auf. | He made a bold claim.
+@ gucken
+u: Regular verb (colloquial, north/central) "to look, to watch" (= schauen, sehen). "Fernsehen gucken" = to watch TV.
+e: Was guckst du so? | What are you looking at?
+e: Wir gucken heute Abend Fußball. | We're watching football tonight.
+@ angucken
+u: Separable verb (colloquial) "to look at, to watch"; sich etwas angucken = to have a look at, to watch.
+e: Guck dir das an! | Look at that!
+e: Er guckte mich komisch an. | He gave me a funny look.
+@ konzept
+u: Neuter noun "concept, plan; draft". "Aus dem Konzept bringen" = to put off one's stride.
+e: Die Frage hat mich aus dem Konzept gebracht. | The question threw me off.
+e: Wir brauchen ein neues Konzept. | We need a new plan.
+@ konzipieren
+u: Regular verb "to design, to conceive, to plan, to draft".
+e: Der Kurs ist für Anfänger konzipiert. | The course is designed for beginners.
+e: Sie konzipiert die Ausstellung. | She's designing the exhibition.
+@ konzeption
+u: Feminine noun "conception, design, concept".
+e: Die Konzeption der Reform ist durchdacht. | The design of the reform is well thought out.
+e: Er ist für die Konzeption der Werbung zuständig. | He's responsible for designing the ads.
+@ schaetzen
+u: Regular verb "to estimate, to guess; to value, to appreciate".
+e: Ich schätze, er ist 40. | I guess he's 40.
+e: Die Kollegen schätzen sie sehr. | Her colleagues think very highly of her.
+@ einschaetzen
+u: Separable verb "to assess, to judge, to evaluate".
+e: Ich habe die Situation falsch eingeschätzt. | I misjudged the situation.
+e: Wie schätzt du ihn ein? | What do you make of him?
+@ einschaetzung
+u: Feminine noun "assessment, evaluation, opinion".
+e: Ich teile deine Einschätzung. | I share your assessment.
+e: Die Einschätzung der Experten ist positiv. | The experts' assessment is positive.
+@ schatz
+u: Masculine noun "treasure; darling, sweetheart". "Schatz" is a common term of endearment.
+e: Schatz, wo sind meine Schlüssel? | Darling, where are my keys?
+e: Die Piraten vergruben ihren Schatz. | The pirates buried their treasure.
+@ unterschaetzen
+u: Inseparable verb "to underestimate".
+e: Man sollte die Gefahr nicht unterschätzen. | You shouldn't underestimate the danger.
+e: Der Gegner wurde unterschätzt. | The opponent was underestimated.
+@ ueberschaetzen
+u: Inseparable verb "to overestimate, to overrate".
+e: Die Wirkung wird oft überschätzt. | The effect is often overrated.
+e: Ich habe meine Kräfte überschätzt. | I overestimated my strength.
+@ schaetzung
+u: Feminine noun "estimate, estimation".
+e: Nach ersten Schätzungen ist der Schaden hoch. | According to initial estimates the damage is high.
+e: Das ist nur eine grobe Schätzung. | That's only a rough estimate.
+@ stolz
+u: Adjective "proud (auf + accusative = of)".
+e: Die Eltern sind stolz auf ihre Tochter. | The parents are proud of their daughter.
+e: Er ist stolzer Besitzer eines Oldtimers. | He's the proud owner of a vintage car.
+@ stolz-noun
+u: Masculine noun "pride".
+e: Sie hat ihren Stolz verloren. | She's lost her pride.
+e: Er sprach mit Stolz von seinen Kindern. | He spoke proudly of his children.
+@ froh
+u: Adjective "glad, happy, relieved (über + accusative = about)". "Frohe Weihnachten!" = Merry Christmas!
+e: Frohe Ostern! | Happy Easter!
+e: Ich bin froh über die gute Nachricht. | I'm glad about the good news.
+@ froehlich
+u: Adjective/adverb "cheerful, happy, merry".
+e: Die Kinder singen fröhlich. | The children are singing cheerfully.
+e: Sie ist ein fröhlicher Mensch. | She's a cheerful person.
+@ froehlichkeit
+u: Feminine noun "cheerfulness, gaiety".
+e: Seine Fröhlichkeit war gespielt. | His cheerfulness was put on.
+e: Die Fröhlichkeit der Kinder tut gut. | The children's cheerfulness does you good.
+@ stoeren
+u: Regular verb "to disturb, to bother, to interrupt; to interfere with".
+e: Bitte nicht stören! | Please do not disturb!
+e: Stört es Sie, wenn ich rauche? | Do you mind if I smoke?
+@ stoerung
+u: Feminine noun "disturbance, interruption; fault, malfunction; disorder (medical)".
+e: Entschuldigen Sie die Störung. | Sorry to disturb you.
+e: Er leidet an einer Essstörung. | He suffers from an eating disorder.
+@ zerstoeren
+u: Inseparable verb "to destroy, to ruin, to wreck".
+e: Der Krieg hat die Stadt zerstört. | The war destroyed the city.
+e: Du hast mein Vertrauen zerstört. | You've destroyed my trust.
+@ zerstoerung
+u: Feminine noun "destruction".
+e: Die Zerstörung des Regenwaldes geht weiter. | The destruction of the rainforest continues.
+e: Das Erdbeben brachte große Zerstörung. | The earthquake caused great destruction.
+@ gestoert
+u: Adjective/participle "disturbed, disrupted, faulty; (colloquial) crazy".
+e: Der Empfang ist gestört. | The reception is poor.
+e: Er hat ein gestörtes Verhältnis zu seinem Vater. | He has a troubled relationship with his father.
+@ ungestoert
+u: Adjective/adverb "undisturbed, uninterrupted, in peace".
+e: Hier können wir ungestört reden. | We can talk here without being disturbed.
+e: Ich brauche eine Stunde ungestörte Ruhe. | I need an hour of uninterrupted peace.
+@ ueberlegen
+u: Inseparable verb "to consider, to think about"; "sich etwas überlegen" = to think something over.
+e: Überleg dir das gut! | Think it over carefully!
+e: Ich überlege, ob ich mitkomme. | I'm wondering whether to come along.
+@ ueberlegen-adj
+u: Adjective "superior (+ dative = to); with ease". "Haushoch überlegen" = vastly superior.
+e: Die Mannschaft war uns haushoch überlegen. | The team was vastly superior to us.
+e: Sie gewann überlegen. | She won comfortably.
+@ vorlegen
+u: Separable verb "to present, to submit, to produce (documents); to put forward".
+e: Die Regierung legt einen Gesetzentwurf vor. | The government is presenting a bill.
+e: Bitte legen Sie Ihren Ausweis vor. | Please present your ID.
+@ ablegen
+u: Separable verb "to take off (coat); to file (documents); to take (exam, oath); to drop (habit); to cast off (ship)".
+e: Möchten Sie ablegen? | May I take your coat?
+e: Er hat seine schlechten Gewohnheiten abgelegt. | He's dropped his bad habits.
+@ verlegen
+u: Inseparable verb "to mislay; to move, to relocate; to postpone; to lay (cables, floor); to publish".
+e: Das Konzert wird auf Juni verlegt. | The concert is being moved to June.
+e: Der Patient wurde auf eine andere Station verlegt. | The patient was moved to another ward.
+@ verlegen-adj
+u: Adjective "embarrassed, sheepish, self-conscious"; "um eine Antwort nie verlegen sein" = never at a loss for an answer.
+e: Sie ist nie um eine Antwort verlegen. | She's never at a loss for an answer.
+e: Er wurde rot und verlegen. | He went red and looked embarrassed.
+@ verlag
+u: Masculine noun "publishing house, publisher".
+e: Der Verlag hat ihr Manuskript abgelehnt. | The publisher rejected her manuscript.
+e: Sie arbeitet als Lektorin in einem Verlag. | She works as an editor at a publishing house.
+@ ueberlegung
+u: Feminine noun "consideration, reflection, thought".
+e: Das ist eine Überlegung wert. | That's worth considering.
+e: Nach reiflicher Überlegung habe ich abgesagt. | After careful consideration I declined.
+@ ueberlegenheit
+u: Feminine noun "superiority".
+e: Er zeigt gern seine Überlegenheit. | He likes to show off his superiority.
+e: Die technische Überlegenheit war entscheidend. | Technical superiority was decisive.
+@ wechseln
+u: Regular verb "to change, to switch, to exchange".
+e: Er hat den Job gewechselt. | He's changed jobs.
+e: Können Sie mir 50 Euro wechseln? | Can you change a 50-euro note for me?
+@ wechsel
+u: Masculine noun "change, switch, exchange; transfer (sport); bill of exchange".
+e: Der Wechsel zu Real Madrid ist perfekt. | The transfer to Real Madrid is complete.
+e: Im Wechsel der Jahreszeiten ändert sich alles. | Everything changes with the seasons.
+@ wechselnd
+u: Adjective "changing, varying, alternating".
+e: Er hat wechselnde Partnerinnen. | He has a series of different girlfriends.
+e: Mit wechselndem Erfolg probierten wir es. | We tried it with varying success.
+@ verwechseln
+u: Inseparable verb "to confuse, to mix up (mit = with)".
+e: Man verwechselt mich oft mit meinem Bruder. | People often mix me up with my brother.
+e: Sie sehen sich zum Verwechseln ähnlich. | They're as alike as two peas in a pod.
+@ abwechslung
+u: Feminine noun "change, variety, diversion". "Zur Abwechslung" = for a change.
+e: Ich brauche etwas Abwechslung. | I need a change.
+e: Zur Abwechslung gehen wir heute ins Theater. | For a change we're going to the theatre today.
+@ abwechslungsreich
+u: Adjective "varied, diverse".
+e: Er sucht eine abwechslungsreiche Arbeit. | He's looking for varied work.
+e: Die Landschaft ist sehr abwechslungsreich. | The landscape is very diverse.
+@ abwechselnd
+u: Adverb/adjective "alternately, in turn, taking turns".
+e: Die Kinder spielen abwechselnd mit dem Ball. | The children take turns playing with the ball.
+e: Wir kochen abwechselnd. | We take turns cooking.
+@ auswechseln
+u: Separable verb "to replace, to change; to substitute (sport)".
+e: Wir müssen die Batterie auswechseln. | We have to replace the battery.
+e: Nach dem Urlaub war er wie ausgewechselt. | After the holiday he was a changed man.
+@ stoffwechsel
+u: Masculine noun "metabolism".
+e: Sie hat einen schnellen Stoffwechsel. | She has a fast metabolism.
+e: Im Alter wird der Stoffwechsel langsamer. | Metabolism slows down with age.
+@ wechselkurs
+u: Masculine noun "exchange rate".
+e: Der Wechselkurs ändert sich täglich. | The exchange rate changes daily.
+e: Zum aktuellen Wechselkurs sind das 100 Dollar. | At the current exchange rate that's 100 dollars.
+@ stecken
+u: Regular verb "to put, to stick, to insert (transitive); to be (stuck) somewhere (intransitive; also steckte/stak)". "Wo steckst du?" = where are you?
+e: Wo steckst du denn? | Where on earth are you?
+e: Er steckte das Geld in die Tasche. | He put the money in his pocket.
+@ verstecken
+u: Inseparable verb "to hide"; sich verstecken = to hide. "Verstecken spielen" = to play hide and seek.
+e: Die Kinder spielen Verstecken. | The children are playing hide and seek.
+e: Du brauchst dich nicht zu verstecken. | You've got nothing to hide.
+@ versteck
+u: Neuter noun "hiding place, hideout".
+e: Die Polizei fand das Versteck der Diebe. | The police found the thieves' hideout.
+e: Die Katze kam aus ihrem Versteck. | The cat came out of its hiding place.
+@ anstecken
+u: Separable verb "to infect; to pin on; to light (cigarette)"; sich anstecken = to catch (an illness).
+e: Ich habe mich bei meinem Sohn angesteckt. | I caught it from my son.
+e: Sie steckte sich eine Zigarette an. | She lit a cigarette.
+@ ansteckend
+u: Adjective "infectious, contagious; catching".
+e: Ihr Lachen ist ansteckend. | Her laugh is infectious.
+e: Die Grippe ist sehr ansteckend. | Flu is very contagious.
+@ einstecken
+u: Separable verb "to put in one's pocket, to take along; to plug in; to take (criticism, blows); to pocket".
+e: Steck den Stecker ein! | Plug it in!
+e: Er musste viel Kritik einstecken. | He had to take a lot of criticism.
+@ steckdose
+u: Feminine noun "(power) socket, outlet".
+e: Die Steckdose funktioniert nicht. | The socket doesn't work.
+e: Im Zug gibt es Steckdosen am Platz. | There are sockets at the seats on the train.
+@ stecker
+u: Masculine noun "plug".
+e: Der Stecker passt nicht in die Steckdose. | The plug doesn't fit the socket.
+e: Im Ausland braucht man einen anderen Stecker. | Abroad you need a different plug.
+@ waffe
+u: Feminine noun "weapon"; plural Waffen. "Die Waffen strecken" = to surrender.
+e: Die Rebellen legten die Waffen nieder. | The rebels laid down their arms.
+e: Humor ist seine beste Waffe. | Humour is his best weapon.
+@ bewaffnen
+u: Inseparable verb "to arm"; sich bewaffnen = to arm oneself.
+e: Die Bürger bewaffneten sich mit Stöcken. | The citizens armed themselves with sticks.
+e: Das Land will seine Armee neu bewaffnen. | The country wants to rearm its army.
+@ bewaffnet
+u: Adjective/participle "armed".
+e: Es kam zu einem bewaffneten Konflikt. | It came to an armed conflict.
+e: Die Polizisten sind bewaffnet. | The police officers are armed.
+@ schusswaffe
+u: Feminine noun "firearm, gun".
+e: In Deutschland braucht man für eine Schusswaffe eine Erlaubnis. | In Germany you need a licence for a firearm.
+e: Die Polizei setzte die Schusswaffe ein. | The police used their gun.
+@ atomwaffe
+u: Feminine noun "nuclear weapon".
+e: Der Vertrag verbietet Atomwaffen. | The treaty bans nuclear weapons.
+e: Die Welt muss ohne Atomwaffen auskommen. | The world must manage without nuclear weapons.
+@ waffenstillstand
+u: Masculine noun "ceasefire, armistice, truce".
+e: Der Waffenstillstand wurde 1918 unterzeichnet. | The armistice was signed in 1918.
+e: Der Waffenstillstand ist brüchig. | The ceasefire is fragile.
+@ englisch
+u: Adjective "English"; Englisch = the English language. "Auf Englisch" = in English.
+e: Wie sagt man das auf Englisch? | How do you say that in English?
+e: Er trinkt seinen Tee englisch mit Milch. | He drinks his tea the English way, with milk.
+@ englisch-noun
+u: Neuter noun "English (language)" (no article usually; das Englisch when referring to someone's English).
+e: Englisch ist eine Weltsprache. | English is a world language.
+e: Wir haben heute Englisch in der ersten Stunde. | We have English first lesson today.
+@ englaender
+u: Masculine noun "Englishman" (feminine Engländerin); often used loosely for "British".
+e: Die Engländer lieben Fußball. | The English love football.
+e: Sein Vater ist Engländer. | His father is English.
+@ englischsprachig
+u: Adjective "English-speaking, in English".
+e: Sie liest nur englischsprachige Bücher. | She only reads books in English.
+e: Kanada ist teilweise englischsprachig. | Canada is partly English-speaking.
+@ england
+u: Neuter proper noun "England" (no article: in England, nach England).
+e: In England fährt man links. | In England they drive on the left.
+e: Er hat ein Jahr in England gearbeitet. | He worked in England for a year.
+@ soldat
+u: Masculine n-noun "soldier" (den Soldaten).
+e: Die Soldaten marschieren durch die Stadt. | The soldiers are marching through the town.
+e: Er hat als Soldat in Afghanistan gedient. | He served as a soldier in Afghanistan.
+@ soldatin
+u: Feminine noun "(female) soldier".
+e: Immer mehr Frauen werden Soldatin. | More and more women are becoming soldiers.
+e: Die Soldatin wurde befördert. | The soldier was promoted.
+@ italien
+u: Neuter proper noun "Italy" (no article: in Italien, nach Italien).
+e: Italien ist berühmt für sein Essen. | Italy is famous for its food.
+e: In Italien isst man spät zu Abend. | In Italy people eat dinner late.
+@ italienisch
+u: Adjective "Italian"; Italienisch = the Italian language.
+e: Sie spricht fließend Italienisch. | She speaks fluent Italian.
+e: Ich liebe die italienische Küche. | I love Italian food.
+@ italiener
+u: Masculine noun "Italian (man); Italian restaurant (colloquial: zum Italiener gehen)".
+e: Mein Kollege ist Italiener. | My colleague is Italian.
+e: Der Italiener um die Ecke hat die beste Pizza. | The Italian place round the corner has the best pizza.
+@ szene
+u: Feminine noun "scene; (art, music, drug) scene". "Eine Szene machen" = to make a scene.
+e: Mach hier keine Szene! | Don't make a scene here!
+e: Berlin hat eine große Kunstszene. | Berlin has a big art scene.
+@ inszenieren
+u: Regular verb "to stage, to direct (a play); to orchestrate, to stage-manage".
+e: Der Streit war nur inszeniert. | The argument was just staged.
+e: Sie inszeniert sich gern in den Medien. | She likes to put on a show in the media.
+@ inszenierung
+u: Feminine noun "production, staging (theatre); orchestration".
+e: Die Inszenierung bekam viel Applaus. | The production got a lot of applause.
+e: Die ganze Sache war eine Inszenierung. | The whole thing was staged.
+@ szenario
+u: Neuter noun "scenario".
+e: Wir müssen alle Szenarien durchspielen. | We have to go through all the scenarios.
+e: Im besten Szenario sind wir im Mai fertig. | In the best-case scenario we'll be done in May.
+@ star
+u: Masculine noun "star (celebrity)"; plural Stars. Also der Star = starling (bird); grauer Star = cataract.
+e: Sie wurde über Nacht zum Star. | She became a star overnight.
+e: Die Stars kamen über den roten Teppich. | The stars came down the red carpet.
+@ rockstar
+u: Masculine noun "rock star".
+e: Er träumt davon, ein Rockstar zu werden. | He dreams of becoming a rock star.
+e: Der Rockstar gab ein Konzert vor 50.000 Leuten. | The rock star played to 50,000 people.
+@ app
+u: Feminine noun "app"; plural Apps.
+e: Mit der App kann man Tickets kaufen. | You can buy tickets with the app.
+e: Die App ist abgestürzt. | The app crashed.
+@ energie
+u: Feminine noun "energy; power".
+e: Erneuerbare Energien werden immer wichtiger. | Renewable energies are becoming ever more important.
+e: Kinder haben unglaublich viel Energie. | Children have incredible energy.
+@ energisch
+u: Adjective/adverb "energetic, forceful, vigorous, firm".
+e: Er protestierte energisch. | He protested vigorously.
+e: Sie hat eine energische Art. | She has a forceful manner.
+@ energiewende
+u: Feminine noun "energy transition (Germany's shift to renewable energy)".
+e: Die Energiewende braucht neue Stromleitungen. | The energy transition needs new power lines.
+e: Die Energiewende ist ein großes Projekt. | The energy transition is a huge project.
+@ windenergie
+u: Feminine noun "wind energy, wind power".
+e: Die Windenergie wird stark ausgebaut. | Wind power is being greatly expanded.
+e: Norddeutschland nutzt viel Windenergie. | Northern Germany uses a lot of wind energy.
+@ energieversorgung
+u: Feminine noun "energy supply".
+e: Die Energieversorgung muss sicher sein. | The energy supply must be secure.
+e: Die Krise bedroht die Energieversorgung. | The crisis threatens the energy supply.
+@ version
+u: Feminine noun "version".
+e: Es gibt auch eine englische Version. | There's an English version too.
+e: Seine Version der Geschichte ist anders. | His version of the story is different.
+@ hart
+u: Adjective/adverb "hard, tough, harsh; hard (work)"; comparative härter.
+e: Sie arbeitet hart. | She works hard.
+e: Das war ein harter Winter. | That was a harsh winter.
+@ haerte
+u: Feminine noun "hardness; toughness, harshness, severity". "Härtefall" = case of hardship.
+e: Er spielte mit großer Härte. | He played very roughly.
+e: In Härtefällen gibt es Hilfe. | There's help in cases of hardship.
+@ hartnaeckig
+u: Adjective/adverb "persistent, stubborn, obstinate".
+e: Die Erkältung ist hartnäckig. | The cold is stubborn.
+e: Sie blieb hartnäckig und bekam den Job. | She persisted and got the job.
+@ knallhart
+u: Adjective/adverb (colloquial) "really tough, brutal, hard-hitting".
+e: Das ist ein knallhartes Geschäft. | It's a cut-throat business.
+e: Er hat mir knallhart die Wahrheit gesagt. | He told me the truth straight out.

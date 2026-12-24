@@ -1,0 +1,252 @@
+#- Abschluß, fürs, iii, massnahmen, massnahme, Ex, usw, David, Csu, Ddr, Friedrich, Friedrichs, Friedrichshafen, Friedrichshain, Müller, Dresden, Dresdner, Bielefeld, Krefeld, Mittelfelds, Masturbieren, bieren, Konfiguration, Wärmer, basic, Mailand, Sinfonie, infolgedessen, Informant, vereinzeln, Gemachte, Yacht, Gelächter, Stiefel, vertieft, kraus, Kranker, erkrankt, Schwarm, Prächtig, Erachten
+# root=werben | theme=Trabajo y economía
+werben|v|to advertise; to recruit|Die Firma **wirbt** im Fernsehen.|The company advertises on TV.|
+erworben|adj|acquired|Das ist eine **erworbene** Fähigkeit.|That's an acquired skill.|
+die Werbung|n|advertising; advert|Ich hasse **Werbung**.|I hate adverts.|
+bewerben|v|(sich) to apply|Ich **bewerbe** mich um die Stelle.|I'm applying for the job.|
+die Bewerbung|n|application|Schicken Sie Ihre **Bewerbung** per E-Mail.|Send your application by email.|
+der Bewerber|n|applicant|Es gibt viele **Bewerber**.|There are many applicants.|
+der Asylbewerber|n|asylum seeker|Die Stadt nimmt **Asylbewerber** auf.|The town takes in asylum seekers.|
+erwerben|v|to acquire, to purchase|Er hat das Haus 2010 **erworben**.|He acquired the house in 2010.|
+der Erwerb|n|acquisition; earning a living|Der **Erwerb** von Waffen ist verboten.|The acquisition of weapons is prohibited.|
+der Wettbewerb|n|competition|Sie hat den **Wettbewerb** gewonnen.|She won the competition.|🏅
+wettbewerbsfähig|adj|competitive|Die Firma muss **wettbewerbsfähig** bleiben.|The company has to stay competitive.|
+das Gewerbe|n|trade, business|Er hat ein **Gewerbe** angemeldet.|He registered a business.|
+gewerblich|adj|commercial|Die Räume werden **gewerblich** genutzt.|The premises are used commercially.|
+die Gewerkschaft|n|trade union|Die **Gewerkschaft** fordert mehr Geld.|The union is demanding more money.|
+# root=leiden | theme=Emociones y carácter
+leiden|v|to suffer; to stand|Ich kann ihn nicht **leiden**.|I can't stand him.|
+das Leiden|n|suffering; illness|Sein **Leiden** dauerte lange.|His suffering lasted a long time.|
+das Leid|n|sorrow, grief|Es tut mir **leid**.|I'm sorry.|
+erleiden|v|to suffer|Er hat einen Herzinfarkt **erlitten**.|He suffered a heart attack.|
+das Mitleid|n|pity, compassion|Ich habe **Mitleid** mit ihm.|I feel sorry for him.|
+die Leidenschaft|n|passion|Musik ist seine **Leidenschaft**.|Music is his passion.|
+leidenschaftlich|adj|passionate|Sie ist eine **leidenschaftliche** Köchin.|She's a passionate cook.|
+leider|adv|unfortunately|**Leider** kann ich nicht kommen.|Unfortunately I can't come.|
+beleidigen|v|to insult, to offend|Er hat mich **beleidigt**.|He insulted me.|
+beleidigt|adj|offended|Sie ist **beleidigt**.|She's offended.|
+die Beleidigung|n|insult|Das ist eine **Beleidigung**!|That's an insult!|
+# root=Kleid | theme=Ropa y aspecto
+das Kleid|n|dress|Sie trägt ein rotes **Kleid**.|She's wearing a red dress.|👗
+die Kleidung|n|clothes, clothing|Nimm warme **Kleidung** mit.|Take warm clothes with you.|
+kleiden|v|to dress|Sie ist immer elegant **gekleidet**.|She's always elegantly dressed.|
+verkleiden|v|(sich) to dress up, to disguise|Zum Karneval **verkleide** ich mich als Pirat.|For carnival I'm dressing up as a pirate.|
+die Verkleidung|n|disguise, costume|Die **Verkleidung** ist toll!|The costume is great!|
+die Bekleidung|n|clothing, apparel|Das Geschäft verkauft **Bekleidung**.|The shop sells clothing.|
+# root=zwingen | theme=Acciones cotidianas
+zwingen|v|to force|Niemand **zwingt** dich.|Nobody's forcing you.|
+der Zwang|n|compulsion, pressure|Das ist kein **Zwang**.|It's not compulsory.|
+zwingend|adj|compelling, mandatory|Das ist **zwingend** notwendig.|That's absolutely necessary.|
+erzwingen|v|to force, to compel|Man kann Liebe nicht **erzwingen**.|You can't force love.|
+bezwingen|v|to conquer, to defeat|Sie haben den Berg **bezwungen**.|They conquered the mountain.|
+zwangsläufig|adv|inevitably|Das führt **zwangsläufig** zu Problemen.|That inevitably leads to problems.|
+gezwungen|adj|forced|Ich war **gezwungen**, zu gehen.|I was forced to leave.|
+# root=Bier | theme=Comida y bebida
+das Bier|n|beer|Ein **Bier**, bitte!|A beer, please!|🍺
+# root=probieren | theme=Acciones cotidianas
+probieren|v|to try, to taste|**Probier** mal den Kuchen!|Try the cake!|
+ausprobieren|v|to try out|Ich will das neue Spiel **ausprobieren**.|I want to try out the new game.|
+die Probe|n|test; rehearsal; sample|Die **Probe** beginnt um sieben.|The rehearsal starts at seven.|
+proben|v|to rehearse|Die Band **probt** jeden Montag.|The band rehearses every Monday.|
+die Stichprobe|n|random sample, spot check|Die Polizei macht **Stichproben**.|The police do spot checks.|
+die Probezeit|n|probationary period|Die **Probezeit** dauert sechs Monate.|The probation period lasts six months.|
+erproben|v|to test|Das Medikament wurde **erprobt**.|The drug has been tested.|
+# root=fassen | theme=Acciones cotidianas
+fassen|v|to grasp; to hold; to take in|Ich kann es nicht **fassen**!|I can't believe it!|
+umfassen|v|to comprise; to embrace|Das Paket **umfasst** drei Teile.|The package comprises three parts.|
+umfassend|adj|comprehensive|Er hat **umfassende** Kenntnisse.|He has comprehensive knowledge.|
+erfassen|v|to record; to grasp|Die Daten werden elektronisch **erfasst**.|The data is recorded electronically.|
+befassen|v|(sich) to deal with|Ich **befasse** mich mit Geschichte.|I deal with history.|
+zusammenfassen|v|to summarise|Kannst du das kurz **zusammenfassen**?|Can you summarise that briefly?|
+die Zusammenfassung|n|summary|Lies die **Zusammenfassung**.|Read the summary.|
+verfassen|v|to write, to compose|Er hat einen Brief **verfasst**.|He wrote a letter.|
+die Verfassung|n|constitution; condition|Er ist in guter **Verfassung**.|He's in good shape.|
+der Verfassungsschutz|n|domestic intelligence service|Der **Verfassungsschutz** beobachtet die Gruppe.|The domestic intelligence service is monitoring the group.|
+der Verfasser|n|author|Wer ist der **Verfasser** des Textes?|Who's the author of the text?|
+die Fassung|n|version; composure|Sie hat die **Fassung** verloren.|She lost her composure.|
+die Auffassung|n|view, opinion|Ich bin anderer **Auffassung**.|I take a different view.|
+anfassen|v|to touch|Bitte nichts **anfassen**!|Please don't touch anything!|
+die Fassade|n|facade|Die **Fassade** wird renoviert.|The facade is being renovated.|
+das Fass|n|barrel|Das Bier kommt vom **Fass**.|The beer is on tap.|🛢️
+# root=tief | theme=Espacio y posición
+tief|adj|deep; low|Das Wasser ist sehr **tief**.|The water is very deep.|
+die Tiefe|n|depth|Die **Tiefe** des Sees ist unbekannt.|The depth of the lake is unknown.|
+das Tief|n|low (weather); low point|Ein **Tief** bringt Regen.|A low-pressure system brings rain.|
+zutiefst|adv|deeply|Ich bin **zutiefst** enttäuscht.|I'm deeply disappointed.|
+vertiefen|v|to deepen|Wir wollen unser Wissen **vertiefen**.|We want to deepen our knowledge.|
+die Vertiefung|n|deepening; hollow|Der Kurs dient der **Vertiefung**.|The course serves to deepen knowledge.|
+die Tiefgarage|n|underground car park|Das Auto steht in der **Tiefgarage**.|The car is in the underground car park.|
+# root=frisch | theme=Comida y bebida
+frisch|adj|fresh|Das Brot ist ganz **frisch**.|The bread is very fresh.|
+die Frische|n|freshness|Achten Sie auf die **Frische** der Ware.|Pay attention to the freshness of the goods.|
+erfrischen|v|to refresh|Das kalte Wasser **erfrischt**.|The cold water is refreshing.|
+erfrischend|adj|refreshing|Das ist **erfrischend** ehrlich.|That's refreshingly honest.|
+# root=Generation | theme=Personas y relaciones
+die Generation|n|generation|Das ist ein Problem meiner **Generation**.|That's a problem of my generation.|
+# root=Fürst | theme=Sociedad, política y ley
+der Fürst|n|prince|Der **Fürst** regiert das kleine Land.|The prince rules the small country.|
+fürstlich|adj|princely, lavish|Wir wurden **fürstlich** bewirtet.|We were treated lavishly.|
+das Fürstentum|n|principality|Monaco ist ein **Fürstentum**.|Monaco is a principality.|
+der Kurfürst|n|elector (prince)|Der **Kurfürst** baute das Schloss.|The elector built the castle.|
+# root=trauen | theme=Emociones y carácter
+trauen|v|to trust; to dare|Ich **traue** ihm nicht.|I don't trust him.|
+das Vertrauen|n|trust, confidence|Ich habe **Vertrauen** zu dir.|I trust you.|
+vertrauen|v|to trust|**Vertrau** mir!|Trust me!|
+vertraut|adj|familiar; intimate|Das kommt mir **vertraut** vor.|That seems familiar to me.|
+vertraulich|adj|confidential|Das ist **vertraulich**.|That's confidential.|
+anvertrauen|v|to entrust; to confide|Sie hat mir ein Geheimnis **anvertraut**.|She confided a secret to me.|
+vertrauenswürdig|adj|trustworthy|Er ist **vertrauenswürdig**.|He's trustworthy.|
+das Misstrauen|n|mistrust|Er begegnet allen mit **Misstrauen**.|He meets everyone with mistrust.|
+misstrauisch|adj|suspicious, distrustful|Warum bist du so **misstrauisch**?|Why are you so suspicious?|
+zutrauen|v|to believe sb capable of|Das hätte ich ihm nicht **zugetraut**.|I wouldn't have thought him capable of that.|
+die Trauung|n|wedding ceremony|Die **Trauung** findet in der Kirche statt.|The wedding takes place in church.|
+# root=treu | theme=Emociones y carácter
+treu|adj|loyal, faithful|Der Hund ist sehr **treu**.|The dog is very loyal.|
+die Treue|n|loyalty, faithfulness|**Treue** ist ihr wichtig.|Faithfulness is important to her.|
+betreuen|v|to look after, to supervise|Sie **betreut** alte Menschen.|She looks after elderly people.|
+die Betreuung|n|care, supervision|Die **Betreuung** der Kinder ist gesichert.|Childcare is ensured.|
+der Betreuer|n|carer, supervisor|Der **Betreuer** hilft bei den Hausaufgaben.|The supervisor helps with homework.|
+# root=komisch | theme=Cualidades y descripciones
+komisch|adj|funny, strange|Das ist **komisch**.|That's strange.|
+die Komik|n|comedy|Der Film lebt von seiner **Komik**.|The film lives off its comedy.|
+# root=Feld | theme=Naturaleza y animales
+das Feld|n|field|Auf dem **Feld** wächst Weizen.|Wheat is growing in the field.|🌾
+das Vorfeld|n|run-up|Im **Vorfeld** der Wahl gab es Streit.|There was a dispute in the run-up to the election.|
+das Umfeld|n|environment, surroundings|Er kommt aus einem schwierigen **Umfeld**.|He comes from a difficult background.|
+im Vorfeld|x|in the run-up, beforehand|Im **Vorfeld** gab es viel Kritik.|There was a lot of criticism beforehand.|
+das Mittelfeld|n|midfield|Er spielt im **Mittelfeld**.|He plays in midfield.|
+das Spielfeld|n|pitch, playing field|Die Spieler betreten das **Spielfeld**.|The players come onto the pitch.|
+das Schlachtfeld|n|battlefield|Das **Schlachtfeld** liegt heute im Wald.|The battlefield lies in the forest today.|
+der Feldzug|n|campaign|Der **Feldzug** dauerte zwei Jahre.|The campaign lasted two years.|
+# root=kümmern | theme=Acciones cotidianas
+kümmern|v|(sich) to take care of|Ich **kümmere** mich um die Kinder.|I'm taking care of the children.|
+der Kummer|n|grief, sorrow|Sie hat großen **Kummer**.|She's very upset.|
+bekümmert|adj|worried, distressed|Er sah **bekümmert** aus.|He looked worried.|
+# root=Maschine | theme=Ciencia y tecnología
+die Maschine|n|machine|Die **Maschine** läuft Tag und Nacht.|The machine runs day and night.|
+die Waschmaschine|n|washing machine|Die **Waschmaschine** ist kaputt.|The washing machine is broken.|
+der Maschinenbau|n|mechanical engineering|Er studiert **Maschinenbau**.|He's studying mechanical engineering.|
+das Maschinengewehr|n|machine gun|Die Soldaten hatten **Maschinengewehre**.|The soldiers had machine guns.|
+# root=leiten | theme=Trabajo y economía
+leiten|v|to lead, to manage|Sie **leitet** die Abteilung.|She heads the department.|
+leitend|adj|leading, managerial|Sie ist **leitende** Angestellte.|She's a senior employee.|
+die Leiterin|n|head, manager (female)|Die **Leiterin** der Schule ist streng.|The head of the school is strict.|
+der Leiter|n|head, manager|Er ist der **Leiter** der Schule.|He's the head of the school.|
+die Leiter|n|ladder|Er steigt auf die **Leiter**.|He's climbing the ladder.|🪜
+die Leitung|n|management; line, pipe|Die **Leitung** ist besetzt.|The line is busy.|
+begleiten|v|to accompany|Ich **begleite** dich nach Hause.|I'll walk you home.|
+die Begleitung|n|company, accompaniment|Sie kam in **Begleitung** ihres Mannes.|She came accompanied by her husband.|
+der Begleiter|n|companion|Er war ihr ständiger **Begleiter**.|He was her constant companion.|
+einleiten|v|to initiate, to introduce|Die Polizei hat ein Verfahren **eingeleitet**.|The police have initiated proceedings.|
+die Einleitung|n|introduction|Lies zuerst die **Einleitung**.|Read the introduction first.|
+die Anleitung|n|instructions, guide|Lies die **Anleitung**!|Read the instructions!|
+ableiten|v|to derive|Das Wort ist aus dem Lateinischen **abgeleitet**.|The word is derived from Latin.|
+umleiten|v|to divert|Der Verkehr wird **umgeleitet**.|Traffic is being diverted.|
+die Umleitung|n|diversion|Wegen Bauarbeiten gibt es eine **Umleitung**.|There's a diversion because of roadworks.|
+verleiten|v|to tempt, to lead (astray)|Er hat mich zum Kauf **verleitet**.|He tempted me into buying it.|
+der Leitfaden|n|guide, guideline|Der **Leitfaden** erklärt alles.|The guide explains everything.|
+# root=Pleite | theme=Trabajo y economía
+pleite|adj|broke, bankrupt|Ich bin total **pleite**.|I'm completely broke.|
+die Pleite|n|bankruptcy; flop|Die Firma steht vor der **Pleite**.|The company is facing bankruptcy.|
+# root=traurig | theme=Emociones y carácter
+traurig|adj|sad|Warum bist du so **traurig**?|Why are you so sad?|😢
+die Traurigkeit|n|sadness|Eine tiefe **Traurigkeit** erfasste ihn.|A deep sadness came over him.|
+die Trauer|n|grief, mourning|Die **Trauer** um ihn ist groß.|There's great grief for him.|
+trauern|v|to mourn|Sie **trauert** um ihren Vater.|She's mourning her father.|
+# root=Kurs | theme=Educación y conocimiento
+der Kurs|n|course; rate|Ich mache einen **Kurs** in Fotografie.|I'm doing a photography course.|
+der Sprachkurs|n|language course|Der **Sprachkurs** beginnt im März.|The language course begins in March.|
+der Diskurs|n|discourse|Der öffentliche **Diskurs** hat sich verändert.|Public discourse has changed.|
+die Exkursion|n|excursion, field trip|Die Klasse macht eine **Exkursion**.|The class is going on a field trip.|
+# root=warm | theme=Naturaleza y animales
+warm|adj|warm|Heute ist es **warm**.|It's warm today.|🌡️
+die Wärme|n|warmth, heat|Ich genieße die **Wärme** der Sonne.|I'm enjoying the warmth of the sun.|
+wärmen|v|to warm|Der Tee **wärmt** mich.|The tea warms me up.|
+aufwärmen|v|to warm up; to reheat|Ich **wärme** die Suppe **auf**.|I'm reheating the soup.|
+die Erwärmung|n|warming|Die globale **Erwärmung** ist ein Problem.|Global warming is a problem.|
+# root=schwärmen | theme=Emociones y carácter
+schwärmen|v|to rave about; to swarm|Sie **schwärmt** für den Sänger.|She's crazy about the singer.|
+der Schwarm|n|swarm, shoal; heartthrob|Ein **Schwarm** Fische schwimmt vorbei.|A shoal of fish swims past.|
+# root=Professor | theme=Educación y conocimiento
+der Professor|n|professor|Der **Professor** hält eine Vorlesung.|The professor is giving a lecture.|
+die Professorin|n|professor (female)|Die **Professorin** forscht über Klima.|The professor does research on climate.|
+die Professur|n|professorship|Sie hat eine **Professur** in Berlin.|She has a professorship in Berlin.|
+# root=stet | theme=Tiempo y calendario
+stets|adv|always|Er ist **stets** pünktlich.|He's always punctual.|
+stetig|adj|steady, constant|Die Zahl steigt **stetig**.|The number is rising steadily.|
+# root=prüfen | theme=Educación y conocimiento
+prüfen|v|to check, to test; to examine|Bitte **prüfen** Sie Ihre Daten.|Please check your details.|
+die Prüfung|n|exam, test|Ich habe die **Prüfung** bestanden.|I passed the exam.|📝
+überprüfen|v|to check, to verify|Wir **überprüfen** das.|We'll check that.|
+die Überprüfung|n|check, review|Die **Überprüfung** dauert zwei Tage.|The check takes two days.|
+der Prüfer|n|examiner|Der **Prüfer** war streng.|The examiner was strict.|
+# root=krank | theme=Cuerpo y salud
+krank|adj|ill, sick|Ich bin **krank**.|I'm ill.|🤒
+die Krankheit|n|illness, disease|Die **Krankheit** ist heilbar.|The illness is curable.|
+die Krankmeldung|n|sick note|Schicken Sie uns bitte eine **Krankmeldung**.|Please send us a sick note.|
+der Kranke|n|sick person, patient|Die **Kranken** werden versorgt.|The sick are being cared for.|
+erkranken|v|to fall ill|Er ist an Grippe **erkrankt**.|He fell ill with flu.|
+die Erkrankung|n|illness, disease|Das ist eine seltene **Erkrankung**.|That's a rare disease.|
+die Krankenkasse|n|health insurance (fund)|Die **Krankenkasse** zahlt das.|Health insurance pays for that.|
+der Krankenpfleger|n|nurse (male)|Der **Krankenpfleger** misst das Fieber.|The nurse takes the temperature.|
+krankschreiben|v|to give a sick note|Der Arzt hat mich **krankgeschrieben**.|The doctor signed me off sick.|
+geisteskrank|adj|mentally ill|Er ist **geisteskrank**.|He's mentally ill.|
+das Krankheitsbild|n|clinical picture, symptoms|Das **Krankheitsbild** ist typisch.|The clinical picture is typical.|
+kränken|v|to hurt, to offend|Seine Worte haben sie **gekränkt**.|His words hurt her.|
+# root=Konzert | theme=Arte, cultura y ocio
+das Konzert|n|concert|Wir gehen heute ins **Konzert**.|We're going to a concert today.|🎻
+der Konzern|n|group, corporation|Der **Konzern** hat 10.000 Mitarbeiter.|The corporation has 10,000 employees.|
+# root=Information | theme=Comunicación y lenguaje
+die Info|n|info|Danke für die **Info**!|Thanks for the info!|
+informativ|adj|informative|Der Vortrag war sehr **informativ**.|The talk was very informative.|
+informell|adj|informal|Das Treffen war **informell**.|The meeting was informal.|
+die Informatik|n|computer science|Sie studiert **Informatik**.|She's studying computer science.|💻
+der Informatiker|n|computer scientist|Er arbeitet als **Informatiker**.|He works as a computer scientist.|
+# root=belegen | theme=Educación y conocimiento
+belegen|v|to prove; to take (course); to occupy|Ich **belege** einen Kurs in Spanisch.|I'm taking a Spanish course.|
+belegt|adj|occupied; topped|Der Platz ist **belegt**.|The seat is taken.|
+der Beleg|n|receipt; proof|Bitte heben Sie den **Beleg** auf.|Please keep the receipt.|🧾
+die Belegschaft|n|staff, workforce|Die **Belegschaft** ist zufrieden.|The workforce is satisfied.|
+# root=Mail | theme=Comunicación y lenguaje
+die Mail|n|email|Ich schicke dir eine **Mail**.|I'll send you an email.|📧
+die E-Mail|n|email|Hast du meine **E-Mail** bekommen?|Did you get my email?|
+mailen|v|to email|Kannst du mir das **mailen**?|Can you email me that?|
+# root=Methode | theme=Educación y conocimiento
+die Methode|n|method|Das ist eine gute **Methode**.|That's a good method.|
+methodisch|adj|methodical|Er arbeitet sehr **methodisch**.|He works very methodically.|
+die Methodik|n|methodology|Die **Methodik** der Studie ist umstritten.|The study's methodology is disputed.|
+# root=Religion | theme=Arte, cultura y ocio
+die Religion|n|religion|Welche **Religion** hast du?|What's your religion?|
+religiös|adj|religious|Sie ist sehr **religiös**.|She's very religious.|
+der Religionsunterricht|n|religious education|Im **Religionsunterricht** lernen wir über den Islam.|In RE we learn about Islam.|
+die Religionsgemeinschaft|n|religious community|Die **Religionsgemeinschaft** wächst.|The religious community is growing.|
+# root=Basis | theme=Pensamiento y percepción
+die Basis|n|basis, base|Das ist eine gute **Basis**.|That's a good basis.|
+basieren|v|to be based|Der Film **basiert** auf einer wahren Geschichte.|The film is based on a true story.|
+basierend|adj|based|**Basierend** auf diesen Daten …|Based on this data …|
+# root=Müll | theme=Casa y hogar
+der Müll|n|rubbish, waste|Bring bitte den **Müll** raus.|Please take the rubbish out.|🗑️
+die Mülltonne|n|dustbin|Die **Mülltonne** ist voll.|The bin is full.|
+der Mülleimer|n|rubbish bin|Wirf es in den **Mülleimer**.|Throw it in the bin.|
+# root=Figur | theme=Arte, cultura y ocio
+die Figur|n|figure; character|Sie hat eine gute **Figur**.|She has a good figure.|
+die Hauptfigur|n|main character|Die **Hauptfigur** ist ein junger Arzt.|The main character is a young doctor.|
+# root=forschen | theme=Ciencia y tecnología
+forschen|v|to research|Sie **forscht** über Krebs.|She does research on cancer.|
+die Forschung|n|research|Die **Forschung** macht Fortschritte.|Research is making progress.|🔬
+der Forscher|n|researcher|Die **Forscher** haben etwas entdeckt.|The researchers have discovered something.|
+erforschen|v|to explore, to research|Wir wollen den Weltraum **erforschen**.|We want to explore space.|
+die Erforschung|n|exploration, research|Die **Erforschung** der Arktis ist schwierig.|Exploring the Arctic is difficult.|
+die Nachforschung|n|investigation, enquiry|Wir haben **Nachforschungen** angestellt.|We made enquiries.|
+das Forschungsergebnis|n|research finding|Die **Forschungsergebnisse** sind überraschend.|The research findings are surprising.|
+# root=Verkehr | theme=Movimiento y viajes
+der Verkehr|n|traffic|Der **Verkehr** ist heute schlimm.|The traffic is bad today.|🚦
+verkehren|v|to run (transport); to associate|Der Bus **verkehrt** alle zehn Minuten.|The bus runs every ten minutes.|
+der Verkehrsunfall|n|traffic accident|Es gab einen **Verkehrsunfall**.|There was a traffic accident.|
+der Nahverkehr|n|local public transport|Der **Nahverkehr** ist gut ausgebaut.|Local transport is well developed.|
+der Verkehrsteilnehmer|n|road user|Alle **Verkehrsteilnehmer** müssen aufpassen.|All road users have to be careful.|
+verkehrt|adj|wrong, the wrong way round|Du hast den Pulli **verkehrt** an.|You've got your jumper on inside out.|
+# root=Risiko | theme=Pensamiento y percepción
+das Risiko|n|risk|Das **Risiko** ist zu groß.|The risk is too great.|
+riskieren|v|to risk|Er **riskiert** viel.|He's risking a lot.|
+riskant|adj|risky|Das ist zu **riskant**.|That's too risky.|
