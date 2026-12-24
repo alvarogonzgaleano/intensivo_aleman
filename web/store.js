@@ -8,8 +8,12 @@ const OWNER_KEY = 'gogoethe-owner';
 export const LOCAL = 'local'; // progreso anterior a entrar con un usuario
 export const DECKS = ['vocabulary', 'verbs', 'topics']; // topics: temas de Syntax y Theory
 
+/** `goals` lleva la meta diaria de cada cola y, en `tenses`, los tiempos activos de Verbs (ver buildQueue). */
 const newSettings = (settings) => ({
-  goals: Object.fromEntries(DECKS.map((d) => [d, Number(settings?.goals?.[d]) || null])),
+  goals: {
+    ...Object.fromEntries(DECKS.map((d) => [d, Number(settings?.goals?.[d]) || null])),
+    tenses: Object.fromEntries(Object.entries(settings?.goals?.tenses || {}).filter(([, n]) => Number.isSafeInteger(n))),
+  },
   at: Number(settings?.at) || 0,
 });
 
@@ -140,9 +144,13 @@ export class Store {
     this.save();
   }
 
-  setGoal(deck, goal, now = Date.now()) {
-    const { goals } = this.state.settings;
-    this.state.settings = { goals: { ...goals, [deck]: goal }, at: now };
+  setGoal(deck, goal, now) { this.changeGoals({ [deck]: goal }, now); }
+
+  /** Tiempos activos de Verbs: { praesens: 1, perfekt: 40 }. */
+  setTenses(tenses, now) { this.changeGoals({ tenses }, now); }
+
+  changeGoals(changes, now = Date.now()) {
+    this.state.settings = { goals: { ...this.state.settings.goals, ...changes }, at: now };
     this.state.dirty.settings = true;
     this.save();
   }

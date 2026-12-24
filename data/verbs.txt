@@ -1,0 +1,228 @@
+# Anotaciones de los verbos. Las lee tools/build_verbs.py; el resto sale de words.json y de tools/cache/verbs.tsv.
+# Los verbos de cada nivel son una estimación propia. Dentro de un nivel se ordenan por frecuencia.
+# Los que no aparecen en ninguna lista: B1 hasta el puesto 1900 de frecuencia, B2 hasta el 5200 y C1 el resto.
+
+[A1]
+sein haben werden können müssen wollen mögen sollen dürfen gehen kommen machen heißen wohnen arbeiten sprechen lernen
+lesen schreiben hören sehen essen trinken kaufen kosten nehmen geben finden fahren schlafen spielen fragen antworten sagen
+wissen kennen verstehen brauchen suchen bezahlen kochen helfen bringen bleiben stehen sitzen liegen öffnen schließen
+beginnen anfangen anrufen aufstehen einkaufen abholen mitbringen mitkommen ankommen abfahren einsteigen aussteigen
+umsteigen fernsehen anmelden ausfüllen bekommen besuchen bestellen buchstabieren danken denken duschen einladen erklären
+feiern fliegen freuen frühstücken glauben gefallen gehören holen kennenlernen lachen laufen leben lieben mieten mitmachen
+mitnehmen parken rauchen reisen regnen schicken schmecken schwimmen studieren tanzen treffen tun telefonieren übernachten
+unterschreiben vermieten verkaufen vorstellen wandern warten waschen wiederholen zahlen zeigen ausziehen anziehen aufmachen
+ausmachen zumachen anmachen reden stellen legen grüßen lassen zurückkommen
+
+[A2]
+aufhören passieren aufräumen aufpassen aufwachen einschlafen ausgehen ausruhen backen baden bedeuten beeilen benutzen
+beschweren besichtigen bewerben bitten brechen buchen diskutieren drucken einziehen umziehen empfehlen enden entscheiden
+entschuldigen erinnern erkälten erlauben erzählen fallen fehlen fotografieren fühlen funktionieren gewinnen gratulieren
+grillen gucken halten hängen heiraten hoffen informieren interessieren joggen klettern kontrollieren korrigieren kündigen
+küssen leihen ausleihen leiden malen meinen merken mitteilen nennen notieren organisieren packen einpacken auspacken passen
+planen probieren anprobieren ausprobieren prüfen putzen rechnen reinigen reparieren reservieren rufen schauen anschauen
+ansehen zuschauen schaffen scheinen schenken schmerzen schneiden schneien setzen singen sparen speichern spülen springen
+starten sterben stimmen stören streiten surfen teilen teilnehmen tragen träumen treiben trennen überweisen umtauschen
+unterhalten unterrichten üben verbieten verdienen vergessen vergleichen verletzen verlieben verlieren vermissen verpassen
+versuchen vorbereiten vorlesen wählen wechseln wecken wegfahren weggehen wehtun weinen werfen wünschen ziehen zuhören
+anbieten antworten ausschalten einschalten bauen beantworten begrüßen bemerken beschreiben dauern drücken fressen
+gewöhnen kümmern langweilen klingeln klopfen losgehen nutzen nähen reiten riechen schimpfen schminken
+sammeln tauschen trainieren trocknen verabreden verspäten vorbeikommen wegwerfen weitergehen wohlfühlen zeichnen
+zunehmen abnehmen anhalten basteln stecken steigen legen hinlegen herunterladen ausdrucken löschen
+
+[B1]
+abgeben abhängen ablehnen abmelden abschließen absagen abstellen achten akzeptieren ändern anerkennen angeben annehmen
+anstrengen anzünden atmen ärgern auffordern aufgeben aufheben aufnehmen aufregen ausbilden ausdrücken ausgeben ausreichen
+aussprechen ausstellen austauschen auswählen ausschneiden aussehen bedanken bedienen beenden befinden begleiten begründen
+behalten behandeln beobachten beraten berichten beruhigen beschädigen beschäftigen beschließen besitzen besorgen bestätigen
+bestehen bestrafen beteiligen betreuen betrügen bewegen beweisen biegen abbiegen bieten binden bluten braten brennen
+bremsen dienen drehen einbrechen einfallen einführen einigen einrichten einsetzen einstellen einzahlen enthalten entdecken
+entfernen entlassen entspannen entstehen entwickeln erfahren erfinden erfüllen ergänzen erhalten erhöhen erholen erkennen
+erkundigen erledigen erleben erreichen erscheinen erschrecken ersetzen erwarten erziehen existieren flüchten fließen folgen
+fordern fördern fürchten führen füttern garantieren gebären gelingen gelten genießen genügen geschehen gießen
+gründen handeln hassen heben heizen herstellen hindern hinfallen hinweisen impfen installieren irren jubeln kämpfen klagen
+kleben klappen klingen konzentrieren kopieren korrigieren kritisieren landen leisten leiten liefern lohnen lösen lügen
+melden messen mischen nachdenken nachschlagen nicken operieren ordnen passen pflanzen pflegen produzieren protestieren
+raten reagieren reichen reißen rennen retten riskieren rutschen schaden schalten schämen schätzen scheiden
+schieben schießen schlagen schütteln schützen schweigen schwitzen senden sichern sinken sorgen spazieren spenden spüren
+stattfinden stehlen steuern stinken stoppen stoßen streichen streiken stürzen tanken tauchen teilen testen tippen töten trauen
+treten überholen überlegen übernehmen überprüfen überqueren überraschen überreden übersetzen übertreiben überzeugen
+umdrehen umgehen unterbrechen unterscheiden unterstützen untersuchen verabschieden verändern verbessern verbinden verbrauchen
+verbrennen verbringen vereinbaren verhaften verhalten verhindern verlangen verlängern verlassen verlaufen vermeiden
+vermuten verpacken verraten verschieben verschreiben verschwinden versichern versprechen verstecken verteilen vertrauen
+verursachen verwechseln verwenden verzeihen vorhaben vorkommen vorschlagen vorziehen wachsen wagen warnen wegnehmen weigern
+wenden widersprechen wiegen winken wirken wundern zerstören zugeben zunehmen zustimmen zweifeln zwingen
+benehmen auskennen anstellen aushalten austragen bemühen bevorzugen blühen dekorieren drohen eignen einbilden einreichen
+ernähren fangen festhalten festlegen feststellen frieren füllen gestalten gewöhnen klären lüften mahnen
+nachfragen recherchieren regeln renovieren rühren salzen saugen schmelzen staubsaugen bügeln rasieren kämmen
+abtrocknen abwaschen abschreiben abschleppen ausrutschen verlernen vorbeigehen wegbringen weglaufen weiterleiten
+zurückgeben zurückgehen zurückkehren zurückrufen zusammenarbeiten zusammenfassen zuschicken zusehen duzen siezen
+blasen beißen kriegen drängen erobern graben fassen filmen turnen zelten angeln
+
+[frecuencia inflada]
+# Se escriben igual que nombres muy usados (tagen / Tagen), así que su puesto real es más bajo.
+hausen tagen fällen gedenken schulen texten läuten räumen köpfen wurzeln schultern betten mauern kugeln gärtnern titeln
+kellnern kurven federn summen tropfen paaren gliedern schichten fischen bahnen rüsten bannen proben gebühren gewichten
+dämpfen scheren weihen roden zeugen quellen gebieten rücken kreisen kleiden reifen schwärzen münden bangen haften walten
+trommeln bündeln hämmern nageln zügeln saugen lichten reihen hüllen stiften grenzen verdammen wüten lasten
+wagen stillen speisen strafen plagen küren drohen morden schulden funken würfeln wetten starren posten rollen ehren
+
+[reflexivos]
+beeilen schminken begeben auseinandersetzen bessern befinden abfinden umsehen niederlassen benehmen auswirken einigen verhalten eignen
+ereignen bewähren verspäten bedanken auskennen annähern nähern paaren verlieben freuen beschweren verabreden wundern
+verfahren anfühlen wohlfühlen erholen gewöhnen häufen entschließen herausstellen abzeichnen verbünden erkundigen röten
+lichten besinnen spezialisieren erkälten ausruhen vergreifen verrechnen bewerben befassen kümmern lohnen erstrecken
+aufbäumen konzentrieren engagieren anstrengen verkleiden bemühen qualifizieren orientieren einmischen wehren verloben
+weigern schämen distanzieren irren verirren rächen sehnen belaufen versöhnen hinziehen mühen beteiligen verabschieden
+
+[reflexivos dativo]
+vornehmen aneignen einbilden ausdenken erhoffen
+
+[solo tercera persona]
+regnen schneien hageln donnern blitzen geschehen passieren gelingen misslingen stattfinden ereignen erfolgen widerfahren
+betragen belaufen beruhen vorliegen lohnen schiefgehen klappen bevorstehen einhergehen betreffen besagen auswirken abzeichnen
+lauten dauern obliegen gebühren erstrecken hinziehen kosten schmecken anfühlen schmerzen zutreffen zustehen herausstellen
+lichten röten umlaufen eskalieren wegfallen entfallen einfallen münden keimen fließen erklingen quellen überwiegen bessern
+häufen andauern anfallen resultieren blühen tönen verlaufen
+
+[sin imperativo]
+können müssen wollen mögen sollen dürfen vermögen bedürfen gefallen gelten heißen scheinen gehören fehlen stammen kennen
+ähneln einfallen auffallen entstehen bestehen existieren bekommen erhalten kriegen besitzen enthalten wissen
+gebären angehören mangeln entsprechen verfügen hinzukommen gleichen unterliegen aussterben erliegen funktionieren
+wirken reichen ausreichen genügen platzen schrumpfen ausfallen
+
+[sin pasiva]
+# Además de los que forman el Perfekt con sein, los reflexivos y los de solo tercera persona.
+haben können müssen wollen mögen sollen dürfen wissen stehen liegen gelten heißen scheinen sitzen klingen schlafen gefallen
+helfen entsprechen fernsehen nachdenken leiden unterliegen aussehen teilnehmen lügen schreien brennen vermögen streiten
+schweigen widersprechen eingreifen zusammenhängen abhängen genügen vorhaben stinken widerstehen zurückgreifen verhelfen
+mithalten durchhalten bedürfen weiterhelfen dastehen anstehen frieren teilhaben gegenüberstehen wehtun mithelfen
+ausschlafen dabeihaben besitzen bekommen erhalten kriegen enthalten kosten passen fehlen wohnen antworten gehören danken
+dienen schaden vertrauen dauern stammen existieren reagieren aufhören klappen lachen weinen sorgen warten hoffen arbeiten
+leben träumen verzichten siegen herrschen funktionieren wirken scheitern schmerzen begegnen profitieren zustimmen klagen
+lächeln blicken urteilen zuhören nicken strahlen neigen zweifeln zögern protestieren kämpfen handeln verfügen drohen trauen
+hausen tagen enden landen starten gucken schauen zuschauen zusehen gedenken wachen aufpassen achten aufwachen
+flüchten irren schweben schwitzen spazieren ruhen zittern atmen haften leuchten blühen jammern knallen kreisen knien
+kommunizieren kooperieren argumentieren experimentieren debattieren spekulieren demonstrieren telefonieren konkurrieren
+resultieren explodieren variieren tendieren agieren fungieren kandidieren plädieren flirten husten niesen bluten grinsen
+schmunzeln staunen ragen trauern schwärmen streben toben rasen surfen chillen joggen zelten jobben turnen streiken plaudern
+quatschen labern flüstern scherzen stöhnen jubeln betteln beten fasten frühstücken übernachten schwänzen
+gehorchen gratulieren ähneln angehören entgegnen kündigen verzeihen vorbeugen nützen mangeln haushalten zusammenarbeiten
+mitwirken übereinstimmen auskommen beitragen hupen ticken schnappen pennen verweilen lauern
+lauschen heulen brüllen bellen klatschen trommeln fischen angeln mitmachen mitspielen mitreden weitermachen
+hungern beben schwanken stocken funken schimpfen fluchen kellnern gärtnern wirtschaften andauern
+ausreichen reichen geraten umdenken zurechtkommen basieren beruhen forschen klopfen klingeln läuten
+duften dampfen keimen kuppeln pendeln rudern segeln boxen meditieren spionieren fahnden walten bangen verstoßen
+entgegenwirken nachfragen vorbeischauen nachschauen klettern kurven tanken parken baden duschen parkieren rutschen spucken
+wetten würfeln wüten saufen zunehmen wohlfühlen lauten grenzen zielen münden einwilligen eilen
+umgehen weglaufen ausgehen reisen trainieren üben glauben hocken lohnen schmecken riechen
+nachgeben vorgehen aufstocken appellieren regieren verdammen verhungern
+mitbekommen klarkommen rauschen glänzen spinnen rauchen
+schulden taugen sparen abstimmen einspringen verfallen wackeln jucken auskennen
+siezen wandern entkommen entgegenkommen verdienen erschrecken involvieren verspüren einsehen erkranken
+krachen anliegen stimmen zusagen ringen währen wurzeln versagen tauchen verkehren gleichen zugreifen zucken abraten winken ergeben
+bedeuten beinhalten trügen zusammenhalten hinbekommen übergreifen
+
+[separación y formas]
+# Verbo: partícula separable (- si no se separa) | ich du er (Präsens) | Präteritum | Partizip II | Konjunktiv II | Imperativ du | auxiliar
+# Se usa cuando la fuente no trae el verbo o trae otro sentido distinto del de nuestra lista.
+umgeben: - | umgebe umgibst umgibt | umgab | umgeben | umgäbe | umgib | haben
+umgehen: um | gehe gehst geht | ging | umgegangen | ginge | geh | sein
+umstellen: um | stelle stellst stellt | stellte | umgestellt | stellte | stell | haben
+überziehen: - | überziehe überziehst überzieht | überzog | überzogen | überzöge | überzieh | haben
+durchbrechen: - | durchbreche durchbrichst durchbricht | durchbrach | durchbrochen | durchbräche | durchbrich | haben
+durchlaufen: - | durchlaufe durchläufst durchläuft | durchlief | durchlaufen | durchliefe | durchlauf | haben
+durchdringen: - | durchdringe durchdringst durchdringt | durchdrang | durchdrungen | durchdränge | durchdring | haben
+widerfahren: - | widerfahre widerfährst widerfährt | widerfuhr | widerfahren | widerführe | widerfahr | sein
+sein: - | bin bist ist | war | gewesen | wäre | sei | sein
+tun: - | tue tust tut | tat | getan | täte | tu | haben
+wehtun: weh | tue tust tut | tat | wehgetan | täte | tu | haben
+missverstehen: - | missverstehe missverstehst missversteht | missverstand | missverstanden | missverstünde | missversteh | haben
+hinzukommen: hinzu | komme kommst kommt | kam | hinzugekommen | käme | komm | sein
+übergreifen: über | greife greifst greift | griff | übergegriffen | griffe | greif | haben
+hängen: - | hänge hängst hängt | hing | gehangen | hinge | häng | haben
+abhängen: ab | hänge hängst hängt | hing | abgehangen | hinge | häng | haben
+zusammenhängen: zusammen | hänge hängst hängt | hing | zusammengehangen | hinge | häng | haben
+anhängen: an | hänge hängst hängt | hängte | angehängt | hängte | häng | haben
+schaffen: - | schaffe schaffst schafft | schaffte | geschafft | schaffte | schaff | haben
+schleifen: - | schleife schleifst schleift | schliff | geschliffen | schliffe | schleif | haben
+backen: - | backe backst/bäckst backt/bäckt | backte/buk | gebacken | backte/büke | back | haben
+
+[significado]
+# Cuando la lista junta sentidos que se conjugan de otra manera.
+umgehen: to handle, to deal with (mit)
+umziehen: to move (house)
+umschreiben: to paraphrase
+schaffen: to manage, to make it
+schleifen: to sharpen, to grind
+erschrecken: to frighten
+abhängen: to depend (on)
+scheren: to shear
+ausziehen: to take off (clothes)
+verlaufen: to go, to proceed (event, line)
+unterhalten: to entertain
+
+[añadidos]
+# Verbos que no son tarjeta de verbo en words.json. Verbo: significado | oración | traducción
+sein: to be | Ich bin heute zu Hause. | I'm at home today.
+beeilen: (sich) to hurry | Wir müssen uns beeilen. | We have to hurry.
+anprobieren: to try on (clothes) | Kann ich die Hose anprobieren? | Can I try on the trousers?
+zurückrufen: to call back | Ich rufe dich später zurück. | I'll call you back later.
+schminken: (sich) to put on make-up | Sie schminkt sich vor dem Spiegel. | She puts on make-up in front of the mirror.
+hinfallen: to fall (over) | Das Kind ist hingefallen. | The child fell over.
+wegbringen: to take away | Kannst du den Müll wegbringen? | Can you take the rubbish away?
+
+[auxiliar sein]
+vergehen begegnen einziehen ausscheiden ablaufen eintreten abbiegen ausbrechen abhauen eilen eskalieren joggen durchfallen
+vorbeikommen weiterkommen reinkommen rauskommen hinzukommen wiederkommen hinausgehen rausgehen weitergehen vorangehen
+zusammenkommen rumlaufen einhergehen vorbeigehen einwandern anwachsen loswerden hinfallen einfahren vorfahren rollen
+ausrücken passieren zustoßen zerbrechen
+
+[auxiliar haben]
+obliegen turnen wandeln schnappen ausziehen tauchen rudern kreisen befallen überspringen
+
+[también sein]
+stehen liegen sitzen ziehen treten starten stürmen eintauchen segeln brechen antreten unterliegen trocknen heilen kippen
+reißen abreißen abbrennen verbrennen abtreten pendeln schießen tauchen rudern schweben kreisen umlaufen stoßen knien
+hängen stecken bevorstehen gegenüberstehen anstehen dastehen vorliegen irren rauschen treiben obliegen schwimmen durchziehen
+
+[también haben]
+joggen fahren fliegen schwimmen reiten klettern schweben schmelzen verschmelzen einbrechen marschieren rollen zerbrechen
+durchlaufen wandern einfrieren
+
+[formas descartadas]
+# Formas de la fuente que son erratas, muy anticuadas o de otro verbo que se escribe igual.
+# Con «campo=» delante, solo en ese campo (past, p2, k2, du, er).
+werden: ward werd p2=worden
+loswerden: ward werd
+fragen: frägst frägt frug früge
+nachfragen: frägst frägt frug früge
+stecken: stak stäke
+bewegen: bewog bewogen bewöge
+wachsen: wachst wachste gewachst
+anwachsen: wachst wachste angewachst
+erhöhen: p2=erhöhte
+beteiligen: beteilig
+wiegen: wiegte gewiegt
+erschrecken: erschrickst erschrickt erschrak erschrocken erschräke
+schreien: schriee
+verdanken: verbüße verbüßt verbüßte
+verknüpfen: du=verknüpft
+fälschen: p2=fälscht
+aufgreifen: griffte
+zusammensetzen: setzst
+wiedergeben: gabte gäbte
+herauskommen: kame
+vorankommen: kame
+erlöschen: lösche löschst löscht löschte gelöscht
+anheben: hub
+versenden: past=versandt
+darlegen: du=legt
+schrumpfen: p2=schrumpft
+zurückzahlen: k2=zahlt
+erklingen: klänge
+beschwören: beschwöre
+einschüchtern: eineingeschüchtert
+erbitten: erbittete erbittet
+abhauen: hieb hiebe
+beschießen: schösse
+schwimmen: schwomm

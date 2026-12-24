@@ -57,25 +57,26 @@ export const answeredTotal = (deck) => sumDays(deck, 'answers');
 export const answeredOn = (deck, day) => sumDays(deck, 'answers', day);
 export const newOn = (deck, day) => sumDays(deck, 'fresh', day);
 
-/** `space` de la palabra que está en el puesto `i` (desde 0) de la lista. */
-const spaceOf = (deck, ids, i) => deck.cards[ids[i]]?.space ?? i + 1;
+/** `space` inicial de la palabra que está en el puesto `i` (desde 0) de la lista. */
+const byPlace = (i) => i + 1;
+const spaceOf = (deck, ids, i, start) => deck.cards[ids[i]]?.space ?? start(i);
 
-/** Id (texto) de la palabra que toca. `ids` es la lista en orden de estudio. */
-export function nextId(deck, ids) {
+/** Id (texto) de la palabra que toca. `ids` es la lista en orden de estudio; `start`, el `space` inicial de cada una. */
+export function nextId(deck, ids, start = byPlace) {
   let best = 0;
   for (let i = 1; i < ids.length; i++) {
-    if (spaceOf(deck, ids, i) < spaceOf(deck, ids, best)) best = i;
+    if (spaceOf(deck, ids, i, start) < spaceOf(deck, ids, best, start)) best = i;
   }
   return ids[best];
 }
 
 /** Anota una respuesta y devuelve el nuevo `space` de la palabra. */
-export function answer(deck, ids, id, correct, device, date = new Date()) {
+export function answer(deck, ids, id, correct, device, date = new Date(), start = byPlace) {
   let top = Infinity; // menor y mayor `space` de las demás
   let last = 0;
   for (let i = 0; i < ids.length; i++) {
     if (ids[i] === id) continue;
-    const space = spaceOf(deck, ids, i);
+    const space = spaceOf(deck, ids, i, start);
     top = Math.min(top, space);
     last = Math.max(last, space);
   }

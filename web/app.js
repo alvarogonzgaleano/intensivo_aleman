@@ -3,6 +3,7 @@ import { Store } from './store.js';
 import { Sync, createClient } from './sync.js';
 import { SUPABASE_URL, SUPABASE_KEY } from './config.js';
 import { createTopics } from './topics.js';
+import { createVerbs } from './verbs-ui.js';
 
 const DECK = 'vocabulary';
 const PREFS_KEY = 'gogoethe-prefs';
@@ -120,16 +121,18 @@ function finish(correct) {
   $('reveal').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'nearest' });
 }
 
+/** Meta de hoy de la cola que se está viendo. */
 function renderHeader() {
-  const ready = !$('main').hidden && words.length && goal();
+  const name = !$('main').hidden ? DECK : !$('verbs').hidden ? 'verbs' : null;
+  const target = words.length && name ? store.state.settings.goals[name] : 0;
   $('today').textContent = '';
-  $('goal-bar').style.visibility = ready ? '' : 'hidden';
-  if (!ready) return;
-  const done = core.answeredOn(deck(), core.dayKey());
-  $('today').textContent = `Hoy ${done} de ${goal()}`;
-  $('goal-bar').ariaValueMax = goal();
-  $('goal-bar').ariaValueNow = Math.min(done, goal());
-  $('goal-fill').style.width = `${Math.min(100, (done / goal()) * 100)}%`;
+  $('goal-bar').style.visibility = target ? '' : 'hidden';
+  if (!target) return;
+  const done = core.answeredOn(store.state.decks[name], core.dayKey());
+  $('today').textContent = `Hoy ${done} de ${target}`;
+  $('goal-bar').ariaValueMax = target;
+  $('goal-bar').ariaValueNow = Math.min(done, target);
+  $('goal-fill').style.width = `${Math.min(100, (done / target) * 100)}%`;
 }
 
 function render() {
@@ -303,6 +306,7 @@ $('open-stats').addEventListener('click', () => {
     ['Con 3 aciertos seguidos o más', core.countHitsAtLeast(d, 3)],
     ['Con 5 aciertos seguidos o más', core.countHitsAtLeast(d, 5)],
     ['Tarjetas en total', core.answeredTotal(d)],
+    ...verbs.stats(),
     ...topics.stats(),
   ];
   $('stats-list').innerHTML = rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('');
@@ -360,6 +364,7 @@ $('account').addEventListener('submit', async (e) => {
 
 function openSettings() {
   $('goal').value = goal() || '';
+  $('verbs-goal').value = store.state.settings.goals.verbs || '';
   $('audio').checked = prefs.audio;
   $('write').checked = prefs.write;
   $('backup-note').textContent = '';
@@ -368,6 +373,9 @@ function openSettings() {
 }
 $('open-settings').addEventListener('click', openSettings);
 $('goal').addEventListener('change', () => { if (!setGoal(Number($('goal').value))) $('goal').value = goal() || ''; });
+$('verbs-goal').addEventListener('change', () => {
+  if (!verbs.setGoal(Number($('verbs-goal').value))) $('verbs-goal').value = store.state.settings.goals.verbs || '';
+});
 $('audio').addEventListener('change', (e) => {
   setPref('audio', e.target.checked);
   if (!e.target.checked && 'speechSynthesis' in window) speechSynthesis.cancel();
@@ -392,6 +400,7 @@ $('import').addEventListener('change', async (e) => {
   sync.schedule(0);
   if (card?.phase === 'choose') card = null;
   render();
+  verbs.restart();
 });
 $('reset').addEventListener('click', () => {
   const everywhere = sync.user ? ' en todos tus aparatos' : '';
@@ -401,6 +410,7 @@ $('reset').addEventListener('click', () => {
   $('settings').close();
   card = null;
   render();
+  verbs.restart();
 });
 
 // ---------- Modalidades ----------
@@ -411,8 +421,15 @@ const topics = createTopics($('topics'), store, {
   esc, german, speakButton, speak, audioOn: () => prefs.audio,
   saved(name, id, day) { store.touch(name, id, day); sync.schedule(); },
 });
+const verbs = createVerbs($('verbs'), store, {
+  esc, german, speakButton, speak, audioOn: () => prefs.audio, word: (id) => byId.get(id),
+  saved(name, id, day) { store.touch(name, id, day); sync.schedule(); },
+  changed() { sync.schedule(1000); renderHeader(); },
+  header: renderHeader, login: openSettings, signedOut: () => sync.status === 'signed-out',
+});
 const MODES = {
   vocabulary: { main: 'main', open: render },
+  verbs: { main: 'verbs', open: () => verbs.open(location.hash) },
   syntax: { main: 'topics', open: () => topics.open(location.hash) },
   theory: { main: 'topics', open: () => topics.open(location.hash) },
 };
@@ -439,6 +456,7 @@ let shownEpoch = store.state.epoch;
 function onSync() {
   if (!words.length) return;
   topics.refresh();
+  verbs.refresh();
   if (store.owner !== shownOwner || store.state.epoch !== shownEpoch) {
     shownOwner = store.owner;
     shownEpoch = store.state.epoch;
@@ -487,6 +505,7 @@ async function start() {
   byId = new Map(words.map((w) => [w.id, w]));
   showMode();
   loadTopics();
+  fetch('verbs.json').then((r) => (r.ok ? r.json() : null)).catch(() => null).then((list) => verbs.setVerbs(list));
 
   try {
     sync = new Sync(await createClient(SUPABASE_URL, SUPABASE_KEY), store, onSync);
