@@ -1,6 +1,7 @@
 {
  "id": "S02",
  "part": "syntax",
+ "block": "Der einfache Satz",
  "title": "Fragen stellen",
  "level": "A1",
  "rule": "In der W-Frage steht das Fragewort auf Position 1 und das Verb auf Position 2. In der Ja/Nein-Frage steht das Verb auf Position 1. Danach kommt in beiden Fragen das Subjekt, wenn das Fragewort nicht selbst das Subjekt ist. Auf eine Frage mit «nicht» oder «kein» antwortet man mit «doch», wenn man «ja» meint.",

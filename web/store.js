@@ -6,7 +6,7 @@ const PREFIX = 'gogoethe-progress-v1:';
 const DEVICE_KEY = 'gogoethe-device';
 const OWNER_KEY = 'gogoethe-owner';
 export const LOCAL = 'local'; // progreso anterior a entrar con un usuario
-export const DECKS = ['vocabulary', 'verbs'];
+export const DECKS = ['vocabulary', 'verbs', 'topics']; // topics: temas de Syntax y Theory
 
 const newSettings = (settings) => ({
   goals: Object.fromEntries(DECKS.map((d) => [d, Number(settings?.goals?.[d]) || null])),

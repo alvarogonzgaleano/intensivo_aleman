@@ -27,10 +27,16 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="3"/><circle cx="8" cy="17" r="3"/></svg>
       </button>
     </div>
+    <nav id="modes" aria-label="Modalidades">
+      <a href="#vocabulary">Vocabulary</a>
+      <a href="#syntax" class="desktop">Syntax</a>
+      <a href="#theory" class="desktop">Theory</a>
+    </nav>
     <div class="bar" id="goal-bar" role="progressbar" aria-label="Meta de hoy" aria-valuemin="0"><div class="bar-fill" id="goal-fill"></div></div>
   </header>
 
   <main id="main"><p class="empty">Cargando palabras…</p></main>
+  <main id="topics" hidden></main>
 
   <footer id="next-bar" hidden><button id="next" class="primary">Siguiente</button></footer>
 

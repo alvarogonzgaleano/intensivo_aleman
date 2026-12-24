@@ -1,6 +1,7 @@
 {
  "id": "S01",
  "part": "syntax",
+ "block": "Der einfache Satz",
  "title": "Der Aussagesatz",
  "level": "A1",
  "rule": "Im Aussagesatz steht das konjugierte Verb immer auf Position 2. Auf Position 1 steht das Subjekt oder ein anderer Satzteil. Steht ein anderer Satzteil auf Position 1, kommt das Subjekt direkt nach dem Verb.",

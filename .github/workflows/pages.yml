@@ -26,7 +26,6 @@ jobs:
           node-version: 22
       - run: npm test
         working-directory: web
-      - run: python3 tools/check_topics.py
       - run: web/build.sh _site
       - uses: actions/upload-pages-artifact@v3
         with:

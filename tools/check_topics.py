@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Comprueba los temas de Syntax y Theory (data/topics/*.json).
 
-Uso: python3 tools/check_topics.py
+Uso: python3 tools/check_topics.py [--write topics.json]
+Con --write los une además en un solo archivo para la web.
 El formato está explicado en data/README.md.
 """
 import json
@@ -11,7 +12,7 @@ from collections import Counter
 from pathlib import Path
 
 TOPICS = Path(__file__).resolve().parent.parent / "data" / "topics"
-FIELDS = {"id", "part", "title", "level", "rule", "table", "examples", "achtung", "exercises"}
+FIELDS = {"id", "part", "block", "title", "level", "rule", "table", "examples", "achtung", "exercises"}
 EXERCISES_PER_TOPIC = {"syntax": (20, 30), "theory": (5, 10)}
 LEVELS = {"A1", "A2", "B1", "B2", "C1"}
 EXERCISE_FIELDS = {
@@ -109,16 +110,23 @@ def topic_errors(topic, name):
 def main():
     failed = False
     total = 0
+    topics = []
     files = sorted(TOPICS.glob("*.json"))
     for path in files:
         topic = json.loads(path.read_text(encoding="utf-8"))
+        topics.append(topic)
         errors = topic_errors(topic, path.stem)
         for error in errors:
             print(f"{path.name}: {error}")
         failed = failed or bool(errors)
         total += len(topic.get("exercises", []))
     print(f"{len(files)} temas, {total} ejercicios")
-    return 1 if failed or not files else 0
+    if failed or not files:
+        return 1
+    if sys.argv[1:2] == ["--write"]:
+        text = json.dumps(topics, ensure_ascii=False, separators=(",", ":"))
+        Path(sys.argv[2]).write_text(text, encoding="utf-8")
+    return 0
 
 
 if __name__ == "__main__":

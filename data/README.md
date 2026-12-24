@@ -74,11 +74,12 @@ e: Wir bauen ein Haus. | We're building a house.
 
 ## Temas de Syntax y Theory
 
-Cada archivo de `data/topics/` es un tema, con el número del temario (`S01.json`, `T01.json`). La app todavía no los usa.
+Cada archivo de `data/topics/` es un tema, con el número del temario (`S01.json`, `T01.json`). `web/build.sh` los une en `topics.json`, que es lo que lee la app.
 
 | campo | contenido |
 |---|---|
 | `part`, `level` | `syntax` o `theory`; de `A1` a `C1` |
+| `block` | apartado de la lista de temas |
 | `rule` | la regla, en dos o tres frases |
 | `table` | `head` y `rows`, con las mismas columnas |
 | `examples` | frases de ejemplo |

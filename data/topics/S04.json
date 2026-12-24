@@ -1,6 +1,7 @@
 {
  "id": "S04",
  "part": "syntax",
+ "block": "Der einfache Satz",
  "title": "Die Satzklammer",
  "level": "A1",
  "rule": "Viele Verben haben zwei Teile. Der konjugierte Teil steht auf Position 2, der zweite Teil steht am Ende. Das gilt für trennbare Verben (ich stehe auf), für Modalverben mit Infinitiv (ich muss arbeiten) und für das Perfekt (ich habe gearbeitet).",

@@ -49,10 +49,12 @@ async function pull(client, store) {
   const remote = Object.fromEntries(DECKS.map((d) => [d, newDeckState()]));
   let latest = store.state.cursor ? Date.parse(store.state.cursor) : 0;
   for (const r of cards) {
+    if (!remote[r.deck]) continue; // cola de una versión más nueva de la app
     remote[r.deck].cards[r.card_id] = { hits: r.hits, space: r.space, seen: r.seen, right: r.correct, at: r.last_at };
     latest = Math.max(latest, Date.parse(r.updated_at) - OVERLAP);
   }
   for (const r of days) {
+    if (!remote[r.deck]) continue;
     (remote[r.deck].days[r.day] ??= {})[r.device] = { answers: r.answers, fresh: r.fresh };
     latest = Math.max(latest, Date.parse(r.updated_at) - OVERLAP);
   }
@@ -61,17 +63,32 @@ async function pull(client, store) {
   store.save();
 }
 
-/** Sube lo pendiente. Lo que cambie mientras tanto sigue pendiente. Devuelve false si hay que descargar. */
+/**
+ * Sube lo pendiente. Los temas van aparte: si la base de datos aún no los admite (falta volver a ejecutar
+ * supabase/schema.sql), siguen pendientes y las demás colas se sincronizan igual.
+ */
 async function push(client, store) {
+  if (!(await pushDecks(client, store, DECKS.filter((d) => d !== 'topics'), true))) return false;
+  try {
+    return await pushDecks(client, store, ['topics'], false);
+  } catch (e) {
+    if (e?.code !== '23514') throw e; // «check constraint»: cola desconocida
+    return true;
+  }
+}
+
+/** Sube unas colas. Lo que cambie mientras tanto sigue pendiente. Devuelve false si hay que descargar. */
+async function pushDecks(client, store, decks, withSettings) {
   const { state, owner } = store;
-  const pending = Object.keys(state.dirty.cards);
-  const days = Object.keys(state.dirty.days).flatMap((key) => {
+  const mine = (key) => decks.includes(splitKey(key)[0]);
+  const pending = Object.keys(state.dirty.cards).filter(mine);
+  const days = Object.keys(state.dirty.days).filter(mine).flatMap((key) => {
     const [deck, day] = splitKey(key);
     return Object.entries(state.decks[deck].days[day] || {}).map(([device, d]) => ({ deck, day, device, ...d }));
   });
-  const dayMarks = { ...state.dirty.days };
-  const settings = state.dirty.settings && state.settings.at ? { ...state.settings } : null;
-  const resetPending = state.dirty.settings; // un borrado también se sube aunque no haya tarjetas
+  const dayMarks = Object.fromEntries(Object.entries(state.dirty.days).filter(([key]) => mine(key)));
+  const settings = withSettings && state.dirty.settings && state.settings.at ? { ...state.settings } : null;
+  const resetPending = withSettings && state.dirty.settings; // un borrado también se sube aunque no haya tarjetas
   if (!pending.length && !days.length && !resetPending) return true;
 
   for (let i = 0; i === 0 || i < pending.length; i += CHUNK) {
@@ -101,7 +118,7 @@ async function push(client, store) {
           .every((d) => state.decks[deck].days[day]?.[d.device]?.answers === d.answers);
         if (same) delete state.dirty.days[key];
       }
-      if (!settings || state.settings.at === settings.at) state.dirty.settings = false;
+      if (withSettings && (!settings || state.settings.at === settings.at)) state.dirty.settings = false;
     }
     store.save();
   }

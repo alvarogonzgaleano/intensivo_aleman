@@ -4,6 +4,7 @@
 const PREFIX = 'gogoethe-';
 const CACHE = `${PREFIX}dev`;
 const FILES = ['./', 'style.css', 'app.js', 'core.js', 'store.js', 'sync.js', 'config.js',
+  'topics.js', 'exercises.js', 'topics.json',
   'vendor/supabase-2.121.0.js', 'words.json', 'forms.json', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
