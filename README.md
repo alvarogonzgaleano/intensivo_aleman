@@ -22,7 +22,7 @@ Ves una palabra en inglés y eliges, entre tres oraciones alemanas, la que la co
 | Respuesta | `space` |
 |---|---|
 | Fallo | 1, y los aciertos seguidos (`i`) vuelven a 0 |
-| Acierto | `3 · 2^i`: 6, 12, 24, 48, 96…, como mucho el total de palabras |
+| Acierto | `primero + 3 · i²`: se suman 3, 12, 27, 48, 75… al menor `space` de las demás. Si pasa del mayor, es `último + 1` |
 
 En el ordenador, las teclas 1, 2 y 3 eligen la oración e Intro pasa a la siguiente.
 
