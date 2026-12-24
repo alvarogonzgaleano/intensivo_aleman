@@ -143,6 +143,28 @@ dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
 .examples small { display: block; margin-top: 2px; }
 .family li { padding: 6px 0; }
 .family span { color: var(--muted); }
+/* Verbs */
+#verbs a { color: inherit; }
+.tense-link { text-align: center; font-size: 14px; }
+.tense-link a { display: inline-block; padding: 8px; }
+#verbs .prompt { padding: 4px 8px 6px; }
+.verb-en { margin-top: 4px; color: var(--muted); }
+.tense { margin-top: 12px; font-size: 19px; }
+.forms { list-style: none; margin: 0; padding: 0; }
+.forms li { display: grid; grid-template-columns: 5.4em 1fr; align-items: center; gap: 2px 12px; min-height: 52px; padding: 4px 0; }
+.forms li + li { border-top: 1px solid var(--line); }
+.forms.long-labels li { grid-template-columns: 8.4em 1fr; }
+.forms li input { grid-column: 2; }
+.forms li > span { overflow-wrap: anywhere; }
+.person { color: var(--muted); font-size: 15px; }
+.forms .right b { font-weight: 500; }
+.forms .missed s { color: var(--bad); margin-right: 6px; }
+.forms .missed b { color: var(--ok); }
+input.bad-input:not([type=checkbox]) { border-color: var(--bad); }
+.verb-sentence { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.verb-sentence small { display: block; margin-top: 2px; }
+.page-title { font-size: 28px; line-height: 1.2; margin-bottom: 8px; }
+.tenses li { border-top: 1px solid var(--line); padding: 8px 0; }
 /* Syntax y Theory */
 #topics a { color: inherit; }
 .level { flex: none; padding: 1px 7px; border-radius: 6px; border: 1.5px solid var(--line); font-size: 13px; font-weight: 600;

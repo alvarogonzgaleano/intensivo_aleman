@@ -104,11 +104,32 @@ Los textos llevan ß; al escribir también se acepta ss.
 
 `python3 tools/check_topics.py` comprueba el formato. Los textos y ejercicios son de redacción propia: no se copian de ningún libro.
 
+## Verbos
+
+`verbs.json` (generado) trae las formas simples de cada verbo; la app monta con ellas los tiempos compuestos.
+
+* `verbs.txt`: lo anotado a mano: nivel, reflexivos, verbos sin pasiva o sin imperativo, auxiliar, correcciones.
+* `tools/cache/verbs.tsv`: formas principales de Wiktionary. Se regenera con `tools/prepare_verbs.py`.
+* `python3 tools/build_verbs.py` crea `verbs.json`. Hay que ejecutarlo después de `tools/build.py --write`.
+
+| campo | notas |
+|---|---|
+| `id` | el de `words.json`; empieza por `verb_` si el verbo no es tarjeta de Vocabulary |
+| `level` | A1–C1, estimación propia a partir de la frecuencia y de los temas habituales de cada nivel |
+| `sep`, `refl`, `aux` | partícula separable; reflexivo (`a` acusativo, `d` dativo); auxiliares válidos |
+| `third`, `passive`, `imperative` | solo tercera persona; admite pasiva; admite imperativo |
+| `pr`, `pt`, `k1`, `k2`, `im` | Präsens, Präteritum, Konjunktiv I y II, imperativo (du, ihr, Sie) |
+| `p1`, `p2` | participios |
+
+Varias formas válidas van separadas por `|`, la más usual primero.
+
 ## Fuentes y licencias
 
 * Definiciones, frases, traducciones, familias, temas y ejercicios: redactados para este proyecto.
 * Plurales y comprobación de género: [german-nouns](https://github.com/gambolputty/german-nouns)
   (datos de Wiktionary en alemán, **CC BY-SA 4.0**).
+* Conjugación: [german-verbs-database](https://github.com/viorelsfetea/german-verbs-database) y
+  [UniMorph](https://github.com/unimorph/deu), ambos con datos de Wiktionary (**CC BY-SA**).
 * Frecuencias (`rank`): [wordfreq](https://github.com/rspeer/wordfreq) (datos **CC BY-SA 4.0**),
   lematizado con [simplemma](https://github.com/adbar/simplemma) (MIT).
   Para regenerar la caché: `tools/prepare_cache.py`.

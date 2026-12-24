@@ -29,6 +29,7 @@
     </div>
     <nav id="modes" aria-label="Modalidades">
       <a href="#vocabulary">Vocabulary</a>
+      <a href="#verbs">Verbs</a>
       <a href="#syntax" class="desktop">Syntax</a>
       <a href="#theory" class="desktop">Theory</a>
     </nav>
@@ -36,6 +37,7 @@
   </header>
 
   <main id="main"><p class="empty">Cargando palabras…</p></main>
+  <main id="verbs" hidden></main>
   <main id="topics" hidden></main>
 
   <footer id="next-bar" hidden><button id="next" class="primary">Siguiente</button></footer>
@@ -51,8 +53,10 @@
     <section id="account" hidden></section>
     <section>
       <h3>Práctica</h3>
-      <label class="row"><span>Tarjetas al día</span>
+      <label class="row"><span>Tarjetas de Vocabulary al día</span>
         <input id="goal" type="number" inputmode="numeric" min="1" max="2000" required></label>
+      <label class="row"><span>Fichas de Verbs al día</span>
+        <input id="verbs-goal" type="number" inputmode="numeric" min="1" max="2000"></label>
       <label class="row"><span>Leer la oración en voz alta al responder</span>
         <input id="audio" type="checkbox" class="switch"></label>
       <label class="row"><span>Escribir el artículo y el plural de los sustantivos
