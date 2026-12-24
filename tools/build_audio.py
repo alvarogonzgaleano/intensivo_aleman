@@ -54,6 +54,7 @@ def all_texts():
     texts += [e["de"] for w in words for e in w.get("examples", [])]
     verbs = json.loads((data / "verbs.json").read_text())["verbs"]
     texts += [v["sentence_de"] for v in verbs if "sentence_de" in v]  # las demás son de words.json
+    texts += [w["sentence_de"] for w in json.loads((data / "grammar.json").read_text())["words"]]
     for path in sorted((data / "topics").glob("*.json")):
         for text in topic_texts(json.loads(path.read_text())):
             texts.append(text)
