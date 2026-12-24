@@ -124,7 +124,8 @@ def main():
     if failed or not files:
         return 1
     if sys.argv[1:2] == ["--write"]:
-        text = json.dumps(topics, ensure_ascii=False, separators=(",", ":"))
+        grammar = json.loads((TOPICS.parent / "grammar.json").read_text(encoding="utf-8"))
+        text = json.dumps({"topics": topics, "grammar": grammar}, ensure_ascii=False, separators=(",", ":"))
         Path(sys.argv[2]).write_text(text, encoding="utf-8")
     return 0
 

@@ -81,31 +81,31 @@
    "type": "blocks",
    "words": ["nach Österreich", "wir", "mit dem Auto", "Im Winter", "fahren"],
    "end": ".",
-   "answers": ["Im Winter fahren wir mit dem Auto nach Österreich."]
+   "answers": ["Im Winter fahren wir mit dem Auto nach Österreich.", "Wir fahren im Winter mit dem Auto nach Österreich."]
   },
   {
    "type": "blocks",
    "words": ["zu Fuß", "Ich", "zum Markt", "gehe", "am Samstag"],
    "end": ".",
-   "answers": ["Ich gehe am Samstag zu Fuß zum Markt."]
+   "answers": ["Ich gehe am Samstag zu Fuß zum Markt.", "Am Samstag gehe ich zu Fuß zum Markt."]
   },
   {
    "type": "blocks",
    "words": ["in ihrem Zimmer", "Die Kinder", "ruhig", "spielen", "jetzt"],
    "end": ".",
-   "answers": ["Die Kinder spielen jetzt ruhig in ihrem Zimmer."]
+   "answers": ["Die Kinder spielen jetzt ruhig in ihrem Zimmer.", "Jetzt spielen die Kinder ruhig in ihrem Zimmer."]
   },
   {
    "type": "blocks",
    "words": ["mit ihrer Schwester", "Sie", "nach Paris", "fährt", "im April"],
    "end": ".",
-   "answers": ["Sie fährt im April mit ihrer Schwester nach Paris."]
+   "answers": ["Sie fährt im April mit ihrer Schwester nach Paris.", "Im April fährt sie mit ihrer Schwester nach Paris."]
   },
   {
    "type": "blocks",
    "words": ["zu Hause", "heute", "Er", "wegen seiner Erkältung", "bleibt"],
    "end": ".",
-   "answers": ["Er bleibt heute wegen seiner Erkältung zu Hause."]
+   "answers": ["Er bleibt heute wegen seiner Erkältung zu Hause.", "Heute bleibt er wegen seiner Erkältung zu Hause.", "Wegen seiner Erkältung bleibt er heute zu Hause."]
   },
   {
    "type": "blocks",
@@ -117,7 +117,7 @@
    "type": "blocks",
    "words": ["schnell", "Er", "nach Hause", "nach der Arbeit", "geht"],
    "end": ".",
-   "answers": ["Er geht nach der Arbeit schnell nach Hause."]
+   "answers": ["Er geht nach der Arbeit schnell nach Hause.", "Nach der Arbeit geht er schnell nach Hause."]
   },
   {
    "type": "order",
@@ -129,7 +129,7 @@
    "type": "order",
    "words": ["am Freitag", "in die Oper", "Meine Eltern", "gehen"],
    "end": ".",
-   "answers": ["Meine Eltern gehen am Freitag in die Oper."]
+   "answers": ["Meine Eltern gehen am Freitag in die Oper.", "Am Freitag gehen meine Eltern in die Oper."]
   },
   {
    "type": "transform",

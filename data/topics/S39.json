@@ -129,7 +129,7 @@
    "type": "blocks",
    "words": ["folglich", "krank,", "Sie", "fiel", "war", "aus", "der Kurs"],
    "end": ".",
-   "answers": ["Sie war krank, folglich fiel der Kurs aus."]
+   "answers": ["Sie war krank, folglich fiel der Kurs aus.", "Sie war krank, der Kurs fiel folglich aus."]
   },
   {
    "type": "blocks",

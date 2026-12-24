@@ -118,7 +118,7 @@
    "type": "blocks",
    "words": ["ist", "er", "Er", "trotzdem", "arbeitet", "krank,"],
    "end": ".",
-   "answers": ["Er ist krank, trotzdem arbeitet er."]
+   "answers": ["Er ist krank, trotzdem arbeitet er.", "Er ist krank, er arbeitet trotzdem."]
   },
   {
    "type": "blocks",
@@ -130,7 +130,7 @@
    "type": "blocks",
    "words": ["sauber", "Das Zimmer", "außerdem", "war", "war", "es", "billig,"],
    "end": ".",
-   "answers": ["Das Zimmer war billig, außerdem war es sauber."]
+   "answers": ["Das Zimmer war billig, außerdem war es sauber.", "Das Zimmer war billig, es war außerdem sauber."]
   },
   {
    "type": "transform",

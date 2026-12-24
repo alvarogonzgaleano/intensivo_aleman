@@ -106,7 +106,7 @@
    "type": "blocks",
    "words": ["gearbeitet", "Er", "als sonst", "heute", "hat", "länger"],
    "end": ".",
-   "answers": ["Er hat heute länger gearbeitet als sonst.", "Er hat heute länger als sonst gearbeitet."]
+   "answers": ["Er hat heute länger gearbeitet als sonst.", "Er hat heute länger als sonst gearbeitet.", "Heute hat er länger gearbeitet als sonst.", "Heute hat er länger als sonst gearbeitet."]
   },
   {
    "type": "blocks",

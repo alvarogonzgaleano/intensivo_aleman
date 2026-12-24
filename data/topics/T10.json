@@ -97,7 +97,7 @@
    "type": "order",
    "words": ["in Olten", "um", "Wir", "steigen"],
    "end": ".",
-   "answers": ["Wir steigen in Olten um."]
+   "answers": ["Wir steigen in Olten um.", "In Olten steigen wir um."]
   },
   {
    "type": "wrong",

@@ -95,7 +95,7 @@
    "type": "order",
    "words": ["ein", "heute", "Ich", "im Supermarkt", "kaufe"],
    "end": ".",
-   "answers": ["Ich kaufe heute im Supermarkt ein."]
+   "answers": ["Ich kaufe heute im Supermarkt ein.", "Heute kaufe ich im Supermarkt ein.", "Im Supermarkt kaufe ich heute ein."]
   },
   {
    "type": "wrong",

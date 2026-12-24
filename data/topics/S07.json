@@ -147,13 +147,13 @@
    "type": "order",
    "words": ["meinem Vater", "Das Auto", "gehört"],
    "end": ".",
-   "answers": ["Das Auto gehört meinem Vater."]
+   "answers": ["Das Auto gehört meinem Vater.", "Meinem Vater gehört das Auto."]
   },
   {
    "type": "order",
    "words": ["sehr", "uns", "gefällt", "Die Stadt"],
    "end": ".",
-   "answers": ["Die Stadt gefällt uns sehr."]
+   "answers": ["Die Stadt gefällt uns sehr.", "Uns gefällt die Stadt sehr."]
   },
   {
    "type": "transform",

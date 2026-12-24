@@ -139,13 +139,13 @@
    "type": "order",
    "words": ["es", "Morgen", "bestimmt", "schneit"],
    "end": ".",
-   "answers": ["Morgen schneit es bestimmt."]
+   "answers": ["Morgen schneit es bestimmt.", "Es schneit morgen bestimmt.", "Bestimmt schneit es morgen."]
   },
   {
    "type": "order",
    "words": ["gibt", "In diesem Dorf", "keine Schule", "es"],
    "end": ".",
-   "answers": ["In diesem Dorf gibt es keine Schule."]
+   "answers": ["In diesem Dorf gibt es keine Schule.", "Es gibt in diesem Dorf keine Schule."]
   },
   {
    "type": "transform",

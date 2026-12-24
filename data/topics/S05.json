@@ -120,13 +120,13 @@
    "type": "order",
    "words": ["nicht", "Heute", "wir", "kochen"],
    "end": ".",
-   "answers": ["Heute kochen wir nicht."]
+   "answers": ["Heute kochen wir nicht.", "Wir kochen heute nicht."]
   },
   {
    "type": "order",
    "words": ["heute", "Meine Schwester", "keine Zeit", "hat"],
    "end": ".",
-   "answers": ["Meine Schwester hat heute keine Zeit."]
+   "answers": ["Meine Schwester hat heute keine Zeit.", "Heute hat meine Schwester keine Zeit."]
   },
   {
    "type": "order",

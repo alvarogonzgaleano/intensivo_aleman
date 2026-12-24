@@ -81,3 +81,11 @@ test('se sugiere el primer tema sin superar por nivel', () => {
   assert.equal(ex.suggested(topics, deck), null);
   assert.equal(ex.mixed(topics, deck, 4).length, 4);
 });
+
+test('los términos de gramática y sus formas llevan a una palabra que existe', () => {
+  const read = (f) => JSON.parse(readFileSync(new URL(`../../data/${f}`, import.meta.url)));
+  const grammar = read('grammar.json');
+  const ids = new Set([...read('words.json').words, ...grammar.words].map((w) => w.id));
+  assert.equal(new Set(grammar.words.map((w) => w.id)).size, grammar.words.length);
+  for (const [form, id] of Object.entries(grammar.forms)) assert.ok(ids.has(id), `${form} → ${id}`);
+});

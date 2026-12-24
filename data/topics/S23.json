@@ -132,7 +132,7 @@
    "type": "blocks",
    "words": ["dann", "Wenn", "ich", "ein", "du willst,", "lade", "dich"],
    "end": ".",
-   "answers": ["Wenn du willst, dann lade ich dich ein."]
+   "answers": ["Wenn du willst, dann lade ich dich ein.", "Wenn du willst, lade ich dich dann ein."]
   },
   {
    "type": "blocks",

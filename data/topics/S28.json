@@ -136,7 +136,7 @@
    "type": "blocks",
    "words": ["ist", "deren", "Die Frau,", "Hund", "nett", "bellt,", "sehr"],
    "end": ".",
-   "answers": ["Die Frau, deren Hund bellt, ist sehr nett."]
+   "answers": ["Die Frau, deren Hund bellt, ist sehr nett.", "Die Frau, deren Hund sehr bellt, ist nett."]
   },
   {
    "type": "blocks",

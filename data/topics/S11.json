@@ -109,7 +109,7 @@
    "type": "blocks",
    "words": ["dir", "ich", "es", "erkläre", "Morgen"],
    "end": ".",
-   "answers": ["Morgen erkläre ich es dir."]
+   "answers": ["Morgen erkläre ich es dir.", "Ich erkläre es dir morgen."]
   },
   {
    "type": "blocks",
@@ -121,7 +121,7 @@
    "type": "order",
    "words": ["ihn", "Ich", "dir", "gebe", "gleich"],
    "end": ".",
-   "answers": ["Ich gebe ihn dir gleich."]
+   "answers": ["Ich gebe ihn dir gleich.", "Gleich gebe ich ihn dir."]
   },
   {
    "type": "order",

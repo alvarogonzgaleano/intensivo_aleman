@@ -151,7 +151,7 @@
    "type": "order",
    "words": ["gern", "ich", "hätte", "Kaffee", "einen"],
    "end": ".",
-   "answers": ["Ich hätte gern einen Kaffee.", "Einen Kaffee hätte ich gern."]
+   "answers": ["Ich hätte gern einen Kaffee.", "Einen Kaffee hätte ich gern.", "Gern hätte ich einen Kaffee."]
   },
   {
    "type": "transform",

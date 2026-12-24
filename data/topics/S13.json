@@ -129,19 +129,19 @@
    "type": "blocks",
    "words": ["ich", "gehört", "habe", "nie", "Dieses Lied"],
    "end": ".",
-   "answers": ["Dieses Lied habe ich nie gehört."]
+   "answers": ["Dieses Lied habe ich nie gehört.", "Ich habe dieses Lied nie gehört."]
   },
   {
    "type": "blocks",
    "words": ["zu Hause", "er", "Seit gestern", "ist"],
    "end": ".",
-   "answers": ["Seit gestern ist er zu Hause."]
+   "answers": ["Seit gestern ist er zu Hause.", "Er ist seit gestern zu Hause."]
   },
   {
    "type": "blocks",
    "words": ["vertraue", "Meiner Ärztin", "ich"],
    "end": ".",
-   "answers": ["Meiner Ärztin vertraue ich."]
+   "answers": ["Meiner Ärztin vertraue ich.", "Ich vertraue meiner Ärztin."]
   },
   {
    "type": "blocks",

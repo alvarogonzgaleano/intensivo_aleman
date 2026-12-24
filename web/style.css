@@ -193,7 +193,7 @@ input.gap:not([type=checkbox]) { display: inline-block; width: 8em; height: 44px
   border-bottom: 2px solid var(--line); }
 .tiles { display: flex; flex-wrap: wrap; gap: 8px; min-height: 48px; }
 .tile { min-height: 48px; padding: 8px 14px; border-radius: 10px; border: 1.5px solid var(--line); background: var(--card); }
-.tile.slot { min-width: 7em; font-weight: inherit; } .tile.blank { border-style: dashed; background: none; }
+.tile.slot { min-width: 7em; font-weight: inherit; } .tile.blank { border-style: dashed; border-color: var(--muted); background: none; opacity: 1; }
 .pairs li, .groups li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 16px;
   padding: 8px 0; border-top: 1px solid var(--line); }
 .pairs b { margin-left: 10px; }

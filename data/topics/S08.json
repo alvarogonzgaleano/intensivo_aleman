@@ -135,7 +135,7 @@
    "type": "order",
    "words": ["an seine Kindheit", "oft", "Er", "sich", "erinnert"],
    "end": ".",
-   "answers": ["Er erinnert sich oft an seine Kindheit."]
+   "answers": ["Er erinnert sich oft an seine Kindheit.", "Oft erinnert er sich an seine Kindheit."]
   },
   {
    "type": "order",
