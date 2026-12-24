@@ -7,9 +7,9 @@ const STUDY_SECONDS = 5;
 const TEXT_INPUT = 'type="text" lang="de" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"';
 
 /**
- * `ui` trae lo que comparte la app: esc, german (texto pulsable), speakButton, speak, audioOn, word (palabra por
- * id), header (redibuja la meta), login y signedOut. `saved(deck, id, day)` guarda una respuesta y `changed()`
- * avisa de que han cambiado los ajustes.
+ * `ui` trae lo que comparte la app: esc, german (texto pulsable), speakButton, speak, preload, silence, audioOn,
+ * word (palabra por id), header (redibuja la meta), login y signedOut. `saved(deck, id, day)` guarda una respuesta y
+ * `changed()` avisa de que han cambiado los ajustes.
  */
 export function createVerbs(root, store, ui) {
   const { esc, german } = ui;
@@ -41,6 +41,8 @@ export function createVerbs(root, store, ui) {
     const { verb, tense, id } = byId.get(core.nextId(deck(), ids, start));
     const study = logic.showsFirst(deck().cards[id]);
     card = { id, verb, tense, rows: logic.conjugate(verb, tense), phase: study ? 'study' : 'write', given: [], marks: null, fixed: [] };
+    ui.silence();
+    if (ui.audioOn()) ui.preload(sentence().de);
     render();
     scrollTo(0, 0);
     if (study) { countdown(STUDY_SECONDS); root.querySelector('.primary').focus({ preventScroll: true }); } else focusFirst();

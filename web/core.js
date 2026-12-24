@@ -104,6 +104,17 @@ export function dayStreak(deck, date = new Date()) {
   return n;
 }
 
+/** Cifras de la pantalla de progreso. `week` va de hoy hacia atrás. */
+export function stats(deck, total, date = new Date()) {
+  const week = Array.from({ length: 7 }, (_, back) => {
+    const d = new Date(date.getFullYear(), date.getMonth(), date.getDate() - back, 12);
+    return { date: d, answers: answeredOn(deck, dayKey(d)), fresh: newOn(deck, dayKey(d)) };
+  });
+  const cards = Object.values(deck.cards);
+  const sum = (field) => cards.reduce((n, c) => n + c[field], 0);
+  return { today: week[0], week, seen: startedCount(deck), total, answers: answeredTotal(deck), reviews: sum('seen'), right: sum('right') };
+}
+
 // ---------- Fusión entre aparatos ----------
 
 /**
@@ -209,6 +220,17 @@ export function makeCard(word, deck, index, rand = Math.random, count = 2) {
   const options = shuffle([...chosen, word.sentence_de], rand);
   return { word, options, correctIndex: options.indexOf(word.sentence_de) };
 }
+
+// ---------- Audio ----------
+
+/** Nombre de la grabación de un texto: FNV-1a de 64 bits. tools/build_audio.py calcula el mismo. */
+export function audioKey(text) {
+  let h = 0xcbf29ce484222325n;
+  for (const byte of new TextEncoder().encode(text)) h = ((h ^ BigInt(byte)) * 0x100000001b3n) & 0xffffffffffffffffn;
+  return h.toString(16).padStart(16, '0');
+}
+
+export const audioFile = (text) => `audio/${audioKey(text)}.mp3`;
 
 // ---------- Textos pulsables ----------
 

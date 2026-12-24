@@ -85,6 +85,24 @@ test('contadores del día y días seguidos', () => {
   assert.equal(core.dayStreak(deck, at(25)), 0);
 });
 
+test('cifras de la pantalla de progreso', () => {
+  const deck = core.newDeckState();
+  const at = (day) => new Date(2027, 0, day, 10);
+  core.answer(deck, LIST, 'w1', true, 'pc', at(1));
+  core.answer(deck, LIST, 'w1', false, 'pc', at(3));
+  core.answer(deck, LIST, 'w2', true, 'movil', at(3));
+  const s = core.stats(deck, 300, at(3));
+  assert.deepEqual([s.today.answers, s.today.fresh], [2, 1]);
+  assert.deepEqual(s.week.map((d) => d.answers), [2, 0, 1, 0, 0, 0, 0]);
+  assert.deepEqual([s.seen, s.total, s.answers, s.reviews, s.right], [2, 300, 3, 3, 2]);
+});
+
+test('nombre de la grabación: el mismo que calcula tools/build_audio.py', () => {
+  assert.equal(core.audioKey(''), 'cbf29ce484222325');
+  assert.equal(core.audioKey('a'), 'af63dc4c8601ec8c');
+  assert.equal(core.audioFile('Schöne Grüße'), 'audio/2442ae538b6612f2.mp3');
+});
+
 test('fusión: gana el repaso más reciente y las tarjetas de cada aparato se suman', () => {
   const ids = [...'abcdef'];
   const base = core.newDeckState();

@@ -15,7 +15,7 @@ Después de la primera vez funciona sin conexión. Las versiones nuevas se desca
 
 ## Cómo funciona Vocabulary
 
-Ves una palabra en inglés y eliges, entre tres oraciones alemanas, la que la contiene. En el ordenador, si aciertas un sustantivo, escribes además su artículo y su plural; si te equivocas ahí, la tarjeta cuenta como fallo. La ß se puede escribir como ss; ä, ö y ü tienen que estar bien. Al responder, la oración suena en voz alta y todas las palabras alemanas se pueden pulsar para abrir su página.
+Ves una palabra en inglés y eliges, entre tres oraciones alemanas, la que la contiene. En el ordenador, si aciertas un sustantivo, escribes además su artículo y su plural; si te equivocas ahí, la tarjeta cuenta como fallo. La ß se puede escribir como ss; ä, ö y ü tienen que estar bien. Al responder se oye la oración y todas las palabras alemanas se pueden pulsar para abrir su página.
 
 **La cola.** Es una cola de prioridad: sale la palabra de menor `space` y, si hay empate, la de menor id. El id es su puesto en la lista (1, 2, 3…) y también su `space` inicial. Al contestar:
 
@@ -23,6 +23,10 @@ Ves una palabra en inglés y eliges, entre tres oraciones alemanas, la que la co
 |---|---|
 | Fallo | 1, y los aciertos seguidos (`i`) vuelven a 0 |
 | Acierto | `primero + 3 · i²`: se suman 3, 12, 27, 48, 75… al menor `space` de las demás. Si pasa del mayor, es `último + 1` |
+
+**El audio.** Las oraciones y los ejemplos están grabados en `data/audio` con la voz alemana libre [Thorsten](https://github.com/thorstenMueller/Thorsten-Voice) (CC0), así que suenan igual en todos los aparatos. `tools/build_audio.py` graba las que falten al cambiar las palabras, los verbos o los temas. Sin conexión, y en los textos sin grabar, lee la voz alemana del aparato, si tiene.
+
+**Las cifras.** Al pulsar «Hoy 12 de 50» se ven las tarjetas y las palabras nuevas de hoy, cuántas palabras se han visto del total y los últimos 7 días.
 
 En el ordenador, las teclas 1, 2 y 3 eligen la oración e Intro pasa a la siguiente.
 
