@@ -1,0 +1,600 @@
+# Vocabulario propio del alemán estándar de Suiza (no dialecto).
+#
+# @ [artículo[/otro artículo]] palabra | pos | plural[/otro plural] o - | enlace | emoji
+#     enlace:  = id[, id]        equivale a esas palabras de la lista (se etiquetan con su variante suiza)
+#              ~ id : palabra    va junto a `id`, pero el equivalente alemán no está en la lista
+# d: definición en inglés        (la app añade "in Switzerland")
+# s: frase con **X** | traducción
+# u: uso, en inglés
+# e: ejemplo | traducción        (2 o 3)
+
+@ das Velo | n | Velos | = fahrrad | 🚲
+d: bicycle
+s: Sie fährt jeden Tag mit dem **Velo** zur Arbeit. | She cycles to work every day.
+u: The everyday Swiss word for Fahrrad, neuter, plural Velos. Many compounds: der Velohelm (helmet), die Velotour (bike ride).
+e: Mein Velo hat einen Platten. | My bike has a flat tyre.
+e: Im Keller stehen drei Velos. | There are three bicycles in the cellar.
+
+@ der Veloweg | n | Velowege | = radweg | 🚴
+d: cycle path
+s: Der neue **Veloweg** führt am See entlang. | The new cycle path runs along the lake.
+u: Swiss for Radweg, built from Velo + Weg.
+e: Bitte bleib auf dem Veloweg. | Please stay on the cycle path.
+e: Die Stadt plant neue Velowege. | The city is planning new cycle paths.
+
+@ das Billett | n | Billette/Billetts | = fahrkarte, ticket | 🎫
+d: ticket
+s: Hast du schon ein **Billett** nach Bern gekauft? | Have you already bought a ticket to Bern?
+u: Used for train, bus and also cinema tickets. The t is pronounced: bil-YETT. Informally it can also mean the driving licence.
+e: Das Billett gilt den ganzen Tag. | The ticket is valid all day.
+e: Billette gibt es am Automaten. | Tickets are available from the machine.
+
+@ das Tram | n | Trams | = strassenbahn | 🚋
+d: tram
+s: Wir nehmen das **Tram** zum Hauptbahnhof. | We're taking the tram to the main station.
+u: Neuter in Switzerland (das Tram); in Germany and Austria you may see die Tram. "Mit dem Tram" = by tram.
+e: Das nächste Tram kommt in zwei Minuten. | The next tram comes in two minutes.
+e: In Zürich fahren viele Trams. | There are many trams in Zurich.
+
+@ das/der Perron | n | Perrons | = bahnsteig | 🚉
+d: platform (at a station)
+s: Der Zug wartet schon am **Perron**. | The train is already waiting at the platform.
+u: The usual word in Swiss stations. Both das and der are found. For the platform number people say Gleis: Gleis 7.
+e: Auf dem Perron stehen viele Leute. | There are many people standing on the platform.
+e: Die Perrons sind sehr lang. | The platforms are very long.
+
+@ der Car | n | Cars | ~ bus : der Reisebus | 🚌
+d: coach (long-distance bus)
+s: Die Gruppe reist mit dem **Car** nach Italien. | The group is travelling to Italy by coach.
+u: False friend: not "car" but a coach for trips. Short for Autocar. A normal city bus is der Bus.
+e: Der Car fährt um sieben Uhr ab. | The coach leaves at seven o'clock.
+e: Vor dem Hotel stehen zwei Cars. | There are two coaches in front of the hotel.
+
+@ das Postauto | n | Postautos | ~ bus : der Linienbus (auf dem Land) | 🚌
+d: yellow post bus (regional bus)
+s: Das **Postauto** fährt bis ins letzte Dorf. | The post bus goes all the way to the last village.
+u: The yellow regional buses that connect villages and mountain valleys with the railway.
+e: Oben hält das Postauto direkt vor dem Restaurant. | At the top the post bus stops right in front of the restaurant.
+e: Die Postautos sind gelb. | The post buses are yellow.
+
+@ das Halbtax | n | - | ~ fahrkarte : die Halbtax-Karte (Bahnabo zum halben Preis) | 🎟️
+d: half-fare travelcard
+s: Mit dem **Halbtax** zahlst du nur die Hälfte. | With the half-fare card you only pay half.
+u: Short for Halbtaxabonnement, the yearly card that halves most train, bus and boat fares. You are often asked: "Haben Sie ein Halbtax?"
+e: Haben Sie ein Halbtax? | Do you have a half-fare card?
+e: Mein Halbtax ist noch bis März gültig. | My half-fare card is valid until March.
+
+@ retour | adv | - | = zurueck | ↩️
+d: back; return (journey)
+s: Einmal Luzern und **retour**, bitte. | A return to Lucerne, please.
+u: Very common when buying tickets and for the way back. "Hin und retour" = there and back.
+e: Wir fahren am Abend wieder retour. | We're driving back again in the evening.
+e: Was kostet es hin und retour? | How much is it there and back?
+
+@ parkieren | v | - | = parken | 🅿️
+d: to park
+s: Hier darf man nur eine Stunde **parkieren**. | You can only park here for an hour.
+u: Swiss for parken; regular, participle parkiert (no ge-). Signs say "Parkieren verboten".
+e: Wo hast du das Auto parkiert? | Where did you park the car?
+e: Vor dem Haus kann man nicht parkieren. | You can't park in front of the building.
+
+@ der Führerausweis | n | Führerausweise | = fuehrerschein | 🪪
+d: driving licence
+s: Zeigen Sie mir bitte Ihren **Führerausweis**. | Please show me your driving licence.
+u: The official Swiss term for Führerschein. New residents have to exchange a foreign licence for a Swiss one.
+e: Ich muss meinen Führerausweis umtauschen. | I have to exchange my driving licence.
+e: Ohne Führerausweis darfst du nicht fahren. | You're not allowed to drive without a licence.
+
+@ der Vortritt | n | - | = vorfahrt | ⚠️
+d: right of way
+s: Wer von rechts kommt, hat **Vortritt**. | Whoever comes from the right has right of way.
+u: Swiss traffic term for Vorfahrt; "Kein Vortritt" is on the give-way sign. "Jemandem den Vortritt lassen" = to let someone go first.
+e: An der Kreuzung hat das Tram Vortritt. | The tram has right of way at the junction.
+e: Er hat mir den Vortritt gelassen. | He let me go first.
+
+@ der Camion | n | Camions | = lastwagen, lkw | 🚚
+d: lorry, truck
+s: Ein **Camion** blockiert die ganze Strasse. | A lorry is blocking the whole road.
+u: From French; used alongside Lastwagen.
+e: Der Camion bringt die Möbel. | The lorry is bringing the furniture.
+e: Auf der Autobahn fahren viele Camions. | There are many lorries on the motorway.
+
+@ der Pneu | n | Pneus | = reifen-noun | 🛞
+d: tyre
+s: Im November wechsle ich die **Pneus**. | I change the tyres in November.
+u: From French; the usual word at the garage: Winterpneus, Sommerpneus.
+e: Der linke Pneu ist kaputt. | The left tyre is broken.
+e: Diese Pneus sind zu alt. | These tyres are too old.
+
+@ der/das Töff | n | Töff/Töffs | = motorrad | 🏍️
+d: motorbike (colloquial)
+s: Am Sonntag fährt er mit dem **Töff** über den Pass. | On Sunday he rides over the pass on his motorbike.
+u: Everyday word for Motorrad; more relaxed than Motorrad, but found in newspapers too. A small moped is a Töffli.
+e: Sie hat einen neuen Töff gekauft. | She bought a new motorbike.
+e: Der Töff steht in der Garage. | The motorbike is in the garage.
+
+@ der Automobilist | n | Automobilisten | = autofahrer | 🚗
+d: driver, motorist
+s: Der **Automobilist** hat das Kind nicht gesehen. | The driver didn't see the child.
+u: Common in Swiss news. Weak noun: all forms except the nominative singular end in -en (den Automobilisten). Feminine: die Automobilistin.
+e: Die Polizei sucht einen Automobilisten. | The police are looking for a driver.
+e: Viele Automobilisten fahren zu schnell. | Many motorists drive too fast.
+
+@ das Trottoir | n | Trottoirs | = gehweg | 🚶
+d: pavement, sidewalk
+s: Bitte geh auf dem **Trottoir** und nicht auf der Strasse. | Please walk on the pavement and not on the road.
+u: The normal Swiss word for Gehweg or Bürgersteig; French pronunciation.
+e: Das Trottoir ist hier sehr schmal. | The pavement is very narrow here.
+e: Velos gehören nicht aufs Trottoir. | Bicycles don't belong on the pavement.
+
+@ das Trottinett | n | Trottinette/Trottinetts | = roller | 🛴
+d: kick scooter
+s: Das Kind fährt mit dem **Trottinett** zur Schule. | The child rides a scooter to school.
+u: A kick scooter; the electric one is an E-Trottinett. For a motor scooter people say Roller.
+e: Mein Trottinett ist im Keller. | My scooter is in the cellar.
+e: Hier darf man keine Trottinette abstellen. | You can't leave scooters here.
+
+@ das Poulet | n | Poulets | = haehnchen | 🍗
+d: chicken (food)
+s: Zum Abendessen gibt es **Poulet** mit Reis. | There's chicken with rice for dinner.
+u: Chicken as food, on every menu and packet: Pouletbrust, Pouletflügel. The living animal is das Huhn.
+e: Ich nehme das Poulet mit Pommes. | I'll have the chicken and chips.
+e: Zwei Poulets sind genug für alle. | Two chickens are enough for everybody.
+
+@ das Rüebli | n | Rüebli | = karotte, moehre | 🥕
+d: carrot
+s: Der Hase frisst ein **Rüebli**. | The rabbit is eating a carrot.
+u: The normal word in Swiss shops, also in writing. Singular and plural are the same. Famous cake: Rüeblitorte.
+e: Ein Kilo Rüebli, bitte. | A kilo of carrots, please.
+e: Rüebli sind gut für die Augen. | Carrots are good for your eyes.
+
+@ die Rande | n | Randen | ~ gemuese : die Rote Bete | 🟣
+d: beetroot
+s: Die **Randen** färben den Salat ganz rot. | The beetroot turns the salad completely red.
+u: Mostly used in the plural: Randen, Randensalat. In Germany: Rote Bete.
+e: Ich mag keine Randen. | I don't like beetroot.
+e: Für die Suppe brauchst du eine grosse Rande. | You need one large beetroot for the soup.
+
+@ der Nüsslisalat | n | - | ~ salat : der Feldsalat | 🥗
+d: lamb's lettuce
+s: Im Winter essen wir oft **Nüsslisalat** mit Ei. | In winter we often eat lamb's lettuce with egg.
+u: A classic Swiss starter. In Germany: Feldsalat.
+e: Der Nüsslisalat ist ganz frisch. | The lamb's lettuce is very fresh.
+e: Als Vorspeise nehme ich den Nüsslisalat. | I'll have the lamb's lettuce as a starter.
+
+@ die Baumnuss | n | Baumnüsse | ~ nuss : die Walnuss | 🌰
+d: walnut
+s: In diesem Brot sind **Baumnüsse**. | There are walnuts in this bread.
+u: In Germany: Walnuss. Important for allergies: Baumnuss means walnut, not nuts from trees in general.
+e: Ich bin allergisch auf Baumnüsse. | I'm allergic to walnuts.
+e: Eine Baumnuss hat eine harte Schale. | A walnut has a hard shell.
+
+@ die Peperoni | n | Peperoni | = paprika | 🫑
+d: sweet pepper (vegetable)
+s: Ich schneide eine rote **Peperoni** für den Salat. | I'm cutting up a red pepper for the salad.
+u: False friend inside German: in Switzerland Peperoni is the mild sweet pepper (Germany: Paprika). The small hot one is Peperoncini.
+e: Die Peperoni sind heute im Angebot. | Peppers are on offer today.
+e: Magst du lieber gelbe oder rote Peperoni? | Do you prefer yellow or red peppers?
+
+@ der Rahm | n | - | = sahne | 🥛
+d: cream
+s: Möchten Sie den Kaffee mit **Rahm**? | Would you like your coffee with cream?
+u: Swiss and southern German for Sahne: Vollrahm (whipping cream), Halbrahm, Sauerrahm. The small coffee portion is Kaffeerahm.
+e: Die Sauce braucht noch etwas Rahm. | The sauce needs a little more cream.
+e: Für das Dessert schlage ich den Rahm. | I'm whipping the cream for the dessert.
+
+@ die Glace | n | Glacen/Glaces | = eis | 🍦
+d: ice cream
+s: Im Sommer essen die Kinder gern eine **Glace**. | In summer the children like to have an ice cream.
+u: From French, said "GLASS-eh". Feminine, plural Glacen. Eis in Switzerland is mostly frozen water.
+e: Ich nehme eine Glace mit Schokolade. | I'll have a chocolate ice cream.
+e: Die Glacen sind im Tiefkühler. | The ice creams are in the freezer.
+
+@ das Dessert | n | Desserts | ~ kuchen : der Nachtisch | 🍮
+d: dessert
+s: Zum **Dessert** gibt es Kuchen. | There's cake for dessert.
+u: The everyday word; "Nachtisch" sounds German-German. "Zum Dessert" = for dessert.
+e: Möchten Sie noch ein Dessert? | Would you like a dessert?
+e: Die Desserts hier sind wunderbar. | The desserts here are wonderful.
+
+@ das Guetzli | n | Guetzli | = keks, plaetzchen | 🍪
+d: biscuit, cookie
+s: Vor Weihnachten backen wir **Guetzli**. | We bake biscuits before Christmas.
+u: Also written Guezli. Singular and plural are the same. In December everyone bakes Weihnachtsguetzli.
+e: Nimm doch noch ein Guetzli! | Do have another biscuit!
+e: Diese Guetzli sind zu süss. | These biscuits are too sweet.
+
+@ das Gipfeli | n | Gipfeli | ~ broetchen : das Croissant | 🥐
+d: croissant
+s: Zum Kaffee esse ich ein **Gipfeli**. | I have a croissant with my coffee.
+u: The Swiss croissant; "Kaffee und Gipfeli" is the standard morning break. Singular and plural are the same.
+e: Der Chef bringt heute Gipfeli mit. | The boss is bringing croissants today.
+e: Ein Gipfeli kostet zwei Franken. | A croissant costs two francs.
+
+@ das Müesli | n | Müesli | ~ fruehstueck : das Müsli | 🥣
+d: muesli
+s: Er isst jeden Morgen ein **Müesli** mit Früchten. | He eats muesli with fruit every morning.
+u: Swiss spelling, with üe pronounced as two sounds. In Switzerland a "Müsli" is a little mouse!
+e: Das Müesli ist mit Joghurt. | The muesli comes with yoghurt.
+e: Ich mache mir schnell ein Müesli. | I'll just make myself some muesli.
+
+@ der Kartoffelstock | n | - | ~ kartoffel : das Kartoffelpüree | 🥔
+d: mashed potato
+s: Die Kinder lieben **Kartoffelstock** mit Sauce. | The children love mashed potato with gravy.
+u: In Germany: Kartoffelpüree or Kartoffelbrei. Children make a little lake of gravy in it.
+e: Gibt es heute Kartoffelstock? | Is there mashed potato today?
+e: Der Kartoffelstock ist noch heiss. | The mashed potato is still hot.
+
+@ das Morgenessen | n | Morgenessen | = fruehstueck | 🍳
+d: breakfast
+s: Das **Morgenessen** ist im Preis inbegriffen. | Breakfast is included in the price.
+u: Used in hotels and everyday writing; Zmorge is the spoken dialect form.
+e: Wann gibt es Morgenessen? | When is breakfast?
+e: Nach dem Morgenessen gehen wir los. | We're leaving after breakfast.
+
+@ das Nachtessen | n | Nachtessen | = abendessen | 🍽️
+d: dinner, evening meal
+s: Wir laden euch am Freitag zum **Nachtessen** ein. | We're inviting you to dinner on Friday.
+u: The normal word for Abendessen; Znacht is the spoken dialect form.
+e: Das Nachtessen ist um sieben. | Dinner is at seven.
+e: Was kochst du zum Nachtessen? | What are you cooking for dinner?
+
+@ der/das Znüni | n | Znüni | = snack | 🍎
+d: mid-morning snack (around nine)
+s: Um neun machen wir Pause und essen **Znüni**. | At nine we take a break and have a snack.
+u: From "zu neun": the break at nine o'clock. School children take a Znüni with them, workers have a Znünipause.
+e: Hast du dein Znüni eingepackt? | Have you packed your snack?
+e: Zum Znüni gibt es einen Apfel. | There's an apple for the morning snack.
+
+@ der/das Zvieri | n | Zvieri | = snack | 🧃
+d: afternoon snack (around four)
+s: Nach der Schule gibt es zuerst ein **Zvieri**. | After school there's a snack first.
+u: From "zu vier": the snack at four o'clock, the partner of Znüni.
+e: Zum Zvieri essen wir Brot und Käse. | We have bread and cheese for our afternoon snack.
+e: Kommst du zum Zvieri zu uns? | Are you coming to ours for an afternoon snack?
+
+@ der/das Apéro | n | Apéros | ~ party : der Aperitif, der Umtrunk | 🥂
+d: drinks and nibbles (social gathering)
+s: Nach der Sitzung gibt es einen **Apéro** im Garten. | After the meeting there are drinks in the garden.
+u: Essential Swiss social event: wine and snacks before a meal, after a meeting or for neighbours. An Apéro riche replaces dinner.
+e: Wir laden die Nachbarn zum Apéro ein. | We're inviting the neighbours for drinks.
+e: Der Apéro beginnt um 18 Uhr. | The drinks reception starts at 6 p.m.
+
+@ die Beiz | n | Beizen | = kneipe | 🍺
+d: pub, simple restaurant (colloquial)
+s: Nach dem Training gehen wir in die **Beiz**. | After training we go to the pub.
+u: Colloquial for a simple place to eat and drink. More neutral: das Restaurant.
+e: In dieser Beiz isst man gut. | The food is good in this pub.
+e: Im Dorf gibt es nur noch eine Beiz. | There's only one pub left in the village.
+
+@ der Zapfenzieher | n | Zapfenzieher | ~ flasche : der Korkenzieher | 🍾
+d: corkscrew
+s: Ohne **Zapfenzieher** bekommen wir den Wein nicht auf. | We can't open the wine without a corkscrew.
+u: The cork is der Zapfen in Switzerland. Germany: Korkenzieher.
+e: Wo ist der Zapfenzieher? | Where's the corkscrew?
+e: Zapfenzieher liegen in der Schublade. | There are corkscrews in the drawer.
+
+@ der Harass | n | Harasse/Harassen | = kiste | 📦
+d: crate (for bottles)
+s: Im Keller steht ein **Harass** Mineralwasser. | There's a crate of mineral water in the cellar.
+u: A crate for bottles or fruit. For drinks Germany says Kiste or Kasten.
+e: Kannst du den leeren Harass mitnehmen? | Can you take the empty crate with you?
+e: Der Harass ist mir zu schwer. | The crate is too heavy for me.
+
+@ das Sackmesser | n | Sackmesser | ~ messer : das Taschenmesser | 🔪
+d: pocket knife (Swiss Army knife)
+s: Mit dem **Sackmesser** kann man auch Flaschen öffnen. | You can also open bottles with the pocket knife.
+u: Sack here means trouser pocket. Germany: Taschenmesser.
+e: Mein Sackmesser ist im Rucksack. | My pocket knife is in my backpack.
+e: Diese Sackmesser sind weltbekannt. | These pocket knives are world-famous.
+
+@ das Sackgeld | n | Sackgelder | = taschengeld | 💰
+d: pocket money
+s: Sie bekommt fünf Franken **Sackgeld** pro Woche. | She gets five francs' pocket money a week.
+u: Sack means pocket in Switzerland. Germany: Taschengeld.
+e: Er spart sein Sackgeld für ein Velo. | He's saving his pocket money for a bike.
+e: Das Sackgeld reicht nie bis Ende Monat. | The pocket money never lasts until the end of the month.
+
+@ das Nastuch | n | Nastücher | = taschentuch | 🤧
+d: handkerchief, tissue
+s: Hast du ein **Nastuch** für mich? | Do you have a tissue for me?
+u: From Nase + Tuch. Used for both cloth and paper ones (Papiernastuch).
+e: Ich brauche ein sauberes Nastuch. | I need a clean handkerchief.
+e: Die Nastücher liegen auf dem Tisch. | The tissues are on the table.
+
+@ der/das Jupe | n | Jupes | = rock | 👗
+d: skirt
+s: Sie trägt heute einen kurzen **Jupe**. | She's wearing a short skirt today.
+u: From French, mostly masculine in Switzerland. Rock is understood as well, but in older Swiss usage it could also mean a dress.
+e: Dieser Jupe passt gut zur Bluse. | This skirt goes well with the blouse.
+e: Im Schaufenster hängen bunte Jupes. | There are colourful skirts in the shop window.
+
+@ der Finken | n | Finken | = hausschuh | 🥿
+d: slipper
+s: Zieh bitte die Schuhe aus und nimm die **Finken**. | Please take off your shoes and put on slippers.
+u: Mostly plural. School children wear Finken indoors. In Germany a Fink is only a bird (finch).
+e: Meine Finken sind unter dem Bett. | My slippers are under the bed.
+e: Mir fehlt ein Finken. | I'm missing one slipper.
+
+@ der Coiffeur | n | Coiffeure | = friseur | 💇
+d: hairdresser
+s: Ich habe um drei einen Termin beim **Coiffeur**. | I have an appointment at the hairdresser's at three.
+u: The normal word in Switzerland. Feminine: die Coiffeuse. "Zum Coiffeur gehen" = to get your hair cut.
+e: Der Coiffeur hat heute geschlossen. | The hairdresser is closed today.
+e: Coiffeure arbeiten auch am Samstag. | Hairdressers work on Saturdays too.
+
+@ der Goalie | n | Goalies | = torwart, torhueter | 🥅
+d: goalkeeper
+s: Der **Goalie** hält den Ball. | The goalkeeper saves the ball.
+u: Used in football and ice hockey. Masculine for men, also die Goalie for women.
+e: Unser Goalie ist verletzt. | Our goalkeeper is injured.
+e: Beide Goalies haben gut gespielt. | Both goalkeepers played well.
+
+@ die Badi | n | Badis | = freibad, schwimmbad | 🏊
+d: outdoor pool, lido
+s: Bei diesem Wetter gehen alle in die **Badi**. | Everyone goes to the pool in this weather.
+u: Short for Badeanstalt; the outdoor pool or bathing area at a lake or river, a centre of Swiss summer life.
+e: Die Badi öffnet im Mai. | The pool opens in May.
+e: In Zürich gibt es viele Badis am See. | There are many lidos on the lake in Zurich.
+
+@ das Lavabo | n | Lavabos | = waschbecken | 🚰
+d: washbasin
+s: Das **Lavabo** im Bad ist verstopft. | The washbasin in the bathroom is blocked.
+u: The usual word when renting a flat or calling the caretaker. Germany: Waschbecken.
+e: Putz bitte noch das Lavabo. | Please clean the washbasin too.
+e: Die Wohnung hat zwei Lavabos. | The flat has two washbasins.
+
+@ das Duvet | n | Duvets | ~ bettwaesche : die Bettdecke | 🛏️
+d: duvet
+s: Im Winter brauche ich ein warmes **Duvet**. | I need a warm duvet in winter.
+u: The normal word in Switzerland, French pronunciation. Germany: Bettdecke or Federbett.
+e: Mein Duvet ist zu kurz. | My duvet is too short.
+e: Wir müssen die Duvets waschen. | We need to wash the duvets.
+
+@ der Estrich | n | Estriche | = dachboden | 🏚️
+d: attic, loft
+s: Die alten Koffer sind im **Estrich**. | The old suitcases are in the attic.
+u: False friend inside German: in Germany Estrich is a cement floor. Flats often come with a storage space in the Estrich.
+e: Zur Wohnung gehört ein kleiner Estrich. | The flat comes with a small attic space.
+e: Im Estrich ist es im Sommer heiss. | It's hot in the attic in summer.
+
+@ das Cheminée | n | Cheminées | = kamin | 🔥
+d: fireplace
+s: Am Abend sitzen wir vor dem **Cheminée**. | In the evening we sit in front of the fireplace.
+u: An open fireplace in the living room; the chimney on the roof is das or der Kamin.
+e: Die Wohnung hat ein Cheminée. | The flat has a fireplace.
+e: Im Cheminée brennt ein Feuer. | There's a fire burning in the fireplace.
+
+@ der Storen | n | Storen | ~ vorhang : die Jalousie, der Rollladen | 🪟
+d: blind, awning
+s: Mach bitte den **Storen** runter, die Sonne blendet. | Please lower the blind; the sun is blinding.
+u: Blinds outside the window or the awning over a balcony. House rules often say to pull them up when it's windy.
+e: Der Storen auf dem Balkon klemmt. | The awning on the balcony is stuck.
+e: Bei Wind müssen die Storen oben sein. | The blinds must be up when it's windy.
+
+@ die Türfalle | n | Türfallen | ~ tuer : die Türklinke | 🚪
+d: door handle
+s: Die **Türfalle** ist abgebrochen. | The door handle has broken off.
+u: Nothing to do with a trap (Falle): it's simply the handle. Germany: Türklinke.
+e: Drück die Türfalle ganz nach unten. | Push the door handle all the way down.
+e: Alle Türfallen in der Wohnung sind neu. | All the door handles in the flat are new.
+
+@ das Reduit | n | Reduits | = kammer | 🧹
+d: storage room, box room
+s: Der Staubsauger steht im **Reduit**. | The vacuum cleaner is in the storage room.
+u: You will see it in flat adverts: a small room without a window. Germany: Abstellraum.
+e: Die Wohnung hat ein praktisches Reduit. | The flat has a handy storage room.
+e: Im Reduit ist kein Platz mehr. | There's no space left in the storage room.
+
+@ der Tumbler | n | Tumbler | ~ waschmaschine : der Wäschetrockner | 🧺
+d: tumble dryer
+s: Diesen Pullover darfst du nicht in den **Tumbler** geben. | You mustn't put this jumper in the dryer.
+u: Found in every shared Waschküche (laundry room). Germany: Trockner.
+e: Der Tumbler braucht viel Strom. | The dryer uses a lot of electricity.
+e: Im Haus gibt es zwei Tumbler. | There are two dryers in the building.
+
+@ der Abwart | n | Abwarte | = hausmeister | 🔧
+d: caretaker, janitor
+s: Der **Abwart** repariert die Heizung. | The caretaker is repairing the heating.
+u: The person to call when something is broken in the building; also Hauswart. Feminine: die Abwartin.
+e: Hast du die Nummer vom Abwart? | Do you have the caretaker's number?
+e: Unser Abwart ist sehr nett. | Our caretaker is very nice.
+
+@ der Mietzins | n | Mietzinse/Mietzinsen | = miete | 🏠
+d: rent (amount)
+s: Der **Mietzins** beträgt 1800 Franken im Monat. | The rent is 1800 francs a month.
+u: The official word in Swiss rental contracts; in conversation Miete is common too.
+e: Der Mietzins steigt im Oktober. | The rent goes up in October.
+e: Die Mietzinse in Zürich sind hoch. | Rents in Zurich are high.
+
+@ zügeln | v | - | = umziehen | 📦
+d: to move (house)
+s: Wir **zügeln** im März nach Basel. | We're moving to Basel in March.
+u: Swiss for umziehen; perfect with sein for the people (wir sind gezügelt) and with haben for things (wir haben das Sofa gezügelt). In Germany zügeln means to rein in.
+e: Wann seid ihr nach Bern gezügelt? | When did you move to Bern?
+e: Kannst du uns beim Zügeln helfen? | Can you help us move?
+
+@ der Kehricht | n | - | = muell | 🗑️
+d: household rubbish
+s: Der **Kehricht** wird am Dienstag abgeholt. | The rubbish is collected on Tuesdays.
+u: The official word for household waste. It must go in special taxed bags, the Kehrichtsäcke (Züri-Sack, Bebbi-Sagg).
+e: Stell den Kehricht erst am Morgen raus. | Don't put the rubbish out until the morning.
+e: Glas gehört nicht in den Kehricht. | Glass doesn't belong in the household rubbish.
+
+@ der Pöstler | n | Pöstler | = brieftraeger | 📮
+d: postman
+s: Der **Pöstler** hat ein Paket gebracht. | The postman has brought a parcel.
+u: Everyday word for the postman. Feminine: die Pöstlerin.
+e: Der Pöstler kommt immer um zehn. | The postman always comes at ten.
+e: Die Pöstler haben vor Weihnachten viel Arbeit. | Postmen have a lot of work before Christmas.
+
+@ das Couvert | n | Couverts | = umschlag | ✉️
+d: envelope
+s: Steck den Brief bitte in ein **Couvert**. | Please put the letter in an envelope.
+u: French spelling and pronunciation. Voting papers arrive in a Stimmcouvert.
+e: Auf dem Couvert fehlt die Adresse. | The address is missing on the envelope.
+e: Ich brauche zehn Couverts. | I need ten envelopes.
+
+@ die Papeterie | n | Papeterien | ~ papier : das Schreibwarengeschäft | 🖇️
+d: stationery shop
+s: In der **Papeterie** gibt es schöne Hefte. | The stationery shop has nice notebooks.
+u: French pronunciation. Also used for the stationery itself.
+e: Ich kaufe die Stifte in der Papeterie. | I buy the pens at the stationery shop.
+e: Kleine Papeterien haben es heute schwer. | Small stationery shops have a hard time nowadays.
+
+@ das Pult | n | Pulte | = schreibtisch | 🖥️
+d: desk
+s: Auf meinem **Pult** liegen zu viele Papiere. | There are too many papers on my desk.
+u: In Switzerland the normal desk at the office or school; in Germany a Pult is a lectern or a teacher's desk.
+e: Sie sitzt den ganzen Tag am Pult. | She sits at her desk all day.
+e: Im Büro stehen sechs Pulte. | There are six desks in the office.
+
+@ das Sitzungszimmer | n | Sitzungszimmer | ~ besprechung : der Besprechungsraum | 👥
+d: meeting room
+s: Die Besprechung findet im **Sitzungszimmer** statt. | The meeting is taking place in the meeting room.
+u: The standard office word in Switzerland. Germany: Besprechungsraum.
+e: Das Sitzungszimmer ist bis elf besetzt. | The meeting room is taken until eleven.
+e: Wir haben drei Sitzungszimmer. | We have three meeting rooms.
+
+@ das Traktandum | n | Traktanden | ~ tagesordnung : der Tagesordnungspunkt | 📋
+d: agenda item
+s: Das letzte **Traktandum** ist das Budget. | The last item on the agenda is the budget.
+u: Every Swiss meeting has a Traktandenliste (agenda). Germany: Tagesordnungspunkt (TOP).
+e: Wir haben heute fünf Traktanden. | We have five agenda items today.
+e: Gibt es Fragen zu diesem Traktandum? | Are there any questions on this item?
+
+@ die Offerte | n | Offerten | = angebot | 📄
+d: quote, offer (for a job or goods)
+s: Die Firma schickt uns eine **Offerte**. | The company is sending us a quote.
+u: A written price offer, for example from a removal firm. For a special offer in a shop the Swiss say Aktion.
+e: Ich habe drei Offerten verglichen. | I compared three quotes.
+e: Die Offerte ist bis Ende Mai gültig. | The quote is valid until the end of May.
+
+@ der Detailhandel | n | - | = einzelhandel | 🛒
+d: retail trade
+s: Sie arbeitet seit Jahren im **Detailhandel**. | She has worked in retail for years.
+u: Pronounced like French détail. Shop staff are Detailhandelsfachleute.
+e: Der Detailhandel verkauft weniger als letztes Jahr. | Retail is selling less than last year.
+e: Im Detailhandel sind die Löhne oft tief. | Wages in retail are often low.
+
+@ der Bancomat | n | Bancomaten/Bancomate | = geldautomat | 🏧
+d: cash machine, ATM
+s: Gibt es hier in der Nähe einen **Bancomaten**? | Is there a cash machine near here?
+u: The name on every Swiss cash machine. Usually declined as a weak noun: am Bancomaten.
+e: Der Bancomat ist ausser Betrieb. | The cash machine is out of order.
+e: Ich hole noch Geld am Bancomaten. | I'll just get some money from the cash machine.
+
+@ die Busse | n | Bussen | = geldstrafe | 💸
+d: fine
+s: Für falsches Parkieren gibt es eine **Busse** von 40 Franken. | There's a 40-franc fine for illegal parking.
+u: The everyday word for any fine. Don't confuse it with die Busse, the plural of der Bus (buses): short u there, long u here.
+e: Er muss eine hohe Busse zahlen. | He has to pay a heavy fine.
+e: Die Bussen sind hier sehr teuer. | Fines are very expensive here.
+
+@ die Betreibung | n | Betreibungen | ~ schulden-noun : die Zwangsvollstreckung | ⚖️
+d: debt enforcement proceedings
+s: Wer die Rechnung nicht zahlt, riskiert eine **Betreibung**. | Anyone who doesn't pay the bill risks debt enforcement.
+u: Landlords ask for a Betreibungsauszug (Betreibungsregisterauszug), an official extract that shows you have no open debts.
+e: Für die Wohnung brauche ich einen Auszug ohne Betreibungen. | For the flat I need an extract with no debt proceedings.
+e: Die Betreibung wurde zurückgezogen. | The debt proceedings were withdrawn.
+
+@ die Identitätskarte | n | Identitätskarten | = personalausweis | 🪪
+d: identity card
+s: Für die Reise reicht die **Identitätskarte**. | The identity card is enough for the trip.
+u: Usually shortened to ID (die ID). Residents without Swiss citizenship have an Ausländerausweis instead.
+e: Meine Identitätskarte ist abgelaufen. | My identity card has expired.
+e: Bitte zeigen Sie Ihre Identitätskarten. | Please show your identity cards.
+
+@ die Bewilligung | n | Bewilligungen | = genehmigung | ✅
+d: permit, authorisation
+s: Ohne **Bewilligung** darf man hier nicht bauen. | You can't build here without a permit.
+u: The word for official permits: Aufenthaltsbewilligung (residence permit), Arbeitsbewilligung (work permit). B-Bewilligung and C-Bewilligung are the usual residence types.
+e: Ich warte noch auf meine Bewilligung. | I'm still waiting for my permit.
+e: Der Kanton erteilt die Bewilligungen. | The canton issues the permits.
+
+@ die Einwohnerkontrolle | n | Einwohnerkontrollen | ~ einwohner : das Einwohnermeldeamt | 🏛️
+d: residents' registration office
+s: Nach dem Umzug musst du dich bei der **Einwohnerkontrolle** anmelden. | After moving you have to register at the residents' office.
+u: The first office to visit in a new town, normally within 14 days of moving. Some places call it Einwohneramt or Personenmeldeamt.
+e: Die Einwohnerkontrolle ist im Gemeindehaus. | The registration office is in the municipal building.
+e: Ich war heute auf der Einwohnerkontrolle. | I was at the registration office today.
+
+@ der Kanton | n | Kantone | ~ quartier : das Bundesland (in Deutschland) | 🇨🇭
+d: canton
+s: Die Schweiz hat 26 **Kantone**. | Switzerland has 26 cantons.
+u: The Swiss member states. Taxes, schools and many rules depend on the canton.
+e: In welchem Kanton wohnst du? | Which canton do you live in?
+e: Der Kanton Zürich ist sehr gross. | The canton of Zurich is very large.
+
+@ die Matura | n | Maturen | = abitur | 🎓
+d: school-leaving exam (A levels)
+s: Nach der **Matura** will sie Medizin studieren. | After her school-leaving exam she wants to study medicine.
+u: Also Maturität in official texts. Germany: Abitur. "Die Matura machen" = to take the exam.
+e: Er hat letztes Jahr die Matura gemacht. | He took his school-leaving exam last year.
+e: Mit der Matura kann man an die Uni. | With the Matura you can go to university.
+
+@ die Primarschule | n | Primarschulen | = grundschule | 🏫
+d: primary school
+s: Unsere Tochter geht in die **Primarschule**. | Our daughter goes to primary school.
+u: Usually six years in Switzerland, followed by the Sekundarschule or the Gymnasium.
+e: Die Primarschule ist gleich um die Ecke. | The primary school is just around the corner.
+e: Im Quartier gibt es zwei Primarschulen. | There are two primary schools in the neighbourhood.
+
+@ der Entscheid | n | Entscheide | = entscheidung | ⚖️
+d: decision (often official)
+s: Der **Entscheid** des Gerichts ist gefallen. | The court's decision has been made.
+u: Used far more than Entscheidung in Swiss news and letters from authorities.
+e: Wir warten auf den Entscheid der Bank. | We're waiting for the bank's decision.
+e: Solche Entscheide sind nicht einfach. | Such decisions aren't easy.
+
+@ der Unterbruch | n | Unterbrüche | = unterbrechung | ⏸️
+d: interruption, break
+s: Nach einem kurzen **Unterbruch** geht es weiter. | After a short break we'll continue.
+u: Swiss for Unterbrechung; typical in railway announcements: Unterbruch der Strecke (line closed).
+e: Es gibt einen Unterbruch zwischen Bern und Thun. | The line is closed between Bern and Thun.
+e: Er hat ohne Unterbruch geredet. | He talked without a break.
+
+@ der Untersuch | n | Untersuche | = untersuchung | 🩺
+d: (medical) examination
+s: Der **Untersuch** beim Arzt dauert zwanzig Minuten. | The examination at the doctor's takes twenty minutes.
+u: Swiss short form of Untersuchung, above all for medical check-ups.
+e: Morgen habe ich einen Untersuch im Spital. | I have an examination at the hospital tomorrow.
+e: Die Untersuche haben nichts gezeigt. | The examinations showed nothing.
+
+@ der Beschrieb | n | Beschriebe | = beschreibung | 📝
+d: description
+s: Der **Beschrieb** der Wohnung klingt gut. | The description of the flat sounds good.
+u: Swiss for Beschreibung, for example of a product, a job (Stellenbeschrieb) or a hike.
+e: Lies zuerst den Beschrieb. | Read the description first.
+e: Die Beschriebe sind alle sehr kurz. | The descriptions are all very short.
+
+@ grillieren | v | - | = grillen | 🍖
+d: to barbecue, to grill
+s: Am Wochenende **grillieren** wir im Garten. | We're having a barbecue in the garden at the weekend.
+u: Swiss for grillen; regular, participle grilliert (no ge-).
+e: Auf dem Balkon darf man nicht grillieren. | You aren't allowed to barbecue on the balcony.
+e: Wir haben gestern Würste grilliert. | We grilled sausages yesterday.
+
+@ innert | prep | - | = innerhalb | ⏳
+d: within (a period of time)
+s: Bitte zahlen Sie **innert** 30 Tagen. | Please pay within 30 days.
+u: Preposition with the dative (or genitive), only for time; standard in bills and official letters. "Innert Kürze" = within a short time.
+e: Sie müssen sich innert 14 Tagen anmelden. | You have to register within 14 days.
+e: Innert kurzer Zeit war alles verkauft. | Everything was sold within a short time.
+
+@ allfällig | adj | - | = etwaig, eventuell | ❔
+d: any, possible (that may arise)
+s: Bei **allfälligen** Fragen rufen Sie uns bitte an. | If you have any questions, please call us.
+u: Formal, always before a noun and declined: allfällige Schäden, bei allfälligen Problemen. Germany: etwaig, eventuell.
+e: Allfällige Schäden zahlt die Versicherung. | The insurance pays for any damage.
+e: Melden Sie uns allfällige Fehler. | Report any errors to us.
+
+@ speditiv | adj | - | = zuegig | ⚡
+d: quick and efficient
+s: Die Arbeit geht **speditiv** voran. | The work is progressing quickly.
+u: A compliment in the Swiss working world: fast and without fuss. Unknown in Germany.
+e: Sie arbeitet sehr speditiv. | She works very quickly and efficiently.
+e: Vielen Dank für die speditive Antwort. | Many thanks for the prompt reply.
+
+# Palabras suizas que ya estaban en la lista general: solo se enlazan.
+@@ spital = krankenhaus

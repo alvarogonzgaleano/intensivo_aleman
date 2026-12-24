@@ -1,152 +1,38 @@
 import * as core from './core.js';
+import { Store } from './store.js';
+import { Sync, createClient } from './sync.js';
+import { SUPABASE_URL, SUPABASE_KEY } from './config.js';
 
-const STORAGE_KEY = 'intensivo-aleman-progress-v1';
+const DECK = 'vocabulary';
+const PREFS_KEY = 'gogoethe-prefs';
 const $ = (id) => document.getElementById(id);
-
-let words = [];
-let indexById = new Map();
-let queue = core.newQueue([]);
-let card = null;
-let selected = null;
-
-// ---------- Guardado ----------
-
-function loadQueue() {
-  try {
-    const raw = localStorage.getItem(STORAGE_KEY);
-    if (raw) return JSON.parse(raw);
-  } catch (e) { /* sin almacenamiento: se empieza de cero */ }
-  return null;
-}
-
-function saveQueue() {
-  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(queue)); } catch (e) { /* ignorar */ }
-}
-
-// ---------- Pantalla ----------
-
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) =>
   ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
-function renderHeader() {
-  const today = queue.newWordsByDay[core.dayKey()] || 0;
-  $('new-today').textContent = `Nuevas hoy: ${today}/${core.DAILY_GOAL}`;
-  $('total').textContent = `${core.startedCount(queue)}/${words.length} palabras`;
-  $('goal-fill').style.width = `${Math.min(100, (today / core.DAILY_GOAL) * 100)}%`;
-}
+let words = [];
+let ids = [];
+let byId = new Map();
+let lookup = () => null;
+const store = new Store(localStorage);
+let sync = new Sync(null, store, () => {});
 
-function showCurrent() {
-  selected = null;
-  const id = core.current(queue);
-  const idx = indexById.get(id);
-  card = idx == null ? null : core.makeCard(words[idx], words, idx);
-  render();
-  window.scrollTo(0, 0);
-}
+const deck = () => store.state.decks[DECK];
+const goal = () => store.state.settings.goals[DECK];
 
-function render() {
-  renderHeader();
-  const main = $('main');
-  $('next-bar').hidden = selected == null;
-  if (!card) {
-    main.innerHTML = '<p class="empty">No hay palabras cargadas.</p>';
-    return;
-  }
-  const w = card.word;
-  const answered = selected != null;
-  const right = answered && selected === card.correctIndex;
-
-  const options = card.options.map((s, i) => {
-    const isCorrect = i === card.correctIndex;
-    let cls = 'option';
-    if (answered && isCorrect) cls += ' correct';
-    else if (answered && i === selected) cls += ' wrong';
-    if (!answered) return `<button class="${cls}" data-i="${i}" lang="de">${esc(s)}</button>`;
-    const text = isCorrect
-      ? core.highlightParts(w, s).map((p) => (p.bold
-        ? `<button class="xword" aria-label="Ver cómo se usa ${esc(w.word)}">${esc(p.text)}</button>`
-        : esc(p.text))).join('')
-      : esc(s);
-    return `<div class="${cls}" lang="de">${text}</div>`;
-  }).join('');
-
-  let reveal = '';
-  if (answered) {
-    const i = core.streakOf(queue, w.id);
-    const hint = right
-      ? `Aciertos seguidos: ${i}. Volverá dentro de ${core.hitPosition(i) - 1} tarjetas.`
-      : `Volverá después de ${core.MISS_POSITION - 1} tarjeta.`;
-    reveal = `
-      <section class="reveal">
-        <div class="reveal-head">
-          <span class="${right ? 'ok' : 'bad'}">${right ? '✔︎' : '✘'}</span>
-          <span class="word" lang="de">${esc(core.displayWord(w))}</span>
-          ${w.plural ? `<span class="plural" lang="de">pl. ${esc(w.plural)}</span>` : ''}
-          <button class="speak" id="speak" aria-label="Escuchar la frase">🔊</button>
-        </div>
-        ${(w.translations_en || []).slice(0, 2).map((t) => `<p class="translation">“${esc(t)}”</p>`).join('')}
-        <p class="hint">${hint}</p>
-        <p class="hint">Pulsa la palabra en negrita para ver cómo se usa.</p>
-      </section>`;
-  }
-
-  main.innerHTML = `
-    <section class="prompt">
-      <div class="emoji" aria-hidden="true">${esc(w.emoji || '🗂️')}</div>
-      <div class="definition" lang="en">${esc(w.definition_en)}</div>
-      ${w.theme ? `<div class="theme">${esc(w.theme)}</div>` : ''}
-    </section>
-    <section class="options">${options}</section>
-    ${reveal}`;
-  main.querySelectorAll('.option').forEach((b) =>
-    b.addEventListener('click', () => select(Number(b.dataset.i))));
-  $('speak')?.addEventListener('click', () => speak(w.sentence_de));
-  main.querySelectorAll('.xword').forEach((b) => b.addEventListener('click', () => openUsage(w)));
-}
-
-// ---------- Pantalla de uso ----------
-
-function openUsage(w) {
-  const info = core.usageInfo(w, words);
-  const bold = (parts) => parts.map((p) => (p.bold ? `<b>${esc(p.text)}</b>` : esc(p.text))).join('');
-  const meta = [w.pos, w.plural ? `plural: ${w.plural}` : '', w.theme].filter(Boolean).map(esc).join(' · ');
-  $('usage-body').innerHTML = `
-    <h2 lang="de">${esc(w.emoji ? w.emoji + ' ' : '')}${esc(core.displayWord(w))}</h2>
-    ${meta ? `<p class="usage-meta">${meta}</p>` : ''}
-    <p class="usage-def">${esc(w.definition_en)}</p>
-    ${info.usage ? `<h3>How to use it</h3><p>${esc(info.usage)}</p>` : ''}
-    <h3>Examples</h3>
-    <ul class="usage-examples">${info.examples.map((e) => `
-      <li><span lang="de">${bold(e.parts)}</span>
-        <button class="speak-ex" data-de="${esc(e.de)}" aria-label="Listen">🔊</button>
-        ${e.en ? `<br><span class="usage-en">${esc(e.en)}</span>` : ''}</li>`).join('')}
-    </ul>
-    ${info.family.length ? `<h3>Same family (root “${esc(w.root)}”)</h3>
-      <ul class="usage-family">${info.family.map((f) =>
-        `<li><b lang="de">${esc(core.displayWord(f))}</b> — ${esc(f.definition_en)}</li>`).join('')}</ul>` : ''}`;
-  $('usage-body').querySelectorAll('.speak-ex').forEach((b) =>
-    b.addEventListener('click', () => speak(b.dataset.de)));
-  $('usage').showModal();
-  $('usage-body').scrollTop = 0;
-}
-
-function select(i) {
-  if (!card || selected != null) return;
-  selected = i;
-  core.answer(queue, i === card.correctIndex);
-  saveQueue();
-  render();
-  speak(card.word.sentence_de);
-  $('next').focus({ preventScroll: true });
-  document.querySelector('.reveal')?.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+// Preferencias de este aparato. Escribir va activado donde hay teclado y ratón.
+const prefs = { audio: true, write: matchMedia('(hover: hover) and (pointer: fine)').matches };
+try { Object.assign(prefs, JSON.parse(localStorage.getItem(PREFS_KEY))); } catch { /* valores de fábrica */ }
+function setPref(key, value) {
+  prefs[key] = value;
+  try { localStorage.setItem(PREFS_KEY, JSON.stringify(prefs)); } catch { /* dura hasta cerrar */ }
 }
 
 // ---------- Voz ----------
 
 let germanVoice = null;
 function pickVoice() {
-  const voices = window.speechSynthesis?.getVoices() || [];
-  germanVoice = voices.find((v) => v.lang === 'de-DE') || voices.find((v) => v.lang?.startsWith('de')) || null;
+  const voices = speechSynthesis.getVoices();
+  germanVoice = voices.find((v) => v.lang.replace('_', '-') === 'de-DE') || voices.find((v) => v.lang.startsWith('de'));
 }
 if ('speechSynthesis' in window) {
   pickVoice();
@@ -162,85 +48,414 @@ function speak(text) {
   speechSynthesis.speak(u);
 }
 
-// ---------- Progreso ----------
+// ---------- Textos ----------
 
-function openStats() {
-  const today = core.dayKey();
-  const rows = [
-    ['Palabras nuevas hoy', `${queue.newWordsByDay[today] || 0} de ${core.DAILY_GOAL}`],
-    ['Respuestas hoy', queue.answersByDay[today] || 0],
-    ['Palabras en la lista', words.length],
-    ['Palabras empezadas', core.startedCount(queue)],
-    ['Con 3+ aciertos seguidos', core.countStreakAtLeast(queue, 3)],
-    ['Con 5+ aciertos seguidos', core.countStreakAtLeast(queue, 5)],
-  ];
-  $('stats-list').innerHTML = rows.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('');
-  $('stats').showModal();
+const SPEAKER = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h4l5 4V6L8 10zM16.5 9a4 4 0 010 6M19 6.5a8 8 0 010 11"/></svg>';
+const speakButton = (text) => `<button class="icon-btn speak" data-speak="${esc(text)}" aria-label="Escuchar">${SPEAKER}</button>`;
+
+/** Frase alemana con sus palabras pulsables (span y no button, que se separaría del punto al partir la línea). */
+function german(sentence, word = null) {
+  return core.textParts(sentence, lookup, word).map(({ text, id, bold }) => (id
+    ? `<span role="button" tabindex="0" class="w${bold ? ' x' : ''}" data-word="${esc(id)}">${esc(text)}</span>`
+    : esc(text))).join('');
 }
 
-function exportProgress() {
-  const blob = new Blob([JSON.stringify(queue)], { type: 'application/json' });
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(blob);
-  a.download = `intensivo-progreso-${core.dayKey()}.json`;
-  document.body.appendChild(a);
-  a.click();
-  a.remove();
-  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+document.addEventListener('click', (e) => {
+  const speaker = e.target.closest('[data-speak]');
+  if (speaker) speak(speaker.dataset.speak);
+  const w = e.target.closest('[data-word]');
+  if (w) openWord(w.dataset.word);
+  if (e.target.closest('[data-close]')) e.target.closest('dialog').close();
+});
+document.addEventListener('keydown', (e) => {
+  if ((e.key === 'Enter' || e.key === ' ') && e.target.matches('span[data-word]')) { e.preventDefault(); e.target.click(); }
+});
+
+// ---------- Tarjeta ----------
+
+// phase: 'choose' (elegir frase) → 'write' (artículo y plural, si toca) → 'done'
+let card = null;
+
+function nextCard() {
+  const index = ids.indexOf(core.nextId(deck(), ids));
+  card = { ...core.makeCard(words[index], words, index), phase: 'choose', selected: null, given: null, checked: null };
+  render();
+  scrollTo(0, 0);
 }
 
-async function importProgress(file) {
-  try {
-    const q = JSON.parse(await file.text());
-    if (!Array.isArray(q.order) || typeof q.progress !== 'object') throw new Error('formato');
-    queue = core.sync({ newWordsByDay: {}, answersByDay: {}, ...q }, words.map((w) => w.id));
-    saveQueue();
-    $('stats').close();
-    showCurrent();
-  } catch (e) {
-    alert('Ese archivo no es una copia válida del progreso.');
+function choose(i) {
+  if (card?.phase !== 'choose') return;
+  card.selected = i;
+  const right = i === card.correctIndex;
+  if (prefs.audio) speak(card.word.sentence_de);
+  if (right && prefs.write && core.nounQuestion(card.word)) {
+    card.phase = 'write';
+    render();
+    $('article').focus();
+    $('noun-form').scrollIntoView({ block: 'nearest' });
+  } else {
+    finish(right);
   }
 }
 
-function resetProgress() {
-  if (!confirm('¿Borrar todo el progreso?')) return;
-  queue = core.newQueue(words.map((w) => w.id));
-  saveQueue();
-  $('stats').close();
-  showCurrent();
+function checkWritten() {
+  card.given = { article: $('article').value, plural: $('plural')?.value ?? '' };
+  card.checked = core.checkNoun(card.word, card.given);
+  finish(card.checked.correct);
 }
+
+function finish(correct) {
+  const { id } = card.word;
+  const before = core.answeredOn(deck(), core.dayKey());
+  card.space = core.answer(deck(), id, correct, store.device);
+  card.correct = correct;
+  card.phase = 'done';
+  card.goalReached = before < goal() && before + 1 >= goal();
+  store.touch(DECK, id, core.dayKey());
+  sync.schedule();
+  render();
+  $('next').focus({ preventScroll: true });
+  $('reveal').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'nearest' });
+}
+
+function renderHeader() {
+  const ready = words.length && goal();
+  $('today').textContent = '';
+  $('goal-bar').style.visibility = ready ? '' : 'hidden';
+  if (!ready) return;
+  const done = core.answeredOn(deck(), core.dayKey());
+  $('today').textContent = `Hoy ${done} de ${goal()}`;
+  $('goal-bar').ariaValueMax = goal();
+  $('goal-bar').ariaValueNow = Math.min(done, goal());
+  $('goal-fill').style.width = `${Math.min(100, (done / goal()) * 100)}%`;
+}
+
+function render() {
+  renderHeader();
+  $('next-bar').hidden = card?.phase !== 'done';
+  if (!goal()) return renderWelcome();
+  if (!card) return nextCard();
+  const { word: w, phase } = card;
+  const options = card.options.map((s, i) => {
+    if (phase === 'choose') {
+      return `<button class="option" data-option="${i}" lang="de"><span class="key">${i + 1}</span><span>${esc(s)}</span></button>`;
+    }
+    const cls = i === card.correctIndex ? ' correct' : i === card.selected ? ' wrong' : '';
+    const text = phase === 'write' ? esc(s) : german(s, i === card.correctIndex ? w : null);
+    return `<div class="option${cls}" lang="de"><span class="key">${i + 1}</span><span>${text}</span></div>`;
+  }).join('');
+  $('main').innerHTML = `
+    <section class="prompt">
+      ${w.emoji ? `<div class="emoji" aria-hidden="true">${esc(w.emoji)}</div>` : ''}
+      <h1 class="definition" lang="en">${esc(w.definition_en)}</h1>
+      <p class="theme">${esc(w.theme)}</p>
+    </section>
+    <section class="options" aria-label="Elige la oración">${options}</section>
+    ${phase === 'write' ? nounForm(w) : phase === 'done' ? reveal(w) : ''}`;
+}
+
+function nounForm(w) {
+  const { plural } = core.nounQuestion(w);
+  const attrs = 'type="text" lang="de" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"';
+  return `
+    <form id="noun-form" class="panel">
+      <p><b lang="de">${esc(w.word)}</b>: escribe el artículo${plural ? ' y el plural' : ''}.</p>
+      <div class="fields">
+        <label class="field short">Artículo<input id="article" ${attrs}></label>
+        ${plural ? `<label class="field">Plural<input id="plural" ${attrs}></label>` : ''}
+      </div>
+      <div class="form-end">
+        ${plural ? `<span class="umlauts">${[...'äöü'].map((c) => `<button type="button" data-char="${c}" tabindex="-1">${c}</button>`).join('')}</span>` : ''}
+        <button class="primary">Comprobar</button>
+      </div>
+    </form>`;
+}
+
+function reveal(w) {
+  const { checked, given } = card;
+  const mistakes = checked && !checked.correct ? [
+    !checked.article && `artículo: <s>${esc(given.article.trim() || '(vacío)')}</s> <b lang="de">${esc(w.article)}</b>`,
+    !checked.plural && `plural: <s>${esc(given.plural.trim() || '(vacío)')}</s> <b lang="de">die ${esc(w.plural)}</b>`,
+  ].filter(Boolean) : [];
+  return `
+    <section id="reveal" class="panel">
+      <div class="reveal-head">
+        <span class="verdict ${card.correct ? 'ok' : 'bad'}">${card.correct ? 'Bien' : 'Fallo'}</span>
+        <button class="w word" lang="de" data-word="${esc(w.id)}">${esc(core.displayWord(w))}</button>
+        ${w.plural && !core.isPluralOnly(w) ? `<span class="plural" lang="de">die ${esc(w.plural)}</span>` : ''}
+        ${speakButton(w.sentence_de)}
+      </div>
+      ${mistakes.length ? `<p class="mistakes">${mistakes.join('<br>')}</p>` : ''}
+      ${w.translations_en.slice(0, 2).map((t) => `<p class="translation" lang="en">${esc(t)}</p>`).join('')}
+      <p class="note">Vuelve en ${card.space === 1 ? '1 tarjeta' : `${card.space} tarjetas`}. Pulsa cualquier palabra alemana para ver su página.</p>
+      ${card.goalReached ? '<p class="goal-done">Meta de hoy cumplida. Puedes seguir si quieres.</p>' : ''}
+      ${store.failed ? '<p class="mistakes">Este navegador no deja guardar el progreso. Guarda una copia en Ajustes.</p>' : ''}
+    </section>`;
+}
+
+function renderWelcome() {
+  card = null;
+  $('main').innerHTML = `
+    <form id="welcome" class="panel welcome">
+      <h1>¿Cuántas tarjetas quieres hacer al día?</h1>
+      <p>Verás una palabra en inglés y elegirás la oración alemana que la contiene. Puedes cambiar la cifra cuando quieras en Ajustes.</p>
+      <div class="presets">${[50, 100, 200].map((n) => `<button type="button" data-goal="${n}">${n}</button>`).join('')}</div>
+      <div class="fields">
+        <label class="field">Otra cifra<input name="goal" type="number" inputmode="numeric" min="1" max="2000" required></label>
+        <button class="primary">Empezar</button>
+      </div>
+      ${sync.status === 'signed-out' ? '<p class="note"><button type="button" class="link" data-login>Ya tengo usuario</button></p>' : ''}
+    </form>`;
+}
+
+function setGoal(n) {
+  if (!Number.isInteger(n) || n < 1 || n > 2000) return false;
+  store.setGoal(DECK, n);
+  sync.schedule(1000);
+  render();
+  return true;
+}
+
+$('main').addEventListener('click', (e) => {
+  const t = e.target.closest('[data-option], [data-goal], [data-char], [data-login]');
+  if (!t) return;
+  if (t.dataset.option) choose(Number(t.dataset.option));
+  if (t.dataset.goal) setGoal(Number(t.dataset.goal));
+  if ('login' in t.dataset) openSettings();
+  if (t.dataset.char) {
+    const input = $('plural');
+    input.focus();
+    input.setRangeText(t.dataset.char, input.selectionStart, input.selectionEnd, 'end');
+  }
+});
+$('main').addEventListener('mousedown', (e) => { if (e.target.closest('[data-char]')) e.preventDefault(); });
+$('main').addEventListener('submit', (e) => {
+  e.preventDefault();
+  if (e.target.id === 'welcome') return setGoal(Number(e.target.goal.value));
+  // Intro en el artículo pasa al plural si aún está vacío.
+  if (document.activeElement === $('article') && $('plural') && !$('plural').value) return $('plural').focus();
+  return checkWritten();
+});
+$('next').addEventListener('click', nextCard);
+document.addEventListener('keydown', (e) => {
+  if (e.repeat || e.ctrlKey || e.metaKey || e.altKey || document.querySelector('dialog[open]')) return;
+  if (card?.phase === 'choose' && ['1', '2', '3'].includes(e.key)) { e.preventDefault(); choose(Number(e.key) - 1); }
+  else if (card?.phase === 'done' && e.key === 'Enter' && !e.target.closest('[data-word], [data-speak]')) { e.preventDefault(); nextCard(); }
+});
+
+// ---------- Página de la palabra ----------
+
+let trail = [];
+
+function openWord(id) {
+  if (!byId.has(id) || trail.at(-1) === id) return;
+  trail.push(id);
+  renderWord();
+  if (!$('word').open) $('word').showModal();
+}
+
+function renderWord() {
+  const w = byId.get(trail.at(-1));
+  const { examples, family } = core.wordPage(w, words);
+  const link = (text) => `<span lang="de">${german(text)}</span>`;
+  const facts = w.pos !== 'noun' ? [] : core.isPluralOnly(w)
+    ? [['Article', `<span lang="de">die</span> (plural only)`]]
+    : [['Article', `<span lang="de">${esc([w.article, ...(w.article_alt || [])].join(' / '))}</span>`],
+      ['Singular', `<span lang="de">${esc(w.word)}</span>`],
+      ['Plural', w.plural ? `<span lang="de">${esc([w.plural, ...(w.plural_alt || [])].join(' / '))}</span>` : 'not used']];
+  if (w.swiss) facts.push(['In Switzerland', w.swiss.map(link).join(', ')]);
+  if (w.swiss_of) facts.push(['In Germany', w.swiss_of.map(link).join(', ')]);
+  $('word-back').style.visibility = trail.length > 1 ? '' : 'hidden';
+  $('word-body').innerHTML = `
+    <h2><span lang="de">${esc(core.displayWord(w))}</span>${w.swiss_of ? '<span class="tag">Swiss</span>' : ''}</h2>
+    <p class="word-def">${esc(w.definition_en)}</p>
+    ${facts.length ? `<dl>${facts.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>` : ''}
+    ${w.usage_en ? `<h3>How to use it</h3><p>${esc(w.usage_en)}</p>` : ''}
+    <h3>Examples</h3>
+    <ul class="examples">${examples.map((e) => `
+      <li><div><span lang="de">${german(e.de, e.de === w.sentence_de ? w : null)}</span><small>${esc(e.en)}</small></div>${speakButton(e.de)}</li>`).join('')}
+    </ul>
+    ${family.length ? `<h3>Same family</h3>
+      <ul class="family">${family.map((f) => `
+        <li><button class="w" lang="de" data-word="${esc(f.id)}">${esc(core.displayWord(f))}</button> <span>${esc(f.definition_en)}</span></li>`).join('')}</ul>` : ''}`;
+  $('word').scrollTop = 0;
+}
+
+$('word-back').addEventListener('click', () => { trail.pop(); renderWord(); });
+$('word').addEventListener('close', () => { trail = []; });
+for (const d of document.querySelectorAll('dialog')) {
+  d.addEventListener('click', (e) => { if (e.target === d) d.close(); }); // pulsar fuera
+}
+
+// ---------- Progreso y ajustes ----------
+
+$('open-stats').addEventListener('click', () => {
+  const today = core.dayKey();
+  const d = deck();
+  const rows = [
+    ['Tarjetas hoy', goal() ? `${core.answeredOn(d, today)} de ${goal()}` : core.answeredOn(d, today)],
+    ['Palabras nuevas hoy', core.newOn(d, today)],
+    ['Días seguidos', core.dayStreak(d)],
+    ['Palabras empezadas', `${core.startedCount(d)} de ${words.length}`],
+    ['Con 3 aciertos seguidos o más', core.countHitsAtLeast(d, 3)],
+    ['Con 5 aciertos seguidos o más', core.countHitsAtLeast(d, 5)],
+    ['Tarjetas en total', core.offsetOf(d)],
+  ];
+  $('stats-list').innerHTML = rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('');
+  $('stats').showModal();
+});
+
+const SYNC_TEXT = {
+  syncing: 'Sincronizando…',
+  ok: 'Progreso sincronizado.',
+  offline: 'Sin conexión. Se sincronizará al recuperarla.',
+  error: 'No se pudo sincronizar. El progreso está guardado en este aparato y se volverá a intentar.',
+};
+
+function renderAccount() {
+  const box = $('account');
+  box.hidden = sync.status === 'off';
+  if (box.hidden) return;
+  if (sync.user) {
+    box.innerHTML = `
+      <h3>Usuario</h3>
+      <p>${esc(sync.user.email)}</p>
+      <p class="note" role="status">${SYNC_TEXT[sync.status] || ''}</p>
+      <div class="buttons"><button data-sync>Sincronizar ahora</button><button data-logout>Salir</button></div>`;
+  } else if (!$('login')) {
+    box.innerHTML = `
+      <h3>Usuario</h3>
+      <form id="login">
+        <label class="field">Correo<input name="email" type="email" autocomplete="username" required></label>
+        <label class="field">Contraseña<input name="password" type="password" autocomplete="current-password" required></label>
+        <p class="mistakes" role="alert"></p>
+        <button>Entrar</button>
+        <p class="note">Tu progreso se guardará también en la nube y lo verás igual en el móvil y en el ordenador. Lo que ya has practicado aquí se conserva.</p>
+      </form>`;
+  }
+}
+
+$('account').addEventListener('click', (e) => {
+  if (e.target.closest('[data-sync]')) sync.sync();
+  if (e.target.closest('[data-logout]')) sync.signOut();
+});
+$('account').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const form = e.target;
+  const alert = form.querySelector('[role=alert]');
+  const button = form.querySelector('button');
+  alert.textContent = '';
+  button.disabled = true;
+  const error = await sync.signIn(form.email.value, form.password.value);
+  button.disabled = false;
+  if (!error) return;
+  alert.textContent = error.code === 'invalid_credentials' ? 'El correo o la contraseña no son correctos.'
+    : error.code === 'email_not_confirmed' ? 'Falta confirmar ese correo en Supabase.'
+      : 'No se pudo entrar. Comprueba la conexión y vuelve a intentarlo.';
+});
+
+function openSettings() {
+  $('goal').value = goal() || '';
+  $('audio').checked = prefs.audio;
+  $('write').checked = prefs.write;
+  $('backup-note').textContent = '';
+  renderAccount();
+  $('settings').showModal();
+}
+$('open-settings').addEventListener('click', openSettings);
+$('goal').addEventListener('change', () => { if (!setGoal(Number($('goal').value))) $('goal').value = goal() || ''; });
+$('audio').addEventListener('change', (e) => {
+  setPref('audio', e.target.checked);
+  if (!e.target.checked && 'speechSynthesis' in window) speechSynthesis.cancel();
+});
+$('write').addEventListener('change', (e) => setPref('write', e.target.checked));
+$('export').addEventListener('click', () => {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([store.exportJson()], { type: 'application/json' }));
+  a.download = `gogoethe-${core.dayKey()}.json`;
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 60_000);
+});
+$('import').addEventListener('change', async (e) => {
+  const file = e.target.files[0];
+  e.target.value = '';
+  if (!file) return;
+  const ok = store.importJson(await file.text());
+  $('backup-note').textContent = ok ? 'Copia cargada y sumada a tu progreso.' : 'Ese archivo no es una copia de GoGoethe.';
+  if (!ok) return;
+  sync.schedule(0);
+  if (card?.phase === 'choose') card = null;
+  render();
+});
+$('reset').addEventListener('click', () => {
+  const everywhere = sync.user ? ' en todos tus aparatos' : '';
+  if (!confirm(`¿Borrar todo el progreso${everywhere}? No se puede deshacer.`)) return;
+  store.reset();
+  sync.schedule(0);
+  $('settings').close();
+  card = null;
+  render();
+});
 
 // ---------- Inicio ----------
 
-async function start() {
-  $('next').addEventListener('click', showCurrent);
-  $('open-stats').addEventListener('click', openStats);
-  $('close-stats').addEventListener('click', () => $('stats').close());
-  $('export').addEventListener('click', exportProgress);
-  $('import').addEventListener('change', (e) => e.target.files[0] && importProgress(e.target.files[0]));
-  $('reset').addEventListener('click', resetProgress);
-  $('close-usage').addEventListener('click', () => $('usage').close());
-  document.addEventListener('keydown', (e) => {
-    if ($('stats').open || $('usage').open) return;
-    if (selected == null && ['1', '2', '3'].includes(e.key)) select(Number(e.key) - 1);
-    else if (selected != null && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); showCurrent(); }
-  });
+/** El progreso ha cambiado por la sincronización: no se toca la tarjeta que se está contestando. */
+let shownOwner = store.owner;
+let shownEpoch = store.state.epoch;
+function onSync() {
+  if (!words.length) return;
+  if (store.owner !== shownOwner || store.state.epoch !== shownEpoch) {
+    shownOwner = store.owner;
+    shownEpoch = store.state.epoch;
+    if (card?.phase !== 'write') card = null;
+  }
+  if (!goal()) { if (card || !$('welcome')) render(); }
+  else if (!card) render();
+  else renderHeader();
+  if ($('settings').open) {
+    renderAccount();
+    if (document.activeElement !== $('goal')) $('goal').value = goal() || '';
+  }
+}
 
+async function start() {
   try {
-    const res = await fetch('words.json', { cache: 'no-cache' });
-    words = core.decodeDeck(await res.json());
+    const [list, forms] = await Promise.all(['words.json', 'forms.json'].map(async (url) => {
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(`${url}: ${res.status}`);
+      return res.json();
+    }));
+    words = core.decodeDeck(list);
+    lookup = core.formIndex(words, forms);
   } catch (e) {
-    $('main').innerHTML = '<p class="empty">No se pudo cargar la lista de palabras.</p>';
+    console.error(e);
+    $('main').innerHTML = '<p class="empty">No se pudo cargar la lista de palabras. Comprueba la conexión y vuelve a abrir la app.</p>';
     return;
   }
-  indexById = new Map(words.map((w, i) => [w.id, i]));
-  const saved = loadQueue();
-  queue = saved ? core.sync(saved, words.map((w) => w.id)) : core.newQueue(words.map((w) => w.id));
-  saveQueue();
-  showCurrent();
+  ids = words.map((w) => w.id);
+  byId = new Map(words.map((w) => [w.id, w]));
+  render();
+
+  try {
+    sync = new Sync(await createClient(SUPABASE_URL, SUPABASE_KEY), store, onSync);
+    await sync.start();
+  } catch (e) {
+    console.error('Supabase:', e);
+  }
+  if ($('welcome')) render();
 }
 
-if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('sw.js').catch(() => {});
-}
+addEventListener('storage', (e) => {
+  if (e.key && store.reloadFromOtherTab(e.key)) onSync();
+});
+addEventListener('online', () => sync.sync());
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible') renderHeader();
+  sync.sync();
+});
+
+navigator.storage?.persist?.().catch(() => {});
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 start();

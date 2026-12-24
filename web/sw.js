@@ -1,32 +1,31 @@
-// Permite usar la app sin conexión. La lista de palabras se pide primero a la red
-// (para recibir ampliaciones) y, si no hay conexión, se usa la copia guardada.
-const CACHE = 'intensivo-v1';
-const SHELL = ['./', 'index.html', 'style.css', 'app.js', 'core.js', 'manifest.webmanifest',
-  'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png', 'words.json'];
+// Permite usar la app sin conexión. Cada publicación tiene su propia caché completa (build.sh pone la
+// versión), así que la app abre al instante y nunca mezcla archivos de dos versiones. La versión nueva
+// se descarga en segundo plano y se ve la siguiente vez que se abre.
+const PREFIX = 'gogoethe-';
+const CACHE = `${PREFIX}dev`;
+const FILES = ['./', 'style.css', 'app.js', 'core.js', 'store.js', 'sync.js', 'config.js',
+  'vendor/supabase-2.121.0.js', 'words.json', 'forms.json', 'manifest.webmanifest',
+  'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE)
+    .then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' }))))
+    .then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (e) => {
+  // «intensivo-» es la caché de la versión anterior de la app.
+  const old = (k) => k !== CACHE && (k.startsWith(PREFIX) || k.startsWith('intensivo-'));
   e.waitUntil(caches.keys()
-    .then((keys) => Promise.all(keys.filter((k) => k !== CACHE).map((k) => caches.delete(k))))
+    .then((keys) => Promise.all(keys.filter(old).map((k) => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 
 self.addEventListener('fetch', (e) => {
-  if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
-  // Red primero (contenido actualizado), caché si no hay conexión.
-  e.respondWith(
-    fetch(e.request)
-      .then((res) => {
-        if (res.ok) {
-          const copy = res.clone();
-          caches.open(CACHE).then((c) => c.put(e.request, copy));
-        }
-        return res;
-      })
-      .catch(() => caches.match(e.request, { ignoreSearch: true })
-        .then((r) => r || caches.match('index.html')))
-  );
+  const url = new URL(e.request.url);
+  if (e.request.method !== 'GET' || url.origin !== location.origin) return;
+  const wanted = e.request.mode === 'navigate' ? './' : e.request;
+  e.respondWith(caches.open(CACHE)
+    .then((c) => c.match(wanted, { ignoreSearch: true }))
+    .then((hit) => hit || fetch(e.request)));
 });

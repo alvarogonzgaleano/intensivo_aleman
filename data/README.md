@@ -32,6 +32,10 @@ Objetivo: **10.000+ palabras en 8 semanas** (56 días, unas 179 palabras al día
 | `day` | `3` | día de estudio (1–56) |
 | `family_rank` | `120` | orden de la familia |
 | `usage_en` | `"Neuter noun ... Zu Hause = at home."` | opcional: 2–4 frases en inglés sobre cómo se usa (caso, preposición, separable, registro, falsos amigos). Sólo aparece en las palabras que ya tienen notas |
+| `plural_alt`, `article_alt` | `["Billetts"]` | opcional: otras formas válidas, que se aceptan al escribir |
+| `region` | `"ch"` | opcional: palabra propia del alemán estándar de Suiza |
+| `swiss` | `["das Velo"]` | opcional, en la palabra general: cómo se dice en Suiza |
+| `swiss_of` | `["das Fahrrad"]` | opcional, en la palabra suiza: su equivalente |
 | `examples` | `[{"de": "...", "en": "..."}]` | opcional: 2–3 ejemplos cortos distintos de `sentence_de` |
 
 Las frases distractoras V y W no se guardan: la app las toma de otras tarjetas (mejor del mismo tema y de **otra** raíz) comprobando que no contienen X.
@@ -50,7 +54,12 @@ Después se regeneran los JSON/CSV:
 
 ```
 python3 tools/build.py --write
+pip install simplemma && python3 tools/build_forms.py   # data/forms.json
 ```
+
+* `data/swiss.txt`: vocabulario suizo. Cada palabra se coloca detrás de su equivalente, en su misma familia.
+* `data/plurals.txt`: plurales corregidos a mano, para homógrafos de distinto género (*die Leiter, Leitern*).
+* `data/forms.json` (generado): a qué palabra pertenece cada forma flexionada de las frases (*ging → gehen*).
 
 El script valida artículos (contra Wiktionary), marcas `**…**`, temas y duplicados.
 

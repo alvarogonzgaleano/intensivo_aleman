@@ -4,6 +4,7 @@
 ranks.tsv   : German lemmas ordered by frequency. Word forms from `wordfreq`
               (top 80k German forms) are lemmatised with `simplemma` and their
               frequencies summed.
+plurals_alt.tsv : gender, noun lemma and every plural, for nouns with more than one valid plural.
 plurals.tsv : noun lemma, grammatical gender (m/f/n) and nominative plural from
               the `german-nouns` dataset (extracted from German Wiktionary).
 
@@ -15,8 +16,10 @@ import collections, csv, os, re, sys
 import simplemma, wordfreq
 
 CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "cache")
+GENUS_COLUMNS = ["genus"] + [f"genus {i}" for i in range(1, 5)]
+PLURAL_COLUMNS = ["nominativ plural", "nominativ plural*"] + [f"nominativ plural {i}" for i in range(1, 5)]
 csv.field_size_limit(10 ** 9)
-nouns = {}
+nouns, alternatives = {}, {}
 with open(sys.argv[1], encoding="utf-8") as fh:
     for row in csv.DictReader(fh):
         lemma, pos = row["lemma"], row["pos"]
@@ -27,6 +30,14 @@ with open(sys.argv[1], encoding="utf-8") as fh:
         genus = row["genus"] or row["genus 1"]
         plural = row["nominativ plural"] or row["nominativ plural 1"] or ""
         nouns.setdefault(lemma, (genus, plural))
+        forms = [row[c] for c in PLURAL_COLUMNS if row[c]]
+        for g in {row[c] for c in GENUS_COLUMNS} & {"m", "f", "n"}:
+            known = alternatives.setdefault((g, lemma), [])
+            known += [f for f in dict.fromkeys(forms) if f not in known]
+with open(os.path.join(CACHE, "plurals_alt.tsv"), "w", encoding="utf-8") as fh:
+    for (g, lemma), forms in sorted(alternatives.items()):
+        if len(forms) > 1:
+            fh.write(f"{g}\t{lemma}\t{'/'.join(forms)}\n")
 with open(os.path.join(CACHE, "plurals.tsv"), "w", encoding="utf-8") as fh:
     for k, (g, p) in sorted(nouns.items()):
         fh.write(f"{k}\t{g}\t{p}\n")
