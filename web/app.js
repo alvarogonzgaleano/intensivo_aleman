@@ -30,25 +30,67 @@ function setPref(key, value) {
   try { localStorage.setItem(PREFS_KEY, JSON.stringify(prefs)); } catch { /* dura hasta cerrar */ }
 }
 
-// ---------- Voz ----------
+// ---------- Audio ----------
+//
+// Las oraciones y los ejemplos están grabados. Sin conexión, o si falta una grabación, lee la voz alemana del
+// aparato, si tiene (en Linux los navegadores no suelen traerla).
 
-let germanVoice = null;
-function pickVoice() {
-  const voices = speechSynthesis.getVoices();
-  germanVoice = voices.find((v) => v.lang.replace('_', '-') === 'de-DE') || voices.find((v) => v.lang.startsWith('de'));
+const player = new Audio();
+let recordings = new Set();
+const recorded = (text) => recordings.has(core.audioKey(text));
+let speaking = 0;
+
+const voices = () => ('speechSynthesis' in window ? speechSynthesis.getVoices() : []);
+voices(); // algunos navegadores solo cargan la lista al pedirla
+
+/** Deja la grabación descargándose para que suene al instante. */
+function preload(text) {
+  if (!recorded(text)) return;
+  const src = core.audioFile(text);
+  if (player.getAttribute('src') !== src) player.src = src;
 }
-if ('speechSynthesis' in window) {
-  pickVoice();
-  speechSynthesis.addEventListener?.('voiceschanged', pickVoice);
+
+function silence() {
+  speaking += 1;
+  player.pause();
+  if ('speechSynthesis' in window) speechSynthesis.cancel();
 }
+
 function speak(text) {
-  if (!('speechSynthesis' in window)) return;
-  speechSynthesis.cancel();
+  silence();
+  audioProblem('');
+  if (!recorded(text)) return speakWithDevice(text);
+  const turn = speaking;
+  preload(text);
+  player.currentTime = 0;
+  return player.play().catch((e) => {
+    if (turn !== speaking) return; // ya suena otra cosa
+    if (e.name === 'NotAllowedError') audioProblem('El navegador ha bloqueado el sonido. Pulsa el altavoz.');
+    else speakWithDevice(text);
+  });
+}
+
+function speakWithDevice(text) {
+  const voice = voices().find((v) => v.lang.replace('_', '-') === 'de-DE') || voices().find((v) => v.lang.startsWith('de'));
+  const failed = () => audioProblem(navigator.onLine
+    ? 'Este navegador no tiene voz alemana para leer este texto.' : 'Sin conexión no se puede oír este texto.');
+  if (!voice) return failed();
+  const turn = speaking;
   const u = new SpeechSynthesisUtterance(text);
-  u.lang = 'de-DE';
-  if (germanVoice) u.voice = germanVoice;
+  u.lang = voice.lang;
+  u.voice = voice;
   u.rate = 0.9;
-  speechSynthesis.speak(u);
+  u.onerror = (e) => { if (turn === speaking && !['interrupted', 'canceled'].includes(e.error)) failed(); };
+  // Chrome puede callarse si se habla justo después de cancelar.
+  setTimeout(() => { if (turn === speaking) speechSynthesis.speak(u); }, 60);
+  return undefined;
+}
+
+function audioProblem(text) {
+  $('audio-note').textContent = text;
+  $('audio-note').hidden = !text;
+  // Dentro de un diálogo abierto, para que no quede tapado por él.
+  (document.querySelector('dialog[open]') || document.body).append($('audio-note'));
 }
 
 // ---------- Textos ----------
@@ -82,6 +124,9 @@ let card = null;
 function nextCard() {
   const index = ids.indexOf(core.nextId(deck(), ids));
   card = { ...core.makeCard(words[index], words, index), phase: 'choose', selected: null, given: null, checked: null };
+  silence();
+  audioProblem('');
+  if (prefs.audio) preload(card.word.sentence_de);
   render();
   scrollTo(0, 0);
 }
@@ -295,22 +340,58 @@ for (const d of document.querySelectorAll('dialog')) {
 
 // ---------- Progreso y ajustes ----------
 
+const number = (n) => n.toLocaleString('es', { useGrouping: 'always' });
+const list = (rows) => `<dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join('')}</dl>`;
+
+function dayName(date, back) {
+  if (back < 2) return back ? 'Ayer' : 'Hoy';
+  const name = date.toLocaleDateString('es', { weekday: 'long' });
+  return name[0].toUpperCase() + name.slice(1);
+}
+
 $('open-stats').addEventListener('click', () => {
-  const today = core.dayKey();
-  const d = deck();
-  const rows = [
-    ['Tarjetas hoy', goal() ? `${core.answeredOn(d, today)} de ${goal()}` : core.answeredOn(d, today)],
-    ['Palabras nuevas hoy', core.newOn(d, today)],
-    ['Días seguidos', core.dayStreak(d)],
-    ['Palabras empezadas', `${core.startedCount(d)} de ${words.length}`],
-    ['Con 3 aciertos seguidos o más', core.countHitsAtLeast(d, 3)],
-    ['Con 5 aciertos seguidos o más', core.countHitsAtLeast(d, 5)],
-    ['Tarjetas en total', core.answeredTotal(d)],
-    ...verbs.stats(),
-    ...topics.stats(),
-  ];
-  $('stats-list').innerHTML = rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('');
+  const s = core.stats(deck(), words.length);
+  const percent = (part, total) => `${(part / total * 100).toLocaleString('es', { maximumFractionDigits: s.seen < 100 ? 2 : 1 })} %`;
+  $('stats-body').innerHTML = `
+    <section>
+      <h3>Vocabulary hoy</h3>
+      ${list([
+    ['Tarjetas', goal() ? `${number(s.today.answers)} de ${number(goal())}` : number(s.today.answers)],
+    ['Palabras nuevas', number(s.today.fresh)],
+    ['Repasos', number(s.today.answers - s.today.fresh)],
+  ])}
+    </section>
+    <section>
+      <h3>Todas las palabras</h3>
+      <p class="seen"><b>${number(s.seen)}</b> vistas de ${number(s.total)} <span>${percent(s.seen, s.total)}</span></p>
+      <div class="bar"><div class="bar-fill" style="width:${s.seen / s.total * 100}%"></div></div>
+      ${list([
+    ['Sin ver', number(s.total - s.seen)],
+    ['3 aciertos seguidos o más', number(core.countHitsAtLeast(deck(), 3))],
+    ['5 aciertos seguidos o más', number(core.countHitsAtLeast(deck(), 5))],
+  ])}
+    </section>
+    <section>
+      <h3>Últimos 7 días</h3>
+      <table>
+        <thead><tr><th scope="col">Día</th><th scope="col">Tarjetas</th><th scope="col">Nuevas</th></tr></thead>
+        <tbody>${s.week.map((d, i) => `<tr><th scope="row">${dayName(d.date, i)}</th><td>${number(d.answers)}</td><td>${number(d.fresh)}</td></tr>`).join('')}</tbody>
+      </table>
+    </section>
+    <section>
+      <h3>Desde el principio</h3>
+      ${list([
+    ['Días seguidos', number(core.dayStreak(deck()))],
+    ['Tarjetas', number(s.answers)],
+    ['Aciertos', s.reviews ? percent(s.right, s.reviews) : '–'],
+  ])}
+    </section>
+    <section>
+      <h3>Otras modalidades</h3>
+      ${list([...verbs.stats(), ...topics.stats()])}
+    </section>`;
   $('stats').showModal();
+  $('stats').scrollTop = 0;
 });
 
 const SYNC_TEXT = {
@@ -378,7 +459,7 @@ $('verbs-goal').addEventListener('change', () => {
 });
 $('audio').addEventListener('change', (e) => {
   setPref('audio', e.target.checked);
-  if (!e.target.checked && 'speechSynthesis' in window) speechSynthesis.cancel();
+  if (!e.target.checked) silence();
 });
 $('write').addEventListener('change', (e) => setPref('write', e.target.checked));
 $('export').addEventListener('click', () => {
@@ -422,7 +503,7 @@ const topics = createTopics($('topics'), store, {
   saved(name, id, day) { store.touch(name, id, day); sync.schedule(); },
 });
 const verbs = createVerbs($('verbs'), store, {
-  esc, german, speakButton, speak, audioOn: () => prefs.audio, word: (id) => byId.get(id),
+  esc, german, speakButton, speak, preload, silence, audioOn: () => prefs.audio, word: (id) => byId.get(id),
   saved(name, id, day) { store.touch(name, id, day); sync.schedule(); },
   changed() { sync.schedule(1000); renderHeader(); },
   header: renderHeader, login: openSettings, signedOut: () => sync.status === 'signed-out',
@@ -441,7 +522,8 @@ function showMode() {
   for (const a of $('modes').children) {
     if (a.hash === `#${current}`) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   }
-  if ('speechSynthesis' in window) speechSynthesis.cancel();
+  silence();
+  audioProblem('');
   if (!words.length) return;
   render();
   if (current !== 'vocabulary') MODES[current].open();
@@ -488,7 +570,7 @@ async function loadTopics() {
 
 async function start() {
   try {
-    const [list, forms] = await Promise.all(['words.json', 'forms.json'].map(async (url) => {
+    const [list, forms, audio] = await Promise.all(['words.json', 'forms.json', 'audio.json'].map(async (url) => {
       const res = await fetch(url);
       if (!res.ok) throw new Error(`${url}: ${res.status}`);
       return res.json();
@@ -496,6 +578,7 @@ async function start() {
     words = core.decodeDeck(list);
     wordForms = forms;
     lookup = core.formIndex(words, forms);
+    recordings = new Set(audio);
   } catch (e) {
     console.error(e);
     $('main').innerHTML = '<p class="empty">No se pudo cargar la lista de palabras. Comprueba la conexión y vuelve a abrir la app.</p>';

@@ -19,8 +19,8 @@
   <header class="top">
     <div class="top-row">
       <span class="brand">GoGoethe</span>
-      <span id="today" class="today"></span>
-      <button id="open-stats" class="icon-btn" aria-label="Progreso">
+      <button id="open-stats" class="today" aria-label="Progreso">
+        <span id="today"></span>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg>
       </button>
       <button id="open-settings" class="icon-btn" aria-label="Ajustes">
@@ -44,7 +44,7 @@
 
   <dialog id="stats" aria-labelledby="stats-title">
     <h2 id="stats-title">Progreso</h2>
-    <dl id="stats-list"></dl>
+    <div id="stats-body"></div>
     <button class="primary" data-close>Cerrar</button>
   </dialog>
 
@@ -86,6 +86,8 @@
     </div>
     <div id="word-body"></div>
   </dialog>
+
+  <p id="audio-note" role="status" hidden></p>
 
   <script type="module" src="app.js"></script>
 </body>
