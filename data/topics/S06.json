@@ -1,0 +1,190 @@
+{
+ "id": "S06",
+ "part": "syntax",
+ "block": "Das Verb und seine Ergänzungen",
+ "title": "Verben mit Akkusativ",
+ "level": "A1",
+ "rule": "Viele Verben brauchen ein Subjekt im Nominativ und ein Objekt im Akkusativ: haben, kaufen, sehen, essen, brauchen. Nur maskuline Wörter ändern im Akkusativ den Artikel: der wird den, ein wird einen, kein wird keinen. Feminin, Neutrum und Plural bleiben gleich.",
+ "table": {
+  "head": ["", "maskulin", "feminin", "neutrum", "Plural"],
+  "rows": [
+   ["Nominativ", "der / ein Tisch", "die / eine Lampe", "das / ein Bett", "die Stühle"],
+   ["Akkusativ", "den / einen Tisch", "die / eine Lampe", "das / ein Bett", "die Stühle"]
+  ]
+ },
+ "examples": ["Ich kaufe einen Tisch.", "Sie sieht den Mann.", "Wir haben keine Milch.", "Es gibt hier einen Bahnhof."],
+ "achtung": [
+  {
+   "wrong": "Das ist einen Hund.",
+   "right": "Das ist ein Hund.",
+   "note": "Nach «sein» steht der Nominativ, nicht der Akkusativ."
+  },
+  {
+   "wrong": "Ich sehe an den Mann.",
+   "right": "Ich sehe den Mann.",
+   "note": "Auch bei Personen steht das Objekt ohne Präposition."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Ich brauche ein Stift.", "Ich brauche einen Stift.", "Ich brauche eine Tasche."],
+   "wrong": 0,
+   "correction": "Ich brauche einen Stift.",
+   "note": "Der Stift ist maskulin: ein wird einen."
+  },
+  {
+   "type": "wrong",
+   "options": ["Das ist mein Bruder.", "Das ist meinen Bruder.", "Ich sehe meinen Bruder."],
+   "wrong": 1,
+   "correction": "Das ist mein Bruder.",
+   "note": "Nach «sein» steht der Nominativ."
+  },
+  {
+   "type": "wrong",
+   "options": ["Ich kenne dich.", "Kennst du mich?", "Er kennt ich."],
+   "wrong": 2,
+   "correction": "Er kennt mich.",
+   "note": "Der Akkusativ von «ich» ist «mich»."
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "Subjekt",
+     "items": ["Der Koch schneidet den Käse: der Koch", "Den Hund ruft das Kind: das Kind"]
+    },
+    {
+     "name": "Akkusativobjekt",
+     "items": ["Der Koch schneidet den Käse: den Käse", "Den Hund ruft das Kind: den Hund"]
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["ich", "mich"],
+    ["du", "dich"],
+    ["er", "ihn"],
+    ["wir", "uns"],
+    ["ihr", "euch"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Ich nehme ___ Salat.",
+   "answers": [
+    ["den"]
+   ],
+   "options": ["der", "den", "das"]
+  },
+  {
+   "type": "gap",
+   "text": "Haben Sie ___ Zimmer frei?",
+   "answers": [
+    ["ein"]
+   ],
+   "options": ["ein", "einen", "eine"]
+  },
+  {
+   "type": "gap",
+   "text": "Wir haben ___ Garten.",
+   "answers": [
+    ["keinen"]
+   ],
+   "options": ["kein", "keine", "keinen"]
+  },
+  {
+   "type": "gap",
+   "text": "Es gibt hier ___ Supermarkt.",
+   "answers": [
+    ["einen"]
+   ],
+   "options": ["ein", "einen", "eine"]
+  },
+  {
+   "type": "gap",
+   "text": "Wo ist der Schlüssel? – Ich sehe ___ nicht.",
+   "answers": [
+    ["ihn"]
+   ],
+   "options": ["er", "ihn", "es"]
+  },
+  {
+   "type": "gap",
+   "text": "Meine Nachbarin ist nett. Kennst du ___?",
+   "answers": [
+    ["sie"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Mein Sohn ___ einen Apfel.",
+   "verb": "essen",
+   "tense": "Präsens",
+   "answers": [
+    ["isst"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "___ du den Mann dort?",
+   "verb": "sehen",
+   "tense": "Präsens",
+   "answers": [
+    ["Siehst"]
+   ]
+  },
+  {
+   "type": "order",
+   "words": ["möchte", "einen Kaffee", "ich"],
+   "end": ".",
+   "answers": ["Ich möchte einen Kaffee.", "Einen Kaffee möchte ich."]
+  },
+  {
+   "type": "order",
+   "words": ["nimmt", "den Zug", "heute", "sie"],
+   "end": ".",
+   "answers": ["Sie nimmt heute den Zug.", "Heute nimmt sie den Zug.", "Den Zug nimmt sie heute.", "Sie nimmt den Zug heute."]
+  },
+  {
+   "type": "order",
+   "words": ["hat", "einen Bruder", "deine Freundin"],
+   "end": "?",
+   "answers": ["Hat deine Freundin einen Bruder?"]
+  },
+  {
+   "type": "transform",
+   "text": "Das ist ein Stuhl.",
+   "task": "Beginne mit «Ich kaufe».",
+   "answers": ["Ich kaufe einen Stuhl."]
+  },
+  {
+   "type": "transform",
+   "text": "Ich habe einen Hund.",
+   "task": "Verneine mit «kein».",
+   "answers": ["Ich habe keinen Hund."]
+  },
+  {
+   "type": "transform",
+   "text": "Ich besuche den Lehrer.",
+   "task": "Ersetze «den Lehrer» durch ein Pronomen.",
+   "answers": ["Ich besuche ihn."]
+  },
+  {
+   "type": "translate",
+   "en": "I need a doctor.",
+   "answers": ["Ich brauche einen Arzt.", "Ich brauche eine Ärztin."]
+  },
+  {
+   "type": "translate",
+   "en": "We don't have a car.",
+   "answers": ["Wir haben kein Auto.", "Wir haben keinen Wagen."]
+  },
+  {
+   "type": "translate",
+   "en": "Is there a train station here?",
+   "answers": ["Gibt es hier einen Bahnhof?", "Gibt es einen Bahnhof hier?", "Ist hier ein Bahnhof?"]
+  }
+ ]
+}

@@ -1,0 +1,193 @@
+{
+ "id": "S02",
+ "part": "syntax",
+ "block": "Der einfache Satz",
+ "title": "Fragen stellen",
+ "level": "A1",
+ "rule": "In der W-Frage steht das Fragewort auf Position 1 und das Verb auf Position 2. In der Ja/Nein-Frage steht das Verb auf Position 1. Danach kommt in beiden Fragen das Subjekt, wenn das Fragewort nicht selbst das Subjekt ist. Auf eine Frage mit «nicht» oder «kein» antwortet man mit «doch», wenn man «ja» meint.",
+ "table": {
+  "head": ["Position 1", "Verb", "Rest"],
+  "rows": [
+   ["Wo", "wohnst", "du?"],
+   ["Wann", "kommt", "der Zug?"],
+   ["—", "Wohnst", "du in Basel?"],
+   ["—", "Hast", "du kein Auto?"]
+  ]
+ },
+ "examples": ["Wie heißen Sie?", "Wer spricht hier Italienisch?", "Kommst du mit ins Kino?", "Hast du keinen Hunger? – Doch, sehr!"],
+ "achtung": [
+  {
+   "wrong": "Wo du wohnst?",
+   "right": "Wo wohnst du?",
+   "note": "Nach dem Fragewort kommt sofort das Verb."
+  },
+  {
+   "wrong": "Hast du keine Zeit? – Ja, ich habe Zeit.",
+   "right": "Hast du keine Zeit? – Doch, ich habe Zeit.",
+   "note": "Nach einer Frage mit «kein» oder «nicht» sagt man «doch», nicht «ja»."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Wo wohnst du?", "Wo du wohnst?", "Wohnst du hier?"],
+   "wrong": 1,
+   "correction": "Wo wohnst du?",
+   "note": "Nach dem Fragewort steht das Verb."
+  },
+  {
+   "type": "wrong",
+   "options": ["Sprechen Sie Deutsch?", "Was sprechen Sie?", "Tun Sie sprechen Deutsch?"],
+   "wrong": 2,
+   "correction": "Sprechen Sie Deutsch?",
+   "note": "Man braucht kein zweites Verb wie «do» im Englischen."
+  },
+  {
+   "type": "wrong",
+   "options": ["Kommst du nicht mit? – Doch, gern.", "Kommst du mit? – Ja, gern.", "Kommst du nicht mit? – Ja, gern."],
+   "wrong": 2,
+   "correction": "Kommst du nicht mit? – Doch, gern.",
+   "note": "Nach «nicht» antwortet man mit «doch»."
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Wo wohnst du?", "In Winterthur."],
+    ["Wann beginnt der Film?", "Um halb neun."],
+    ["Wer ist das?", "Meine Lehrerin."],
+    ["Wie viel kostet das?", "Fünf Franken."],
+    ["Woher kommst du?", "Aus Spanien."]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "W-Frage",
+     "items": ["Was machst du?", "Wohin fährt der Bus?", "Warum lachst du?"]
+    },
+    {
+     "name": "Ja/Nein-Frage",
+     "items": ["Lachst du?", "Fährt der Bus nach Bern?", "Hast du Zeit?"]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "___ gehst du? – Zum Bahnhof.",
+   "answers": [
+    ["Wohin"]
+   ],
+   "options": ["Wo", "Wohin", "Woher"]
+  },
+  {
+   "type": "gap",
+   "text": "___ bist du? – Im Büro.",
+   "answers": [
+    ["Wo"]
+   ],
+   "options": ["Wo", "Wohin", "Woher"]
+  },
+  {
+   "type": "gap",
+   "text": "Trinkst du keinen Kaffee? – ___, ich trinke jeden Tag Kaffee.",
+   "answers": [
+    ["Doch"]
+   ],
+   "options": ["Ja", "Nein", "Doch"]
+  },
+  {
+   "type": "gap",
+   "text": "Hast du ein Velo? – ___, ich habe zwei.",
+   "answers": [
+    ["Ja"]
+   ],
+   "options": ["Ja", "Nein", "Doch"]
+  },
+  {
+   "type": "gap",
+   "text": "___ alt ist dein Sohn? – Er ist sechs.",
+   "answers": [
+    ["Wie"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "___ du morgen Zeit?",
+   "verb": "haben",
+   "tense": "Präsens",
+   "answers": [
+    ["Hast"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Was ___ ihr am Sonntag?",
+   "verb": "machen",
+   "tense": "Präsens",
+   "answers": [
+    ["macht"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "___ dein Vater auch Deutsch?",
+   "verb": "sprechen",
+   "tense": "Präsens",
+   "answers": [
+    ["Spricht"]
+   ]
+  },
+  {
+   "type": "order",
+   "words": ["der Kurs", "wann", "beginnt"],
+   "end": "?",
+   "answers": ["Wann beginnt der Kurs?"]
+  },
+  {
+   "type": "order",
+   "words": ["du", "aus Portugal", "kommst"],
+   "end": "?",
+   "answers": ["Kommst du aus Portugal?"]
+  },
+  {
+   "type": "order",
+   "words": ["kein Fleisch", "ihr", "esst", "warum"],
+   "end": "?",
+   "answers": ["Warum esst ihr kein Fleisch?"]
+  },
+  {
+   "type": "transform",
+   "text": "Er wohnt in Chur.",
+   "task": "Frage mit «Wo».",
+   "answers": ["Wo wohnt er?"]
+  },
+  {
+   "type": "transform",
+   "text": "Sie arbeitet heute.",
+   "task": "Mach eine Ja/Nein-Frage.",
+   "answers": ["Arbeitet sie heute?"]
+  },
+  {
+   "type": "transform",
+   "text": "Der Kaffee kostet fünf Franken.",
+   "task": "Frage mit «Wie viel».",
+   "answers": ["Wie viel kostet der Kaffee?"]
+  },
+  {
+   "type": "translate",
+   "en": "What is your name? (Sie)",
+   "answers": ["Wie heißen Sie?", "Wie ist Ihr Name?"]
+  },
+  {
+   "type": "translate",
+   "en": "Do you speak English? (du)",
+   "answers": ["Sprichst du Englisch?"]
+  },
+  {
+   "type": "translate",
+   "en": "Where does your sister work? (du)",
+   "answers": ["Wo arbeitet deine Schwester?"]
+  }
+ ]
+}

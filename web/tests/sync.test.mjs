@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import * as core from '../core.js';
 import { Store, LOCAL } from '../store.js';
 import { syncOnce } from '../sync.js';
+import { finishTopic } from '../exercises.js';
 
 class MemoryStorage {
   constructor() { this.map = new Map(); }
@@ -159,4 +160,27 @@ test('copia en archivo: ida y vuelta, también después de borrar', () => {
   assert.equal(pc.state.dirty.cards['vocabulary/haus'], 1);
   assert.equal(pc.importJson('hola'), false);
   assert.equal(pc.importJson('{"order":[],"progress":{}}'), false);
+});
+
+test('si la base de datos aún no admite los temas, lo demás se sincroniza y ellos quedan pendientes', async () => {
+  const server = new FakeServer();
+  const store = new Store(new MemoryStorage(), () => 'pc');
+  store.switchOwner('ana');
+  core.answer(store.state.decks.vocabulary, 10, 'haus', true, 'pc');
+  store.touch('vocabulary', 'haus', core.dayKey());
+  finishTopic(store.state.decks.topics, 'S01', 90, 'pc');
+  store.touch('topics', 'S01', core.dayKey());
+
+  const client = server.client('ana');
+  const old = { ...client, async rpc(name, args) {
+    if ([...args.p_cards, ...args.p_days].some((r) => r.deck === 'topics')) return { data: null, error: { code: '23514' } };
+    return client.rpc(name, args);
+  } };
+  await syncOnce(old, store);
+  assert.deepEqual([...server.user('ana').cards.keys()], ['vocabulary/haus']);
+  assert.deepEqual(Object.keys(store.state.dirty.cards), ['topics/S01']);
+
+  await syncOnce(client, store);
+  assert.equal(server.user('ana').cards.get('topics/S01').hits, 90);
+  assert.deepEqual(store.state.dirty.cards, {});
 });

@@ -24,11 +24,20 @@ Ves una palabra en inglés y eliges, entre tres oraciones alemanas, la que la co
 | Fallo | 1, y los aciertos seguidos (`i`) vuelven a 0 |
 | Acierto | `primero + 3 · i²`: se suman 3, 12, 27, 48, 75… al menor `space` de las demás. Si pasa del mayor, es `último + 1` |
 
-**El audio.** Las oraciones y los ejemplos están grabados en `data/audio` con la voz alemana libre [Thorsten](https://github.com/thorstenMueller/Thorsten-Voice) (CC0), así que suenan igual en todos los aparatos. `tools/build_audio.py` graba las que falten al cambiar la lista. Sin conexión, y en los textos sin grabar, lee la voz alemana del aparato, si tiene.
+**El audio.** Las oraciones y los ejemplos están grabados en `data/audio` con la voz alemana libre [Thorsten](https://github.com/thorstenMueller/Thorsten-Voice) (CC0), así que suenan igual en todos los aparatos. `tools/build_audio.py` graba las que falten al cambiar las palabras, los verbos o los temas. Sin conexión, y en los textos sin grabar, lee la voz alemana del aparato, si tiene.
 
 **Las cifras.** Al pulsar «Hoy 12 de 50» se ven las tarjetas y las palabras nuevas de hoy, cuántas palabras se han visto del total y los últimos 7 días.
 
 En el ordenador, las teclas 1, 2 y 3 eligen la oración e Intro pasa a la siguiente.
+
+## Cómo funciona Verbs
+
+Cada ficha es un verbo en un tiempo y se escriben todas sus personas. Hay 1.851 verbos (1.200 regulares y 651 irregulares), ordenados de A1 a C1 y, dentro de cada nivel, por frecuencia. En **Tiempos activos** se eligen los tiempos que se practican, de los 44 que hay: indicativo, Konjunktiv I y II, imperativo, infinitivos y participios, Vorgangspassiv y Zustandspassiv.
+
+- La primera vez y después de un fallo, la conjugación se ve 5 segundos antes de escribirla.
+- Si hay algún error, la ficha cuenta como fallo y se reescriben las formas falladas antes de seguir.
+- Se aceptan todas las variantes correctas (*stünde / stände*, *habe gestanden / bin gestanden*) y ss en lugar de ß.
+- La cola sigue la misma regla que Vocabulary. Al activar un tiempo, sus fichas entran a la altura de la que toca en ese momento y se van alternando con las demás.
 
 ## Progreso y sincronización
 
@@ -50,9 +59,11 @@ web/            la app (JavaScript sin dependencias ni compilación)
   store.js      progreso guardado en el aparato
   sync.js       usuarios y sincronización
   app.js        pantallas
+  verbs.js      tiempos, conjugación y cola de Verbs, sin interfaz
+  verbs-ui.js   pantallas de Verbs
   build.sh      prepara la web en _site/
 data/           lista de palabras (formato y edición en data/README.md)
-tools/          generan data/words.json y data/forms.json
+tools/          generan data/words.json, data/forms.json y data/verbs.json
 supabase/       tablas, permisos y función de sincronización
 IntensivoAleman/, Tests/   app nativa de iOS anterior, sustituida por la web
 ```
