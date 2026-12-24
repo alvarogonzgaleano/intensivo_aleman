@@ -1,0 +1,117 @@
+{
+ "id": "T31",
+ "part": "theory",
+ "block": "Präpositionen",
+ "title": "Zeitangaben: um, am, im, vor, seit",
+ "level": "A2",
+ "rule": "Uhrzeiten stehen mit «um», Tage und Tageszeiten mit «am», Monate und Jahreszeiten mit «im». Ausnahme: in der Nacht. «Vor» sagt, wie lange etwas zurückliegt. «Seit» sagt, dass etwas noch dauert, und das Verb steht im Präsens. «In» zeigt in die Zukunft. Ohne Präposition steht oft der Akkusativ: nächsten Montag. Vor einer Jahreszahl steht keine Präposition.",
+ "table": {
+  "head": ["Präposition", "Wofür?", "Beispiel"],
+  "rows": [
+   ["um", "Uhrzeit", "um acht Uhr"],
+   ["am", "Tag, Datum, Tageszeit", "am Montag, am Abend"],
+   ["im", "Monat, Jahreszeit", "im Mai, im Winter"],
+   ["vor + Dativ", "Punkt in der Vergangenheit", "vor zwei Jahren"],
+   ["seit + Dativ", "Anfang, dauert noch", "seit zwei Jahren"],
+   ["in + Dativ", "Punkt in der Zukunft", "in zwei Jahren"],
+   ["von … bis", "Anfang und Ende", "von neun bis zehn"]
+  ]
+ },
+ "examples": ["Der Kurs beginnt am 3. März um 18 Uhr.", "Ich wohne seit drei Jahren hier.", "2020 sind wir nach Chur gezogen."],
+ "achtung": [
+  {
+   "wrong": "Ich bin in 1990 geboren.",
+   "right": "Ich bin 1990 geboren.",
+   "note": "Vor einer Jahreszahl steht kein «in»."
+  },
+  {
+   "wrong": "Ich habe seit zwei Jahren hier gewohnt und wohne noch hier.",
+   "right": "Ich wohne seit zwei Jahren hier.",
+   "note": "Dauert es noch, steht mit «seit» das Präsens."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "um",
+     "items": ["halb sieben", "Mitternacht"]
+    },
+    {
+     "name": "am",
+     "items": ["Freitag", "Nachmittag", "1. August"]
+    },
+    {
+     "name": "im",
+     "items": ["Juli", "Frühling", "Januar"]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Der Film beginnt ___ zwanzig Uhr.",
+   "answers": [
+    ["um"]
+   ],
+   "options": ["um", "am", "im"]
+  },
+  {
+   "type": "gap",
+   "text": "___ Herbst werden die Blätter gelb.",
+   "answers": [
+    ["Im"]
+   ],
+   "options": ["Um", "Am", "Im"]
+  },
+  {
+   "type": "gap",
+   "text": "Wir haben uns ___ fünf Jahren kennengelernt.",
+   "answers": [
+    ["vor"]
+   ],
+   "options": ["seit", "vor", "in"]
+  },
+  {
+   "type": "gap",
+   "text": "Ich warte schon ___ einer Stunde auf dich!",
+   "answers": [
+    ["seit"]
+   ],
+   "options": ["seit", "vor", "um"]
+  },
+  {
+   "type": "gap",
+   "text": "___ zwei Wochen beginnen die Ferien. Ich freue mich schon!",
+   "answers": [
+    ["In"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Sie hat ___ Samstag Geburtstag.",
+   "answers": [
+    ["am"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "In ___ Nacht hat es geschneit.",
+   "answers": [
+    ["der"]
+   ]
+  },
+  {
+   "type": "wrong",
+   "options": ["nächstes Jahr", "im nächsten Jahr", "am nächsten Jahr"],
+   "wrong": 2,
+   "correction": "im nächsten Jahr",
+   "note": "Bei Jahren sagt man «im» oder nichts."
+  },
+  {
+   "type": "translate",
+   "en": "I have been living here for two years.",
+   "answers": ["Ich wohne seit zwei Jahren hier.", "Ich lebe seit zwei Jahren hier.", "Seit zwei Jahren wohne ich hier.", "Seit zwei Jahren lebe ich hier."]
+  }
+ ]
+}

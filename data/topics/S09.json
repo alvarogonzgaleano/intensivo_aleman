@@ -1,0 +1,194 @@
+{
+ "id": "S09",
+ "part": "syntax",
+ "block": "Das Verb und seine Ergänzungen",
+ "title": "Reflexive Verben",
+ "level": "A2",
+ "rule": "Bei reflexiven Verben bezieht sich das Pronomen auf das Subjekt: ich wasche mich. In der dritten Person und bei «Sie» heißt es immer «sich». Hat der Satz noch ein Akkusativobjekt, steht das Reflexivpronomen im Dativ: Ich wasche mir die Hände. Das Pronomen steht direkt nach dem konjugierten Verb oder nach dem Subjekt, wenn dieses nach dem Verb kommt.",
+ "table": {
+  "head": ["Subjekt", "Akkusativ", "Dativ"],
+  "rows": [
+   ["ich", "mich", "mir"],
+   ["du", "dich", "dir"],
+   ["er, sie, es", "sich", "sich"],
+   ["wir", "uns", "uns"],
+   ["ihr", "euch", "euch"],
+   ["sie, Sie", "sich", "sich"]
+  ]
+ },
+ "examples": ["Ich freue mich auf das Wochenende.", "Zieh dir eine warme Jacke an!", "Heute treffen wir uns am Bahnhof.", "Sie hat sich gestern erkältet."],
+ "achtung": [
+  {
+   "wrong": "Ich wasche mich die Hände.",
+   "right": "Ich wasche mir die Hände.",
+   "note": "«Die Hände» ist das Akkusativobjekt. Das Pronomen steht im Dativ."
+  },
+  {
+   "wrong": "Wir treffen sich um acht.",
+   "right": "Wir treffen uns um acht.",
+   "note": "«Sich» passt nur zu er, sie, es, man und Sie."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Ich fühle mich gut.", "Ich fühle gut.", "Wie fühlst du dich?"],
+   "wrong": 1,
+   "correction": "Ich fühle mich gut.",
+   "note": "«Sich fühlen» braucht das Pronomen."
+  },
+  {
+   "type": "wrong",
+   "options": ["Er putzt sich die Zähne.", "Ich putze mir die Zähne.", "Ich putze mich die Zähne."],
+   "wrong": 2,
+   "correction": "Ich putze mir die Zähne.",
+   "note": "Neben «die Zähne» steht das Pronomen im Dativ."
+  },
+  {
+   "type": "wrong",
+   "options": ["Heute sich treffen sie.", "Heute treffen sie sich.", "Sie treffen sich heute."],
+   "wrong": 0,
+   "correction": "Heute treffen sie sich.",
+   "note": "Das Verb bleibt auf Position 2."
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Ich beeile", "mich."],
+    ["Du beeilst", "dich."],
+    ["Er beeilt", "sich."],
+    ["Wir beeilen", "uns."],
+    ["Ihr beeilt", "euch."]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "mich",
+     "items": ["Ich freue … sehr.", "Ich setze … ans Fenster.", "Ich ärgere … oft."]
+    },
+    {
+     "name": "mir",
+     "items": ["Ich kaufe … ein Eis.", "Ich merke … die Nummer.", "Ich ziehe … die Schuhe an."]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Kannst du ___ an ihren Namen erinnern?",
+   "answers": [
+    ["dich"]
+   ],
+   "options": ["dich", "dir", "sich"]
+  },
+  {
+   "type": "gap",
+   "text": "Wasch ___ bitte die Hände!",
+   "answers": [
+    ["dir"]
+   ],
+   "options": ["dich", "dir", "sich"]
+  },
+  {
+   "type": "gap",
+   "text": "Meine Eltern interessieren ___ für Kunst.",
+   "answers": [
+    ["sich"]
+   ],
+   "options": ["sie", "ihnen", "sich"]
+  },
+  {
+   "type": "gap",
+   "text": "Setzen Sie ___ bitte!",
+   "answers": [
+    ["sich"]
+   ],
+   "options": ["Sie", "sich", "Ihnen"]
+  },
+  {
+   "type": "gap",
+   "text": "Wann trefft ihr ___?",
+   "answers": [
+    ["euch"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Das kann ich ___ gut vorstellen.",
+   "answers": [
+    ["mir"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Jeden Morgen ___ ich mich im Bad.",
+   "verb": "rasieren",
+   "tense": "Präsens",
+   "answers": [
+    ["rasiere"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Gestern ___ wir uns sehr ___.",
+   "verb": "beeilen",
+   "tense": "Perfekt",
+   "answers": [
+    ["haben"],
+    ["beeilt"]
+   ]
+  },
+  {
+   "type": "order",
+   "words": ["ich", "sehr", "freue", "Heute", "mich"],
+   "end": ".",
+   "answers": ["Heute freue ich mich sehr."]
+  },
+  {
+   "type": "order",
+   "words": ["sich", "Das Kind", "allein", "an", "zieht"],
+   "end": ".",
+   "answers": ["Das Kind zieht sich allein an."]
+  },
+  {
+   "type": "order",
+   "words": ["ihr", "euch", "für Musik", "interessiert"],
+   "end": "?",
+   "answers": ["Interessiert ihr euch für Musik?"]
+  },
+  {
+   "type": "transform",
+   "text": "Ich ärgere mich über den Lärm.",
+   "task": "Beginne mit «Er».",
+   "answers": ["Er ärgert sich über den Lärm."]
+  },
+  {
+   "type": "transform",
+   "text": "Ich wasche mich.",
+   "task": "Ergänze «die Haare».",
+   "answers": ["Ich wasche mir die Haare."]
+  },
+  {
+   "type": "transform",
+   "text": "Wir treffen uns morgen.",
+   "task": "Beginne mit «Morgen».",
+   "answers": ["Morgen treffen wir uns."]
+  },
+  {
+   "type": "translate",
+   "en": "I am looking forward to the holidays.",
+   "answers": ["Ich freue mich auf die Ferien.", "Ich freue mich auf den Urlaub.", "Ich freue mich auf die Feiertage."]
+  },
+  {
+   "type": "translate",
+   "en": "She is putting on a coat.",
+   "answers": ["Sie zieht sich einen Mantel an.", "Sie zieht einen Mantel an."]
+  },
+  {
+   "type": "translate",
+   "en": "We are meeting at the station.",
+   "answers": ["Wir treffen uns am Bahnhof.", "Wir treffen uns im Bahnhof.", "Wir treffen uns beim Bahnhof."]
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "T40",
+ "part": "theory",
+ "block": "Kleine Wörter, Schreibung und Schweiz",
+ "title": "Präpositionen der Schriftsprache",
+ "level": "C1",
+ "rule": "In amtlichen und wissenschaftlichen Texten findet man Präpositionen, die im Gespräch selten sind. Die meisten haben den Genitiv: angesichts, hinsichtlich, mangels, mittels, anlässlich, infolge, zugunsten. Einige haben den Dativ: gemäß, entsprechend, zufolge, laut. «Zufolge» steht nach dem Nomen, «entsprechend» kann davor oder danach stehen.",
+ "table": {
+  "head": ["Präposition", "Bedeutung", "Fall"],
+  "rows": [
+   ["angesichts", "wenn man … bedenkt", "Genitiv"],
+   ["anlässlich", "zu einem Ereignis", "Genitiv"],
+   ["mangels", "weil etwas fehlt", "Genitiv"],
+   ["mittels", "mit Hilfe von", "Genitiv"],
+   ["infolge", "als Folge von", "Genitiv"],
+   ["gemäß", "so wie es … sagt", "Dativ"],
+   ["zufolge (nach dem Nomen)", "so wie es … sagt", "Dativ"],
+   ["zugunsten", "zum Vorteil von", "Genitiv"]
+  ]
+ },
+ "examples": ["Angesichts der hohen Kosten wurde das Projekt gestoppt.", "Einem Bericht zufolge steigen die Mieten weiter.", "Der Angeklagte wurde mangels Beweisen freigesprochen."],
+ "achtung": [
+  {
+   "wrong": "zufolge einem Bericht",
+   "right": "einem Bericht zufolge",
+   "note": "«Zufolge» mit Dativ steht nach dem Nomen."
+  },
+  {
+   "wrong": "gemäß des Vertrags",
+   "right": "gemäß dem Vertrag",
+   "note": "«Gemäß» hat den Dativ."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "match",
+   "pairs": [
+    ["mangels", "weil etwas fehlt"],
+    ["anlässlich", "zu einem Fest oder Ereignis"],
+    ["mittels", "mit Hilfe von"],
+    ["infolge", "als Folge von"],
+    ["zugunsten", "zum Vorteil von"]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "Genitiv",
+     "items": ["angesichts", "hinsichtlich", "infolge"]
+    },
+    {
+     "name": "Dativ",
+     "items": ["gemäß", "zufolge", "entsprechend"]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "___ des Jubiläums gibt es ein großes Fest.",
+   "answers": [
+    ["Anlässlich"]
+   ],
+   "options": ["Mangels", "Anlässlich", "Mittels"]
+  },
+  {
+   "type": "gap",
+   "text": "Der Polizei ___ gab es keine Verletzten.",
+   "answers": [
+    ["zufolge"]
+   ],
+   "options": ["gemäß dem", "infolge", "zufolge"]
+  },
+  {
+   "type": "gap",
+   "text": "Angesichts ___ schwierigen Lage müssen wir sparen.",
+   "answers": [
+    ["der"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Gemäß ___ Gesetz ist das verboten.",
+   "answers": [
+    ["dem"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Er verzichtete ___ seiner Schwester auf das Haus.",
+   "answers": [
+    ["zugunsten"]
+   ],
+   "options": ["zugunsten", "mangels", "laut"]
+  },
+  {
+   "type": "transform",
+   "text": "Weil das Interesse fehlte, fand der Kurs nicht statt.",
+   "task": "Beginne mit «Mangels Interesse» und benutze «ausfallen».",
+   "answers": ["Mangels Interesse fiel der Kurs aus.", "Mangels Interesse ist der Kurs ausgefallen."]
+  },
+  {
+   "type": "wrong",
+   "options": ["laut dem Bericht", "dem Bericht zufolge", "zufolge des Berichts dem"],
+   "wrong": 2,
+   "correction": "dem Bericht zufolge",
+   "note": "«Zufolge» steht nach dem Nomen im Dativ."
+  }
+ ]
+}

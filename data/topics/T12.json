@@ -1,0 +1,110 @@
+{
+ "id": "T12",
+ "part": "theory",
+ "block": "Wortbildung",
+ "title": "Adjektive bilden",
+ "level": "B1",
+ "rule": "Mit Endungen macht man aus Nomen und Verben Adjektive. Die Endung -los bedeutet «ohne», -voll «mit viel», -bar «man kann es tun», -reich «mit viel», -arm «mit wenig». Mit -ig, -lich und -isch sagt man, zu wem oder wozu etwas gehört oder wie es ist. Bei Tagen und Zeiten bedeutet -lich «jeder»: täglich, jährlich.",
+ "table": {
+  "head": ["Endung", "Bedeutung", "Beispiel"],
+  "rows": [
+   ["-los", "ohne", "arbeitslos, kostenlos"],
+   ["-voll", "mit viel", "wertvoll"],
+   ["-bar", "kann man tun", "essbar, lesbar"],
+   ["-reich", "mit viel", "kalorienreich"],
+   ["-arm", "mit wenig", "fettarm"],
+   ["-ig", "hat diese Eigenschaft", "sonnig, windig"],
+   ["-lich", "Art oder Zeit", "freundlich, täglich"],
+   ["-isch", "Herkunft oder Art", "italienisch, kindisch"]
+  ]
+ },
+ "examples": ["Der Eintritt ist kostenlos.", "Morgen wird es sonnig, aber windig.", "Diese Pilze sind essbar."],
+ "achtung": [
+  {
+   "wrong": "Das Wasser ist trinklich.",
+   "right": "Das Wasser ist trinkbar.",
+   "note": "Was man tun kann, bildet man mit -bar."
+  },
+  {
+   "wrong": "Sie ist kindisch und süß, sie ist erst drei.",
+   "right": "Sie ist kindlich und süß, sie ist erst drei.",
+   "note": "«Kindisch» ist negativ, «kindlich» ist neutral oder positiv."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "match",
+   "pairs": [
+    ["ohne Arbeit", "arbeitslos"],
+    ["mit wenig Fett", "fettarm"],
+    ["jeden Tag", "täglich"],
+    ["Man kann es bezahlen.", "bezahlbar"],
+    ["mit viel Liebe", "liebevoll"]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "mit",
+     "items": ["liebevoll", "vitaminreich", "sonnig"]
+    },
+    {
+     "name": "ohne",
+     "items": ["schlaflos", "wolkenlos", "hoffnungslos"]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Ohne Brille bin ich ___los. Ich brauche Hilfe!",
+   "answers": [
+    ["hilf"]
+   ],
+   "options": ["hilf", "hilfe", "hilfs"]
+  },
+  {
+   "type": "gap",
+   "text": "Heute gibt es keine Wolke. Der Himmel ist wolken___.",
+   "answers": [
+    ["los"]
+   ],
+   "options": ["los", "voll", "bar"]
+  },
+  {
+   "type": "gap",
+   "text": "Die Zeitschrift erscheint jeden Monat. Sie erscheint ___.",
+   "answers": [
+    ["monatlich"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Deine Schrift kann man gut lesen. Sie ist gut ___.",
+   "answers": [
+    ["lesbar"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Heute gibt es viel Nebel. Es ist ___.",
+   "answers": [
+    ["neblig"]
+   ],
+   "options": ["nebelbar", "neblig", "nebelisch"]
+  },
+  {
+   "type": "transform",
+   "text": "Das Problem kann man lösen.",
+   "task": "Schreib den Satz mit einem Adjektiv auf «-bar».",
+   "answers": ["Das Problem ist lösbar."]
+  },
+  {
+   "type": "wrong",
+   "options": ["ein farbloses Glas", "ein geschmackloser Tee", "ein salzloser Himmel"],
+   "wrong": 2,
+   "correction": "ein wolkenloser Himmel",
+   "note": "Ein Himmel hat kein Salz, aber manchmal Wolken."
+  }
+ ]
+}

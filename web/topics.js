@@ -211,7 +211,7 @@ export function createTopics(root, store, { esc, german, speakButton, speak, aud
         const value = run.given[i];
         const slot = result
           ? `<span class="slot ${result.marks[i] ? 'correct' : 'wrong'}">${esc(value)}</span>${result.marks[i] ? '' : `<b>${esc(right)}</b>`}`
-          : `<button type="button" class="tile slot ${value ? '' : 'empty'}" data-clear="${i}" ${value ? '' : 'disabled'}>${esc(value ?? '')}</button>`;
+          : `<button type="button" class="tile slot ${value ? '' : 'blank'}" data-clear="${i}" ${value ? '' : 'disabled'}>${esc(value ?? '')}</button>`;
         return `<li><span>${german(left)}</span><span>${slot}</span></li>`;
       }).join('')}</ul>
       ${result ? '' : `<div class="tiles">${run.pool.filter((r) => !run.given.includes(r)).map((r) => `<button type="button" class="tile" data-pair="${esc(r)}">${esc(r)}</button>`).join('')}</div>`}`,

@@ -1,0 +1,95 @@
+{
+ "id": "T22",
+ "part": "theory",
+ "block": "Artikel, Pronomen und Fälle",
+ "title": "Der Genitiv",
+ "level": "B1",
+ "rule": "Der Genitiv zeigt, zu wem oder wozu etwas gehört. Maskuline und neutrale Nomen bekommen -s oder -es: des Vaters, des Kindes. Feminine Nomen und Nomen im Plural ändern sich nicht: der Mutter, der Kinder. Namen bekommen ein -s ohne Apostroph und stehen vorne: Annas Buch. Im Gespräch sagt man oft «von» mit Dativ.",
+ "table": {
+  "head": ["Genus", "Genitiv"],
+  "rows": [
+   ["maskulin", "der Hut des Mannes, eines Mannes"],
+   ["feminin", "der Hut der Frau, einer Frau"],
+   ["Neutrum", "der Hut des Kindes, eines Kindes"],
+   ["Plural", "die Hüte der Leute"],
+   ["Name", "Peters Hut"]
+  ]
+ },
+ "examples": ["Das Dach des Hauses ist rot.", "Lisas Mutter ist Lehrerin.", "Am Ende des Monats bekomme ich mein Gehalt."],
+ "achtung": [
+  {
+   "wrong": "Anna's Auto",
+   "right": "Annas Auto",
+   "note": "Im Deutschen schreibt man bei Namen normalerweise keinen Apostroph."
+  },
+  {
+   "wrong": "die Tür des Auto",
+   "right": "die Tür des Autos",
+   "note": "Maskuline und neutrale Nomen brauchen -s."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "text": "Die Farbe ___ Autos gefällt mir.",
+   "answers": [
+    ["des"]
+   ],
+   "options": ["der", "des", "dem"]
+  },
+  {
+   "type": "gap",
+   "text": "Das ist das Büro ___ Chefin.",
+   "answers": [
+    ["der"]
+   ],
+   "options": ["die", "des", "der"]
+  },
+  {
+   "type": "gap",
+   "text": "Am Anfang des ___ war ich nervös. (Kurs)",
+   "answers": [
+    ["Kurses"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Der Name des ___ ist Tim. (Kind)",
+   "answers": [
+    ["Kindes", "Kinds"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Das Velo mein___ Freundes ist neu.",
+   "answers": [
+    ["es"]
+   ]
+  },
+  {
+   "type": "transform",
+   "text": "das Haus von meinen Eltern",
+   "task": "Schreib den Ausdruck im Genitiv.",
+   "answers": ["das Haus meiner Eltern"]
+  },
+  {
+   "type": "transform",
+   "text": "die Schwester von Peter",
+   "task": "Schreib den Ausdruck im Genitiv.",
+   "answers": ["Peters Schwester"]
+  },
+  {
+   "type": "transform",
+   "text": "das Ende von dem Film",
+   "task": "Schreib den Ausdruck im Genitiv.",
+   "answers": ["das Ende des Films", "das Ende des Filmes"]
+  },
+  {
+   "type": "wrong",
+   "options": ["das Zimmer der Kinder", "das Zimmer des Kindes", "das Zimmer der Kindern"],
+   "wrong": 2,
+   "correction": "das Zimmer der Kinder",
+   "note": "Im Genitiv Plural gibt es keine extra Endung."
+  }
+ ]
+}

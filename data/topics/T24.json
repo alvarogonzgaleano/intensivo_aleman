@@ -1,0 +1,104 @@
+{
+ "id": "T24",
+ "part": "theory",
+ "block": "Adjektive",
+ "title": "Adjektive nach «ein»",
+ "level": "A2",
+ "rule": "Nach «ein», «kein» und «mein» zeigt das Adjektiv manchmal das Genus, weil «ein» es nicht zeigt: ein neuer Hut, ein neues Kleid. Im Akkusativ maskulin, im Dativ und im Genitiv steht -en. Im Plural nach «keine» und «meine» steht auch -en.",
+ "table": {
+  "head": ["Fall", "maskulin", "feminin", "Neutrum", "Plural"],
+  "rows": [
+   ["Nominativ", "ein neuer Hut", "eine neue Uhr", "ein neues Kleid", "meine neuen Schuhe"],
+   ["Akkusativ", "einen neuen Hut", "eine neue Uhr", "ein neues Kleid", "meine neuen Schuhe"],
+   ["Dativ", "einem neuen Hut", "einer neuen Uhr", "einem neuen Kleid", "meinen neuen Schuhen"]
+  ]
+ },
+ "examples": ["Das ist ein guter Film.", "Ich möchte ein großes Eis.", "Sie lebt in einer kleinen Stadt."],
+ "achtung": [
+  {
+   "wrong": "ein gute Freund",
+   "right": "ein guter Freund",
+   "note": "«Ein» zeigt das Genus nicht. Darum hat das Adjektiv -er."
+  },
+  {
+   "wrong": "meine alte Freunde",
+   "right": "meine alten Freunde",
+   "note": "Nach «meine» im Plural steht -en."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "text": "Das ist ein ___ Hotel.",
+   "answers": [
+    ["schönes"]
+   ],
+   "options": ["schöne", "schöner", "schönes"]
+  },
+  {
+   "type": "gap",
+   "text": "Er ist ein ___ Vater.",
+   "answers": [
+    ["guter"]
+   ],
+   "options": ["guter", "gute", "guten"]
+  },
+  {
+   "type": "gap",
+   "text": "Ich habe einen ___ Bruder.",
+   "answers": [
+    ["jüngeren"]
+   ],
+   "options": ["jüngerer", "jüngeren", "jüngeres"]
+  },
+  {
+   "type": "gap",
+   "text": "Wir suchen eine ___ Wohnung. (hell)",
+   "answers": [
+    ["helle"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Ich fahre mit meinem ___ Velo. (neu)",
+   "answers": [
+    ["neuen"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Hast du keine ___ Schuhe? (warm)",
+   "answers": [
+    ["warmen"]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "ein kleiner …",
+     "items": ["Hund", "Tisch"]
+    },
+    {
+     "name": "eine kleine …",
+     "items": ["Katze", "Lampe"]
+    },
+    {
+     "name": "ein kleines …",
+     "items": ["Haus", "Kind"]
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "text": "Der Wein ist gut.",
+   "task": "Beginne mit «Das ist ein».",
+   "answers": ["Das ist ein guter Wein."]
+  },
+  {
+   "type": "translate",
+   "en": "That is a beautiful picture.",
+   "answers": ["Das ist ein schönes Bild.", "Das ist ein wunderschönes Bild."]
+  }
+ ]
+}

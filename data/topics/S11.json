@@ -1,0 +1,172 @@
+{
+ "id": "S11",
+ "part": "syntax",
+ "block": "Die Wortstellung",
+ "title": "Dativ vor Akkusativ?",
+ "level": "A2",
+ "rule": "Viele Verben haben zwei Objekte: eine Person im Dativ und eine Sache im Akkusativ, zum Beispiel geben, schenken, zeigen, schicken, erklären. Normalerweise steht der Dativ vor dem Akkusativ. Ist der Akkusativ ein Pronomen (ihn, sie, es), steht er vor dem Dativ.",
+ "table": {
+  "head": ["Objekte", "Beispiel"],
+  "rows": [
+   ["zwei Nomen", "Ich gebe dem Kind den Ball."],
+   ["Dativ ist Pronomen", "Ich gebe ihm den Ball."],
+   ["Akkusativ ist Pronomen", "Ich gebe ihn dem Kind."],
+   ["zwei Pronomen", "Ich gebe ihn ihm."]
+  ]
+ },
+ "examples": ["Sie schenkt ihrer Mutter Blumen.", "Kannst du mir das Salz geben?", "Ich habe es dir schon erklärt.", "Der Kellner bringt den Gästen die Karte."],
+ "achtung": [
+  {
+   "wrong": "Ich gebe dir es.",
+   "right": "Ich gebe es dir.",
+   "note": "Das Akkusativpronomen steht vor dem Dativ."
+  },
+  {
+   "wrong": "Er zeigt die Stadt mir.",
+   "right": "Er zeigt mir die Stadt.",
+   "note": "Ein kurzes Pronomen steht vor dem Nomen."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Er schenkt ihr ein Buch.", "Er schenkt ein Buch ihr.", "Er schenkt es ihr."],
+   "wrong": 1,
+   "correction": "Er schenkt ihr ein Buch.",
+   "note": "Das Pronomen steht vor dem Nomen."
+  },
+  {
+   "type": "wrong",
+   "options": ["Ich schicke es dir.", "Ich schicke dir den Brief.", "Ich schicke dir ihn."],
+   "wrong": 2,
+   "correction": "Ich schicke ihn dir.",
+   "note": "Bei zwei Pronomen kommt zuerst der Akkusativ."
+  },
+  {
+   "type": "wrong",
+   "options": ["Zeig mir das Foto!", "Zeig mich das Foto!", "Zeig es mir!"],
+   "wrong": 1,
+   "correction": "Zeig mir das Foto!",
+   "note": "Die Person steht im Dativ."
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "Dativ",
+     "items": ["meiner Freundin", "ihm", "den Kindern"]
+    },
+    {
+     "name": "Akkusativ",
+     "items": ["einen Brief", "ihn", "den Schlüssel"]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Ich kaufe ___ Tochter ein Velo.",
+   "answers": [
+    ["meiner"]
+   ],
+   "options": ["meine", "meiner", "meinen"]
+  },
+  {
+   "type": "gap",
+   "text": "Der Lehrer erklärt ___ Schülern die Aufgabe.",
+   "answers": [
+    ["den"]
+   ],
+   "options": ["die", "der", "den"]
+  },
+  {
+   "type": "gap",
+   "text": "Wo ist mein Pass? – Ich habe ___ dir gegeben.",
+   "answers": [
+    ["ihn"]
+   ],
+   "options": ["ihm", "ihn", "es"]
+  },
+  {
+   "type": "gap",
+   "text": "Bringst du ___ bitte ein Glas Wasser? Ich habe Durst.",
+   "answers": [
+    ["mir"]
+   ]
+  },
+  {
+   "type": "blocks",
+   "words": ["das Frühstück", "dem Gast", "bringt", "Der Kellner"],
+   "end": ".",
+   "answers": ["Der Kellner bringt dem Gast das Frühstück."]
+  },
+  {
+   "type": "blocks",
+   "words": ["mir", "du", "dein neues Handy", "zeigst"],
+   "end": "?",
+   "answers": ["Zeigst du mir dein neues Handy?"]
+  },
+  {
+   "type": "blocks",
+   "words": ["dir", "ich", "es", "erkläre", "Morgen"],
+   "end": ".",
+   "answers": ["Morgen erkläre ich es dir."]
+  },
+  {
+   "type": "blocks",
+   "words": ["ihrem Freund", "eine Uhr", "Lena", "schenkt"],
+   "end": ".",
+   "answers": ["Lena schenkt ihrem Freund eine Uhr.", "Ihrem Freund schenkt Lena eine Uhr.", "Eine Uhr schenkt Lena ihrem Freund."]
+  },
+  {
+   "type": "order",
+   "words": ["ihn", "Ich", "dir", "gebe", "gleich"],
+   "end": ".",
+   "answers": ["Ich gebe ihn dir gleich."]
+  },
+  {
+   "type": "order",
+   "words": ["den Weg", "uns", "Sie", "können", "zeigen"],
+   "end": "?",
+   "answers": ["Können Sie uns den Weg zeigen?"]
+  },
+  {
+   "type": "transform",
+   "text": "Ich gebe dir den Schlüssel.",
+   "task": "Ersetze «den Schlüssel» durch ein Pronomen.",
+   "answers": ["Ich gebe ihn dir."]
+  },
+  {
+   "type": "transform",
+   "text": "Er schickt seiner Tante die Fotos.",
+   "task": "Ersetze «seiner Tante» durch ein Pronomen.",
+   "answers": ["Er schickt ihr die Fotos."]
+  },
+  {
+   "type": "transform",
+   "text": "Wir schenken den Kindern das Spiel.",
+   "task": "Ersetze beide Objekte durch Pronomen.",
+   "answers": ["Wir schenken es ihnen."]
+  },
+  {
+   "type": "transform",
+   "text": "Sie erklärt mir die Regel.",
+   "task": "Ersetze «die Regel» durch ein Pronomen.",
+   "answers": ["Sie erklärt sie mir."]
+  },
+  {
+   "type": "translate",
+   "en": "I am giving the child the ball.",
+   "answers": ["Ich gebe dem Kind den Ball."]
+  },
+  {
+   "type": "translate",
+   "en": "Can you show me the photo?",
+   "answers": ["Kannst du mir das Foto zeigen?", "Kannst du mir das Bild zeigen?", "Könnt ihr mir das Foto zeigen?", "Könnt ihr mir das Bild zeigen?", "Können Sie mir das Foto zeigen?", "Können Sie mir das Bild zeigen?"]
+  },
+  {
+   "type": "translate",
+   "en": "She is writing her brother a letter.",
+   "answers": ["Sie schreibt ihrem Bruder einen Brief."]
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "T10",
+ "part": "theory",
+ "block": "Wortbildung",
+ "title": "durch-, über-, um-, unter-: trennbar oder nicht?",
+ "level": "B2",
+ "rule": "Diese vier Präfixe können trennbar oder untrennbar sein. Ist das Präfix betont, trennt man das Verb, und die Bedeutung ist meistens konkret: Das Boot geht unter. Ist das Verb betont, trennt man nicht, und die Bedeutung ist oft übertragen: Er unterschreibt den Vertrag. Untrennbare Verben haben kein ge- im Partizip.",
+ "table": {
+  "head": ["trennbar", "untrennbar"],
+  "rows": [
+   ["úmfahren: etwas mit dem Auto treffen, sodass es fällt", "umfáhren: um etwas herumfahren"],
+   ["ǘbersetzen: mit dem Boot ans andere Ufer", "übersétzen: in eine andere Sprache"],
+   ["úntergehen: im Wasser verschwinden", "unterschréiben: seinen Namen daruntersetzen"],
+   ["dúrchlesen: ganz lesen", "durchquéren: von einer Seite zur anderen gehen"]
+  ]
+ },
+ "examples": ["Sie hat den Roman ins Spanische übersetzt.", "Die Sonne ist schon untergegangen.", "Letztes Jahr sind wir umgezogen."],
+ "achtung": [
+  {
+   "wrong": "Ich setze den Text über.",
+   "right": "Ich übersetze den Text.",
+   "note": "Bei Sprachen ist «übersetzen» untrennbar."
+  },
+  {
+   "wrong": "Er hat den Vertrag untergeschrieben.",
+   "right": "Er hat den Vertrag unterschrieben.",
+   "note": "«Unterschreiben» ist untrennbar und hat kein ge-."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "trennbar",
+     "items": ["umziehen (Wohnung wechseln)", "untergehen", "umsteigen", "durchlesen"]
+    },
+    {
+     "name": "untrennbar",
+     "items": ["unterschreiben", "überraschen", "überlegen", "unterrichten"]
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Er fährt das Schild um.", "Das Schild liegt am Boden."],
+    ["Er umfährt das Schild.", "Das Schild steht noch."],
+    ["Er übersetzt den Brief.", "Jetzt ist der Brief auf Deutsch."],
+    ["Er setzt mit der Fähre über.", "Jetzt ist er am anderen Ufer."]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Wir sind letzte Woche nach Biel ___.",
+   "answers": [
+    ["umgezogen"]
+   ],
+   "options": ["umzogen", "umgezogen", "geumzogen"]
+  },
+  {
+   "type": "gap",
+   "text": "Hast du dir die Antwort gut ___?",
+   "answers": [
+    ["überlegt"]
+   ],
+   "options": ["übergelegt", "geüberlegt", "überlegt"]
+  },
+  {
+   "type": "conjugate",
+   "text": "Hier müssen Sie noch ___.",
+   "verb": "unterschreiben",
+   "tense": "Infinitiv",
+   "answers": [
+    ["unterschreiben"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Das Schiff ist im Sturm ___.",
+   "verb": "untergehen",
+   "tense": "Perfekt (Partizip)",
+   "answers": [
+    ["untergegangen"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Er hat uns mit einem Geschenk ___.",
+   "verb": "überraschen",
+   "tense": "Perfekt (Partizip)",
+   "answers": [
+    ["überrascht"]
+   ]
+  },
+  {
+   "type": "order",
+   "words": ["in Olten", "um", "Wir", "steigen"],
+   "end": ".",
+   "answers": ["Wir steigen in Olten um."]
+  },
+  {
+   "type": "wrong",
+   "options": ["Sie unterrichtet Deutsch.", "Sie richtet Deutsch unter.", "Sie hat Deutsch unterrichtet."],
+   "wrong": 1,
+   "correction": "Sie unterrichtet Deutsch.",
+   "note": "«Unterrichten» ist untrennbar."
+  }
+ ]
+}

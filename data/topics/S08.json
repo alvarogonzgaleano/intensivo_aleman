@@ -1,0 +1,186 @@
+{
+ "id": "S08",
+ "part": "syntax",
+ "block": "Das Verb und seine Ergänzungen",
+ "title": "Verben mit Präposition",
+ "level": "B1",
+ "rule": "Viele Verben haben eine feste Präposition: warten auf, denken an, träumen von. Verb, Präposition und Fall lernt man zusammen. Bei Sachen fragt man mit «wo(r)-» und antwortet mit «da(r)-»: Worauf wartest du? Darauf! Bei Personen bleibt die Präposition: Auf wen wartest du? Auf ihn!",
+ "table": {
+  "head": ["Verb", "Frage nach Sachen", "Kurze Antwort", "Bei Personen"],
+  "rows": [
+   ["warten auf + Akkusativ", "Worauf?", "darauf", "auf wen? auf ihn"],
+   ["denken an + Akkusativ", "Woran?", "daran", "an wen? an sie"],
+   ["träumen von + Dativ", "Wovon?", "davon", "von wem? von ihm"],
+   ["sprechen mit + Dativ", "Womit?", "damit", "mit wem? mit ihr"]
+  ]
+ },
+ "examples": ["Ich interessiere mich für alte Autos.", "Worüber lacht ihr?", "Sie kümmert sich um ihren kranken Vater.", "Ich freue mich darauf, dich zu sehen."],
+ "achtung": [
+  {
+   "wrong": "Auf was wartest du?",
+   "right": "Worauf wartest du?",
+   "note": "Bei Sachen verbindet man in gutem Deutsch «wo(r)» mit der Präposition."
+  },
+  {
+   "wrong": "Ich denke an dir.",
+   "right": "Ich denke an dich.",
+   "note": "«Denken an» hat den Akkusativ."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Ich warte auf dem Bus.", "Ich warte auf den Bus.", "Worauf wartest du?"],
+   "wrong": 0,
+   "correction": "Ich warte auf den Bus.",
+   "note": "«Warten auf» hat den Akkusativ."
+  },
+  {
+   "type": "wrong",
+   "options": ["Mit wem sprichst du?", "Womit schreibst du?", "Womit sprichst du? – Mit Anna."],
+   "wrong": 2,
+   "correction": "Mit wem sprichst du? – Mit Anna.",
+   "note": "Bei Personen fragt man mit «mit wem»."
+  },
+  {
+   "type": "wrong",
+   "options": ["Er träumt von einem Haus.", "Er träumt über ein Haus.", "Wovon träumt er?"],
+   "wrong": 1,
+   "correction": "Er träumt von einem Haus.",
+   "note": "Es heißt «träumen von» mit Dativ."
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["sich interessieren", "für"],
+    ["sich erinnern", "an + Akkusativ"],
+    ["sich kümmern", "um"],
+    ["teilnehmen", "an + Dativ"],
+    ["Angst haben", "vor"]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "mit Akkusativ",
+     "items": ["warten auf", "denken an", "sich freuen über", "bitten um"]
+    },
+    {
+     "name": "mit Dativ",
+     "items": ["träumen von", "teilnehmen an", "fragen nach", "rechnen mit"]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Ich freue mich ___ deinen Besuch nächste Woche.",
+   "answers": [
+    ["auf"]
+   ],
+   "options": ["auf", "an", "für"]
+  },
+  {
+   "type": "gap",
+   "text": "Er hat mich ___ Hilfe gebeten.",
+   "answers": [
+    ["um"]
+   ],
+   "options": ["für", "um", "nach"]
+  },
+  {
+   "type": "gap",
+   "text": "___ denkst du gerade? – An die Ferien.",
+   "answers": [
+    ["Woran"]
+   ],
+   "options": ["Wofür", "Worauf", "Woran"]
+  },
+  {
+   "type": "gap",
+   "text": "Die Prüfung ist morgen. Ich habe Angst ___.",
+   "answers": [
+    ["davor"]
+   ],
+   "options": ["davor", "wovor", "vor ihr"]
+  },
+  {
+   "type": "gap",
+   "text": "Achte bitte ___ die Stufen!",
+   "answers": [
+    ["auf"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Hast du dich ___ dem Preis erkundigt?",
+   "answers": [
+    ["nach"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Ich habe mich über ___ Brief sehr gefreut. (dein)",
+   "answers": [
+    ["deinen"]
+   ]
+  },
+  {
+   "type": "order",
+   "words": ["du", "wofür", "dich", "interessierst"],
+   "end": "?",
+   "answers": ["Wofür interessierst du dich?"]
+  },
+  {
+   "type": "order",
+   "words": ["an seine Kindheit", "oft", "Er", "sich", "erinnert"],
+   "end": ".",
+   "answers": ["Er erinnert sich oft an seine Kindheit."]
+  },
+  {
+   "type": "order",
+   "words": ["ihr", "worüber", "euch", "habt", "unterhalten"],
+   "end": "?",
+   "answers": ["Worüber habt ihr euch unterhalten?"]
+  },
+  {
+   "type": "transform",
+   "text": "Ich warte auf meine Schwester.",
+   "task": "Frage nach «meine Schwester».",
+   "answers": ["Auf wen wartest du?", "Auf wen wartet ihr?", "Auf wen warten Sie?"]
+  },
+  {
+   "type": "transform",
+   "text": "Sie ärgert sich über den Lärm.",
+   "task": "Frage nach «den Lärm».",
+   "answers": ["Worüber ärgert sie sich?"]
+  },
+  {
+   "type": "transform",
+   "text": "Wir sprechen über die Reise.",
+   "task": "Ersetze «über die Reise».",
+   "answers": ["Wir sprechen darüber."]
+  },
+  {
+   "type": "transform",
+   "text": "Er verlässt sich auf seinen Bruder.",
+   "task": "Ersetze «auf seinen Bruder».",
+   "answers": ["Er verlässt sich auf ihn."]
+  },
+  {
+   "type": "translate",
+   "en": "What are you waiting for?",
+   "answers": ["Worauf wartest du?", "Worauf wartet ihr?", "Worauf warten Sie?"]
+  },
+  {
+   "type": "translate",
+   "en": "She is thinking of her children.",
+   "answers": ["Sie denkt an ihre Kinder."]
+  },
+  {
+   "type": "translate",
+   "en": "I am dreaming of a house by the lake.",
+   "answers": ["Ich träume von einem Haus am See."]
+  }
+ ]
+}

@@ -1,0 +1,182 @@
+{
+ "id": "S28",
+ "part": "syntax",
+ "block": "Nebensätze",
+ "title": "Relativsätze II: Genitiv, was, wo, wer",
+ "level": "B2",
+ "rule": "«Dessen» und «deren» zeigen, wem etwas gehört. Nach ihnen steht das Nomen ohne Artikel. «Was» steht nach alles, nichts, etwas, vieles, das, nach einem Superlativ oder wenn man den ganzen Satz meint. Mit Präposition sagt man «worüber», «wofür». Bei Orten kann «wo» stehen. «Wer» bedeutet «jeder, der».",
+ "table": {
+  "head": ["Wort", "Bezug", "Beispiel"],
+  "rows": [
+   ["dessen", "maskulin, Neutrum", "der Mann, dessen Sohn hier wohnt"],
+   ["deren", "feminin, Plural", "die Frau, deren Auto kaputt ist"],
+   ["was", "alles, nichts, etwas", "Das ist alles, was ich weiß."],
+   ["worüber", "ganzer Satz", "Er kam nicht, worüber ich mich ärgerte."],
+   ["wo", "Ort", "das Dorf, wo ich lebe"],
+   ["wer", "jede Person", "Wer zu spät kommt, wartet draußen."]
+  ]
+ },
+ "examples": ["Das ist die Autorin, deren Roman ich gerade lese.", "Es gibt nichts, was ihn stört.", "Sie hat gewonnen, was uns alle freut."],
+ "achtung": [
+  {
+   "wrong": "Alles, das ich habe, gehört dir.",
+   "right": "Alles, was ich habe, gehört dir.",
+   "note": "Nach «alles» steht «was»."
+  },
+  {
+   "wrong": "Der Mann, dessen sein Hund bellt, ist alt.",
+   "right": "Der Mann, dessen Hund bellt, ist alt.",
+   "note": "Nach «dessen» steht kein Artikel und kein Possessivartikel."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Das Haus, dessen Dach rot ist, gehört uns.", "Das Haus, dessen das Dach rot ist, gehört uns.", "Das Haus mit dem roten Dach gehört uns."],
+   "wrong": 1,
+   "correction": "Das Haus, dessen Dach rot ist, gehört uns.",
+   "note": "Nach «dessen» steht das Nomen ohne Artikel."
+  },
+  {
+   "type": "wrong",
+   "options": ["Es gibt etwas, was ich dir sagen muss.", "Es gibt etwas, das ich dir sagen muss.", "Es gibt etwas, dass ich dir sagen muss."],
+   "wrong": 2,
+   "correction": "Es gibt etwas, was ich dir sagen muss.",
+   "note": "«Dass» ist kein Relativpronomen."
+  },
+  {
+   "type": "wrong",
+   "options": ["Wer Hunger hat, kann schon essen.", "Wer hat Hunger, kann schon essen.", "Wer Hunger hat, der kann schon essen."],
+   "wrong": 1,
+   "correction": "Wer Hunger hat, kann schon essen.",
+   "note": "Im Relativsatz mit «wer» steht das Verb am Ende."
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Die Stadt,", "wo wir uns kennengelernt haben, ist klein."],
+    ["Der Maler,", "dessen Bilder hier hängen, lebt in Paris."],
+    ["Die Schülerin,", "deren Heft fehlt, soll sich melden."],
+    ["Das ist das Beste,", "was mir je passiert ist."]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "dessen",
+     "items": ["der Baum", "das Land", "mein Onkel"]
+    },
+    {
+     "name": "deren",
+     "items": ["die Firma", "die Kinder", "meine Tante"]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Die Familie, ___ Haus verkauft wurde, ist umgezogen.",
+   "answers": [
+    ["deren"]
+   ],
+   "options": ["dessen", "deren", "der"]
+  },
+  {
+   "type": "gap",
+   "text": "Das ist nicht alles, ___ er gesagt hat.",
+   "answers": [
+    ["was"]
+   ],
+   "options": ["das", "dass", "was"]
+  },
+  {
+   "type": "gap",
+   "text": "Er hat mich angelogen, ___ ich sehr traurig bin.",
+   "answers": [
+    ["worüber"]
+   ],
+   "options": ["worüber", "über das", "was"]
+  },
+  {
+   "type": "gap",
+   "text": "___ nicht fragt, bleibt dumm.",
+   "answers": [
+    ["Wer"]
+   ],
+   "options": ["Der", "Wer", "Was"]
+  },
+  {
+   "type": "gap",
+   "text": "Der Junge, ___ Mutter Ärztin ist, will auch Arzt werden.",
+   "answers": [
+    ["dessen"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Das Tal, ___ wir Ferien machen, ist sehr ruhig.",
+   "answers": [
+    ["wo", "in dem"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Das war das Schönste, ___ ich je gesehen habe.",
+   "answers": [
+    ["was"]
+   ]
+  },
+  {
+   "type": "blocks",
+   "words": ["was", "nichts,", "hilft", "Es gibt", "uns"],
+   "end": ".",
+   "answers": ["Es gibt nichts, was uns hilft."]
+  },
+  {
+   "type": "blocks",
+   "words": ["ist", "deren", "Die Frau,", "Hund", "nett", "bellt,", "sehr"],
+   "end": ".",
+   "answers": ["Die Frau, deren Hund bellt, ist sehr nett."]
+  },
+  {
+   "type": "blocks",
+   "words": ["will,", "muss", "gewinnen", "Wer", "trainieren"],
+   "end": ".",
+   "answers": ["Wer gewinnen will, muss trainieren."]
+  },
+  {
+   "type": "transform",
+   "text": "Das ist der Student. Sein Vater ist Minister.",
+   "task": "Verbinde mit «dessen» oder «deren».",
+   "answers": ["Das ist der Student, dessen Vater Minister ist."]
+  },
+  {
+   "type": "transform",
+   "text": "Ich habe Nachbarn. Ihre Kinder sind sehr laut.",
+   "task": "Verbinde mit «dessen» oder «deren».",
+   "answers": ["Ich habe Nachbarn, deren Kinder sehr laut sind."]
+  },
+  {
+   "type": "transform",
+   "text": "Er hat die Prüfung bestanden. Das freut mich.",
+   "task": "Verbinde mit «was».",
+   "answers": ["Er hat die Prüfung bestanden, was mich freut."]
+  },
+  {
+   "type": "transform",
+   "text": "Jeder, der mitkommen möchte, muss sich anmelden.",
+   "task": "Beginne mit «Wer».",
+   "answers": ["Wer mitkommen möchte, muss sich anmelden."]
+  },
+  {
+   "type": "translate",
+   "en": "That is all I know.",
+   "answers": ["Das ist alles, was ich weiß."]
+  },
+  {
+   "type": "translate",
+   "en": "The man whose car is outside is my uncle.",
+   "answers": ["Der Mann, dessen Auto draußen steht, ist mein Onkel.", "Der Mann, dessen Auto draußen ist, ist mein Onkel."]
+  }
+ ]
+}

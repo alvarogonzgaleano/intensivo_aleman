@@ -1,0 +1,108 @@
+{
+ "id": "T15",
+ "part": "theory",
+ "block": "Artikel, Pronomen und Fälle",
+ "title": "Die vier Fälle",
+ "level": "A1",
+ "rule": "Der Fall zeigt, welche Rolle ein Nomen im Satz hat. Der Nominativ ist das Subjekt (wer? was?). Der Akkusativ ist meistens das direkte Objekt (wen? was?). Der Dativ ist oft die Person, die etwas bekommt (wem?). Der Genitiv zeigt, wem etwas gehört (wessen?). Am Artikel erkennt man den Fall.",
+ "table": {
+  "head": ["Fall", "maskulin", "feminin", "Neutrum", "Plural"],
+  "rows": [
+   ["Nominativ", "der, ein", "die, eine", "das, ein", "die"],
+   ["Akkusativ", "den, einen", "die, eine", "das, ein", "die"],
+   ["Dativ", "dem, einem", "der, einer", "dem, einem", "den + -n"],
+   ["Genitiv", "des, eines + -s", "der, einer", "des, eines + -s", "der"]
+  ]
+ },
+ "examples": ["Der Mann gibt dem Kind den Schlüssel.", "Ich sehe die Frau.", "Wir helfen den Kindern.", "Das ist das Auto des Lehrers."],
+ "achtung": [
+  {
+   "wrong": "Ich habe der Hund.",
+   "right": "Ich habe den Hund.",
+   "note": "Im Akkusativ ändert sich nur der maskuline Artikel: den, einen."
+  },
+  {
+   "wrong": "mit den Kinder",
+   "right": "mit den Kindern",
+   "note": "Im Dativ Plural bekommt das Nomen noch ein -n."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "match",
+   "pairs": [
+    ["Nominativ", "Wer oder was?"],
+    ["Akkusativ", "Wen oder was?"],
+    ["Dativ", "Wem?"],
+    ["Genitiv", "Wessen?"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "___ Zug hat Verspätung.",
+   "answers": [
+    ["Der"]
+   ],
+   "options": ["Der", "Den", "Dem"]
+  },
+  {
+   "type": "gap",
+   "text": "Ich suche ___ Schlüssel.",
+   "answers": [
+    ["den"]
+   ],
+   "options": ["der", "den", "dem"]
+  },
+  {
+   "type": "gap",
+   "text": "Sie gibt ___ Baby Milch.",
+   "answers": [
+    ["dem"]
+   ],
+   "options": ["das", "den", "dem"]
+  },
+  {
+   "type": "gap",
+   "text": "Er kauft ___ Computer.",
+   "answers": [
+    ["einen"]
+   ],
+   "options": ["ein", "einen", "einem"]
+  },
+  {
+   "type": "gap",
+   "text": "Ich schreibe ___ Freundin eine Nachricht. (ein)",
+   "answers": [
+    ["einer"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Das Fell ___ Hundes ist weich.",
+   "answers": [
+    ["des"]
+   ],
+   "options": ["dem", "der", "des"]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "Akkusativ",
+     "items": ["Ich esse den Apfel.", "Wir brauchen einen Tisch."]
+    },
+    {
+     "name": "Dativ",
+     "items": ["Ich danke dem Arzt.", "Das Buch gehört der Lehrerin."]
+    }
+   ]
+  },
+  {
+   "type": "wrong",
+   "options": ["Der Hund beißt den Mann.", "Den Hund beißt der Mann.", "Der Hund beißt der Mann."],
+   "wrong": 2,
+   "correction": "Der Hund beißt den Mann.",
+   "note": "Im Satz steht nur ein Subjekt im Nominativ. Das Objekt steht im Akkusativ."
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "id": "T03",
+ "part": "theory",
+ "block": "Das Genus",
+ "title": "Neutrale Nomen erkennen",
+ "level": "A1",
+ "rule": "Neutral (das) sind alle Nomen auf -chen und -lein, denn sie machen etwas klein. Auch Infinitive als Nomen, Buchstaben, Farben und die meisten Nomen auf -um, -ment und -nis sind neutral. Viele Nomen mit Ge- am Anfang sind ebenfalls neutral. Die meisten Länder und Städte sind neutral, aber man sagt den Artikel nur mit einem Adjektiv: das schöne Bern.",
+ "table": {
+  "head": ["Gruppe", "Beispiele"],
+  "rows": [
+   ["-chen, -lein", "das Mädchen, das Büchlein"],
+   ["Infinitiv", "das Essen, das Schwimmen"],
+   ["-um", "das Zentrum, das Museum"],
+   ["-ment", "das Instrument"],
+   ["-nis", "das Ergebnis, das Geheimnis"],
+   ["Farben und Buchstaben", "das Blau, das A"]
+  ]
+ },
+ "examples": ["Das Rauchen ist hier verboten.", "Das Kätzchen schläft auf dem Sofa.", "Das Museum ist am Montag zu."],
+ "achtung": [
+  {
+   "wrong": "die Mädchen ist nett",
+   "right": "das Mädchen ist nett",
+   "note": "Mit -chen ist jedes Nomen neutral, auch eine Person."
+  },
+  {
+   "wrong": "die Gemüse",
+   "right": "das Gemüse",
+   "note": "Viele Sammelwörter mit Ge- sind neutral: das Gebirge, das Gemüse."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "neutral",
+     "items": ["Brötchen", "Lesen", "Datum", "Dokument"]
+    },
+    {
+     "name": "nicht neutral",
+     "items": ["Heizung", "Tourismus", "Sprache"]
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["die Katze", "das Kätzchen"],
+    ["das Haus", "das Häuschen"],
+    ["der Hund", "das Hündchen"],
+    ["die Blume", "das Blümchen"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "___ Mädchen spielt Fußball.",
+   "answers": [
+    ["Das"]
+   ],
+   "options": ["Die", "Das", "Der"]
+  },
+  {
+   "type": "gap",
+   "text": "___ Kochen macht mir Spaß.",
+   "answers": [
+    ["Das"]
+   ],
+   "options": ["Der", "Die", "Das"]
+  },
+  {
+   "type": "gap",
+   "text": "Nur ein Wort ist neutral: ___.",
+   "answers": [
+    ["Zentrum"]
+   ],
+   "options": ["Zeitung", "Zentrum", "Frühling"]
+  },
+  {
+   "type": "gap",
+   "text": "Ich liebe ___ schöne Luzern.",
+   "answers": [
+    ["das"]
+   ]
+  },
+  {
+   "type": "wrong",
+   "options": ["das Ergebnis", "das Erlaubnis", "das Geheimnis"],
+   "wrong": 1,
+   "correction": "die Erlaubnis",
+   "note": "Einige Nomen auf -nis sind feminin: die Erlaubnis, die Kenntnis."
+  },
+  {
+   "type": "translate",
+   "en": "The museum is closed.",
+   "answers": ["Das Museum ist geschlossen.", "Das Museum ist zu."]
+  }
+ ]
+}

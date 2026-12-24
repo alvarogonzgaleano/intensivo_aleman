@@ -1,0 +1,181 @@
+{
+ "id": "S27",
+ "part": "syntax",
+ "block": "Nebensätze",
+ "title": "Relativsätze I: Nominativ, Akkusativ, Dativ",
+ "level": "B1",
+ "rule": "Ein Relativsatz erklärt ein Nomen. Das Relativpronomen hat das Genus und den Numerus dieses Nomens. Der Fall hängt vom Verb im Relativsatz ab. Das Verb steht am Ende. Eine Präposition steht vor dem Relativpronomen. Um den Relativsatz stehen Kommas.",
+ "table": {
+  "head": ["Fall", "maskulin", "feminin", "Neutrum", "Plural"],
+  "rows": [
+   ["Nominativ", "der", "die", "das", "die"],
+   ["Akkusativ", "den", "die", "das", "die"],
+   ["Dativ", "dem", "der", "dem", "denen"]
+  ]
+ },
+ "examples": ["Der Mann, der dort steht, ist mein Chef.", "Die Jacke, die du trägst, gefällt mir.", "Das ist der Freund, mit dem ich in Rom war.", "Die Leute, denen das Haus gehört, sind verreist."],
+ "achtung": [
+  {
+   "wrong": "Der Mann, ich gestern gesehen habe, ist Arzt.",
+   "right": "Der Mann, den ich gestern gesehen habe, ist Arzt.",
+   "note": "Das Relativpronomen darf im Deutschen nie fehlen."
+  },
+  {
+   "wrong": "Die Kinder, den ich helfe, sind müde.",
+   "right": "Die Kinder, denen ich helfe, sind müde.",
+   "note": "Im Dativ Plural heißt das Relativpronomen «denen»."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Das Buch, das ich lese, ist gut.", "Das Buch, dass ich lese, ist gut.", "Ich lese ein Buch, das gut ist."],
+   "wrong": 1,
+   "correction": "Das Buch, das ich lese, ist gut.",
+   "note": "Das Relativpronomen schreibt man mit einem s."
+  },
+  {
+   "type": "wrong",
+   "options": ["Die Frau, die neben mir wohnt, ist nett.", "Die Frau, die wohnt neben mir, ist nett.", "Neben mir wohnt eine Frau, die nett ist."],
+   "wrong": 1,
+   "correction": "Die Frau, die neben mir wohnt, ist nett.",
+   "note": "Im Relativsatz steht das Verb am Ende."
+  },
+  {
+   "type": "wrong",
+   "options": ["Der Zug, mit dem ich fahre, ist voll.", "Der Zug, den ich nehme, ist voll.", "Der Zug, dem ich mit fahre, ist voll."],
+   "wrong": 2,
+   "correction": "Der Zug, mit dem ich fahre, ist voll.",
+   "note": "Die Präposition steht vor dem Relativpronomen."
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Der Mann,", "der hier wohnt, ist Pilot."],
+    ["Die Frau,", "der ich geholfen habe, hat mir gedankt."],
+    ["Das Kind,", "dem der Ball gehört, weint."],
+    ["Die Freunde,", "mit denen wir reisen, kommen aus Genf."]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "Nominativ",
+     "items": ["der Hund, der bellt", "die Leute, die lachen"]
+    },
+    {
+     "name": "Akkusativ",
+     "items": ["der Hund, den ich suche", "die Suppe, die ich koche"]
+    },
+    {
+     "name": "Dativ",
+     "items": ["der Hund, dem ich Wasser gebe", "die Leute, denen ich glaube"]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Der Tisch, ___ ich gekauft habe, ist zu groß.",
+   "answers": [
+    ["den"]
+   ],
+   "options": ["der", "den", "dem"]
+  },
+  {
+   "type": "gap",
+   "text": "Die Freundin, ___ ich schreibe, lebt in Wien.",
+   "answers": [
+    ["der"]
+   ],
+   "options": ["die", "der", "den"]
+  },
+  {
+   "type": "gap",
+   "text": "Das ist ein Film, ___ mir gefällt.",
+   "answers": [
+    ["der"]
+   ],
+   "options": ["der", "den", "das"]
+  },
+  {
+   "type": "gap",
+   "text": "Die Nachbarn, bei ___ wir essen, sind sehr nett.",
+   "answers": [
+    ["denen"]
+   ],
+   "options": ["den", "die", "denen"]
+  },
+  {
+   "type": "gap",
+   "text": "Das Haus, in ___ ich geboren bin, steht noch.",
+   "answers": [
+    ["dem"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Wie heißt das Lied, ___ du singst?",
+   "answers": [
+    ["das"]
+   ]
+  },
+  {
+   "type": "blocks",
+   "words": ["der", "ist", "Der Schlüssel,", "auf dem Tisch", "liegt,", "meiner"],
+   "end": ".",
+   "answers": ["Der Schlüssel, der auf dem Tisch liegt, ist meiner."]
+  },
+  {
+   "type": "blocks",
+   "words": ["die", "kenne", "Ich", "eine Frau,", "spricht", "fünf Sprachen"],
+   "end": ".",
+   "answers": ["Ich kenne eine Frau, die fünf Sprachen spricht."]
+  },
+  {
+   "type": "blocks",
+   "words": ["mit dem", "das Messer,", "Das ist", "ich", "Brot schneide"],
+   "end": ".",
+   "answers": ["Das ist das Messer, mit dem ich Brot schneide."]
+  },
+  {
+   "type": "transform",
+   "text": "Das ist der Kollege. Ich arbeite mit ihm.",
+   "task": "Verbinde mit einem Relativsatz.",
+   "answers": ["Das ist der Kollege, mit dem ich arbeite."]
+  },
+  {
+   "type": "transform",
+   "text": "Ich suche die Brille. Ich habe sie gestern gekauft.",
+   "task": "Verbinde mit einem Relativsatz.",
+   "answers": ["Ich suche die Brille, die ich gestern gekauft habe."]
+  },
+  {
+   "type": "transform",
+   "text": "Wir haben ein Kind. Es geht schon in die Schule.",
+   "task": "Verbinde mit einem Relativsatz.",
+   "answers": ["Wir haben ein Kind, das schon in die Schule geht."]
+  },
+  {
+   "type": "transform",
+   "text": "Er hat einen Bruder. Er vertraut ihm.",
+   "task": "Verbinde mit einem Relativsatz.",
+   "answers": ["Er hat einen Bruder, dem er vertraut."]
+  },
+  {
+   "type": "translate",
+   "en": "The man who lives here is a teacher.",
+   "answers": ["Der Mann, der hier wohnt, ist Lehrer.", "Der Mann, der hier lebt, ist Lehrer."]
+  },
+  {
+   "type": "translate",
+   "en": "The book that I am reading is interesting.",
+   "answers": ["Das Buch, das ich gerade lese, ist interessant.", "Das Buch, das ich lese, ist interessant."]
+  },
+  {
+   "type": "translate",
+   "en": "That is the woman I work with.",
+   "answers": ["Das ist die Frau, mit der ich arbeite."]
+  }
+ ]
+}

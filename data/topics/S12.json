@@ -1,0 +1,174 @@
+{
+ "id": "S12",
+ "part": "syntax",
+ "block": "Die Wortstellung",
+ "title": "Zeit, Grund, Art und Ort",
+ "level": "A2",
+ "rule": "In der Satzmitte stehen die Angaben oft in dieser Reihenfolge: Zeit (wann?), Grund (warum?), Art (wie?), Ort (wo? wohin?). Eine der Angaben kann auch auf Position 1 stehen. Dann bleiben die anderen in der gleichen Reihenfolge.",
+ "table": {
+  "head": ["Subjekt und Verb", "Zeit", "Grund", "Art", "Ort"],
+  "rows": [
+   ["Ich fahre", "heute", "wegen des Regens", "mit dem Bus", "ins Büro."],
+   ["Wir gehen", "am Sonntag", "–", "zu Fuß", "in die Stadt."]
+  ]
+ },
+ "examples": ["Er fliegt nächste Woche beruflich nach Wien.", "Morgen fahren wir mit dem Zug ans Meer.", "Sie arbeitet seit März gern in Zug."],
+ "achtung": [
+  {
+   "wrong": "Ich fahre nach Bern morgen mit dem Auto.",
+   "right": "Ich fahre morgen mit dem Auto nach Bern.",
+   "note": "Der Ort steht am Ende der Satzmitte."
+  },
+  {
+   "wrong": "Morgen ich fahre mit dem Zug.",
+   "right": "Morgen fahre ich mit dem Zug.",
+   "note": "Auch nach einer Angabe steht das Verb auf Position 2."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Wir fahren morgen nach Genf.", "Wir fahren nach Genf morgen.", "Morgen fahren wir nach Genf."],
+   "wrong": 1,
+   "correction": "Wir fahren morgen nach Genf.",
+   "note": "Die Zeit steht vor dem Ort."
+  },
+  {
+   "type": "wrong",
+   "options": ["Er geht in die Schule zu Fuß.", "Er geht zu Fuß in die Schule.", "Zu Fuß geht er in die Schule."],
+   "wrong": 0,
+   "correction": "Er geht zu Fuß in die Schule.",
+   "note": "Die Art steht vor dem Ort."
+  },
+  {
+   "type": "wrong",
+   "options": ["Sie fliegt im Mai allein nach Rom.", "Im Mai fliegt sie allein nach Rom.", "Sie fliegt nach Rom allein im Mai."],
+   "wrong": 2,
+   "correction": "Sie fliegt im Mai allein nach Rom.",
+   "note": "Die Reihenfolge ist Zeit, Art, Ort."
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "Zeit",
+     "items": ["am Abend", "nächste Woche", "seit gestern"]
+    },
+    {
+     "name": "Grund",
+     "items": ["wegen der Kälte", "aus Liebe", "vor Angst"]
+    },
+    {
+     "name": "Art",
+     "items": ["mit dem Velo", "sehr langsam", "zu Fuß"]
+    },
+    {
+     "name": "Ort",
+     "items": ["nach Hause", "in Lausanne", "am See"]
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Wann?", "um halb sieben"],
+    ["Warum?", "wegen des Staus"],
+    ["Wie?", "mit der Straßenbahn"],
+    ["Wohin?", "ins Kino"]
+   ]
+  },
+  {
+   "type": "blocks",
+   "words": ["nach Österreich", "wir", "mit dem Auto", "Im Winter", "fahren"],
+   "end": ".",
+   "answers": ["Im Winter fahren wir mit dem Auto nach Österreich."]
+  },
+  {
+   "type": "blocks",
+   "words": ["zu Fuß", "Ich", "zum Markt", "gehe", "am Samstag"],
+   "end": ".",
+   "answers": ["Ich gehe am Samstag zu Fuß zum Markt."]
+  },
+  {
+   "type": "blocks",
+   "words": ["in ihrem Zimmer", "Die Kinder", "ruhig", "spielen", "jetzt"],
+   "end": ".",
+   "answers": ["Die Kinder spielen jetzt ruhig in ihrem Zimmer."]
+  },
+  {
+   "type": "blocks",
+   "words": ["mit ihrer Schwester", "Sie", "nach Paris", "fährt", "im April"],
+   "end": ".",
+   "answers": ["Sie fährt im April mit ihrer Schwester nach Paris."]
+  },
+  {
+   "type": "blocks",
+   "words": ["zu Hause", "heute", "Er", "wegen seiner Erkältung", "bleibt"],
+   "end": ".",
+   "answers": ["Er bleibt heute wegen seiner Erkältung zu Hause."]
+  },
+  {
+   "type": "blocks",
+   "words": ["ins Büro", "fährst", "jeden Tag", "du", "mit dem Velo"],
+   "end": "?",
+   "answers": ["Fährst du jeden Tag mit dem Velo ins Büro?"]
+  },
+  {
+   "type": "blocks",
+   "words": ["schnell", "Er", "nach Hause", "nach der Arbeit", "geht"],
+   "end": ".",
+   "answers": ["Er geht nach der Arbeit schnell nach Hause."]
+  },
+  {
+   "type": "order",
+   "words": ["morgen", "nach Chur", "ich", "fahre"],
+   "end": ".",
+   "answers": ["Ich fahre morgen nach Chur.", "Morgen fahre ich nach Chur.", "Nach Chur fahre ich morgen."]
+  },
+  {
+   "type": "order",
+   "words": ["am Freitag", "in die Oper", "Meine Eltern", "gehen"],
+   "end": ".",
+   "answers": ["Meine Eltern gehen am Freitag in die Oper."]
+  },
+  {
+   "type": "transform",
+   "text": "Ich gehe ins Schwimmbad.",
+   "task": "Ergänze «heute» in der Satzmitte.",
+   "answers": ["Ich gehe heute ins Schwimmbad."]
+  },
+  {
+   "type": "transform",
+   "text": "Wir reisen im Herbst nach Japan.",
+   "task": "Ergänze «mit Freunden» in der Satzmitte.",
+   "answers": ["Wir reisen im Herbst mit Freunden nach Japan."]
+  },
+  {
+   "type": "transform",
+   "text": "Sie fährt jeden Morgen mit dem Bus zur Arbeit.",
+   "task": "Beginne mit «Jeden Morgen».",
+   "answers": ["Jeden Morgen fährt sie mit dem Bus zur Arbeit."]
+  },
+  {
+   "type": "transform",
+   "text": "Er sitzt im Park.",
+   "task": "Ergänze «gern» und «am Nachmittag» in der Satzmitte.",
+   "answers": ["Er sitzt am Nachmittag gern im Park.", "Er sitzt gern am Nachmittag im Park."]
+  },
+  {
+   "type": "translate",
+   "en": "Tomorrow I am going to Basel by train.",
+   "answers": ["Morgen fahre ich mit dem Zug nach Basel.", "Ich fahre morgen mit dem Zug nach Basel."]
+  },
+  {
+   "type": "translate",
+   "en": "We walk to school every day.",
+   "answers": ["Wir gehen jeden Tag zu Fuß in die Schule.", "Wir gehen jeden Tag zu Fuß zur Schule.", "Jeden Tag gehen wir zu Fuß in die Schule.", "Jeden Tag gehen wir zu Fuß zur Schule."]
+  },
+  {
+   "type": "translate",
+   "en": "She works in Zurich on Mondays.",
+   "answers": ["Sie arbeitet montags in Zürich.", "Sie arbeitet am Montag in Zürich.", "Montags arbeitet sie in Zürich.", "Am Montag arbeitet sie in Zürich."]
+  }
+ ]
+}

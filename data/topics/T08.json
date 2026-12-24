@@ -1,0 +1,104 @@
+{
+ "id": "T08",
+ "part": "theory",
+ "block": "Wortbildung",
+ "title": "Untrennbare Präfixe",
+ "level": "B1",
+ "rule": "Die Präfixe be-, emp-, ent-, er-, ge-, miss-, ver- und zer- sind untrennbar. Man betont nicht das Präfix, sondern das Verb. Im Partizip II steht kein ge-: Ich habe bezahlt. Einige Präfixe haben eine typische Bedeutung: zer- (kaputt), ent- (weg), er- (ein Ergebnis erreichen), ver- (falsch, weg oder anders werden), miss- (schlecht oder falsch).",
+ "table": {
+  "head": ["Präfix", "Typische Bedeutung", "Beispiel"],
+  "rows": [
+   ["zer-", "in Stücke", "zerbrechen, zerreißen"],
+   ["ent-", "weg", "entfernen, entkommen"],
+   ["er-", "Ergebnis", "erreichen, erfinden"],
+   ["ver-", "falsch oder weg", "sich verlaufen, verlieren"],
+   ["be-", "macht das Verb transitiv", "beantworten"],
+   ["miss-", "falsch, schlecht", "missverstehen"]
+  ]
+ },
+ "examples": ["Das Glas ist zerbrochen.", "Ich habe mich verlaufen.", "Bitte beantworten Sie meine Frage."],
+ "achtung": [
+  {
+   "wrong": "Ich habe gebezahlt.",
+   "right": "Ich habe bezahlt.",
+   "note": "Verben mit untrennbarem Präfix haben kein ge- im Partizip."
+  },
+  {
+   "wrong": "Ich beantworte auf die Frage.",
+   "right": "Ich beantworte die Frage.",
+   "note": "Verben mit be- haben meistens ein Akkusativobjekt ohne Präposition."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "match",
+   "pairs": [
+    ["sich verlaufen", "den falschen Weg gehen"],
+    ["zerreißen", "in Stücke reißen"],
+    ["entfernen", "wegmachen"],
+    ["erfinden", "etwas Neues ausdenken"],
+    ["missverstehen", "falsch verstehen"]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "untrennbar",
+     "items": ["bekommen", "verstehen", "erklären", "gefallen"]
+    },
+    {
+     "name": "trennbar",
+     "items": ["ankommen", "aufstehen", "mitnehmen"]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Das Papier ist nass und ___rissen.",
+   "answers": [
+    ["zer"]
+   ],
+   "options": ["zer", "ent", "miss"]
+  },
+  {
+   "type": "gap",
+   "text": "Entschuldigung, ich habe mich ___rechnet. Es sind zwölf Franken.",
+   "answers": [
+    ["ver"]
+   ],
+   "options": ["be", "er", "ver"]
+  },
+  {
+   "type": "conjugate",
+   "text": "Wer hat das Telefon ___?",
+   "verb": "erfinden",
+   "tense": "Perfekt (Partizip)",
+   "answers": [
+    ["erfunden"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Ich habe deine Adresse ___.",
+   "verb": "vergessen",
+   "tense": "Perfekt (Partizip)",
+   "answers": [
+    ["vergessen"]
+   ]
+  },
+  {
+   "type": "transform",
+   "text": "Ich antworte auf den Brief.",
+   "task": "Schreib den Satz mit «beantworten».",
+   "answers": ["Ich beantworte den Brief."]
+  },
+  {
+   "type": "wrong",
+   "options": ["Ich habe es verstanden.", "Sie hat viel erzählt.", "Er hat die Tür gezerstört."],
+   "wrong": 2,
+   "correction": "Er hat die Tür zerstört.",
+   "note": "Mit «zer-» gibt es kein ge-."
+  }
+ ]
+}

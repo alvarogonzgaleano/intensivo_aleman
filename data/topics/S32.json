@@ -1,0 +1,194 @@
+{
+ "id": "S32",
+ "part": "syntax",
+ "block": "Infinitiv und Passiv",
+ "title": "Zustandspassiv und Alternativen zum Passiv",
+ "level": "B2",
+ "rule": "Das Zustandspassiv mit «sein» beschreibt ein Ergebnis: Die Tür ist geschlossen. Das Vorgangspassiv mit «werden» beschreibt die Handlung: Die Tür wird geschlossen. Statt des Passivs mit «können» oder «müssen» gibt es andere Formen: man, sich lassen, sein + zu + Infinitiv und Adjektive auf -bar.",
+ "table": {
+  "head": ["Form", "Beispiel"],
+  "rows": [
+   ["Passiv", "Das Problem kann gelöst werden."],
+   ["man", "Man kann das Problem lösen."],
+   ["sich lassen", "Das Problem lässt sich lösen."],
+   ["sein + zu", "Das Problem ist zu lösen."],
+   ["-bar", "Das Problem ist lösbar."]
+  ]
+ },
+ "examples": ["Der Laden ist seit einer Stunde geschlossen.", "Das Fenster lässt sich nicht öffnen.", "Die Formulare sind bis Freitag abzugeben."],
+ "achtung": [
+  {
+   "wrong": "Die Tür ist geschlossen worden seit gestern.",
+   "right": "Die Tür ist seit gestern geschlossen.",
+   "note": "Für einen Zustand, der dauert, benutzt man nur «sein» und das Partizip."
+  },
+  {
+   "wrong": "Das Problem lässt sich gelöst werden.",
+   "right": "Das Problem lässt sich lösen.",
+   "note": "Nach «sich lassen» steht der Infinitiv."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Das Wasser ist trinkbar.", "Das Wasser kann getrunken werden.", "Das Wasser ist trinken."],
+   "wrong": 2,
+   "correction": "Das Wasser ist trinkbar.",
+   "note": "Man sagt «ist trinkbar» oder «ist zu trinken»."
+  },
+  {
+   "type": "wrong",
+   "options": ["Die Aufgabe ist zu lösen.", "Die Aufgabe ist lösen.", "Die Aufgabe lässt sich lösen."],
+   "wrong": 1,
+   "correction": "Die Aufgabe ist zu lösen.",
+   "note": "«Sein» braucht hier den Infinitiv mit «zu»."
+  },
+  {
+   "type": "wrong",
+   "options": ["Der Tisch ist schon gedeckt.", "Der Tisch wird gerade gedeckt.", "Der Tisch ist gerade gedeckt werden."],
+   "wrong": 2,
+   "correction": "Der Tisch wird gerade gedeckt.",
+   "note": "Die Handlung läuft noch: «werden» und Partizip."
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "Handlung",
+     "items": ["Die Suppe wird gekocht.", "Das Fenster wurde geöffnet.", "Der Koffer wird gepackt."]
+    },
+    {
+     "name": "Zustand",
+     "items": ["Die Suppe ist gekocht.", "Das Fenster war geöffnet.", "Der Koffer ist gepackt."]
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Der Text ist lesbar.", "Man kann ihn lesen."],
+    ["Der Text ist zu lesen.", "Man muss oder kann ihn lesen."],
+    ["Der Text wird gelesen.", "Jemand liest ihn gerade."],
+    ["Der Text ist gelesen.", "Das Lesen ist fertig."]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Komm rein, der Tisch ___ schon gedeckt.",
+   "answers": [
+    ["ist"]
+   ],
+   "options": ["ist", "wird", "hat"]
+  },
+  {
+   "type": "gap",
+   "text": "Das alte Radio lässt ___ noch reparieren.",
+   "answers": [
+    ["sich"]
+   ],
+   "options": ["es", "sich", "ihm"]
+  },
+  {
+   "type": "gap",
+   "text": "Der Schmerz ist kaum ___.",
+   "answers": [
+    ["auszuhalten"]
+   ],
+   "options": ["aushalten", "auszuhalten", "ausgehalten werden"]
+  },
+  {
+   "type": "gap",
+   "text": "Die Pilze sind essbar. = Man ___ sie essen.",
+   "answers": [
+    ["kann"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Der Fehler war leicht zu ___. (finden)",
+   "answers": [
+    ["finden"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Als wir ankamen, ___ das Museum schon ___.",
+   "verb": "schließen",
+   "tense": "Zustandspassiv Präteritum",
+   "answers": [
+    ["war"],
+    ["geschlossen"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Das Auto ___ heute noch ___.",
+   "verb": "waschen",
+   "tense": "Vorgangspassiv Präsens",
+   "answers": [
+    ["wird"],
+    ["gewaschen"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Diese Frage ___ sich leicht beantworten.",
+   "verb": "lassen",
+   "tense": "Präsens",
+   "answers": [
+    ["lässt"]
+   ]
+  },
+  {
+   "type": "order",
+   "words": ["Die Rechnung", "zu", "ist", "sofort", "bezahlen"],
+   "end": ".",
+   "answers": ["Die Rechnung ist sofort zu bezahlen."]
+  },
+  {
+   "type": "order",
+   "words": ["sich", "Der Schrank", "öffnen", "nicht", "lässt"],
+   "end": ".",
+   "answers": ["Der Schrank lässt sich nicht öffnen."]
+  },
+  {
+   "type": "transform",
+   "text": "Die Datei kann nicht geöffnet werden.",
+   "task": "Schreib den Satz mit «sich lassen».",
+   "answers": ["Die Datei lässt sich nicht öffnen."]
+  },
+  {
+   "type": "transform",
+   "text": "Der Müll muss getrennt werden.",
+   "task": "Schreib den Satz mit «sein … zu».",
+   "answers": ["Der Müll ist zu trennen."]
+  },
+  {
+   "type": "transform",
+   "text": "Die Wohnung kann bezahlt werden.",
+   "task": "Schreib den Satz mit einem Adjektiv auf «-bar».",
+   "answers": ["Die Wohnung ist bezahlbar."]
+  },
+  {
+   "type": "transform",
+   "text": "Das Gerät lässt sich leicht reinigen.",
+   "task": "Schreib den Satz mit «man kann».",
+   "answers": ["Man kann das Gerät leicht reinigen.", "Das Gerät kann man leicht reinigen."]
+  },
+  {
+   "type": "translate",
+   "en": "The shop is closed.",
+   "answers": ["Der Laden ist geschlossen.", "Der Laden ist zu.", "Das Geschäft ist geschlossen.", "Das Geschäft ist zu."]
+  },
+  {
+   "type": "translate",
+   "en": "The door cannot be opened. (sich lassen)",
+   "answers": ["Die Tür lässt sich nicht öffnen."]
+  },
+  {
+   "type": "translate",
+   "en": "The letter has already been written. (state)",
+   "answers": ["Der Brief ist schon geschrieben.", "Der Brief ist bereits geschrieben."]
+  }
+ ]
+}

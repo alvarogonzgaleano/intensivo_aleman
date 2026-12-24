@@ -1,0 +1,108 @@
+{
+ "id": "T09",
+ "part": "theory",
+ "block": "Wortbildung",
+ "title": "Trennbare Präfixe",
+ "level": "A2",
+ "rule": "Trennbare Präfixe sind betont und stehen im Hauptsatz am Ende: Ich stehe auf. Im Partizip steht ge- in der Mitte: aufgestanden. Mit «zu» heißt es: aufzustehen. Viele Präfixe haben eine klare Bedeutung: ein- (hinein), aus- (hinaus oder Ende), ab- (weg), mit- (zusammen), zurück- (wieder zum Anfang), weiter- (nicht aufhören).",
+ "table": {
+  "head": ["Präfix", "Bedeutung", "Beispiel"],
+  "rows": [
+   ["ein-", "hinein, Beginn", "einsteigen, einschalten"],
+   ["aus-", "hinaus, Ende", "aussteigen, ausschalten"],
+   ["ab-", "weg, nach unten", "abfahren, abnehmen"],
+   ["an-", "Ziel, Beginn", "ankommen, anmachen"],
+   ["auf-", "öffnen, nach oben", "aufmachen, aufstehen"],
+   ["zu-", "schließen", "zumachen"],
+   ["mit-", "zusammen", "mitkommen"],
+   ["zurück-", "wieder zum Anfang", "zurückgeben"]
+  ]
+ },
+ "examples": ["Steig bitte ein, der Zug fährt ab!", "Mach das Licht aus und die Tür zu!", "Ich habe gestern Lea eingeladen."],
+ "achtung": [
+  {
+   "wrong": "Ich aufstehe um sieben.",
+   "right": "Ich stehe um sieben auf.",
+   "note": "Im Hauptsatz steht das Präfix am Ende."
+  },
+  {
+   "wrong": "Ich habe geaufmacht.",
+   "right": "Ich habe aufgemacht.",
+   "note": "Das ge- steht zwischen Präfix und Verb."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "match",
+   "pairs": [
+    ["einsteigen", "aussteigen"],
+    ["aufmachen", "zumachen"],
+    ["ankommen", "abfahren"],
+    ["zunehmen", "abnehmen"],
+    ["einschalten", "ausschalten"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Es ist kalt. Mach bitte das Fenster ___!",
+   "answers": [
+    ["zu"]
+   ],
+   "options": ["auf", "zu", "ein"]
+  },
+  {
+   "type": "gap",
+   "text": "Wir gehen ins Kino. Kommst du ___?",
+   "answers": [
+    ["mit"]
+   ],
+   "options": ["ab", "ein", "mit"]
+  },
+  {
+   "type": "gap",
+   "text": "Ich habe das Buch gelesen. Ich gebe es dir ___.",
+   "answers": [
+    ["zurück"]
+   ],
+   "options": ["zurück", "weiter", "an"]
+  },
+  {
+   "type": "gap",
+   "text": "Der Zug aus Genf kommt um zehn Uhr ___.",
+   "answers": [
+    ["an"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Wann bist du heute ___?",
+   "verb": "aufstehen",
+   "tense": "Perfekt (Partizip)",
+   "answers": [
+    ["aufgestanden"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Wir haben das ganze Wochenende ___.",
+   "verb": "fernsehen",
+   "tense": "Perfekt (Partizip)",
+   "answers": [
+    ["ferngesehen"]
+   ]
+  },
+  {
+   "type": "order",
+   "words": ["ein", "heute", "Ich", "im Supermarkt", "kaufe"],
+   "end": ".",
+   "answers": ["Ich kaufe heute im Supermarkt ein."]
+  },
+  {
+   "type": "wrong",
+   "options": ["Er ruft mich an.", "Er anruft mich.", "Er hat mich angerufen."],
+   "wrong": 1,
+   "correction": "Er ruft mich an.",
+   "note": "«Anrufen» ist trennbar."
+  }
+ ]
+}

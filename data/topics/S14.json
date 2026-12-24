@@ -1,0 +1,175 @@
+{
+ "id": "S14",
+ "part": "syntax",
+ "block": "Die Wortstellung",
+ "title": "Das Nachfeld",
+ "level": "B2",
+ "rule": "Das Nachfeld ist der Platz nach dem letzten Verbteil. Dort stehen fast alle Nebensätze und Infinitivsätze mit «zu». Auch Vergleiche mit «als» und «wie» stehen meistens dort. Lange Angaben mit Präposition können ins Nachfeld rücken, wenn der Satz sonst schwer zu verstehen ist. Pronomen und kurze Objekte stehen nie im Nachfeld.",
+ "table": {
+  "head": ["Mittelfeld", "Letzter Verbteil", "Nachfeld"],
+  "rows": [
+   ["Sie ist schneller", "gelaufen", "als ihr Bruder."],
+   ["Er hat mir", "erzählt,", "dass er umzieht."],
+   ["Ich habe das Buch", "gelesen,", "das du mir geschenkt hast."],
+   ["Wir haben lange", "gesprochen", "über die Arbeit, das Leben und die Zukunft."]
+  ]
+ },
+ "examples": ["Das Hotel war besser ausgestattet als im letzten Jahr.", "Er hat den Zug genommen, der um sechs abfährt.", "Ich habe mich gefreut, dich zu sehen."],
+ "achtung": [
+  {
+   "wrong": "Ich habe gesehen ihn.",
+   "right": "Ich habe ihn gesehen.",
+   "note": "Ein Pronomen steht nie im Nachfeld."
+  },
+  {
+   "wrong": "Er hat, weil er krank war, gefehlt, gestern.",
+   "right": "Er hat gestern gefehlt, weil er krank war.",
+   "note": "Kurze Angaben stehen im Mittelfeld, Nebensätze im Nachfeld."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Er ist größer geworden als sein Vater.", "Er ist als sein Vater geworden größer.", "Er ist jetzt größer als sein Vater."],
+   "wrong": 1,
+   "correction": "Er ist größer geworden als sein Vater.",
+   "note": "Der Vergleich steht nach dem letzten Verbteil."
+  },
+  {
+   "type": "wrong",
+   "options": ["Sie hat gekauft das.", "Sie hat das gekauft.", "Das hat sie gekauft."],
+   "wrong": 0,
+   "correction": "Sie hat das gekauft.",
+   "note": "Ein Pronomen bleibt vor dem Partizip."
+  },
+  {
+   "type": "wrong",
+   "options": ["Ich habe vergessen, dir zu schreiben.", "Ich habe dir zu schreiben vergessen gestern.", "Gestern habe ich vergessen, dir zu schreiben."],
+   "wrong": 1,
+   "correction": "Ich habe gestern vergessen, dir zu schreiben.",
+   "note": "«Gestern» gehört ins Mittelfeld, der Infinitivsatz ins Nachfeld."
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "gehört ins Nachfeld",
+     "items": ["als ich dachte", "dass er krank ist", "um dich zu sehen"]
+    },
+    {
+     "name": "bleibt im Mittelfeld",
+     "items": ["ihn", "gestern", "sehr schnell"]
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Der Film hat länger gedauert,", "als wir gedacht hatten."],
+    ["Wir haben uns entschieden,", "das Angebot anzunehmen."],
+    ["Sie hat den Mann geheiratet,", "den sie in Oslo kennengelernt hat."],
+    ["Er ist so stark", "wie ein Bär."]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Er hat mehr verdient ___ seine Kollegen.",
+   "answers": [
+    ["als"]
+   ],
+   "options": ["wie", "als", "dass"]
+  },
+  {
+   "type": "gap",
+   "text": "Sie hat genauso gut gespielt ___ gestern.",
+   "answers": [
+    ["wie"]
+   ],
+   "options": ["wie", "als", "so"]
+  },
+  {
+   "type": "gap",
+   "text": "Ich habe gehofft, ___ du anrufst.",
+   "answers": [
+    ["dass"]
+   ],
+   "options": ["ob", "wenn", "dass"]
+  },
+  {
+   "type": "gap",
+   "text": "Wir haben uns gefreut, euch ___. (treffen)",
+   "answers": [
+    ["zu treffen"]
+   ]
+  },
+  {
+   "type": "blocks",
+   "words": ["gearbeitet", "Er", "als sonst", "heute", "hat", "länger"],
+   "end": ".",
+   "answers": ["Er hat heute länger gearbeitet als sonst.", "Er hat heute länger als sonst gearbeitet."]
+  },
+  {
+   "type": "blocks",
+   "words": ["versprochen,", "Sie", "mir zu helfen", "mir", "hat"],
+   "end": ".",
+   "answers": ["Sie hat mir versprochen, mir zu helfen."]
+  },
+  {
+   "type": "blocks",
+   "words": ["das Kleid", "das im Fenster hing", "hat", "gekauft,", "Lea"],
+   "end": ".",
+   "answers": ["Lea hat das Kleid gekauft, das im Fenster hing."]
+  },
+  {
+   "type": "blocks",
+   "words": ["dass du krank bist", "nicht", "habe", "gewusst,", "Ich"],
+   "end": ".",
+   "answers": ["Ich habe nicht gewusst, dass du krank bist."]
+  },
+  {
+   "type": "blocks",
+   "words": ["schneller", "Du", "bist", "als ich", "gerannt"],
+   "end": ".",
+   "answers": ["Du bist schneller gerannt als ich.", "Du bist schneller als ich gerannt."]
+  },
+  {
+   "type": "transform",
+   "text": "Sie hat lauter als die anderen gesungen.",
+   "task": "Stell den Vergleich ins Nachfeld.",
+   "answers": ["Sie hat lauter gesungen als die anderen."]
+  },
+  {
+   "type": "transform",
+   "text": "Ich habe die Frau, die gestern hier war, getroffen.",
+   "task": "Stell den Relativsatz ins Nachfeld.",
+   "answers": ["Ich habe die Frau getroffen, die gestern hier war."]
+  },
+  {
+   "type": "transform",
+   "text": "Er ist, weil der Bus nicht kam, zu Fuß gegangen.",
+   "task": "Stell den Nebensatz ins Nachfeld.",
+   "answers": ["Er ist zu Fuß gegangen, weil der Bus nicht kam."]
+  },
+  {
+   "type": "transform",
+   "text": "Dass du kommst, hat er mir gesagt.",
+   "task": "Beginne mit «Er».",
+   "answers": ["Er hat mir gesagt, dass du kommst."]
+  },
+  {
+   "type": "translate",
+   "en": "The exam was easier than I had thought.",
+   "answers": ["Die Prüfung war leichter, als ich gedacht hatte.", "Die Prüfung war leichter, als ich gedacht habe.", "Die Prüfung war einfacher, als ich gedacht hatte.", "Die Prüfung war einfacher, als ich gedacht habe.", "Die Prüfung war leichter, als ich dachte.", "Die Prüfung war einfacher, als ich dachte."]
+  },
+  {
+   "type": "translate",
+   "en": "He has eaten more than I have.",
+   "answers": ["Er hat mehr gegessen als ich.", "Er hat mehr als ich gegessen."]
+  },
+  {
+   "type": "translate",
+   "en": "I have decided to stay.",
+   "answers": ["Ich habe mich entschieden, zu bleiben.", "Ich habe entschieden, zu bleiben.", "Ich habe beschlossen, zu bleiben.", "Ich habe mich entschlossen, zu bleiben."]
+  }
+ ]
+}

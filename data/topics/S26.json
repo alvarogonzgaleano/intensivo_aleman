@@ -1,0 +1,186 @@
+{
+ "id": "S26",
+ "part": "syntax",
+ "block": "Nebensätze",
+ "title": "Vergleiche im Satz: als ob, je … desto",
+ "level": "B2",
+ "rule": "«Als ob» vergleicht mit etwas, das nicht real ist oder nur so aussieht. Danach steht meistens der Konjunktiv II und das Verb steht am Ende. Bei «als» ohne «ob» kommt das Verb direkt danach. «Je … desto» verbindet zwei Entwicklungen: Nach «je» steht ein Nebensatz, nach «desto» oder «umso» und dem Komparativ kommt sofort das Verb.",
+ "table": {
+  "head": ["Struktur", "Beispiel"],
+  "rows": [
+   ["als ob", "Er tut, als ob er schlafen würde."],
+   ["als + Verb", "Er tut, als würde er schlafen."],
+   ["je … desto", "Je älter er wird, desto ruhiger ist er."],
+   ["je … umso", "Je mehr ich lese, umso mehr weiß ich."]
+  ]
+ },
+ "examples": ["Sie sieht aus, als hätte sie geweint.", "Je früher du kommst, desto besser ist dein Platz.", "Es scheint, als ob es bald regnen würde."],
+ "achtung": [
+  {
+   "wrong": "Je mehr ich übe, desto ich werde besser.",
+   "right": "Je mehr ich übe, desto besser werde ich.",
+   "note": "Nach «desto» steht der Komparativ, dann das Verb."
+  },
+  {
+   "wrong": "Er tut, als ob würde er schlafen.",
+   "right": "Er tut, als ob er schlafen würde.",
+   "note": "Mit «ob» steht das Verb am Ende, ohne «ob» direkt nach «als»."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Je länger ich warte, desto müder werde ich.", "Je länger warte ich, desto müder werde ich.", "Je länger ich warte, umso müder werde ich."],
+   "wrong": 1,
+   "correction": "Je länger ich warte, desto müder werde ich.",
+   "note": "Im Satz mit «je» steht das Verb am Ende."
+  },
+  {
+   "type": "wrong",
+   "options": ["Er redet, als wüsste er alles.", "Er redet, als ob er alles wüsste.", "Er redet, als er alles wüsste."],
+   "wrong": 2,
+   "correction": "Er redet, als wüsste er alles.",
+   "note": "Nach «als» ohne «ob» kommt das Verb."
+  },
+  {
+   "type": "wrong",
+   "options": ["Je mehr, desto besser.", "Je teurer das Auto, desto höher die Steuer.", "Je teuer das Auto ist, desto höher ist die Steuer."],
+   "wrong": 2,
+   "correction": "Je teurer das Auto ist, desto höher ist die Steuer.",
+   "note": "Nach «je» steht ein Komparativ."
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Je kälter es wird,", "desto wärmer ziehe ich mich an."],
+    ["Er tut so,", "als wäre er der Chef."],
+    ["Je weniger du schläfst,", "desto schlechter lernst du."],
+    ["Es riecht,", "als ob etwas brennen würde."]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "Verb am Ende",
+     "items": ["als ob", "je"]
+    },
+    {
+     "name": "Verb direkt danach",
+     "items": ["desto + Komparativ", "als (ohne «ob»)", "umso + Komparativ"]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Je ___ der Berg ist, desto dünner ist die Luft.",
+   "answers": [
+    ["höher"]
+   ],
+   "options": ["hoch", "höher", "am höchsten"]
+  },
+  {
+   "type": "gap",
+   "text": "Sie spricht, ___ ob sie in Berlin geboren wäre.",
+   "answers": [
+    ["als"]
+   ],
+   "options": ["wie", "als", "so"]
+  },
+  {
+   "type": "gap",
+   "text": "Je mehr du bezahlst, desto ___ das Zimmer.",
+   "answers": [
+    ["größer ist"]
+   ],
+   "options": ["größer ist", "ist größer", "das ist größer"]
+  },
+  {
+   "type": "gap",
+   "text": "Er sieht aus, als ___ er krank.",
+   "answers": [
+    ["wäre"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "___ weniger Autos fahren, desto sauberer ist die Luft.",
+   "answers": [
+    ["Je"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Sie tut, als ob sie mich nicht ___.",
+   "verb": "sehen",
+   "tense": "Konjunktiv II der Vergangenheit",
+   "answers": [
+    ["gesehen hätte"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Er lacht, als ___ er verrückt.",
+   "verb": "sein",
+   "tense": "Konjunktiv II",
+   "answers": [
+    ["wäre"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Je öfter er sie ___, desto mehr mag er sie.",
+   "verb": "treffen",
+   "tense": "Präsens",
+   "answers": [
+    ["trifft"]
+   ]
+  },
+  {
+   "type": "blocks",
+   "words": ["ich", "Je", "desto", "trinke,", "schlechter", "schlafe", "mehr Kaffee", "ich"],
+   "end": ".",
+   "answers": ["Je mehr Kaffee ich trinke, desto schlechter schlafe ich."]
+  },
+  {
+   "type": "blocks",
+   "words": ["keine Zeit", "er", "Er", "als", "tut,", "hätte"],
+   "end": ".",
+   "answers": ["Er tut, als hätte er keine Zeit."]
+  },
+  {
+   "type": "blocks",
+   "words": ["alles verstehen", "Sie", "als ob", "würde", "sie", "nickt,"],
+   "end": ".",
+   "answers": ["Sie nickt, als ob sie alles verstehen würde."]
+  },
+  {
+   "type": "transform",
+   "text": "Er ist nicht reich, aber er lebt so.",
+   "task": "Beginne mit «Er lebt, als ob …».",
+   "answers": ["Er lebt, als ob er reich wäre."]
+  },
+  {
+   "type": "transform",
+   "text": "Sie tut, als ob sie schlafen würde.",
+   "task": "Schreib den Satz ohne «ob».",
+   "answers": ["Sie tut, als würde sie schlafen.", "Sie tut, als schliefe sie."]
+  },
+  {
+   "type": "transform",
+   "text": "Wenn man viel übt, wird man sicherer.",
+   "task": "Schreib den Satz mit «je mehr …, desto».",
+   "answers": ["Je mehr man übt, desto sicherer wird man."]
+  },
+  {
+   "type": "translate",
+   "en": "The more I learn, the more I understand.",
+   "answers": ["Je mehr ich lerne, desto mehr verstehe ich.", "Je mehr ich lerne, umso mehr verstehe ich."]
+  },
+  {
+   "type": "translate",
+   "en": "He acts as if he knew nothing.",
+   "answers": ["Er tut so, als ob er nichts wüsste.", "Er tut so, als ob er nichts wissen würde.", "Er tut, als ob er nichts wüsste.", "Er tut, als ob er nichts wissen würde.", "Er tut so, als wüsste er nichts.", "Er tut so, als würde er nichts wissen.", "Er tut, als wüsste er nichts.", "Er tut, als würde er nichts wissen."]
+  }
+ ]
+}

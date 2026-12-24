@@ -1,0 +1,175 @@
+{
+ "id": "S16",
+ "part": "syntax",
+ "block": "Hauptsätze verbinden",
+ "title": "deshalb, trotzdem, sonst",
+ "level": "B1",
+ "rule": "«Deshalb», «deswegen», «darum», «trotzdem», «sonst», «dann» und «außerdem» verbinden zwei Hauptsätze und sind selbst ein Satzteil. Stehen sie auf Position 1, folgt sofort das Verb. Sie können auch in der Satzmitte stehen. «Deshalb» nennt eine Folge, «trotzdem» etwas Unerwartetes und «sonst» die Folge, wenn man etwas nicht tut.",
+ "table": {
+  "head": ["Satz 1", "Position 1", "Verb", "Rest"],
+  "rows": [
+   ["Ich bin krank,", "deshalb", "bleibe", "ich zu Hause."],
+   ["Es regnet,", "trotzdem", "gehen", "wir spazieren."],
+   ["Beeil dich,", "sonst", "kommst", "du zu spät."]
+  ]
+ },
+ "examples": ["Er hat viel gelernt, deswegen ist er ruhig.", "Das Hotel war teuer. Wir hatten trotzdem kein warmes Wasser.", "Die Wohnung ist hell, außerdem liegt sie zentral."],
+ "achtung": [
+  {
+   "wrong": "Ich bin krank, deshalb ich bleibe zu Hause.",
+   "right": "Ich bin krank, deshalb bleibe ich zu Hause.",
+   "note": "«Deshalb» steht auf Position 1. Danach kommt das Verb."
+  },
+  {
+   "wrong": "Ich gehe zum Arzt, deshalb bin ich krank.",
+   "right": "Ich bin krank, deshalb gehe ich zum Arzt.",
+   "note": "Zuerst kommt der Grund, dann mit «deshalb» die Folge."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Es ist kalt, trotzdem schwimmt er.", "Es ist kalt, trotzdem er schwimmt.", "Es ist kalt, er schwimmt trotzdem."],
+   "wrong": 1,
+   "correction": "Es ist kalt, trotzdem schwimmt er.",
+   "note": "Nach «trotzdem» steht das Verb."
+  },
+  {
+   "type": "wrong",
+   "options": ["Der Bus kam nicht, deshalb ging ich zu Fuß.", "Der Bus kam nicht, trotzdem ging ich zu Fuß.", "Ich ging zu Fuß, weil der Bus nicht kam."],
+   "wrong": 1,
+   "correction": "Der Bus kam nicht, deshalb ging ich zu Fuß.",
+   "note": "Das ist eine logische Folge. Hier passt «deshalb»."
+  },
+  {
+   "type": "wrong",
+   "options": ["Nimm den Schirm, sonst wirst du nass.", "Nimm den Schirm, sonst du wirst nass.", "Wenn du keinen Schirm nimmst, wirst du nass."],
+   "wrong": 1,
+   "correction": "Nimm den Schirm, sonst wirst du nass.",
+   "note": "«Sonst» steht auf Position 1."
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Der Lift ist kaputt,", "deshalb nehmen wir die Treppe."],
+    ["Ich habe wenig Geld,", "trotzdem kaufe ich das Bild."],
+    ["Sprich leiser,", "sonst wacht das Kind auf."],
+    ["Sie ist klug,", "außerdem ist sie sehr nett."]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "Folge",
+     "items": ["deshalb", "deswegen", "darum", "daher"]
+    },
+    {
+     "name": "Unerwartetes",
+     "items": ["trotzdem", "dennoch"]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Ich habe den Wecker nicht gehört, ___ bin ich zu spät.",
+   "answers": [
+    ["deshalb"]
+   ],
+   "options": ["trotzdem", "deshalb", "sonst"]
+  },
+  {
+   "type": "gap",
+   "text": "Sie hat Fieber, ___ geht sie ins Büro.",
+   "answers": [
+    ["trotzdem"]
+   ],
+   "options": ["trotzdem", "darum", "sonst"]
+  },
+  {
+   "type": "gap",
+   "text": "Du musst dich anmelden, ___ bekommst du keinen Platz.",
+   "answers": [
+    ["sonst"]
+   ],
+   "options": ["deshalb", "trotzdem", "sonst"]
+  },
+  {
+   "type": "gap",
+   "text": "Er kocht nicht gern, ___ isst er oft im Restaurant.",
+   "answers": [
+    ["deshalb", "deswegen", "darum", "daher"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Das Essen war kalt, ___ hat es allen geschmeckt.",
+   "answers": [
+    ["trotzdem", "dennoch"]
+   ]
+  },
+  {
+   "type": "blocks",
+   "words": ["ich", "müde,", "Ich", "früh ins Bett", "deshalb", "bin", "gehe"],
+   "end": ".",
+   "answers": ["Ich bin müde, deshalb gehe ich früh ins Bett."]
+  },
+  {
+   "type": "blocks",
+   "words": ["ist", "er", "Er", "trotzdem", "arbeitet", "krank,"],
+   "end": ".",
+   "answers": ["Er ist krank, trotzdem arbeitet er."]
+  },
+  {
+   "type": "blocks",
+   "words": ["sonst", "Fahr langsam,", "passiert", "ein Unfall"],
+   "end": ".",
+   "answers": ["Fahr langsam, sonst passiert ein Unfall."]
+  },
+  {
+   "type": "blocks",
+   "words": ["sauber", "Das Zimmer", "außerdem", "war", "war", "es", "billig,"],
+   "end": ".",
+   "answers": ["Das Zimmer war billig, außerdem war es sauber."]
+  },
+  {
+   "type": "transform",
+   "text": "Weil ich kein Auto habe, fahre ich mit dem Zug.",
+   "task": "Schreib zwei Hauptsätze mit «deshalb».",
+   "answers": ["Ich habe kein Auto, deshalb fahre ich mit dem Zug."]
+  },
+  {
+   "type": "transform",
+   "text": "Obwohl es schneit, fährt er mit dem Velo.",
+   "task": "Schreib zwei Hauptsätze mit «trotzdem».",
+   "answers": ["Es schneit, trotzdem fährt er mit dem Velo.", "Es schneit, er fährt trotzdem mit dem Velo."]
+  },
+  {
+   "type": "transform",
+   "text": "Wenn du nicht isst, wirst du krank.",
+   "task": "Beginne mit «Iss» und benutze «sonst».",
+   "answers": ["Iss, sonst wirst du krank.", "Iss etwas, sonst wirst du krank."]
+  },
+  {
+   "type": "transform",
+   "text": "Ich gehe nicht mit, weil ich lernen muss.",
+   "task": "Schreib zwei Hauptsätze mit «deshalb».",
+   "answers": ["Ich muss lernen, deshalb gehe ich nicht mit."]
+  },
+  {
+   "type": "translate",
+   "en": "I am hungry, that is why I am cooking.",
+   "answers": ["Ich habe Hunger, deshalb koche ich.", "Ich habe Hunger, deswegen koche ich.", "Ich habe Hunger, darum koche ich.", "Ich habe Hunger, daher koche ich."]
+  },
+  {
+   "type": "translate",
+   "en": "It is late, but he is still working anyway. (trotzdem)",
+   "answers": ["Es ist spät, trotzdem arbeitet er noch.", "Es ist spät, trotzdem arbeitet er.", "Es ist spät, aber er arbeitet trotzdem noch.", "Es ist spät, aber er arbeitet trotzdem.", "Es ist spät, er arbeitet trotzdem noch.", "Es ist spät, er arbeitet trotzdem."]
+  },
+  {
+   "type": "translate",
+   "en": "Run, otherwise you will miss the bus!",
+   "answers": ["Lauf, sonst verpasst du den Bus!"]
+  }
+ ]
+}

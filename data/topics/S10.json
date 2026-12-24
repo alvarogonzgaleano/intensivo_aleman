@@ -1,0 +1,184 @@
+{
+ "id": "S10",
+ "part": "syntax",
+ "block": "Das Verb und seine Ergänzungen",
+ "title": "Das Wort «es»",
+ "level": "B1",
+ "rule": "«Es» kann ein Nomen im Neutrum ersetzen. Bei Wetter, Zeit und festen Ausdrücken wie «es gibt», «es geht um» ist «es» das Subjekt und bleibt immer im Satz. Es kann auch auf einen späteren dass-Satz oder Infinitiv zeigen: Es freut mich, dass du kommst. Steht der Nebensatz vorne, fällt dieses «es» weg.",
+ "table": {
+  "head": ["Funktion", "«Es» auf Position 1", "Etwas anderes auf Position 1"],
+  "rows": [
+   ["Wetter", "Es regnet heute.", "Heute regnet es."],
+   ["fester Ausdruck", "Es gibt hier kein Wasser.", "Hier gibt es kein Wasser."],
+   ["zeigt auf einen Nebensatz", "Es ist schön, dass du da bist.", "Dass du da bist, ist schön."],
+   ["nur Platzhalter", "Es kamen viele Gäste.", "Viele Gäste kamen."]
+  ]
+ },
+ "examples": ["Wie geht es dir?", "In der Schweiz schneit es oft.", "Es klingelt, machst du bitte auf?", "In dem Buch geht es um eine Familie aus Chur."],
+ "achtung": [
+  {
+   "wrong": "Heute regnet.",
+   "right": "Heute regnet es.",
+   "note": "Bei Wetterverben ist «es» das Subjekt und fällt nie weg."
+  },
+  {
+   "wrong": "Dass du da bist, es freut mich.",
+   "right": "Dass du da bist, freut mich.",
+   "note": "Steht der Nebensatz vorne, braucht man «es» nicht."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Hier gibt es viele Seen.", "Es gibt hier viele Seen.", "Hier gibt viele Seen."],
+   "wrong": 2,
+   "correction": "Hier gibt es viele Seen.",
+   "note": "«Es gibt» verliert sein «es» nie."
+  },
+  {
+   "type": "wrong",
+   "options": ["Es sind viele Leute gekommen.", "Viele Leute sind gekommen.", "Viele Leute sind es gekommen."],
+   "wrong": 2,
+   "correction": "Viele Leute sind gekommen.",
+   "note": "Dieses «es» steht nur auf Position 1."
+  },
+  {
+   "type": "wrong",
+   "options": ["Mir geht es gut.", "Mir geht gut.", "Es geht mir gut."],
+   "wrong": 1,
+   "correction": "Mir geht es gut.",
+   "note": "«Es geht mir» ist ein fester Ausdruck."
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "«es» bleibt",
+     "items": ["Es schneit seit gestern.", "Es gibt ein Problem.", "Es geht um viel Geld."]
+    },
+    {
+     "name": "«es» fällt weg, wenn ein anderer Satzteil vorne steht",
+     "items": ["Es warten drei Leute draußen.", "Es fehlt noch ein Stuhl.", "Es ist gestern ein Unfall passiert."]
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Es tut mir leid,", "dass ich dich geweckt habe."],
+    ["Es ist verboten,", "hier zu rauchen."],
+    ["Es klopft.", "Ist das der Nachbar?"],
+    ["Es ist schon spät.", "Wir müssen gehen."]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Im Winter wird ___ früh dunkel.",
+   "answers": [
+    ["es"]
+   ],
+   "options": ["es", "sie", "man"]
+  },
+  {
+   "type": "gap",
+   "text": "Wo ist mein Handy? – ___ liegt auf dem Tisch.",
+   "answers": [
+    ["Es"]
+   ],
+   "options": ["Er", "Es", "Das"]
+  },
+  {
+   "type": "gap",
+   "text": "Worum geht ___ in diesem Film?",
+   "answers": [
+    ["es"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Mir gefällt ___ hier sehr gut.",
+   "answers": [
+    ["es"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Hier ___ es keinen Parkplatz.",
+   "verb": "geben",
+   "tense": "Präsens",
+   "answers": [
+    ["gibt"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Gestern ___ es den ganzen Tag ___.",
+   "verb": "regnen",
+   "tense": "Perfekt",
+   "answers": [
+    ["hat"],
+    ["geregnet"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "In dem Gespräch ___ es um meine Zukunft.",
+   "verb": "gehen",
+   "tense": "Präteritum",
+   "answers": [
+    ["ging"]
+   ]
+  },
+  {
+   "type": "order",
+   "words": ["es", "geht", "deinen Eltern", "wie"],
+   "end": "?",
+   "answers": ["Wie geht es deinen Eltern?"]
+  },
+  {
+   "type": "order",
+   "words": ["es", "Morgen", "bestimmt", "schneit"],
+   "end": ".",
+   "answers": ["Morgen schneit es bestimmt."]
+  },
+  {
+   "type": "order",
+   "words": ["gibt", "In diesem Dorf", "keine Schule", "es"],
+   "end": ".",
+   "answers": ["In diesem Dorf gibt es keine Schule."]
+  },
+  {
+   "type": "transform",
+   "text": "Es donnert.",
+   "task": "Beginne mit «Seit einer Stunde».",
+   "answers": ["Seit einer Stunde donnert es."]
+  },
+  {
+   "type": "transform",
+   "text": "Es ist wichtig, dass man genug schläft.",
+   "task": "Beginne mit dem Nebensatz.",
+   "answers": ["Dass man genug schläft, ist wichtig."]
+  },
+  {
+   "type": "transform",
+   "text": "Es stehen viele Menschen vor dem Kino.",
+   "task": "Beginne mit «Vor dem Kino».",
+   "answers": ["Vor dem Kino stehen viele Menschen."]
+  },
+  {
+   "type": "translate",
+   "en": "It is raining.",
+   "answers": ["Es regnet."]
+  },
+  {
+   "type": "translate",
+   "en": "There are many mountains here.",
+   "answers": ["Es gibt hier viele Berge.", "Hier gibt es viele Berge."]
+  },
+  {
+   "type": "translate",
+   "en": "It is important that you come.",
+   "answers": ["Es ist wichtig, dass du kommst.", "Es ist wichtig, dass ihr kommt.", "Es ist wichtig, dass Sie kommen."]
+  }
+ ]
+}

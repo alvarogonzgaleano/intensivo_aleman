@@ -1,0 +1,193 @@
+{
+ "id": "S36",
+ "part": "syntax",
+ "block": "Konjunktiv und gehobener Stil",
+ "title": "Vermutungen mit Modalverben",
+ "level": "C1",
+ "rule": "Modalverben können zeigen, wie sicher man ist: müssen (fast sicher), dürfte (wahrscheinlich), könnte (möglich), kann nicht (unmöglich). «Sollen» gibt wieder, was andere sagen. «Wollen» zeigt, was jemand über sich selbst behauptet, während man daran zweifelt. Für die Vergangenheit steht der Infinitiv Perfekt: Er muss das gewusst haben.",
+ "table": {
+  "head": ["Modalverb", "Bedeutung", "Beispiel"],
+  "rows": [
+   ["muss", "ich bin fast sicher", "Er muss krank sein."],
+   ["dürfte", "wahrscheinlich", "Sie dürfte schon zu Hause sein."],
+   ["könnte", "vielleicht", "Das könnte stimmen."],
+   ["kann nicht", "unmöglich", "Das kann nicht wahr sein."],
+   ["soll", "man sagt es", "Er soll sehr reich sein."],
+   ["will", "er behauptet es selbst", "Er will nichts gesehen haben."]
+  ]
+ },
+ "examples": ["Das Licht brennt, also muss jemand da sein.", "Der Täter soll einen roten Mantel getragen haben.", "Sie will das ganze Buch an einem Tag gelesen haben."],
+ "achtung": [
+  {
+   "wrong": "Er muss krank gewesen.",
+   "right": "Er muss krank gewesen sein.",
+   "note": "Der Infinitiv Perfekt braucht «sein» oder «haben» am Ende."
+  },
+  {
+   "wrong": "Er musste es gewusst haben. (Vermutung heute)",
+   "right": "Er muss es gewusst haben.",
+   "note": "Die Vermutung ist jetzt. Das Modalverb steht im Präsens."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Er muss den Zug verpasst haben.", "Er muss den Zug haben verpasst.", "Sicher hat er den Zug verpasst."],
+   "wrong": 1,
+   "correction": "Er muss den Zug verpasst haben.",
+   "note": "«Haben» steht ganz am Ende."
+  },
+  {
+   "type": "wrong",
+   "options": ["Man sagt, sie sei krank.", "Sie soll krank sein.", "Sie will krank sein. (Das sagen die anderen.)"],
+   "wrong": 2,
+   "correction": "Sie soll krank sein.",
+   "note": "Was andere sagen, drückt man mit «sollen» aus."
+  },
+  {
+   "type": "wrong",
+   "options": ["Das kann nicht stimmen.", "Das ist unmöglich richtig.", "Das dürfte stimmen. (Es ist unmöglich.)"],
+   "wrong": 2,
+   "correction": "Das kann nicht stimmen.",
+   "note": "«Dürfte» bedeutet «wahrscheinlich»."
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "Vermutung",
+     "items": ["Er dürfte um die vierzig sein.", "Sie muss im Stau stehen.", "Es könnte bald schneien."]
+    },
+    {
+     "name": "normale Bedeutung",
+     "items": ["Hier darf man nicht rauchen.", "Du musst jetzt schlafen.", "Er kann gut kochen."]
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Er soll in Paris leben.", "Man erzählt es."],
+    ["Er will in Paris gelebt haben.", "Er behauptet es selbst."],
+    ["Er dürfte in Paris leben.", "Es ist wahrscheinlich."],
+    ["Er kann nicht in Paris leben.", "Es ist unmöglich."]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Sein Auto steht vor der Tür. Er ___ zu Hause sein.",
+   "answers": [
+    ["muss"]
+   ],
+   "options": ["muss", "soll nicht", "will"]
+  },
+  {
+   "type": "gap",
+   "text": "Die Zeitung schreibt, der Star ___ geheiratet haben.",
+   "answers": [
+    ["soll"]
+   ],
+   "options": ["will", "soll", "darf"]
+  },
+  {
+   "type": "gap",
+   "text": "Er ___ ein Genie sein, aber niemand glaubt ihm.",
+   "answers": [
+    ["will"]
+   ],
+   "options": ["will", "dürfte", "könnte"]
+  },
+  {
+   "type": "gap",
+   "text": "Sie ist vor einer Stunde losgefahren. Sie ___ jetzt ungefähr da sein. (wahrscheinlich)",
+   "answers": [
+    ["dürfte"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Das ___ nicht sein Mantel sein, seiner ist blau!",
+   "answers": [
+    ["kann", "dürfte"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Er muss die Nachricht schon ___ ___.",
+   "verb": "lesen",
+   "tense": "Infinitiv Perfekt",
+   "answers": [
+    ["gelesen"],
+    ["haben"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Sie soll nach Kanada ___ ___.",
+   "verb": "ziehen",
+   "tense": "Infinitiv Perfekt",
+   "answers": [
+    ["gezogen"],
+    ["sein"]
+   ]
+  },
+  {
+   "type": "blocks",
+   "words": ["eingeschlafen", "Er", "sein", "muss"],
+   "end": ".",
+   "answers": ["Er muss eingeschlafen sein."]
+  },
+  {
+   "type": "blocks",
+   "words": ["nichts", "Sie", "haben", "will", "gehört"],
+   "end": ".",
+   "answers": ["Sie will nichts gehört haben."]
+  },
+  {
+   "type": "blocks",
+   "words": ["sein", "soll", "Der Film", "sehr gut"],
+   "end": ".",
+   "answers": ["Der Film soll sehr gut sein."]
+  },
+  {
+   "type": "transform",
+   "text": "Wahrscheinlich ist er schon weg.",
+   "task": "Schreib den Satz mit «dürfte».",
+   "answers": ["Er dürfte schon weg sein."]
+  },
+  {
+   "type": "transform",
+   "text": "Man sagt, dass das Restaurant teuer ist.",
+   "task": "Schreib den Satz mit «sollen».",
+   "answers": ["Das Restaurant soll teuer sein."]
+  },
+  {
+   "type": "transform",
+   "text": "Sie hat sicher den Schlüssel verloren.",
+   "task": "Schreib den Satz mit «müssen».",
+   "answers": ["Sie muss den Schlüssel verloren haben."]
+  },
+  {
+   "type": "transform",
+   "text": "Er behauptet, dass er mich angerufen hat.",
+   "task": "Schreib den Satz mit «wollen».",
+   "answers": ["Er will mich angerufen haben."]
+  },
+  {
+   "type": "transform",
+   "text": "Vielleicht hat sie uns vergessen.",
+   "task": "Schreib den Satz mit «könnte».",
+   "answers": ["Sie könnte uns vergessen haben."]
+  },
+  {
+   "type": "translate",
+   "en": "He must be ill. (I am almost sure.)",
+   "answers": ["Er muss krank sein."]
+  },
+  {
+   "type": "translate",
+   "en": "She is said to be very rich.",
+   "answers": ["Sie soll sehr reich sein."]
+  }
+ ]
+}

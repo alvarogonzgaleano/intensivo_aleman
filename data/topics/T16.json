@@ -1,0 +1,104 @@
+{
+ "id": "T16",
+ "part": "theory",
+ "block": "Artikel, Pronomen und Fälle",
+ "title": "Mit oder ohne Artikel?",
+ "level": "A2",
+ "rule": "Der unbestimmte Artikel «ein» steht, wenn etwas neu ist. Der bestimmte Artikel «der, die, das» steht, wenn man schon weiß, was gemeint ist. Ohne Artikel stehen Berufe und Nationalitäten nach «sein», Stoffe und Mengen, Namen und die meisten Länder und Städte. Einige Länder haben immer einen Artikel: die Schweiz, die Türkei, der Iran, die USA.",
+ "table": {
+  "head": ["Artikel", "Wann?", "Beispiel"],
+  "rows": [
+   ["ein", "neu", "Da steht ein Auto."],
+   ["der, die, das", "bekannt", "Das Auto gehört Lea."],
+   ["kein Artikel", "Beruf", "Sie ist Ärztin."],
+   ["kein Artikel", "Stoff, Menge", "Ich trinke Wasser."],
+   ["kein Artikel", "die meisten Länder", "Er lebt in Italien."],
+   ["immer Artikel", "einige Länder", "Er lebt in der Schweiz."]
+  ]
+ },
+ "examples": ["Ich habe eine Katze. Die Katze heißt Mimi.", "Mein Bruder ist Koch.", "Wir fahren in die Schweiz.", "Hast du Hunger?"],
+ "achtung": [
+  {
+   "wrong": "Ich bin ein Lehrer.",
+   "right": "Ich bin Lehrer.",
+   "note": "Vor dem Beruf steht kein Artikel. Mit Adjektiv steht er: Ich bin ein guter Lehrer."
+  },
+  {
+   "wrong": "Ich wohne in Schweiz.",
+   "right": "Ich wohne in der Schweiz.",
+   "note": "«Die Schweiz» hat immer einen Artikel."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "ohne Artikel",
+     "items": ["Spanien", "Österreich", "Basel"]
+    },
+    {
+     "name": "mit Artikel",
+     "items": ["Schweiz", "Türkei", "USA", "Niederlande"]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Dort steht ___ Mann. Kennst du ihn?",
+   "answers": [
+    ["ein"]
+   ],
+   "options": ["ein", "der", "kein Artikel"]
+  },
+  {
+   "type": "gap",
+   "text": "Ich habe ein Velo gekauft. ___ Velo ist rot.",
+   "answers": [
+    ["Das"]
+   ],
+   "options": ["Ein", "Das", "Kein Artikel"]
+  },
+  {
+   "type": "gap",
+   "text": "Anna fliegt morgen in ___ USA.",
+   "answers": [
+    ["die"]
+   ],
+   "options": ["die", "den", "der"]
+  },
+  {
+   "type": "gap",
+   "text": "Er lebt seit einem Jahr in ___ Türkei.",
+   "answers": [
+    ["der"]
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Er ist", "Bäcker."],
+    ["Er ist ein", "guter Bäcker."],
+    ["Sie kommt aus", "Portugal."],
+    ["Sie kommt aus der", "Schweiz."]
+   ]
+  },
+  {
+   "type": "wrong",
+   "options": ["Ich trinke gern Tee.", "Sie ist eine Studentin von Beruf.", "Er ist Schweizer."],
+   "wrong": 1,
+   "correction": "Sie ist Studentin.",
+   "note": "Vor Berufen steht kein Artikel."
+  },
+  {
+   "type": "translate",
+   "en": "My sister is a doctor.",
+   "answers": ["Meine Schwester ist Ärztin."]
+  },
+  {
+   "type": "translate",
+   "en": "We live in Switzerland.",
+   "answers": ["Wir leben in der Schweiz.", "Wir wohnen in der Schweiz."]
+  }
+ ]
+}

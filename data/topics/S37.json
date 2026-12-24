@@ -1,0 +1,184 @@
+{
+ "id": "S37",
+ "part": "syntax",
+ "block": "Konjunktiv und gehobener Stil",
+ "title": "Partizipialattribute",
+ "level": "C1",
+ "rule": "Ein Partizip kann wie ein Adjektiv vor dem Nomen stehen und eigene Ergänzungen haben: der seit Jahren leer stehende Laden. Das Partizip I (lesend) ist aktiv und gleichzeitig. Das Partizip II (gelesen) ist meist passiv und schon abgeschlossen. «Zu» mit Partizip I bedeutet «kann» oder «muss getan werden»: die zu lösende Aufgabe. Man findet diese Form vor allem in geschriebenen Texten.",
+ "table": {
+  "head": ["Relativsatz", "Partizipialattribut"],
+  "rows": [
+   ["das Kind, das schläft", "das schlafende Kind"],
+   ["der Brief, der gestern angekommen ist", "der gestern angekommene Brief"],
+   ["die Häuser, die im Krieg zerstört wurden", "die im Krieg zerstörten Häuser"],
+   ["die Regeln, die man beachten muss", "die zu beachtenden Regeln"]
+  ]
+ },
+ "examples": ["Die auf den Zug wartenden Reisenden froren.", "Das von allen geliebte Lied wurde noch einmal gespielt.", "Eine nicht zu unterschätzende Gefahr ist das Eis."],
+ "achtung": [
+  {
+   "wrong": "das spielende im Garten Kind",
+   "right": "das im Garten spielende Kind",
+   "note": "Alle Ergänzungen stehen zwischen Artikel und Partizip."
+  },
+  {
+   "wrong": "der gestern gekaufter Mantel",
+   "right": "der gestern gekaufte Mantel",
+   "note": "Das Partizip hat die Endung eines Adjektivs."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["die singenden Vögel", "die gesungenen Vögel", "die Vögel, die singen"],
+   "wrong": 1,
+   "correction": "die singenden Vögel",
+   "note": "Die Vögel singen selbst. Aktiv ist das Partizip I."
+  },
+  {
+   "type": "wrong",
+   "options": ["das gestern geschriebene Gedicht", "das gestern schreibende Gedicht", "das Gedicht, das gestern geschrieben wurde"],
+   "wrong": 1,
+   "correction": "das gestern geschriebene Gedicht",
+   "note": "Das Gedicht wurde geschrieben. Passiv ist das Partizip II."
+  },
+  {
+   "type": "wrong",
+   "options": ["die zu bezahlende Rechnung", "die zu bezahlte Rechnung", "die Rechnung, die man bezahlen muss"],
+   "wrong": 1,
+   "correction": "die zu bezahlende Rechnung",
+   "note": "Nach «zu» steht das Partizip I."
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "Partizip I",
+     "items": ["kochendes Wasser", "eine lachende Frau", "die steigenden Preise"]
+    },
+    {
+     "name": "Partizip II",
+     "items": ["gekochtes Wasser", "ein vergessener Name", "die gesunkenen Preise"]
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["die bellenden Hunde", "die Hunde, die bellen"],
+    ["das gebackene Brot", "das Brot, das gebacken wurde"],
+    ["die abzugebenden Arbeiten", "die Arbeiten, die man abgeben muss"],
+    ["der abgefahrene Zug", "der Zug, der abgefahren ist"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "der seit Tagen ___ Regen",
+   "answers": [
+    ["fallende"]
+   ],
+   "options": ["fallende", "gefallene", "fallend"]
+  },
+  {
+   "type": "gap",
+   "text": "die von der Polizei ___ Männer",
+   "answers": [
+    ["gesuchten"]
+   ],
+   "options": ["suchenden", "gesuchten", "gesuchte"]
+  },
+  {
+   "type": "gap",
+   "text": "ein schwer zu ___ Problem",
+   "answers": [
+    ["lösendes"]
+   ],
+   "options": ["gelöstes", "lösende", "lösendes"]
+  },
+  {
+   "type": "gap",
+   "text": "mit weit ___ Augen (öffnen)",
+   "answers": [
+    ["geöffneten"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "die am Fenster ___ Frau (sitzen)",
+   "answers": [
+    ["sitzende"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "das frisch ___ Hemd (bügeln)",
+   "answers": [
+    ["gebügelte"]
+   ]
+  },
+  {
+   "type": "blocks",
+   "words": ["Mann", "der", "wartende", "vor der Tür"],
+   "end": "",
+   "answers": ["der vor der Tür wartende Mann"]
+  },
+  {
+   "type": "blocks",
+   "words": ["in China", "Schuhe", "hergestellte"],
+   "end": "",
+   "answers": ["in China hergestellte Schuhe"]
+  },
+  {
+   "type": "blocks",
+   "words": ["zu lesenden", "die", "Texte", "bis morgen"],
+   "end": "",
+   "answers": ["die bis morgen zu lesenden Texte"]
+  },
+  {
+   "type": "transform",
+   "text": "die Preise, die ständig steigen",
+   "task": "Schreib ein Partizipialattribut.",
+   "answers": ["die ständig steigenden Preise"]
+  },
+  {
+   "type": "transform",
+   "text": "das Haus, das 1920 gebaut wurde",
+   "task": "Schreib ein Partizipialattribut.",
+   "answers": ["das 1920 gebaute Haus"]
+  },
+  {
+   "type": "transform",
+   "text": "der Gast, der gerade angekommen ist",
+   "task": "Schreib ein Partizipialattribut.",
+   "answers": ["der gerade angekommene Gast"]
+  },
+  {
+   "type": "transform",
+   "text": "die Fragen, die man klären muss",
+   "task": "Schreib ein Partizipialattribut mit «zu».",
+   "answers": ["die zu klärenden Fragen"]
+  },
+  {
+   "type": "transform",
+   "text": "die von vielen Leuten besuchte Ausstellung",
+   "task": "Schreib einen Relativsatz im Präsens.",
+   "answers": ["die Ausstellung, die von vielen Leuten besucht wird", "die Ausstellung, die viele Leute besuchen"]
+  },
+  {
+   "type": "transform",
+   "text": "der schnell fahrende Zug",
+   "task": "Schreib einen Relativsatz.",
+   "answers": ["der Zug, der schnell fährt"]
+  },
+  {
+   "type": "translate",
+   "en": "the sleeping child",
+   "answers": ["das schlafende Kind"]
+  },
+  {
+   "type": "translate",
+   "en": "the car sold yesterday",
+   "answers": ["das gestern verkaufte Auto"]
+  }
+ ]
+}

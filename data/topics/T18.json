@@ -1,0 +1,108 @@
+{
+ "id": "T18",
+ "part": "theory",
+ "block": "Artikel, Pronomen und Fälle",
+ "title": "Possessivartikel",
+ "level": "A1",
+ "rule": "Der Possessivartikel zeigt, wem etwas gehört. Der Anfang passt zur Person: ich, mein; er, sein; sie, ihr. Die Endung passt zum Nomen danach und ist wie bei «ein»: mein Bruder, meine Schwester, meinen Bruder. Bei «euer» fällt vor einer Endung ein e weg: eure Mutter.",
+ "table": {
+  "head": ["Person", "Possessivartikel"],
+  "rows": [
+   ["ich", "mein"],
+   ["du", "dein"],
+   ["er, es", "sein"],
+   ["sie (eine Frau)", "ihr"],
+   ["wir", "unser"],
+   ["ihr", "euer, eure"],
+   ["sie (mehrere)", "ihr"],
+   ["Sie", "Ihr"]
+  ]
+ },
+ "examples": ["Das ist mein Mann und das sind unsere Kinder.", "Anna sucht ihren Schlüssel.", "Tom besucht seine Oma.", "Wo ist euer Auto?"],
+ "achtung": [
+  {
+   "wrong": "Maria und sein Bruder",
+   "right": "Maria und ihr Bruder",
+   "note": "Bei einer Frau heißt es «ihr», bei einem Mann «sein»."
+  },
+  {
+   "wrong": "Ich sehe mein Bruder.",
+   "right": "Ich sehe meinen Bruder.",
+   "note": "Der Akkusativ maskulin hat die Endung -en."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "match",
+   "pairs": [
+    ["ich", "mein"],
+    ["du", "dein"],
+    ["er", "sein"],
+    ["wir", "unser"],
+    ["ihr", "euer"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Peter liebt ___ Frau.",
+   "answers": [
+    ["seine"]
+   ],
+   "options": ["ihre", "seine", "sein"]
+  },
+  {
+   "type": "gap",
+   "text": "Sara liebt ___ Mann.",
+   "answers": [
+    ["ihren"]
+   ],
+   "options": ["seinen", "ihr", "ihren"]
+  },
+  {
+   "type": "gap",
+   "text": "Herr Koch, ist das ___ Tasche?",
+   "answers": [
+    ["Ihre"]
+   ],
+   "options": ["Ihre", "Ihr", "deine"]
+  },
+  {
+   "type": "gap",
+   "text": "Wir suchen ___ Hund. (wir)",
+   "answers": [
+    ["unseren"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Kinder, wo sind ___ Jacken? (ihr)",
+   "answers": [
+    ["eure"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Ich fahre mit ___ Schwester nach Rom. (ich)",
+   "answers": [
+    ["meiner"]
+   ]
+  },
+  {
+   "type": "wrong",
+   "options": ["Das ist unser Haus.", "Das ist euere Haus.", "Das ist ihr Haus."],
+   "wrong": 1,
+   "correction": "Das ist euer Haus.",
+   "note": "Vor einem neutralen Nomen steht «euer» ohne Endung."
+  },
+  {
+   "type": "translate",
+   "en": "Her brother lives in Bern.",
+   "answers": ["Ihr Bruder wohnt in Bern.", "Ihr Bruder lebt in Bern."]
+  },
+  {
+   "type": "translate",
+   "en": "Where is your key? (du)",
+   "answers": ["Wo ist dein Schlüssel?"]
+  }
+ ]
+}

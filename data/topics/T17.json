@@ -1,0 +1,108 @@
+{
+ "id": "T17",
+ "part": "theory",
+ "block": "Artikel, Pronomen und Fälle",
+ "title": "Personalpronomen",
+ "level": "A1",
+ "rule": "Personalpronomen ersetzen ein Nomen. Sie haben das gleiche Genus und den gleichen Numerus wie das Nomen: der Tisch, er; die Lampe, sie; das Bild, es. Auch Sachen sind also «er» oder «sie». Im Akkusativ und im Dativ ändern sich die Formen.",
+ "table": {
+  "head": ["Nominativ", "Akkusativ", "Dativ"],
+  "rows": [
+   ["ich", "mich", "mir"],
+   ["du", "dich", "dir"],
+   ["er", "ihn", "ihm"],
+   ["sie", "sie", "ihr"],
+   ["es", "es", "ihm"],
+   ["wir", "uns", "uns"],
+   ["ihr", "euch", "euch"],
+   ["sie, Sie", "sie, Sie", "ihnen, Ihnen"]
+  ]
+ },
+ "examples": ["Wo ist der Schlüssel? – Er liegt hier.", "Ich liebe dich.", "Kannst du uns helfen?", "Wie geht es Ihnen?"],
+ "achtung": [
+  {
+   "wrong": "Der Kaffee ist kalt. Es ist nicht gut.",
+   "right": "Der Kaffee ist kalt. Er ist nicht gut.",
+   "note": "«Der Kaffee» ist maskulin. Man sagt «er»."
+  },
+  {
+   "wrong": "Ich gebe sie das Buch.",
+   "right": "Ich gebe ihr das Buch.",
+   "note": "Der Dativ von «sie» (eine Frau) ist «ihr»."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "match",
+   "pairs": [
+    ["ich", "mir"],
+    ["du", "dir"],
+    ["er", "ihm"],
+    ["wir", "uns"],
+    ["Sie", "Ihnen"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Die Suppe ist gut. ___ schmeckt mir.",
+   "answers": [
+    ["Sie"]
+   ],
+   "options": ["Es", "Er", "Sie"]
+  },
+  {
+   "type": "gap",
+   "text": "Kennst du Paul? – Ja, ich kenne ___ gut.",
+   "answers": [
+    ["ihn"]
+   ],
+   "options": ["er", "ihn", "ihm"]
+  },
+  {
+   "type": "gap",
+   "text": "Frau Meier, kann ich ___ helfen?",
+   "answers": [
+    ["Ihnen"]
+   ],
+   "options": ["Sie", "Ihnen", "dir"]
+  },
+  {
+   "type": "gap",
+   "text": "Lea hat Geburtstag. Ich schenke ___ Blumen.",
+   "answers": [
+    ["ihr"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Kinder, wo seid ihr? Ich sehe ___ nicht!",
+   "answers": [
+    ["euch"]
+   ]
+  },
+  {
+   "type": "transform",
+   "text": "Ich rufe meinen Vater an.",
+   "task": "Ersetze «meinen Vater» durch ein Pronomen.",
+   "answers": ["Ich rufe ihn an."]
+  },
+  {
+   "type": "transform",
+   "text": "Die Lampe ist neu.",
+   "task": "Ersetze «Die Lampe» durch ein Pronomen.",
+   "answers": ["Sie ist neu."]
+  },
+  {
+   "type": "wrong",
+   "options": ["Das Buch gehört mir.", "Er liebt sie.", "Ich sehe dir."],
+   "wrong": 2,
+   "correction": "Ich sehe dich.",
+   "note": "«Sehen» hat den Akkusativ."
+  },
+  {
+   "type": "translate",
+   "en": "She is helping me.",
+   "answers": ["Sie hilft mir."]
+  }
+ ]
+}

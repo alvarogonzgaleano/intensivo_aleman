@@ -1,0 +1,102 @@
+{
+ "id": "T37",
+ "part": "theory",
+ "block": "Kleine Wörter, Schreibung und Schweiz",
+ "title": "Groß- und Kleinschreibung, Komma",
+ "level": "B1",
+ "rule": "Groß schreibt man das erste Wort im Satz, alle Nomen, Namen und die Höflichkeitsform Sie, Ihnen, Ihr. Auch Verben und Adjektive schreibt man groß, wenn sie ein Nomen sind: das Essen, etwas Schönes, nichts Neues. Ein Komma steht vor jedem Nebensatz und zwischen Teilen einer Liste, aber nicht vor «und» oder «oder» in einer Liste.",
+ "table": {
+  "head": ["Regel", "Beispiel"],
+  "rows": [
+   ["Nomen", "der Hund, die Liebe"],
+   ["Verb als Nomen", "beim Kochen, das Rauchen"],
+   ["Adjektiv als Nomen", "etwas Gutes, alles Gute"],
+   ["Tageszeit nach heute, morgen", "heute Abend"],
+   ["jeden Montag", "montags"],
+   ["Komma vor Nebensatz", "Ich weiß, dass du kommst."],
+   ["Komma in der Liste", "Brot, Käse und Wein"]
+  ]
+ },
+ "examples": ["Ich wünsche Ihnen alles Gute!", "Beim Lesen brauche ich eine Brille.", "Wir treffen uns morgen Abend, wenn du Zeit hast."],
+ "achtung": [
+  {
+   "wrong": "Ich spreche Deutsch und lese Deutsche Bücher.",
+   "right": "Ich spreche Deutsch und lese deutsche Bücher.",
+   "note": "Die Sprache ist ein Nomen, das Adjektiv schreibt man klein."
+  },
+  {
+   "wrong": "Ich glaube dass er kommt.",
+   "right": "Ich glaube, dass er kommt.",
+   "note": "Vor «dass» steht immer ein Komma."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "text": "Gibt es etwas ___?",
+   "answers": [
+    ["Neues"]
+   ],
+   "options": ["neues", "Neues", "neue"]
+  },
+  {
+   "type": "gap",
+   "text": "Ich habe das ___ Buch gelesen.",
+   "answers": [
+    ["neue"]
+   ],
+   "options": ["Neue", "neue", "Neues"]
+  },
+  {
+   "type": "gap",
+   "text": "Wir sehen uns heute ___.",
+   "answers": [
+    ["Abend"]
+   ],
+   "options": ["abend", "Abend", "Abends"]
+  },
+  {
+   "type": "gap",
+   "text": "Frau Kunz, wie geht es ___?",
+   "answers": [
+    ["Ihnen"]
+   ],
+   "options": ["ihnen", "Ihnen", "Ihr"]
+  },
+  {
+   "type": "gap",
+   "text": "Beim ___ höre ich Musik.",
+   "answers": [
+    ["Putzen"]
+   ],
+   "options": ["putzen", "Putzen", "geputzt"]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "mit Komma",
+     "items": ["Ich weiß … dass du recht hast", "Der Mann … der dort sitzt … heißt Urs", "Er ist klein … aber stark"]
+    },
+    {
+     "name": "ohne Komma",
+     "items": ["Ich kaufe Äpfel … und Birnen", "Kommst du heute … oder morgen", "Am Montag … habe ich frei"]
+    }
+   ]
+  },
+  {
+   "type": "wrong",
+   "options": ["das Schwimmen", "ich kann Schwimmen", "beim Schwimmen"],
+   "wrong": 1,
+   "correction": "ich kann schwimmen",
+   "note": "Hier ist «schwimmen» ein Verb und kein Nomen."
+  },
+  {
+   "type": "wrong",
+   "options": ["Am abend lese ich.", "Abends lese ich.", "Am Abend lese ich."],
+   "wrong": 0,
+   "correction": "Am Abend lese ich.",
+   "note": "Nach «am» ist «Abend» ein Nomen."
+  }
+ ]
+}

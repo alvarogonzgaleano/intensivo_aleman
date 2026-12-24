@@ -1,0 +1,108 @@
+{
+ "id": "T28",
+ "part": "theory",
+ "block": "Präpositionen",
+ "title": "Präpositionen mit Akkusativ und mit Dativ",
+ "level": "A2",
+ "rule": "Nach durch, für, gegen, ohne, um und bis steht immer der Akkusativ. Nach aus, bei, mit, nach, seit, von, zu, gegenüber und ab steht immer der Dativ. Einige Präpositionen verbinden sich mit dem Artikel: beim (bei dem), vom (von dem), zum (zu dem), zur (zu der).",
+ "table": {
+  "head": ["Fall", "Präpositionen", "Beispiel"],
+  "rows": [
+   ["Akkusativ", "durch, für, gegen, ohne, um", "Das Geschenk ist für den Vater."],
+   ["Dativ", "aus, bei, mit, nach, seit, von, zu", "Ich komme aus der Schule."]
+  ]
+ },
+ "examples": ["Wir gehen durch den Wald.", "Seit einem Jahr lerne ich Deutsch.", "Ich fahre mit dem Bus zur Arbeit."],
+ "achtung": [
+  {
+   "wrong": "für dir",
+   "right": "für dich",
+   "note": "Nach «für» steht immer der Akkusativ."
+  },
+  {
+   "wrong": "mit der Bus",
+   "right": "mit dem Bus",
+   "note": "Nach «mit» steht immer der Dativ."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "Akkusativ",
+     "items": ["für", "ohne", "durch", "gegen"]
+    },
+    {
+     "name": "Dativ",
+     "items": ["mit", "bei", "seit", "von", "zu"]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Das Paket ist für ___ Nachbarn.",
+   "answers": [
+    ["den"]
+   ],
+   "options": ["der", "den", "dem"]
+  },
+  {
+   "type": "gap",
+   "text": "Ich gehe heute zu ___ Ärztin.",
+   "answers": [
+    ["einer"]
+   ],
+   "options": ["eine", "einen", "einer"]
+  },
+  {
+   "type": "gap",
+   "text": "Sie wohnt noch bei ___ Eltern. (ihr)",
+   "answers": [
+    ["ihren"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Ohne ___ kann ich nicht leben! (du)",
+   "answers": [
+    ["dich"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Er kommt gerade ___ Bahnhof. (von + dem)",
+   "answers": [
+    ["vom"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Das Auto fuhr gegen ___ Baum. (ein)",
+   "answers": [
+    ["einen"]
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Wir sitzen um", "den Tisch."],
+    ["Ich trinke Tee mit", "der Nachbarin."],
+    ["Er kommt aus", "dem Haus."],
+    ["Sie ist gegen", "die Idee."]
+   ]
+  },
+  {
+   "type": "wrong",
+   "options": ["nach dem Essen", "seit einem Monat", "ohne meinem Handy"],
+   "wrong": 2,
+   "correction": "ohne mein Handy",
+   "note": "Nach «ohne» steht der Akkusativ."
+  },
+  {
+   "type": "translate",
+   "en": "This is for my mother.",
+   "answers": ["Das ist für meine Mutter.", "Das ist für meine Mama."]
+  }
+ ]
+}

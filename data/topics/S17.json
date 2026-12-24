@@ -1,0 +1,183 @@
+{
+ "id": "S17",
+ "part": "syntax",
+ "block": "Hauptsätze verbinden",
+ "title": "Zweiteilige Konnektoren",
+ "level": "B1",
+ "rule": "Zweiteilige Konnektoren verbinden zwei Satzteile oder zwei Sätze. «Sowohl … als auch» und «nicht nur …, sondern auch» bedeuten: beides. «Weder … noch» bedeutet: keins von beiden. «Entweder … oder» bedeutet: nur eins. «Zwar …, aber» nennt einen Nachteil oder einen Gegensatz.",
+ "table": {
+  "head": ["Konnektor", "Beispiel"],
+  "rows": [
+   ["sowohl … als auch", "Sie spricht sowohl Deutsch als auch Italienisch."],
+   ["nicht nur …, sondern auch", "Er ist nicht nur klug, sondern auch fleißig."],
+   ["weder … noch", "Ich habe weder Zeit noch Geld."],
+   ["entweder … oder", "Wir fahren entweder ans Meer oder in die Berge."],
+   ["zwar …, aber", "Das Auto ist zwar alt, aber es fährt gut."]
+  ]
+ },
+ "examples": ["Er isst weder Fleisch noch Fisch.", "Entweder du hilfst mir oder ich höre auf.", "Das Zimmer hat sowohl ein Bad als auch einen Balkon."],
+ "achtung": [
+  {
+   "wrong": "Ich habe weder keine Zeit noch Geld.",
+   "right": "Ich habe weder Zeit noch Geld.",
+   "note": "«Weder … noch» ist schon negativ. Man braucht kein «kein»."
+  },
+  {
+   "wrong": "Weder er hat angerufen noch er hat geschrieben.",
+   "right": "Weder hat er angerufen noch hat er geschrieben.",
+   "note": "Nach «weder» und «noch» folgt im Satz das Verb."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Sie ist nicht nur schön, sondern auch klug.", "Sie ist nicht nur schön, aber auch klug.", "Sie ist sowohl schön als auch klug."],
+   "wrong": 1,
+   "correction": "Sie ist nicht nur schön, sondern auch klug.",
+   "note": "Zu «nicht nur» gehört «sondern auch»."
+  },
+  {
+   "type": "wrong",
+   "options": ["Er trinkt weder Bier noch Wein.", "Er trinkt weder Bier oder Wein.", "Er trinkt kein Bier und keinen Wein."],
+   "wrong": 1,
+   "correction": "Er trinkt weder Bier noch Wein.",
+   "note": "Zu «weder» gehört «noch»."
+  },
+  {
+   "type": "wrong",
+   "options": ["Sowohl Eva als auch Tim kommen mit.", "Eva und Tim kommen mit.", "Weder Eva als auch Tim kommen mit."],
+   "wrong": 2,
+   "correction": "Sowohl Eva als auch Tim kommen mit.",
+   "note": "«Als auch» passt nur zu «sowohl»."
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Er ist zwar jung,", "aber er hat viel Erfahrung."],
+    ["Entweder kommst du jetzt", "oder wir fahren ohne dich."],
+    ["Sie kann weder schwimmen", "noch Rad fahren."],
+    ["Das Essen war nicht nur kalt,", "sondern auch teuer."]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "beides",
+     "items": ["sowohl … als auch", "nicht nur …, sondern auch"]
+    },
+    {
+     "name": "nichts davon",
+     "items": ["weder … noch"]
+    },
+    {
+     "name": "nur eins",
+     "items": ["entweder … oder"]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Ich mag ___ Tee noch Kaffee.",
+   "answers": [
+    ["weder"]
+   ],
+   "options": ["weder", "entweder", "sowohl"]
+  },
+  {
+   "type": "gap",
+   "text": "Sie arbeitet sowohl am Samstag ___ auch am Sonntag.",
+   "answers": [
+    ["als"]
+   ],
+   "options": ["noch", "als", "oder"]
+  },
+  {
+   "type": "gap",
+   "text": "Der Weg ist ___ lang, aber sehr schön.",
+   "answers": [
+    ["zwar"]
+   ],
+   "options": ["nicht nur", "weder", "zwar"]
+  },
+  {
+   "type": "gap",
+   "text": "Du kannst entweder bar ___ mit Karte zahlen.",
+   "answers": [
+    ["oder"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Er war nicht nur müde, ___ auch hungrig.",
+   "answers": [
+    ["sondern"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Weder mein Bruder ___ meine Schwester hat Kinder.",
+   "answers": [
+    ["noch"]
+   ]
+  },
+  {
+   "type": "blocks",
+   "words": ["weder", "hat", "Er", "Hunger", "Durst", "noch"],
+   "end": ".",
+   "answers": ["Er hat weder Hunger noch Durst.", "Er hat weder Durst noch Hunger."]
+  },
+  {
+   "type": "blocks",
+   "words": ["kocht", "Sie", "gut,", "sondern auch", "nicht nur", "gern"],
+   "end": ".",
+   "answers": ["Sie kocht nicht nur gut, sondern auch gern."]
+  },
+  {
+   "type": "blocks",
+   "words": ["aber", "klein,", "ist", "gemütlich", "zwar", "Die Küche"],
+   "end": ".",
+   "answers": ["Die Küche ist zwar klein, aber gemütlich."]
+  },
+  {
+   "type": "blocks",
+   "words": ["entweder", "am Montag", "Ich", "am Dienstag", "oder", "komme"],
+   "end": ".",
+   "answers": ["Ich komme entweder am Montag oder am Dienstag.", "Ich komme entweder am Dienstag oder am Montag."]
+  },
+  {
+   "type": "transform",
+   "text": "Sie spricht Spanisch und Französisch.",
+   "task": "Benutze «sowohl … als auch».",
+   "answers": ["Sie spricht sowohl Spanisch als auch Französisch."]
+  },
+  {
+   "type": "transform",
+   "text": "Ich habe keinen Bruder und keine Schwester.",
+   "task": "Benutze «weder … noch».",
+   "answers": ["Ich habe weder einen Bruder noch eine Schwester.", "Ich habe weder Bruder noch Schwester."]
+  },
+  {
+   "type": "transform",
+   "text": "Obwohl der Film lang ist, ist er spannend.",
+   "task": "Benutze «zwar …, aber».",
+   "answers": ["Der Film ist zwar lang, aber er ist spannend.", "Der Film ist zwar lang, aber spannend."]
+  },
+  {
+   "type": "transform",
+   "text": "Wir essen heute Pizza oder Nudeln.",
+   "task": "Benutze «entweder … oder».",
+   "answers": ["Wir essen heute entweder Pizza oder Nudeln."]
+  },
+  {
+   "type": "translate",
+   "en": "He speaks neither German nor English.",
+   "answers": ["Er spricht weder Deutsch noch Englisch."]
+  },
+  {
+   "type": "translate",
+   "en": "We are going either by bus or by train.",
+   "answers": ["Wir fahren entweder mit dem Bus oder mit dem Zug."]
+  }
+ ]
+}

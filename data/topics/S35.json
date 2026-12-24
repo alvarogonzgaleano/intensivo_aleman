@@ -1,0 +1,189 @@
+{
+ "id": "S35",
+ "part": "syntax",
+ "block": "Konjunktiv und gehobener Stil",
+ "title": "Die indirekte Rede",
+ "level": "C1",
+ "rule": "Mit dem Konjunktiv I gibt man wieder, was eine andere Person gesagt hat, ohne selbst zu sagen, ob es stimmt. Er steht vor allem in Zeitungen und Nachrichten. Man bildet ihn aus dem Stamm des Infinitivs und -e: er habe, sie komme; «sein» ist unregelmäßig: er sei. Sieht die Form aus wie der Indikativ, nimmt man den Konjunktiv II. Für alles Vergangene gibt es nur eine Form: er habe gesagt, sie sei gegangen.",
+ "table": {
+  "head": ["Direkte Rede", "Indirekte Rede"],
+  "rows": [
+   ["«Ich bin krank.»", "Er sagt, er sei krank."],
+   ["«Ich habe keine Zeit.»", "Sie sagt, sie habe keine Zeit."],
+   ["«Wir haben gewonnen.»", "Sie sagen, sie hätten gewonnen."],
+   ["«Ich ging nach Hause.»", "Er sagt, er sei nach Hause gegangen."],
+   ["«Komm sofort!»", "Sie sagt, ich solle sofort kommen."],
+   ["«Hast du Hunger?»", "Er fragt, ob ich Hunger hätte."]
+  ]
+ },
+ "examples": ["Die Ministerin erklärte, es gebe keine Alternative.", "Der Zeuge behauptet, er habe nichts gesehen.", "Man fragte mich, wann ich angekommen sei."],
+ "achtung": [
+  {
+   "wrong": "Er sagte, er wäre krank gewesen sei.",
+   "right": "Er sagte, er sei krank gewesen.",
+   "note": "Die Vergangenheit bildet man mit «sei» oder «habe» und dem Partizip."
+  },
+  {
+   "wrong": "Sie sagen, sie haben keine Zeit.",
+   "right": "Sie sagen, sie hätten keine Zeit.",
+   "note": "«Sie haben» sieht aus wie der Indikativ. Deshalb steht hier der Konjunktiv II."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Er sagt, er sei müde.", "Er sagt, dass er müde sei.", "Er sagt, dass er sei müde."],
+   "wrong": 2,
+   "correction": "Er sagt, dass er müde sei.",
+   "note": "Nach «dass» steht das Verb am Ende."
+  },
+  {
+   "type": "wrong",
+   "options": ["Sie sagte, sie habe gestern gearbeitet.", "Sie sagte, sie arbeitete habe gestern.", "Sie sagte, gestern habe sie gearbeitet."],
+   "wrong": 1,
+   "correction": "Sie sagte, sie habe gestern gearbeitet.",
+   "note": "Aus jeder Vergangenheitsform wird «habe» oder «sei» und Partizip."
+  },
+  {
+   "type": "wrong",
+   "options": ["Er bat mich, ich möge warten.", "Er sagte mir, ich warte solle.", "Er sagte mir, ich solle warten."],
+   "wrong": 1,
+   "correction": "Er sagte mir, ich solle warten.",
+   "note": "Ein Befehl wird mit «sollen» oder «mögen» wiedergegeben."
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "Konjunktiv I",
+     "items": ["er habe", "sie komme", "es gebe", "er wisse"]
+    },
+    {
+     "name": "Konjunktiv II",
+     "items": ["sie hätten", "wir kämen", "es gäbe", "sie wüssten"]
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["«Ich komme morgen.»", "Er sagt, er komme am nächsten Tag."],
+    ["«Ich kam gestern.»", "Er sagt, er sei am Tag davor gekommen."],
+    ["«Kommst du?»", "Er fragt, ob ich komme."],
+    ["«Komm!»", "Er sagt, ich solle kommen."]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Der Politiker sagt, die Lage ___ ernst.",
+   "answers": [
+    ["sei"]
+   ],
+   "options": ["sei", "ist worden", "seien"]
+  },
+  {
+   "type": "gap",
+   "text": "Sie behauptet, sie ___ den Mann nicht.",
+   "answers": [
+    ["kenne"]
+   ],
+   "options": ["kennt habe", "kenne", "kennten"]
+  },
+  {
+   "type": "gap",
+   "text": "Die Nachbarn sagen, sie ___ nichts gehört.",
+   "answers": [
+    ["hätten"]
+   ],
+   "options": ["habe", "haben", "hätten"]
+  },
+  {
+   "type": "gap",
+   "text": "Er fragte, ___ ich ihm helfen könne.",
+   "answers": [
+    ["ob"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Der Arzt sagte, ich ___ mehr schlafen.",
+   "answers": [
+    ["solle", "müsse"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Der Bericht sagt, es ___ zu wenig Wohnungen.",
+   "verb": "geben",
+   "tense": "Konjunktiv I",
+   "answers": [
+    ["gebe"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Sie sagt, sie ___ die Antwort nicht.",
+   "verb": "wissen",
+   "tense": "Konjunktiv I",
+   "answers": [
+    ["wisse"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Er behauptet, er ___ nie in Bern ___.",
+   "verb": "sein",
+   "tense": "Konjunktiv I der Vergangenheit",
+   "answers": [
+    ["sei"],
+    ["gewesen"]
+   ]
+  },
+  {
+   "type": "blocks",
+   "words": ["er", "keine Schuld", "habe", "Er", "sagt,"],
+   "end": ".",
+   "answers": ["Er sagt, er habe keine Schuld."]
+  },
+  {
+   "type": "blocks",
+   "words": ["ob", "sie", "sei", "Man", "verheiratet", "fragte sie,"],
+   "end": ".",
+   "answers": ["Man fragte sie, ob sie verheiratet sei."]
+  },
+  {
+   "type": "transform",
+   "text": "Er sagt: «Ich habe Hunger.»",
+   "task": "Schreib den Satz in der indirekten Rede ohne «dass».",
+   "answers": ["Er sagt, er habe Hunger."]
+  },
+  {
+   "type": "transform",
+   "text": "Sie sagte: «Ich bin nach Wien gefahren.»",
+   "task": "Schreib den Satz in der indirekten Rede ohne «dass».",
+   "answers": ["Sie sagte, sie sei nach Wien gefahren."]
+  },
+  {
+   "type": "transform",
+   "text": "Der Chef sagt zu mir: «Rufen Sie den Kunden an!»",
+   "task": "Schreib den Satz in der indirekten Rede mit «sollen».",
+   "answers": ["Der Chef sagt zu mir, ich solle den Kunden anrufen.", "Der Chef sagt mir, ich solle den Kunden anrufen.", "Der Chef sagt, ich solle den Kunden anrufen."]
+  },
+  {
+   "type": "transform",
+   "text": "Er fragt: «Wo ist der Schlüssel?»",
+   "task": "Schreib den Satz in der indirekten Rede.",
+   "answers": ["Er fragt, wo der Schlüssel sei."]
+  },
+  {
+   "type": "translate",
+   "en": "The minister says that there is no money. (Konjunktiv I)",
+   "answers": ["Der Minister sagt, es gebe kein Geld.", "Die Ministerin sagt, es gebe kein Geld.", "Der Minister sagt, dass es kein Geld gebe.", "Die Ministerin sagt, dass es kein Geld gebe."]
+  },
+  {
+   "type": "translate",
+   "en": "She says she was ill. (Konjunktiv I)",
+   "answers": ["Sie sagt, sie sei krank gewesen.", "Sie sagt, dass sie krank gewesen sei."]
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "id": "T32",
+ "part": "theory",
+ "block": "Präpositionen",
+ "title": "Präpositionen mit Genitiv",
+ "level": "B2",
+ "rule": "Nach wegen, trotz, während, aufgrund, innerhalb, außerhalb, anstelle, statt, dank und vielen Präpositionen der Schriftsprache steht der Genitiv. Im Gespräch hört man nach wegen, trotz und während auch den Dativ. Sieht man den Genitiv nicht, weil Artikel und Adjektiv fehlen, benutzt man den Dativ oder «von»: innerhalb von zwei Tagen.",
+ "table": {
+  "head": ["Präposition", "Bedeutung", "Beispiel"],
+  "rows": [
+   ["wegen, aufgrund", "Grund", "wegen des Regens"],
+   ["trotz", "Gegengrund", "trotz der Kälte"],
+   ["während", "Zeit", "während der Ferien"],
+   ["innerhalb", "nicht länger als, in", "innerhalb eines Monats"],
+   ["außerhalb", "nicht in", "außerhalb der Stadt"],
+   ["statt, anstelle", "Ersatz", "statt eines Briefes"],
+   ["dank", "positiver Grund", "dank deiner Hilfe"]
+  ]
+ },
+ "examples": ["Wegen eines Unfalls ist die Straße gesperrt.", "Trotz des Lärms schlief er sofort ein.", "Während der Woche habe ich wenig Zeit."],
+ "achtung": [
+  {
+   "wrong": "wegen mir",
+   "right": "meinetwegen",
+   "note": "In gutem Deutsch sagt man meinetwegen, deinetwegen, seinetwegen."
+  },
+  {
+   "wrong": "innerhalb drei Tage",
+   "right": "innerhalb von drei Tagen",
+   "note": "Ohne Artikel sieht man den Genitiv nicht. Darum steht «von» mit Dativ."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "match",
+   "pairs": [
+    ["Weil es regnet:", "wegen des Regens"],
+    ["Obwohl es regnet:", "trotz des Regens"],
+    ["Es regnet in dieser Zeit:", "während des Regens"],
+    ["Kein Regen, sondern Schnee:", "statt des Regens"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "___ seiner Krankheit ging er zur Arbeit.",
+   "answers": [
+    ["Trotz"]
+   ],
+   "options": ["Wegen", "Trotz", "Innerhalb"]
+  },
+  {
+   "type": "gap",
+   "text": "___ des Essens spricht man nicht mit vollem Mund.",
+   "answers": [
+    ["Während"]
+   ],
+   "options": ["Während", "Anstelle", "Außerhalb"]
+  },
+  {
+   "type": "gap",
+   "text": "___ deiner Hilfe habe ich die Prüfung bestanden.",
+   "answers": [
+    ["Dank"]
+   ],
+   "options": ["Trotz", "Statt", "Dank"]
+  },
+  {
+   "type": "gap",
+   "text": "Wegen ___ Schnees fahren keine Züge.",
+   "answers": [
+    ["des"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Sie wohnt außerhalb ___ Stadt.",
+   "answers": [
+    ["der"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Statt eines ___ kaufte er ein Velo. (Auto)",
+   "answers": [
+    ["Autos"]
+   ]
+  },
+  {
+   "type": "transform",
+   "text": "Weil der Wind stark ist, bleibt das Schiff im Hafen.",
+   "task": "Beginne mit «Wegen» und benutze «der starke Wind».",
+   "answers": ["Wegen des starken Windes bleibt das Schiff im Hafen.", "Wegen des starken Winds bleibt das Schiff im Hafen."]
+  },
+  {
+   "type": "wrong",
+   "options": ["aufgrund des Wetters", "aufgrund der Wetter", "aufgrund des schlechten Wetters"],
+   "wrong": 1,
+   "correction": "aufgrund des Wetters",
+   "note": "«Das Wetter» ist neutral. Der Genitiv ist «des Wetters»."
+  }
+ ]
+}

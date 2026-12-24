@@ -1,0 +1,107 @@
+{
+ "id": "T19",
+ "part": "theory",
+ "block": "Artikel, Pronomen und Fälle",
+ "title": "jeder, alle, viele, manche, einige",
+ "level": "B1",
+ "rule": "«Jeder» steht nur im Singular und meint jede Person oder Sache einzeln. «Alle» steht im Plural und meint die ganze Gruppe. «Viele», «einige», «mehrere» und «wenige» nennen eine unbestimmte Zahl. «Manche» meint einen Teil der Gruppe, aber nicht alle. Vor Nomen ohne Plural stehen «viel» und «wenig» meistens ohne Endung: viel Zeit.",
+ "table": {
+  "head": ["Wort", "Numerus", "Beispiel"],
+  "rows": [
+   ["jeder", "Singular", "Jeder Gast bekommt ein Glas."],
+   ["alle", "Plural", "Alle Gäste sind da."],
+   ["die meisten", "Plural", "Die meisten Gäste bleiben lange."],
+   ["viele", "Plural", "Viele Gäste tanzen."],
+   ["einige", "Plural", "Einige Gäste gehen früh."],
+   ["manche", "meist Plural", "Manche Gäste trinken nichts."]
+  ]
+ },
+ "examples": ["Jedes Kind darf ein Eis essen.", "Ich habe wenig Geld, aber viele Freunde.", "Manche mögen Käse, andere nicht."],
+ "achtung": [
+  {
+   "wrong": "Jede Leute wissen das.",
+   "right": "Alle Leute wissen das.",
+   "note": "«Jeder» steht nie mit einem Nomen im Plural."
+  },
+  {
+   "wrong": "Ich habe viele Hunger.",
+   "right": "Ich habe viel Hunger.",
+   "note": "«Hunger» hat keinen Plural. Man sagt «viel»."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "viel",
+     "items": ["Geld", "Zeit", "Wasser"]
+    },
+    {
+     "name": "viele",
+     "items": ["Bücher", "Leute", "Fragen"]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "___ Schüler hat ein eigenes Buch.",
+   "answers": [
+    ["Jeder"]
+   ],
+   "options": ["Alle", "Jeder", "Viele"]
+  },
+  {
+   "type": "gap",
+   "text": "___ Schüler haben ein Buch, niemand hat es vergessen.",
+   "answers": [
+    ["Alle"]
+   ],
+   "options": ["Jeder", "Alle", "Einige"]
+  },
+  {
+   "type": "gap",
+   "text": "Ich gehe ___ Tag ins Büro.",
+   "answers": [
+    ["jeden"]
+   ],
+   "options": ["jeder", "jeden", "alle"]
+  },
+  {
+   "type": "gap",
+   "text": "Mit ___ Kindern kann man gut reden, mit anderen nicht.",
+   "answers": [
+    ["manchen"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Er hat heute leider nur ___ Zeit, höchstens fünf Minuten.",
+   "answers": [
+    ["wenig"]
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["0 von 10 Gästen", "kein Gast"],
+    ["3 von 10 Gästen", "einige Gäste"],
+    ["9 von 10 Gästen", "die meisten Gäste"],
+    ["10 von 10 Gästen", "alle Gäste"]
+   ]
+  },
+  {
+   "type": "transform",
+   "text": "Alle Kinder bekommen ein Geschenk.",
+   "task": "Schreib den Satz mit «jedes».",
+   "answers": ["Jedes Kind bekommt ein Geschenk."]
+  },
+  {
+   "type": "wrong",
+   "options": ["Einige Leute warten.", "Mehrere Leute warten.", "Jeder Leute wartet."],
+   "wrong": 2,
+   "correction": "Alle Leute warten.",
+   "note": "«Jeder» braucht ein Nomen im Singular."
+  }
+ ]
+}

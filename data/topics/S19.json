@@ -1,0 +1,182 @@
+{
+ "id": "S19",
+ "part": "syntax",
+ "block": "Nebensätze",
+ "title": "Indirekte Fragen",
+ "level": "B1",
+ "rule": "Eine indirekte Frage ist ein Nebensatz. Das konjugierte Verb steht am Ende. Eine W-Frage beginnt auch indirekt mit dem Fragewort. Eine Ja/Nein-Frage beginnt mit «ob». Indirekte Fragen klingen höflicher: Können Sie mir sagen, wo der Bahnhof ist?",
+ "table": {
+  "head": ["Direkte Frage", "Indirekte Frage"],
+  "rows": [
+   ["Wo wohnt er?", "Ich weiß nicht, wo er wohnt."],
+   ["Wann beginnt der Kurs?", "Sie fragt, wann der Kurs beginnt."],
+   ["Kommt sie heute?", "Weißt du, ob sie heute kommt?"],
+   ["Worüber lacht er?", "Ich verstehe nicht, worüber er lacht."]
+  ]
+ },
+ "examples": ["Wissen Sie, wie spät es ist?", "Ich frage mich, ob das stimmt.", "Können Sie mir sagen, wo hier eine Apotheke ist?"],
+ "achtung": [
+  {
+   "wrong": "Ich weiß nicht, wo wohnt er.",
+   "right": "Ich weiß nicht, wo er wohnt.",
+   "note": "Das Verb steht am Ende."
+  },
+  {
+   "wrong": "Ich weiß nicht, wenn er kommt.",
+   "right": "Ich weiß nicht, wann er kommt.",
+   "note": "Nach der Zeit fragt man mit «wann», auch indirekt."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Ich weiß nicht, ob er kommt.", "Ich weiß nicht, dass er kommt oder nicht.", "Ich weiß nicht, wann er kommt."],
+   "wrong": 1,
+   "correction": "Ich weiß nicht, ob er kommt.",
+   "note": "Bei einer offenen Ja/Nein-Frage steht «ob»."
+  },
+  {
+   "type": "wrong",
+   "options": ["Weißt du, was das kostet?", "Weißt du, was kostet das?", "Was kostet das?"],
+   "wrong": 1,
+   "correction": "Weißt du, was das kostet?",
+   "note": "In der indirekten Frage steht das Verb am Ende."
+  },
+  {
+   "type": "wrong",
+   "options": ["Sie fragt, ob ich mitkomme.", "Sie fragt, wann ich komme.", "Sie fragt, ob komme ich mit."],
+   "wrong": 2,
+   "correction": "Sie fragt, ob ich mitkomme.",
+   "note": "Nach «ob» steht das Verb am Ende."
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "mit «ob»",
+     "items": ["Hast du Zeit?", "Ist der Platz frei?", "Darf man hier parken?"]
+    },
+    {
+     "name": "mit Fragewort",
+     "items": ["Wann hast du Zeit?", "Wo ist noch ein Platz frei?", "Wie lange darf man hier parken?"]
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Ich frage mich,", "ob sie mich noch kennt."],
+    ["Weißt du,", "wem dieser Mantel gehört?"],
+    ["Ich habe vergessen,", "wie die Straße heißt."],
+    ["Er glaubt,", "dass alles gut wird."]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Können Sie mir sagen, ___ der Zug ankommt? – Um zehn.",
+   "answers": [
+    ["wann"]
+   ],
+   "options": ["wenn", "wann", "ob"]
+  },
+  {
+   "type": "gap",
+   "text": "Ich bin nicht sicher, ___ ich das Fenster geschlossen habe.",
+   "answers": [
+    ["ob"]
+   ],
+   "options": ["ob", "dass", "wenn"]
+  },
+  {
+   "type": "gap",
+   "text": "Weißt du, ___ Uhr das ist? – Ja, meine.",
+   "answers": [
+    ["wessen"]
+   ],
+   "options": ["wer", "wem", "wessen"]
+  },
+  {
+   "type": "gap",
+   "text": "Er möchte wissen, ___ du geträumt hast. – Von einem Tiger.",
+   "answers": [
+    ["wovon"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Weißt du, wo ich meine Brille ___ ___?",
+   "verb": "lassen",
+   "tense": "Perfekt",
+   "answers": [
+    ["gelassen"],
+    ["habe"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Ich frage mich, warum er so spät ___.",
+   "verb": "kommen",
+   "tense": "Präsens",
+   "answers": [
+    ["kommt"]
+   ]
+  },
+  {
+   "type": "order",
+   "words": ["ob", "weiß nicht,", "das", "Ich", "stimmt"],
+   "end": ".",
+   "answers": ["Ich weiß nicht, ob das stimmt."]
+  },
+  {
+   "type": "order",
+   "words": ["was", "erzähl mir,", "du", "erlebt hast"],
+   "end": "!",
+   "answers": ["Erzähl mir, was du erlebt hast!"]
+  },
+  {
+   "type": "order",
+   "words": ["die Post", "wo", "ist", "Sie,", "wissen"],
+   "end": "?",
+   "answers": ["Wissen Sie, wo die Post ist?"]
+  },
+  {
+   "type": "transform",
+   "text": "Wie heißt sie?",
+   "task": "Beginne mit «Ich weiß nicht, …».",
+   "answers": ["Ich weiß nicht, wie sie heißt."]
+  },
+  {
+   "type": "transform",
+   "text": "Ist das Museum heute offen?",
+   "task": "Beginne mit «Wissen Sie, …».",
+   "answers": ["Wissen Sie, ob das Museum heute offen ist?"]
+  },
+  {
+   "type": "transform",
+   "text": "Warum hast du nicht angerufen?",
+   "task": "Beginne mit «Er fragt, …» und «ich».",
+   "answers": ["Er fragt, warum ich nicht angerufen habe."]
+  },
+  {
+   "type": "transform",
+   "text": "Muss ich mich anmelden?",
+   "task": "Beginne mit «Ich möchte wissen, …».",
+   "answers": ["Ich möchte wissen, ob ich mich anmelden muss."]
+  },
+  {
+   "type": "translate",
+   "en": "I do not know where she lives.",
+   "answers": ["Ich weiß nicht, wo sie wohnt.", "Ich weiß nicht, wo sie lebt."]
+  },
+  {
+   "type": "translate",
+   "en": "Do you know whether he is coming?",
+   "answers": ["Weißt du, ob er kommt?", "Wisst ihr, ob er kommt?", "Wissen Sie, ob er kommt?"]
+  },
+  {
+   "type": "translate",
+   "en": "Can you tell me what time it is?",
+   "answers": ["Kannst du mir sagen, wie spät es ist?", "Könnt ihr mir sagen, wie spät es ist?", "Können Sie mir sagen, wie spät es ist?", "Kannst du mir sagen, wie viel Uhr es ist?", "Könnt ihr mir sagen, wie viel Uhr es ist?", "Können Sie mir sagen, wie viel Uhr es ist?"]
+  }
+ ]
+}

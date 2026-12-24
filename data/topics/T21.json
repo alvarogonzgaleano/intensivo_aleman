@@ -1,0 +1,101 @@
+{
+ "id": "T21",
+ "part": "theory",
+ "block": "Artikel, Pronomen und Fälle",
+ "title": "Die n-Deklination",
+ "level": "B1",
+ "rule": "Einige maskuline Nomen haben in allen Formen außer dem Nominativ Singular die Endung -n oder -en: der Junge, den Jungen. Dazu gehören männliche Personen und Tiere auf -e (der Kollege, der Löwe), Nationalitäten auf -e (der Franzose), Fremdwörter auf -ent, -ant, -ist, -at (der Student) und einige andere: der Mensch, der Nachbar, der Herr, der Bauer.",
+ "table": {
+  "head": ["Fall", "Singular", "Plural"],
+  "rows": [
+   ["Nominativ", "der Kollege, der Student", "die Kollegen, die Studenten"],
+   ["Akkusativ", "den Kollegen, den Studenten", "die Kollegen, die Studenten"],
+   ["Dativ", "dem Kollegen, dem Studenten", "den Kollegen, den Studenten"],
+   ["Genitiv", "des Kollegen, des Studenten", "der Kollegen, der Studenten"]
+  ]
+ },
+ "examples": ["Ich frage meinen Nachbarn.", "Kennst du Herrn Weber?", "Der Touristin und dem Touristen gefällt der See."],
+ "achtung": [
+  {
+   "wrong": "Ich sehe den Junge.",
+   "right": "Ich sehe den Jungen.",
+   "note": "«Der Junge» bekommt im Akkusativ ein -n."
+  },
+  {
+   "wrong": "der Name, des Namen",
+   "right": "der Name, des Namens",
+   "note": "Einige Nomen haben im Genitiv -ns: des Namens, des Gedankens."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "n-Deklination",
+     "items": ["Student", "Kunde", "Löwe", "Polizist"]
+    },
+    {
+     "name": "normal",
+     "items": ["Lehrer", "Vater", "Hund"]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Der Verkäufer hilft dem ___. (Kunde)",
+   "answers": [
+    ["Kunden"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Hast du den ___ gesehen? (Polizist)",
+   "answers": [
+    ["Polizisten"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Guten Tag, ist das der Mantel von ___ Keller?",
+   "answers": [
+    ["Herrn"]
+   ],
+   "options": ["Herr", "Herrn", "Herren"]
+  },
+  {
+   "type": "gap",
+   "text": "Das ist mein ___, er kommt aus Polen. (Kollege)",
+   "answers": [
+    ["Kollege"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Kein ___ weiß das. (Mensch)",
+   "answers": [
+    ["Mensch"]
+   ],
+   "options": ["Mensch", "Menschen", "Menschens"]
+  },
+  {
+   "type": "gap",
+   "text": "Schreib bitte deinen ___ auf! (Name)",
+   "answers": [
+    ["Namen"]
+   ]
+  },
+  {
+   "type": "wrong",
+   "options": ["Ich kenne einen Franzosen.", "Ich kenne einen Student.", "Ich kenne einen Lehrer."],
+   "wrong": 1,
+   "correction": "Ich kenne einen Studenten.",
+   "note": "Nomen auf -ent gehören zur n-Deklination."
+  },
+  {
+   "type": "translate",
+   "en": "I am asking my neighbour. (a man)",
+   "answers": ["Ich frage meinen Nachbarn."]
+  }
+ ]
+}

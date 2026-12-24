@@ -1,0 +1,183 @@
+{
+ "id": "S23",
+ "part": "syntax",
+ "block": "Nebensätze",
+ "title": "Reale Bedingungen: wenn, falls",
+ "level": "B1",
+ "rule": "Mit «wenn» oder «falls» nennt man eine Bedingung, die möglich ist. «Falls» zeigt, dass man nicht sicher ist, ob es passiert. Man kann «wenn» weglassen: Dann beginnt der Nebensatz mit dem Verb. Der Hauptsatz kann mit «dann» anfangen.",
+ "table": {
+  "head": ["Bedingung", "Folge"],
+  "rows": [
+   ["Wenn es morgen regnet,", "bleiben wir zu Hause."],
+   ["Falls du Hilfe brauchst,", "ruf mich an."],
+   ["Regnet es morgen,", "(dann) bleiben wir zu Hause."],
+   ["Wenn du nicht mitkommst,", "dann gehe ich allein."]
+  ]
+ },
+ "examples": ["Falls der Zug ausfällt, nehme ich ein Taxi.", "Ich komme mit, wenn du mich einlädst.", "Hast du noch Fragen, melde dich bitte."],
+ "achtung": [
+  {
+   "wrong": "Wenn du kommst, dann ich koche.",
+   "right": "Wenn du kommst, dann koche ich.",
+   "note": "Nach «dann» kommt sofort das Verb."
+  },
+  {
+   "wrong": "Ob es regnet, bleiben wir hier.",
+   "right": "Wenn es regnet, bleiben wir hier.",
+   "note": "«Ob» steht in indirekten Fragen, nicht in Bedingungen."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Falls du Zeit hast, komm vorbei!", "Ob du Zeit hast, komm vorbei!", "Hast du Zeit, komm vorbei!"],
+   "wrong": 1,
+   "correction": "Falls du Zeit hast, komm vorbei!",
+   "note": "Eine Bedingung beginnt mit «wenn» oder «falls»."
+  },
+  {
+   "type": "wrong",
+   "options": ["Wenn ich kann, helfe ich dir.", "Kann ich, helfe ich dir.", "Wenn kann ich, helfe ich dir."],
+   "wrong": 2,
+   "correction": "Wenn ich kann, helfe ich dir.",
+   "note": "Mit «wenn» steht das Verb am Ende."
+  },
+  {
+   "type": "wrong",
+   "options": ["Regnet es, bleiben wir hier.", "Es regnet, bleiben wir hier.", "Wenn es regnet, bleiben wir hier."],
+   "wrong": 1,
+   "correction": "Regnet es, bleiben wir hier.",
+   "note": "Ohne «wenn» steht das Verb ganz am Anfang."
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Falls ich nicht zu Hause bin,", "gib das Paket dem Nachbarn."],
+    ["Wenn du zu viel isst,", "bekommst du Bauchschmerzen."],
+    ["Hast du den Zug verpasst,", "nimm den nächsten."],
+    ["Wenn das Wetter schön ist,", "essen wir im Garten."]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "Bedingung",
+     "items": ["Wenn du willst, …", "Falls er anruft, …", "Kommt sie nicht, …"]
+    },
+    {
+     "name": "Zeit",
+     "items": ["Als er anrief, …", "Während sie schlief, …", "Bevor du gehst, …"]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "___ Sie Fragen haben, melden Sie sich bitte.",
+   "answers": [
+    ["Falls"]
+   ],
+   "options": ["Ob", "Falls", "Als"]
+  },
+  {
+   "type": "gap",
+   "text": "Wenn der Computer nicht funktioniert, ___ den Techniker.",
+   "answers": [
+    ["rufen wir"]
+   ],
+   "options": ["wir rufen", "rufen wir", "dann wir rufen"]
+  },
+  {
+   "type": "gap",
+   "text": "___ du müde, dann leg dich hin!",
+   "answers": [
+    ["Bist"]
+   ],
+   "options": ["Bist", "Wenn", "Falls"]
+  },
+  {
+   "type": "gap",
+   "text": "Ich weiß noch nicht, ___ ich komme.",
+   "answers": [
+    ["ob"]
+   ],
+   "options": ["wenn", "falls", "ob"]
+  },
+  {
+   "type": "gap",
+   "text": "Was machst du, ___ du die Prüfung nicht bestehst?",
+   "answers": [
+    ["wenn", "falls"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Wenn du nicht schneller ___, verpassen wir den Bus.",
+   "verb": "laufen",
+   "tense": "Präsens",
+   "answers": [
+    ["läufst"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Falls es kein Brot mehr ___, kaufe ich Kartoffeln.",
+   "verb": "geben",
+   "tense": "Präsens",
+   "answers": [
+    ["gibt"]
+   ]
+  },
+  {
+   "type": "blocks",
+   "words": ["dann", "Wenn", "ich", "ein", "du willst,", "lade", "dich"],
+   "end": ".",
+   "answers": ["Wenn du willst, dann lade ich dich ein."]
+  },
+  {
+   "type": "blocks",
+   "words": ["schreib", "Falls", "etwas brauchst,", "du", "mir"],
+   "end": ".",
+   "answers": ["Falls du etwas brauchst, schreib mir."]
+  },
+  {
+   "type": "blocks",
+   "words": ["kommt", "er", "Scheint", "ans Meer", "die Sonne,", "mit"],
+   "end": ".",
+   "answers": ["Scheint die Sonne, kommt er mit ans Meer."]
+  },
+  {
+   "type": "transform",
+   "text": "Wenn das Geschäft geschlossen ist, komme ich morgen wieder.",
+   "task": "Schreib den Satz ohne «wenn».",
+   "answers": ["Ist das Geschäft geschlossen, komme ich morgen wieder.", "Ist das Geschäft geschlossen, dann komme ich morgen wieder."]
+  },
+  {
+   "type": "transform",
+   "text": "Bei Regen findet das Fest in der Halle statt.",
+   "task": "Schreib einen Nebensatz mit «wenn».",
+   "answers": ["Wenn es regnet, findet das Fest in der Halle statt.", "Das Fest findet in der Halle statt, wenn es regnet."]
+  },
+  {
+   "type": "transform",
+   "text": "Vielleicht siehst du Peter. Dann grüß ihn von mir!",
+   "task": "Verbinde die Sätze mit «falls».",
+   "answers": ["Falls du Peter siehst, grüß ihn von mir!", "Grüß Peter von mir, falls du ihn siehst!", "Falls du Peter siehst, dann grüß ihn von mir!"]
+  },
+  {
+   "type": "translate",
+   "en": "If you have time, we can go for a walk.",
+   "answers": ["Wenn du Zeit hast, können wir spazieren gehen.", "Falls du Zeit hast, können wir spazieren gehen.", "Wir können spazieren gehen, wenn du Zeit hast.", "Wir können spazieren gehen, falls du Zeit hast."]
+  },
+  {
+   "type": "translate",
+   "en": "If it snows, we will stay here.",
+   "answers": ["Wenn es schneit, bleiben wir hier.", "Falls es schneit, bleiben wir hier.", "Wir bleiben hier, wenn es schneit.", "Wir bleiben hier, falls es schneit."]
+  },
+  {
+   "type": "translate",
+   "en": "Call me if you need help. (du)",
+   "answers": ["Ruf mich an, wenn du Hilfe brauchst.", "Ruf mich an, falls du Hilfe brauchst."]
+  }
+ ]
+}

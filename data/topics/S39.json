@@ -1,0 +1,175 @@
+{
+ "id": "S39",
+ "part": "syntax",
+ "block": "Konjunktiv und gehobener Stil",
+ "title": "Konnektoren der gehobenen Sprache",
+ "level": "C1",
+ "rule": "In anspruchsvollen Texten findet man feinere Konnektoren. «Zumal» nennt einen zusätzlichen, wichtigen Grund. «Sofern» nennt eine Bedingung. «Wohingegen» zeigt einen Gegensatz. «Es sei denn» nennt eine Ausnahme. «Insofern als» sagt, in welchem Punkt etwas gilt. «Folglich», «allerdings», «hingegen» und «vielmehr» sind Adverbien und stehen im Hauptsatz.",
+ "table": {
+  "head": ["Konnektor", "Bedeutung", "Verb"],
+  "rows": [
+   ["zumal", "und besonders, weil", "am Ende"],
+   ["sofern", "nur wenn", "am Ende"],
+   ["wohingegen", "aber im Gegensatz dazu", "am Ende"],
+   ["es sei denn", "außer wenn", "Position 2"],
+   ["folglich", "deshalb", "direkt danach"],
+   ["allerdings", "aber, mit einer Einschränkung", "direkt danach"]
+  ]
+ },
+ "examples": ["Wir bleiben hier, zumal es schon spät ist.", "Der Vertrag gilt, sofern beide Seiten zustimmen.", "Ich komme um acht, es sei denn, der Zug hat Verspätung.", "Er ist kein Lehrer, vielmehr arbeitet er als Übersetzer."],
+ "achtung": [
+  {
+   "wrong": "Ich gehe nicht mit, zumal bin ich müde.",
+   "right": "Ich gehe nicht mit, zumal ich müde bin.",
+   "note": "«Zumal» leitet einen Nebensatz ein."
+  },
+  {
+   "wrong": "Er war krank, folglich er blieb zu Hause.",
+   "right": "Er war krank, folglich blieb er zu Hause.",
+   "note": "«Folglich» ist ein Adverb. Danach kommt das Verb."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Ich helfe dir, sofern ich Zeit habe.", "Ich helfe dir, sofern habe ich Zeit.", "Ich helfe dir, wenn ich Zeit habe."],
+   "wrong": 1,
+   "correction": "Ich helfe dir, sofern ich Zeit habe.",
+   "note": "Nach «sofern» steht das Verb am Ende."
+  },
+  {
+   "type": "wrong",
+   "options": ["Er kommt, es sei denn, er ist krank.", "Er kommt, es sei denn, dass er krank ist.", "Er kommt, es sei denn, ist er krank."],
+   "wrong": 2,
+   "correction": "Er kommt, es sei denn, er ist krank.",
+   "note": "Nach «es sei denn» folgt ein normaler Hauptsatz oder «dass»."
+  },
+  {
+   "type": "wrong",
+   "options": ["Sie mag Städte, wohingegen er das Land liebt.", "Sie mag Städte, er hingegen liebt das Land.", "Sie mag Städte, wohingegen liebt er das Land."],
+   "wrong": 2,
+   "correction": "Sie mag Städte, wohingegen er das Land liebt.",
+   "note": "«Wohingegen» leitet einen Nebensatz ein."
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Das Angebot ist gut,", "allerdings gilt es nur bis morgen."],
+    ["Er spart viel,", "wohingegen sie alles ausgibt."],
+    ["Wir fahren mit dem Auto,", "es sei denn, die Straße ist gesperrt."],
+    ["Ich kaufe das Kleid nicht,", "zumal es mir gar nicht passt."]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "Verb am Ende",
+     "items": ["zumal", "sofern", "wohingegen"]
+    },
+    {
+     "name": "Verb direkt danach",
+     "items": ["folglich", "allerdings", "vielmehr", "demnach"]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Der Plan ist gut, ___ er wenig kostet.",
+   "answers": [
+    ["zumal"]
+   ],
+   "options": ["zumal", "folglich", "allerdings"]
+  },
+  {
+   "type": "gap",
+   "text": "Die Firma machte Verluste, ___ mussten viele gehen.",
+   "answers": [
+    ["folglich"]
+   ],
+   "options": ["zumal", "sofern", "folglich"]
+  },
+  {
+   "type": "gap",
+   "text": "Das Hotel ist schön, ___ etwas laut.",
+   "answers": [
+    ["allerdings"]
+   ],
+   "options": ["allerdings", "folglich", "zumal"]
+  },
+  {
+   "type": "gap",
+   "text": "Sie dürfen teilnehmen, ___ Sie über 18 sind.",
+   "answers": [
+    ["sofern"]
+   ],
+   "options": ["sofern", "wohingegen", "es sei denn"]
+  },
+  {
+   "type": "gap",
+   "text": "Ich fahre mit dem Velo, es sei ___, es regnet.",
+   "answers": [
+    ["denn"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Der Text ist insofern interessant, ___ er neue Fragen stellt.",
+   "answers": [
+    ["als"]
+   ]
+  },
+  {
+   "type": "blocks",
+   "words": ["zumal", "Ich", "kein Geld", "kaufe", "nichts,", "ich", "habe"],
+   "end": ".",
+   "answers": ["Ich kaufe nichts, zumal ich kein Geld habe."]
+  },
+  {
+   "type": "blocks",
+   "words": ["folglich", "krank,", "Sie", "fiel", "war", "aus", "der Kurs"],
+   "end": ".",
+   "answers": ["Sie war krank, folglich fiel der Kurs aus."]
+  },
+  {
+   "type": "blocks",
+   "words": ["sofern", "das Wetter", "Wir", "mitspielt", "wandern,"],
+   "end": ".",
+   "answers": ["Wir wandern, sofern das Wetter mitspielt."]
+  },
+  {
+   "type": "transform",
+   "text": "Nur wenn alle einverstanden sind, beginnen wir.",
+   "task": "Beginne mit «Wir beginnen, …» und benutze «sofern».",
+   "answers": ["Wir beginnen, sofern alle einverstanden sind."]
+  },
+  {
+   "type": "transform",
+   "text": "Ich komme mit, außer wenn ich arbeiten muss.",
+   "task": "Schreib den Satz mit «es sei denn».",
+   "answers": ["Ich komme mit, es sei denn, ich muss arbeiten.", "Ich komme mit, es sei denn, dass ich arbeiten muss."]
+  },
+  {
+   "type": "transform",
+   "text": "Der eine Bruder ist groß, aber der andere ist klein.",
+   "task": "Schreib den Satz mit «wohingegen».",
+   "answers": ["Der eine Bruder ist groß, wohingegen der andere klein ist."]
+  },
+  {
+   "type": "transform",
+   "text": "Er hatte keinen Ausweis, deshalb durfte er nicht hinein.",
+   "task": "Schreib den Satz mit «folglich».",
+   "answers": ["Er hatte keinen Ausweis, folglich durfte er nicht hinein."]
+  },
+  {
+   "type": "translate",
+   "en": "We will stay here, unless it stops raining. (es sei denn)",
+   "answers": ["Wir bleiben hier, es sei denn, es hört auf zu regnen.", "Wir bleiben hier, es sei denn, dass es aufhört zu regnen."]
+  },
+  {
+   "type": "translate",
+   "en": "I trust her, especially since she is my sister. (zumal)",
+   "answers": ["Ich vertraue ihr, zumal sie meine Schwester ist."]
+  }
+ ]
+}

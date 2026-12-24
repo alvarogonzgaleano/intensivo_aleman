@@ -1,0 +1,116 @@
+{
+ "id": "T30",
+ "part": "theory",
+ "block": "Präpositionen",
+ "title": "Ortsangaben: nach, in, zu, bei, auf",
+ "level": "A2",
+ "rule": "Bei Städten und Ländern ohne Artikel sagt man «nach» (wohin?) und «in» (wo?): nach Basel, in Basel. Bei Ländern mit Artikel sagt man «in» mit Akkusativ oder Dativ: in die Schweiz, in der Schweiz. Zu Personen und vielen Zielen geht man mit «zu», man ist «bei» ihnen. «Nach Hause» ist die Richtung, «zu Hause» der Ort.",
+ "table": {
+  "head": ["Ziel", "Wohin?", "Wo?", "Woher?"],
+  "rows": [
+   ["Stadt, Land", "nach Bern", "in Bern", "aus Bern"],
+   ["Land mit Artikel", "in die Türkei", "in der Türkei", "aus der Türkei"],
+   ["Person", "zum Arzt", "beim Arzt", "vom Arzt"],
+   ["Gebäude", "ins Museum", "im Museum", "aus dem Museum"],
+   ["Wasser", "ans Meer", "am Meer", "vom Meer"],
+   ["Heim", "nach Hause", "zu Hause", "von zu Hause"]
+  ]
+ },
+ "examples": ["Ich fliege im Mai nach Portugal.", "Wir waren gestern bei meinen Großeltern.", "Kommst du mit ans Meer?"],
+ "achtung": [
+  {
+   "wrong": "Ich gehe nach dem Arzt.",
+   "right": "Ich gehe zum Arzt.",
+   "note": "Zu Personen geht man mit «zu»."
+  },
+  {
+   "wrong": "Ich bin nach Hause.",
+   "right": "Ich bin zu Hause.",
+   "note": "«Nach Hause» braucht eine Bewegung."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "nach",
+     "items": ["Italien", "Genf", "Hause (Richtung)"]
+    },
+    {
+     "name": "in die",
+     "items": ["Schweiz", "Türkei", "Berge"]
+    },
+    {
+     "name": "zu",
+     "items": ["meiner Tante", "einem Freund"]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Morgen fahren wir ___ Lausanne.",
+   "answers": [
+    ["nach"]
+   ],
+   "options": ["zu", "nach", "in"]
+  },
+  {
+   "type": "gap",
+   "text": "Ich war heute ___ Zahnarzt.",
+   "answers": [
+    ["beim"]
+   ],
+   "options": ["zum", "im", "beim"]
+  },
+  {
+   "type": "gap",
+   "text": "Im Sommer fahren wir ___ Meer.",
+   "answers": [
+    ["ans"]
+   ],
+   "options": ["ans", "am", "nach"]
+  },
+  {
+   "type": "gap",
+   "text": "Um sechs gehe ich ___ Hause.",
+   "answers": [
+    ["nach"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Am Sonntag bleibe ich ___ Hause.",
+   "answers": [
+    ["zu"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Er kommt ___ der Schweiz.",
+   "answers": [
+    ["aus"]
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Wohin gehst du? –", "Ins Schwimmbad."],
+    ["Wo bist du? –", "Im Schwimmbad."],
+    ["Woher kommst du? –", "Aus dem Schwimmbad."]
+   ]
+  },
+  {
+   "type": "wrong",
+   "options": ["Sie ist bei ihrer Freundin.", "Sie geht zu ihrer Freundin.", "Sie geht bei ihrer Freundin."],
+   "wrong": 2,
+   "correction": "Sie geht zu ihrer Freundin.",
+   "note": "Bei einem Ziel sagt man «zu», «bei» nennt den Ort."
+  },
+  {
+   "type": "translate",
+   "en": "We are flying to Spain.",
+   "answers": ["Wir fliegen nach Spanien."]
+  }
+ ]
+}

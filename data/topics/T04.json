@@ -1,0 +1,102 @@
+{
+ "id": "T04",
+ "part": "theory",
+ "block": "Das Genus",
+ "title": "Ein Wort, zwei Artikel",
+ "level": "B1",
+ "rule": "Manche Nomen sehen gleich aus, haben aber zwei Artikel und zwei Bedeutungen. Der See liegt im Land, die See ist das Meer. Bei anderen Nomen sind zwei Artikel ohne Unterschied möglich, oder die Schweiz und Deutschland benutzen einen anderen Artikel: der oder das Joghurt, das Tram und die Tram.",
+ "table": {
+  "head": ["Nomen", "Bedeutung 1", "Bedeutung 2"],
+  "rows": [
+   ["See", "der See: Wasser im Land", "die See: das Meer"],
+   ["Leiter", "der Leiter: der Chef", "die Leiter: zum Hinaufsteigen"],
+   ["Band", "das Band: ein Streifen Stoff", "der Band: ein Buch einer Serie"],
+   ["Steuer", "die Steuer: Geld für den Staat", "das Steuer: zum Lenken"],
+   ["Gehalt", "das Gehalt: der Lohn", "der Gehalt: der Inhalt"],
+   ["Tor", "das Tor: eine große Tür", "der Tor: ein dummer Mensch"]
+  ]
+ },
+ "examples": ["Der Leiter der Schule steht auf der Leiter.", "Im Sommer baden wir im See, im Herbst fahren wir an die See.", "Wer sitzt am Steuer?"],
+ "achtung": [
+  {
+   "wrong": "Ich zahle das Steuer.",
+   "right": "Ich zahle die Steuer.",
+   "note": "Das Geld für den Staat ist feminin."
+  },
+  {
+   "wrong": "Der Kiefer ist ein Baum.",
+   "right": "Die Kiefer ist ein Baum.",
+   "note": "Der Kiefer ist im Mund, die Kiefer steht im Wald."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "match",
+   "pairs": [
+    ["der See", "der Zürichsee zum Beispiel"],
+    ["die See", "das Meer"],
+    ["die Leiter", "Damit kommt man aufs Dach."],
+    ["der Leiter", "der Chef"],
+    ["das Gehalt", "der Lohn"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Er steigt auf ___ Leiter.",
+   "answers": [
+    ["die"]
+   ],
+   "options": ["den", "die", "das"]
+  },
+  {
+   "type": "gap",
+   "text": "Im Januar bezahlen wir ___ Steuern.",
+   "answers": [
+    ["die"]
+   ],
+   "options": ["das", "die", "den"]
+  },
+  {
+   "type": "gap",
+   "text": "Halte bitte ___ Steuer fest!",
+   "answers": [
+    ["das"]
+   ],
+   "options": ["die", "den", "das"]
+  },
+  {
+   "type": "gap",
+   "text": "Der dritte ___ dieser Buchserie ist der beste.",
+   "answers": [
+    ["Band"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Bern liegt nicht an ___ See, sondern an der Aare.",
+   "answers": [
+    ["der", "einem"]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "maskulin",
+     "items": ["Kiefer (im Mund)", "Leiter (Chef)", "See (im Land)"]
+    },
+    {
+     "name": "feminin",
+     "items": ["Kiefer (Baum)", "Leiter (zum Steigen)", "See (Meer)"]
+    }
+   ]
+  },
+  {
+   "type": "wrong",
+   "options": ["Das Tor war offen.", "Er hat ein Tor geschossen.", "Die Tor war offen."],
+   "wrong": 2,
+   "correction": "Das Tor war offen.",
+   "note": "Die große Tür und der Treffer im Fußball sind neutral."
+  }
+ ]
+}

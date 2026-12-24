@@ -1,0 +1,102 @@
+{
+ "id": "T36",
+ "part": "theory",
+ "block": "Kleine Wörter, Schreibung und Schweiz",
+ "title": "Modalpartikeln: doch, mal, ja, denn",
+ "level": "B2",
+ "rule": "Modalpartikeln ändern nicht den Inhalt, sondern den Ton eines Satzes. Sie sind typisch für das Gespräch, stehen im Mittelfeld und sind meistens nicht betont. «Denn» macht eine Frage freundlich. «Mal» macht eine Bitte leichter. «Ja» zeigt, dass beide es wissen, oder drückt Überraschung aus. «Doch» bittet stärker oder erinnert an etwas. «Halt» und «eben» bedeuten: Man kann es nicht ändern. «Wohl» drückt eine Vermutung aus.",
+ "table": {
+  "head": ["Partikel", "Wirkung", "Beispiel"],
+  "rows": [
+   ["denn", "interessierte Frage", "Wie heißt du denn?"],
+   ["mal", "lockere Bitte", "Komm mal her!"],
+   ["ja", "bekannt oder Überraschung", "Du bist ja schon da!"],
+   ["doch", "Ermunterung, Erinnerung", "Setz dich doch!"],
+   ["halt, eben", "nicht zu ändern", "Das ist halt so."],
+   ["wohl", "Vermutung", "Er ist wohl krank."],
+   ["eigentlich", "neues Thema, Neugier", "Was machst du eigentlich beruflich?"]
+  ]
+ },
+ "examples": ["Was ist denn hier los?", "Hilf mir doch mal!", "Dann müssen wir eben warten."],
+ "achtung": [
+  {
+   "wrong": "Denn wie heißt du?",
+   "right": "Wie heißt du denn?",
+   "note": "Die Partikel steht nie auf Position 1."
+  },
+  {
+   "wrong": "Kommst du mal gestern?",
+   "right": "Bist du gestern gekommen?",
+   "note": "«Mal» passt zu Bitten und Vorschlägen, nicht zu jeder Frage."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "match",
+   "pairs": [
+    ["Wo warst du denn?", "Ich frage mit Interesse."],
+    ["Da kann man halt nichts machen.", "Ich akzeptiere es."],
+    ["Er ist wohl noch im Büro.", "Ich vermute es."],
+    ["Es schneit ja!", "Ich bin überrascht."]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Der Bus ist weg. Dann gehen wir ___ zu Fuß.",
+   "answers": [
+    ["halt"]
+   ],
+   "options": ["denn", "halt", "ja"]
+  },
+  {
+   "type": "gap",
+   "text": "Was machst du ___ da?",
+   "answers": [
+    ["denn"]
+   ],
+   "options": ["denn", "halt", "wohl"]
+  },
+  {
+   "type": "gap",
+   "text": "Sie antwortet nicht. Sie schläft ___ schon.",
+   "answers": [
+    ["wohl"]
+   ],
+   "options": ["mal", "denn", "wohl"]
+  },
+  {
+   "type": "gap",
+   "text": "Schau ___, da ist ein Reh!",
+   "answers": [
+    ["mal"]
+   ],
+   "options": ["denn", "mal", "wohl"]
+  },
+  {
+   "type": "gap",
+   "text": "Nimm ___ noch ein Stück Kuchen! Es ist genug da.",
+   "answers": [
+    ["doch", "ruhig", "gern", "gerne"]
+   ]
+  },
+  {
+   "type": "order",
+   "words": ["du", "wohnst", "denn", "wo"],
+   "end": "?",
+   "answers": ["Wo wohnst du denn?"]
+  },
+  {
+   "type": "transform",
+   "text": "Gib mir das Salz!",
+   "task": "Mach die Bitte lockerer mit «mal».",
+   "answers": ["Gib mir mal das Salz!"]
+  },
+  {
+   "type": "wrong",
+   "options": ["Du bist ja groß geworden!", "Ja du bist groß geworden halt!", "Bist du aber groß geworden!"],
+   "wrong": 1,
+   "correction": "Du bist ja groß geworden!",
+   "note": "Die Partikel «ja» steht im Mittelfeld."
+  }
+ ]
+}

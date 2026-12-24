@@ -1,0 +1,112 @@
+{
+ "id": "T26",
+ "part": "theory",
+ "block": "Adjektive",
+ "title": "Komparativ und Superlativ",
+ "level": "A2",
+ "rule": "Der Komparativ hat -er: klein, kleiner. Der Superlativ hat «am …-sten»: am kleinsten. Kurze Adjektive mit a, o, u bekommen oft einen Umlaut: alt, älter, am ältesten. Man vergleicht mit «als», wenn etwas verschieden ist, und mit «so … wie», wenn es gleich ist.",
+ "table": {
+  "head": ["Positiv", "Komparativ", "Superlativ"],
+  "rows": [
+   ["schnell", "schneller", "am schnellsten"],
+   ["groß", "größer", "am größten"],
+   ["hoch", "höher", "am höchsten"],
+   ["gut", "besser", "am besten"],
+   ["viel", "mehr", "am meisten"],
+   ["gern", "lieber", "am liebsten"]
+  ]
+ },
+ "examples": ["Der Zug ist schneller als der Bus.", "Ich trinke lieber Tee als Kaffee.", "Heute ist der kälteste Tag des Jahres.", "Er ist so alt wie ich."],
+ "achtung": [
+  {
+   "wrong": "Er ist größer wie ich.",
+   "right": "Er ist größer als ich.",
+   "note": "Nach dem Komparativ steht im Standarddeutschen «als»."
+  },
+  {
+   "wrong": "Das ist mehr teuer.",
+   "right": "Das ist teurer.",
+   "note": "Es gibt im Deutschen keinen Komparativ mit «mehr»."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "match",
+   "pairs": [
+    ["gut", "besser"],
+    ["viel", "mehr"],
+    ["gern", "lieber"],
+    ["hoch", "höher"],
+    ["nah", "näher"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Basel ist kleiner ___ Zürich.",
+   "answers": [
+    ["als"]
+   ],
+   "options": ["als", "wie", "so"]
+  },
+  {
+   "type": "gap",
+   "text": "Mein Koffer ist so schwer ___ deiner.",
+   "answers": [
+    ["wie"]
+   ],
+   "options": ["als", "wie", "dass"]
+  },
+  {
+   "type": "gap",
+   "text": "Im Winter ist es ___ als im Herbst. (kalt)",
+   "answers": [
+    ["kälter"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Von allen Sportarten mag ich Tennis am ___. (gern)",
+   "answers": [
+    ["liebsten"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Das ist der ___ Berg der Schweiz. (hoch)",
+   "answers": [
+    ["höchste"]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "mit Umlaut",
+     "items": ["alt", "jung", "warm", "groß"]
+    },
+    {
+     "name": "ohne Umlaut",
+     "items": ["klein", "schnell", "klar", "schön"]
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "text": "Das Buch ist gut. Der Film ist noch besser.",
+   "task": "Schreib einen Satz: «Der Film …»",
+   "answers": ["Der Film ist besser als das Buch."]
+  },
+  {
+   "type": "wrong",
+   "options": ["Ich esse lieber Fisch.", "Ich esse gerner Fisch.", "Am liebsten esse ich Fisch."],
+   "wrong": 1,
+   "correction": "Ich esse lieber Fisch.",
+   "note": "«Gern» ist unregelmäßig: gern, lieber, am liebsten."
+  },
+  {
+   "type": "translate",
+   "en": "My brother is older than me.",
+   "answers": ["Mein Bruder ist älter als ich."]
+  }
+ ]
+}
