@@ -1,0 +1,150 @@
+#- schwul, Schulz, Schulde, Lausitz, Passau, Hintern, hinterm, Gemeinsam, Kirchengemeinde, Buche, Bucht, Junge
+# root=neben | theme=Espacio y posición
+neben|prep|next to, beside|Er sitzt **neben** mir.|He's sitting next to me.|
+daneben|adv|next to it; beside the point|Das Haus **daneben** ist leer.|The house next to it is empty.|
+nebenan|adv|next door|Die Leute von **nebenan** sind laut.|The people next door are loud.|
+nebeneinander|adv|side by side|Wir sitzen **nebeneinander**.|We're sitting side by side.|
+nebenher|adv|alongside, on the side|Er studiert und arbeitet **nebenher**.|He studies and works on the side.|
+der Nebenjob|n|side job|Sie hat einen **Nebenjob** im Supermarkt.|She has a side job in the supermarket.|
+# root=Nebel | theme=Naturaleza y animales
+der Nebel|n|fog, mist|Heute Morgen gab es dichten **Nebel**.|There was thick fog this morning.|🌫️
+neblig|adj|foggy|Es ist kalt und **neblig**.|It's cold and foggy.|
+# root=Platz | theme=Ciudad y lugares
+der Platz|n|square; place; space, seat|Ist hier noch ein **Platz** frei?|Is there a free seat here?|
+der Parkplatz|n|car park; parking space|Ich finde keinen **Parkplatz**.|I can't find a parking space.|🅿️
+der Marktplatz|n|market square|Auf dem **Marktplatz** steht ein Brunnen.|There's a fountain on the market square.|
+der Sitzplatz|n|seat|Alle **Sitzplätze** sind besetzt.|All seats are taken.|💺
+der Schauplatz|n|scene, setting|Paris ist der **Schauplatz** des Romans.|Paris is the setting of the novel.|
+der Flugplatz|n|airfield|Am **Flugplatz** landen kleine Flugzeuge.|Small planes land at the airfield.|
+der Campingplatz|n|campsite|Wir übernachten auf einem **Campingplatz**.|We're staying at a campsite.|⛺
+der Sportplatz|n|sports ground|Die Jungs spielen auf dem **Sportplatz**.|The boys are playing on the sports ground.|
+platzen|v|to burst|Der Ballon ist **geplatzt**.|The balloon burst.|🎈
+platzieren|v|to place, to position|Wo sollen wir das Sofa **platzieren**?|Where shall we put the sofa?|
+die Platzierung|n|placing, ranking|Sie erreichte eine gute **Platzierung**.|She achieved a good placing.|
+das Plätzchen|n|biscuit, cookie; little spot|Zu Weihnachten backen wir **Plätzchen**.|We bake biscuits at Christmas.|🍪
+# root=jung | theme=Personas y relaciones
+jung|adj|young|Sie ist noch sehr **jung**.|She's still very young.|
+der Junge|n|boy|Der **Junge** spielt Fußball.|The boy is playing football.|👦
+die Jugend|n|youth|In meiner **Jugend** habe ich viel Sport gemacht.|In my youth I did a lot of sport.|
+das Jugendamt|n|youth welfare office|Das **Jugendamt** wurde eingeschaltet.|The youth welfare office was called in.|
+der Jugendliche|n|young person, teenager|Viele **Jugendliche** nutzen das Jugendzentrum.|Many young people use the youth centre.|
+jugendlich|adj|youthful, juvenile|Sie sieht sehr **jugendlich** aus.|She looks very youthful.|
+die Jugendherberge|n|youth hostel|Wir übernachten in der **Jugendherberge**.|We're staying at the youth hostel.|
+der Jüngling|n|youth, young man (literary)|Ein schöner **Jüngling** trat ein.|A handsome young man entered.|
+jünger|adj|younger|Mein **jüngerer** Bruder ist zwölf.|My younger brother is twelve.|
+# root=direkt | theme=Espacio y posición
+direkt|adj|direct; directly|Das Hotel liegt **direkt** am Strand.|The hotel is right on the beach.|
+indirekt|adj|indirect|Das war eine **indirekte** Kritik.|That was indirect criticism.|
+der Direktor|n|director, headteacher|Der **Direktor** der Schule ist streng.|The headteacher is strict.|
+die Direktion|n|management|Bitte melden Sie sich bei der **Direktion**.|Please report to the management.|
+die Direktübertragung|n|live broadcast|Das Spiel gibt es als **Direktübertragung**.|The match is being broadcast live.|
+# root=schwer | theme=Cualidades y descripciones
+schwer|adj|heavy; difficult|Der Koffer ist sehr **schwer**.|The suitcase is very heavy.|🏋️
+die Schwere|n|heaviness, seriousness|Die **Schwere** der Verletzung ist unklar.|The seriousness of the injury is unclear.|
+der Schwerpunkt|n|focus, main emphasis|Der **Schwerpunkt** liegt auf Grammatik.|The focus is on grammar.|
+beschweren|v|(sich) to complain|Er **beschwert** sich über den Lärm.|He's complaining about the noise.|
+die Beschwerde|n|complaint; (pl.) symptoms|Ich habe eine **Beschwerde**.|I have a complaint.|
+erschweren|v|to make more difficult|Der Schnee **erschwert** die Arbeit.|The snow makes the work more difficult.|
+schwerfällig|adj|clumsy, ponderous|Er bewegt sich sehr **schwerfällig**.|He moves very clumsily.|
+# root=schwierig | theme=Cualidades y descripciones
+schwierig|adj|difficult|Die Prüfung war sehr **schwierig**.|The exam was very difficult.|
+die Schwierigkeit|n|difficulty|Wir hatten einige **Schwierigkeiten**.|We had some difficulties.|
+# root=schwach | theme=Cuerpo y salud
+schwach|adj|weak|Nach der Grippe bin ich noch **schwach**.|I'm still weak after the flu.|
+die Schwäche|n|weakness|Schokolade ist meine **Schwäche**.|Chocolate is my weakness.|
+schwächen|v|to weaken|Der Stress **schwächt** das Immunsystem.|Stress weakens the immune system.|
+# root=Schwester | theme=Personas y relaciones
+die Schwester|n|sister; nurse|Meine **Schwester** ist älter als ich.|My sister is older than me.|👭
+die Geschwister|n|siblings|Hast du **Geschwister**?|Do you have any brothers or sisters?|
+die Krankenschwester|n|nurse|Die **Krankenschwester** misst das Fieber.|The nurse takes the temperature.|👩‍⚕️
+# root=schwinden | theme=Movimiento y viajes
+verschwinden|v|to disappear|Meine Brille ist **verschwunden**.|My glasses have disappeared.|
+das Verschwinden|n|disappearance|Das **Verschwinden** des Mädchens ist ein Rätsel.|The girl's disappearance is a mystery.|
+die Geschwindigkeit|n|speed|Die **Geschwindigkeit** ist hier auf 30 begrenzt.|The speed limit here is 30.|
+schwindlig|adj|dizzy|Mir ist **schwindlig**.|I feel dizzy.|😵‍💫
+der Schwindel|n|dizziness; swindle|Das ist doch alles **Schwindel**!|That's all a swindle!|
+# root=Schwanz | theme=Naturaleza y animales
+der Schwanz|n|tail|Der Hund wedelt mit dem **Schwanz**.|The dog is wagging its tail.|🐕
+# root=vier | theme=Números y cantidades
+vier|num|four|Wir sind **vier** Personen.|There are four of us.|4️⃣
+viert|adj|fourth|Sie wohnt im **vierten** Stock.|She lives on the fourth floor.|
+das Viertel|n|quarter; district|Es ist **Viertel** nach drei.|It's quarter past three.|🕒
+das Viertelfinale|n|quarter-final|Wir sind im **Viertelfinale**!|We're in the quarter-finals!|
+die Viertelstunde|n|quarter of an hour|Ich warte schon eine **Viertelstunde**.|I've already been waiting for a quarter of an hour.|
+vierzig|num|forty|Mein Vater ist **vierzig**.|My father is forty.|
+vierzehn|num|fourteen|Sie ist **vierzehn** Jahre alt.|She's fourteen years old.|
+das Quartal|n|quarter (of a year)|Im ersten **Quartal** stieg der Umsatz.|Sales rose in the first quarter.|
+# root=Morgen | theme=Tiempo y calendario
+der Morgen|n|morning|Guten **Morgen**!|Good morning!|🌅
+morgen|adv|tomorrow|Bis **morgen**!|See you tomorrow!|
+morgens|adv|in the morning|**Morgens** trinke ich Kaffee.|I drink coffee in the mornings.|
+übermorgen|adv|the day after tomorrow|Wir fliegen **übermorgen**.|We're flying the day after tomorrow.|
+morgig|adj|tomorrow's|Für das **morgige** Spiel sind wir bereit.|We're ready for tomorrow's match.|
+# root=meinen | theme=Pensamiento y percepción
+meinen|v|to think, to mean|Was **meinst** du damit?|What do you mean by that?|
+die Meinung|n|opinion|Meiner **Meinung** nach ist das falsch.|In my opinion that's wrong.|
+vermeintlich|adj|supposed, alleged|Der **vermeintliche** Dieb war unschuldig.|The alleged thief was innocent.|
+# root=gemein | theme=Sociedad, política y ley
+gemeinsam|adj|common, joint; together|Wir essen **gemeinsam** zu Abend.|We have dinner together.|
+die Gemeinsamkeit|n|common ground|Wir haben viele **Gemeinsamkeiten**.|We have a lot in common.|
+die Gemeinde|n|municipality; parish|Die **Gemeinde** hat 5000 Einwohner.|The municipality has 5,000 inhabitants.|
+der Gemeinderat|n|local council|Der **Gemeinderat** stimmt heute ab.|The local council votes today.|
+die Gemeinschaft|n|community|Wir sind eine starke **Gemeinschaft**.|We're a strong community.|
+gemeinschaftlich|adj|communal, joint|Der Garten wird **gemeinschaftlich** genutzt.|The garden is used communally.|
+gemeinnützig|adj|non-profit, charitable|Der Verein ist **gemeinnützig**.|The association is non-profit.|
+gemein|adj|mean, nasty|Das war **gemein** von dir!|That was mean of you!|😤
+ungemein|adv|immensely|Das hat mir **ungemein** geholfen.|That helped me immensely.|
+# root=Politik | theme=Sociedad, política y ley
+die Politik|n|politics; policy|Ich interessiere mich für **Politik**.|I'm interested in politics.|🏛️
+politisch|adj|political|Die **politische** Lage ist schwierig.|The political situation is difficult.|
+der Politiker|n|politician|Der **Politiker** hält eine Rede.|The politician is giving a speech.|
+die Politikerin|n|(female) politician|Sie ist eine bekannte **Politikerin**.|She's a well-known politician.|
+die Außenpolitik|n|foreign policy|Die **Außenpolitik** des Landes ändert sich.|The country's foreign policy is changing.|
+außenpolitisch|adj|foreign policy|Das ist ein **außenpolitisches** Problem.|That's a foreign policy problem.|
+innenpolitisch|adj|domestic (policy)|Das Thema ist **innenpolitisch** wichtig.|The issue is important in domestic politics.|
+die Wirtschaftspolitik|n|economic policy|Die **Wirtschaftspolitik** wird kritisiert.|The economic policy is being criticised.|
+die Sozialpolitik|n|social policy|Sie ist Expertin für **Sozialpolitik**.|She's an expert in social policy.|
+die Politikwissenschaft|n|political science|Er studiert **Politikwissenschaft**.|He studies political science.|
+die Polizei|n|police|Ruf die **Polizei**!|Call the police!|🚓
+# root=Polizei | theme=Sociedad, política y ley
+polizeilich|adj|police|Er wird **polizeilich** gesucht.|He's wanted by the police.|
+der Polizist|n|police officer|Der **Polizist** fragte nach meinem Ausweis.|The police officer asked for my ID.|👮
+der Polizeibeamte|n|police officer (official)|Zwei **Polizeibeamte** kamen zur Tür.|Two police officers came to the door.|
+die Bundespolizei|n|federal police|Die **Bundespolizei** kontrolliert am Bahnhof.|The federal police are carrying out checks at the station.|
+der Polizeieinsatz|n|police operation|Es gab einen großen **Polizeieinsatz**.|There was a large police operation.|
+# root=Grund | theme=Pensamiento y percepción
+der Grund|n|reason; ground, bottom|Aus welchem **Grund** bist du hier?|For what reason are you here?|
+aufgrund|prep|because of, due to|**Aufgrund** des Wetters fällt das Spiel aus.|Due to the weather the match is cancelled.|
+gründlich|adj|thorough|Lies den Text **gründlich**.|Read the text thoroughly.|
+gründen|v|to found, to establish|Er hat eine Firma **gegründet**.|He founded a company.|
+die Gründung|n|founding, establishment|Die **Gründung** der Stadt war 1200.|The town was founded in 1200.|
+der Gründer|n|founder|Der **Gründer** der Firma ist reich.|The founder of the company is rich.|
+begründen|v|to justify, to give reasons for|Bitte **begründen** Sie Ihre Antwort.|Please give reasons for your answer.|
+die Begründung|n|justification, reasoning|Ohne **Begründung** wurde er entlassen.|He was dismissed without justification.|
+grundlegend|adj|fundamental|Es gab eine **grundlegende** Änderung.|There was a fundamental change.|
+der Hintergrund|n|background|Im **Hintergrund** sieht man die Berge.|You can see the mountains in the background.|
+der Vordergrund|n|foreground|Die Sicherheit steht im **Vordergrund**.|Safety is the top priority.|
+der Untergrund|n|underground; subsoil|Die Bewegung ging in den **Untergrund**.|The movement went underground.|
+der Abgrund|n|abyss|Er stand am Rand des **Abgrunds**.|He stood at the edge of the abyss.|
+zugrunde|adv|(zugrunde gehen) to perish; (zugrunde liegen) to underlie|Dem Film liegt ein Roman **zugrunde**.|The film is based on a novel.|
+das Grundstück|n|plot of land, property|Sie haben ein **Grundstück** gekauft.|They bought a plot of land.|
+die Grundschule|n|primary school|Mein Sohn geht in die **Grundschule**.|My son goes to primary school.|🏫
+das Grundgesetz|n|Basic Law (German constitution)|Das **Grundgesetz** wurde 1949 verabschiedet.|The Basic Law was adopted in 1949.|
+der Migrationshintergrund|n|migrant background|Viele Schüler haben einen **Migrationshintergrund**.|Many pupils have a migrant background.|
+# root=Buch | theme=Educación y conocimiento
+das Buch|n|book|Ich lese gerade ein spannendes **Buch**.|I'm reading an exciting book right now.|📚
+die Bücherei|n|library|Ich leihe Bücher in der **Bücherei** aus.|I borrow books from the library.|
+buchen|v|to book|Wir haben einen Flug **gebucht**.|We've booked a flight.|
+die Buchung|n|booking|Ihre **Buchung** ist bestätigt.|Your booking is confirmed.|
+der Buchstabe|n|letter (of alphabet)|Das Wort hat fünf **Buchstaben**.|The word has five letters.|🔤
+buchstabieren|v|to spell|Können Sie das bitte **buchstabieren**?|Could you spell that, please?|
+buchstäblich|adv|literally|Er hat **buchstäblich** alles verloren.|He literally lost everything.|
+das Wörterbuch|n|dictionary|Schau im **Wörterbuch** nach!|Look it up in the dictionary!|📖
+das Lehrbuch|n|textbook|Das **Lehrbuch** ist sehr gut.|The textbook is very good.|
+das Kinderbuch|n|children's book|Sie schreibt **Kinderbücher**.|She writes children's books.|
+das Hörbuch|n|audiobook|Im Auto höre ich **Hörbücher**.|I listen to audiobooks in the car.|🎧
+das Taschenbuch|n|paperback|Das **Taschenbuch** kostet zehn Euro.|The paperback costs ten euros.|
+das Drehbuch|n|screenplay, script|Er schreibt das **Drehbuch** für den Film.|He's writing the screenplay for the film.|
+die Buchhandlung|n|bookshop|Ich kaufe Bücher in der **Buchhandlung**.|I buy books at the bookshop.|
+verbuchen|v|to book, to record (account)|Wir können das als Erfolg **verbuchen**.|We can count that as a success.|
+die Buchhaltung|n|accounting, bookkeeping|Sie arbeitet in der **Buchhaltung**.|She works in accounting.|

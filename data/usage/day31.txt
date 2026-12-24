@@ -1,0 +1,725 @@
+# Day 31 usage notes
+@ mama
+u: Feminine noun "mum, mummy, mom" (informal; also Mami).
+e: Ich rufe meine Mama jeden Sonntag an. | I call my mum every Sunday.
+e: Mama hat heute Geburtstag. | It's Mum's birthday today.
+@ papa
+u: Masculine noun "dad, daddy" (informal; also Papi).
+e: Papa, kannst du mir helfen? | Dad, can you help me?
+e: Er ist seit einem Monat Papa. | He's been a dad for a month.
+@ ohr
+u: Neuter noun "ear". "Ganz Ohr sein" = to be all ears; "übers Ohr hauen" = to rip off.
+e: Ich bin ganz Ohr. | I'm all ears.
+e: Der Verkäufer hat mich übers Ohr gehauen. | The salesman ripped me off.
+@ ohrring
+u: Masculine noun "earring".
+e: Ich habe einen Ohrring verloren. | I've lost an earring.
+e: Er trägt einen Ohrring im linken Ohr. | He wears an earring in his left ear.
+@ kueche
+u: Feminine noun "kitchen; cooking, cuisine". "Die deutsche Küche" = German food.
+e: Die italienische Küche ist weltberühmt. | Italian cuisine is world-famous.
+e: Die Küche ist zu klein für einen Tisch. | The kitchen is too small for a table.
+@ kochen
+u: Regular verb "to cook; to boil (water)". "Vor Wut kochen" = to be seething.
+e: Das Wasser kocht. | The water's boiling.
+e: Er kochte vor Wut. | He was seething with rage.
+@ koch
+u: Masculine noun "cook, chef"; plural Köche. "Viele Köche verderben den Brei" = too many cooks spoil the broth.
+e: Viele Köche verderben den Brei. | Too many cooks spoil the broth.
+e: Er arbeitet als Koch in einem Hotel. | He works as a chef in a hotel.
+@ koechin
+u: Feminine noun "(female) cook, chef".
+e: Die Köchin hat ein eigenes Restaurant. | The chef has her own restaurant.
+e: Unsere Oma war eine wunderbare Köchin. | Our grandma was a wonderful cook.
+@ kochbuch
+u: Neuter noun "cookbook, cookery book".
+e: Das Rezept ist aus Omas Kochbuch. | The recipe is from Grandma's cookbook.
+e: Sie hat ein veganes Kochbuch geschrieben. | She's written a vegan cookbook.
+@ dick
+u: Adjective "fat, thick; swollen". "Dicke Freunde" = close friends; "mit jemandem durch dick und dünn gehen" = to go through thick and thin.
+e: Wir gehen zusammen durch dick und dünn. | We stick together through thick and thin.
+e: Mein Knöchel ist ganz dick. | My ankle is all swollen.
+@ dicke
+u: Feminine noun "thickness".
+e: Das Eis hat eine Dicke von zehn Zentimetern. | The ice is ten centimetres thick.
+e: Bretter gibt es in verschiedenen Dicken. | Boards come in different thicknesses.
+@ herbst
+u: Masculine noun "autumn, fall".
+e: Im Herbst wird es früh dunkel. | It gets dark early in autumn.
+e: Die Blätter werden im Herbst bunt. | The leaves turn colourful in autumn.
+@ herbstlich
+u: Adjective/adverb "autumnal, autumn".
+e: Der Wald ist herbstlich bunt. | The forest is in its autumn colours.
+e: Wir dekorieren den Tisch herbstlich. | We're decorating the table with an autumn theme.
+@ gelegenheit
+u: Feminine noun "opportunity, chance, occasion". "Bei Gelegenheit" = sometime, when the opportunity arises.
+e: Ruf mich bei Gelegenheit an. | Give me a call sometime.
+e: Ich hatte noch keine Gelegenheit, das Buch zu lesen. | I haven't had a chance to read the book yet.
+@ gelegentlich
+u: Adjective/adverb "occasional(ly), now and then".
+e: Wir sehen uns gelegentlich. | We see each other now and then.
+e: Es gibt gelegentliche Schauer. | There are occasional showers.
+@ gelegen
+u: Adjective/participle "situated, located; convenient (+ dative)".
+e: Das kommt mir sehr gelegen. | That suits me very well.
+e: Das Haus ist ruhig gelegen. | The house is in a quiet location.
+@ abgelegen
+u: Adjective "remote, isolated, out-of-the-way".
+e: Sie leben auf einem abgelegenen Bauernhof. | They live on a remote farm.
+e: Der Ort ist schwer zu erreichen, weil er so abgelegen ist. | The place is hard to reach because it's so remote.
+@ ungelegen
+u: Adjective/adverb "inconvenient, at a bad time".
+e: Der Besuch kam mir ungelegen. | The visit came at an inconvenient time.
+e: Ich hoffe, ich störe nicht zu einer ungelegenen Zeit. | I hope I'm not disturbing you at a bad time.
+@ ewig
+u: Adjective/adverb "eternal(ly), everlasting; (colloquial) forever, ages".
+e: Ich habe dich ewig nicht gesehen! | I haven't seen you for ages!
+e: Nichts hält ewig. | Nothing lasts forever.
+@ ewigkeit
+u: Feminine noun "eternity; ages (colloquial)".
+e: Es hat eine Ewigkeit gedauert. | It took forever.
+e: Das ist eine Ewigkeit her. | That was ages ago.
+@ plus
+u: Neuter noun "plus, advantage, surplus". "Im Plus sein" = to be in credit.
+e: Das Konto ist im Plus. | The account is in credit.
+e: Seine Erfahrung ist ein klares Plus. | His experience is a clear advantage.
+@ plus-prep
+u: Conjunction/preposition "plus" (maths); with numbers and amounts: "plus Mehrwertsteuer".
+e: Das kostet 100 Euro plus Versand. | It costs 100 euros plus shipping.
+e: Draußen sind es plus fünf Grad. | It's plus five degrees outside.
+@ minus
+u: Conjunction/adverb "minus"; also neuter noun das Minus = deficit, loss.
+e: Heute Nacht sind es minus zehn Grad. | It's minus ten tonight.
+e: Das Konto ist im Minus. | The account is overdrawn.
+@ doppelt
+u: Adjective/adverb "double, twice; doubly". "Doppelt so ... wie" = twice as ... as.
+e: Er ist doppelt so alt wie ich. | He's twice as old as me.
+e: Sicher ist sicher – ich prüfe es doppelt. | Better safe than sorry – I'll double-check.
+@ doppelzimmer
+u: Neuter noun "double room".
+e: Das Doppelzimmer kostet 120 Euro mit Frühstück. | The double room costs 120 euros with breakfast.
+e: Haben Sie noch ein Doppelzimmer frei? | Do you still have a double room available?
+@ verdoppeln
+u: Inseparable verb "to double"; sich verdoppeln = to double.
+e: Die Zahl der Nutzer hat sich verdoppelt. | The number of users has doubled.
+e: Wir müssen unsere Anstrengungen verdoppeln. | We have to redouble our efforts.
+@ erheblich
+u: Adjective/adverb "considerable, significant(ly), substantial(ly)".
+e: Das Wetter hat sich erheblich verbessert. | The weather has improved considerably.
+e: Es gab erhebliche Probleme. | There were considerable problems.
+@ unerheblich
+u: Adjective "insignificant, irrelevant, negligible".
+e: Ob er kommt, ist unerheblich. | Whether he comes is irrelevant.
+e: Die Kosten sind nicht unerheblich. | The costs are not insignificant.
+@ neun
+u: Number "nine"; die Neun = the number nine.
+e: Die Katze hat neun Leben. | A cat has nine lives.
+e: Um neun ist Schluss. | We finish at nine.
+@ neunt
+u: Ordinal number "ninth" (takes adjective endings: der neunte).
+e: Heute ist der neunte November. | Today is the ninth of November.
+e: Er wohnt im neunten Stock. | He lives on the ninth floor.
+@ neunzehn
+u: Number "nineteen".
+e: Im neunzehnten Jahrhundert wuchsen die Städte. | Cities grew in the nineteenth century.
+e: Sie war neunzehn, als sie heiratete. | She was nineteen when she got married.
+@ neunzig
+u: Number "ninety". "Die Neunziger" = the nineties.
+e: In den Neunzigern war ich ein Kind. | I was a child in the nineties.
+e: Das Spiel dauert neunzig Minuten. | The game lasts ninety minutes.
+@ reduzieren
+u: Regular verb "to reduce, to cut"; "reduziert" = reduced (price).
+e: Alle Jacken sind um 30 % reduziert. | All jackets are reduced by 30%.
+e: Ich will meinen Zuckerkonsum reduzieren. | I want to cut down on sugar.
+@ reduzierung
+u: Feminine noun "reduction, cut".
+e: Die Reduzierung der Arbeitszeit ist ein Ziel der Gewerkschaft. | Reducing working hours is one of the union's goals.
+e: Eine Reduzierung des Preises ist möglich. | A price reduction is possible.
+@ sinken
+u: Irregular verb with sein (sank, gesunken) "to sink, to fall, to drop, to go down".
+e: Das Schiff ist im Sturm gesunken. | The ship sank in the storm.
+e: Die Temperaturen sinken unter null. | Temperatures are dropping below zero.
+@ versinken
+u: Inseparable irregular verb with sein "to sink, to be submerged; to be lost (in thought)".
+e: Ich wäre am liebsten im Boden versunken. | I wanted the ground to swallow me up.
+e: Die Stadt versinkt im Chaos. | The city is sinking into chaos.
+@ senken
+u: Regular verb "to lower, to reduce; to bow (head)"; sich senken = to sink, to drop.
+e: Der Arzt will den Blutdruck senken. | The doctor wants to lower the blood pressure.
+e: Er senkte den Blick. | He lowered his gaze.
+@ senkung
+u: Feminine noun "reduction, lowering, cut; subsidence".
+e: Die Partei verspricht eine Senkung der Mieten. | The party promises to lower rents.
+e: Die Senkung des Bodens beschädigte das Haus. | The subsidence damaged the house.
+@ tour
+u: Feminine noun "tour, trip, excursion; (colloquial) way, ploy". "Auf die harte Tour" = the hard way.
+e: Er hat es auf die harte Tour gelernt. | He learned the hard way.
+e: Die Band ist auf Tour. | The band is on tour.
+@ tourist
+u: Masculine n-noun "tourist" (feminine Touristin).
+e: Die Touristen fotografieren den Dom. | The tourists are photographing the cathedral.
+e: Venedig hat zu viele Touristen. | Venice has too many tourists.
+@ tourismus
+u: Masculine noun "tourism".
+e: Viele Menschen leben vom Tourismus. | Many people live off tourism.
+e: Der Tourismus hat sich erholt. | Tourism has recovered.
+@ touristisch
+u: Adjective/adverb "touristic, tourist; touristy".
+e: Der Strand ist mir zu touristisch. | The beach is too touristy for me.
+e: Die Region ist touristisch kaum erschlossen. | The region is barely developed for tourism.
+@ tournee
+u: Feminine noun "tour (concert, theatre)".
+e: Die Sängerin ist auf Europatournee. | The singer is on a European tour.
+e: Die Tournee wurde abgesagt. | The tour was cancelled.
+@ radtour
+u: Feminine noun "bike ride, cycling tour".
+e: Am Wochenende machen wir eine Radtour an der Donau. | At the weekend we're cycling along the Danube.
+e: Die Radtour war 60 Kilometer lang. | The bike ride was 60 kilometres long.
+@ verschwinden
+u: Inseparable irregular verb with sein (verschwand, verschwunden) "to disappear, to vanish". "Verschwinde!" = get lost!
+e: Verschwinde! | Get lost!
+e: Das Problem verschwindet nicht von allein. | The problem won't go away by itself.
+@ verschwinden-noun
+u: Neuter noun "disappearance".
+e: Nach dem Verschwinden der Frau wurde gesucht. | A search was launched after the woman's disappearance.
+e: Das plötzliche Verschwinden der Bienen ist ein Problem. | The sudden disappearance of bees is a problem.
+@ geschwindigkeit
+u: Feminine noun "speed, velocity". "Mit hoher Geschwindigkeit" = at high speed.
+e: Er fuhr mit hoher Geschwindigkeit. | He was driving at high speed.
+e: Die Geschwindigkeit des Internets ist zu niedrig. | The internet speed is too slow.
+@ schwindlig
+u: Adjective "dizzy, giddy" (also schwindelig). "Mir ist schwindlig" = I feel dizzy.
+e: Von der Höhe wird mir schwindlig. | Heights make me dizzy.
+e: Nach der Achterbahn war ihr schwindlig. | She felt dizzy after the roller coaster.
+@ schwindel
+u: Masculine noun "dizziness, vertigo; swindle, fraud".
+e: Er leidet unter Schwindel. | He suffers from dizziness.
+e: Der ganze Verkauf war ein Schwindel. | The whole sale was a fraud.
+@ bus
+u: Masculine noun "bus"; plural Busse. "Mit dem Bus" = by bus.
+e: Der letzte Bus fährt um Mitternacht. | The last bus leaves at midnight.
+e: Ich habe den Bus verpasst. | I missed the bus.
+@ bushaltestelle
+u: Feminine noun "bus stop".
+e: Wir warten an der Bushaltestelle. | We're waiting at the bus stop.
+e: Steigen Sie an der dritten Bushaltestelle aus. | Get off at the third bus stop.
+@ bruecke
+u: Feminine noun "bridge". "Alle Brücken hinter sich abbrechen" = to burn one's bridges.
+e: Er hat alle Brücken hinter sich abgebrochen. | He's burned all his bridges.
+e: Die Brücke ist wegen Bauarbeiten gesperrt. | The bridge is closed for construction work.
+@ ueberbruecken
+u: Inseparable verb "to bridge, to bridge the gap; to tide over".
+e: Mit einem Job überbrückt er die Zeit bis zum Studium. | He's bridging the time until university with a job.
+e: Der Kredit soll die Krise überbrücken. | The loan is meant to tide them over the crisis.
+@ rom
+u: Neuter proper noun "Rome" (no article: in Rom, nach Rom). "Rom wurde nicht an einem Tag erbaut."
+e: Rom wurde nicht an einem Tag erbaut. | Rome wasn't built in a day.
+e: Wir waren letztes Jahr in Rom. | We were in Rome last year.
+@ roemisch
+u: Adjective "Roman".
+e: Köln war eine römische Stadt. | Cologne was a Roman city.
+e: Das ist eine römische Zahl. | That's a Roman numeral.
+@ roemer
+u: Masculine noun "Roman; Römer (Frankfurt town hall); large wine glass".
+e: Die Römer kamen bis an den Rhein. | The Romans came as far as the Rhine.
+e: Der Römer ist das Rathaus von Frankfurt. | The Römer is Frankfurt's town hall.
+@ wind
+u: Masculine noun "wind". "Gegen den Wind" = into the wind; "Wind bekommen von" = to get wind of.
+e: Der Wind hat gedreht. | The wind has changed.
+e: Die Presse hat Wind von der Sache bekommen. | The press got wind of the matter.
+@ windig
+u: Adjective "windy; (colloquial) dodgy, shady".
+e: An der Küste ist es immer windig. | It's always windy on the coast.
+e: Das ist ein windiges Geschäft. | That's a dodgy deal.
+@ windrad
+u: Neuter noun "wind turbine; pinwheel (toy)".
+e: Ein Windrad erzeugt Strom für 2.000 Haushalte. | One wind turbine generates power for 2,000 homes.
+e: Die Kinder basteln ein Windrad aus Papier. | The children are making a paper pinwheel.
+@ industrie
+u: Feminine noun "industry".
+e: Die chemische Industrie ist hier stark. | The chemical industry is strong here.
+e: Er arbeitet in der Industrie. | He works in industry.
+@ industriell
+u: Adjective/adverb "industrial(ly)".
+e: Die Brötchen werden industriell hergestellt. | The rolls are mass-produced.
+e: Die industrielle Revolution begann in England. | The Industrial Revolution began in England.
+@ industrialisierung
+u: Feminine noun "industrialisation".
+e: Mit der Industrialisierung kamen die Fabriken. | Factories came with industrialisation.
+e: Die Industrialisierung führte zu Landflucht. | Industrialisation led to rural exodus.
+@ automobilindustrie
+u: Feminine noun "car industry, automotive industry".
+e: Die Automobilindustrie steht vor großen Veränderungen. | The car industry faces big changes.
+e: Viele Jobs hängen an der Automobilindustrie. | Many jobs depend on the car industry.
+@ lohn
+u: Masculine noun "wage(s), pay; reward". "Zum Lohn" = as a reward.
+e: Die Arbeiter fordern höhere Löhne. | The workers are demanding higher wages.
+e: Als Lohn bekam er ein Lächeln. | As a reward he got a smile.
+@ lohnen
+u: Regular reflexive verb "sich lohnen" = to be worth it, to pay off.
+e: Es lohnt sich, früh zu buchen. | It pays to book early.
+e: Lohnt sich das überhaupt? | Is it even worth it?
+@ belohnen
+u: Inseparable verb "to reward".
+e: Sie wurde für ihre Ehrlichkeit belohnt. | She was rewarded for her honesty.
+e: Der Hund wird mit einem Leckerli belohnt. | The dog is rewarded with a treat.
+@ belohnung
+u: Feminine noun "reward".
+e: Für Hinweise gibt es eine Belohnung. | There's a reward for information.
+e: Als Belohnung gehen wir Eis essen. | As a reward we'll go for ice cream.
+@ mindestlohn
+u: Masculine noun "minimum wage".
+e: Der Mindestlohn gilt für alle Branchen. | The minimum wage applies to all sectors.
+e: Er arbeitet zum Mindestlohn. | He works for the minimum wage.
+@ marke
+u: Feminine noun "brand, make; stamp (Briefmarke); token; mark (level)".
+e: Die Marke steht für Qualität. | The brand stands for quality.
+e: Die Temperatur überschritt die 40-Grad-Marke. | The temperature passed the 40-degree mark.
+@ mark
+u: Feminine noun "mark (former German currency, D-Mark)"; neuter "das Mark" = marrow, core. "Durch Mark und Bein" = to the core.
+e: Die D-Mark wurde 2002 durch den Euro ersetzt. | The Deutschmark was replaced by the euro in 2002.
+e: Der Schrei ging mir durch Mark und Bein. | The scream chilled me to the bone.
+@ markieren
+u: Regular verb "to mark, to highlight; (colloquial) to fake, to play".
+e: Markier den Text und kopier ihn. | Highlight the text and copy it.
+e: Er markiert den starken Mann. | He's playing the tough guy.
+@ markierung
+u: Feminine noun "marking, mark; trail marker".
+e: Die Markierungen auf der Straße sind neu. | The road markings are new.
+e: Ohne Markierung verliert man den Weg. | Without the trail markers you lose the path.
+@ karriere
+u: Feminine noun "career". "Karriere machen" = to get ahead, to have a successful career.
+e: Er will in der Politik Karriere machen. | He wants to make a career in politics.
+e: Ihre Karriere begann beim Theater. | Her career began in the theatre.
+@ theorie
+u: Feminine noun "theory".
+e: Die Theorie wurde widerlegt. | The theory was disproved.
+e: Ich habe die Theorieprüfung bestanden. | I passed the theory test.
+@ theoretisch
+u: Adjective/adverb "theoretical(ly)".
+e: Das ist nur eine theoretische Frage. | That's just a theoretical question.
+e: Theoretisch könnten wir morgen fahren. | Theoretically we could go tomorrow.
+@ verschwoerungstheorie
+u: Feminine noun "conspiracy theory".
+e: Im Internet verbreiten sich viele Verschwörungstheorien. | Many conspiracy theories spread online.
+e: Das ist eine absurde Verschwörungstheorie. | That's an absurd conspiracy theory.
+@ brief
+u: Masculine noun "letter". (False friend: not "brief" — that's kurz.)
+e: Ich habe einen Brief vom Finanzamt bekommen. | I've had a letter from the tax office.
+e: Heute schreibt kaum jemand noch Briefe. | Hardly anyone writes letters any more.
+@ briefkasten
+u: Masculine noun "letterbox, mailbox; postbox".
+e: Im Briefkasten ist nur Werbung. | There's only junk mail in the letterbox.
+e: Der Briefkasten wird um 17 Uhr geleert. | The postbox is emptied at 5 pm.
+@ briefmarke
+u: Feminine noun "(postage) stamp".
+e: Er sammelt Briefmarken aus aller Welt. | He collects stamps from all over the world.
+e: Wie viel kostet eine Briefmarke nach Spanien? | How much is a stamp to Spain?
+@ briefwechsel
+u: Masculine noun "correspondence, exchange of letters".
+e: Der Briefwechsel zwischen Goethe und Schiller ist berühmt. | The correspondence between Goethe and Schiller is famous.
+e: Wir stehen seit Jahren in Briefwechsel. | We've been corresponding for years.
+@ brieftraeger
+u: Masculine noun "postman, mail carrier" (feminine Briefträgerin).
+e: Die Briefträgerin bringt ein Paket. | The postwoman is bringing a parcel.
+e: Der Hund bellt jeden Briefträger an. | The dog barks at every postman.
+@ journalist
+u: Masculine n-noun "journalist" (feminine Journalistin).
+e: Die Journalistin recherchiert seit Monaten. | The journalist has been researching for months.
+e: Journalisten müssen frei berichten können. | Journalists must be able to report freely.
+@ journalismus
+u: Masculine noun "journalism".
+e: Guter Journalismus kostet Geld. | Good journalism costs money.
+e: Er hat sich für den Journalismus entschieden. | He decided on journalism.
+@ prinzip
+u: Neuter noun "principle"; plural Prinzipien. "Im Prinzip" = in principle, basically.
+e: Aus Prinzip esse ich kein Fleisch. | I don't eat meat on principle.
+e: Das Prinzip ist einfach. | The principle is simple.
+@ prinzipiell
+u: Adjective/adverb "in principle, on principle, basically".
+e: Prinzipiell habe ich nichts dagegen. | In principle I have nothing against it.
+e: Er lehnt Gewalt prinzipiell ab. | He rejects violence on principle.
+@ nerven
+u: Regular verb (colloquial) "to annoy, to get on someone's nerves".
+e: Hör auf, mich zu nerven! | Stop annoying me!
+e: Die Werbung nervt total. | The ads are really annoying.
+@ nerv
+u: Masculine noun "nerve"; plural Nerven. "Auf die Nerven gehen" = to get on one's nerves; "die Nerven verlieren" = to lose one's nerve.
+e: Du gehst mir auf die Nerven! | You're getting on my nerves!
+e: Sie hat die Nerven behalten. | She kept her nerve.
+@ nervoes
+u: Adjective "nervous, jittery, on edge".
+e: Mach mich nicht nervös! | Don't make me nervous!
+e: Er rutschte nervös auf dem Stuhl hin und her. | He fidgeted nervously on the chair.
+@ nervig
+u: Adjective (colloquial) "annoying, irritating".
+e: Das ständige Piepen ist nervig. | The constant beeping is annoying.
+e: Er kann ziemlich nervig sein. | He can be pretty irritating.
+@ nervositaet
+u: Feminine noun "nervousness".
+e: Vor dem Auftritt stieg die Nervosität. | Nerves increased before the performance.
+e: An der Börse herrscht Nervosität. | There's nervousness on the stock market.
+@ weinen
+u: Regular verb "to cry, to weep (vor = with, um = for)".
+e: Sie weinte vor Freude. | She cried with joy.
+e: Das ist zum Weinen. | It's enough to make you cry.
+@ israel
+u: Neuter proper noun "Israel" (no article: in Israel, nach Israel).
+e: Israel liegt am Mittelmeer. | Israel is on the Mediterranean.
+e: Er hat Freunde in Israel. | He has friends in Israel.
+@ israelisch
+u: Adjective "Israeli".
+e: Die israelische Regierung hat reagiert. | The Israeli government has responded.
+e: Wir essen in einem israelischen Restaurant. | We're eating at an Israeli restaurant.
+@ israeli
+u: Masculine noun "Israeli"; plural Israelis.
+e: Viele Israelis leben in Berlin. | Many Israelis live in Berlin.
+e: Die Israelis feiern ihr Unabhängigkeitsfest. | Israelis are celebrating Independence Day.
+@ parlament
+u: Neuter noun "parliament".
+e: Das Europäische Parlament sitzt in Straßburg und Brüssel. | The European Parliament sits in Strasbourg and Brussels.
+e: Die Partei ist nicht mehr im Parlament vertreten. | The party is no longer represented in parliament.
+@ parlamentarisch
+u: Adjective "parliamentary".
+e: Die parlamentarische Mehrheit ist knapp. | The parliamentary majority is narrow.
+e: Er ist parlamentarischer Geschäftsführer. | He's the chief whip.
+@ parlamentswahl
+u: Feminine noun "parliamentary election, general election".
+e: Bei der Parlamentswahl gewann die Opposition. | The opposition won the general election.
+e: Die Wahlbeteiligung bei der Parlamentswahl war hoch. | Turnout at the parliamentary election was high.
+@ parlamentarier
+u: Masculine noun "parliamentarian, member of parliament" (feminine Parlamentarierin).
+e: Die Parlamentarier stimmten mit großer Mehrheit zu. | The MPs approved by a large majority.
+e: Sie ist eine erfahrene Parlamentarierin. | She's an experienced parliamentarian.
+@ britisch
+u: Adjective "British".
+e: Ich mag britischen Humor. | I like British humour.
+e: Die britische Königsfamilie ist sehr bekannt. | The British royal family is very well known.
+@ brite
+u: Masculine n-noun "Briton, British man" (feminine Britin).
+e: Viele Briten machen Urlaub in Spanien. | Many Brits holiday in Spain.
+e: Seine Frau ist Britin. | His wife is British.
+@ verpflichten
+u: Inseparable verb "to oblige, to commit; to sign (a player)"; sich verpflichten = to commit oneself, to undertake.
+e: Der Verein hat einen neuen Stürmer verpflichtet. | The club has signed a new striker.
+e: Er hat sich verpflichtet, zwei Jahre zu bleiben. | He's committed to staying for two years.
+@ verpflichtung
+u: Feminine noun "obligation, commitment, duty".
+e: Sie hat familiäre Verpflichtungen. | She has family commitments.
+e: Die Firma kann ihre Verpflichtungen nicht erfüllen. | The company can't meet its obligations.
+@ pflicht
+u: Feminine noun "duty, obligation". "Pflicht sein" = to be compulsory.
+e: Helm ist Pflicht. | Helmets are compulsory.
+e: Er hat nur seine Pflicht getan. | He only did his duty.
+@ wehrpflicht
+u: Feminine noun "compulsory military service, conscription".
+e: Die Wehrpflicht wurde 2011 ausgesetzt. | Conscription was suspended in 2011.
+e: Es wird über die Rückkehr der Wehrpflicht diskutiert. | There's debate about bringing back conscription.
+@ pflichtbewusst
+u: Adjective "conscientious, dutiful".
+e: Er erledigt seine Arbeit pflichtbewusst. | He does his work conscientiously.
+e: Sie ist eine pflichtbewusste Mitarbeiterin. | She's a conscientious employee.
+@ stiftung
+u: Feminine noun "foundation (charitable); endowment, donation".
+e: Die Stiftung vergibt Stipendien. | The foundation awards scholarships.
+e: Er gründete eine Stiftung für Kinder. | He set up a foundation for children.
+@ stiften
+u: Regular verb "to donate, to endow; to found; to cause (confusion, peace)".
+e: Er hat nur Verwirrung gestiftet. | He only caused confusion.
+e: Die Firma stiftet einen Preis. | The company is sponsoring a prize.
+@ stift
+u: Masculine noun "pen, pencil, crayon; pin; (colloquial) apprentice".
+e: Kann ich mir kurz deinen Stift leihen? | Can I borrow your pen for a moment?
+e: Die Kinder malen mit bunten Stiften. | The children are drawing with coloured pencils.
+@ brandstiftung
+u: Feminine noun "arson".
+e: Er wurde wegen Brandstiftung verurteilt. | He was convicted of arson.
+e: Die Ermittler schließen Brandstiftung nicht aus. | Investigators don't rule out arson.
+@ spanien
+u: Neuter proper noun "Spain" (no article: in Spanien, nach Spanien).
+e: Spanien ist ein beliebtes Urlaubsland. | Spain is a popular holiday destination.
+e: In Spanien isst man spät zu Abend. | In Spain people have dinner late.
+@ spanisch
+u: Adjective "Spanish". "Das kommt mir spanisch vor" = that seems odd to me.
+e: Das kommt mir spanisch vor. | That seems fishy to me.
+e: Wir essen spanische Tapas. | We're eating Spanish tapas.
+@ spanier
+u: Masculine noun "Spaniard" (feminine Spanierin).
+e: Ein Spanier hat das Rennen gewonnen. | A Spaniard won the race.
+e: Meine Mitbewohnerin ist Spanierin. | My flatmate is Spanish.
+@ spanisch-noun
+u: Neuter noun "Spanish (language)".
+e: Spanisch wird in über 20 Ländern gesprochen. | Spanish is spoken in over 20 countries.
+e: Ich lerne seit einem Jahr Spanisch. | I've been learning Spanish for a year.
+@ heilig
+u: Adjective "holy, sacred". "Heiliger Abend" = Christmas Eve.
+e: Am Heiligen Abend gibt es Geschenke. | Presents are given on Christmas Eve.
+e: Ihm ist nichts heilig. | Nothing is sacred to him.
+@ heilige
+u: Masculine/feminine noun declined like an adjective "saint".
+e: Die Kirche ist der heiligen Maria geweiht. | The church is dedicated to Saint Mary.
+e: Er ist auch kein Heiliger. | He's no saint either.
+@ heiligtum
+u: Neuter noun "shrine, sanctuary, holy place; (colloquial) prized possession".
+e: Mekka ist das größte Heiligtum des Islam. | Mecca is the holiest site in Islam.
+e: Sein Auto ist sein Heiligtum. | His car is his pride and joy.
+@ heilen
+u: Regular verb "to heal, to cure (haben); to heal (up) (sein)".
+e: Die Wunde ist gut verheilt. | The wound has healed well.
+e: Die Ärzte konnten ihn heilen. | The doctors were able to cure him.
+@ heilung
+u: Feminine noun "cure, healing, recovery".
+e: Die Heilung dauert mehrere Wochen. | Recovery takes several weeks.
+e: Für diese Krankheit gibt es keine Heilung. | There's no cure for this disease.
+@ heil
+u: Adjective "unhurt, intact, whole". "Heil ankommen" = to arrive safely.
+e: Die Vase ist noch heil. | The vase is still in one piece.
+e: Alle sind heil nach Hause gekommen. | Everyone got home safely.
+@ heil-noun
+u: Neuter noun "well-being, salvation". "Sein Heil in ... suchen" = to seek salvation in ...
+e: Er sucht sein Heil im Alkohol. | He seeks refuge in alcohol.
+e: Die Kirche verspricht das ewige Heil. | The church promises eternal salvation.
+@ tradition
+u: Feminine noun "tradition".
+e: Das Fest hat eine lange Tradition. | The festival has a long tradition.
+e: Bei uns ist es Tradition, Weihnachten zu Hause zu feiern. | It's tradition for us to spend Christmas at home.
+@ traditionell
+u: Adjective/adverb "traditional(ly)".
+e: Sie trägt ein traditionelles Dirndl. | She's wearing a traditional dirndl.
+e: Traditionell gibt es am Freitag Fisch. | Traditionally there's fish on Fridays.
+@ malen
+u: Regular verb "to paint (pictures; also walls, colloquial)".
+e: Er malt Landschaften in Öl. | He paints landscapes in oil.
+e: Die Kinder malen ein Bild für Oma. | The children are painting a picture for Grandma.
+@ gemaelde
+u: Neuter noun "painting, picture".
+e: Das Gemälde ist Millionen wert. | The painting is worth millions.
+e: Im Museum hängen Gemälde von Rembrandt. | Paintings by Rembrandt hang in the museum.
+@ maler
+u: Masculine noun "painter (artist); decorator" (feminine Malerin).
+e: Picasso ist ein berühmter Maler. | Picasso is a famous painter.
+e: Wir haben einen Maler für die Wohnung bestellt. | We've booked a decorator for the flat.
+@ malerei
+u: Feminine noun "painting (art form)".
+e: Die Malerei des Barock ist üppig. | Baroque painting is lavish.
+e: Sie widmet sich der Malerei. | She devotes herself to painting.
+@ malerisch
+u: Adjective/adverb "picturesque, scenic; pictorial".
+e: Der Hafen ist malerisch. | The harbour is picturesque.
+e: Das Hotel liegt malerisch am See. | The hotel has a picturesque location by the lake.
+@ ausmalen
+u: Separable verb "to colour in; to paint (a room)"; sich etwas ausmalen = to imagine, to picture.
+e: Die Kinder malen die Bilder aus. | The children are colouring in the pictures.
+e: Mal dir mal aus, was passieren könnte! | Just imagine what could happen!
+@ finale
+u: Neuter noun "final (sport); finale (music)".
+e: Im Finale traf Spanien auf England. | Spain met England in the final.
+e: Das große Finale der Show ist am Samstag. | The grand finale of the show is on Saturday.
+@ halbfinale
+u: Neuter noun "semi-final".
+e: Sie ist im Halbfinale ausgeschieden. | She was knocked out in the semi-final.
+e: Die Tickets fürs Halbfinale sind ausverkauft. | The semi-final tickets are sold out.
+@ final
+u: Adjective "final, definitive".
+e: Die finale Entscheidung trifft der Chef. | The boss makes the final decision.
+e: Das ist noch nicht final. | That's not final yet.
+@ katholisch
+u: Adjective "Catholic".
+e: Bayern ist überwiegend katholisch. | Bavaria is predominantly Catholic.
+e: Die katholische Kirche hat einen neuen Papst. | The Catholic Church has a new pope.
+@ katholik
+u: Masculine n-noun "Catholic" (feminine Katholikin).
+e: In Polen sind die meisten Menschen Katholiken. | Most people in Poland are Catholics.
+e: Sie ist Katholikin. | She's a Catholic.
+@ ball
+u: Masculine noun "ball (sport); ball (dance)". "Am Ball bleiben" = to stay on the ball, to keep at it.
+e: Bleib am Ball! | Keep at it!
+e: Wir gehen auf den Opernball. | We're going to the opera ball.
+@ basketball
+u: Masculine noun "basketball".
+e: Basketball ist in den USA sehr beliebt. | Basketball is very popular in the USA.
+e: Der Basketball ist zu wenig aufgepumpt. | The basketball isn't pumped up enough.
+@ handball
+u: Masculine noun "handball (sport and ball)".
+e: Deutschland war Weltmeister im Handball. | Germany were handball world champions.
+e: Beim Handball fallen viele Tore. | Lots of goals are scored in handball.
+@ volleyball
+u: Masculine noun "volleyball".
+e: In der Schule spielen wir oft Volleyball. | We often play volleyball at school.
+e: Beim Volleyball spielen zwei Teams mit je sechs Spielern. | In volleyball two teams of six play.
+@ ballon
+u: Masculine noun "balloon; hot-air balloon".
+e: Wir sind mit einem Ballon über die Alpen geflogen. | We flew over the Alps in a hot-air balloon.
+e: Die Kinder lassen Ballons steigen. | The children are letting balloons go.
+@ ballett
+u: Neuter noun "ballet".
+e: Wir sehen heute „Schwanensee“ im Ballett. | We're seeing "Swan Lake" at the ballet today.
+e: Er tanzt im Staatsballett. | He dances in the state ballet.
+@ stil
+u: Masculine noun "style". "Im großen Stil" = on a grand scale.
+e: Sie feiern im großen Stil. | They celebrate in grand style.
+e: Das Haus ist im Stil der 20er Jahre gebaut. | The house is built in 1920s style.
+@ stilistisch
+u: Adjective/adverb "stylistic(ally)".
+e: Stilistisch ist der Text schwach. | Stylistically the text is weak.
+e: Die Band hat sich stilistisch verändert. | The band's style has changed.
+@ kino
+u: Neuter noun "cinema, movies". "Ins Kino gehen" = to go to the cinema.
+e: Im Kino läuft ein neuer Film. | There's a new film on at the cinema.
+e: Das war großes Kino! | That was fantastic!
+@ kinofilm
+u: Masculine noun "feature film, cinema film".
+e: Der Kinofilm basiert auf dem Roman. | The film is based on the novel.
+e: Es ist sein erster Kinofilm. | It's his first feature film.
+@ christlich
+u: Adjective "Christian".
+e: Die CDU ist eine christliche Partei. | The CDU is a Christian party.
+e: Sie haben christliche Werte. | They have Christian values.
+@ christ
+u: Masculine n-noun "Christian" (feminine Christin).
+e: Christen feiern an Weihnachten die Geburt Jesu. | Christians celebrate the birth of Jesus at Christmas.
+e: Sie ist gläubige Christin. | She's a devout Christian.
+@ christentum
+u: Neuter noun "Christianity".
+e: Das Christentum kam früh nach Deutschland. | Christianity came to Germany early.
+e: Er hat sich vom Christentum abgewendet. | He has turned away from Christianity.
+@ christus
+u: Masculine proper noun "Christ"; "vor/nach Christus (v./n. Chr.)" = BC/AD.
+e: Die Stadt wurde 15 v. Chr. gegründet. | The city was founded in 15 BC.
+e: Im Jahr 800 nach Christus wurde Karl Kaiser. | In the year 800 AD Charlemagne became emperor.
+@ struktur
+u: Feminine noun "structure".
+e: Die Firma braucht eine neue Struktur. | The company needs a new structure.
+e: Der Stoff hat eine raue Struktur. | The fabric has a rough texture.
+@ infrastruktur
+u: Feminine noun "infrastructure".
+e: In die Infrastruktur muss investiert werden. | Infrastructure needs investment.
+e: Die Infrastruktur auf dem Land ist schlecht. | The infrastructure in rural areas is poor.
+@ strukturell
+u: Adjective/adverb "structural(ly)".
+e: Die Region ist strukturell schwach. | The region is structurally weak.
+e: Strukturelle Reformen sind nötig. | Structural reforms are needed.
+@ strukturieren
+u: Regular verb "to structure, to organise".
+e: Gut strukturierte Texte sind leicht zu lesen. | Well-structured texts are easy to read.
+e: Die Firma wird neu strukturiert. | The company is being restructured.
+@ strom
+u: Masculine noun "electricity, power; current; large river, stream (of people)". "In Strömen regnen" = to pour.
+e: Es regnet in Strömen. | It's pouring with rain.
+e: Der Strom wird immer teurer. | Electricity is getting more and more expensive.
+@ stroemen
+u: Regular verb with sein "to stream, to flow, to pour".
+e: Das Wasser strömt aus dem Rohr. | Water is pouring out of the pipe.
+e: Bei Regen strömen alle in die Museen. | When it rains everyone flocks to the museums.
+@ stroemung
+u: Feminine noun "current; trend, movement (in art, politics)".
+e: Der Schwimmer wurde von der Strömung erfasst. | The swimmer was caught by the current.
+e: Der Expressionismus war eine wichtige Strömung. | Expressionism was an important movement.
+@ stromversorgung
+u: Feminine noun "power supply, electricity supply".
+e: Nach dem Sturm ist die Stromversorgung ausgefallen. | The power supply failed after the storm.
+e: Die Stromversorgung soll bis morgen wiederhergestellt sein. | The power supply should be restored by tomorrow.
+@ element
+u: Neuter noun "element; component, unit". "In seinem Element sein" = to be in one's element.
+e: Beim Kochen ist er in seinem Element. | He's in his element when cooking.
+e: Das Regal besteht aus drei Elementen. | The shelf consists of three units.
+@ elementar
+u: Adjective/adverb "elementary, fundamental, basic".
+e: Das sind elementare Grundlagen. | Those are the fundamental basics.
+e: Wasser ist elementar für das Leben. | Water is fundamental to life.
+@ analyse
+u: Feminine noun "analysis".
+e: Die Analyse der Daten zeigt einen Trend. | The analysis of the data shows a trend.
+e: Eine genaue Analyse ist nötig. | A precise analysis is needed.
+@ analysieren
+u: Regular verb "to analyse".
+e: Der Trainer analysiert das Spiel. | The coach analyses the match.
+e: Die Probe wird im Labor analysiert. | The sample is being analysed in the lab.
+@ analyst
+u: Masculine n-noun "analyst" (feminine Analystin).
+e: Die Analystin rechnet mit fallenden Preisen. | The analyst expects falling prices.
+e: Analysten sind skeptisch. | Analysts are sceptical.
+@ blau
+u: Adjective "blue; (colloquial) drunk". "Blau machen" = to skip work; "ein blaues Auge" = a black eye.
+e: Er hat ein blaues Auge. | He's got a black eye.
+e: Gestern war er total blau. | He was completely drunk yesterday.
+@ blau-noun
+u: Neuter noun "blue (colour)". "Fahrt ins Blaue" = mystery trip.
+e: Wir machen eine Fahrt ins Blaue. | We're going on a mystery tour.
+e: Das Kleid gibt es in Blau und Rot. | The dress comes in blue and red.
+@ blaulicht
+u: Neuter noun "flashing blue light (emergency vehicles)".
+e: Mit Blaulicht raste die Polizei zum Unfall. | The police raced to the accident with blue lights flashing.
+e: Ein Wagen mit Blaulicht hielt vor dem Haus. | A vehicle with a blue light stopped in front of the house.
+@ blaeulich
+u: Adjective "bluish".
+e: Seine Lippen waren bläulich vor Kälte. | His lips were bluish with cold.
+e: Das Wasser schimmert bläulich. | The water has a bluish shimmer.
+@ eindeutig
+u: Adjective/adverb "clear(ly), unambiguous(ly), definite(ly)".
+e: Er ist eindeutig der Beste. | He's clearly the best.
+e: Die Beweise sind eindeutig. | The evidence is unambiguous.
+@ hell
+u: Adjective "bright, light; light (colour); clear, high (sound)". "Am helllichten Tag" = in broad daylight.
+e: Es ist schon hell draußen. | It's already light outside.
+e: Der Raub geschah am helllichten Tag. | The robbery happened in broad daylight.
+@ helligkeit
+u: Feminine noun "brightness".
+e: Die Helligkeit des Mondes überrascht. | The brightness of the moon is surprising.
+e: Die Lampe hat drei Stufen der Helligkeit. | The lamp has three brightness settings.
+@ detail
+u: Neuter noun "detail"; plural Details. "Ins Detail gehen" = to go into detail.
+e: Ich will nicht ins Detail gehen. | I don't want to go into detail.
+e: Der Teufel steckt im Detail. | The devil is in the detail.
+@ detailliert
+u: Adjective/adverb "detailed, in detail".
+e: Bitte beschreiben Sie den Unfall detailliert. | Please describe the accident in detail.
+e: Wir haben einen detaillierten Plan. | We have a detailed plan.
+@ dunkel
+u: Adjective "dark; obscure, vague". Drops the e when declined: ein dunkles Zimmer.
+e: Ich habe eine dunkle Ahnung. | I have a vague feeling.
+e: Das Zimmer ist sehr dunkel. | The room is very dark.
+@ dunkel-noun
+u: Neuter noun "darkness (literary)". "Im Dunkeln tappen" = to be in the dark.
+e: Die Polizei tappt im Dunkeln. | The police are groping in the dark.
+e: Das Motiv liegt noch im Dunkeln. | The motive is still unclear.
+@ dunkelheit
+u: Feminine noun "darkness, dark".
+e: Bei Einbruch der Dunkelheit kehrten wir zurück. | We returned at nightfall.
+e: In der Dunkelheit sah ich nichts. | I couldn't see anything in the dark.
+@ dunkelbraun
+u: Adjective "dark brown".
+e: Er trägt einen dunkelbraunen Mantel. | He's wearing a dark brown coat.
+e: Der Tisch ist dunkelbraun. | The table is dark brown.
+@ bloed
+u: Adjective (colloquial) "stupid, silly, dumb; annoying".
+e: So ein blöder Fehler! | What a stupid mistake!
+e: Frag nicht so blöd! | Don't ask such silly questions!
+@ spitze
+u: Feminine noun "point, tip, top; lead; lace". "An der Spitze" = at the top, in the lead.
+e: Das ist nur die Spitze des Eisbergs. | That's just the tip of the iceberg.
+e: Die Mannschaft liegt an der Spitze der Tabelle. | The team is top of the table.
+@ spitz
+u: Adjective "pointed, sharp; snide, cutting".
+e: Sie machte eine spitze Bemerkung. | She made a cutting remark.
+e: Der Hund hat spitze Ohren. | The dog has pointed ears.
+@ spitzenkandidat
+u: Masculine n-noun "top candidate, lead candidate (election)".
+e: Die Spitzenkandidatin hielt eine Rede. | The lead candidate gave a speech.
+e: Er ist der Spitzenkandidat für die Europawahl. | He's the lead candidate for the European election.
+@ spitzenreiter
+u: Masculine noun "leader, front-runner, top of the table; bestseller".
+e: Der Spitzenreiter hat überraschend verloren. | The league leaders lost unexpectedly.
+e: Das Modell ist Spitzenreiter bei den Verkäufen. | The model is top of the sales charts.
+@ spitze-adj
+u: Adjective (colloquial, indeclinable) "great, excellent, top".
+e: Du bist spitze! | You're fantastic!
+e: Das Essen war echt spitze. | The food was really great.
+@ rand
+u: Masculine noun "edge, rim, border, margin". "Am Rande" = in passing; "außer Rand und Band" = out of control.
+e: Das nur am Rande. | Just by the way.
+e: Die Kinder sind außer Rand und Band. | The children are running riot.
+@ stadtrand
+u: Masculine noun "outskirts, edge of town".
+e: Am Stadtrand sind die Mieten günstiger. | Rents are cheaper on the outskirts.
+e: Das Einkaufszentrum liegt am Stadtrand. | The shopping centre is on the edge of town.

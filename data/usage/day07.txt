@@ -1,0 +1,753 @@
+# Day 7 usage notes
+@ ob
+u: Subordinating conjunction "whether, if" for indirect yes/no questions; verb at the end. Don't use wenn here. "Als ob" = as if (with subjunctive).
+e: Ich frage mich, ob das stimmt. | I wonder whether that's true.
+e: Er tut so, als ob er nichts wüsste. | He acts as if he knew nothing.
+@ obwohl
+u: Subordinating conjunction "although, even though"; verb at the end. Compare trotzdem (adverb, verb right after it).
+e: Obwohl er reich ist, ist er nicht glücklich. | Although he's rich, he isn't happy.
+e: Sie kam, obwohl sie krank war. | She came even though she was ill.
+@ obgleich
+u: Formal conjunction "although" (= obwohl); verb at the end.
+e: Obgleich es spät war, rief er an. | Although it was late, he called.
+e: Er lächelte, obgleich er traurig war. | He smiled, although he was sad.
+@ duerfen
+u: Modal verb "may, to be allowed to": darf, darfst, darf; durfte. "Nicht dürfen" = must not. Polite questions: Darf ich ...? Was darf es sein? (What would you like?)
+e: Hier darf man nicht rauchen. | You mustn't smoke here.
+e: Was darf es sein? | What can I get you?
+@ beduerfnis
+u: Neuter noun "need" (nach + dative = need for). "Ein dringendes Bedürfnis" = an urgent need (also euphemism for the toilet).
+e: Ich habe das Bedürfnis, allein zu sein. | I feel the need to be alone.
+e: Wir richten uns nach den Bedürfnissen der Kunden. | We're guided by customers' needs.
+@ beduerfen
+u: Formal verb "to require, to need" + genitive.
+e: Das bedarf keiner weiteren Erklärung. | That requires no further explanation.
+e: Die Sache bedarf großer Sorgfalt. | The matter requires great care.
+@ beduerftig
+u: Adjective "needy, in need"; also "pflegebedürftig" = in need of care.
+e: Wir helfen bedürftigen Menschen. | We help people in need.
+e: Seine Mutter ist pflegebedürftig. | His mother needs nursing care.
+@ bedarf
+u: Masculine noun "need, demand, requirement" (an + dative). "Bei Bedarf" = if needed; "nach Bedarf" = as required.
+e: Es gibt großen Bedarf an Pflegekräften. | There's great demand for carers.
+e: Nehmen Sie die Tropfen nach Bedarf. | Take the drops as required.
+@ beide
+u: "Both", declined like an adjective (die beiden, meine beiden Kinder). "Alle beide" = both of them; "beides" = both (things).
+e: Wir beide gehen ins Kino. | The two of us are going to the cinema.
+e: Ich nehme beides. | I'll take both.
+@ beidseitig
+u: Adjective/adverb "on both sides, mutual".
+e: Die Straße ist beidseitig bebaut. | There are buildings on both sides of the street.
+e: Das war ein beidseitiges Missverständnis. | It was a misunderstanding on both sides.
+@ grad
+u: Masculine noun "degree" (temperature, angle, level); after numbers no plural ending: 20 Grad. "Bis zu einem gewissen Grad" = to a certain extent.
+e: Bis zu einem gewissen Grad hast du recht. | You're right to a certain extent.
+e: Wasser kocht bei 100 Grad. | Water boils at 100 degrees.
+@ gerade
+u: Adjective "straight; even (number); upright".
+e: Zwei ist eine gerade Zahl. | Two is an even number.
+e: Sitz gerade! | Sit up straight!
+@ geradezu
+u: Adverb "almost, virtually, downright".
+e: Das ist geradezu perfekt. | That's virtually perfect.
+e: Die Preise sind geradezu absurd. | The prices are downright absurd.
+@ gerade-adv
+u: Adverb "just, right now; exactly; of all things". "Gerade noch" = only just; "nicht gerade" = not exactly.
+e: Ich habe gerade keine Zeit. | I don't have time right now.
+e: Das ist nicht gerade billig. | That's not exactly cheap.
+@ geradeaus
+u: Adverb "straight ahead/on".
+e: Fahren Sie geradeaus bis zur Kreuzung. | Drive straight on to the crossroads.
+e: Er schaute geradeaus. | He looked straight ahead.
+@ wirkungsgrad
+u: Masculine noun "efficiency (technical)".
+e: Solarzellen haben einen geringen Wirkungsgrad. | Solar cells have a low efficiency.
+e: Wir wollen den Wirkungsgrad erhöhen. | We want to increase efficiency.
+@ zeigen
+u: Regular verb "to show, to point" (dative person + accusative thing); sich zeigen = to appear, to become clear.
+e: Zeig mal deine Fotos! | Show me your photos!
+e: Es zeigte sich, dass er recht hatte. | It turned out that he was right.
+@ zuweisen
+u: Separable irregular verb "to assign, to allocate" (dative + accusative).
+e: Der Kellner wies uns einen Tisch zu. | The waiter showed us to a table.
+e: Ihr wurde eine neue Aufgabe zugewiesen. | She was assigned a new task.
+@ anzeigen
+u: Separable verb "to display, to indicate; to report (to the police)".
+e: Ich werde ihn anzeigen! | I'm going to report him to the police!
+e: Die Waage zeigt 70 Kilo an. | The scales show 70 kilos.
+@ anzeige
+u: Feminine noun "advertisement; (police) report; display".
+e: Sie hat Anzeige gegen ihn erstattet. | She filed a complaint against him.
+e: Ich habe die Wohnung über eine Anzeige gefunden. | I found the flat through an ad.
+@ aufzeigen
+u: Separable verb "to show, to point out (problems, ways)".
+e: Der Bericht zeigt mögliche Lösungen auf. | The report points out possible solutions.
+e: Er zeigte die Schwächen des Plans auf. | He highlighted the weaknesses of the plan.
+@ kleinanzeige
+u: Feminine noun "classified ad".
+e: Ich suche über Kleinanzeigen nach einem Sofa. | I'm looking for a sofa through classifieds.
+e: Er hat eine Kleinanzeige aufgegeben. | He placed a classified ad.
+@ strafanzeige
+u: Feminine noun "criminal complaint, report to the police". "Strafanzeige erstatten" = to press charges.
+e: Die Firma hat Strafanzeige erstattet. | The company has pressed charges.
+e: Gegen den Arzt liegt eine Strafanzeige vor. | A criminal complaint has been filed against the doctor.
+@ zeigefinger
+u: Masculine noun "index finger". "Mit erhobenem Zeigefinger" = in a preachy way.
+e: Er zeigt mit dem Zeigefinger auf mich. | He's pointing his finger at me.
+e: Bitte ohne erhobenen Zeigefinger! | Please don't lecture!
+@ zeiger
+u: Masculine noun "hand (of a clock), pointer".
+e: Der große Zeiger zeigt die Minuten. | The big hand shows the minutes.
+e: Der Zeiger steht auf null. | The needle is at zero.
+@ bleiben
+u: Irregular verb with sein "to stay, to remain" (blieb, ist geblieben). "Es bleibt dabei" = it's settled; "übrig bleiben" = to be left over.
+e: Bleib ruhig! | Stay calm!
+e: Es bleibt dabei: Wir treffen uns um acht. | It's settled: we're meeting at eight.
+@ verbleibend
+u: Adjective "remaining".
+e: Die verbleibenden Gäste tanzten weiter. | The remaining guests went on dancing.
+e: Wir teilen das verbleibende Geld. | We'll share the remaining money.
+@ bleibe
+u: Feminine noun "place to stay, lodging" (informal).
+e: Er hat keine feste Bleibe. | He has no fixed abode.
+e: Wir haben endlich eine Bleibe gefunden. | We've finally found somewhere to stay.
+@ verbleiben
+u: Inseparable irregular verb with sein "to remain; to agree (on next steps)". "Wie verbleiben wir?" = what's the plan then? Letter closing: "Ich verbleibe mit freundlichen Grüßen".
+e: Dann verbleiben wir so. | Let's leave it at that.
+e: Es verbleiben noch zehn Minuten. | There are ten minutes left.
+@ verbleib
+u: Masculine noun "whereabouts".
+e: Über seinen Verbleib ist nichts bekannt. | Nothing is known about his whereabouts.
+e: Die Polizei fragt nach dem Verbleib der Bilder. | The police are asking about the whereabouts of the paintings.
+@ zurueckbleiben
+u: Separable irregular verb with sein "to stay behind; to fall behind; to remain (scar)".
+e: Er ist in der Schule zurückgeblieben. | He fell behind at school.
+e: Von dem Unfall ist eine Narbe zurückgeblieben. | The accident left a scar.
+@ ausbleiben
+u: Separable irregular verb with sein "to fail to come, to not happen".
+e: Die Kunden bleiben aus. | The customers are staying away.
+e: Der Regen blieb aus. | The rain didn't come.
+@ bleibend
+u: Adjective "lasting, permanent".
+e: Er hat bleibende Schäden. | He has permanent damage.
+e: Der Urlaub war ein bleibendes Erlebnis. | The holiday was a lasting experience.
+@ uebrig
+u: Adjective "left (over), remaining; other". "Übrig bleiben" = to be left over; "im Übrigen" = besides; "die Übrigen" = the others.
+e: Mir bleibt nichts anderes übrig. | I have no other choice.
+e: Die übrigen Gäste kamen später. | The other guests came later.
+@ uebrigens
+u: Adverb "by the way, incidentally".
+e: Übrigens, hast du schon gegessen? | By the way, have you eaten yet?
+e: Er ist übrigens mein Cousin. | He's my cousin, by the way.
+@ stellen
+u: Regular verb "to put, to place (upright)"; for lying things use legen. Also in phrases: eine Frage stellen (ask a question), einen Antrag stellen (submit an application), den Wecker stellen (set the alarm).
+e: Darf ich eine Frage stellen? | May I ask a question?
+e: Ich habe den Wecker auf sechs gestellt. | I set the alarm for six.
+@ hinstellen
+u: Separable verb "to put down, to place (there)"; sich hinstellen = to stand (there); "jemanden als ... hinstellen" = to make someone out to be.
+e: Stell dich bitte da hin! | Please stand over there!
+e: Er stellt mich als Lügner hin. | He makes me out to be a liar.
+@ umstellung
+u: Feminine noun "change, switch, adjustment".
+e: Die Umstellung auf das neue System war schwer. | Switching to the new system was hard.
+e: Das Leben in Deutschland war eine große Umstellung. | Living in Germany was a big adjustment.
+@ zusammenstellen
+u: Separable verb "to put together, to compile".
+e: Stell dir ein Menü zusammen! | Put together your own menu!
+e: Sie hat ein tolles Programm zusammengestellt. | She put together a great programme.
+@ abstellen
+u: Separable verb "to put down, to park; to turn off; to put a stop to".
+e: Wo kann ich mein Rad abstellen? | Where can I leave my bike?
+e: Diese Gewohnheit musst du abstellen. | You must break this habit.
+@ anstelle
+u: Preposition with the genitive "instead of" (also: an Stelle). With von: anstelle von Zucker.
+e: Anstelle von Butter nehme ich Öl. | I use oil instead of butter.
+e: Anstelle eines Geschenks spenden wir Geld. | Instead of a present we're donating money.
+@ anstellung
+u: Feminine noun "employment, job, position".
+e: Er sucht eine Anstellung als Koch. | He's looking for a job as a cook.
+e: Nach dem Studium bekam sie eine Anstellung. | After her studies she got a job.
+@ vorstellen
+u: Separable verb "to introduce, to present"; "sich (dat.) etwas vorstellen" = to imagine; "sich vorstellen" (acc.) = to introduce oneself / to attend an interview.
+e: Kannst du dir das vorstellen? | Can you imagine that?
+e: Ich stelle euch meine Freundin vor. | Let me introduce my girlfriend to you.
+@ vorstellung
+u: Feminine noun "idea, notion; performance, showing; introduction; interview" (Vorstellungsgespräch).
+e: Du hast keine Vorstellung, wie schwer das ist. | You have no idea how hard that is.
+e: Morgen habe ich ein Vorstellungsgespräch. | I have a job interview tomorrow.
+@ darstellen
+u: Separable verb "to depict, to represent; to constitute; to portray (a role)".
+e: Das stellt ein großes Problem dar. | That represents a big problem.
+e: Er stellt den König dar. | He portrays the king.
+@ darstellung
+u: Feminine noun "representation, depiction, account; performance".
+e: Nach seiner Darstellung war es ein Unfall. | According to his account it was an accident.
+e: Die grafische Darstellung ist klar. | The graphic representation is clear.
+@ darsteller
+u: Masculine noun "actor, performer" (feminine Darstellerin). Hauptdarsteller = lead actor.
+e: Die Hauptdarstellerin hat einen Preis gewonnen. | The lead actress won a prize.
+e: Die Darsteller verbeugen sich. | The performers take a bow.
+@ einstellen
+u: Separable verb "to hire; to adjust, to set; to stop (discontinue)"; "sich einstellen auf" = to prepare for.
+e: Stell dich auf Regen ein! | Be prepared for rain!
+e: Die Produktion wurde eingestellt. | Production was discontinued.
+@ einstellung
+u: Feminine noun "attitude; setting; hiring; cessation".
+e: Ich ändere die Einstellungen am Handy. | I'm changing the settings on my phone.
+e: Seine Einstellung zur Arbeit ist gut. | His attitude to work is good.
+@ bestellen
+u: Inseparable verb "to order; to book; to send (greetings)": "Bestell ihm schöne Grüße" = give him my regards.
+e: Haben Sie schon bestellt? | Have you ordered yet?
+e: Bestell deiner Mutter schöne Grüße! | Give your mother my regards!
+@ bestellung
+u: Feminine noun "order".
+e: Kann ich Ihre Bestellung aufnehmen? | Can I take your order?
+e: Die Bestellung kam beschädigt an. | The order arrived damaged.
+@ feststellen
+u: Separable verb "to find, to notice, to establish; to state".
+e: Der Arzt stellte nichts Schlimmes fest. | The doctor found nothing serious.
+e: Ich stelle fest, dass du wieder zu spät bist. | I note that you're late again.
+@ feststellung
+u: Feminine noun "observation, finding, statement".
+e: Ich mache die Feststellung, dass ... | I've noticed that ...
+e: Die Feststellung der Ursache dauert. | Establishing the cause takes time.
+@ herstellen
+u: Separable verb "to produce, to manufacture; to establish (contact)".
+e: Wo wird das Auto hergestellt? | Where is the car made?
+e: Wir konnten keine Verbindung herstellen. | We couldn't establish a connection.
+@ hersteller
+u: Masculine noun "manufacturer, producer".
+e: Fragen Sie den Hersteller. | Ask the manufacturer.
+e: Der Hersteller ruft das Modell zurück. | The manufacturer is recalling the model.
+@ herstellung
+u: Feminine noun "production, manufacture".
+e: Die Herstellung erfolgt in Deutschland. | Production takes place in Germany.
+e: Für die Herstellung braucht man viel Wasser. | Manufacturing it takes a lot of water.
+@ erstellen
+u: Inseparable verb "to create, to draw up, to compile" (documents, lists, plans).
+e: Erstellen Sie ein neues Konto. | Create a new account.
+e: Der Plan wurde von Experten erstellt. | The plan was drawn up by experts.
+@ ausstellen
+u: Separable verb "to exhibit, to display; to issue (documents); to switch off (coll.)".
+e: Der Pass wurde 2020 ausgestellt. | The passport was issued in 2020.
+e: Stell bitte den Fernseher aus. | Please switch off the TV.
+@ ausstellung
+u: Feminine noun "exhibition; issue (of a document)".
+e: Wir gehen in eine Ausstellung über Ägypten. | We're going to an exhibition on Egypt.
+e: Die Ausstellung des Visums dauert zwei Wochen. | Issuing the visa takes two weeks.
+@ aufstellen
+u: Separable verb "to set up, to put up; to draw up (a list); to nominate; to set (a record)".
+e: Sie hat einen neuen Rekord aufgestellt. | She set a new record.
+e: Die Partei stellt einen Kandidaten auf. | The party is nominating a candidate.
+@ aufstellung
+u: Feminine noun "line-up; list; setting up".
+e: Machen Sie eine Aufstellung der Kosten. | Draw up a list of the costs.
+e: Die Aufstellung der Mannschaft überraschte alle. | The team line-up surprised everyone.
+@ unterstellen
+u: Inseparable verb "to insinuate, to allege; to assume" (dative + accusative). Separable únterstellen = to store, to shelter.
+e: Er unterstellt mir Faulheit. | He accuses me of being lazy.
+e: Wir haben uns beim Regen untergestellt. | We took shelter from the rain.
+@ unterstellung
+u: Feminine noun "insinuation, allegation".
+e: Ich weise diese Unterstellung zurück. | I reject that insinuation.
+e: Das ist eine reine Unterstellung. | That's a pure allegation.
+@ anstellen
+u: Separable verb "to employ; to turn on; to queue (sich anstellen); to get up to (mischief); to make a fuss".
+e: Stell dich nicht so an! | Don't make such a fuss!
+e: Was hast du wieder angestellt? | What have you been up to again?
+@ angestellte
+u: Noun declined like an adjective "employee, white-collar worker": der Angestellte / ein Angestellter, die Angestellte.
+e: Er ist Angestellter bei einer Bank. | He's an employee at a bank.
+e: Die Angestellten streiken. | The employees are on strike.
+@ stellung
+u: Feminine noun "position (job, posture, military); stance". "Stellung nehmen zu" = to comment on.
+e: Er hat eine gute Stellung in der Firma. | He has a good position in the company.
+e: Bitte nehmen Sie dazu Stellung. | Please comment on this.
+@ stellungnahme
+u: Feminine noun "statement, comment, opinion".
+e: Die Firma lehnt eine Stellungnahme ab. | The company declines to comment.
+e: Wir warten auf eine offizielle Stellungnahme. | We're waiting for an official statement.
+@ stellvertretend
+u: Adjective/adverb "deputy, acting; on behalf of".
+e: Stellvertretend für alle danke ich dir. | On behalf of everyone, I thank you.
+e: Er ist stellvertretender Bürgermeister. | He's deputy mayor.
+@ stellvertreter
+u: Masculine noun "deputy, representative, substitute".
+e: Mein Stellvertreter kümmert sich darum. | My deputy will take care of it.
+e: Wer ist Ihr Stellvertreter im Urlaub? | Who stands in for you when you're on holiday?
+@ schriftsteller
+u: Masculine noun "writer, author" (feminine Schriftstellerin).
+e: Sie ist eine bekannte Schriftstellerin. | She's a well-known writer.
+e: Er wollte immer Schriftsteller werden. | He always wanted to be a writer.
+@ sicherstellen
+u: Separable verb "to ensure, to make sure; to seize (police)".
+e: Stell sicher, dass die Tür zu ist. | Make sure the door is closed.
+e: Die Polizei stellte Drogen sicher. | The police seized drugs.
+@ umstellen
+u: Separable verb "to rearrange; to switch, to change over"; sich umstellen = to adapt. Inseparable umstéllen = to surround.
+e: Wir haben die Möbel umgestellt. | We've rearranged the furniture.
+e: Die Polizei hat das Haus umstellt. | The police have surrounded the house.
+@ zustellen
+u: Separable verb "to deliver (mail); to block (with things)".
+e: Die Post wird jeden Morgen zugestellt. | The post is delivered every morning.
+e: Der Eingang ist mit Kisten zugestellt. | The entrance is blocked with boxes.
+@ entstellen
+u: Inseparable verb "to disfigure; to distort (facts)".
+e: Seine Worte wurden entstellt. | His words were distorted.
+e: Die Brandwunden haben ihn entstellt. | The burns disfigured him.
+@ verstellen
+u: Inseparable verb "to adjust; to block; to move (wrongly)"; sich verstellen = to pretend, to disguise oneself.
+e: Er verstellt seine Stimme. | He disguises his voice.
+e: Ein Lkw verstellt die Einfahrt. | A lorry is blocking the entrance.
+@ anstalt
+u: Feminine noun "institution, establishment" (often for prisons or psychiatric hospitals); "Anstalten machen" = to make a move.
+e: Er machte keine Anstalten zu gehen. | He made no move to leave.
+e: Sie war in einer psychiatrischen Anstalt. | She was in a psychiatric institution.
+@ veranstaltung
+u: Feminine noun "event, function".
+e: Die Veranstaltung beginnt um 19 Uhr. | The event starts at 7 pm.
+e: Wir haben viele kulturelle Veranstaltungen. | We have many cultural events.
+@ veranstalten
+u: Inseparable verb "to organise, to hold (an event)".
+e: Die Schule veranstaltet ein Konzert. | The school is holding a concert.
+e: Was veranstaltest du da für einen Lärm? | What's all this noise you're making?
+@ veranstalter
+u: Masculine noun "organiser, promoter".
+e: Der Veranstalter erstattet das Geld zurück. | The organiser will refund the money.
+e: Die Veranstalter sind zufrieden. | The organisers are satisfied.
+@ gestalten
+u: Regular verb "to design, to shape, to arrange".
+e: Wie gestaltest du dein Wochenende? | How are you spending your weekend?
+e: Die Kinder gestalten ein Plakat. | The children are designing a poster.
+@ gestaltung
+u: Feminine noun "design, layout, arrangement".
+e: Die Gestaltung des Platzes gefällt mir. | I like the design of the square.
+e: Er ist für die Gestaltung der Broschüre zuständig. | He's responsible for the brochure's layout.
+@ gestalt
+u: Feminine noun "figure, shape, form". "In Gestalt von" = in the form of; "Gestalt annehmen" = to take shape.
+e: Der Plan nimmt Gestalt an. | The plan is taking shape.
+e: Hilfe kam in Gestalt eines Nachbarn. | Help came in the form of a neighbour.
+@ bringen
+u: Irregular verb "to bring, to take" (brachte, gebracht). "Jemanden nach Hause bringen" = to take someone home; colloquial "Das bringt nichts" = that's pointless.
+e: Ich bringe dich zum Bahnhof. | I'll take you to the station.
+e: Das bringt doch nichts. | That's pointless.
+@ verbringen
+u: Inseparable irregular verb "to spend (time)". For money use ausgeben.
+e: Wo verbringst du Weihnachten? | Where are you spending Christmas?
+e: Er verbringt viel Zeit am Computer. | He spends a lot of time at the computer.
+@ anbringen
+u: Separable irregular verb "to attach, to fix, to put up; to bring up (a remark)".
+e: Kannst du die Lampe anbringen? | Can you put up the lamp?
+e: Ich möchte eine Kritik anbringen. | I'd like to make a criticism.
+@ einbringen
+u: Separable irregular verb "to bring in (money); to contribute; to introduce (a bill)"; sich einbringen = to get involved.
+e: Das Geschäft bringt nicht viel ein. | The business doesn't bring in much.
+e: Sie bringt sich im Verein ein. | She's actively involved in the club.
+@ beibringen
+u: Separable irregular verb "to teach (dative person + accusative skill); to break (news) gently".
+e: Kannst du mir Deutsch beibringen? | Can you teach me German?
+e: Wie bringe ich ihm das bei? | How do I break it to him?
+@ mitbringen
+u: Separable irregular verb "to bring (along)".
+e: Bring gute Laune mit! | Bring a good mood!
+e: Ich habe dir etwas mitgebracht. | I've brought you something.
+@ erbringen
+u: Inseparable irregular verb "to provide, to produce, to yield" (formal: Leistung, Beweis).
+e: Die Firma erbringt Dienstleistungen. | The company provides services.
+e: Der Test erbrachte kein Ergebnis. | The test yielded no result.
+@ aufbringen
+u: Separable irregular verb "to raise (money), to muster (courage); to annoy".
+e: Er brachte den Mut auf, sie anzusprechen. | He plucked up the courage to talk to her.
+e: Das bringt mich total auf. | That really winds me up.
+@ umbringen
+u: Separable irregular verb "to kill, to murder"; colloquially "sich umbringen" = to kill oneself; "Das bringt mich um!" = it's killing me.
+e: Die Hitze bringt mich um! | This heat is killing me!
+e: Er wurde im Wald umgebracht. | He was murdered in the forest.
+@ unterbringung
+u: Feminine noun "accommodation, housing; placement".
+e: Die Unterbringung kostet 50 Euro pro Nacht. | Accommodation costs 50 euros a night.
+e: Die Stadt sorgt für die Unterbringung der Flüchtlinge. | The town provides housing for the refugees.
+@ vollbringen
+u: Inseparable irregular verb "to accomplish, to achieve" (formal).
+e: Er hat ein Wunder vollbracht. | He achieved a miracle.
+e: Die Retter vollbrachten Unglaubliches. | The rescuers achieved the incredible.
+@ hervorbringen
+u: Separable irregular verb "to produce, to bring forth, to give rise to".
+e: Die Region bringt guten Wein hervor. | The region produces good wine.
+e: Er brachte kein Wort hervor. | He couldn't get a word out.
+@ zusammenbringen
+u: Separable irregular verb "to bring together; to get together (money)".
+e: Wir bringen das Geld schon zusammen. | We'll scrape the money together.
+e: Das Fest bringt die Nachbarn zusammen. | The party brings the neighbours together.
+@ herausbringen
+u: Separable irregular verb "to bring out, to publish, to release; to find out".
+e: Die Firma bringt ein neues Handy heraus. | The company is bringing out a new phone.
+e: Wir haben nichts aus ihm herausgebracht. | We couldn't get anything out of him.
+@ abbringen
+u: Separable irregular verb "abbringen von" = to dissuade from, to put off.
+e: Lass dich nicht von deinem Ziel abbringen! | Don't let anyone put you off your goal!
+e: Der Regen hat uns vom Weg abgebracht. | The rain made us lose our way.
+@ wirken
+u: Regular verb "to work, to have an effect; to seem, to appear" (+ adjective).
+e: Er wirkt sehr nervös. | He seems very nervous.
+e: Die Tropfen wirken nach zehn Minuten. | The drops take effect after ten minutes.
+@ wirklich
+u: Adjective/adverb "real(ly), actual(ly)". As a question "Wirklich?" = really?
+e: Wirklich? Das glaube ich nicht. | Really? I don't believe it.
+e: Ist das wirklich passiert? | Did that really happen?
+@ wirklichkeit
+u: Feminine noun "reality". "In Wirklichkeit" = in reality, actually.
+e: Die Wirklichkeit sieht anders aus. | Reality looks different.
+e: Sein Traum wurde Wirklichkeit. | His dream came true.
+@ wirkung
+u: Feminine noun "effect, impact". "Mit sofortiger Wirkung" = with immediate effect.
+e: Er tritt mit sofortiger Wirkung zurück. | He resigns with immediate effect.
+e: Die Rede hatte große Wirkung. | The speech had a great impact.
+@ auswirkung
+u: Feminine noun "effect, consequence, impact" (auf + accusative), mostly plural.
+e: Welche Auswirkungen hat das auf uns? | What effects does that have on us?
+e: Die Auswirkungen sind noch unklar. | The consequences are still unclear.
+@ auswirken
+u: Separable reflexive verb "sich auswirken auf" = to affect, to have an effect on.
+e: Wie wirkt sich das auf den Preis aus? | How does that affect the price?
+e: Schlafmangel wirkt sich negativ aus. | Lack of sleep has a negative effect.
+@ wirksam
+u: Adjective "effective". "Wirksam werden" = to take effect.
+e: Das Gesetz wird im Januar wirksam. | The law takes effect in January.
+e: Wir brauchen wirksame Maßnahmen. | We need effective measures.
+@ wirksamkeit
+u: Feminine noun "effectiveness, efficacy".
+e: Die Wirksamkeit des Impfstoffs ist hoch. | The vaccine's efficacy is high.
+e: Man zweifelt an der Wirksamkeit der Strafe. | People doubt the effectiveness of the penalty.
+@ bewirken
+u: Inseparable verb "to bring about, to cause, to achieve".
+e: Was hat die Änderung bewirkt? | What did the change achieve?
+e: Der Protest hat nichts bewirkt. | The protest didn't achieve anything.
+@ verwirklichen
+u: Inseparable verb "to realise, to carry out"; sich verwirklichen = to fulfil oneself / to come true.
+e: Er will sich im Beruf verwirklichen. | He wants to fulfil himself in his career.
+e: Das Projekt wurde nie verwirklicht. | The project was never carried out.
+@ mitwirken
+u: Separable verb "to participate, to be involved" (an/bei + dative).
+e: Sie hat an dem Film mitgewirkt. | She was involved in the film.
+e: Viele Schüler wirken beim Theater mit. | Many pupils take part in the play.
+@ mitwirkung
+u: Feminine noun "participation, cooperation".
+e: Ohne Ihre Mitwirkung geht es nicht. | It won't work without your cooperation.
+e: Unter Mitwirkung vieler Künstler entstand das Album. | The album was created with the participation of many artists.
+@ nebenwirkung
+u: Feminine noun "side effect".
+e: Lesen Sie die Packungsbeilage wegen der Nebenwirkungen. | Read the package leaflet for side effects.
+e: Müdigkeit ist eine häufige Nebenwirkung. | Tiredness is a common side effect.
+@ wirkstoff
+u: Masculine noun "active ingredient, agent".
+e: Der Wirkstoff hilft gegen Entzündungen. | The active ingredient helps against inflammation.
+e: Beide Medikamente haben denselben Wirkstoff. | Both medicines have the same active ingredient.
+@ wechselwirkung
+u: Feminine noun "interaction".
+e: Fragen Sie den Arzt nach Wechselwirkungen. | Ask the doctor about interactions.
+e: Zwischen Klima und Wirtschaft gibt es Wechselwirkungen. | There are interactions between climate and the economy.
+@ wirkungsvoll
+u: Adjective "effective, striking".
+e: Das ist eine wirkungsvolle Methode. | That's an effective method.
+e: Das Licht ist sehr wirkungsvoll eingesetzt. | The lighting is used to great effect.
+@ werk
+u: Neuter noun "work (of art); works, plant, factory; deed". "Ans Werk gehen" = to get to work.
+e: Das Werk in Wolfsburg ist riesig. | The plant in Wolfsburg is huge.
+e: Sie liest das Gesamtwerk von Kafka. | She's reading Kafka's complete works.
+@ werkstatt
+u: Feminine noun "workshop, garage (for car repairs)".
+e: Ich bringe das Auto in die Werkstatt. | I'm taking the car to the garage.
+e: In seiner Werkstatt baut er Möbel. | He builds furniture in his workshop.
+@ werkzeug
+u: Neuter noun "tool(s)" (singular often collective).
+e: Hast du Werkzeug dabei? | Do you have any tools with you?
+e: Sprache ist ein wichtiges Werkzeug. | Language is an important tool.
+@ handwerk
+u: Neuter noun "craft, trade, handicraft". "Sein Handwerk verstehen" = to know one's trade.
+e: Er versteht sein Handwerk. | He knows his trade.
+e: Das Handwerk sucht Nachwuchs. | The skilled trades are looking for young people.
+@ handwerklich
+u: Adjective "manual, craft; technical (skill)".
+e: Ich bin handwerklich ungeschickt. | I'm not very good with my hands.
+e: Der Film ist handwerklich gut gemacht. | The film is technically well made.
+@ handwerker
+u: Masculine noun "tradesman, craftsman, workman".
+e: Wir haben die Handwerker im Haus. | We have workmen in the house.
+e: Es ist schwer, einen Handwerker zu finden. | It's hard to find a tradesman.
+@ bauwerk
+u: Neuter noun "building, structure, edifice".
+e: Die Brücke ist ein berühmtes Bauwerk. | The bridge is a famous structure.
+e: Das älteste Bauwerk der Stadt ist die Kirche. | The oldest building in the town is the church.
+@ stockwerk
+u: Neuter noun "floor, storey" (= Stock, Etage).
+e: Wir wohnen im dritten Stockwerk. | We live on the third floor.
+e: Das Kaufhaus hat sechs Stockwerke. | The department store has six floors.
+@ feuerwerk
+u: Neuter noun "fireworks (display)".
+e: Wir schauen uns das Feuerwerk an. | We're watching the fireworks.
+e: Das Spiel war ein Feuerwerk an Toren. | The match was a fireworks display of goals.
+@ werkstoff
+u: Masculine noun "material (technical)".
+e: Stahl ist ein wichtiger Werkstoff. | Steel is an important material.
+e: Wir forschen an neuen Werkstoffen. | We're researching new materials.
+@ triebwerk
+u: Neuter noun "engine (aircraft), power unit".
+e: Das Flugzeug hat vier Triebwerke. | The plane has four engines.
+e: Das Triebwerk fing Feuer. | The engine caught fire.
+@ netzwerk
+u: Neuter noun "network".
+e: Sie nutzt ihr Netzwerk für die Jobsuche. | She uses her network for her job search.
+e: Das Netzwerk ist ausgefallen. | The network is down.
+@ gleich
+u: Adjective "same, equal" and adverb "immediately, in a moment". "Das ist mir gleich" = I don't care; "gleich groß" = the same size.
+e: Ich komme gleich! | I'll be right there!
+e: Das ist mir gleich. | I don't care.
+@ ungleichheit
+u: Feminine noun "inequality".
+e: Die Ungleichheit zwischen Arm und Reich wächst. | The inequality between rich and poor is growing.
+e: Wir kämpfen gegen Ungleichheit. | We fight against inequality.
+@ gleichsetzen
+u: Separable verb "to equate (mit + dative)".
+e: Man darf Geld nicht mit Glück gleichsetzen. | You mustn't equate money with happiness.
+e: Er setzt Kritik mit Angriff gleich. | He equates criticism with attack.
+@ gleichwertig
+u: Adjective "equivalent, of equal value".
+e: Die beiden Mannschaften sind gleichwertig. | The two teams are evenly matched.
+e: Wir suchen einen gleichwertigen Ersatz. | We're looking for an equivalent replacement.
+@ gleichstellung
+u: Feminine noun "equality, equal status".
+e: Die Gleichstellung der Geschlechter ist Gesetz. | Gender equality is the law.
+e: Sie ist Beauftragte für Gleichstellung. | She's the equal opportunities officer.
+@ zugleich
+u: Adverb "at the same time, both".
+e: Er ist Sänger und Gitarrist zugleich. | He's both singer and guitarist.
+e: Ich war traurig und froh zugleich. | I was sad and happy at the same time.
+@ vergleich
+u: Masculine noun "comparison; settlement (law)". "Im Vergleich zu/mit" = compared with.
+e: Das ist kein Vergleich! | There's no comparison!
+e: Die Parteien schlossen einen Vergleich. | The parties reached a settlement.
+@ vergleichen
+u: Inseparable irregular verb "to compare" (mit + dative).
+e: Vergleich mal die Preise! | Compare the prices!
+e: Das ist nicht zu vergleichen. | There's no comparison.
+@ vergleichbar
+u: Adjective "comparable" (mit + dative).
+e: Das ist mit nichts vergleichbar. | That's like nothing else.
+e: Wir suchen eine vergleichbare Wohnung. | We're looking for a comparable flat.
+@ vergleichsweise
+u: Adverb "comparatively, relatively".
+e: Der Winter war vergleichsweise mild. | The winter was comparatively mild.
+e: Das ist vergleichsweise wenig. | That's relatively little.
+@ ausgleich
+u: Masculine noun "balance, compensation; equaliser (sport)".
+e: In der 90. Minute fiel der Ausgleich. | The equaliser came in the 90th minute.
+e: Als Ausgleich bekommt er einen Tag frei. | As compensation he gets a day off.
+@ ausgleichen
+u: Separable irregular verb "to balance, to compensate for, to make up for; to equalise (sport)".
+e: Er gleicht seine Schwächen mit Fleiß aus. | He makes up for his weaknesses with hard work.
+e: Das Konto muss ausgeglichen werden. | The account has to be balanced.
+@ gleichen
+u: Irregular verb "to resemble, to be like" + dative.
+e: Die Häuser gleichen sich wie ein Ei dem anderen. | The houses are as alike as two peas in a pod.
+e: Kein Tag gleicht dem anderen. | No two days are the same.
+@ gleichermassen
+u: Adverb "equally, alike".
+e: Das Spiel ist für Kinder und Erwachsene gleichermaßen. | The game is for children and adults alike.
+e: Beide sind gleichermaßen schuld. | Both are equally to blame.
+@ gleichmaessig
+u: Adjective "even, regular, uniform".
+e: Er atmet ruhig und gleichmäßig. | He's breathing calmly and evenly.
+e: Die Temperatur ist gleichmäßig hoch. | The temperature is uniformly high.
+@ zeitgleich
+u: Adjective/adverb "simultaneous(ly), at the same time".
+e: Die Filme starten zeitgleich in allen Kinos. | The films open in all cinemas at the same time.
+e: Zeitgleich gab es Proteste in Paris. | At the same time there were protests in Paris.
+@ gleichgewicht
+u: Neuter noun "balance, equilibrium".
+e: Halte das Gleichgewicht! | Keep your balance!
+e: Arbeit und Freizeit müssen im Gleichgewicht sein. | Work and leisure need to be in balance.
+@ gleichnamig
+u: Adjective "of the same name".
+e: Der Ort liegt am gleichnamigen See. | The village lies on the lake of the same name.
+e: Er spielt in der gleichnamigen Serie. | He's in the series of the same name.
+@ ungleich
+u: Adjective "unequal, uneven"; adverb "far, much (with comparatives)": ungleich besser.
+e: Das war ein ungleicher Kampf. | That was an unequal fight.
+e: Das neue Modell ist ungleich schneller. | The new model is far faster.
+@ gleichwohl
+u: Formal adverb "nevertheless, nonetheless".
+e: Es war riskant, gleichwohl hat er es getan. | It was risky; nevertheless he did it.
+e: Ich danke Ihnen gleichwohl für Ihre Mühe. | I thank you nonetheless for your trouble.
+@ gleichfalls
+u: Adverb "likewise, the same to you" (reply to good wishes).
+e: Guten Appetit! Danke, gleichfalls! | Enjoy your meal! Thanks, you too!
+e: Er war gleichfalls überrascht. | He was likewise surprised.
+@ gleichung
+u: Feminine noun "equation".
+e: Die Gleichung hat zwei Lösungen. | The equation has two solutions.
+e: Für ihn ist die Gleichung einfach: mehr Arbeit, mehr Geld. | For him the equation is simple: more work, more money.
+@ gleichberechtigung
+u: Feminine noun "equal rights, equality".
+e: Gleichberechtigung ist noch nicht erreicht. | Equal rights have not yet been achieved.
+e: In der Ehe herrscht Gleichberechtigung. | There's equality in the marriage.
+@ schoen
+u: Adjective "beautiful, nice, lovely"; adverb "nicely, really". "Schönen Tag noch!" = have a nice day!; "Danke schön / Bitte schön".
+e: Schönen Abend noch! | Have a nice evening!
+e: Das ist schön warm hier. | It's nice and warm here.
+@ wunderschoen
+u: Adjective "wonderful, really beautiful".
+e: Du siehst wunderschön aus. | You look beautiful.
+e: Wir hatten einen wunderschönen Urlaub. | We had a wonderful holiday.
+@ schoenheit
+u: Feminine noun "beauty".
+e: Sie war eine große Schönheit. | She was a great beauty.
+e: Die Schönheit liegt im Auge des Betrachters. | Beauty is in the eye of the beholder.
+@ unschoen
+u: Adjective "unpleasant, ugly, unfortunate".
+e: Das Ende war etwas unschön. | The ending was rather unpleasant.
+e: Es gab unschöne Szenen im Stadion. | There were ugly scenes in the stadium.
+@ dankeschoen
+u: Neuter noun "thank-you (gift)"; also written as a phrase "Danke schön" (thank you very much).
+e: Ein kleines Dankeschön für deine Hilfe. | A little thank-you for your help.
+e: Danke schön für alles! | Thank you very much for everything!
+@ bitteschoen
+u: Interjection "here you are; you're welcome" (also: Bitte schön).
+e: Danke! – Bitteschön! | Thank you! – You're welcome!
+e: Bitteschön, Ihre Rechnung. | Here's your bill.
+@ beschoenigen
+u: Inseparable verb "to gloss over, to whitewash".
+e: Er beschönigt die Lage. | He's glossing over the situation.
+e: Ich will nichts beschönigen. | I don't want to sugar-coat anything.
+@ liegen
+u: Irregular verb "to lie, to be (located)" (lag, gelegen): for lying objects and places. "Es liegt an ..." = it's because of / up to; "Das liegt mir nicht" = that's not my thing.
+e: Woran liegt es? | What's the reason?
+e: Mathe liegt mir nicht. | Maths isn't my thing.
+@ vorliegen
+u: Separable irregular verb "to be available, to exist, to be present" (formal).
+e: Es liegen keine Beweise vor. | There's no evidence.
+e: Mir liegt Ihr Antrag vor. | I have your application in front of me.
+@ vorliegend
+u: Adjective "present, available, in question".
+e: Die vorliegende Studie zeigt Neues. | The present study shows something new.
+e: Im vorliegenden Fall gibt es eine Ausnahme. | In the case at hand there's an exception.
+@ anliegen
+u: Separable irregular verb "to be pending; to fit tightly (clothes)".
+e: Das Kleid liegt eng an. | The dress is tight-fitting.
+e: Was liegt sonst noch an? | What else is pending?
+@ anliegen-noun
+u: Neuter noun "request, concern, matter".
+e: Was ist Ihr Anliegen? | What can I do for you?
+e: Umweltschutz ist mir ein großes Anliegen. | Environmental protection is very important to me.
+@ umliegend
+u: Adjective "surrounding, nearby".
+e: Die Kinder kommen aus den umliegenden Orten. | The children come from the surrounding villages.
+e: Die umliegenden Straßen sind gesperrt. | The surrounding streets are closed.
+@ gegenueberliegend
+u: Adjective "opposite".
+e: Er wohnt im gegenüberliegenden Haus. | He lives in the house opposite.
+e: Am gegenüberliegenden Ufer steht ein Schloss. | There's a castle on the opposite bank.
+@ obliegen
+u: Formal verb "to be incumbent on, to be the responsibility of" + dative.
+e: Die Aufsicht obliegt den Eltern. | Supervision is the parents' responsibility.
+e: Es obliegt Ihnen, die Frist einzuhalten. | It is your responsibility to meet the deadline.
+@ erliegen
+u: Inseparable irregular verb with sein "to succumb to" + dative.
+e: Er erlag der Versuchung. | He succumbed to temptation.
+e: Viele erliegen dem Charme der Stadt. | Many fall for the city's charm.
+@ liege
+u: Feminine noun "lounger, daybed, couch".
+e: Am Pool sind alle Liegen besetzt. | All the loungers by the pool are taken.
+e: Der Arzt bittet mich auf die Liege. | The doctor asks me to lie on the couch.
+@ lage
+u: Feminine noun "situation; location, position; layer". "In der Lage sein" = to be able to.
+e: Ich bin nicht in der Lage, das zu bezahlen. | I'm not in a position to pay that.
+e: Die Lage ist ernst. | The situation is serious.
+@ grundlage
+u: Feminine noun "basis, foundation".
+e: Auf Grundlage dieser Daten entscheiden wir. | We decide on the basis of this data.
+e: Die Grundlagen der Grammatik sind wichtig. | The basics of grammar are important.
+@ anlage
+u: Feminine noun "facility, plant, installation; system (stereo); attachment (letter); park, grounds; investment".
+e: In der Anlage finden Sie meinen Lebenslauf. | Please find my CV attached.
+e: Die Sportanlage ist neu. | The sports facility is new.
+@ niederlage
+u: Feminine noun "defeat". Opposite: Sieg.
+e: Das war eine bittere Niederlage. | That was a bitter defeat.
+e: Nach drei Niederlagen wurde der Trainer entlassen. | After three defeats the coach was sacked.
+@ auflage
+u: Feminine noun "edition, print run; condition (requirement)".
+e: Das Buch ist in der fünften Auflage. | The book is in its fifth edition.
+e: Er bekam Bewährung mit Auflagen. | He got probation with conditions.
+@ neuauflage
+u: Feminine noun "new edition; remake, revival".
+e: Die Neuauflage des Klassikers ist da. | The new edition of the classic is out.
+e: Das Spiel ist eine Neuauflage des Finales. | The match is a rerun of the final.
+@ vorlage
+u: Feminine noun "template, model; submission (document); assist (football)".
+e: Er gab die Vorlage zum ersten Tor. | He provided the assist for the first goal.
+e: Die Vorlage des Ausweises ist Pflicht. | Showing your ID is mandatory.
+@ beilage
+u: Feminine noun "side dish; supplement, insert (newspaper)".
+e: Welche Beilage möchten Sie: Pommes oder Salat? | Which side would you like: chips or salad?
+e: In der Zeitung ist eine Beilage. | There's an insert in the newspaper.
+@ legen
+u: Regular verb "to lay, to put (lying down)"; for upright objects use stellen. "Wert legen auf" = to attach importance to; sich legen = to lie down / to die down (wind).
+e: Ich lege großen Wert auf Pünktlichkeit. | I attach great importance to punctuality.
+e: Der Sturm hat sich gelegt. | The storm has died down.
+@ festgelegt
+u: Participle/adjective "fixed, set, determined".
+e: Die Regeln sind genau festgelegt. | The rules are clearly laid down.
+e: Ich will mich noch nicht festlegen. | I don't want to commit myself yet.
+@ festlegung
+u: Feminine noun "determination, fixing, definition".
+e: Die Festlegung des Termins ist schwierig. | Fixing the date is difficult.
+e: Es gibt keine klare Festlegung. | There's no clear definition.
+@ zuruecklegen
+u: Separable verb "to put back; to put aside (save); to cover (distance)".
+e: Kannst du mir das Kleid zurücklegen? | Can you put the dress aside for me?
+e: Sie legt jeden Monat Geld zurück. | She puts money aside every month.
+@ hinlegen
+u: Separable verb "to put down; sich hinlegen = to lie down"; colloquially "to pay; to perform".
+e: Leg das Messer hin! | Put the knife down!
+e: Sie hat eine tolle Show hingelegt. | She put on a great show.
+@ darlegen
+u: Separable verb "to explain, to set out, to present (reasons, views)".
+e: Bitte legen Sie Ihre Argumente dar. | Please set out your arguments.
+e: Er hat seine Pläne ausführlich dargelegt. | He explained his plans in detail.
+@ einlegen
+u: Separable verb "to put in, to insert; to pickle; to lodge (an appeal); to take (a break)".
+e: Lass uns eine Pause einlegen. | Let's take a break.
+e: Oma legt Gurken ein. | Grandma pickles cucumbers.
+@ auflegen
+u: Separable verb "to hang up (phone); to put on (record, make-up); to publish/issue".
+e: Leg nicht auf! | Don't hang up!
+e: Der DJ legt gute Musik auf. | The DJ is playing good music.
+@ auslegen
+u: Separable verb "to interpret; to lay out, to display; to lend (money temporarily); to design (for)".
+e: Kannst du das Geld für mich auslegen? | Can you pay for me for now?
+e: Der Saal ist für 500 Personen ausgelegt. | The hall is designed for 500 people.
+@ auslegung
+u: Feminine noun "interpretation".
+e: Nach meiner Auslegung ist das erlaubt. | By my interpretation, that's allowed.
+e: Die Auslegung des Vertrags ist strittig. | The interpretation of the contract is disputed.
+@ zwischen
+u: Two-way preposition "between, among": dative for position, accusative for movement into the space between. Also for time: zwischen 8 und 9 Uhr.
+e: Ich rufe zwischen acht und neun an. | I'll call between eight and nine.
+e: Er setzte sich zwischen uns. | He sat down between us.
+@ inzwischen
+u: Adverb "meanwhile, in the meantime; by now".
+e: Inzwischen weiß ich es besser. | I know better now.
+e: Ich koche, und du deckst inzwischen den Tisch. | I'll cook, and meanwhile you set the table.
+@ dazwischen
+u: Adverb "in between, among them"; "dazwischenkommen" = to come up (interfere).
+e: Mir ist etwas dazwischengekommen. | Something has come up.
+e: Montag und Freitag habe ich frei, dazwischen arbeite ich. | I'm off on Monday and Friday and work in between.
+@ zwischenzeitlich
+u: Adverb "in the meantime, temporarily" (formal).
+e: Das Büro war zwischenzeitlich geschlossen. | The office was temporarily closed.
+e: Zwischenzeitlich hat sich die Lage beruhigt. | In the meantime the situation has calmed down.
+@ zwischenfall
+u: Masculine noun "incident".
+e: Es gab einen Zwischenfall am Flughafen. | There was an incident at the airport.
+e: Das Spiel endete ohne Zwischenfälle. | The match ended without incident.

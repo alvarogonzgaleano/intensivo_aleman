@@ -1,0 +1,725 @@
+# Day 30 usage notes
+@ single
+u: Masculine noun "single (person not in a relationship); single (record)"; also used as an adjective: "Ich bin Single".
+e: Viele Singles leben in Großstädten. | Many singles live in big cities.
+e: Die neue Single ist auf Platz eins. | The new single is at number one.
+@ schenken
+u: Regular verb "to give (as a present)" (dative person + accusative); "sich etwas schenken" = to skip, to not bother with.
+e: Zum Geburtstag hat sie mir ein Buch geschenkt. | She gave me a book for my birthday.
+e: Das kannst du dir schenken. | You needn't bother.
+@ geschenk
+u: Neuter noun "present, gift".
+e: Das Geschenk ist für dich. | The present is for you.
+e: Ich packe die Geschenke ein. | I'm wrapping the presents.
+@ weihnachtsgeschenk
+u: Neuter noun "Christmas present".
+e: Hast du schon alle Weihnachtsgeschenke? | Have you got all your Christmas presents yet?
+e: Das Fahrrad war ein Weihnachtsgeschenk. | The bike was a Christmas present.
+@ verschenken
+u: Inseparable verb "to give away; to waste (a chance)".
+e: Er hat die Chance verschenkt. | He threw away the chance.
+e: Sie verschenkt ihre alten Bücher. | She's giving away her old books.
+@ mund
+u: Masculine noun "mouth"; plural Münder. "Den Mund halten" = to keep quiet; "nicht auf den Mund gefallen sein" = to never be lost for words.
+e: Halt den Mund! | Shut up!
+e: Sie ist nicht auf den Mund gefallen. | She's never lost for words.
+@ muendlich
+u: Adjective/adverb "oral(ly), verbal(ly)".
+e: Wir haben uns mündlich geeinigt. | We came to a verbal agreement.
+e: Morgen habe ich eine mündliche Prüfung. | I have an oral exam tomorrow.
+@ muendung
+u: Feminine noun "mouth (of a river), estuary; muzzle (gun)".
+e: An der Mündung ist der Fluss sehr breit. | The river is very wide at its mouth.
+e: Die Mündung der Waffe zeigte auf ihn. | The muzzle of the gun was pointing at him.
+@ muenden
+u: Regular verb "to flow into (in + accusative); to lead to, to end in".
+e: Die Straße mündet in einen Platz. | The street opens onto a square.
+e: Der Streit mündete in eine Schlägerei. | The argument ended in a fight.
+@ vormund
+u: Masculine noun "guardian (legal)".
+e: Nach dem Tod der Eltern bekam das Kind einen Vormund. | After the parents' death the child was given a guardian.
+e: Ich brauche keinen Vormund! | I don't need a nanny!
+@ blut
+u: Neuter noun "blood". "Blut spenden" = to give blood; "Ruhig Blut!" = keep calm!
+e: Ich spende regelmäßig Blut. | I give blood regularly.
+e: Nur ruhig Blut! | Keep your cool!
+@ bluten
+u: Regular verb "to bleed".
+e: Die Wunde blutet stark. | The wound is bleeding heavily.
+e: Mir blutet das Herz. | My heart bleeds.
+@ blutig
+u: Adjective "bloody; rare (meat)". "Ein blutiger Anfänger" = an absolute beginner.
+e: Ich bin ein blutiger Anfänger. | I'm a complete beginner.
+e: Die Schlacht war sehr blutig. | The battle was very bloody.
+@ blutdruck
+u: Masculine noun "blood pressure".
+e: Die Ärztin misst den Blutdruck. | The doctor takes my blood pressure.
+e: Salz erhöht den Blutdruck. | Salt raises blood pressure.
+@ blutung
+u: Feminine noun "bleeding, haemorrhage; period (menstruation)".
+e: Er hatte eine innere Blutung. | He had internal bleeding.
+e: Der Arzt stoppte die Blutung. | The doctor stopped the bleeding.
+@ spiegel
+u: Masculine noun "mirror; level (e.g. Alkoholspiegel); Der Spiegel = German news magazine".
+e: Er liest jede Woche den Spiegel. | He reads Der Spiegel every week.
+e: Der Spiegel im Bad ist beschlagen. | The bathroom mirror has steamed up.
+@ spiegeln
+u: Regular verb "to reflect, to mirror"; sich spiegeln = to be reflected.
+e: Die Sonne spiegelt sich im Wasser. | The sun is reflected in the water.
+e: Der Boden spiegelt vor Sauberkeit. | The floor is gleaming.
+@ widerspiegeln
+u: Separable verb "to reflect, to mirror"; sich widerspiegeln = to be reflected.
+e: Die Umfrage spiegelt die Meinung der Bürger wider. | The survey reflects citizens' opinions.
+e: Ihre Erfahrung spiegelt sich in ihrer Arbeit wider. | Her experience is reflected in her work.
+@ trinken
+u: Irregular verb (trank, getrunken) "to drink". "Einen trinken gehen" = to go for a drink; "auf jemanden trinken" = to drink to someone.
+e: Lass uns auf das Brautpaar trinken! | Let's drink to the bride and groom!
+e: Gehen wir noch einen trinken? | Shall we go for a drink?
+@ betrunkene
+u: Masculine/feminine noun declined like an adjective "drunk (person)".
+e: Die Polizei nahm den Betrunkenen mit. | The police took the drunk away.
+e: Ein Betrunkener hat den Unfall verursacht. | A drunk caused the accident.
+@ betrunken
+u: Adjective "drunk".
+e: Betrunken Auto zu fahren ist gefährlich. | Drink-driving is dangerous.
+e: Er kam betrunken nach Hause. | He came home drunk.
+@ getraenk
+u: Neuter noun "drink, beverage".
+e: Was für Getränke haben Sie? | What drinks do you have?
+e: Getränke sind im Preis inbegriffen. | Drinks are included in the price.
+@ ertrinken
+u: Inseparable irregular verb with sein "to drown".
+e: Jedes Jahr ertrinken Menschen in Seen. | People drown in lakes every year.
+e: Ich ertrinke in Arbeit. | I'm drowning in work.
+@ austrinken
+u: Separable irregular verb "to drink up, to finish (a drink)".
+e: Er hat die ganze Flasche ausgetrunken. | He drank the whole bottle.
+e: Trinken wir aus und gehen! | Let's finish our drinks and go!
+@ traenke
+u: Feminine noun "watering place, drinking trough (for animals)".
+e: Der Bauer bringt die Pferde zur Tränke. | The farmer takes the horses to the trough.
+e: An der Tränke treffen sich die Tiere. | The animals meet at the watering hole.
+@ schuh
+u: Masculine noun "shoe". "Jemandem etwas in die Schuhe schieben" = to pin the blame on someone.
+e: Er will mir die Schuld in die Schuhe schieben. | He wants to pin the blame on me.
+e: Zieh die Schuhe aus! | Take your shoes off!
+@ hausschuh
+u: Masculine noun "slipper".
+e: Bei uns trägt man Hausschuhe. | We wear slippers in our house.
+e: Die Gäste bekommen Hausschuhe. | Guests are given slippers.
+@ hof
+u: Masculine noun "courtyard, yard; farm; (royal) court".
+e: Er wohnt auf einem Hof auf dem Land. | He lives on a farm in the countryside.
+e: Am Hof des Königs gab es viele Feste. | There were many feasts at the king's court.
+@ hoeflich
+u: Adjective/adverb "polite(ly), courteous".
+e: Er hat höflich gefragt. | He asked politely.
+e: Sie ist immer sehr höflich zu Gästen. | She's always very polite to guests.
+@ hoeflichkeit
+u: Feminine noun "politeness, courtesy".
+e: Aus Höflichkeit sagte er nichts. | He said nothing out of politeness.
+e: Pünktlichkeit ist die Höflichkeit der Könige. | Punctuality is the politeness of kings.
+@ unhoeflich
+u: Adjective "impolite, rude".
+e: Es ist unhöflich, mit vollem Mund zu sprechen. | It's rude to talk with your mouth full.
+e: Er hat unhöflich geantwortet. | He answered rudely.
+@ park
+u: Masculine noun "park".
+e: Im Park gibt es einen Spielplatz. | There's a playground in the park.
+e: Sie joggt jeden Morgen im Park. | She jogs in the park every morning.
+@ parken
+u: Regular verb "to park".
+e: Wo hast du geparkt? | Where did you park?
+e: Parken verboten! | No parking!
+@ parkhaus
+u: Neuter noun "multi-storey car park, parking garage".
+e: Das Parkhaus ist voll. | The car park is full.
+e: Im Parkhaus kostet es zwei Euro pro Stunde. | It's two euros an hour in the car park.
+@ stadtpark
+u: Masculine noun "municipal park, city park".
+e: Der Stadtpark ist im Sommer voller Menschen. | The city park is full of people in summer.
+e: Wir treffen uns am Eingang zum Stadtpark. | We'll meet at the entrance to the park.
+@ freizeitpark
+u: Masculine noun "theme park, amusement park".
+e: Der Freizeitpark hat eine neue Achterbahn. | The theme park has a new roller coaster.
+e: Im Freizeitpark war es sehr voll. | The theme park was very crowded.
+@ windpark
+u: Masculine noun "wind farm".
+e: Der Windpark liefert Strom für 50.000 Haushalte. | The wind farm supplies power for 50,000 homes.
+e: Die Anwohner protestieren gegen den Windpark. | Residents are protesting against the wind farm.
+@ parkett
+u: Neuter noun "parquet (floor); stalls (theatre); trading floor".
+e: Wir sitzen im Parkett, Reihe fünf. | We're sitting in the stalls, row five.
+e: Auf dem internationalen Parkett ist er unsicher. | He's unsure of himself on the international stage.
+@ feuer
+u: Neuter noun "fire; light (for a cigarette)". "Hast du Feuer?" = have you got a light?; "Feuer und Flamme sein" = to be very enthusiastic.
+e: Haben Sie Feuer? | Have you got a light?
+e: Sie war sofort Feuer und Flamme. | She was immediately enthusiastic.
+@ feuerwehr
+u: Feminine noun "fire brigade, fire department".
+e: Die Feuerwehr war schnell vor Ort. | The fire brigade was quickly on the scene.
+e: Er ist bei der freiwilligen Feuerwehr. | He's in the volunteer fire brigade.
+@ feuern
+u: Regular verb "to fire (a gun; also from a job, colloquial); to heat (with)".
+e: Die Soldaten feuerten in die Luft. | The soldiers fired into the air.
+e: Wir feuern mit Holz. | We heat with wood.
+@ lagerfeuer
+u: Masculine noun "campfire".
+e: Am Lagerfeuer singen wir Lieder. | We sing songs around the campfire.
+e: Das Lagerfeuer brennt bis spät in die Nacht. | The campfire burns till late at night.
+@ feuerzeug
+u: Neuter noun "(cigarette) lighter".
+e: Mein Feuerzeug ist leer. | My lighter is empty.
+e: Feuerzeuge darf man nicht ins Fluggepäck tun. | Lighters aren't allowed in checked luggage.
+@ meer
+u: Neuter noun "sea, ocean". "Ans Meer fahren" = to go to the seaside; "am Meer" = by the sea.
+e: Wir fahren im Sommer ans Meer. | We're going to the seaside in summer.
+e: Das Haus liegt direkt am Meer. | The house is right by the sea.
+@ meeresspiegel
+u: Masculine noun "sea level". "Über dem Meeresspiegel" = above sea level.
+e: Der Ort liegt 500 Meter über dem Meeresspiegel. | The village is 500 metres above sea level.
+e: Der steigende Meeresspiegel bedroht Inseln. | Rising sea levels threaten islands.
+@ wetter
+u: Neuter noun "weather". "Bei schönem Wetter" = when the weather's nice.
+e: Bei schönem Wetter grillen wir. | We'll have a barbecue if the weather's nice.
+e: Das Wetter schlägt um. | The weather is changing.
+@ unwetter
+u: Neuter noun "storm, severe weather".
+e: Das Unwetter richtete große Schäden an. | The storm caused extensive damage.
+e: Für heute Nacht gibt es eine Unwetterwarnung. | There's a severe weather warning for tonight.
+@ wetterbericht
+u: Masculine noun "weather forecast, weather report".
+e: Hast du den Wetterbericht gehört? | Did you hear the weather forecast?
+e: Der Wetterbericht hat sich geirrt. | The weather forecast was wrong.
+@ temperatur
+u: Feminine noun "temperature". "Temperatur haben" = to have a (slight) fever.
+e: Das Kind hat erhöhte Temperatur. | The child has a slight temperature.
+e: Die Temperaturen steigen auf 35 Grad. | Temperatures are rising to 35 degrees.
+@ katze
+u: Feminine noun "cat". "Die Katze im Sack kaufen" = to buy a pig in a poke; "für die Katz" = for nothing.
+e: Die ganze Arbeit war für die Katz. | All that work was for nothing.
+e: Kauf nicht die Katze im Sack! | Don't buy a pig in a poke!
+@ kaetzchen
+u: Neuter noun "kitten".
+e: Unsere Katze hat vier Kätzchen bekommen. | Our cat has had four kittens.
+e: Wir suchen ein Zuhause für das Kätzchen. | We're looking for a home for the kitten.
+@ kater
+u: Masculine noun "tomcat; hangover".
+e: Unser Kater heißt Felix. | Our tomcat is called Felix.
+e: Nach der Party hatte er einen fürchterlichen Kater. | After the party he had a terrible hangover.
+@ experte
+u: Masculine n-noun "expert" (den Experten).
+e: Experten warnen vor einer Krise. | Experts warn of a crisis.
+e: Er ist ein Experte für alte Autos. | He's an expert on old cars.
+@ expertin
+u: Feminine noun "(female) expert".
+e: Die Expertin rät zur Vorsicht. | The expert advises caution.
+e: Sie ist eine anerkannte Expertin auf dem Gebiet. | She's a recognised expert in the field.
+@ expertise
+u: Feminine noun "expertise; expert report".
+e: Sie bringt viel Expertise mit. | She brings a lot of expertise.
+e: Die Firma hat eine Expertise eingeholt. | The company obtained an expert report.
+@ steuer
+u: Feminine noun "tax". "Steuern zahlen" = to pay taxes.
+e: Auf Zigaretten gibt es hohe Steuern. | There are high taxes on cigarettes.
+e: Die Regierung will die Steuern senken. | The government wants to cut taxes.
+@ steuer-noun
+u: Neuter noun "steering wheel, helm". "Am Steuer" = at the wheel.
+e: Sie hat das Steuer fest im Griff. | She has a firm grip on the wheel.
+e: Er ist am Steuer eingeschlafen. | He fell asleep at the wheel.
+@ steuern
+u: Regular verb "to steer, to control, to drive; to head (for)".
+e: Die Heizung wird per App gesteuert. | The heating is controlled by an app.
+e: Das Land steuert auf eine Krise zu. | The country is heading for a crisis.
+@ steuerung
+u: Feminine noun "control, steering; controls".
+e: Die Steuerung des Spiels ist einfach. | The game's controls are simple.
+e: Er verlor die Steuerung über das Auto. | He lost control of the car.
+@ steuerlich
+u: Adjective/adverb "tax, fiscal, for tax purposes".
+e: Spenden kann man steuerlich absetzen. | Donations are tax-deductible.
+e: Das ist steuerlich nicht erlaubt. | That's not allowed for tax purposes.
+@ besteuerung
+u: Feminine noun "taxation".
+e: Die Besteuerung von Benzin ist hoch. | Petrol is heavily taxed.
+e: Wir brauchen eine gerechtere Besteuerung. | We need fairer taxation.
+@ steuerberater
+u: Masculine noun "tax adviser, tax consultant" (feminine Steuerberaterin).
+e: Mein Steuerberater hilft mir bei der Erklärung. | My tax adviser helps me with my return.
+e: Ein Steuerberater kostet Geld, spart aber auch welches. | A tax adviser costs money but also saves you some.
+@ steuergeld
+u: Neuter noun "taxpayers' money" (usually plural: Steuergelder).
+e: Mit Steuergeldern wurde die Bank gerettet. | The bank was saved with taxpayers' money.
+e: Steuergeld muss sinnvoll ausgegeben werden. | Taxpayers' money must be spent sensibly.
+@ angeblich
+u: Adjective/adverb "allegedly, supposedly, reportedly".
+e: Der angebliche Zeuge war gar nicht da. | The supposed witness wasn't even there.
+e: Angeblich hat er im Lotto gewonnen. | He's supposed to have won the lottery.
+@ angeboren
+u: Adjective "innate, congenital, inborn".
+e: Er hat einen angeborenen Herzfehler. | He has a congenital heart defect.
+e: Ist Talent angeboren? | Is talent innate?
+@ senden
+u: Verb "to send" (sandte/gesandt, or regular sendete/gesendet); "to broadcast" (always regular).
+e: Sie sandte ihm einen Brief. | She sent him a letter.
+e: Der Sender sendet rund um die Uhr. | The station broadcasts around the clock.
+@ sendung
+u: Feminine noun "programme, broadcast, show; consignment, shipment".
+e: Die Sendung ist auf dem Weg zu Ihnen. | The shipment is on its way to you.
+e: Meine Lieblingssendung kommt heute Abend. | My favourite programme is on tonight.
+@ sender
+u: Masculine noun "(TV/radio) station, channel; transmitter".
+e: Der Sender zeigt nur Nachrichten. | The channel only shows news.
+e: Welchen Sender hörst du im Auto? | Which station do you listen to in the car?
+@ versenden
+u: Inseparable verb "to send (out), to dispatch, to ship".
+e: Wir versenden weltweit. | We ship worldwide.
+e: Die Einladungen wurden per Post versendet. | The invitations were sent by post.
+@ absender
+u: Masculine noun "sender; return address".
+e: Schreib den Absender auf den Umschlag. | Put the return address on the envelope.
+e: Die Mail kam von einem unbekannten Absender. | The email came from an unknown sender.
+@ gesandte
+u: Masculine/feminine noun declined like an adjective "envoy, emissary".
+e: Ein Gesandter des Papstes besuchte das Land. | An envoy of the Pope visited the country.
+e: Die Gesandten verhandelten über den Frieden. | The envoys negotiated peace.
+@ existieren
+u: Regular verb "to exist; to subsist, to live (on)".
+e: Die Firma existiert seit 100 Jahren. | The company has existed for 100 years.
+e: Von dem Gehalt kann man kaum existieren. | You can barely live on that salary.
+@ existenz
+u: Feminine noun "existence; livelihood".
+e: Die Krise bedroht ihre Existenz. | The crisis threatens their livelihood.
+e: Er glaubt an die Existenz von Außerirdischen. | He believes in the existence of aliens.
+@ begeistert
+u: Adjective/participle "enthusiastic, thrilled (von = about)".
+e: Die Kinder sind begeistert vom Zoo. | The children are thrilled with the zoo.
+e: Er ist ein begeisterter Fußballfan. | He's an enthusiastic football fan.
+@ begeistern
+u: Inseparable verb "to inspire, to fill with enthusiasm"; "sich begeistern für" = to be enthusiastic about.
+e: Er kann sich für alles begeistern. | He gets excited about everything.
+e: Die Show begeisterte das Publikum. | The show thrilled the audience.
+@ begeisterung
+u: Feminine noun "enthusiasm, excitement".
+e: Mit Begeisterung erzählte sie von der Reise. | She talked about the trip with enthusiasm.
+e: Seine Begeisterung hielt nicht lange. | His enthusiasm didn't last long.
+@ geist
+u: Masculine noun "mind, intellect, spirit; ghost". "Den Geist aufgeben" = to give up the ghost, to pack up (machine).
+e: Mein Laptop hat den Geist aufgegeben. | My laptop has packed up.
+e: Im Schloss soll es einen Geist geben. | The castle is said to be haunted.
+@ zeitgeist
+u: Masculine noun "spirit of the times, zeitgeist".
+e: Die Mode spiegelt den Zeitgeist. | Fashion reflects the spirit of the times.
+e: Die Musik der 60er traf den Zeitgeist. | The music of the 60s captured the zeitgeist.
+@ geistliche
+u: Masculine/feminine noun declined like an adjective "clergyman, cleric, priest".
+e: Ein Geistlicher hielt die Trauerrede. | A clergyman gave the eulogy.
+e: Die Geistlichen der Stadt trafen sich. | The town's clergy met.
+@ geistig
+u: Adjective/adverb "mental(ly), intellectual(ly), spiritual".
+e: Sie ist geistig behindert. | She has a learning disability.
+e: Rätsel halten geistig fit. | Puzzles keep you mentally fit.
+@ geistlich
+u: Adjective "spiritual, religious, clerical".
+e: Der Chor singt geistliche Musik. | The choir sings sacred music.
+e: Er sucht geistlichen Beistand. | He's seeking spiritual support.
+@ verdammen
+u: Inseparable verb "to condemn, to damn".
+e: Die Welt verdammte den Angriff. | The world condemned the attack.
+e: Er war zum Scheitern verdammt. | He was doomed to failure.
+@ verdammt
+u: Adjective/adverb/interjection (colloquial) "damn(ed), damned; really, extremely".
+e: Das ist verdammt schwer. | That's damn hard.
+e: Verdammt noch mal! | Damn it!
+@ traeumen
+u: Regular verb "to dream (von = of/about)". "Das hätte ich mir nicht träumen lassen" = I'd never have dreamed it.
+e: Er träumt von einer Weltreise. | He dreams of a round-the-world trip.
+e: Träum weiter! | Dream on!
+@ traum
+u: Masculine noun "dream"; plural Träume.
+e: Nicht im Traum würde ich das tun! | I wouldn't dream of doing that!
+e: Ihr Traum ist wahr geworden. | Her dream came true.
+@ traumhaft
+u: Adjective/adverb "dreamlike, fabulous, wonderful".
+e: Das Wetter war traumhaft. | The weather was fabulous.
+e: Sie haben eine traumhafte Aussicht. | They have a wonderful view.
+@ albtraum
+u: Masculine noun "nightmare" (also Alptraum).
+e: Die Reise war ein einziger Albtraum. | The trip was a complete nightmare.
+e: Das Kind wachte nach einem Albtraum auf. | The child woke up after a nightmare.
+@ seele
+u: Feminine noun "soul; heart". "Mit Leib und Seele" = heart and soul; "aus tiefster Seele" = from the bottom of one's heart.
+e: Sie ist mit Leib und Seele Lehrerin. | She's a teacher heart and soul.
+e: Du sprichst mir aus der Seele. | You've taken the words out of my mouth.
+@ seelisch
+u: Adjective/adverb "mental(ly), emotional(ly), psychological(ly)".
+e: Seelische Gesundheit ist genauso wichtig. | Mental health is just as important.
+e: Sie ist seelisch am Ende. | She's at the end of her tether.
+@ lachen
+u: Regular verb "to laugh (über + accusative = at/about)". "Dass ich nicht lache!" = don't make me laugh!
+e: Worüber lachst du? | What are you laughing at?
+e: Dass ich nicht lache! | Don't make me laugh!
+@ lachen-noun
+u: Neuter noun "laugh, laughter".
+e: Mir ist das Lachen vergangen. | I'm not laughing any more.
+e: Lachen ist die beste Medizin. | Laughter is the best medicine.
+@ laecheln
+u: Regular verb "to smile (über + accusative = at)".
+e: Bitte lächeln! | Smile, please!
+e: Sie lächelte mich freundlich an. | She smiled at me in a friendly way.
+@ laecheln-noun
+u: Neuter noun "smile".
+e: Mit einem Lächeln geht alles leichter. | Everything's easier with a smile.
+e: Sie begrüßte uns mit einem Lächeln. | She greeted us with a smile.
+@ laecherlich
+u: Adjective/adverb "ridiculous, ludicrous"; "sich lächerlich machen" = to make a fool of oneself.
+e: Mach dich nicht lächerlich! | Don't make a fool of yourself!
+e: Der Preis ist lächerlich niedrig. | The price is ridiculously low.
+@ auslachen
+u: Separable verb "to laugh at, to make fun of (someone)".
+e: Lach mich nicht aus! | Don't laugh at me!
+e: Er wurde in der Schule ausgelacht. | He was laughed at in school.
+@ gelaechter
+u: Neuter noun "laughter".
+e: Der Witz sorgte für großes Gelächter. | The joke caused a lot of laughter.
+e: Im Saal brach Gelächter aus. | Laughter broke out in the hall.
+@ charakter
+u: Masculine noun "character, nature"; plural Charaktere (stress shifts: CharakTEre).
+e: Sie hat einen guten Charakter. | She has a good character.
+e: Das Treffen hatte informellen Charakter. | The meeting was informal in nature.
+@ charakteristisch
+u: Adjective "characteristic, typical (für = of)".
+e: Der Geruch ist charakteristisch für diese Pflanze. | The smell is characteristic of this plant.
+e: Sein Lachen ist sehr charakteristisch. | His laugh is very distinctive.
+@ charakterisieren
+u: Regular verb "to characterise, to describe".
+e: Die Stadt ist durch alte Häuser charakterisiert. | The town is characterised by old houses.
+e: Der Autor charakterisiert die Figuren genau. | The author describes the characters precisely.
+@ loeschen
+u: Regular verb "to extinguish, to put out; to delete, to erase; to quench (thirst)".
+e: Die Feuerwehr hat den Brand gelöscht. | The fire brigade put out the fire.
+e: Bier löscht den Durst. | Beer quenches your thirst.
+@ erloeschen
+u: Inseparable irregular verb with sein (erlosch, erloschen; erlischt) "to go out (fire, light); to expire, to lapse".
+e: Die Lichter erloschen. | The lights went out.
+e: Die Garantie ist erloschen. | The warranty has expired.
+@ ausloeschen
+u: Separable verb "to extinguish, to put out; to wipe out, to obliterate".
+e: Sie löschte die Kerzen aus. | She put out the candles.
+e: Die Krankheit hat ganze Dörfer ausgelöscht. | The disease wiped out entire villages.
+@ verzichten
+u: Inseparable verb "verzichten auf" + accusative = to do without, to give up, to forgo, to waive.
+e: Auf Fleisch kann ich gut verzichten. | I can easily do without meat.
+e: Er verzichtete auf sein Erbe. | He renounced his inheritance.
+@ verzicht
+u: Masculine noun "renunciation, giving up, abstention (auf + accusative)".
+e: Der Verzicht auf Alkohol tut ihm gut. | Giving up alcohol is doing him good.
+e: Klimaschutz bedeutet auch Verzicht. | Climate protection also means doing without.
+@ unverzichtbar
+u: Adjective "indispensable, essential".
+e: Sie ist für das Team unverzichtbar. | She's indispensable to the team.
+e: Ein Wörterbuch ist unverzichtbar. | A dictionary is essential.
+@ klappen
+u: Regular verb "to work (out), to go well (colloquial); to fold, to flip (up/down)".
+e: Das hat super geklappt! | That worked out great!
+e: Klapp den Sitz nach oben. | Fold the seat up.
+@ klappe
+u: Feminine noun "flap, lid, valve; (colloquial) trap, gob". "Halt die Klappe!" = shut up!
+e: Er hat eine große Klappe. | He's got a big mouth.
+e: Die Klappe am Briefkasten klemmt. | The flap on the letterbox is stuck.
+@ schiessen
+u: Irregular verb (schoss, geschossen) "to shoot, to fire; to kick (ball); to shoot up (sein)".
+e: Die Preise schießen in die Höhe. | Prices are shooting up.
+e: Er hat auf die Polizei geschossen. | He shot at the police.
+@ schuss
+u: Masculine noun "shot; dash, drop (of liquid)". "In Schuss sein" = to be in good shape.
+e: Einen Kaffee mit einem Schuss Milch, bitte. | A coffee with a dash of milk, please.
+e: Das Auto ist gut in Schuss. | The car is in good shape.
+@ ueberschuss
+u: Masculine noun "surplus, excess".
+e: Der Staat hat einen Überschuss im Haushalt. | The state has a budget surplus.
+e: Es gibt einen Überschuss an Energie. | There's a surplus of energy.
+@ zuschuss
+u: Masculine noun "subsidy, grant, allowance".
+e: Für das E-Auto gibt es einen Zuschuss. | There's a subsidy for the e-car.
+e: Die Firma zahlt einen Zuschuss zum Essen. | The company pays a meal allowance.
+@ untersuchungsausschuss
+u: Masculine noun "committee of inquiry, investigative committee".
+e: Der Minister muss vor dem Untersuchungsausschuss aussagen. | The minister has to testify before the committee of inquiry.
+e: Ein Untersuchungsausschuss soll den Skandal aufklären. | A committee of inquiry is to clear up the scandal.
+@ erschiessen
+u: Inseparable irregular verb "to shoot dead"; "erschossen sein" (colloquial) = to be shattered.
+e: Nach dem Marathon war ich total erschossen. | After the marathon I was completely shattered.
+e: Der Bär wurde erschossen. | The bear was shot dead.
+@ schiesserei
+u: Feminine noun "shoot-out, shooting".
+e: Bei der Schießerei starben zwei Menschen. | Two people died in the shooting.
+e: Es kam zu einer Schießerei mit der Polizei. | There was a shoot-out with the police.
+@ beschiessen
+u: Inseparable irregular verb "to shoot at, to fire on, to bombard, to shell".
+e: Das Schiff wurde von der Küste aus beschossen. | The ship was fired on from the coast.
+e: Rebellen beschießen die Hauptstadt. | Rebels are shelling the capital.
+@ geschoss
+u: Neuter noun "floor, storey; projectile, bullet".
+e: Die Wohnung liegt im dritten Geschoss. | The flat is on the third floor.
+e: Ein Geschoss traf das Gebäude. | A projectile hit the building.
+@ erdgeschoss
+u: Neuter noun "ground floor (UK), first floor (US)" (abbreviation EG).
+e: Wir wohnen im Erdgeschoss. | We live on the ground floor.
+e: Im Erdgeschoss ist eine Bäckerei. | There's a bakery on the ground floor.
+@ beschliessen
+u: Inseparable irregular verb "to decide, to resolve; to pass (a law); to conclude, to end".
+e: Wir haben beschlossen umzuziehen. | We've decided to move.
+e: Ein Feuerwerk beschloss das Fest. | A firework display ended the festival.
+@ ausschuss
+u: Masculine noun "committee; rejects, waste (production)".
+e: Sie sitzt im Ausschuss für Bildung. | She sits on the education committee.
+e: Ein Teil der Produktion ist Ausschuss. | Part of the production is rejects.
+@ tuerkei
+u: Feminine noun "Turkey" (always with article: die Türkei, in der Türkei, in die Türkei).
+e: In der Türkei ist es im Sommer heiß. | It's hot in Turkey in summer.
+e: Viele Deutsche fliegen in die Türkei. | Many Germans fly to Turkey.
+@ tuerkisch
+u: Adjective "Turkish"; Türkisch = the Turkish language.
+e: Sie spricht Türkisch und Deutsch. | She speaks Turkish and German.
+e: Um die Ecke ist ein türkischer Supermarkt. | There's a Turkish supermarket round the corner.
+@ tuerke
+u: Masculine n-noun "Turk"; colloquially "Turkish shop/restaurant" ("zum Türken gehen").
+e: Viele Türken leben in Berlin. | Many Turkish people live in Berlin.
+e: Ich hole Gemüse beim Türken. | I get vegetables from the Turkish shop.
+@ general
+u: Masculine noun "general (military)"; plural Generäle.
+e: Der General wurde entlassen. | The general was dismissed.
+e: Die Generäle planen den Angriff. | The generals are planning the attack.
+@ generalsekretaer
+u: Masculine noun "general secretary, secretary-general".
+e: Der Generalsekretär der Partei organisiert den Wahlkampf. | The party's general secretary organises the campaign.
+e: Sie wurde zur Generalsekretärin gewählt. | She was elected secretary-general.
+@ generalversammlung
+u: Feminine noun "general assembly; general meeting (company)".
+e: Die UN-Generalversammlung tagt in New York. | The UN General Assembly meets in New York.
+e: Auf der Generalversammlung wird ein neuer Vorstand gewählt. | A new board is elected at the general meeting.
+@ generell
+u: Adjective/adverb "general(ly), in general".
+e: Generell ist das eine gute Idee. | In general that's a good idea.
+e: Rauchen ist hier generell verboten. | Smoking is generally forbidden here.
+@ armee
+u: Feminine noun "army"; plural Armeen.
+e: Die Armee wurde zur Hilfe gerufen. | The army was called in to help.
+e: Er ist mit 18 zur Armee gegangen. | He joined the army at 18.
+@ demokratie
+u: Feminine noun "democracy".
+e: In einer Demokratie gibt es freie Wahlen. | In a democracy there are free elections.
+e: Pressefreiheit ist wichtig für die Demokratie. | Press freedom is important for democracy.
+@ demokratisch
+u: Adjective/adverb "democratic(ally)".
+e: Die Entscheidung wurde demokratisch getroffen. | The decision was made democratically.
+e: Das Land hat eine demokratische Verfassung. | The country has a democratic constitution.
+@ sozialdemokratie
+u: Feminine noun "social democracy".
+e: Die Sozialdemokratie steckt in einer Krise. | Social democracy is in crisis.
+e: Er ist ein Anhänger der Sozialdemokratie. | He's a supporter of social democracy.
+@ demokrat
+u: Masculine n-noun "democrat" (feminine Demokratin).
+e: Alle Demokraten müssen zusammenhalten. | All democrats must stick together.
+e: Die Demokraten haben die Wahl gewonnen. | The Democrats won the election.
+@ drohen
+u: Regular verb "to threaten (dative person, mit = with); to be imminent".
+e: Es droht ein Gewitter. | A thunderstorm is looming.
+e: Er drohte ihr mit der Polizei. | He threatened her with the police.
+@ drohung
+u: Feminine noun "threat".
+e: Sie hat Drohungen per Mail bekommen. | She received threats by email.
+e: Das war keine leere Drohung. | That was no empty threat.
+@ bedrohen
+u: Inseparable verb "to threaten, to endanger (accusative)".
+e: Er bedrohte den Kassierer mit einem Messer. | He threatened the cashier with a knife.
+e: Der Klimawandel bedroht viele Inseln. | Climate change threatens many islands.
+@ bedrohung
+u: Feminine noun "threat, menace".
+e: Die Bedrohung durch Hacker wächst. | The threat from hackers is growing.
+e: Er sieht in ihr eine Bedrohung. | He sees her as a threat.
+@ bedrohlich
+u: Adjective/adverb "threatening, menacing, alarming".
+e: Die Wolken sehen bedrohlich aus. | The clouds look threatening.
+e: Das Wasser stieg bedrohlich. | The water rose alarmingly.
+@ extrem
+u: Adjective/adverb "extreme(ly)".
+e: Er ist extrem ehrgeizig. | He's extremely ambitious.
+e: Bei extremer Hitze bleibt man im Haus. | In extreme heat you stay indoors.
+@ extremismus
+u: Masculine noun "extremism".
+e: Der Staat geht gegen Extremismus vor. | The state is taking action against extremism.
+e: Linker und rechter Extremismus sind gefährlich. | Left-wing and right-wing extremism are dangerous.
+@ extremist
+u: Masculine n-noun "extremist".
+e: Die Extremisten planten einen Anschlag. | The extremists were planning an attack.
+e: Er wurde als Extremist eingestuft. | He was classified as an extremist.
+@ rechtsextremismus
+u: Masculine noun "right-wing extremism".
+e: Der Verfassungsschutz warnt vor Rechtsextremismus. | Domestic intelligence warns of right-wing extremism.
+e: Viele demonstrieren gegen Rechtsextremismus. | Many people demonstrate against right-wing extremism.
+@ literatur
+u: Feminine noun "literature; reading list, references".
+e: Goethe ist der bekannteste Name der deutschen Literatur. | Goethe is the best-known name in German literature.
+e: Die Literatur steht am Ende der Arbeit. | The references are at the end of the paper.
+@ literarisch
+u: Adjective/adverb "literary".
+e: Sie ist literarisch sehr gebildet. | She's very well read.
+e: Der Roman hat großen literarischen Wert. | The novel has great literary value.
+@ jude
+u: Masculine n-noun "Jew" (feminine Jüdin).
+e: Viele Juden flohen vor den Nazis. | Many Jews fled from the Nazis.
+e: In der Stadt lebt eine große Gemeinde von Juden. | A large Jewish community lives in the city.
+@ juedisch
+u: Adjective "Jewish".
+e: Das jüdische Museum in Berlin ist bekannt. | The Jewish Museum in Berlin is well known.
+e: Sie kommt aus einer jüdischen Familie. | She comes from a Jewish family.
+@ judentum
+u: Neuter noun "Judaism; Jewry".
+e: Das Judentum ist eine der ältesten Religionen. | Judaism is one of the oldest religions.
+e: Die Ausstellung zeigt 1.700 Jahre Judentum in Deutschland. | The exhibition shows 1,700 years of Jewish life in Germany.
+@ theater
+u: Neuter noun "theatre; fuss, carry-on (colloquial)". "Theater machen" = to make a fuss.
+e: Mach nicht so ein Theater! | Don't make such a fuss!
+e: Das Theater zeigt heute „Faust“. | The theatre is showing "Faust" today.
+@ theatralisch
+u: Adjective/adverb "theatrical(ly), melodramatic".
+e: Sie seufzte theatralisch. | She sighed theatrically.
+e: Seine Reaktion war übertrieben theatralisch. | His reaction was over-the-top theatrical.
+@ roman
+u: Masculine noun "novel". (False friend: not "Roman" — that's römisch / Römer.)
+e: Der Roman wurde verfilmt. | The novel was made into a film.
+e: Sie schreibt an ihrem ersten Roman. | She's writing her first novel.
+@ romantisch
+u: Adjective/adverb "romantic(ally)".
+e: Wir hatten ein romantisches Wochenende. | We had a romantic weekend.
+e: Das Dorf liegt romantisch am Fluss. | The village is picturesquely situated by the river.
+@ romantik
+u: Feminine noun "romance, romanticism; Romanticism (art period)".
+e: Die Romantik war eine Epoche um 1800. | Romanticism was an era around 1800.
+e: Kerzenlicht sorgt für Romantik. | Candlelight creates romance.
+@ romanze
+u: Feminine noun "romance (love affair; also musical piece)".
+e: Die Romanze dauerte nur einen Sommer. | The romance lasted only one summer.
+e: Aus der Romanze wurde eine Ehe. | The romance turned into a marriage.
+@ romanisch
+u: Adjective "Romance (languages); Romanesque (architecture)".
+e: Der Dom ist romanisch. | The cathedral is Romanesque.
+e: Französisch und Italienisch sind romanische Sprachen. | French and Italian are Romance languages.
+@ liga
+u: Feminine noun "league"; plural Ligen.
+e: Der Verein ist in die zweite Liga abgestiegen. | The club has been relegated to the second division.
+e: Sie spielt in einer anderen Liga. | She's in a different league.
+@ landesliga
+u: Feminine noun "regional league (amateur sport)".
+e: Der Dorfverein spielt in der Landesliga. | The village club plays in the regional league.
+e: In der Landesliga gibt es viele Derbys. | There are lots of derbies in the regional league.
+@ leer
+u: Adjective "empty; blank; flat (battery)". "Leer ausgehen" = to come away empty-handed.
+e: Mein Akku ist leer. | My battery is flat.
+e: Bei der Verlosung ging ich leer aus. | I came away empty-handed in the raffle.
+@ leere
+u: Feminine noun "emptiness, void".
+e: Nach dem Tod ihres Mannes fühlte sie eine große Leere. | After her husband's death she felt a great emptiness.
+e: Er starrte ins Leere. | He stared into space.
+@ leeren
+u: Regular verb "to empty"; sich leeren = to empty.
+e: Langsam leert sich der Saal. | The hall is slowly emptying.
+e: Er leerte das Glas in einem Zug. | He emptied the glass in one go.
+@ ausleeren
+u: Separable verb "to empty (out)".
+e: Kannst du den Mülleimer ausleeren? | Can you empty the bin?
+e: Sie leerte den Koffer auf dem Bett aus. | She emptied the suitcase onto the bed.
+@ geil
+u: Adjective (colloquial, slang) "awesome, cool, great"; originally "horny" (still that meaning in some contexts).
+e: Die Party war echt geil! | The party was awesome!
+e: Geil, wir haben gewonnen! | Brilliant, we won!
+@ scharf
+u: Adjective "sharp; spicy, hot; sharp (photo); (colloquial) keen on (auf + accusative)".
+e: Das Messer ist sehr scharf. | The knife is very sharp.
+e: Er ist scharf auf das neue Handy. | He's keen to get the new phone.
+@ schaerfe
+u: Feminine noun "sharpness; spiciness; severity; focus (photo)".
+e: Das Foto hat keine Schärfe. | The photo is out of focus.
+e: Die Schärfe der Kritik überraschte ihn. | The severity of the criticism surprised him.
+@ schaerfen
+u: Regular verb "to sharpen".
+e: Der Kurs schärft das Bewusstsein für Umweltprobleme. | The course raises awareness of environmental problems.
+e: Er schärft seine Sinne. | He's sharpening his senses.
+@ verschaerfen
+u: Inseparable verb "to tighten, to intensify, to aggravate"; sich verschärfen = to worsen, to escalate.
+e: Die Lage hat sich verschärft. | The situation has worsened.
+e: Die Kontrollen an der Grenze wurden verschärft. | Border controls were tightened.
+@ verschaerfung
+u: Feminine noun "tightening, intensification, aggravation".
+e: Die Opposition fordert eine Verschärfung des Gesetzes. | The opposition is calling for a tightening of the law.
+e: Es droht eine Verschärfung des Konflikts. | The conflict threatens to escalate.
+@ entschaerfen
+u: Inseparable verb "to defuse (bomb, situation); to tone down".
+e: Er versuchte, den Streit zu entschärfen. | He tried to defuse the argument.
+e: Der Text wurde entschärft. | The text was toned down.
+@ standard
+u: Masculine noun "standard".
+e: Klimaanlage ist bei dem Auto Standard. | Air conditioning is standard on this car.
+e: Die Schule hat hohe Standards. | The school has high standards.
+@ ecke
+u: Feminine noun "corner; area (colloquial)". "Um die Ecke" = round the corner; "an allen Ecken und Enden" = everywhere.
+e: Aus welcher Ecke Deutschlands kommst du? | Which part of Germany are you from?
+e: Es fehlt an allen Ecken und Enden. | We're short of everything.
+@ eckig
+u: Adjective "square, angular; awkward (movements)".
+e: Er hat ein eckiges Gesicht. | He has an angular face.
+e: Ihre Bewegungen sind etwas eckig. | Her movements are a bit awkward.
+@ osten
+u: Masculine noun "east; the East (also former East Germany)". "Der Nahe Osten" = the Middle East.
+e: Er kommt aus dem Osten Deutschlands. | He's from eastern Germany.
+e: Im Nahen Osten gibt es viele Konflikte. | There are many conflicts in the Middle East.
+@ oestlich
+u: Adjective/adverb "eastern, easterly; east of (+ genitive or von)".
+e: Der Wind kommt aus östlicher Richtung. | The wind is coming from the east.
+e: Polen liegt östlich von Deutschland. | Poland is east of Germany.
+@ nordosten
+u: Masculine noun "north-east".
+e: Der Nordosten Deutschlands ist dünn besiedelt. | Germany's north-east is sparsely populated.
+e: Sie zogen nach Nordosten. | They moved north-east.
+@ suedosten
+u: Masculine noun "south-east".
+e: Im Südosten Europas ist es wärmer. | It's warmer in south-eastern Europe.
+e: Das Gewitter zieht nach Südosten. | The thunderstorm is moving south-east.
+@ ostern
+u: Neuter (usually plural, no article) "Easter". "Zu/An Ostern" = at Easter; "Frohe Ostern!" = Happy Easter!
+e: Frohe Ostern! | Happy Easter!
+e: Über Ostern fahren wir zu den Großeltern. | We're going to our grandparents' over Easter.
+@ westen
+u: Masculine noun "west; the West".
+e: Im Westen ist es noch hell. | It's still light in the west.
+e: Nach dem Krieg ging er in den Westen. | After the war he went to the West.
+@ westlich
+u: Adjective/adverb "western, westerly; west of (+ genitive or von)".
+e: Westlich von Köln liegt Aachen. | Aachen is west of Cologne.
+e: Westliche Länder haben Sanktionen verhängt. | Western countries have imposed sanctions.
+@ suedwesten
+u: Masculine noun "south-west".
+e: Freiburg liegt im Südwesten Deutschlands. | Freiburg is in south-west Germany.
+e: Aus Südwesten zieht ein Tief heran. | A low is approaching from the south-west.
+@ nordwesten
+u: Masculine noun "north-west".
+e: Im Nordwesten ist es oft windig. | It's often windy in the north-west.
+e: Bremen liegt im Nordwesten Deutschlands. | Bremen is in north-west Germany.
+@ flach
+u: Adjective "flat, level; shallow; superficial".
+e: Das Wasser ist hier flach. | The water's shallow here.
+e: Die Witze waren ziemlich flach. | The jokes were pretty lame.
+@ flaeche
+u: Feminine noun "area, surface; space".
+e: Der Wald bedeckt eine große Fläche. | The forest covers a large area.
+e: Die Fläche der Wohnung ist 80 Quadratmeter. | The flat has a floor area of 80 square metres.
+@ oberflaechlich
+u: Adjective/adverb "superficial(ly), shallow".
+e: Die Wunde ist nur oberflächlich. | The wound is only superficial.
+e: Ich habe den Text nur oberflächlich gelesen. | I only read the text superficially.
+@ flaechendeckend
+u: Adjective/adverb "comprehensive, across the board, nationwide".
+e: Es gibt noch kein flächendeckendes schnelles Internet. | There's no nationwide fast internet yet.
+e: Der Mindestlohn gilt flächendeckend. | The minimum wage applies across the board.

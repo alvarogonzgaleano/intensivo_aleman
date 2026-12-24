@@ -1,0 +1,179 @@
+#- Deutscher, Norddeutschland, Ostdeutschland, Süddeutschland, Westdeutschland, gross, ne, of, Sachs, niedersächsisch, Schweiz, Schweizer, Schweden, triggern, Falter, Halter, Allerletzte
+# root=in | theme=Espacio y posición
+im|prep|in the (in dem)|Wir sitzen **im** Wohnzimmer.|We're sitting in the living room.|
+ins|prep|into the (in das)|Wir gehen heute Abend **ins** Kino.|We're going to the cinema tonight.|🎬
+# root=Teil | theme=Números y cantidades
+der Teil|n|part, portion|Der erste **Teil** des Films war besser.|The first part of the film was better.|🧩
+die Teilung|n|division|Die **Teilung** Deutschlands endete 1990.|The division of Germany ended in 1990.|
+unterteilen|v|to subdivide|Das Buch ist in drei Teile **unterteilt**.|The book is divided into three parts.|
+der Beteiligte|n|person involved|Alle **Beteiligten** sind zufrieden.|Everyone involved is satisfied.|
+aufteilen|v|to divide up, to split|Wir **teilen** die Kosten **auf**.|We split the costs.|
+die Teilzeit|n|part-time|Sie arbeitet in **Teilzeit**.|She works part-time.|
+teilen|v|to share; to divide|Wir **teilen** uns eine Pizza.|We're sharing a pizza.|
+die Einteilung|n|division, arrangement|Die **Einteilung** der Gruppen ist fertig.|The division into groups is done.|
+die Pressemitteilung|n|press release|Die Firma hat eine **Pressemitteilung** veröffentlicht.|The company has published a press release.|
+teilweise|adv|partly, in part|Das stimmt nur **teilweise**.|That's only partly true.|
+teils|adv|partly|Das Wetter war **teils** sonnig, teils bewölkt.|The weather was partly sunny, partly cloudy.|
+der Anteil|n|share, proportion|Der **Anteil** der Frauen ist gestiegen.|The proportion of women has risen.|
+beteiligen|v|to involve; (sich) to take part|Alle haben sich an dem Projekt **beteiligt**.|Everyone took part in the project.|
+die Beteiligung|n|participation; stake|Die **Beteiligung** an der Wahl war hoch.|Turnout in the election was high.|
+verteilen|v|to distribute, to hand out|Der Lehrer **verteilt** die Tests.|The teacher hands out the tests.|
+die Verteilung|n|distribution|Die **Verteilung** des Reichtums ist ungleich.|The distribution of wealth is unequal.|
+das Urteil|n|verdict, judgement|Das **Urteil** fällt nächste Woche.|The verdict will be given next week.|
+verurteilen|v|to sentence, to condemn|Er wurde zu drei Jahren Haft **verurteilt**.|He was sentenced to three years in prison.|
+urteilen|v|to judge|Man soll nicht zu schnell **urteilen**.|One shouldn't judge too quickly.|
+die Verurteilung|n|conviction, condemnation|Die **Verurteilung** war gerecht.|The conviction was fair.|
+das Vorurteil|n|prejudice|Wir müssen **Vorurteile** abbauen.|We must break down prejudices.|
+beurteilen|v|to assess, to judge|Das kann ich nicht **beurteilen**.|I can't judge that.|
+die Beurteilung|n|assessment, evaluation|Die **Beurteilung** fiel gut aus.|The assessment was good.|
+die Abteilung|n|department|Sie arbeitet in der **Abteilung** für Marketing.|She works in the marketing department.|
+mitteilen|v|to inform, to notify|Bitte **teilen** Sie uns Ihre Adresse **mit**.|Please let us know your address.|
+übermitteln|v|to transmit, to convey|Die Daten werden verschlüsselt **übermittelt**.|The data is transmitted in encrypted form.|
+die Mitteilung|n|message, notice|Wir haben eine **Mitteilung** von der Bank erhalten.|We received a notice from the bank.|
+erteilen|v|to give, to grant|Der Lehrer **erteilt** Unterricht in Mathe.|The teacher gives maths lessons.|
+der Großteil|n|large part, majority|Der **Großteil** der Gäste kam aus Spanien.|Most of the guests came from Spain.|
+das Ersatzteil|n|spare part|Das **Ersatzteil** muss bestellt werden.|The spare part has to be ordered.|
+das Abteil|n|compartment|Unser **Abteil** ist im dritten Wagen.|Our compartment is in the third carriage.|🚆
+einteilen|v|to divide up, to plan|Ich muss mir die Zeit gut **einteilen**.|I have to plan my time well.|
+# root=fast | theme=Números y cantidades
+fast|adv|almost, nearly|Ich bin **fast** fertig.|I'm almost finished.|
+fasten|v|to fast|Im Ramadan **fasten** viele Muslime.|Many Muslims fast during Ramadan.|
+fest|adj|firm, solid, fixed|Halt das Seil **fest**!|Hold the rope tight!|
+festigen|v|to consolidate, to strengthen|Die Partei will ihre Position **festigen**.|The party wants to strengthen its position.|
+festlegen|v|to set, to fix, to determine|Wir müssen einen Termin **festlegen**.|We have to set a date.|
+die Festung|n|fortress|Die **Festung** liegt auf dem Berg.|The fortress is on the mountain.|🏰
+befestigen|v|to fasten, to attach|Das Regal ist gut **befestigt**.|The shelf is firmly attached.|
+# root=alt | theme=Cualidades y descripciones
+alt|adj|old|Wie **alt** bist du?|How old are you?|👴
+das Alter|n|age; old age|In deinem **Alter** war ich schon verheiratet.|At your age I was already married.|
+älter|adj|older; elderly|Meine **ältere** Schwester wohnt in Paris.|My older sister lives in Paris.|
+die Eltern|n|parents|Meine **Eltern** wohnen in Madrid.|My parents live in Madrid.|👨‍👩‍👧
+der Elternteil|n|parent|Ein **Elternteil** muss unterschreiben.|One parent has to sign.|
+das Mittelalter|n|Middle Ages|Die Burg stammt aus dem **Mittelalter**.|The castle dates from the Middle Ages.|🏰
+mittelalterlich|adj|medieval|Die Stadt hat eine **mittelalterliche** Mauer.|The town has a medieval wall.|
+die Altersgruppe|n|age group|Der Kurs ist für alle **Altersgruppen**.|The course is for all age groups.|
+die Altersvorsorge|n|retirement provision, pension planning|Man sollte früh an die **Altersvorsorge** denken.|You should think about pension planning early.|
+veraltet|adj|outdated, obsolete|Die Software ist **veraltet**.|The software is outdated.|
+das Altenheim|n|old people's home|Mein Opa lebt im **Altenheim**.|My grandad lives in an old people's home.|
+uralt|adj|ancient, very old|Das ist ein **uralter** Witz.|That's an ancient joke.|
+# root=Name | theme=Personas y relaciones
+der Name|n|name|Wie ist Ihr **Name**?|What is your name?|📛
+namens|prep|named, called|Ein Mann **namens** Paul hat angerufen.|A man named Paul called.|
+namentlich|adv|by name|Er wurde **namentlich** genannt.|He was mentioned by name.|
+der Vorname|n|first name|Mein **Vorname** ist Ana.|My first name is Ana.|
+der Nachname|n|surname|Wie schreibt man Ihren **Nachnamen**?|How do you spell your surname?|
+der Spitzname|n|nickname|In der Schule hatte ich einen lustigen **Spitznamen**.|I had a funny nickname at school.|
+nämlich|adv|namely; you see, because|Ich kann nicht kommen, ich bin **nämlich** krank.|I can't come — I'm ill, you see.|
+# root=nennen | theme=Comunicación y lenguaje
+nennen|v|to call, to name|Wir **nennen** unseren Hund Max.|We call our dog Max.|
+benennen|v|to name|Die Straße wurde nach ihr **benannt**.|The street was named after her.|
+umbenennen|v|to rename|Die Firma wurde **umbenannt**.|The company was renamed.|
+ernennen|v|to appoint|Sie wurde zur Ministerin **ernannt**.|She was appointed minister.|
+die Ernennung|n|appointment|Seine **Ernennung** wurde gestern bekannt.|His appointment was announced yesterday.|
+nennenswert|adj|worth mentioning, significant|Es gab keine **nennenswerten** Probleme.|There were no significant problems.|
+die Nennung|n|mention|Ohne **Nennung** von Namen erzählte sie alles.|Without mentioning names she told everything.|
+# root=suchen | theme=Acciones cotidianas
+suchen|v|to look for, to search|Ich **suche** meine Schlüssel.|I'm looking for my keys.|🔍
+aufsuchen|v|to visit, to consult|Sie sollten einen Arzt **aufsuchen**.|You should see a doctor.|
+versuchen|v|to try|Ich **versuche** es noch einmal.|I'll try again.|
+der Versuch|n|attempt; experiment|Das war ein guter **Versuch**.|That was a good attempt.|
+die Versuchung|n|temptation|Ich konnte der **Versuchung** nicht widerstehen.|I couldn't resist the temptation.|
+besuchen|v|to visit; to attend|Am Wochenende **besuchen** wir meine Oma.|At the weekend we're visiting my grandma.|
+der Besuch|n|visit; visitors|Wir bekommen heute **Besuch**.|We're having visitors today.|
+der Besucher|n|visitor|Das Museum hatte viele **Besucher**.|The museum had a lot of visitors.|
+die Suche|n|search|Die **Suche** nach dem Kind war erfolgreich.|The search for the child was successful.|
+aussuchen|v|to choose, to pick out|**Such** dir ein Eis **aus**!|Pick yourself an ice cream!|
+die Suchmaschine|n|search engine|Ich habe es in einer **Suchmaschine** gesucht.|I looked it up in a search engine.|
+ersuchen|v|to request (formal)|Wir **ersuchen** Sie um Antwort.|We request a reply.|
+die Sucht|n|addiction|Rauchen kann zur **Sucht** werden.|Smoking can become an addiction.|
+die Sehnsucht|n|longing|Ich habe **Sehnsucht** nach dir.|I long for you.|
+süchtig|adj|addicted|Er ist **süchtig** nach seinem Handy.|He's addicted to his phone.|
+# root=Person | theme=Personas y relaciones
+die Person|n|person|Der Tisch ist für vier **Personen**.|The table is for four people.|
+persönlich|adj|personal; in person|Ich möchte ihn **persönlich** sprechen.|I'd like to speak to him in person.|
+die Persönlichkeit|n|personality|Sie hat eine starke **Persönlichkeit**.|She has a strong personality.|
+das Personal|n|staff, personnel|Das **Personal** ist sehr freundlich.|The staff are very friendly.|
+personell|adj|staff-related, personnel|Es gibt **personelle** Veränderungen.|There are changes in staff.|
+der Personalausweis|n|identity card|Zeigen Sie bitte Ihren **Personalausweis**.|Please show your identity card.|🪪
+die Privatperson|n|private individual|Er verkauft das Auto als **Privatperson**.|He's selling the car as a private individual.|
+# root=Paar | theme=Personas y relaciones
+das Paar|n|couple; pair|Sie sind ein schönes **Paar**.|They're a lovely couple.|💑
+ein paar|pron|a few, a couple of|Ich habe **ein paar** Freunde eingeladen.|I've invited a few friends.|
+paaren|v|(sich) to mate|Die Vögel **paaren** sich im Frühling.|The birds mate in spring.|
+# root=alter (lat.) | theme=Pensamiento y percepción
+die Alternative|n|alternative|Es gibt keine **Alternative**.|There is no alternative.|
+alternativ|adj|alternative|Er sucht **alternative** Wege.|He's looking for alternative ways.|
+# root=ziehen | theme=Movimiento y viajes
+ziehen|v|to pull; to move (house)|**Zieh** an der Tür, nicht drücken!|Pull the door, don't push!|
+heranziehen|v|to consult, to draw on|Wir müssen einen Experten **heranziehen**.|We need to consult an expert.|
+aufziehen|v|to bring up; to wind up|Sie hat drei Kinder allein **aufgezogen**.|She brought up three children on her own.|
+überziehen|v|to put on; to overdraw|Ich habe mein Konto **überzogen**.|I've overdrawn my account.|
+unterziehen|v|to subject (to)|Er musste sich einer Operation **unterziehen**.|He had to undergo an operation.|
+der Einzug|n|moving in; entry|Der **Einzug** ist am Montag.|Moving in is on Monday.|
+der Zug|n|train; draught; move|Der **Zug** fährt um acht ab.|The train leaves at eight.|🚆
+beziehen|v|to cover (bed); to obtain; (sich auf) to refer to|Ich **beziehe** mich auf Ihre E-Mail.|I'm referring to your email.|
+die Beziehung|n|relationship; connection|Sie haben eine gute **Beziehung**.|They have a good relationship.|
+beziehungsweise|conj|or; respectively|Er kommt am Montag **beziehungsweise** Dienstag.|He's coming on Monday or Tuesday.|
+der Bezug|n|reference; cover|In **Bezug** auf Ihre Frage kann ich sagen...|With reference to your question I can say...|
+einbeziehen|v|to include, to involve|Wir sollten die Kinder **einbeziehen**.|We should involve the children.|
+umziehen|v|to move (house); (sich) to change clothes|Wir **ziehen** nächsten Monat **um**.|We're moving next month.|📦
+der Umzug|n|move (house); parade|Der **Umzug** war anstrengend.|The move was exhausting.|
+einziehen|v|to move in; to collect|Neue Mieter sind **eingezogen**.|New tenants have moved in.|
+ausziehen|v|to move out; to take off (clothes)|**Zieh** die Schuhe **aus**, bitte.|Take your shoes off, please.|
+anziehen|v|to put on (clothes); to attract|**Zieh** dich warm **an**!|Dress warmly!|🧥
+anziehend|adj|attractive|Sie findet ihn sehr **anziehend**.|She finds him very attractive.|
+entziehen|v|to withdraw, to take away|Ihm wurde der Führerschein **entzogen**.|His driving licence was taken away.|
+zurückziehen|v|to withdraw|Er hat sich aus der Politik **zurückgezogen**.|He has withdrawn from politics.|
+abziehen|v|to deduct; to pull off; to withdraw|Die Steuer wird vom Lohn **abgezogen**.|The tax is deducted from wages.|
+der Abzug|n|deduction; withdrawal; trigger|Nach **Abzug** der Kosten bleibt wenig.|After deduction of costs, little remains.|
+erziehen|v|to raise, to educate (children)|Sie hat drei Kinder allein **erzogen**.|She raised three children on her own.|
+die Erziehung|n|upbringing, education|**Erziehung** ist nicht leicht.|Bringing up children isn't easy.|
+der Erzieher|n|nursery teacher, educator|Der **Erzieher** spielt mit den Kindern.|The nursery teacher plays with the children.|
+vorziehen|v|to prefer; to bring forward|Ich **ziehe** Tee **vor**.|I prefer tea.|
+durchziehen|v|to go through with|Wir **ziehen** das jetzt **durch**.|We're going through with it now.|
+der Anzug|n|suit|Er trägt einen dunklen **Anzug**.|He's wearing a dark suit.|🤵
+der Auszug|n|extract; statement; moving out|Ich brauche einen **Auszug** vom Konto.|I need a bank statement.|
+der Aufzug|n|lift, elevator|Nehmen wir den **Aufzug**?|Shall we take the lift?|🛗
+der Vorzug|n|advantage; preference|Das hat viele **Vorzüge**.|That has many advantages.|
+vorzüglich|adj|excellent|Das Essen war **vorzüglich**.|The meal was excellent.|
+bezüglich|prep|regarding|**Bezüglich** Ihrer Frage melde ich mich morgen.|Regarding your question, I'll get back to you tomorrow.|
+der Zügel|n|rein|Sie hält die **Zügel** fest in der Hand.|She holds the reins firmly.|
+zögern|v|to hesitate|Er **zögerte** keine Sekunde.|He didn't hesitate for a second.|
+verzögern|v|to delay|Der Bau hat sich **verzögert**.|The construction has been delayed.|
+die Verzögerung|n|delay|Es gibt eine kleine **Verzögerung**.|There's a slight delay.|
+# root=frei | theme=Sociedad, política y ley
+frei|adj|free; vacant|Ist der Platz noch **frei**?|Is this seat still free?|
+die Freiheit|n|freedom|Sie kämpfen für die **Freiheit**.|They fight for freedom.|🕊️
+befreien|v|to free, to liberate|Die Gefangenen wurden **befreit**.|The prisoners were freed.|
+die Befreiung|n|liberation; exemption|Die **Befreiung** kam im April 1945.|Liberation came in April 1945.|
+freilich|adv|admittedly, of course|**Freilich** ist das nicht einfach.|Admittedly, that isn't easy.|
+die Meinungsfreiheit|n|freedom of expression|**Meinungsfreiheit** ist ein Grundrecht.|Freedom of expression is a fundamental right.|
+der Freistaat|n|free state (e.g. Bavaria)|Bayern ist ein **Freistaat**.|Bavaria is a free state.|
+kostenfrei|adj|free of charge|Die Lieferung ist **kostenfrei**.|Delivery is free of charge.|
+einwandfrei|adj|flawless, perfect|Das Auto ist in **einwandfreiem** Zustand.|The car is in perfect condition.|
+das Freibad|n|outdoor swimming pool|Im Sommer gehen wir ins **Freibad**.|In summer we go to the outdoor pool.|🏊
+freilassen|v|to release, to set free|Die Geiseln wurden **freigelassen**.|The hostages were released.|
+freitags|adv|on Fridays|**Freitags** gehen wir immer essen.|We always eat out on Fridays.|
+befreundet|adj|friends (with)|Wir sind seit Jahren **befreundet**.|We've been friends for years.|
+der Freund|n|friend; boyfriend|Er ist mein bester **Freund**.|He's my best friend.|🤝
+die Freundin|n|friend (female); girlfriend|Meine **Freundin** kommt aus Brasilien.|My girlfriend comes from Brazil.|
+freundlich|adj|friendly|Die Verkäuferin war sehr **freundlich**.|The shop assistant was very friendly.|😊
+unfreundlich|adj|unfriendly|Der Kellner war **unfreundlich**.|The waiter was unfriendly.|
+die Freundschaft|n|friendship|Unsere **Freundschaft** ist mir wichtig.|Our friendship is important to me.|
+die Freude|n|joy, pleasure|Es war mir eine **Freude**.|It was a pleasure.|
+freuen|v|(sich) to be glad; (auf) to look forward|Ich **freue** mich auf den Urlaub.|I'm looking forward to the holiday.|😄
+die Vorfreude|n|anticipation|Die **Vorfreude** ist die schönste Freude.|Anticipation is the greatest joy.|
+erfreuen|v|to delight, to please|Die Blumen **erfreuen** die Gäste.|The flowers delight the guests.|
+erfreut|adj|pleased|Ich bin sehr **erfreut**, Sie kennenzulernen.|I'm very pleased to meet you.|
+erfreulich|adj|pleasing, welcome|Das ist eine **erfreuliche** Nachricht.|That's welcome news.|
+der Friede|n|peace (also: Frieden)|Wir wollen in **Frieden** leben.|We want to live in peace.|☮️
+friedlich|adj|peaceful|Die Demonstration blieb **friedlich**.|The demonstration remained peaceful.|
+zufrieden|adj|satisfied, content|Ich bin mit dem Ergebnis **zufrieden**.|I'm satisfied with the result.|
+die Zufriedenheit|n|satisfaction|Die **Zufriedenheit** der Kunden ist wichtig.|Customer satisfaction is important.|
+unzufrieden|adj|dissatisfied|Er ist mit seinem Job **unzufrieden**.|He's dissatisfied with his job.|
+die Unzufriedenheit|n|dissatisfaction|Die **Unzufriedenheit** wächst.|Dissatisfaction is growing.|
+der Frieden|n|peace|Wir wollen in **Frieden** leben.|We want to live in peace.|🕊️
+befriedigen|v|to satisfy|Das **befriedigt** mich nicht.|That doesn't satisfy me.|
+befriedigend|adj|satisfactory|Das Ergebnis ist **befriedigend**.|The result is satisfactory.|
+die Befriedigung|n|satisfaction|Die Arbeit gibt mir **Befriedigung**.|The work gives me satisfaction.|
+der Friedhof|n|cemetery|Das Grab ist auf dem **Friedhof**.|The grave is in the cemetery.|

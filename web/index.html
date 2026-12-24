@@ -3,12 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Intensivo Alemán</title>
-  <meta name="theme-color" content="#18181c">
+  <title>GoGoethe</title>
+  <meta name="theme-color" content="#f4f3ee" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#161618" media="(prefers-color-scheme: dark)">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="Intensivo">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="GoGoethe">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <link rel="icon" type="image/png" href="icons/icon-192.png">
@@ -16,36 +17,64 @@
 </head>
 <body>
   <header class="top">
-    <div class="bar"><div class="bar-fill" id="goal-fill"></div></div>
-    <div class="counters">
-      <span id="new-today">Nuevas hoy: 0/179</span>
-      <button id="open-stats" class="icon-btn" aria-label="Progreso">📊</button>
-      <span id="total">0/0 palabras</span>
+    <div class="top-row">
+      <span class="brand">GoGoethe</span>
+      <span id="today" class="today"></span>
+      <button id="open-stats" class="icon-btn" aria-label="Progreso">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-7M12 20V5M19 20v-10"/></svg>
+      </button>
+      <button id="open-settings" class="icon-btn" aria-label="Ajustes">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="3"/><circle cx="8" cy="17" r="3"/></svg>
+      </button>
     </div>
+    <div class="bar" id="goal-bar" role="progressbar" aria-label="Meta de hoy" aria-valuemin="0"><div class="bar-fill" id="goal-fill"></div></div>
   </header>
 
-  <main id="main">
-    <p class="loading">Cargando palabras…</p>
-  </main>
+  <main id="main"><p class="empty">Cargando palabras…</p></main>
 
-  <footer id="next-bar" hidden>
-    <button id="next" class="primary">Siguiente</button>
-  </footer>
+  <footer id="next-bar" hidden><button id="next" class="primary">Siguiente</button></footer>
 
-  <dialog id="stats">
-    <h2>Progreso</h2>
+  <dialog id="stats" aria-labelledby="stats-title">
+    <h2 id="stats-title">Progreso</h2>
     <dl id="stats-list"></dl>
-    <div class="stats-actions">
-      <button id="export">Guardar copia del progreso</button>
-      <label class="file-btn">Cargar copia<input id="import" type="file" accept="application/json,.json"></label>
-      <button id="reset" class="danger">Borrar todo el progreso</button>
-      <button id="close-stats" class="primary">Cerrar</button>
-    </div>
+    <button class="primary" data-close>Cerrar</button>
   </dialog>
 
-  <dialog id="usage" class="usage" lang="en">
-    <button id="close-usage" class="close-x" aria-label="Cerrar">✕</button>
-    <div id="usage-body"></div>
+  <dialog id="settings" aria-labelledby="settings-title">
+    <h2 id="settings-title">Ajustes</h2>
+    <section id="account" hidden></section>
+    <section>
+      <h3>Práctica</h3>
+      <label class="row"><span>Tarjetas al día</span>
+        <input id="goal" type="number" inputmode="numeric" min="1" max="2000" required></label>
+      <label class="row"><span>Leer la oración en voz alta al responder</span>
+        <input id="audio" type="checkbox" class="switch"></label>
+      <label class="row"><span>Escribir el artículo y el plural de los sustantivos
+        <small>En este aparato. Pensado para el ordenador.</small></span>
+        <input id="write" type="checkbox" class="switch"></label>
+    </section>
+    <section>
+      <h3>Copia de seguridad</h3>
+      <div class="buttons">
+        <button id="export">Guardar copia</button>
+        <label class="button">Cargar copia<input id="import" type="file" accept="application/json,.json"></label>
+      </div>
+      <p id="backup-note" class="note" role="status"></p>
+    </section>
+    <section><button id="reset" class="danger">Borrar todo el progreso</button></section>
+    <button class="primary" data-close>Cerrar</button>
+  </dialog>
+
+  <dialog id="word" class="word-page" lang="en" aria-label="Word">
+    <div class="word-bar">
+      <button id="word-back" class="icon-btn" aria-label="Volver a la palabra anterior">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <button class="icon-btn" data-close aria-label="Cerrar">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div id="word-body"></div>
   </dialog>
 
   <script type="module" src="app.js"></script>

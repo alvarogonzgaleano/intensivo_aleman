@@ -1,0 +1,733 @@
+# Day 29 usage notes
+@ baby
+u: Neuter noun "baby"; plural Babys.
+e: Sie bekommt im Mai ein Baby. | She's having a baby in May.
+e: Das Baby hat die ganze Nacht geschrien. | The baby cried all night.
+@ krank
+u: Adjective "ill, sick"; comparative kränker. "Krank werden" = to fall ill; "krank sein" = to be off sick.
+e: Sie ist seit einer Woche krank. | She's been ill for a week.
+e: Der Lärm macht mich krank. | The noise is making me ill.
+@ krankheit
+u: Feminine noun "illness, disease".
+e: Er ist nach langer Krankheit gestorben. | He died after a long illness.
+e: Die Krankheit ist ansteckend. | The disease is contagious.
+@ krankmeldung
+u: Feminine noun "sick note; notification of sickness".
+e: Ab dem dritten Tag brauchen Sie eine Krankmeldung. | You need a sick note from the third day.
+e: Die Krankmeldung kommt digital zum Arbeitgeber. | The sick note goes to the employer digitally.
+@ kranke
+u: Masculine/feminine noun declined like an adjective "sick person, patient".
+e: Ein Kranker liegt im Flur. | A sick man is lying in the corridor.
+e: Sie pflegt Kranke zu Hause. | She cares for the sick at home.
+@ erkranken
+u: Inseparable verb with sein "to fall ill (an + dative = with)".
+e: Sie ist schwer erkrankt. | She's seriously ill.
+e: Viele Kinder sind an Masern erkrankt. | Many children have come down with measles.
+@ erkrankung
+u: Feminine noun "illness, disease (formal)".
+e: Herz-Kreislauf-Erkrankungen sind häufig. | Cardiovascular diseases are common.
+e: Wegen einer Erkrankung fällt der Unterricht aus. | Lessons are cancelled due to illness.
+@ krankenkasse
+u: Feminine noun "health insurance company/fund".
+e: Bei welcher Krankenkasse sind Sie versichert? | Which health insurance are you with?
+e: Die Krankenkasse übernimmt die Kosten nicht. | The health insurance won't cover the costs.
+@ krankenpfleger
+u: Masculine noun "(male) nurse".
+e: Er arbeitet als Krankenpfleger im Krankenhaus. | He works as a nurse in the hospital.
+e: Krankenpfleger haben oft Schichtdienst. | Nurses often work shifts.
+@ krankschreiben
+u: Separable irregular verb "to sign off sick, to give a sick note".
+e: Sie ist eine Woche krankgeschrieben. | She's been signed off sick for a week.
+e: Kann ich mich telefonisch krankschreiben lassen? | Can I get a sick note over the phone?
+@ geisteskrank
+u: Adjective "mentally ill, insane" (now often replaced by "psychisch krank").
+e: Der Täter wurde für geisteskrank erklärt. | The perpetrator was declared insane.
+e: Man hielt ihn für geisteskrank. | People thought he was mad.
+@ krankheitsbild
+u: Neuter noun "clinical picture, symptoms (of an illness)".
+e: Das Krankheitsbild ist vielfältig. | The symptoms vary widely.
+e: Der Arzt beschreibt das Krankheitsbild. | The doctor describes the clinical picture.
+@ kraenken
+u: Regular verb "to hurt (feelings), to offend, to wound".
+e: Ich wollte dich nicht kränken. | I didn't mean to hurt you.
+e: Sie war tief gekränkt. | She was deeply hurt.
+@ haut
+u: Feminine noun "skin". "Aus der Haut fahren" = to fly off the handle; "nicht in seiner Haut stecken wollen" = not want to be in someone's shoes.
+e: Ich möchte nicht in seiner Haut stecken. | I wouldn't want to be in his shoes.
+e: Gleich fahre ich aus der Haut! | I'm about to lose my temper!
+@ gaensehaut
+u: Feminine noun "goose pimples, goosebumps".
+e: Bei dem Lied bekomme ich Gänsehaut. | That song gives me goosebumps.
+e: Mir lief eine Gänsehaut über den Rücken. | A shiver ran down my spine.
+@ hautnah
+u: Adjective/adverb "very close(ly), at close quarters, first-hand".
+e: Im Zoo kann man die Tiere hautnah erleben. | At the zoo you can see the animals up close.
+e: Der Film zeigt den Krieg hautnah. | The film shows war at close quarters.
+@ stets
+u: Adverb "always, constantly" (formal; = immer).
+e: Sie ist stets freundlich. | She's always friendly.
+e: Wir sind stets für Sie da. | We're always there for you.
+@ stetig
+u: Adjective/adverb "steady, steadily, constant".
+e: Die Preise steigen stetig. | Prices are rising steadily.
+e: Es gibt ein stetiges Wachstum. | There's steady growth.
+@ fort
+u: Adverb "away, gone, off"; "und so fort" = and so on; "in einem fort" = continuously.
+e: Meine Brille ist fort. | My glasses have gone.
+e: Er redet in einem fort. | He talks non-stop.
+@ fortan
+u: Adverb "from now on, henceforth" (formal).
+e: Fortan lebte er allein. | From then on he lived alone.
+e: Fortan gelten neue Regeln. | New rules apply from now on.
+@ fortfuehren
+u: Separable verb "to continue, to carry on".
+e: Die Tochter führt das Geschäft fort. | The daughter is carrying on the business.
+e: Die Gespräche werden morgen fortgeführt. | The talks will continue tomorrow.
+@ fortlaufend
+u: Adjective/adverb "continuous(ly), consecutive(ly), ongoing".
+e: Die Liste wird fortlaufend aktualisiert. | The list is continuously updated.
+e: Die Rechnungen haben fortlaufende Nummern. | The invoices have consecutive numbers.
+@ termin
+u: Masculine noun "appointment; date, deadline". "Einen Termin vereinbaren" = to make an appointment.
+e: Ich möchte einen Termin vereinbaren. | I'd like to make an appointment.
+e: Der Termin für die Abgabe ist Freitag. | The deadline is Friday.
+@ terminal
+u: Neuter (or masculine) noun "terminal (airport, computer)".
+e: Der Bus fährt zu allen Terminals. | The bus goes to all terminals.
+e: Am Terminal können Sie einchecken. | You can check in at the terminal.
+@ fliegen
+u: Irregular verb with sein (flog, geflogen) "to fly; (colloquial) to be kicked out (aus = of)".
+e: Er ist von der Schule geflogen. | He was kicked out of school.
+e: Die Zeit fliegt! | Time flies!
+@ flug
+u: Masculine noun "flight"; "wie im Flug vergehen" = to fly by.
+e: Die Zeit verging wie im Flug. | The time flew by.
+e: Der Flug wurde gestrichen. | The flight was cancelled.
+@ flughafen
+u: Masculine noun "airport".
+e: Wie komme ich zum Flughafen? | How do I get to the airport?
+e: Der Flughafen liegt 30 km außerhalb. | The airport is 30 km outside town.
+@ flugzeug
+u: Neuter noun "aeroplane, aircraft". "Mit dem Flugzeug" = by plane.
+e: Ich fliege nicht gern mit dem Flugzeug. | I don't like flying.
+e: Das Flugzeug hat Verspätung. | The plane is delayed.
+@ flieger
+u: Masculine noun (colloquial) "plane; pilot, airman".
+e: Ich nehme den Flieger um sechs. | I'm taking the six o'clock plane.
+e: Sein Opa war Flieger im Krieg. | His grandfather was an airman in the war.
+@ fliege
+u: Feminine noun "fly (insect); bow tie". "Zwei Fliegen mit einer Klappe schlagen" = to kill two birds with one stone.
+e: Damit schlagen wir zwei Fliegen mit einer Klappe. | That way we kill two birds with one stone.
+e: Er trägt eine Fliege zum Anzug. | He's wearing a bow tie with his suit.
+@ ausflug
+u: Masculine noun "trip, outing, excursion".
+e: Die Klasse macht einen Ausflug zum See. | The class is going on a trip to the lake.
+e: Der Ausflug fällt wegen Regen aus. | The outing is cancelled because of rain.
+@ einfluss
+u: Masculine noun "influence (auf + accusative = on)".
+e: Das Wetter hat Einfluss auf die Stimmung. | The weather affects your mood.
+e: Er stand unter dem Einfluss von Alkohol. | He was under the influence of alcohol.
+@ einflussreich
+u: Adjective "influential".
+e: Er hat einflussreiche Freunde. | He has influential friends.
+e: Die Zeitung ist sehr einflussreich. | The newspaper is very influential.
+@ auffliegen
+u: Separable irregular verb with sein "to fly up; to be exposed, to be busted (colloquial)".
+e: Die Bande ist aufgeflogen. | The gang has been busted.
+e: Die Vögel flogen erschrocken auf. | The birds flew up in alarm.
+@ fluegel
+u: Masculine noun "wing (bird, plane, building, political); grand piano".
+e: Im Saal steht ein schwarzer Flügel. | There's a black grand piano in the hall.
+e: Sie gehört zum linken Flügel der Partei. | She belongs to the left wing of the party.
+@ fluechtig
+u: Adjective/adverb "fleeting, brief, cursory; on the run (fugitive)".
+e: Der Täter ist noch flüchtig. | The perpetrator is still at large.
+e: Ich habe den Text nur flüchtig gelesen. | I only skimmed the text.
+@ verkehr
+u: Masculine noun "traffic; transport; intercourse".
+e: Um acht ist hier viel Verkehr. | There's a lot of traffic here at eight.
+e: Der Bus wurde aus dem Verkehr gezogen. | The bus was taken out of service.
+@ verkehren
+u: Inseparable verb "to run, to operate (transport); to associate (mit = with); to frequent".
+e: In der Bar verkehren viele Künstler. | Lots of artists frequent the bar.
+e: Nachts verkehren keine Züge. | No trains run at night.
+@ verkehrsunfall
+u: Masculine noun "road accident, traffic accident".
+e: Bei dem Verkehrsunfall gab es drei Verletzte. | Three people were injured in the road accident.
+e: Die Zahl der Verkehrsunfälle ist gesunken. | The number of traffic accidents has fallen.
+@ nahverkehr
+u: Masculine noun "local (public) transport".
+e: Der Nahverkehr ist in Wien sehr günstig. | Local transport in Vienna is very cheap.
+e: Mit dem Deutschlandticket fährt man im ganzen Nahverkehr. | With the Deutschlandticket you can use all local transport.
+@ verkehrsteilnehmer
+u: Masculine noun "road user".
+e: Radfahrer sind gleichberechtigte Verkehrsteilnehmer. | Cyclists are road users with equal rights.
+e: Schwächere Verkehrsteilnehmer müssen geschützt werden. | Vulnerable road users must be protected.
+@ verkehrt
+u: Adjective/adverb "wrong, the wrong way round; upside down". "Verkehrt herum" = inside out / upside down.
+e: Das ist gar nicht so verkehrt. | That's not such a bad idea.
+e: Du hältst die Karte verkehrt herum. | You're holding the map upside down.
+@ rennen
+u: Irregular (mixed) verb with sein (rannte, gerannt) "to run, to race".
+e: Wir mussten zum Zug rennen. | We had to run for the train.
+e: Er rannte so schnell er konnte. | He ran as fast as he could.
+@ rennen-noun
+u: Neuter noun "race". "Das Rennen machen" = to win, to come out on top.
+e: Am Ende hat sie das Rennen gemacht. | In the end she came out on top.
+e: Das Rennen wurde wegen Regen abgebrochen. | The race was stopped because of rain.
+@ renner
+u: Masculine noun (colloquial) "hit, bestseller".
+e: Das neue Handy ist ein Renner. | The new phone is a big seller.
+e: Im Sommer ist Eis der Renner. | Ice cream is the bestseller in summer.
+@ rennstrecke
+u: Feminine noun "racetrack, circuit".
+e: Der Nürburgring ist eine berühmte Rennstrecke. | The Nürburgring is a famous racetrack.
+e: Die Rennstrecke ist fünf Kilometer lang. | The circuit is five kilometres long.
+@ warm
+u: Adjective "warm"; comparative wärmer. "Mir ist warm" = I'm warm. "Warme Miete" = rent including heating.
+e: Zieh dich warm an! | Wrap up warm!
+e: Die Wohnung kostet 800 Euro warm. | The flat costs 800 euros including heating.
+@ waerme
+u: Feminine noun "warmth, heat".
+e: Die Wärme tut meinem Rücken gut. | The heat does my back good.
+e: Sie strahlt viel Wärme aus. | She radiates a lot of warmth.
+@ waermen
+u: Regular verb "to warm (up)"; sich wärmen = to warm oneself.
+e: Wir wärmen uns am Feuer. | We're warming ourselves by the fire.
+e: Die Jacke wärmt gut. | The jacket keeps you warm.
+@ aufwaermen
+u: Separable verb "to warm up, to reheat"; sich aufwärmen = to warm up (sport).
+e: Vor dem Sport sollte man sich aufwärmen. | You should warm up before exercise.
+e: Bitte wärm nicht die alten Geschichten auf! | Please don't rake up old stories!
+@ erwaermung
+u: Feminine noun "warming, rise in temperature".
+e: Die Erwärmung der Meere bedroht die Korallen. | The warming of the oceans threatens the corals.
+e: Am Wochenende gibt es eine leichte Erwärmung. | It'll warm up slightly at the weekend.
+@ pferd
+u: Neuter noun "horse". "Aufs falsche Pferd setzen" = to back the wrong horse; "keine zehn Pferde" = wild horses couldn't.
+e: Da bringen mich keine zehn Pferde hin! | Wild horses couldn't drag me there!
+e: Er hat aufs falsche Pferd gesetzt. | He backed the wrong horse.
+@ leiten
+u: Regular verb "to lead, to manage, to run, to chair; to conduct (electricity)".
+e: Wer leitet die Sitzung? | Who's chairing the meeting?
+e: Kupfer leitet Strom gut. | Copper conducts electricity well.
+@ leitend
+u: Adjective "leading, managerial, senior; conductive".
+e: Er ist leitender Arzt im Krankenhaus. | He's a senior doctor at the hospital.
+e: Die leitende Idee war Nachhaltigkeit. | The guiding idea was sustainability.
+@ leiterin
+u: Feminine noun "head, manager, leader (female)".
+e: Die Leiterin des Projekts stellt sich vor. | The project manager introduces herself.
+e: Sie ist Leiterin der Personalabteilung. | She's head of HR.
+@ leiter
+u: Masculine noun "head, manager, leader; conductor (physics)". Compare die Leiter = ladder.
+e: Der Leiter der Polizei gab eine Erklärung ab. | The head of police made a statement.
+e: Er ist Leiter einer Bankfiliale. | He's a bank branch manager.
+@ leiter-noun
+u: Feminine noun "ladder". Compare der Leiter = manager.
+e: Halt mal die Leiter fest! | Hold the ladder steady!
+e: Er ist von der Leiter gefallen. | He fell off the ladder.
+@ leitung
+u: Feminine noun "management, direction; pipe, line, cable; (phone) line".
+e: Sie übernimmt die Leitung der Firma. | She's taking over the management of the company.
+e: Die Leitung ist eingefroren. | The pipe has frozen.
+@ begleiten
+u: Inseparable verb "to accompany, to escort".
+e: Darf ich Sie begleiten? | May I accompany you?
+e: Sie begleitet ihn am Klavier. | She accompanies him on the piano.
+@ begleitung
+u: Feminine noun "company, escort; accompaniment (music)".
+e: Kinder nur in Begleitung Erwachsener. | Children only when accompanied by an adult.
+e: Er singt mit Begleitung einer Gitarre. | He sings to guitar accompaniment.
+@ begleiter
+u: Masculine noun "companion, escort" (feminine Begleiterin).
+e: Ihr Hund ist ihr treuer Begleiter. | Her dog is her faithful companion.
+e: Der Reisebegleiter spricht Deutsch. | The tour guide speaks German.
+@ einleiten
+u: Separable verb "to initiate, to start, to introduce; to induce (labour); to discharge (into water)".
+e: Die Geburt musste eingeleitet werden. | Labour had to be induced.
+e: Abwasser wird in den Fluss eingeleitet. | Waste water is discharged into the river.
+@ einleitung
+u: Feminine noun "introduction; initiation (proceedings)".
+e: In der Einleitung stellt er das Thema vor. | He introduces the topic in the introduction.
+e: Die Einleitung eines Verfahrens wurde beschlossen. | It was decided to initiate proceedings.
+@ anleitung
+u: Feminine noun "instructions, manual, guide; guidance".
+e: Die Anleitung ist nur auf Chinesisch. | The instructions are only in Chinese.
+e: Unter Anleitung eines Lehrers geht es leichter. | It's easier with a teacher's guidance.
+@ ableiten
+u: Separable verb "to derive, to deduce (aus/von = from); to divert".
+e: Daraus kann man ableiten, dass ... | From this you can deduce that ...
+e: Das Regenwasser wird abgeleitet. | The rainwater is drained off.
+@ umleiten
+u: Separable verb "to divert, to redirect, to reroute".
+e: Die Anrufe werden aufs Handy umgeleitet. | Calls are forwarded to my mobile.
+e: Der Flug wurde nach München umgeleitet. | The flight was diverted to Munich.
+@ umleitung
+u: Feminine noun "diversion, detour".
+e: Folgen Sie der Umleitung! | Follow the diversion!
+e: Die Umleitung kostet uns eine halbe Stunde. | The detour costs us half an hour.
+@ verleiten
+u: Inseparable verb "to lead astray, to tempt, to induce (zu = to)".
+e: Lass dich nicht zu Dummheiten verleiten. | Don't let yourself be tempted into doing anything stupid.
+e: Das gute Wetter verleitete uns zu einem Spaziergang. | The good weather tempted us out for a walk.
+@ leitfaden
+u: Masculine noun "guide, manual, guideline; common thread".
+e: Der Leitfaden hilft neuen Mitarbeitern. | The guide helps new employees.
+e: Das Thema zieht sich wie ein Leitfaden durch das Buch. | The theme runs through the book like a thread.
+@ buero
+u: Neuter noun "office".
+e: Ich arbeite heute im Büro, nicht zu Hause. | I'm working in the office today, not at home.
+e: Das Büro ist im dritten Stock. | The office is on the third floor.
+@ buerokratie
+u: Feminine noun "bureaucracy, red tape".
+e: Die Bürokratie in Deutschland ist berühmt. | German bureaucracy is famous.
+e: Wir wollen weniger Bürokratie. | We want less red tape.
+@ buerokratisch
+u: Adjective/adverb "bureaucratic(ally)".
+e: Der Antrag ist sehr bürokratisch. | The application is very bureaucratic.
+e: Die Behörde arbeitet bürokratisch. | The authority works bureaucratically.
+@ kurs
+u: Masculine noun "course (lessons); course, direction; exchange rate, share price".
+e: Das Schiff hält Kurs auf Hamburg. | The ship is heading for Hamburg.
+e: Der Kurs der Aktie ist gefallen. | The share price has fallen.
+@ sprachkurs
+u: Masculine noun "language course".
+e: Sie macht einen Sprachkurs in Spanien. | She's doing a language course in Spain.
+e: Der Sprachkurs kostet 300 Euro. | The language course costs 300 euros.
+@ diskurs
+u: Masculine noun "discourse, debate (academic)".
+e: Der politische Diskurs wird rauer. | Political discourse is getting rougher.
+e: Das Thema dominiert den Diskurs. | The topic dominates the debate.
+@ exkursion
+u: Feminine noun "field trip, excursion (academic)".
+e: Die Exkursion führt nach Rom. | The field trip goes to Rome.
+e: Für Biologie gibt es eine Exkursion in den Wald. | There's a biology field trip to the forest.
+@ professor
+u: Masculine noun "professor" (stress on -FES-; plural ProfesSOren).
+e: Er ist Professor für Geschichte. | He's a professor of history.
+e: Der Professor hat meine Arbeit gelobt. | The professor praised my paper.
+@ professorin
+u: Feminine noun "(female) professor".
+e: Die Professorin hat einen Preis gewonnen. | The professor has won a prize.
+e: Sie ist Professorin an der TU München. | She's a professor at the Technical University of Munich.
+@ professur
+u: Feminine noun "professorship, chair".
+e: Er hat eine Professur für Physik bekommen. | He was given a professorship in physics.
+e: Die Professur ist auf fünf Jahre befristet. | The professorship is limited to five years.
+@ pruefen
+u: Regular verb "to check, to examine, to test, to inspect".
+e: Wir prüfen Ihren Antrag. | We're reviewing your application.
+e: Die Studenten werden mündlich geprüft. | The students are given an oral exam.
+@ pruefung
+u: Feminine noun "exam, test; check, inspection". "Durch die Prüfung fallen" = to fail the exam.
+e: Er ist durch die Prüfung gefallen. | He failed the exam.
+e: Nach der Prüfung feiern wir. | We'll celebrate after the exam.
+@ ueberpruefen
+u: Inseparable verb "to check, to verify, to review".
+e: Bitte überprüfen Sie Ihre Angaben. | Please check your details.
+e: Die Polizei überprüft die Alibis. | The police are checking the alibis.
+@ ueberpruefung
+u: Feminine noun "check, review, inspection".
+e: Die Überprüfung ergab keine Fehler. | The check found no errors.
+e: Nach Überprüfung bekommen Sie eine Antwort. | You'll get an answer after review.
+@ pruefer
+u: Masculine noun "examiner, inspector, auditor" (feminine Prüferin).
+e: Die Prüferin stellte schwierige Fragen. | The examiner asked difficult questions.
+e: Ein Prüfer kontrolliert die Bücher. | An auditor checks the books.
+@ belegen
+u: Inseparable verb "to prove, to document; to occupy, to reserve; to take (a course); to come (in a ranking)".
+e: Das Team belegte Platz drei. | The team came third.
+e: Können Sie das mit Quittungen belegen? | Can you support that with receipts?
+@ belegt
+u: Adjective/participle "occupied, taken; documented; coated (tongue, voice); topped (bread)".
+e: Ein belegtes Brötchen, bitte. | A filled roll, please.
+e: Die Leitung ist belegt. | The line is busy.
+@ beleg
+u: Masculine noun "receipt, voucher; proof, evidence".
+e: Für die Steuer brauche ich alle Belege. | I need all the receipts for my taxes.
+e: Es gibt keinen Beleg für diese Theorie. | There's no evidence for this theory.
+@ belegschaft
+u: Feminine noun "workforce, staff, employees".
+e: Die Belegschaft wurde über die Pläne informiert. | The workforce was informed of the plans.
+e: Ein Drittel der Belegschaft arbeitet von zu Hause. | A third of the staff work from home.
+@ methode
+u: Feminine noun "method".
+e: Mit welcher Methode lernst du Vokabeln? | What method do you use to learn vocabulary?
+e: Das hat Methode. | There's method in it.
+@ methodisch
+u: Adjective/adverb "methodical(ly), methodological".
+e: Sie geht sehr methodisch vor. | She proceeds very methodically.
+e: Die Studie hat methodische Schwächen. | The study has methodological weaknesses.
+@ methodik
+u: Feminine noun "methodology".
+e: Die Methodik wird im zweiten Kapitel erklärt. | The methodology is explained in chapter two.
+e: Wir müssen die Methodik verbessern. | We need to improve the methodology.
+@ kategorie
+u: Feminine noun "category".
+e: Der Film gewann in drei Kategorien. | The film won in three categories.
+e: Das fällt in eine andere Kategorie. | That falls into another category.
+@ info
+u: Feminine noun (colloquial) "info"; plural Infos.
+e: Weitere Infos gibt es online. | More info is available online.
+e: Ich schicke dir alle Infos per Mail. | I'll email you all the info.
+@ informativ
+u: Adjective "informative".
+e: Die Webseite ist sehr informativ. | The website is very informative.
+e: Das war ein informatives Gespräch. | That was an informative conversation.
+@ informell
+u: Adjective/adverb "informal(ly)".
+e: Wir haben uns informell getroffen. | We met informally.
+e: In der Firma herrscht ein informeller Ton. | The tone at the company is informal.
+@ informatik
+u: Feminine noun "computer science, IT".
+e: Informatik ist ein beliebtes Fach. | Computer science is a popular subject.
+e: Er hat einen Abschluss in Informatik. | He has a degree in computer science.
+@ informatiker
+u: Masculine noun "computer scientist, IT specialist" (feminine Informatikerin).
+e: Informatiker werden überall gesucht. | IT specialists are in demand everywhere.
+e: Sie ist Informatikerin bei einer Bank. | She's an IT specialist at a bank.
+@ mail
+u: Feminine noun "email" (colloquial short form; also neuter in Austria/Switzerland).
+e: Schreib mir einfach eine Mail. | Just send me an email.
+e: Ich habe die Mail nicht bekommen. | I didn't get the email.
+@ e-mail
+u: Feminine noun "email"; plural E-Mails.
+e: Bitte antworten Sie per E-Mail. | Please reply by email.
+e: Ich bekomme 100 E-Mails am Tag. | I get 100 emails a day.
+@ mailen
+u: Regular verb "to email".
+e: Ich maile dir die Fotos. | I'll email you the photos.
+e: Sie hat mir gestern gemailt. | She emailed me yesterday.
+@ telefon
+u: Neuter noun "telephone, phone". "Am Telefon" = on the phone.
+e: Kannst du ans Telefon gehen? | Can you answer the phone?
+e: Er ist gerade am Telefon. | He's on the phone at the moment.
+@ telefonieren
+u: Regular verb "to phone, to be on the phone (mit = with)".
+e: Ich habe mit meiner Mutter telefoniert. | I spoke to my mother on the phone.
+e: Im Zug soll man leise telefonieren. | You should talk quietly on the phone on the train.
+@ telefonisch
+u: Adjective/adverb "by phone, telephone".
+e: Sie können telefonisch bestellen. | You can order by phone.
+e: Die telefonische Beratung ist kostenlos. | Phone advice is free.
+@ telefonat
+u: Neuter noun "phone call".
+e: Ich hatte ein langes Telefonat mit dem Chef. | I had a long call with the boss.
+e: Das Telefonat wurde abgehört. | The call was tapped.
+@ mobiltelefon
+u: Neuter noun "mobile phone, cell phone" (formal; usually Handy).
+e: Die Nutzung von Mobiltelefonen ist verboten. | The use of mobile phones is prohibited.
+e: Das Mobiltelefon hat das Leben verändert. | The mobile phone has changed our lives.
+@ basis
+u: Feminine noun "basis, foundation, base; grassroots (party)"; plural Basen.
+e: Auf dieser Basis können wir verhandeln. | We can negotiate on this basis.
+e: Die Basis der Partei ist unzufrieden. | The party's grassroots are unhappy.
+@ basieren
+u: Regular verb "basieren auf" + dative = to be based on.
+e: Die Software basiert auf offenen Standards. | The software is based on open standards.
+e: Worauf basiert diese Annahme? | What is this assumption based on?
+@ basierend
+u: Participle "based (auf + dative = on)".
+e: Das ist ein Roman basierend auf Tatsachen. | It's a novel based on facts.
+e: Basierend auf Umfragen gewinnt sie. | Based on polls, she'll win.
+@ risiko
+u: Neuter noun "risk"; plural Risiken. "Auf eigenes Risiko" = at one's own risk.
+e: Baden auf eigenes Risiko. | Swimming at your own risk.
+e: Fragen Sie Ihren Arzt nach Risiken und Nebenwirkungen. | Ask your doctor about risks and side effects.
+@ riskieren
+u: Regular verb "to risk".
+e: Er hat sein Leben riskiert. | He risked his life.
+e: Ich riskiere es einfach. | I'll just take the risk.
+@ riskant
+u: Adjective "risky".
+e: Die Operation ist riskant. | The operation is risky.
+e: Er fährt sehr riskant. | He drives very recklessly.
+@ entschieden
+u: Adjective/adverb "decisive(ly), firm(ly), determined"; also participle of entscheiden (decided).
+e: Er lehnte das entschieden ab. | He firmly rejected it.
+e: Das Spiel ist entschieden. | The match is decided.
+@ unentschieden
+u: Neuter noun "draw, tie"; adjective "undecided, drawn".
+e: Ich bin noch unentschieden. | I'm still undecided.
+e: Das Spiel endete unentschieden. | The game ended in a draw.
+@ traurig
+u: Adjective "sad (über + accusative = about)"; "Es ist traurig, dass ..." = it's sad that ...
+e: Es ist traurig, dass du gehst. | It's sad that you're leaving.
+e: Der Film hat ein trauriges Ende. | The film has a sad ending.
+@ traurigkeit
+u: Feminine noun "sadness, sorrow".
+e: In ihren Augen lag Traurigkeit. | There was sadness in her eyes.
+e: Die Traurigkeit ging langsam vorbei. | The sadness slowly passed.
+@ trauer
+u: Feminine noun "grief, mourning". "In Trauer" = in mourning.
+e: Die Familie ist in tiefer Trauer. | The family is in deep mourning.
+e: Trauer braucht Zeit. | Grief takes time.
+@ trauern
+u: Regular verb "to mourn, to grieve (um = for)".
+e: Das ganze Land trauert. | The whole country is in mourning.
+e: Er trauert immer noch um seine Frau. | He's still grieving for his wife.
+@ spannen
+u: Regular verb "to stretch, to tighten; to be (too) tight; to hitch (horse)"; (colloquial) "to notice".
+e: Die Hose spannt am Bauch. | The trousers are tight round the waist.
+e: Er spannt nicht, was los ist. | He doesn't twig what's going on.
+@ spannend
+u: Adjective "exciting, gripping, thrilling".
+e: Das Spiel war spannend bis zum Schluss. | The match was exciting right to the end.
+e: Mach's nicht so spannend! | Don't keep me in suspense!
+@ spannung
+u: Feminine noun "tension, suspense, excitement; voltage".
+e: Wir warten mit Spannung auf das Ergebnis. | We're eagerly awaiting the result.
+e: Vorsicht, Hochspannung! | Danger, high voltage!
+@ entspannen
+u: Inseparable verb "to relax"; sich entspannen = to relax.
+e: Am Wochenende entspanne ich mich. | I relax at the weekend.
+e: Die Lage hat sich entspannt. | The situation has eased.
+@ entspannt
+u: Adjective/participle "relaxed".
+e: Die Stimmung war entspannt. | The atmosphere was relaxed.
+e: Sie geht die Sache entspannt an. | She's taking a relaxed approach.
+@ entspannung
+u: Feminine noun "relaxation; easing (of tension), détente".
+e: Zur Entspannung höre ich Musik. | I listen to music to relax.
+e: Auf dem Arbeitsmarkt gibt es Entspannung. | The job market is easing.
+@ anspannen
+u: Separable verb "to tense, to tighten; to harness".
+e: Er spannte alle Muskeln an. | He tensed all his muscles.
+e: Die Lage ist angespannt. | The situation is tense.
+@ anspannung
+u: Feminine noun "tension, strain, exertion".
+e: Vor der Prüfung ist die Anspannung groß. | Before the exam the tension is high.
+e: Nach der Anspannung kam die Erleichterung. | After the strain came relief.
+@ zeitspanne
+u: Feminine noun "period of time, span".
+e: Die Zeitspanne ist zu kurz. | The time period is too short.
+e: Über eine Zeitspanne von zehn Jahren stieg die Zahl. | The number rose over a ten-year period.
+@ kuemmern
+u: Regular verb "sich kümmern um" = to look after, to take care of; "Was kümmert mich das?" = what do I care?
+e: Wer kümmert sich um den Hund? | Who's looking after the dog?
+e: Das kümmert mich nicht. | I don't care about that.
+@ kummer
+u: Masculine noun "grief, sorrow, worry, trouble".
+e: Sie hat Liebeskummer. | She's lovesick.
+e: Er macht seinen Eltern viel Kummer. | He causes his parents a lot of worry.
+@ bekuemmert
+u: Adjective "worried, troubled, sad".
+e: Sie wirkte bekümmert. | She seemed troubled.
+e: Mit bekümmertem Gesicht sah er sie an. | He looked at her with a worried expression.
+@ heben
+u: Irregular verb (hob, gehoben) "to lift, to raise".
+e: Heben Sie bitte die Hand. | Please raise your hand.
+e: Die Musik hebt die Stimmung. | The music lifts the mood.
+@ aufhebung
+u: Feminine noun "abolition, lifting, cancellation, repeal".
+e: Die Aufhebung der Visumpflicht freut Reisende. | Travellers are pleased about the lifting of the visa requirement.
+e: Die Opposition fordert die Aufhebung des Gesetzes. | The opposition is calling for the law to be repealed.
+@ erheben
+u: Inseparable irregular verb "to raise, to levy (tax); to collect (data)"; sich erheben = to rise (up).
+e: Die Daten wurden 2020 erhoben. | The data was collected in 2020.
+e: Das Volk erhob sich gegen den Diktator. | The people rose up against the dictator.
+@ erhebung
+u: Feminine noun "survey, data collection; uprising; elevation".
+e: Die Erhebung zeigt einen Trend. | The survey shows a trend.
+e: Die Erhebung wurde blutig niedergeschlagen. | The uprising was bloodily crushed.
+@ aufheben
+u: Separable irregular verb "to pick up; to keep, to save; to lift, to abolish, to cancel".
+e: Das Verbot wurde aufgehoben. | The ban was lifted.
+e: Heb dir ein Stück Kuchen auf! | Save yourself a piece of cake!
+@ beheben
+u: Inseparable irregular verb "to fix, to repair, to remedy, to eliminate".
+e: Der Schaden ist schnell behoben. | The damage is quickly repaired.
+e: Wir arbeiten daran, das Problem zu beheben. | We're working to fix the problem.
+@ hervorheben
+u: Separable irregular verb "to emphasise, to highlight, to stress".
+e: Der Lehrer hob ihre gute Arbeit hervor. | The teacher highlighted her good work.
+e: Die wichtigen Wörter sind fett hervorgehoben. | The important words are highlighted in bold.
+@ abheben
+u: Separable irregular verb "to withdraw (money); to take off (plane); to pick up (phone); to lift off"; sich abheben = to stand out.
+e: Das Flugzeug hebt gleich ab. | The plane is about to take off.
+e: Niemand hat abgehoben. | Nobody answered the phone.
+@ anheben
+u: Separable irregular verb "to raise, to increase; to lift (slightly)".
+e: Die Regierung will das Rentenalter anheben. | The government wants to raise the retirement age.
+e: Kannst du den Tisch kurz anheben? | Can you lift the table for a moment?
+@ hebel
+u: Masculine noun "lever". "Alle Hebel in Bewegung setzen" = to move heaven and earth.
+e: Wir setzen alle Hebel in Bewegung. | We're pulling out all the stops.
+e: Er sitzt am längeren Hebel. | He has the upper hand.
+@ kaiser
+u: Masculine noun "emperor". "Sich um des Kaisers Bart streiten" = to argue over trifles.
+e: Wilhelm II. war der letzte deutsche Kaiser. | Wilhelm II was the last German emperor.
+e: Sie streiten sich um des Kaisers Bart. | They're arguing over nothing.
+@ kaiserin
+u: Feminine noun "empress".
+e: Maria Theresia war Kaiserin von Österreich. | Maria Theresa was Empress of Austria.
+e: Die Kaiserin liebte das Reiten. | The empress loved riding.
+@ kaiserlich
+u: Adjective "imperial".
+e: Die kaiserliche Familie lebte in Wien. | The imperial family lived in Vienna.
+e: Die kaiserliche Armee verlor den Krieg. | The imperial army lost the war.
+@ kaiserreich
+u: Neuter noun "empire (ruled by an emperor)"; "das Deutsche Kaiserreich" = the German Empire (1871–1918).
+e: Das Kaiserreich wurde 1871 gegründet. | The German Empire was founded in 1871.
+e: Japan war lange ein Kaiserreich. | Japan was an empire for a long time.
+@ konzert
+u: Neuter noun "concert".
+e: Das Konzert ist ausverkauft. | The concert is sold out.
+e: Er spielt ein Konzert von Mozart. | He's playing a Mozart concerto.
+@ konzern
+u: Masculine noun "group, corporation, conglomerate".
+e: Der Konzern hat Werke in zehn Ländern. | The corporation has plants in ten countries.
+e: Große Konzerne zahlen wenig Steuern. | Big corporations pay little tax.
+@ religion
+u: Feminine noun "religion; religious education (school subject)".
+e: Die Religion spielt für ihn eine große Rolle. | Religion plays a big role for him.
+e: Welche Religion ist in dem Land am stärksten? | Which religion is strongest in the country?
+@ religioes
+u: Adjective "religious".
+e: Er wurde religiös erzogen. | He was brought up religiously.
+e: Zu Ostern gibt es religiöse Feste. | There are religious festivals at Easter.
+@ religionsunterricht
+u: Masculine noun "religious education (RE)".
+e: Statt Religionsunterricht kann man Ethik wählen. | Instead of RE you can choose ethics.
+e: Der Religionsunterricht ist freiwillig. | Religious education is optional.
+@ religionsgemeinschaft
+u: Feminine noun "religious community".
+e: Die jüdische Religionsgemeinschaft feiert ein Fest. | The Jewish community is celebrating a festival.
+e: Er ist aus der Religionsgemeinschaft ausgetreten. | He left the religious community.
+@ figur
+u: Feminine noun "figure (body, character, statue, chess piece)".
+e: Im Schach hat jede Figur ihre Regeln. | In chess every piece has its rules.
+e: Er machte eine gute Figur. | He cut a good figure.
+@ hauptfigur
+u: Feminine noun "main character, protagonist".
+e: Die Hauptfigur des Romans ist eine Ärztin. | The novel's main character is a doctor.
+e: Mit der Hauptfigur kann ich mich identifizieren. | I can identify with the protagonist.
+@ maschine
+u: Feminine noun "machine; aircraft (colloquial); typewriter (old)".
+e: Die Maschine aus Rom ist gelandet. | The plane from Rome has landed.
+e: Er arbeitet wie eine Maschine. | He works like a machine.
+@ waschmaschine
+u: Feminine noun "washing machine".
+e: Die Wäsche ist in der Waschmaschine. | The laundry is in the washing machine.
+e: Die Waschmaschine läuft noch. | The washing machine is still on.
+@ maschinenbau
+u: Masculine noun "mechanical engineering".
+e: Deutschland ist stark im Maschinenbau. | Germany is strong in mechanical engineering.
+e: Sie ist Ingenieurin für Maschinenbau. | She's a mechanical engineer.
+@ maschinengewehr
+u: Neuter noun "machine gun".
+e: Man hörte Schüsse aus einem Maschinengewehr. | Machine-gun fire was heard.
+e: Er sprach so schnell wie ein Maschinengewehr. | He talked a mile a minute.
+@ forschen
+u: Regular verb "to research, to do research (über / zu + dative = on); to search (nach = for)".
+e: Sie forscht über erneuerbare Energien. | She does research on renewable energy.
+e: Die Polizei forscht nach dem Täter. | The police are searching for the culprit.
+@ forschung
+u: Feminine noun "research".
+e: Er arbeitet in der Forschung. | He works in research.
+e: Die Forschung braucht mehr Geld. | Research needs more money.
+@ forscher
+u: Masculine noun "researcher, scientist; explorer" (feminine Forscherin).
+e: Die Forscherin hat einen Preis gewonnen. | The researcher won a prize.
+e: Forscher aus aller Welt arbeiten zusammen. | Researchers from all over the world are working together.
+@ erforschen
+u: Inseparable verb "to research, to investigate, to explore".
+e: Die Ursachen werden noch erforscht. | The causes are still being investigated.
+e: Die Tiefsee ist kaum erforscht. | The deep sea is barely explored.
+@ erforschung
+u: Feminine noun "investigation, exploration, research".
+e: Die Erforschung des Weltalls kostet Milliarden. | Space exploration costs billions.
+e: Er widmet sich der Erforschung alter Sprachen. | He devotes himself to researching ancient languages.
+@ nachforschung
+u: Feminine noun "inquiry, investigation (usually plural)".
+e: Nach langen Nachforschungen fand sie ihren Vater. | After long inquiries she found her father.
+e: Die Polizei stellt Nachforschungen an. | The police are making inquiries.
+@ forschungsergebnis
+u: Neuter noun "research finding, result of research".
+e: Die Forschungsergebnisse werden veröffentlicht. | The research findings are being published.
+e: Neue Forschungsergebnisse zeigen ein anderes Bild. | New research shows a different picture.
+@ netz
+u: Neuter noun "net; network; the internet; (mobile) signal".
+e: Im Netz findet man alles. | You can find everything on the internet.
+e: Der Ball ging ins Netz. | The ball went into the net.
+@ vernetzen
+u: Inseparable verb "to network, to connect, to link"; sich vernetzen = to network.
+e: Auf der Konferenz kann man sich gut vernetzen. | The conference is good for networking.
+e: Die Computer sind miteinander vernetzt. | The computers are linked together.
+@ vernetzung
+u: Feminine noun "networking, interconnection".
+e: Die Vernetzung von Forschern ist wichtig. | Networking between researchers is important.
+e: Die Vernetzung der Städte verbessert den Verkehr. | Linking up the cities improves transport.
+@ stromnetz
+u: Neuter noun "power grid, electricity network".
+e: Der Strom wird ins Stromnetz eingespeist. | The electricity is fed into the grid.
+e: Das Stromnetz muss ausgebaut werden. | The power grid needs expanding.
+@ netzteil
+u: Neuter noun "power supply unit, power adapter, charger".
+e: Das Netzteil ist sehr heiß. | The power adapter is very hot.
+e: Ohne Netzteil kann ich den Laptop nicht laden. | I can't charge the laptop without the charger.
+@ festnetz
+u: Neuter noun "landline".
+e: Wir haben kein Festnetz mehr, nur Handys. | We don't have a landline any more, just mobiles.
+e: Anrufe ins Festnetz sind kostenlos. | Calls to landlines are free.
+@ digital
+u: Adjective/adverb "digital(ly)".
+e: Die Zeitung erscheint auch digital. | The newspaper is also published digitally.
+e: Wir brauchen eine digitale Lösung. | We need a digital solution.
+@ digitalisierung
+u: Feminine noun "digitalisation, digitisation".
+e: Die Schulen hinken bei der Digitalisierung hinterher. | Schools are lagging behind in digitalisation.
+e: Die Digitalisierung der Akten dauert Jahre. | Digitising the files will take years.
+@ ueblich
+u: Adjective "usual, customary, normal".
+e: Das ist hier so üblich. | That's the custom here.
+e: Trinkgeld ist in Deutschland üblich. | Tipping is customary in Germany.
+@ ueblicherweise
+u: Adverb "usually, normally, customarily".
+e: Üblicherweise dauert das eine Woche. | That usually takes a week.
+e: Die Post kommt üblicherweise morgens. | The post usually comes in the morning.
+@ riesig
+u: Adjective/adverb "huge, enormous; (colloquial) tremendously".
+e: Ich habe mich riesig gefreut. | I was absolutely delighted.
+e: Der Hund ist riesig. | The dog is enormous.
+@ riese
+u: Masculine n-noun "giant".
+e: Im Märchen lebt ein Riese im Wald. | In the fairy tale a giant lives in the forest.
+e: Der Konzern ist ein Riese der Branche. | The corporation is a giant of the industry.
+@ ruecken
+u: Masculine noun "back; spine (book)". "Hinter jemandes Rücken" = behind someone's back.
+e: Er redet hinter meinem Rücken über mich. | He talks about me behind my back.
+e: Sie liegt auf dem Rücken. | She's lying on her back.
+@ ruecken-verb
+u: Regular verb "to move, to shift (haben); to move up (sein)"; "in den Mittelpunkt rücken" = to come into focus.
+e: Rück mal ein Stück! | Move over a bit!
+e: Der Termin rückt näher. | The date is getting closer.
+@ verrueckt
+u: Adjective "crazy, mad; crazy (nach/auf = about)".
+e: Sie ist verrückt nach Schokolade. | She's crazy about chocolate.
+e: Das macht mich verrückt! | That's driving me mad!
+@ verrueckte
+u: Masculine/feminine noun declined like an adjective "madman, lunatic, crazy person".
+e: Wie ein Verrückter rannte er los. | He ran off like a madman.
+e: Sie ist eine liebenswerte Verrückte. | She's a lovable eccentric.
+@ zurueckkehren
+u: Separable verb with sein "to return, to come back".
+e: Nach zehn Jahren kehrte sie in die Heimat zurück. | After ten years she returned home.
+e: Langsam kehrt Ruhe zurück. | Calm is slowly returning.
+@ rueckkehr
+u: Feminine noun "return".
+e: Nach seiner Rückkehr aus Afrika war er krank. | After his return from Africa he was ill.
+e: Die Fans hoffen auf die Rückkehr des Trainers. | The fans hope the coach will return.
+@ rueckzug
+u: Masculine noun "retreat, withdrawal".
+e: Er hat seinen Rückzug aus der Politik erklärt. | He announced his withdrawal from politics.
+e: Die Truppen sind auf dem Rückzug. | The troops are retreating.
+@ rucksack
+u: Masculine noun "rucksack, backpack".
+e: Sie reist mit dem Rucksack durch Asien. | She's backpacking through Asia.
+e: Mein Rucksack ist zu schwer. | My rucksack is too heavy.
+@ ausruecken
+u: Separable verb with sein "to turn out, to be called out (fire brigade, police)".
+e: Die Polizei rückte mit 50 Beamten aus. | The police turned out with 50 officers.
+e: Die Feuerwehr rückte zu einem Brand aus. | The fire brigade was called out to a fire.

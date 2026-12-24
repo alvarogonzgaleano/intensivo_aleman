@@ -1,64 +1,6 @@
-// Lógica de la app (sin interfaz). Es la misma que la de la app iOS
-// (IntensivoAleman/Core): cola, tarjetas y comparación de palabras.
+// Lógica de la app, sin interfaz: cola, progreso, fusión entre aparatos, tarjetas y textos.
 
-export const MISS_POSITION = 2;
-export const hitPosition = (i) => 2 ** Math.min(Math.max(i, 0), 30) + 2;
-export const DAILY_GOAL = 179;
-
-const isLetter = (ch) => /\p{L}/u.test(ch);
-
-/** Primera aparición de `form` como palabra completa, sin distinguir mayúsculas. */
-export function wholeWordIndex(form, sentence, from = 0) {
-  const hay = sentence.toLocaleLowerCase('de');
-  const needle = form.toLocaleLowerCase('de');
-  if (!needle) return -1;
-  let i = hay.indexOf(needle, from);
-  while (i !== -1) {
-    const before = i > 0 ? sentence[i - 1] : ' ';
-    const after = i + needle.length < sentence.length ? sentence[i + needle.length] : ' ';
-    if (!isLetter(before) && !isLetter(after)) return i;
-    i = hay.indexOf(needle, i + 1);
-  }
-  return -1;
-}
-
-export function highlightForms(word) {
-  const forms = (word.highlight || []).filter(Boolean);
-  return forms.length ? forms : [word.word];
-}
-
-/** Trozos de `sentence` con la palabra X marcada: [{text, bold}]. */
-export function highlightParts(word, sentence) {
-  const ranges = [];
-  let from = 0;
-  for (const form of highlightForms(word)) {
-    let i = wholeWordIndex(form, sentence, from);
-    if (i === -1) i = wholeWordIndex(form, sentence, 0);
-    if (i === -1) i = sentence.toLocaleLowerCase('de').indexOf(form.toLocaleLowerCase('de'));
-    if (i === -1) continue;
-    const r = [i, i + form.length];
-    if (!ranges.some(([a, b]) => r[0] < b && a < r[1])) ranges.push(r);
-    from = Math.max(from, r[1]);
-  }
-  ranges.sort((x, y) => x[0] - y[0]);
-  const parts = [];
-  let pos = 0;
-  for (const [a, b] of ranges) {
-    if (a > pos) parts.push({ text: sentence.slice(pos, a), bold: false });
-    parts.push({ text: sentence.slice(a, b), bold: true });
-    pos = b;
-  }
-  if (pos < sentence.length) parts.push({ text: sentence.slice(pos), bold: false });
-  return parts;
-}
-
-/** ¿Contiene `sentence` la palabra X? Formas largas como texto, cortas (≤3) como palabra completa. */
-export function appears(word, sentence) {
-  const needles = [word.word, ...(word.highlight || [])].filter((n) => n && n.length >= 2);
-  const low = sentence.toLocaleLowerCase('de');
-  return needles.some((n) =>
-    n.length <= 3 ? wholeWordIndex(n, sentence) !== -1 : low.includes(n.toLocaleLowerCase('de')));
-}
+// ---------- Palabras ----------
 
 /** Lee words.json: ignora palabras sin frase, normaliza campos y desduplica ids. */
 export function decodeDeck(json) {
@@ -67,12 +9,10 @@ export function decodeDeck(json) {
   for (const raw of json.words || []) {
     if (!raw || !raw.word || !raw.sentence_de) continue;
     const w = { ...raw };
-    if (typeof w.highlight === 'string') w.highlight = [w.highlight];
-    if (!Array.isArray(w.highlight)) w.highlight = [];
-    if (typeof w.translations_en === 'string') w.translations_en = [w.translations_en];
-    if (!Array.isArray(w.translations_en)) w.translations_en = [];
-    let id = w.id || w.word.toLowerCase();
-    const base = id;
+    w.highlight = [].concat(w.highlight || []);
+    w.translations_en = [].concat(w.translations_en || []);
+    const base = w.id || w.word.toLowerCase();
+    let id = base;
     for (let n = 2; seen.has(id); n++) id = `${base}_${n}`;
     w.id = id;
     seen.add(id);
@@ -81,70 +21,148 @@ export function decodeDeck(json) {
   return words;
 }
 
-export function displayWord(w) {
-  return [w.article, w.word].filter(Boolean).join(' ');
-}
+export const displayWord = (w) => [w.article, w.word].filter(Boolean).join(' ');
+
+/** «die Kosten», «die Eltern»: el sustantivo de la lista ya es un plural. */
+export const isPluralOnly = (w) => w.pos === 'noun' && w.article === 'die' && w.plural === w.word;
 
 // ---------- Cola ----------
+//
+// Es una cola de prioridad: sale la palabra de menor `space` y, si hay empate, la de menor id. El id es el
+// puesto en la lista (1, 2, 3…) y es también el `space` inicial. Al contestar, `space` pasa a ser 1 si se
+// falla y 3 · 2^aciertos si se acierta, como mucho el total de palabras. No cambia hasta la respuesta siguiente.
+
+export const MISS_SPACE = 1;
+export const hitSpace = (hits, total) => Math.min(3 * 2 ** Math.min(hits, 30), total);
 
 export function dayKey(date = new Date()) {
   const p = (n) => String(n).padStart(2, '0');
   return `${date.getFullYear()}-${p(date.getMonth() + 1)}-${p(date.getDate())}`;
 }
 
-const unique = (ids) => [...new Set(ids)];
+/** Progreso de una cola: `cards` por palabra y `days` por día y aparato. */
+export const newDeckState = () => ({ cards: {}, days: {} });
 
-export function newQueue(ids) {
-  return { order: unique(ids), progress: {}, newWordsByDay: {}, answersByDay: {} };
+const sumDays = (deck, field, day) => {
+  let total = 0;
+  for (const devices of day ? [deck.days[day] || {}] : Object.values(deck.days)) {
+    for (const d of Object.values(devices)) total += d[field];
+  }
+  return total;
+};
+export const answeredTotal = (deck) => sumDays(deck, 'answers');
+export const answeredOn = (deck, day) => sumDays(deck, 'answers', day);
+export const newOn = (deck, day) => sumDays(deck, 'fresh', day);
+
+/** Id (texto) de la palabra que toca. `ids` es la lista en orden de estudio. */
+export function nextId(deck, ids) {
+  let best = 0;
+  let least = Infinity;
+  for (let i = 0; i < ids.length; i++) {
+    const space = deck.cards[ids[i]]?.space ?? i + 1;
+    if (space < least) { least = space; best = i; }
+  }
+  return ids[best];
 }
 
-export const current = (q) => q.order[0];
-export const streakOf = (q, id) => q.progress[id]?.streak ?? 0;
+/** Anota una respuesta y devuelve el nuevo `space` de la palabra. `total` es el número de palabras. */
+export function answer(deck, total, id, correct, device, date = new Date()) {
+  const day = dayKey(date);
+  const today = ((deck.days[day] ??= {})[device] ??= { answers: 0, fresh: 0 });
+  const c = (deck.cards[id] ??= { hits: 0, space: 0, seen: 0, right: 0, at: 0 });
+  if (c.seen === 0) today.fresh += 1;
+  today.answers += 1;
+  c.seen += 1;
+  if (correct) { c.hits += 1; c.right += 1; } else { c.hits = 0; }
+  c.space = correct ? hitSpace(c.hits, total) : MISS_SPACE;
+  c.at = Math.max(date.getTime(), c.at + 1);
+  return c.space;
+}
+
+export const startedCount = (deck) => Object.keys(deck.cards).length;
+export const countHitsAtLeast = (deck, n) => Object.values(deck.cards).filter((c) => c.hits >= n).length;
+
+/** Días seguidos con al menos una tarjeta, contando hasta hoy (o ayer, si hoy aún no hay ninguna). */
+export function dayStreak(deck, date = new Date()) {
+  const d = new Date(date.getFullYear(), date.getMonth(), date.getDate(), 12);
+  if (!answeredOn(deck, dayKey(d))) d.setDate(d.getDate() - 1);
+  let n = 0;
+  while (answeredOn(deck, dayKey(d))) { n += 1; d.setDate(d.getDate() - 1); }
+  return n;
+}
+
+// ---------- Fusión entre aparatos ----------
 
 /**
- * Responde a la primera palabra de la cola y la recoloca.
- * Fallo: i = 0 y vuelve en la posición 2. Acierto: i += 1 y vuelve en la posición 2^i + 2 (4, 6, 10, 18…).
+ * Incorpora `other` a `deck`: de cada palabra vale el repaso más reciente, y las tarjetas de cada día se
+ * suman por aparato (el contador de un aparato solo crece, así que vale el mayor).
  */
-export function answer(q, correct, date = new Date()) {
-  if (!q.order.length) return null;
-  const id = q.order.shift();
-  const p = q.progress[id] || { streak: 0, seen: 0, correct: 0, wrong: 0 };
-  const day = dayKey(date);
-  if (p.seen === 0) q.newWordsByDay[day] = (q.newWordsByDay[day] || 0) + 1;
-  q.answersByDay[day] = (q.answersByDay[day] || 0) + 1;
-  p.seen += 1;
-  p.lastSeen = date.toISOString();
-  if (correct) { p.streak += 1; p.correct += 1; } else { p.streak = 0; p.wrong += 1; }
-  q.progress[id] = p;
-  const position = correct ? hitPosition(p.streak) : MISS_POSITION;
-  q.order.splice(Math.min(position - 1, q.order.length), 0, id);
-  return id;
-}
-
-/** Adapta la cola a una lista nueva: las empezadas conservan su sitio, las nuevas siguen el archivo. */
-export function sync(q, ids) {
-  ids = unique(ids);
-  const valid = new Set(ids);
-  const started = (id) => (q.progress[id]?.seen ?? 0) > 0;
-  const unseen = ids.filter((id) => !started(id));
-  let u = 0;
-  const result = [];
-  const placed = new Set();
-  for (const id of q.order) {
-    if (!valid.has(id)) continue;
-    if (started(id)) { result.push(id); placed.add(id); }
-    else if (u < unseen.length) { result.push(unseen[u]); placed.add(unseen[u]); u++; }
+export function mergeDeck(deck, other) {
+  for (const [id, c] of Object.entries(other.cards || {})) {
+    if (!deck.cards[id] || c.at > deck.cards[id].at) deck.cards[id] = { ...c };
   }
-  for (const id of ids) if (!placed.has(id)) result.push(id);
-  q.order = result;
-  for (const id of Object.keys(q.progress)) if (!valid.has(id)) delete q.progress[id];
-  return q;
+  for (const [day, devices] of Object.entries(other.days || {})) {
+    const mine = (deck.days[day] ??= {});
+    for (const [device, d] of Object.entries(devices)) {
+      const m = (mine[device] ??= { answers: 0, fresh: 0 });
+      m.answers = Math.max(m.answers, d.answers);
+      m.fresh = Math.max(m.fresh, d.fresh);
+    }
+  }
+  return deck;
 }
 
-export const startedCount = (q) => Object.values(q.progress).filter((p) => p.seen > 0).length;
-export const countStreakAtLeast = (q, n) => Object.values(q.progress).filter((p) => p.streak >= n).length;
+// ---------- Artículo y plural escritos ----------
+
+/** Compara sin mayúsculas ni espacios de más. ß y ss valen igual; ä, ö y ü tienen que estar bien. */
+export const normalize = (s) =>
+  String(s).normalize('NFC').trim().replace(/\s+/g, ' ').toLocaleLowerCase('de').replace(/ß/g, 'ss');
+
+/** Qué se pide escribir de un sustantivo: {article, plural} (plural solo si lo tiene). */
+export function nounQuestion(w) {
+  if (w.pos !== 'noun' || !w.article) return null;
+  return { article: true, plural: Boolean(w.plural) && !isPluralOnly(w) };
+}
+
+export function checkNoun(w, given) {
+  const asked = nounQuestion(w);
+  const article = [w.article, ...(w.article_alt || [])].includes(normalize(given.article || ''));
+  const typed = normalize(given.plural || '').replace(/^die /, '');
+  const plural = !asked.plural || [w.plural, ...(w.plural_alt || [])].some((p) => normalize(p) === typed);
+  return { article, plural, correct: article && plural };
+}
 
 // ---------- Tarjetas ----------
+
+const isLetter = (ch) => /\p{L}/u.test(ch);
+const lower = (s) => s.toLocaleLowerCase('de');
+
+/** Primera aparición de `form` como palabra completa, sin distinguir mayúsculas. */
+export function wholeWordIndex(form, sentence, from = 0) {
+  const hay = lower(sentence);
+  const needle = lower(form);
+  if (!needle) return -1;
+  let i = hay.indexOf(needle, from);
+  while (i !== -1) {
+    const before = i > 0 ? sentence[i - 1] : ' ';
+    const after = sentence[i + needle.length] ?? ' ';
+    if (!isLetter(before) && !isLetter(after)) return i;
+    i = hay.indexOf(needle, i + 1);
+  }
+  return -1;
+}
+
+/** ¿Contiene `sentence` la palabra? Formas largas como texto, cortas (≤3) como palabra completa. */
+export function appears(word, sentence) {
+  const low = lower(sentence);
+  return [word.word, ...word.highlight]
+    .filter((n) => n && n.length >= 2)
+    .some((n) => (n.length <= 3 ? wholeWordIndex(n, sentence) !== -1 : low.includes(lower(n))));
+}
+
+/** Acepciones sueltas de la definición: «ice; ice cream (food)» → ice, ice cream. */
+export const glosses = (w) => (w.definition_en || '').split(' – ')[0].replace(/\([^)]*\)/g, '')
+  .split(/[;,]/).map((g) => g.trim().toLowerCase().replace(/^to /, '')).filter(Boolean);
 
 export const NEIGHBOURHOOD = 60;
 
@@ -156,63 +174,96 @@ function shuffle(arr, rand) {
   return arr;
 }
 
-/** Tarjeta de `word`: Z y dos distractores (V, W) que no contienen X ni comparten raíz. */
+/**
+ * Tarjeta de `word`: su frase y dos más de otras palabras, que ni la contienen, ni son de su familia,
+ * ni significan lo mismo.
+ */
 export function makeCard(word, deck, index, rand = Math.random, count = 2) {
-  const root = (word.root || '').toLowerCase();
+  const root = lower(word.root || '');
+  const meanings = new Set(glosses(word));
   const usable = (o) =>
     o.id !== word.id && o.sentence_de !== word.sentence_de && !appears(word, o.sentence_de) &&
-    !(root && root === (o.root || '').toLowerCase());
+    !(root && root === lower(o.root || '')) && !glosses(o).some((g) => meanings.has(g));
   const chosen = [];
-  const take = (cands) => {
-    for (const o of shuffle([...cands], rand)) {
+  const take = (candidates) => {
+    for (const o of shuffle([...candidates], rand)) {
       if (chosen.length >= count) break;
       if (usable(o) && !chosen.includes(o.sentence_de)) chosen.push(o.sentence_de);
     }
   };
-  if (index != null && index >= 0) {
-    take(deck.slice(Math.max(0, index - NEIGHBOURHOOD), index + NEIGHBOURHOOD + 1));
-  }
-  if (chosen.length < count) {
-    take(Array.from({ length: Math.min(400, deck.length) }, () => deck[Math.floor(rand() * deck.length)]));
-    if (chosen.length < count) take(deck);
-  }
+  take(deck.slice(Math.max(0, index - NEIGHBOURHOOD), index + NEIGHBOURHOOD + 1));
+  if (chosen.length < count) take(deck);
   const options = shuffle([...chosen, word.sentence_de], rand);
   return { word, options, correctIndex: options.indexOf(word.sentence_de) };
 }
 
-// ---------- Pantalla de uso ----------
+// ---------- Textos pulsables ----------
 
-/** ¿Aparece alguna forma de la palabra en `sentence` como palabra completa? */
-export function appearsAsWord(word, sentence) {
-  return [word.word, ...(word.highlight || [])]
-    .filter((n) => n && n.length >= 2)
-    .some((n) => wholeWordIndex(n, sentence) !== -1);
+const TOKEN = /[\p{L}]+(?:-[\p{L}]+)*/gu;
+
+/** Función que busca la palabra de la lista a la que pertenece una forma: ging → gehen. */
+export function formIndex(words, forms = {}) {
+  const heads = new Map();
+  const byRank = [...words].sort((a, b) => (a.rank || 1e6) - (b.rank || 1e6));
+  for (const w of byRank) if (!heads.has(w.word)) heads.set(w.word, w.id);
+  return (token) => heads.get(token) || (Object.hasOwn(forms, token) ? forms[token] : null);
 }
 
 /**
- * Lo que enseña la pantalla de uso: notas de uso (si la lista las trae), ejemplos y familia.
- * Los ejemplos son los de la lista (`examples`), la frase de la tarjeta y otras frases
- * de la lista que contienen la palabra.
+ * Trozos de una frase alemana: [{text, id, bold}]. `id` es la palabra que abre cada trozo al pulsarlo
+ * y `bold` marca las formas de `word`, si se indica.
  */
-export function usageInfo(word, deck, maxExamples = 6, maxFamily = 12) {
-  const examples = [];
-  const seen = new Set();
-  const add = (de, en, w = word) => {
-    if (!de || seen.has(de) || examples.length >= maxExamples) return;
-    seen.add(de);
-    examples.push({ de, en: en || '', parts: highlightParts(w, de) });
-  };
-  for (const ex of word.examples || []) add(ex.de, ex.en);
-  add(word.sentence_de, (word.translations_en || [])[0]);
-  for (const other of deck) {
-    if (examples.length >= maxExamples) break;
-    if (other.id !== word.id && appearsAsWord(word, other.sentence_de)) {
-      add(other.sentence_de, (other.translations_en || [])[0]);
+export function textParts(sentence, lookup, word = null) {
+  const marked = [];
+  if (word) {
+    let from = 0;
+    for (const form of word.highlight.length ? word.highlight : [word.word]) {
+      let i = wholeWordIndex(form, sentence, from);
+      if (i === -1) i = wholeWordIndex(form, sentence);
+      if (i === -1) i = lower(sentence).indexOf(lower(form));
+      if (i === -1) continue;
+      const end = i + form.length;
+      if (!marked.some(([a, b]) => i < b && a < end)) marked.push([i, end]);
+      from = Math.max(from, end);
     }
   }
-  const root = (word.root || '').toLowerCase();
-  const family = root
-    ? deck.filter((o) => o.id !== word.id && (o.root || '').toLowerCase() === root).slice(0, maxFamily)
-    : [];
-  return { usage: word.usage_en || '', examples, family };
+  const pieces = marked.map(([a, b]) => ({ a, b, id: word.id, bold: true }));
+  for (const m of sentence.matchAll(TOKEN)) {
+    const a = m.index;
+    const b = a + m[0].length;
+    const id = lookup(m[0]);
+    if (id && !marked.some(([x, y]) => a < y && x < b)) pieces.push({ a, b, id, bold: false });
+  }
+  pieces.sort((x, y) => x.a - y.a);
+  const parts = [];
+  let pos = 0;
+  for (const { a, b, id, bold } of pieces) {
+    if (a > pos) parts.push({ text: sentence.slice(pos, a), id: null, bold: false });
+    parts.push({ text: sentence.slice(a, b), id, bold });
+    pos = b;
+  }
+  if (pos < sentence.length) parts.push({ text: sentence.slice(pos), id: null, bold: false });
+  return parts;
+}
+
+// ---------- Página de la palabra ----------
+
+/** Ejemplos (los suyos, su frase y otras de la lista que la contienen) y palabras de su familia. */
+export function wordPage(word, deck, maxExamples = 5, maxFamily = 12) {
+  const examples = [];
+  const add = (de, en) => {
+    if (examples.length < maxExamples && !examples.some((e) => e.de === de)) examples.push({ de, en: en || '' });
+  };
+  for (const e of word.examples || []) add(e.de, e.en);
+  add(word.sentence_de, word.translations_en[0]);
+  const forms = [word.word, ...(word.highlight.length === 1 ? word.highlight : [])].filter((f) => f.length > 1);
+  for (const o of deck) {
+    if (examples.length >= maxExamples) break;
+    if (o.id !== word.id && forms.some((f) => wholeWordIndex(f, o.sentence_de) !== -1)) {
+      add(o.sentence_de, o.translations_en[0]);
+    }
+  }
+  const root = lower(word.root || '');
+  const family = root ? deck.filter((o) => o.id !== word.id && lower(o.root || '') === root) : [];
+  return { examples, family: family.slice(0, maxFamily) };
 }

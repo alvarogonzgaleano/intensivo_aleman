@@ -1,0 +1,166 @@
+#- building, SPD, Tolle, Stolle, Kaiserslautern, lauterbach, Hurensohn, Mendelssohn, Schäuble, Schaute, Warschau, gruppen, Denke, her, Los, Gewählte, Rund, Grundriß, worten, Inform
+# root=schaffen | theme=Trabajo y economía
+schaffen|v|to manage, to make it; to create|Wir **schaffen** das!|We can do it!|💪
+verschaffen|v|to obtain, to provide|Er hat sich einen Überblick **verschafft**.|He got himself an overview.|
+abschaffen|v|to abolish|Die Todesstrafe wurde **abgeschafft**.|The death penalty was abolished.|
+die Abschaffung|n|abolition|Sie fordern die **Abschaffung** der Gebühren.|They are demanding the abolition of the fees.|
+erschaffen|v|to create|Der Künstler hat eine neue Welt **erschaffen**.|The artist created a new world.|
+die Schaffung|n|creation|Die **Schaffung** neuer Jobs ist wichtig.|Creating new jobs is important.|
+anschaffen|v|to buy, to acquire|Wir haben uns ein neues Auto **angeschafft**.|We've bought a new car.|
+die Anschaffung|n|purchase, acquisition|Das war eine teure **Anschaffung**.|That was an expensive purchase.|
+beschaffen|v|to obtain, to procure|Kannst du Karten **beschaffen**?|Can you get hold of tickets?|
+die Beschaffung|n|procurement|Die **Beschaffung** der Materialien dauert.|Procuring the materials takes time.|
+die Beschaffenheit|n|nature, quality, condition|Die **Beschaffenheit** des Bodens ist wichtig.|The nature of the soil is important.|
+der Schaffner|n|conductor (train)|Der **Schaffner** kontrolliert die Fahrkarten.|The conductor checks the tickets.|
+das Geschäft|n|shop; business|Das **Geschäft** schließt um acht.|The shop closes at eight.|
+geschäftlich|adj|on business, commercial|Ich bin **geschäftlich** in Wien.|I'm in Vienna on business.|
+die Geschäftsführung|n|management|Die **Geschäftsführung** informiert die Mitarbeiter.|The management informs the staff.|
+die Geschäftsstelle|n|office, branch|Die **Geschäftsstelle** ist montags geöffnet.|The office is open on Mondays.|
+der Geschäftsbereich|n|division, business area|Der **Geschäftsbereich** wächst.|The division is growing.|
+die Geschäftsreise|n|business trip|Er ist auf **Geschäftsreise**.|He's on a business trip.|
+# root=Vater | theme=Personas y relaciones
+der Vater|n|father|Mein **Vater** ist Ingenieur.|My father is an engineer.|👨
+das Vaterland|n|fatherland|Er kämpfte für sein **Vaterland**.|He fought for his fatherland.|
+der Schwiegervater|n|father-in-law|Mein **Schwiegervater** kocht sehr gut.|My father-in-law cooks very well.|
+väterlich|adj|fatherly, paternal|Er gab mir einen **väterlichen** Rat.|He gave me some fatherly advice.|
+der Vetter|n|cousin (male, dated)|Mein **Vetter** wohnt in Hamburg.|My cousin lives in Hamburg.|
+# root=Mutter | theme=Personas y relaciones
+die Mutter|n|mother|Meine **Mutter** ruft jeden Sonntag an.|My mother calls every Sunday.|👩
+die Schwiegermutter|n|mother-in-law|Die **Schwiegermutter** kommt zu Besuch.|The mother-in-law is coming to visit.|
+mütterlich|adj|motherly, maternal|Sie ist sehr **mütterlich**.|She's very motherly.|
+der Mutterschutz|n|maternity protection/leave|Sie ist im **Mutterschutz**.|She's on maternity leave.|
+# root=Sohn | theme=Personas y relaciones
+der Sohn|n|son|Unser **Sohn** studiert in Berlin.|Our son is studying in Berlin.|👦
+der Schwiegersohn|n|son-in-law|Der **Schwiegersohn** hilft beim Umzug.|The son-in-law is helping with the move.|
+die Tochter|n|daughter|Ihre **Tochter** ist fünf Jahre alt.|Her daughter is five years old.|👧
+die Tochtergesellschaft|n|subsidiary|Die Firma hat eine **Tochtergesellschaft** in Polen.|The company has a subsidiary in Poland.|
+der Bruder|n|brother|Mein **Bruder** ist älter als ich.|My brother is older than me.|
+# root=Preis | theme=Trabajo y economía
+der Preis|n|price; prize|Der **Preis** ist zu hoch.|The price is too high.|🏷️
+preiswert|adj|inexpensive, good value|Das Restaurant ist sehr **preiswert**.|The restaurant is very good value.|
+preisen|v|to praise|Alle **priesen** seinen Mut.|Everyone praised his courage.|
+der Preisträger|n|prizewinner|Die **Preisträgerin** hielt eine Rede.|The prizewinner gave a speech.|
+preisgeben|v|to reveal, to give away|Er wollte seinen Namen nicht **preisgeben**.|He didn't want to reveal his name.|
+die Preisverleihung|n|award ceremony|Die **Preisverleihung** ist im Mai.|The award ceremony is in May.|
+der Nobelpreis|n|Nobel Prize|Sie hat den **Nobelpreis** gewonnen.|She won the Nobel Prize.|🏅
+der Mietpreis|n|rent (price)|Die **Mietpreise** in München sind hoch.|Rents in Munich are high.|
+das Preisgeld|n|prize money|Das **Preisgeld** beträgt 10.000 Euro.|The prize money is 10,000 euros.|
+# root=falsch | theme=Cualidades y descripciones
+falsch|adj|wrong, false|Die Antwort ist **falsch**.|The answer is wrong.|❌
+fälschen|v|to forge, to fake|Er hat die Unterschrift **gefälscht**.|He forged the signature.|
+die Fälschung|n|forgery, fake|Das Bild ist eine **Fälschung**.|The painting is a forgery.|
+fälschlicherweise|adv|wrongly, mistakenly|Er wurde **fälschlicherweise** verhaftet.|He was wrongly arrested.|
+# root=Million | theme=Números y cantidades
+die Million|n|million|Die Stadt hat eine **Million** Einwohner.|The city has a million inhabitants.|
+der Millionär|n|millionaire|Er ist **Millionär** geworden.|He has become a millionaire.|
+die Milliarde|n|billion|Das Projekt kostet eine **Milliarde** Euro.|The project costs a billion euros.|
+tausend|num|thousand|Das kostet **tausend** Euro.|That costs a thousand euros.|
+hundert|num|hundred|Es waren über **hundert** Leute da.|There were over a hundred people there.|💯
+# root=bald | theme=Tiempo y calendario
+bald|adv|soon|Bis **bald**!|See you soon!|
+baldig|adj|speedy, early|Gute Besserung und **baldige** Genesung!|Get well soon!|
+# root=Wort | theme=Comunicación y lenguaje
+das Wort|n|word|Wie schreibt man dieses **Wort**?|How do you spell this word?|💬
+die Antwort|n|answer|Ich warte noch auf eine **Antwort**.|I'm still waiting for an answer.|
+antworten|v|to answer, to reply|Bitte **antworte** mir bald.|Please answer me soon.|
+beantworten|v|to answer (a question)|Kannst du meine Frage **beantworten**?|Can you answer my question?|
+verantwortlich|adj|responsible|Wer ist dafür **verantwortlich**?|Who is responsible for that?|
+der Verantwortliche|n|person responsible|Die **Verantwortlichen** müssen zurücktreten.|Those responsible must resign.|
+die Verantwortung|n|responsibility|Sie trägt die **Verantwortung** für das Team.|She bears responsibility for the team.|
+verantworten|v|to answer for, to be accountable for|Er muss sich vor Gericht **verantworten**.|He has to answer for it in court.|
+das Stichwort|n|keyword; cue|Das **Stichwort** ist „Nachhaltigkeit“.|The keyword is "sustainability".|
+befürworten|v|to support, to advocate|Ich **befürworte** den Plan.|I support the plan.|
+das Vorwort|n|preface, foreword|Das **Vorwort** ist sehr lang.|The foreword is very long.|
+wörtlich|adj|literal, word for word|Übersetze nicht so **wörtlich**!|Don't translate so literally!|
+der Wortschatz|n|vocabulary|Ich will meinen **Wortschatz** erweitern.|I want to expand my vocabulary.|
+der Wortlaut|n|wording|Hier ist der genaue **Wortlaut**.|Here is the exact wording.|
+# root=Gesellschaft | theme=Sociedad, política y ley
+die Gesellschaft|n|society; company|Wir leben in einer modernen **Gesellschaft**.|We live in a modern society.|
+gesellschaftlich|adj|social, societal|Das ist ein **gesellschaftliches** Problem.|That's a social problem.|
+der Gesellschafter|n|partner, shareholder|Er ist **Gesellschafter** der Firma.|He's a partner in the firm.|
+die Fluggesellschaft|n|airline|Welche **Fluggesellschaft** fliegt nach Lima?|Which airline flies to Lima?|
+die Aktiengesellschaft|n|public limited company (AG)|Die Firma ist eine **Aktiengesellschaft**.|The firm is a public limited company.|
+die Zivilgesellschaft|n|civil society|Die **Zivilgesellschaft** ist aktiv.|Civil society is active.|
+der Geselle|n|journeyman|Der **Geselle** arbeitet beim Bäcker.|The journeyman works at the baker's.|
+gesellig|adj|sociable|Er ist ein sehr **geselliger** Mensch.|He's a very sociable person.|
+# root=Freund | theme=Personas y relaciones
+der Freundeskreis|n|circle of friends|Sie hat einen großen **Freundeskreis**.|She has a large circle of friends.|
+freundschaftlich|adj|friendly, amicable|Sie trennten sich **freundschaftlich**.|They parted amicably.|
+die Freundlichkeit|n|friendliness, kindness|Danke für Ihre **Freundlichkeit**.|Thank you for your kindness.|
+die Gastfreundschaft|n|hospitality|Danke für eure **Gastfreundschaft**!|Thanks for your hospitality!|
+# root=Kopf | theme=Cuerpo y salud
+der Kopf|n|head|Mir tut der **Kopf** weh.|My head hurts.|🧠
+köpfen|v|to head (ball); to behead|Er **köpfte** den Ball ins Tor.|He headed the ball into the goal.|
+das Kopftuch|n|headscarf|Sie trägt ein **Kopftuch**.|She wears a headscarf.|
+der Kopfhörer|n|headphones|Ich höre Musik mit **Kopfhörern**.|I listen to music with headphones.|🎧
+die Kopfschmerzen|n|headache|Ich habe **Kopfschmerzen**.|I have a headache.|🤕
+der Kopfsalat|n|lettuce|Wir brauchen einen **Kopfsalat**.|We need a lettuce.|🥬
+# root=Partei | theme=Sociedad, política y ley
+die Partei|n|(political) party|Welche **Partei** wählst du?|Which party do you vote for?|🗳️
+der Parteitag|n|party conference|Der **Parteitag** ist im Herbst.|The party conference is in autumn.|
+die Volkspartei|n|major party (people's party)|Die **Volksparteien** verlieren Wähler.|The major parties are losing voters.|
+die Regierungspartei|n|ruling party|Die **Regierungspartei** hat die Mehrheit.|The ruling party has the majority.|
+der Parteivorsitzende|n|party leader|Der **Parteivorsitzende** trat zurück.|The party leader resigned.|
+das Parteimitglied|n|party member|Er ist seit 20 Jahren **Parteimitglied**.|He has been a party member for 20 years.|
+die Oppositionspartei|n|opposition party|Die **Oppositionspartei** kritisiert das Gesetz.|The opposition party criticises the law.|
+parteiisch|adj|biased, partial|Der Schiedsrichter war **parteiisch**.|The referee was biased.|
+# root=reden | theme=Comunicación y lenguaje
+reden|v|to talk, to speak|Wir müssen **reden**.|We need to talk.|🗣️
+die Rede|n|speech|Der Präsident hielt eine lange **Rede**.|The president gave a long speech.|
+die Ausrede|n|excuse|Das ist doch nur eine **Ausrede**!|That's just an excuse!|
+ausreden|v|to finish speaking; to talk out of|Lass mich bitte **ausreden**!|Please let me finish!|
+verabreden|v|(sich) to arrange to meet|Wir haben uns für Freitag **verabredet**.|We've arranged to meet on Friday.|
+die Verabredung|n|appointment, date|Ich habe heute eine **Verabredung**.|I have a date today.|
+überreden|v|to persuade|Sie hat mich **überredet** mitzukommen.|She persuaded me to come along.|
+einreden|v|to talk into, to persuade|Das hat er dir nur **eingeredet**.|He just talked you into believing that.|
+das Gerede|n|gossip, talk|Hör nicht auf das **Gerede**.|Don't listen to the gossip.|
+mitreden|v|to have a say, to join in|Hier will jeder **mitreden**.|Everyone wants to have a say here.|
+die Redewendung|n|idiom, expression|Das ist eine typische deutsche **Redewendung**.|That's a typical German idiom.|
+der Redner|n|speaker, orator|Der **Redner** sprach eine Stunde.|The speaker spoke for an hour.|
+der Redakteur|n|editor (journalism)|Sie arbeitet als **Redakteurin** bei einer Zeitung.|She works as an editor at a newspaper.|
+die Redaktion|n|editorial office|Schreiben Sie an die **Redaktion**.|Write to the editorial office.|
+# root=hoffen | theme=Emociones y carácter
+hoffen|v|to hope|Ich **hoffe**, du hast recht.|I hope you're right.|🤞
+die Hoffnung|n|hope|Wir geben die **Hoffnung** nicht auf.|We're not giving up hope.|
+hoffentlich|adv|hopefully|**Hoffentlich** regnet es morgen nicht.|Hopefully it won't rain tomorrow.|
+erhoffen|v|(sich) to hope for|Was **erhoffst** du dir davon?|What do you hope to get out of it?|
+hoffnungslos|adj|hopeless|Die Lage ist **hoffnungslos**.|The situation is hopeless.|
+# root=Glied | theme=Sociedad, política y ley
+das Mitglied|n|member|Ich bin **Mitglied** im Sportverein.|I'm a member of the sports club.|
+die Mitgliedschaft|n|membership|Die **Mitgliedschaft** kostet 50 Euro im Jahr.|Membership costs 50 euros a year.|
+das Vorstandsmitglied|n|board member|Sie ist neues **Vorstandsmitglied**.|She's a new board member.|
+die Mitgliederversammlung|n|general meeting (of members)|Die **Mitgliederversammlung** findet im März statt.|The general meeting takes place in March.|
+das Gründungsmitglied|n|founding member|Er ist **Gründungsmitglied** des Vereins.|He's a founding member of the club.|
+das Glied|n|limb; link|Mir tun alle **Glieder** weh.|All my limbs ache.|
+gliedern|v|to structure, to divide|Der Text ist in drei Teile **gegliedert**.|The text is divided into three parts.|
+die Gliederung|n|structure, outline|Mach zuerst eine **Gliederung**.|First make an outline.|
+# root=wünschen | theme=Emociones y carácter
+wünschen|v|to wish|Ich **wünsche** dir alles Gute!|I wish you all the best!|🌠
+der Wunsch|n|wish|Was ist dein größter **Wunsch**?|What's your greatest wish?|
+erwünscht|adj|desired, welcome|Rauchen ist hier nicht **erwünscht**.|Smoking is not welcome here.|
+unerwünscht|adj|unwanted|Das hat **unerwünschte** Folgen.|That has unwanted consequences.|
+wünschenswert|adj|desirable|Mehr Grün in der Stadt wäre **wünschenswert**.|More green in the city would be desirable.|
+das Wunder|n|miracle, wonder|Es ist ein **Wunder**, dass niemand verletzt wurde.|It's a miracle no one was hurt.|
+verwundern|v|to surprise, to astonish|Das **verwundert** mich nicht.|That doesn't surprise me.|
+wunderbar|adj|wonderful|Das Wetter ist **wunderbar**!|The weather is wonderful!|
+wundern|v|(sich) to be surprised|Ich **wundere** mich über sein Verhalten.|I'm surprised by his behaviour.|
+bewundern|v|to admire|Ich **bewundere** deine Geduld.|I admire your patience.|
+die Bewunderung|n|admiration|Sie sprach mit **Bewunderung** von ihm.|She spoke of him with admiration.|
+# root=fangen | theme=Acciones cotidianas
+fangen|v|to catch|Kannst du den Ball **fangen**?|Can you catch the ball?|⚾
+der Gefangene|n|prisoner|Die **Gefangenen** wurden freigelassen.|The prisoners were released.|
+anfänglich|adj|initial|Nach **anfänglichen** Problemen läuft es gut.|After initial problems it's going well.|
+der Fang|n|catch|Der Fischer ist mit seinem **Fang** zufrieden.|The fisherman is happy with his catch.|
+einfangen|v|to catch, to capture|Das Foto **fängt** die Stimmung gut **ein**.|The photo captures the mood well.|
+der Anfang|n|beginning, start|Am **Anfang** war alles schwer.|At the beginning everything was difficult.|
+anfangen|v|to begin, to start|Wann **fängt** der Film **an**?|When does the film start?|
+anfangs|adv|at first|**Anfangs** verstand ich nichts.|At first I didn't understand anything.|
+der Anfänger|n|beginner|Der Kurs ist für **Anfänger**.|The course is for beginners.|
+der Neuanfang|n|fresh start|Sie wagt einen **Neuanfang** in Berlin.|She's daring a fresh start in Berlin.|
+gefangen|adj|captured, trapped|Der Vogel ist im Netz **gefangen**.|The bird is trapped in the net.|
+das Gefängnis|n|prison|Er sitzt im **Gefängnis**.|He's in prison.|🔒
+der Empfang|n|reception; receipt|Das Handy hat hier keinen **Empfang**.|The phone has no reception here.|
+empfangen|v|to receive; to welcome|Sie hat uns herzlich **empfangen**.|She welcomed us warmly.|
+der Empfänger|n|recipient, addressee|Der **Empfänger** ist unbekannt verzogen.|The addressee has moved, address unknown.|
+der Umfang|n|extent, scope; circumference|Der **Umfang** der Arbeit ist groß.|The scope of the work is large.|
+umfangreich|adj|extensive|Er hat **umfangreiche** Kenntnisse.|He has extensive knowledge.|

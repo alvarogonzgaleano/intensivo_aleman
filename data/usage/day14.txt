@@ -1,0 +1,749 @@
+# Day 14 usage notes
+@ je
+u: Adverb "ever; each, per"; with a comparative: "je ... desto/umso" = the more ... the more (je-clause has the verb at the end). "Je nachdem" = it depends.
+e: Kommst du mit? – Je nachdem. | Are you coming? – It depends.
+e: Das ist der beste Film, den ich je gesehen habe. | That's the best film I've ever seen.
+@ desto
+u: Adverb used with je: "je + comparative ..., desto + comparative" = the ... the ... (desto is followed by verb-second word order).
+e: Je länger ich warte, desto nervöser werde ich. | The longer I wait, the more nervous I get.
+e: Je mehr, desto besser. | The more the merrier.
+@ deshalb
+u: Adverb "therefore, that's why, so" (verb follows directly).
+e: Ich habe verschlafen, deshalb bin ich zu spät. | I overslept, that's why I'm late.
+e: Deshalb frage ich ja! | That's why I'm asking!
+@ halb
+u: Adjective/adverb "half". Telling time: "halb acht" = 7:30 (half way to eight!). "Halb so ..." = half as ...
+e: Wir treffen uns um halb drei. | We're meeting at half past two.
+e: Das Glas ist halb voll. | The glass is half full.
+@ haelfte
+u: Feminine noun "half". "Zur Hälfte" = half; "meine bessere Hälfte" = my better half.
+e: Ich habe nur die Hälfte verstanden. | I only understood half of it.
+e: Das ist zur Hälfte fertig. | It's half finished.
+@ halbieren
+u: Regular verb "to halve, to cut in half".
+e: Die Zahl der Unfälle hat sich halbiert. | The number of accidents has halved.
+e: Er halbierte den Apfel. | He cut the apple in half.
+@ oberhalb
+u: Preposition with the genitive "above". Opposite: unterhalb.
+e: Oberhalb von 2000 Metern liegt Schnee. | There's snow above 2,000 metres.
+e: Die Wunde ist oberhalb des Knies. | The wound is above the knee.
+@ unterhalb
+u: Preposition with the genitive "below, beneath".
+e: Die Temperatur liegt unterhalb von null. | The temperature is below zero.
+e: Der Schmerz ist unterhalb der Rippen. | The pain is below the ribs.
+@ jung
+u: Adjective "young". Comparative jünger, superlative am jüngsten. "Jung und Alt" = young and old.
+e: Jung und Alt feierten zusammen. | Young and old celebrated together.
+e: Er hat sehr jung geheiratet. | He married very young.
+@ junge
+u: Masculine n-noun "boy" (den/dem Jungen; plural Jungen, colloquially Jungs). Not to be confused with the adjective "junge".
+e: Ist es ein Junge oder ein Mädchen? | Is it a boy or a girl?
+e: Die Jungs gehen heute Abend aus. | The guys are going out tonight.
+@ jugend
+u: Feminine noun "youth (period); young people".
+e: Die Jugend von heute liest weniger. | Young people today read less.
+e: In ihrer Jugend wohnte sie in Paris. | In her youth she lived in Paris.
+@ jugendamt
+u: Neuter noun "youth welfare office, child protective services".
+e: Das Jugendamt kümmert sich um das Kind. | The youth welfare office is looking after the child.
+e: Die Schule informierte das Jugendamt. | The school informed child protective services.
+@ jugendliche
+u: Noun declined like an adjective "young person, teenager": der/die Jugendliche, ein Jugendlicher.
+e: Für Jugendliche unter 16 ist der Film verboten. | The film is banned for under-16s.
+e: Ein Jugendlicher hat das Fenster eingeschlagen. | A teenager smashed the window.
+@ jugendlich
+u: Adjective "youthful; juvenile, teenage".
+e: Er hat einen jugendlichen Stil. | He has a youthful style.
+e: Jugendliche Täter bekommen mildere Strafen. | Juvenile offenders get milder sentences.
+@ jugendherberge
+u: Feminine noun "youth hostel".
+e: Die Jugendherberge ist günstig. | The youth hostel is cheap.
+e: Die Klasse übernachtet in einer Jugendherberge. | The class is staying at a youth hostel.
+@ juengling
+u: Masculine noun "youth, young man" (literary, old-fashioned).
+e: Er war damals ein Jüngling von 18 Jahren. | He was then a young man of 18.
+e: Der Jüngling verliebte sich in die Prinzessin. | The young man fell in love with the princess.
+@ juenger
+u: Comparative of jung "younger"; "jüngere" can also mean "fairly young".
+e: Sie ist drei Jahre jünger als ich. | She's three years younger than me.
+e: Er sieht jünger aus, als er ist. | He looks younger than he is.
+@ auge
+u: Neuter noun "eye" (plural Augen). "Unter vier Augen" = in private; "ein Auge zudrücken" = to turn a blind eye; "im Auge behalten" = to keep an eye on.
+e: Können wir unter vier Augen sprechen? | Can we talk in private?
+e: Ich drücke noch einmal ein Auge zu. | I'll turn a blind eye this time.
+@ augenarzt
+u: Masculine noun "eye doctor, ophthalmologist" (feminine Augenärztin).
+e: Der Augenarzt hat mir eine Brille verschrieben. | The eye doctor prescribed glasses.
+e: Ich muss zum Augenarzt. | I need to see the eye doctor.
+@ augenblick
+u: Masculine noun "moment, instant". "Im Augenblick" = at the moment.
+e: Im Augenblick habe ich keine Zeit. | I don't have time at the moment.
+e: Das war der schönste Augenblick meines Lebens. | That was the best moment of my life.
+@ augenblicklich
+u: Adjective/adverb "at present, currently; immediately".
+e: Verlassen Sie augenblicklich das Gebäude! | Leave the building immediately!
+e: Die augenblickliche Lage ist ruhig. | The current situation is calm.
+@ augenhoehe
+u: Feminine noun "eye level". "Auf Augenhöhe" = as equals.
+e: Hängen Sie das Bild auf Augenhöhe. | Hang the picture at eye level.
+e: Die Verhandlungen finden auf Augenhöhe statt. | The negotiations take place between equals.
+@ augenbraue
+u: Feminine noun "eyebrow".
+e: Sie zupft sich die Augenbrauen. | She plucks her eyebrows.
+e: Er hat buschige Augenbrauen. | He has bushy eyebrows.
+@ augenmerk
+u: Neuter noun "attention, focus". "Das Augenmerk richten auf" = to focus attention on.
+e: Wir richten unser Augenmerk auf die Kunden. | We focus our attention on the customers.
+e: Besonderes Augenmerk gilt der Sicherheit. | Particular attention is paid to safety.
+@ augenzeuge
+u: Masculine n-noun "eyewitness" (feminine Augenzeugin).
+e: Die Polizei sucht Augenzeugen. | The police are looking for eyewitnesses.
+e: Laut einer Augenzeugin fuhr das Auto zu schnell. | According to an eyewitness, the car was going too fast.
+@ morgen
+u: Masculine noun "morning". "Am Morgen" = in the morning; "heute Morgen" = this morning; "Guten Morgen!"
+e: Heute Morgen war es sehr kalt. | It was very cold this morning.
+e: Am Morgen gehe ich joggen. | I go jogging in the morning.
+@ morgen-adv
+u: Adverb "tomorrow". "Morgen früh" = tomorrow morning; "morgen Abend" = tomorrow evening.
+e: Morgen früh fahre ich los. | I'm setting off tomorrow morning.
+e: Was machst du morgen Abend? | What are you doing tomorrow evening?
+@ morgens
+u: Adverb "in the morning(s), every morning".
+e: Um sieben Uhr morgens klingelt mein Wecker. | My alarm goes off at seven in the morning.
+e: Ich bin morgens sehr müde. | I'm very tired in the mornings.
+@ uebermorgen
+u: Adverb "the day after tomorrow".
+e: Übermorgen ist schon Freitag. | The day after tomorrow is already Friday.
+e: Ich komme frühestens übermorgen. | I'll come the day after tomorrow at the earliest.
+@ morgig
+u: Adjective "tomorrow's" (only before nouns).
+e: Die morgige Sitzung fällt aus. | Tomorrow's meeting is cancelled.
+e: Wie wird das morgige Wetter? | What will tomorrow's weather be like?
+@ beginnen
+u: Irregular verb (begann, begonnen) "to begin, to start"; "beginnen mit" = to start (something); slightly more formal than anfangen.
+e: Wann beginnt der Film? | When does the film start?
+e: Wir beginnen mit einer kurzen Übung. | We'll begin with a short exercise.
+@ beginn
+u: Masculine noun "beginning, start". "Zu Beginn" = at the beginning; "seit Beginn" = since the start.
+e: Seit Beginn des Jahres ist alles teurer. | Everything has been more expensive since the start of the year.
+e: Der Beginn der Vorstellung verzögert sich. | The start of the performance is delayed.
+@ vier
+u: Number "four". "Auf allen vieren" = on all fours; "unter vier Augen" = in private.
+e: Das Baby krabbelt auf allen vieren. | The baby is crawling on all fours.
+e: Es ist vier Uhr. | It's four o'clock.
+@ viert
+u: Ordinal "fourth" (declined: der vierte). "Zu viert" = as a group of four.
+e: Wir waren zu viert. | There were four of us.
+e: Heute ist der vierte Mai. | Today is the fourth of May.
+@ viertel
+u: Neuter noun "quarter; district, neighbourhood". Time: "Viertel nach/vor" = quarter past/to; "Dreiviertel acht" (regional) = 7:45.
+e: Es ist Viertel vor neun. | It's a quarter to nine.
+e: Wir wohnen in einem ruhigen Viertel. | We live in a quiet neighbourhood.
+@ viertelfinale
+u: Neuter noun "quarter-final".
+e: Im Viertelfinale verloren sie gegen Spanien. | They lost to Spain in the quarter-final.
+e: Das Viertelfinale ist am Samstag. | The quarter-final is on Saturday.
+@ viertelstunde
+u: Feminine noun "quarter of an hour".
+e: Der Bus kommt jede Viertelstunde. | The bus comes every quarter of an hour.
+e: In einer Viertelstunde bin ich da. | I'll be there in a quarter of an hour.
+@ vierzig
+u: Number "forty"; "die Vierziger" = one's forties / the forties.
+e: Er ist Mitte vierzig. | He's in his mid-forties.
+e: Die Fahrt dauert vierzig Minuten. | The journey takes forty minutes.
+@ vierzehn
+u: Number "fourteen". "Vierzehn Tage" = two weeks, a fortnight.
+e: Wir fahren für vierzehn Tage nach Italien. | We're going to Italy for a fortnight.
+e: Der Bus Nummer vierzehn fährt zum Zoo. | Bus number fourteen goes to the zoo.
+@ quartal
+u: Neuter noun "quarter (of a year)".
+e: Die Zahlen für das dritte Quartal sind gut. | The third-quarter figures are good.
+e: Die Rechnung kommt jedes Quartal. | The bill comes every quarter.
+@ auto
+u: Neuter noun "car" (= Wagen). "Auto fahren" = to drive.
+e: Kannst du Auto fahren? | Can you drive?
+e: Das Auto springt nicht an. | The car won't start.
+@ autobahn
+u: Feminine noun "motorway, highway". Parts of German Autobahnen have no general speed limit (recommended 130 km/h).
+e: Auf der Autobahn darf man hier 120 fahren. | On this stretch of motorway you can do 120.
+e: Wir nehmen die Autobahn nach München. | We're taking the motorway to Munich.
+@ autofahrer
+u: Masculine noun "driver, motorist" (feminine Autofahrerin).
+e: Der Autofahrer hat den Radfahrer übersehen. | The driver didn't see the cyclist.
+e: Autofahrer müssen mehr für Benzin zahlen. | Motorists have to pay more for petrol.
+@ elektroauto
+u: Neuter noun "electric car" (also E-Auto).
+e: Das Elektroauto lädt über Nacht. | The electric car charges overnight.
+e: Elektroautos werden immer günstiger. | Electric cars are getting cheaper.
+@ automobil
+u: Neuter noun "automobile, motor car" (formal or historical).
+e: Carl Benz baute 1886 das erste Automobil. | Carl Benz built the first automobile in 1886.
+e: Das Museum zeigt alte Automobile. | The museum shows old motor cars.
+@ automatisch
+u: Adjective/adverb "automatic(ally)".
+e: Das Licht geht automatisch aus. | The light switches off automatically.
+e: Das Abo verlängert sich automatisch. | The subscription renews automatically.
+@ automat
+u: Masculine n-noun "vending machine, machine" (den/dem Automaten).
+e: Der Automat gibt kein Wechselgeld. | The machine doesn't give change.
+e: Am Automaten gibt es Snacks und Getränke. | There are snacks and drinks at the vending machine.
+@ automatisieren
+u: Regular verb "to automate".
+e: Viele Arbeitsschritte lassen sich automatisieren. | Many work steps can be automated.
+e: Die Produktion ist voll automatisiert. | Production is fully automated.
+@ autonom
+u: Adjective "autonomous, self-governing; self-driving".
+e: Autonome Autos fahren ohne Fahrer. | Self-driving cars drive without a driver.
+e: Die Schulen arbeiten autonom. | The schools operate autonomously.
+@ kaufen
+u: Regular verb "to buy". "Sich (dative) etwas kaufen" = to buy oneself something.
+e: Ich habe mir neue Schuhe gekauft. | I've bought myself new shoes.
+e: Wo kann man hier Tickets kaufen? | Where can you buy tickets here?
+@ ausverkauft
+u: Adjective "sold out".
+e: Die Tickets waren in einer Stunde ausverkauft. | The tickets sold out in an hour.
+e: Das Produkt ist leider ausverkauft. | Unfortunately the product is sold out.
+@ verkauf
+u: Masculine noun "sale; sales (department)". "Zum Verkauf stehen" = to be for sale.
+e: Das Haus steht zum Verkauf. | The house is up for sale.
+e: Sie arbeitet im Verkauf. | She works in sales.
+@ verkaufen
+u: Inseparable verb "to sell". "Zu verkaufen" = for sale; sich gut verkaufen = to sell well.
+e: Zu verkaufen: Fahrrad, fast neu. | For sale: bike, almost new.
+e: Das Buch verkauft sich gut. | The book is selling well.
+@ kauf
+u: Masculine noun "purchase, buying". "In Kauf nehmen" = to accept, to put up with.
+e: Für den Job nehme ich einen langen Weg in Kauf. | I'll put up with a long commute for the job.
+e: Das war ein guter Kauf. | That was a good buy.
+@ einkaufen
+u: Separable verb "to shop, to go shopping; to buy (supplies)".
+e: Ich kaufe meistens online ein. | I mostly shop online.
+e: Wer kauft heute ein? | Who's doing the shopping today?
+@ einkauf
+u: Masculine noun "shopping, purchase; purchasing (department)". Plural Einkäufe = shopping (items).
+e: Er trägt die Einkäufe nach Hause. | He's carrying the shopping home.
+e: Sie arbeitet im Einkauf. | She works in purchasing.
+@ kaeufer
+u: Masculine noun "buyer, purchaser" (feminine Käuferin).
+e: Der Käufer hat das Auto abgeholt. | The buyer collected the car.
+e: Für das Haus gibt es viele Käufer. | There are many buyers for the house.
+@ verkaeufer
+u: Masculine noun "salesperson, shop assistant; seller, vendor" (feminine Verkäuferin).
+e: Fragen Sie den Verkäufer. | Ask the shop assistant.
+e: Der Verkäufer zeigte uns die Wohnung. | The seller showed us the flat.
+@ einkaufszentrum
+u: Neuter noun "shopping centre, mall".
+e: Im Einkaufszentrum gibt es ein Kino. | There's a cinema in the shopping centre.
+e: Am Samstag ist das Einkaufszentrum voll. | The mall is packed on Saturdays.
+@ kaufpreis
+u: Masculine noun "purchase price".
+e: Der Kaufpreis beträgt 300.000 Euro. | The purchase price is 300,000 euros.
+e: Die Steuer wird auf den Kaufpreis berechnet. | Tax is calculated on the purchase price.
+@ kaufhaus
+u: Neuter noun "department store".
+e: Das Kaufhaus hat sechs Etagen. | The department store has six floors.
+e: Wir treffen uns vor dem Kaufhaus. | We'll meet outside the department store.
+@ buch
+u: Neuter noun "book" (plural Bücher). "Buch führen über" = to keep a record of.
+e: Er führt Buch über seine Ausgaben. | He keeps a record of his expenses.
+e: Das Buch ist verfilmt worden. | The book has been made into a film.
+@ buecherei
+u: Feminine noun "(public) library" (= Bibliothek).
+e: Die Bücherei hat samstags geöffnet. | The library is open on Saturdays.
+e: Ich muss die Bücher in die Bücherei zurückbringen. | I need to take the books back to the library.
+@ buchen
+u: Regular verb "to book, to reserve; to post (accounting)".
+e: Ich möchte ein Zimmer für zwei Nächte buchen. | I'd like to book a room for two nights.
+e: Die Reise ist schon ausgebucht. | The trip is already fully booked.
+@ buchung
+u: Feminine noun "booking, reservation; entry (accounting)".
+e: Ich möchte meine Buchung stornieren. | I'd like to cancel my booking.
+e: Die Buchung ist online möglich. | Booking is possible online.
+@ buchstabe
+u: Masculine n-noun "letter (of the alphabet)" (genitive des Buchstabens).
+e: Schreib deinen Namen in großen Buchstaben. | Write your name in capital letters.
+e: Das ABC hat 26 Buchstaben. | The alphabet has 26 letters.
+@ buchstabieren
+u: Regular verb "to spell".
+e: Wie buchstabiert man Ihren Namen? | How do you spell your name?
+e: Er buchstabierte das Wort langsam. | He spelled the word slowly.
+@ buchstaeblich
+u: Adverb/adjective "literally".
+e: Ich bin buchstäblich vor Müdigkeit umgefallen. | I literally collapsed with exhaustion.
+e: Nimm das nicht buchstäblich. | Don't take it literally.
+@ woerterbuch
+u: Neuter noun "dictionary".
+e: Ich benutze ein Online-Wörterbuch. | I use an online dictionary.
+e: Das Wort steht nicht im Wörterbuch. | The word isn't in the dictionary.
+@ lehrbuch
+u: Neuter noun "textbook".
+e: Wir arbeiten mit dem Lehrbuch auf Seite 20. | We're working with the textbook on page 20.
+e: Das war ein Unfall wie aus dem Lehrbuch. | It was a textbook accident.
+@ kinderbuch
+u: Neuter noun "children's book".
+e: Das Kinderbuch hat schöne Bilder. | The children's book has beautiful pictures.
+e: Abends lese ich meiner Tochter ein Kinderbuch vor. | In the evening I read my daughter a children's book.
+@ hoerbuch
+u: Neuter noun "audiobook".
+e: Das Hörbuch wird von einem Schauspieler gelesen. | The audiobook is read by an actor.
+e: Ich höre Hörbücher beim Joggen. | I listen to audiobooks while jogging.
+@ taschenbuch
+u: Neuter noun "paperback".
+e: Das Buch gibt es jetzt als Taschenbuch. | The book is now available in paperback.
+e: Im Urlaub lese ich Taschenbücher. | On holiday I read paperbacks.
+@ drehbuch
+u: Neuter noun "screenplay, script".
+e: Das Drehbuch wurde mehrmals geändert. | The screenplay was changed several times.
+e: Sie gewann einen Preis für das beste Drehbuch. | She won an award for best screenplay.
+@ buchhandlung
+u: Feminine noun "bookshop, bookstore".
+e: Die Buchhandlung bestellt das Buch für mich. | The bookshop is ordering the book for me.
+e: In der Buchhandlung gibt es eine Lesung. | There's a reading at the bookshop.
+@ verbuchen
+u: Inseparable verb "to book, to post (accounting); to record, to chalk up (success)".
+e: Die Zahlung wurde noch nicht verbucht. | The payment hasn't been posted yet.
+e: Die Partei konnte Gewinne verbuchen. | The party chalked up gains.
+@ buchhaltung
+u: Feminine noun "bookkeeping, accounting; accounts department".
+e: Die Rechnung geht an die Buchhaltung. | The invoice goes to accounts.
+e: Er macht die Buchhaltung für kleine Firmen. | He does the bookkeeping for small companies.
+@ denken
+u: Mixed verb (dachte, gedacht) "to think"; "denken an" + accusative = to think of; "denken über/von" = to think about/of (opinion).
+e: Ich denke oft an meine Kindheit. | I often think of my childhood.
+e: Was denkst du von ihm? | What do you think of him?
+@ gedenkstaette
+u: Feminine noun "memorial (site)".
+e: Die Gedenkstätte erinnert an die Opfer des Krieges. | The memorial commemorates the victims of the war.
+e: Viele Schulklassen besuchen die Gedenkstätte Dachau. | Many school classes visit the Dachau memorial.
+@ gedanke
+u: Masculine n-noun "thought, idea" (genitive des Gedankens). "Sich Gedanken machen über" = to worry about, to think about; "in Gedanken" = lost in thought.
+e: Mach dir keine Gedanken! | Don't worry about it!
+e: Sie war ganz in Gedanken. | She was lost in thought.
+@ gedanklich
+u: Adjective/adverb "mental(ly), intellectual(ly), in one's mind".
+e: Gedanklich war er woanders. | Mentally he was elsewhere.
+e: Das ist eine gedankliche Übung. | It's a mental exercise.
+@ gedankengang
+u: Masculine noun "train of thought, line of reasoning".
+e: Ich kann deinem Gedankengang nicht folgen. | I can't follow your line of reasoning.
+e: Sie unterbrach seinen Gedankengang. | She interrupted his train of thought.
+@ gedankengut
+u: Neuter noun "ideas, body of thought, ideology".
+e: Das Buch enthält christliches Gedankengut. | The book contains Christian ideas.
+e: Sein Gedankengut ist gefährlich. | His ideology is dangerous.
+@ denkmal
+u: Neuter noun "monument, memorial" (plural Denkmäler). "Unter Denkmalschutz" = listed (building).
+e: Das Haus steht unter Denkmalschutz. | The house is a listed building.
+e: Man hat ihm ein Denkmal gesetzt. | A monument was erected to him.
+@ bedenken
+u: Inseparable mixed verb "to consider, to bear in mind, to take into account".
+e: Bedenke die Folgen! | Consider the consequences!
+e: Wenn man bedenkt, wie jung er ist ... | When you consider how young he is ...
+@ bedenken-noun
+u: Neuter noun (usually plural die Bedenken) "doubts, reservations, concerns". "Ohne Bedenken" = without hesitation.
+e: Er hat das ohne Bedenken unterschrieben. | He signed it without hesitation.
+e: Die Ärzte äußerten Bedenken. | The doctors expressed concerns.
+@ bedenklich
+u: Adjective "worrying, alarming; dubious".
+e: Sein Zustand ist bedenklich. | His condition is worrying.
+e: Er machte ein bedenkliches Gesicht. | He looked worried.
+@ ausdenken
+u: Separable mixed verb "sich (dative) etwas ausdenken" = to think up, to invent, to imagine.
+e: Die Geschichte hast du dir ausgedacht! | You made that story up!
+e: Das kann man sich gar nicht ausdenken. | You couldn't make it up.
+@ umdenken
+u: Separable mixed verb "to rethink, to change one's way of thinking"; das Umdenken = change of attitude.
+e: In der Politik findet ein Umdenken statt. | There's a rethink going on in politics.
+e: Beim Klima muss jeder umdenken. | Everyone has to change their thinking on climate.
+@ denkweise
+u: Feminine noun "way of thinking, mentality".
+e: Ich verstehe seine Denkweise nicht. | I don't understand his way of thinking.
+e: Das ist eine typisch deutsche Denkweise. | That's a typically German mentality.
+@ gedenken
+u: Inseparable mixed verb "to commemorate, to remember" + genitive (formal); das Gedenken = remembrance.
+e: Zum Gedenken an die Opfer brennen Kerzen. | Candles are burning in memory of the victims.
+e: Wir gedenken heute unserer Gründer. | Today we remember our founders.
+@ gedaechtnis
+u: Neuter noun "memory (faculty)". "Im Gedächtnis behalten" = to remember; compare Erinnerung (a memory).
+e: Er hat ein Gedächtnis wie ein Elefant. | He has a memory like an elephant.
+e: Sie hat das Gedächtnis verloren. | She has lost her memory.
+@ verdacht
+u: Masculine noun "suspicion". "Unter Verdacht stehen" = to be under suspicion; "Verdacht schöpfen" = to become suspicious.
+e: Sie steht unter Verdacht. | She's under suspicion.
+e: Ich habe den Verdacht, dass er lügt. | I suspect he's lying.
+@ verdaechtig
+u: Adjective "suspicious, suspect".
+e: Das kommt mir verdächtig vor. | That seems suspicious to me.
+e: Melden Sie verdächtige Pakete. | Report suspicious packages.
+@ verdaechtige
+u: Noun declined like an adjective "suspect": der/die Verdächtige, ein Verdächtiger.
+e: Ein Verdächtiger wurde verhört. | A suspect was questioned.
+e: Die Verdächtige ist auf der Flucht. | The suspect is on the run.
+@ andacht
+u: Feminine noun "devotion; (short) prayer service".
+e: Sie hörten in Andacht zu. | They listened reverently.
+e: Jeden Abend gibt es eine kurze Andacht. | There's a short prayer service every evening.
+@ meinen
+u: Regular verb "to think, to believe; to mean; to say". "Das meine ich ernst" = I mean it.
+e: Das war nicht so gemeint. | I didn't mean it like that.
+e: Ich meine es ernst. | I'm serious.
+@ meinung
+u: Feminine noun "opinion". "Meiner Meinung nach" = in my opinion; "der Meinung sein" = to be of the opinion.
+e: Ich bin der Meinung, dass wir warten sollten. | I'm of the opinion that we should wait.
+e: Ich habe meine Meinung geändert. | I've changed my mind.
+@ vermeintlich
+u: Adjective "supposed, alleged, presumed" (implies it turned out to be false).
+e: Der vermeintliche Experte hatte keine Ahnung. | The supposed expert had no idea.
+e: Das vermeintlich sichere Auto hatte Mängel. | The supposedly safe car had defects.
+@ grund
+u: Masculine noun "reason, cause; ground, land; bottom". "Im Grunde (genommen)" = basically; "auf Grund laufen" = to run aground.
+e: Im Grunde hast du recht. | Basically you're right.
+e: Ich habe keinen Grund, ihm zu misstrauen. | I have no reason to distrust him.
+@ aufgrund
+u: Preposition with the genitive "because of, due to, on the basis of" (also auf Grund).
+e: Aufgrund von Bauarbeiten ist die Straße gesperrt. | The road is closed due to construction work.
+e: Er bekam den Job aufgrund seiner Erfahrung. | He got the job because of his experience.
+@ gruendlich
+u: Adjective/adverb "thorough(ly)".
+e: Wasch dir gründlich die Hände! | Wash your hands thoroughly!
+e: Er hat sich gründlich geirrt. | He was completely wrong.
+@ gruenden
+u: Regular verb "to found, to establish, to set up"; "sich gründen auf" = to be based on.
+e: Sie haben eine Familie gegründet. | They started a family.
+e: Die Stadt wurde von den Römern gegründet. | The town was founded by the Romans.
+@ gruendung
+u: Feminine noun "founding, foundation, establishment".
+e: Seit der Gründung sind 50 Jahre vergangen. | 50 years have passed since its founding.
+e: Die Gründung einer Firma kostet Zeit. | Setting up a company takes time.
+@ gruender
+u: Masculine noun "founder" (feminine Gründerin).
+e: Die Gründerin leitet das Start-up noch heute. | The founder still runs the start-up today.
+e: Er ist einer der Gründer der Band. | He's one of the band's founders.
+@ begruenden
+u: Inseparable verb "to justify, to give reasons for; to found, to establish".
+e: Wie begründest du deine Entscheidung? | How do you justify your decision?
+e: Er begründete eine neue Tradition. | He established a new tradition.
+@ begruendung
+u: Feminine noun "justification, reason(s), explanation".
+e: Die Begründung des Gerichts ist lang. | The court's reasoning is long.
+e: Er nannte keine Begründung. | He gave no reason.
+@ grundlegend
+u: Adjective/adverb "fundamental(ly), basic".
+e: Das hat sich grundlegend geändert. | That has changed fundamentally.
+e: Das sind grundlegende Kenntnisse. | That's basic knowledge.
+@ hintergrund
+u: Masculine noun "background". "Im Hintergrund" = in the background; "Hintergründe" = background facts.
+e: Er hält sich lieber im Hintergrund. | He prefers to stay in the background.
+e: Die Hintergründe der Tat sind unklar. | The background to the crime is unclear.
+@ vordergrund
+u: Masculine noun "foreground". "Im Vordergrund stehen" = to be the main focus.
+e: Im Vordergrund des Fotos sieht man Blumen. | You can see flowers in the foreground of the photo.
+e: Er drängt sich immer in den Vordergrund. | He always pushes himself forward.
+@ untergrund
+u: Masculine noun "subsoil, ground, surface; underground (movement)".
+e: Der Untergrund ist zu weich für das Haus. | The ground is too soft for the house.
+e: Die Farbe hält auf jedem Untergrund. | The paint adheres to any surface.
+@ abgrund
+u: Masculine noun "abyss, chasm, precipice".
+e: Das Land steht am Abgrund. | The country is on the brink of disaster.
+e: Er blickte in den Abgrund. | He looked into the abyss.
+@ zugrunde
+u: Adverb in fixed phrases: "zugrunde liegen" = to underlie; "zugrunde gehen" = to perish, to be ruined; "zugrunde legen" = to take as a basis.
+e: Die Firma ging an Schulden zugrunde. | The company was ruined by debt.
+e: Wir legen die Zahlen von 2020 zugrunde. | We're basing this on the 2020 figures.
+@ grundstueck
+u: Neuter noun "plot (of land), property, site".
+e: Das Grundstück ist 800 Quadratmeter groß. | The plot is 800 square metres.
+e: Betreten des Grundstücks verboten! | No trespassing!
+@ grundschule
+u: Feminine noun "primary school, elementary school" (in Germany years 1–4).
+e: Die Grundschule dauert in Berlin sechs Jahre. | Primary school lasts six years in Berlin.
+e: Sie ist Lehrerin an einer Grundschule. | She's a primary school teacher.
+@ grundgesetz
+u: Neuter noun "Basic Law (German constitution)".
+e: Artikel 1 des Grundgesetzes schützt die Menschenwürde. | Article 1 of the Basic Law protects human dignity.
+e: Das Gesetz verstößt gegen das Grundgesetz. | The law violates the constitution.
+@ migrationshintergrund
+u: Masculine noun "migrant background, immigrant background" (official term).
+e: Ein Viertel der Bevölkerung hat einen Migrationshintergrund. | A quarter of the population has a migrant background.
+e: Menschen mit Migrationshintergrund sind in der Politik selten. | People with a migrant background are rare in politics.
+@ scheinen
+u: Irregular verb (schien, geschienen) "to shine; to seem, to appear (zu + infinitive)". "Mir scheint, ..." = it seems to me ...
+e: Er scheint krank zu sein. | He seems to be ill.
+e: Mir scheint, du hast recht. | It seems to me you're right.
+@ wahrscheinlich
+u: Adverb/adjective "probably; probable, likely".
+e: Wahrscheinlich regnet es morgen. | It'll probably rain tomorrow.
+e: Das ist die wahrscheinlichste Erklärung. | That's the most likely explanation.
+@ wahrscheinlichkeit
+u: Feminine noun "probability, likelihood". "Aller Wahrscheinlichkeit nach" = in all likelihood.
+e: Aller Wahrscheinlichkeit nach gewinnt sie. | In all likelihood she'll win.
+e: Wie hoch ist die Wahrscheinlichkeit? | How high is the probability?
+@ unwahrscheinlich
+u: Adjective/adverb "unlikely, improbable; incredibly (colloquial)".
+e: Es ist unwahrscheinlich, dass er kommt. | It's unlikely he'll come.
+e: Das war unwahrscheinlich teuer. | That was incredibly expensive.
+@ erscheinen
+u: Inseparable irregular verb with sein "to appear; to be published, to come out; to seem".
+e: Er erschien nicht zur Arbeit. | He didn't show up for work.
+e: Die Zeitung erscheint täglich. | The newspaper comes out daily.
+@ erscheinung
+u: Feminine noun "appearance; phenomenon; apparition". "In Erscheinung treten" = to appear, to become apparent.
+e: Sie ist eine elegante Erscheinung. | She has an elegant appearance.
+e: Fieber ist eine typische Erscheinung bei Grippe. | Fever is a typical symptom of flu.
+@ anscheinend
+u: Adverb "apparently, seemingly" (based on evidence; compare scheinbar).
+e: Er hat anscheinend keine Lust. | Apparently he doesn't feel like it.
+e: Anscheinend hat sie den Job bekommen. | Apparently she got the job.
+@ scheinbar
+u: Adjective/adverb "seemingly, apparently (but not really)". Often confused with anscheinend.
+e: Er blieb scheinbar ruhig. | He remained outwardly calm.
+e: Das ist nur ein scheinbarer Widerspruch. | That's only an apparent contradiction.
+@ schein
+u: Masculine noun "appearance, pretence; light, glow; banknote; certificate (university)". "Zum Schein" = for show.
+e: Er hat nur zum Schein zugestimmt. | He only pretended to agree.
+e: Hast du einen Zehn-Euro-Schein? | Have you got a ten-euro note?
+@ anschein
+u: Masculine noun "appearance, impression". "Allem Anschein nach" = to all appearances.
+e: Allem Anschein nach ist niemand zu Hause. | To all appearances, nobody's home.
+e: Er gibt sich den Anschein von Kompetenz. | He gives the impression of competence.
+@ gutschein
+u: Masculine noun "voucher, coupon, gift card".
+e: Der Gutschein ist ein Jahr gültig. | The voucher is valid for one year.
+e: Kann ich mit einem Gutschein bezahlen? | Can I pay with a voucher?
+@ sonnenschein
+u: Masculine noun "sunshine"; also a term of endearment.
+e: Für morgen ist Sonnenschein angesagt. | Sunshine is forecast for tomorrow.
+e: Na, mein Sonnenschein? | Hey, sunshine?
+@ bescheinigen
+u: Inseparable verb "to certify, to confirm in writing; to attest".
+e: Der Arbeitgeber bescheinigt das Einkommen. | The employer confirms the income in writing.
+e: Man bescheinigte ihm großes Talent. | He was credited with great talent.
+@ bescheinigung
+u: Feminine noun "certificate, written confirmation".
+e: Für die Schule brauche ich eine ärztliche Bescheinigung. | I need a doctor's certificate for school.
+e: Die Bescheinigung muss bis Freitag da sein. | The certificate must be in by Friday.
+@ augenscheinlich
+u: Adjective/adverb "evident(ly), apparent(ly)".
+e: Die Wohnung war augenscheinlich lange leer. | The flat had evidently been empty for a long time.
+e: Er hatte augenscheinlich keine Ahnung. | He apparently had no idea.
+@ glauben
+u: Regular verb "to believe, to think"; "glauben an" + accusative = to believe in; "jemandem glauben" (dative) = to believe someone.
+e: Glaubst du an Gott? | Do you believe in God?
+e: Ich glaube dir kein Wort. | I don't believe a word you say.
+@ glaube
+u: Masculine n-noun "faith, belief" (genitive des Glaubens). "Im guten Glauben" = in good faith.
+e: Er handelte in gutem Glauben. | He acted in good faith.
+e: Sie hat den Glauben an die Menschen verloren. | She has lost faith in people.
+@ unglaublich
+u: Adjective/adverb "incredible, unbelievable; incredibly".
+e: Die Aussicht ist unglaublich schön. | The view is incredibly beautiful.
+e: Es ist unglaublich, wie schnell die Zeit vergeht. | It's incredible how fast time passes.
+@ glaeubig
+u: Adjective "religious, devout"; die Gläubigen = the faithful.
+e: Die Gläubigen beten in der Kirche. | The faithful are praying in the church.
+e: Er ist nicht gläubig. | He's not religious.
+@ glaeubiger
+u: Masculine noun "creditor" (feminine Gläubigerin).
+e: Die Firma kann ihre Gläubiger nicht bezahlen. | The company can't pay its creditors.
+e: Die Bank ist der größte Gläubiger. | The bank is the biggest creditor.
+@ glaubwuerdig
+u: Adjective "credible, believable, trustworthy".
+e: Die Zeugin wirkt glaubwürdig. | The witness seems credible.
+e: Das ist eine glaubwürdige Quelle. | That's a credible source.
+@ glaubwuerdigkeit
+u: Feminine noun "credibility".
+e: Die Glaubwürdigkeit der Medien sinkt. | The media's credibility is falling.
+e: Das schadet seiner Glaubwürdigkeit. | That damages his credibility.
+@ unglaeubig
+u: Adjective "incredulous, disbelieving; unbelieving (religion)".
+e: Er schüttelte ungläubig den Kopf. | He shook his head in disbelief.
+e: Mit ungläubigem Staunen sahen wir zu. | We watched in incredulous amazement.
+@ glaubhaft
+u: Adjective "credible, plausible, convincing".
+e: Er konnte glaubhaft machen, dass er unschuldig ist. | He was able to show convincingly that he was innocent.
+e: Ihre Ausrede war nicht glaubhaft. | Her excuse wasn't plausible.
+@ erlauben
+u: Inseparable verb "to allow, to permit" (dative person); "sich (dative) etwas erlauben" = to allow oneself, to afford, to take the liberty.
+e: Was erlauben Sie sich? | How dare you?
+e: Ich erlaube mir, Sie daran zu erinnern. | I'd like to remind you of that.
+@ erlaubnis
+u: Feminine noun "permission, permit".
+e: Ohne Erlaubnis darfst du nicht gehen. | You can't go without permission.
+e: Er hat eine Erlaubnis zum Angeln. | He has a fishing permit.
+@ urlaub
+u: Masculine noun "holiday, vacation; leave (from work)". "In/im Urlaub sein" = to be on holiday; "Urlaub nehmen" = to take time off.
+e: Ich nehme nächste Woche Urlaub. | I'm taking next week off.
+e: Wie war dein Urlaub? | How was your holiday?
+@ urlaubstag
+u: Masculine noun "day of holiday/leave".
+e: In Deutschland hat man mindestens 20 Urlaubstage. | In Germany you get at least 20 days' holiday.
+e: Am ersten Urlaubstag hat es geregnet. | It rained on the first day of the holiday.
+@ urlauber
+u: Masculine noun "holidaymaker, tourist, vacationer".
+e: Die Urlauber liegen am Strand. | The holidaymakers are lying on the beach.
+e: Viele Urlauber kommen aus den Niederlanden. | Many tourists come from the Netherlands.
+@ politik
+u: Feminine noun "politics; policy". Note English distinguishes politics vs. policy; German uses Politik for both.
+e: Er ist in die Politik gegangen. | He went into politics.
+e: Die Politik der Regierung ist umstritten. | The government's policy is controversial.
+@ politisch
+u: Adjective/adverb "political(ly)".
+e: Sie ist politisch sehr aktiv. | She's very politically active.
+e: Er ist ein politischer Flüchtling. | He's a political refugee.
+@ politiker
+u: Masculine noun "politician".
+e: Viele Politiker waren auf der Feier. | Many politicians were at the celebration.
+e: Er will Politiker werden. | He wants to become a politician.
+@ politikerin
+u: Feminine noun "(female) politician".
+e: Die Politikerin trat zurück. | The politician resigned.
+e: Sie ist die jüngste Politikerin im Parlament. | She's the youngest politician in parliament.
+@ aussenpolitik
+u: Feminine noun "foreign policy".
+e: Die Außenpolitik ist Sache der Bundesregierung. | Foreign policy is the federal government's responsibility.
+e: Er ist Experte für Außenpolitik. | He's a foreign policy expert.
+@ aussenpolitisch
+u: Adjective/adverb "relating to foreign policy, foreign-policy".
+e: Außenpolitisch war das Jahr schwierig. | It was a difficult year in terms of foreign policy.
+e: Die Ministerin hielt eine außenpolitische Rede. | The minister gave a foreign-policy speech.
+@ innenpolitisch
+u: Adjective/adverb "relating to domestic policy".
+e: Innenpolitisch steht die Regierung unter Druck. | The government is under pressure domestically.
+e: Das ist eine innenpolitische Debatte. | That's a domestic political debate.
+@ wirtschaftspolitik
+u: Feminine noun "economic policy".
+e: Die Wirtschaftspolitik soll Arbeitsplätze schaffen. | Economic policy is meant to create jobs.
+e: Er berät die Regierung in der Wirtschaftspolitik. | He advises the government on economic policy.
+@ sozialpolitik
+u: Feminine noun "social policy".
+e: Die Sozialpolitik hilft armen Familien. | Social policy helps poor families.
+e: Die Partei setzt auf Sozialpolitik. | The party focuses on social policy.
+@ politikwissenschaft
+u: Feminine noun "political science".
+e: Politikwissenschaft ist ein beliebtes Studienfach. | Political science is a popular subject.
+e: Sie hat einen Abschluss in Politikwissenschaft. | She has a degree in political science.
+@ polizei
+u: Feminine noun "police" (singular in German: Die Polizei ist ...). Emergency number 110.
+e: Die Polizei ist schon unterwegs. | The police are already on their way.
+e: Die Polizei sucht Zeugen. | Police are looking for witnesses.
+@ europa
+u: Neuter proper noun "Europe" (no article unless qualified: das moderne Europa).
+e: Ich reise durch ganz Europa. | I'm travelling all over Europe.
+e: In Europa gibt es viele Sprachen. | There are many languages in Europe.
+@ europaeisch
+u: Adjective "European" (capitalised in names: die Europäische Union).
+e: Das ist eine europäische Lösung. | That's a European solution.
+e: Der Euro ist die europäische Währung. | The euro is the European currency.
+@ europaeer
+u: Masculine noun "European (person)" (feminine Europäerin).
+e: Ich fühle mich als Europäer. | I feel European.
+e: Sie ist überzeugte Europäerin. | She's a committed European.
+@ europaweit
+u: Adjective/adverb "Europe-wide, across Europe".
+e: Die Regel gilt europaweit. | The rule applies across Europe.
+e: Es gab europaweite Proteste. | There were protests across Europe.
+@ osteuropa
+u: Neuter proper noun "Eastern Europe".
+e: Viele Arbeiter kommen aus Osteuropa. | Many workers come from Eastern Europe.
+e: Wir reisen durch Osteuropa. | We're travelling through Eastern Europe.
+@ osteuropaeisch
+u: Adjective "Eastern European".
+e: Die osteuropäische Küche ist deftig. | Eastern European cuisine is hearty.
+e: Polen ist ein osteuropäisches Land. | Poland is an Eastern European country.
+@ westeuropa
+u: Neuter proper noun "Western Europe".
+e: In Westeuropa ist das Leben teuer. | Life is expensive in Western Europe.
+e: Er kennt Westeuropa gut. | He knows Western Europe well.
+@ mitteleuropa
+u: Neuter proper noun "Central Europe".
+e: Österreich liegt ebenfalls in Mitteleuropa. | Austria is also in Central Europe.
+e: Das Klima in Mitteleuropa ist gemäßigt. | The climate in Central Europe is temperate.
+@ europawahl
+u: Feminine noun "European (Parliament) election".
+e: Bei der Europawahl darf man ab 16 wählen. | You can vote from 16 in the European election.
+e: Die Wahlbeteiligung bei der Europawahl war niedrig. | Turnout in the European election was low.
+@ euro
+u: Masculine noun "euro" (amounts take singular: zehn Euro).
+e: Kannst du mir zehn Euro leihen? | Can you lend me ten euros?
+e: Der Euro wurde 2002 eingeführt. | The euro was introduced in 2002.
+@ schlecht
+u: Adjective/adverb "bad, poor; badly"; "mir ist schlecht" = I feel sick. "Schlecht werden" = to go off (food).
+e: Mir ist schlecht. | I feel sick.
+e: Die Milch ist schlecht geworden. | The milk has gone off.
+@ verschlechtern
+u: Inseparable verb "to make worse"; sich verschlechtern = to get worse, to deteriorate.
+e: Das Wetter verschlechtert sich. | The weather is getting worse.
+e: Die neue Regel verschlechtert die Lage. | The new rule makes the situation worse.
+@ verschlechterung
+u: Feminine noun "deterioration, worsening".
+e: Bei einer Verschlechterung rufen Sie den Arzt. | If it gets worse, call the doctor.
+e: Die Verschlechterung der Wirtschaft trifft alle. | The economic downturn affects everyone.
+@ schlechthin
+u: Adverb "par excellence, the epitome of; simply, utterly".
+e: Paris ist die Stadt der Liebe schlechthin. | Paris is the city of love par excellence.
+e: Das ist schlechthin unmöglich. | That's simply impossible.
+@ geschlecht
+u: Neuter noun "sex, gender; (grammatical) gender; family, lineage".
+e: Das Wort hat ein männliches Geschlecht. | The word has masculine gender.
+e: Die Stelle ist unabhängig vom Geschlecht offen. | The job is open regardless of gender.
+@ gleichgeschlechtlich
+u: Adjective "same-sex".
+e: Gleichgeschlechtliche Paare dürfen Kinder adoptieren. | Same-sex couples can adopt children.
+e: Sie leben in einer gleichgeschlechtlichen Partnerschaft. | They're in a same-sex partnership.
+@ schwer
+u: Adjective "heavy; difficult, hard; serious". "Schwer fallen" = to be difficult; "schwer verletzt" = seriously injured.
+e: Die Prüfung war schwer. | The exam was hard.
+e: Er wurde schwer verletzt. | He was seriously injured.
+@ schwere
+u: Feminine noun "heaviness, weight; severity, seriousness".
+e: Die Strafe richtet sich nach der Schwere der Tat. | The penalty depends on the severity of the crime.
+e: Ich spüre eine Schwere in den Beinen. | My legs feel heavy.
+@ schwerpunkt
+u: Masculine noun "focus, emphasis, main point; centre of gravity".
+e: Unser Schwerpunkt ist die Ausbildung. | Our focus is on training.
+e: Sie setzt den Schwerpunkt auf Sprachen. | She puts the emphasis on languages.
+@ beschweren
+u: Inseparable reflexive verb "sich beschweren (bei + person) über + accusative" = to complain to someone about.
+e: Ich werde mich beim Chef beschweren. | I'm going to complain to the boss.
+e: Worüber beschwerst du dich? | What are you complaining about?
+@ beschwerde
+u: Feminine noun "complaint"; plural Beschwerden = (physical) complaints, symptoms.
+e: Haben Sie Beschwerden beim Atmen? | Do you have any trouble breathing?
+e: Wir haben viele Beschwerden bekommen. | We've received many complaints.
+@ erschweren
+u: Inseparable verb "to make difficult, to complicate, to hinder".
+e: Die Kälte erschwert die Suche. | The cold is making the search harder.
+e: Du erschwerst mir die Entscheidung. | You're making the decision harder for me.
+@ schwerfaellig
+u: Adjective "clumsy, ponderous, cumbersome, slow".
+e: Die Behörde ist sehr schwerfällig. | The authority is very slow-moving.
+e: Er hat einen schwerfälligen Stil. | He has a ponderous style.
+@ direkt
+u: Adjective/adverb "direct(ly), straight; right (next to)"; "direkt sein" = to be blunt.
+e: Er ist sehr direkt. | He's very blunt.
+e: Ich komme direkt von der Arbeit. | I'm coming straight from work.
+@ indirekt
+u: Adjective/adverb "indirect(ly)". "Indirekte Rede" = reported speech.
+e: In der indirekten Rede braucht man den Konjunktiv. | In reported speech you need the subjunctive.
+e: Er hat es indirekt zugegeben. | He admitted it indirectly.
+@ direktor
+u: Masculine noun "director, head(teacher), manager" (feminine Direktorin).
+e: Die Direktorin der Schule begrüßte die Eltern. | The headteacher welcomed the parents.
+e: Er ist Direktor eines Museums. | He's the director of a museum.
+@ direktion
+u: Feminine noun "management, head office, directorate".
+e: Die Direktion hat neue Regeln beschlossen. | Management has adopted new rules.
+e: Das Büro der Direktion ist im ersten Stock. | The management office is on the first floor.
+@ direktuebertragung
+u: Feminine noun "live broadcast".
+e: Die Direktübertragung beginnt um 20 Uhr. | The live broadcast starts at 8 pm.
+e: Das Konzert wird in Direktübertragung gezeigt. | The concert is being shown live.
+@ eben
+u: Adverb "just (now); precisely, exactly"; as a particle "just, simply" (resignation): Das ist eben so. Adjective "flat, level".
+e: Das ist eben so. | That's just the way it is.
+e: Die Straße ist ganz eben. | The road is completely flat.
+@ ebene
+u: Feminine noun "level; plain (geography); plane (maths)".
+e: Das Problem muss auf höchster Ebene gelöst werden. | The problem has to be solved at the highest level.
+e: Die Stadt liegt in einer weiten Ebene. | The town lies on a wide plain.

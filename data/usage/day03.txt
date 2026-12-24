@@ -1,0 +1,814 @@
+# Day 3 usage notes
+@ anderer
+u: Adjective/pronoun "other, different", declined like an adjective (der andere, ein anderer, andere Leute). "Unter anderem" (u. a.) = among other things. "Etwas anderes" = something else.
+e: Das ist etwas ganz anderes. | That's something completely different.
+e: Wir haben unter anderem über Politik gesprochen. | We talked about politics, among other things.
+@ anders
+u: Adverb "differently, otherwise" and after jemand/niemand/irgendwo "else". "Anders als" = different from.
+e: Er ist anders als sein Bruder. | He's different from his brother.
+e: Ich mache das jetzt anders. | I'm doing it differently now.
+@ anderswo
+u: Adverb "elsewhere, somewhere else" (= woanders). For movement: anderswohin.
+e: Anderswo ist es billiger. | It's cheaper elsewhere.
+e: Ich suche anderswo nach Arbeit. | I'm looking for work elsewhere.
+@ anderweitig
+u: Adjective/adverb "other, otherwise, elsewhere" (formal). "Anderweitig vergeben" = given to someone else.
+e: Die Wohnung ist schon anderweitig vermietet. | The flat has already been let to someone else.
+e: Gibt es anderweitige Vorschläge? | Are there any other suggestions?
+@ woanders
+u: Adverb "somewhere else, elsewhere". For movement: woandershin.
+e: Der Schlüssel muss woanders sein. | The key must be somewhere else.
+e: Er wohnt jetzt woanders. | He lives somewhere else now.
+@ andererseits
+u: Adverb "on the other hand", usually paired with einerseits.
+e: Ich will gehen, andererseits ist es gemütlich hier. | I want to go; on the other hand it's cosy here.
+e: Andererseits hat er recht. | On the other hand, he's right.
+@ einander
+u: Reciprocal pronoun "each other, one another" (formal); in speech sich or uns is more common. It joins prepositions: miteinander, aufeinander.
+e: Sie lieben einander. | They love each other.
+e: Wir kennen einander seit Jahren. | We've known each other for years.
+@ aufeinander
+u: Adverb "on top of each other; for/at each other" (auf + einander). With verbs taking auf: aufeinander warten, aufeinander achten.
+e: Leg die Bücher aufeinander. | Stack the books on top of each other.
+e: Wir müssen aufeinander aufpassen. | We have to look out for each other.
+@ voneinander
+u: Adverb "from/of each other" (von + einander).
+e: Wir haben lange nichts voneinander gehört. | We haven't heard from each other in a long time.
+e: Die Häuser sind weit voneinander entfernt. | The houses are far apart.
+@ untereinander
+u: Adverb "among ourselves/themselves; one below the other".
+e: Die Kinder teilen die Süßigkeiten untereinander. | The children share the sweets among themselves.
+e: Schreib die Zahlen untereinander. | Write the numbers one below the other.
+@ hintereinander
+u: Adverb "one after the other, in a row; one behind the other".
+e: Er hat drei Tore hintereinander geschossen. | He scored three goals in a row.
+e: Stellt euch hintereinander auf! | Line up one behind the other!
+@ nacheinander
+u: Adverb "one after another, in turn".
+e: Die Gäste kamen nacheinander an. | The guests arrived one after another.
+e: Wir waschen nacheinander ab. | We take turns doing the washing up.
+@ zueinander
+u: Adverb "to each other, towards each other" (zu + einander).
+e: Sie passen gut zueinander. | They're well suited to each other.
+e: Die beiden sind sehr ehrlich zueinander. | The two are very honest with each other.
+@ gegeneinander
+u: Adverb "against each other".
+e: Sie kämpfen gegeneinander. | They're fighting against each other.
+e: Man sollte die Gruppen nicht gegeneinander ausspielen. | You shouldn't play the groups off against each other.
+@ durcheinander
+u: Neuter noun "mess, confusion, chaos". As an adverb "durcheinander" means "mixed up, confused": Ich bin ganz durcheinander.
+e: Ich bin ganz durcheinander. | I'm completely confused.
+e: Nach der Party war ein riesiges Durcheinander. | After the party there was a huge mess.
+@ auseinander
+u: Adverb "apart, away from each other". In verbs: auseinandernehmen (take apart), auseinandergehen (separate).
+e: Er hat das Radio auseinandergenommen. | He took the radio apart.
+e: Die beiden sind auseinandergegangen. | The two of them split up.
+@ auseinandersetzen
+u: Separable reflexive verb "sich mit etwas auseinandersetzen" = to deal with, to grapple with, to examine closely; also to argue with someone.
+e: Er setzt sich kritisch mit dem Thema auseinander. | He examines the subject critically.
+e: Ich will mich nicht mit ihm auseinandersetzen. | I don't want to argue with him.
+@ auseinandersetzung
+u: Feminine noun "argument, dispute; examination (of a topic)".
+e: Es kam zu einer Auseinandersetzung zwischen den Nachbarn. | There was a dispute between the neighbours.
+e: Das Buch ist eine Auseinandersetzung mit dem Krieg. | The book is an examination of the war.
+@ aendern
+u: Regular verb "to change, to alter" (something), reflexive sich ändern = to change (itself). Verändern is a stronger, deeper change.
+e: Das Wetter ändert sich ständig. | The weather keeps changing.
+e: Ich habe meine Meinung geändert. | I've changed my mind.
+@ aenderung
+u: Feminine noun "change, alteration, amendment". "Änderungen vorbehalten" = subject to change.
+e: Änderungen vorbehalten. | Subject to change.
+e: Ich muss eine Änderung an der Hose machen lassen. | I need to have the trousers altered.
+@ veraendern
+u: Regular verb "to change, to transform"; sich verändern = to change (appearance, character, situation). Stronger than ändern.
+e: Das Kind hat mein Leben verändert. | The child changed my life.
+e: Du hast dich gar nicht verändert! | You haven't changed at all!
+@ veraenderung
+u: Feminine noun "change, transformation".
+e: Der Klimawandel bringt große Veränderungen. | Climate change brings big changes.
+e: Ich sehe keine Veränderung. | I don't see any change.
+@ unveraendert
+u: Adjective "unchanged".
+e: Der Preis bleibt unverändert. | The price remains unchanged.
+e: Sie sieht unverändert jung aus. | She still looks just as young.
+@ abaendern
+u: Separable verb "to modify, to amend" (slightly).
+e: Können wir den Plan etwas abändern? | Can we modify the plan a bit?
+e: Das Gesetz soll abgeändert werden. | The law is to be amended.
+@ doch
+u: Answer "yes" to a negative question or statement (Kommst du nicht? – Doch!). As a particle it adds emphasis, contradiction or urging (Komm doch mit!). As a conjunction "but, however".
+e: Komm doch mit! | Why don't you come along?
+e: Das ist doch klar! | But that's obvious!
+@ jedoch
+u: Adverb/conjunction "however, but" (more formal than aber). It can stand at the start or in the middle field.
+e: Das Angebot ist gut, ich lehne jedoch ab. | The offer is good; however, I decline.
+e: Er versuchte es, jedoch ohne Erfolg. | He tried, but without success.
+@ mal
+u: Neuter noun "time, occasion" (das erste Mal, zum letzten Mal, jedes Mal). Plural Male: mehrere Male. Written together in einmal, zweimal, manchmal.
+e: Jedes Mal vergisst er seinen Schlüssel. | Every time he forgets his key.
+e: Zum letzten Mal: Räum dein Zimmer auf! | For the last time: tidy your room!
+@ mal-adv
+u: Particle "just, (once)" that softens requests (Komm mal her!), shortened from einmal. Also "times" in maths (drei mal vier).
+e: Warte mal kurz! | Wait a sec!
+e: Drei mal vier ist zwölf. | Three times four is twelve.
+@ einmal
+u: Adverb "once; one day". "Noch einmal" = once more; "auf einmal" = suddenly; "nicht einmal" = not even.
+e: Auf einmal ging das Licht aus. | Suddenly the light went out.
+e: Er hat nicht einmal danke gesagt. | He didn't even say thank you.
+@ manchmal
+u: Adverb "sometimes".
+e: Manchmal vermisse ich meine Heimat. | Sometimes I miss my home country.
+e: Er ist manchmal etwas langsam. | He's sometimes a bit slow.
+@ diesmal
+u: Adverb "this time".
+e: Diesmal klappt es bestimmt. | This time it's bound to work.
+e: Diesmal fahren wir mit dem Zug. | This time we're going by train.
+@ zweimal
+u: Adverb "twice". Similar: dreimal, viermal. "Sich etwas nicht zweimal sagen lassen" = not to need telling twice.
+e: Ich gehe zweimal pro Woche schwimmen. | I go swimming twice a week.
+e: Das ließ er sich nicht zweimal sagen. | He didn't need telling twice.
+@ mehrmals
+u: Adverb "several times, repeatedly".
+e: Das Telefon hat mehrmals geklingelt. | The phone rang several times.
+e: Ich war schon mehrmals in Wien. | I've been to Vienna several times.
+@ erstmals
+u: Adverb "for the first time" (formal, typical of news).
+e: Erstmals spielt eine Frau die Hauptrolle. | For the first time a woman plays the lead.
+e: Der Preis wurde 1901 erstmals verliehen. | The prize was first awarded in 1901.
+@ erstmal
+u: Colloquial adverb "first (of all), for now" (= erst einmal).
+e: Lass uns erstmal abwarten. | Let's wait and see for now.
+e: Erstmal muss ich duschen. | First I need to have a shower.
+@ damalig
+u: Adjective "then, of that time", only before nouns.
+e: Die damalige Regierung war dagegen. | The government of the time was against it.
+e: Meine damalige Freundin wohnte in Bonn. | My girlfriend at the time lived in Bonn.
+@ abermals
+u: Formal adverb "once again".
+e: Der Flug wurde abermals verschoben. | The flight was postponed once again.
+e: Abermals klopfte es an der Tür. | Once again there was a knock at the door.
+@ jemals
+u: Adverb "ever" (in questions and with negation or comparatives).
+e: Warst du jemals in Afrika? | Have you ever been to Africa?
+e: Das ist besser als je zuvor. | That's better than ever before.
+@ niemals
+u: Adverb "never" (emphatic form of nie).
+e: Ich gebe niemals auf! | I'll never give up!
+e: Das würde ich niemals tun. | I would never do that.
+@ zumal
+u: Conjunction "especially as, particularly since"; verb at the end. It adds an extra reason.
+e: Wir nehmen ein Taxi, zumal es spät ist. | We'll take a taxi, especially as it's late.
+e: Ich kaufe es nicht, zumal es zu teuer ist. | I'm not buying it, particularly since it's too expensive.
+@ ehemals
+u: Adverb "formerly, once" (formal). Adjective: ehemalig (former).
+e: Das Hotel war ehemals ein Kloster. | The hotel was formerly a monastery.
+e: Ehemals lebten hier Fischer. | Fishermen used to live here.
+@ mehrmalig
+u: Adjective "repeated", only before nouns.
+e: Trotz mehrmaliger Bitte kam keine Antwort. | Despite repeated requests there was no answer.
+e: Nach mehrmaligem Klingeln öffnete er. | After several rings he opened the door.
+@ bis
+u: Preposition "until, up to, as far as" (time and place), normally without article or combined with another preposition (bis zum Bahnhof). As conjunction "until" (verb at the end). "Bis bald!" = see you soon.
+e: Bis morgen! | See you tomorrow!
+e: Fahren Sie bis zur Ampel. | Drive as far as the traffic lights.
+e: Warte, bis ich komme. | Wait until I come.
+@ bisher
+u: Adverb "so far, up to now" (often with the perfect).
+e: Bisher hat es nicht geregnet. | It hasn't rained so far.
+e: Das war bisher kein Problem. | That hasn't been a problem up to now.
+@ bisherig
+u: Adjective "previous, existing, so far", only before nouns.
+e: Die bisherigen Ergebnisse sind gut. | The results so far are good.
+e: Er ersetzt den bisherigen Trainer. | He replaces the previous coach.
+@ bislang
+u: Adverb "so far, until now" (= bisher, slightly formal).
+e: Bislang gibt es keine Spur. | So far there's no trace.
+e: Das ist bislang unser bestes Jahr. | That's our best year so far.
+@ immer
+u: Adverb "always". With comparatives "more and more": immer größer. "Immer noch" = still; "für immer" = forever; "wie immer" = as usual.
+e: Es wird immer kälter. | It's getting colder and colder.
+e: Ich liebe dich für immer. | I'll love you forever.
+@ immerhin
+u: Adverb "at least, after all, nevertheless". It points to something positive despite a problem.
+e: Immerhin hat er sich entschuldigt. | At least he apologised.
+e: Er ist immerhin dein Bruder. | He is your brother, after all.
+@ nimmer
+u: Regional (southern German/Austrian) "no longer, never" (= nicht mehr / nie).
+e: Ich kann nimmer. | I can't go on any more.
+e: Das mache ich nimmer. | I won't do that any more.
+@ jetzt
+u: Adverb "now". "Bis jetzt" = until now; "ab jetzt" = from now on; "jetzt gerade" = right now.
+e: Ab jetzt wird gespart! | From now on we're saving!
+e: Bis jetzt läuft alles gut. | Up to now everything is going well.
+@ jetzig
+u: Adjective "current, present", only before nouns.
+e: Mein jetziger Job macht Spaß. | My current job is fun.
+e: Zum jetzigen Zeitpunkt wissen wir nichts. | At the present time we don't know anything.
+@ wieder
+u: Adverb "again, back". "Immer wieder" = again and again; "hin und wieder" = now and then. As a prefix it's usually separable (wiederkommen) but inseparable in wiederholen.
+e: Er kommt immer wieder zu spät. | He's late again and again.
+e: Ich bin wieder gesund. | I'm healthy again.
+@ wiederum
+u: Adverb "in turn; on the other hand; again" (formal).
+e: Sie fragte ihren Chef, und der wiederum fragte seinen Chef. | She asked her boss, who in turn asked his boss.
+e: Das ist wiederum ein anderes Thema. | That, on the other hand, is a different topic.
+@ wiederholen
+u: Inseparable regular verb "to repeat; to revise (learning)". Separable wieder|holen (to fetch back) is rare.
+e: Ich wiederhole die Vokabeln jeden Tag. | I revise the vocabulary every day.
+e: Das darf sich nicht wiederholen. | That must not happen again.
+@ wiederholt
+u: Adjective/adverb "repeated(ly)".
+e: Er ist wiederholt zu spät gekommen. | He has repeatedly arrived late.
+e: Nach wiederholten Versuchen hat es geklappt. | After repeated attempts it worked.
+@ wiederholung
+u: Feminine noun "repetition; revision; repeat (TV)".
+e: Im Fernsehen läuft nur eine Wiederholung. | There's only a repeat on TV.
+e: Zur Wiederholung machen wir einen Test. | For revision we'll do a test.
+@ wiedersehen
+u: Neuter noun "reunion"; "Auf Wiedersehen" = goodbye (formal). Verb: wiedersehen (to see again), separable.
+e: Es war ein schönes Wiedersehen. | It was a lovely reunion.
+e: Ich hoffe, wir sehen uns bald wieder. | I hope we'll see each other again soon.
+@ wiederherstellen
+u: Separable verb "to restore" (data, order, health).
+e: Die Ordnung wurde wiederhergestellt. | Order was restored.
+e: Kannst du die gelöschte Datei wiederherstellen? | Can you restore the deleted file?
+@ wiederherstellung
+u: Feminine noun "restoration, recovery".
+e: Die Wiederherstellung des Gebäudes kostet viel. | Restoring the building costs a lot.
+e: Wir arbeiten an der Wiederherstellung der Daten. | We're working on recovering the data.
+@ wiedervereinigung
+u: Feminine noun "reunification", especially German reunification on 3 October 1990.
+e: Nach der Wiedervereinigung zogen viele in den Westen. | After reunification many moved to the West.
+e: Der 3. Oktober feiert die Wiedervereinigung. | 3 October celebrates reunification.
+@ wiederaufbau
+u: Masculine noun "reconstruction, rebuilding", especially after war or disaster.
+e: Der Wiederaufbau nach dem Krieg war schwer. | Rebuilding after the war was hard.
+e: Das Geld ist für den Wiederaufbau der Schule. | The money is for rebuilding the school.
+@ wiederfinden
+u: Separable verb "to find again"; sich wiederfinden = to find oneself (in a situation).
+e: Hast du deine Brille wiedergefunden? | Did you find your glasses?
+e: Ich finde mich in dem Text wieder. | I can see myself in that text.
+@ wiederkommen
+u: Separable verb with sein "to come back, to return".
+e: Ich komme morgen wieder. | I'll come back tomorrow.
+e: Diese Chance kommt nicht wieder. | This chance won't come again.
+@ wiedererkennen
+u: Separable verb "to recognise (again)".
+e: Du bist kaum wiederzuerkennen! | You're hardly recognisable!
+e: Ich habe die Stadt nicht wiedererkannt. | I didn't recognise the town.
+@ wiederkehrend
+u: Adjective "recurring, repeated".
+e: Er leidet an wiederkehrenden Kopfschmerzen. | He suffers from recurring headaches.
+e: Das ist ein wiederkehrender Termin. | That's a recurring appointment.
+@ wiederaufnahme
+u: Feminine noun "resumption; reopening (of a case)".
+e: Die Wiederaufnahme des Verfahrens wurde abgelehnt. | The reopening of the case was refused.
+e: Wir warten auf die Wiederaufnahme des Zugverkehrs. | We're waiting for train services to resume.
+@ wiederwahl
+u: Feminine noun "re-election".
+e: Seine Wiederwahl gilt als sicher. | His re-election is considered certain.
+e: Sie verzichtet auf eine Wiederwahl. | She won't stand for re-election.
+@ wiederbelebung
+u: Feminine noun "resuscitation; revival".
+e: Die Wiederbelebung war erfolgreich. | The resuscitation was successful.
+e: Wir erleben eine Wiederbelebung der Altstadt. | We're seeing a revival of the old town.
+@ wider
+u: Formal preposition with the accusative "against, contrary to". Mostly in fixed phrases: wider Willen, wider Erwarten. Don't confuse with wieder (again).
+e: Wider Erwarten hat es geklappt. | Contrary to expectations, it worked.
+e: Er lachte wider Willen. | He laughed in spite of himself.
+@ widerspruch
+u: Masculine noun "contradiction; objection, appeal". "Im Widerspruch zu" = in contradiction to; "Widerspruch einlegen" = to lodge an objection.
+e: Sie legte Widerspruch gegen den Bescheid ein. | She lodged an objection to the decision.
+e: Das steht im Widerspruch zu deiner Aussage. | That contradicts your statement.
+@ widersprechen
+u: Inseparable irregular verb "to contradict, to object" + dative; sich widersprechen = to contradict oneself.
+e: Er widerspricht sich ständig. | He keeps contradicting himself.
+e: Das widerspricht allen Regeln. | That goes against all the rules.
+@ widerstand
+u: Masculine noun "resistance, opposition". "Widerstand leisten" = to resist; also electrical resistance.
+e: Er leistete keinen Widerstand. | He didn't resist.
+e: Sie war im Widerstand gegen die Nazis. | She was in the resistance against the Nazis.
+@ widerstehen
+u: Inseparable irregular verb "to resist" + dative (temptation, pressure).
+e: Wer kann Schokolade widerstehen? | Who can resist chocolate?
+e: Er widerstand dem Druck. | He withstood the pressure.
+@ widerlich
+u: Adjective "disgusting, repulsive". Stronger than eklig.
+e: Das ist ja widerlich! | That's disgusting!
+e: Er hat sich widerlich benommen. | He behaved revoltingly.
+@ widmen
+u: Regular verb "to dedicate" (dative + accusative); sich widmen + dative = to devote oneself to.
+e: Er widmet sich ganz seiner Familie. | He devotes himself entirely to his family.
+e: Das Lied ist meiner Oma gewidmet. | The song is dedicated to my grandma.
+@ ganz
+u: Adjective "whole, entire" (der ganze Tag) and adverb "quite, completely; really". Unstressed ganz before an adjective often means "quite, fairly": ganz gut = pretty good.
+e: Das Essen war ganz gut. | The food was quite good.
+e: Das ist ganz falsch. | That's completely wrong.
+@ gaenzlich
+u: Formal adverb "entirely, completely".
+e: Das ist mir gänzlich neu. | That's completely new to me.
+e: Er hat das Thema gänzlich vergessen. | He forgot the subject entirely.
+@ insgesamt
+u: Adverb "altogether, in total; overall".
+e: Das kostet insgesamt 40 Euro. | That costs 40 euros in total.
+e: Insgesamt bin ich zufrieden. | Overall I'm satisfied.
+@ ergaenzen
+u: Regular verb "to complete, to add to, to supplement". "Sich ergänzen" = to complement each other.
+e: Die beiden ergänzen sich perfekt. | The two complement each other perfectly.
+e: Möchten Sie noch etwas ergänzen? | Would you like to add anything?
+@ ergaenzung
+u: Feminine noun "addition, supplement, complement".
+e: Als Ergänzung empfehle ich Vitamin D. | As a supplement I recommend vitamin D.
+e: Danke für die Ergänzung! | Thanks for adding that!
+@ ganzheitlich
+u: Adjective "holistic", common in medicine and education.
+e: Die Schule verfolgt einen ganzheitlichen Ansatz. | The school takes a holistic approach.
+e: Wir betrachten das Problem ganzheitlich. | We look at the problem as a whole.
+@ ganzjaehrig
+u: Adjective/adverb "all year round".
+e: Die Hütte ist ganzjährig bewohnt. | The hut is lived in all year round.
+e: Das Restaurant hat ganzjährig geöffnet. | The restaurant is open all year.
+@ gehen
+u: Irregular verb "to go, to walk" (ging, ist gegangen). Used for going on foot; for vehicles use fahren. "Wie geht's?" = how are you?; "Es geht um ..." = it's about ...; "Das geht nicht" = that's not possible.
+e: Worum geht es in dem Film? | What's the film about?
+e: Am Montag geht es leider nicht. | Monday doesn't work, I'm afraid.
+@ losgehen
+u: Separable verb with sein "to set off; to start; to go off (alarm, gun)".
+e: Der Film geht gleich los. | The film is about to start.
+e: Wir gehen um acht los. | We're setting off at eight.
+@ nachgehen
+u: Separable verb with sein "to follow; to pursue (a job, hobby); to look into" (+ dative); a clock "nachgehen" = is slow.
+e: Die Polizei geht dem Hinweis nach. | The police are following up the tip.
+e: Er geht seiner Arbeit nach. | He goes about his work.
+@ abgehen
+u: Separable verb with sein "to come off; to leave (school)"; colloquially "to be missing" (Was geht dir ab?) and "to be wild" (Hier geht's ab!).
+e: Auf der Party ging es richtig ab. | The party was really wild.
+e: Er ist mit 16 von der Schule abgegangen. | He left school at 16.
+@ vorgaenger
+u: Masculine noun "predecessor" (feminine Vorgängerin). Opposite: Nachfolger.
+e: Das neue Modell ist leichter als sein Vorgänger. | The new model is lighter than its predecessor.
+e: Meine Vorgängerin hat mir alles erklärt. | My predecessor explained everything to me.
+@ durchgehen
+u: Separable verb with sein "to go through; to check, to go over"; "jemandem etwas durchgehen lassen" = to let someone get away with something.
+e: Das lasse ich dir nicht durchgehen. | I won't let you get away with that.
+e: Gehen wir die Liste durch. | Let's go through the list.
+@ durchgehend
+u: Adjective/adverb "continuous, non-stop; throughout".
+e: Der Zug fährt durchgehend bis Wien. | The train runs direct to Vienna.
+e: Wir haben durchgehend gearbeitet. | We worked non-stop.
+@ gang
+u: Masculine noun "corridor, aisle; gear; course (of a meal); walk, gait". "In Gang bringen" = to get going; "im Gange sein" = to be under way.
+e: Ich nehme den ersten Gang. | I'll put it in first gear.
+e: Das Essen hat vier Gänge. | The meal has four courses.
+@ durchgang
+u: Masculine noun "passage, way through; round (of a competition)".
+e: Im zweiten Durchgang war er schneller. | He was faster in the second round.
+e: Der Durchgang ist zu eng. | The passage is too narrow.
+@ abgang
+u: Masculine noun "exit, departure; leaving (school); finish (wine)".
+e: Der Wein hat einen langen Abgang. | The wine has a long finish.
+e: Nach seinem Abgang wurde es ruhig. | After he left it went quiet.
+@ gaengig
+u: Adjective "common, current, usual".
+e: Alle gängigen Kreditkarten werden akzeptiert. | All major credit cards are accepted.
+e: Das ist eine gängige Meinung. | That's a common opinion.
+@ ausgehen
+u: Separable verb with sein "to go out (socially); to go out (light); to run out; to end". "Davon ausgehen, dass" = to assume that.
+e: Ich gehe davon aus, dass er kommt. | I assume he's coming.
+e: Uns ist das Benzin ausgegangen. | We ran out of petrol.
+@ ausgang
+u: Masculine noun "exit; outcome; starting point". Notausgang = emergency exit.
+e: Der Notausgang ist links. | The emergency exit is on the left.
+e: Der Ausgang der Wahl ist offen. | The outcome of the election is open.
+@ eingang
+u: Masculine noun "entrance; receipt (of mail, payment)".
+e: Der Eingang ist um die Ecke. | The entrance is around the corner.
+e: Wir bestätigen den Eingang Ihrer Zahlung. | We confirm receipt of your payment.
+@ eingehen
+u: Separable verb with sein "to arrive (mail); to die (plants, animals); auf etwas eingehen = to respond to, to go into; ein Risiko eingehen = to take a risk".
+e: Meine Pflanze ist eingegangen. | My plant has died.
+e: Er ging nicht auf meine Frage ein. | He didn't respond to my question.
+@ zugang
+u: Masculine noun "access, entry" (zu + dative). Also "login, account".
+e: Ich habe keinen Zugang zu meinem Konto. | I don't have access to my account.
+e: Der Zugang zum Strand ist kostenlos. | Access to the beach is free.
+@ zugehen
+u: Separable verb with sein "to walk towards (auf + acc.); to close; to happen, to go on" (Hier geht es lustig zu).
+e: Er ging direkt auf mich zu. | He walked straight towards me.
+e: Der Koffer geht nicht zu. | The suitcase won't close.
+@ umgehen
+u: Two verbs: separable úmgehen "mit + dative" = to handle, to deal with; inseparable umgéhen = to avoid, to bypass.
+e: Wie gehst du mit Stress um? | How do you deal with stress?
+e: Er hat das Problem geschickt umgangen. | He cleverly avoided the problem.
+@ umgang
+u: Masculine noun "dealing with, handling; company (people one mixes with)".
+e: Der Umgang mit Kunden macht ihr Spaß. | She enjoys dealing with customers.
+e: Er hat schlechten Umgang. | He keeps bad company.
+@ angehen
+u: Separable verb "to concern" (Das geht dich nichts an = that's none of your business); "to tackle" (a problem); with sein "to come on (light)".
+e: Wir müssen das Problem angehen. | We need to tackle the problem.
+e: Das Licht geht automatisch an. | The light comes on automatically.
+@ aufgehen
+u: Separable verb with sein "to rise (sun); to open; to work out". "Mir ist ein Licht aufgegangen" = it dawned on me.
+e: Die Tür geht nicht auf. | The door won't open.
+e: Die Rechnung geht nicht auf. | The sums don't add up.
+@ aufgang
+u: Masculine noun "staircase, way up; rising (Sonnenaufgang = sunrise)".
+e: Wir sahen den Sonnenaufgang am Meer. | We watched the sunrise by the sea.
+e: Nehmen Sie den Aufgang B. | Take staircase B.
+@ vergehen
+u: Inseparable verb with sein "to pass (time); to fade". "Mir ist der Appetit vergangen" = I've lost my appetite. Sich vergehen an = to assault.
+e: Mir ist die Lust vergangen. | I don't feel like it any more.
+e: Die Schmerzen vergehen bald. | The pain will soon pass.
+@ vergangen
+u: Adjective "past, last": vergangene Woche = last week.
+e: Vergangenes Jahr waren wir in Rom. | Last year we were in Rome.
+e: In den vergangenen Tagen hat es oft geregnet. | It has rained a lot in the past few days.
+@ vergangenheit
+u: Feminine noun "past; past tense (grammar)". "In der Vergangenheit" = in the past.
+e: Er spricht nie über seine Vergangenheit. | He never talks about his past.
+e: In der Vergangenheit war alles anders. | In the past everything was different.
+@ vergehen-noun
+u: Neuter noun "offence, misdemeanour" (less serious than Verbrechen).
+e: Falschparken ist nur ein kleines Vergehen. | Parking illegally is only a minor offence.
+e: Er wurde für sein Vergehen bestraft. | He was punished for his offence.
+@ begehen
+u: Inseparable irregular verb "to commit (a crime, mistake); to celebrate (formal); to walk on".
+e: Wir begehen heute ein Jubiläum. | We're celebrating an anniversary today.
+e: Er hat ein Verbrechen begangen. | He committed a crime.
+@ entgehen
+u: Inseparable verb with sein "to escape, to miss" + dative. "Sich etwas entgehen lassen" = to miss out on something.
+e: Ihm entgeht nichts. | Nothing escapes him.
+e: Er ist knapp dem Tod entgangen. | He narrowly escaped death.
+@ vorgehen
+u: Separable verb with sein "to proceed, to act; to go ahead; to happen; (clock) to be fast". "Gegen etwas vorgehen" = to take action against.
+e: Geh schon mal vor! | Go on ahead!
+e: Was geht hier vor? | What's going on here?
+@ vorgang
+u: Masculine noun "process, procedure; event; file (office)".
+e: Der Vorgang ist ganz einfach. | The procedure is very simple.
+e: Bitte nennen Sie die Nummer des Vorgangs. | Please give the case number.
+@ vorgehen-noun
+u: Neuter noun "action, procedure, approach".
+e: Wir müssen über das weitere Vorgehen sprechen. | We need to talk about how to proceed.
+e: Sein Vorgehen war unfair. | His approach was unfair.
+@ uebergang
+u: Masculine noun "transition; crossing" (Bahnübergang = level crossing).
+e: Am Bahnübergang muss man warten. | You have to wait at the level crossing.
+e: Das ist nur eine Lösung für den Übergang. | That's only a temporary solution.
+@ uebergehen
+u: Two verbs: separable übergehen "zu + dative" = to move on to, to pass to; inseparable übergéhen = to ignore, to pass over.
+e: Er wurde bei der Beförderung übergangen. | He was passed over for promotion.
+e: Das Haus ging in ihren Besitz über. | The house passed into her possession.
+@ rueckgang
+u: Masculine noun "decline, decrease" (+ genitive or an).
+e: Der Rückgang der Geburten ist besorgniserregend. | The decline in births is worrying.
+e: Wir verzeichnen einen Rückgang beim Umsatz. | We're seeing a fall in sales.
+@ zurueckgehen
+u: Separable verb with sein "to go back; to decrease; to date back (auf + acc.)".
+e: Die Tradition geht auf das Mittelalter zurück. | The tradition dates back to the Middle Ages.
+e: Ich gehe zurück ins Hotel. | I'm going back to the hotel.
+@ hinausgehen
+u: Separable verb with sein "to go out; to go beyond" (über + accusative).
+e: Das geht über meine Kräfte hinaus. | That's beyond my strength.
+e: Das Fenster geht auf den Hof hinaus. | The window looks out onto the courtyard.
+@ rausgehen
+u: Colloquial separable verb with sein "to go out(side)".
+e: Ich gehe kurz raus, eine rauchen. | I'm just popping out for a smoke.
+e: Bei dem Wetter geht keiner raus. | No one's going out in this weather.
+@ ausgehend
+u: Participle/adjective "starting from, based on; outgoing". "Ausgehend von" = based on.
+e: Ausgehende Anrufe sind gesperrt. | Outgoing calls are blocked.
+e: Ausgehend von dieser Idee haben wir geplant. | Starting from this idea, we made plans.
+@ spaziergang
+u: Masculine noun "walk, stroll". "Einen Spaziergang machen" = to go for a walk; figuratively "a walk in the park".
+e: Das Spiel war kein Spaziergang. | The match was no walk in the park.
+e: Nach dem Essen machen wir einen Spaziergang. | After the meal we go for a walk.
+@ gehweg
+u: Masculine noun "pavement, sidewalk" (= Bürgersteig).
+e: Der Gehweg ist glatt. | The pavement is slippery.
+e: Kinder dürfen auf dem Gehweg Rad fahren. | Children may cycle on the pavement.
+@ wollen
+u: Modal verb "to want": will, willst, will, wollen; wollte. With an infinitive at the end. Alone + noun it means "to want something": Ich will ein Eis. "Ich möchte" is more polite.
+e: Willst du mitkommen? | Do you want to come along?
+e: Ich wollte dich nicht stören. | I didn't mean to disturb you.
+@ ungewollt
+u: Adjective "unwanted, unintended".
+e: Sie wurde ungewollt schwanger. | She got pregnant unintentionally.
+e: Das war ungewollt komisch. | That was unintentionally funny.
+@ wille
+u: Masculine weak noun "will": den/dem Willen, des Willens. "Gegen meinen Willen" = against my will; "der letzte Wille" = last will.
+e: Wo ein Wille ist, ist auch ein Weg. | Where there's a will, there's a way.
+e: Das geschah gegen meinen Willen. | That happened against my will.
+@ freiwillig
+u: Adjective "voluntary, of one's own free will". Der/die Freiwillige = volunteer.
+e: Ich habe mich freiwillig gemeldet. | I volunteered.
+e: Die Teilnahme ist freiwillig. | Participation is voluntary.
+@ willig
+u: Adjective "willing" (somewhat formal); more common in compounds: hilfswillig, arbeitswillig.
+e: Er ist ein williger Helfer. | He's a willing helper.
+e: Sie zeigte sich willig zu lernen. | She showed she was willing to learn.
+@ willkuerlich
+u: Adjective "arbitrary, random". Die Willkür = arbitrariness.
+e: Die Auswahl war rein willkürlich. | The choice was purely arbitrary.
+e: Er wurde willkürlich verhaftet. | He was arbitrarily arrested.
+@ um-willen
+u: Circumposition "um ... willen" + genitive "for the sake of". Common: um Himmels willen (for heaven's sake), um des Friedens willen.
+e: Um des lieben Friedens willen gab er nach. | For the sake of peace he gave in.
+e: Um Gottes willen, nein! | For God's sake, no!
+@ machen
+u: Regular verb "to make, to do" (hat gemacht). Very wide use: Hausaufgaben machen, Urlaub machen, Spaß machen (to be fun). "Das macht nichts" = it doesn't matter; "Was macht das?" = how much is it?
+e: Das macht nichts. | That doesn't matter.
+e: Deutsch lernen macht Spaß. | Learning German is fun.
+@ ausmachen
+u: Separable verb "to switch off; to arrange (a date); to matter" (Macht es dir etwas aus? = do you mind?).
+e: Macht es dir was aus, wenn ich rauche? | Do you mind if I smoke?
+e: Wir haben einen Termin ausgemacht. | We've arranged an appointment.
+@ mitmachen
+u: Separable verb "to join in, to take part (bei + dative); to go through".
+e: Machst du beim Marathon mit? | Are you taking part in the marathon?
+e: Da mache ich nicht mit! | Count me out!
+@ aufmachen
+u: Separable verb "to open"; sich aufmachen = to set off.
+e: Der Laden macht um neun auf. | The shop opens at nine.
+e: Wir machen uns auf den Weg. | We're setting off.
+@ zumachen
+u: Separable verb "to close, to shut".
+e: Der Laden macht um acht zu. | The shop closes at eight.
+e: Ich habe die ganze Nacht kein Auge zugemacht. | I didn't sleep a wink all night.
+@ anmachen
+u: Separable verb "to switch on; to dress (salad)"; colloquially "to chat up; to turn on; to have a go at".
+e: Mach bitte den Salat an. | Please dress the salad.
+e: Der Typ hat mich angemacht. | That guy was hitting on me.
+@ weitermachen
+u: Separable verb "to carry on, to continue".
+e: Mach weiter so! | Keep it up!
+e: So kann es nicht weitergehen, wir müssen anders weitermachen. | It can't go on like this; we have to continue differently.
+@ durchmachen
+u: Separable verb "to go through (hardship); to party all night".
+e: Wir haben die ganze Nacht durchgemacht. | We partied all night.
+e: Er hat eine schwere Zeit durchgemacht. | He went through a hard time.
+@ klarmachen
+u: Separable verb "to make clear, to explain" (dative person + accusative/clause). Sich etwas klarmachen = to realise.
+e: Mach dir klar, was das bedeutet. | Realise what that means.
+e: Ich habe ihr meinen Standpunkt klargemacht. | I made my position clear to her.
+@ machbar
+u: Adjective "feasible, doable".
+e: Das ist machbar, aber teuer. | That's doable, but expensive.
+e: Ist das in einer Woche machbar? | Is that feasible in a week?
+@ macher
+u: Masculine noun "doer, man of action; maker" (also in compounds: Filmemacher, Liedermacher).
+e: Wir brauchen Macher, keine Redner. | We need doers, not talkers.
+e: Die Macher der Serie planen eine Fortsetzung. | The makers of the series are planning a sequel.
+@ filmemacher
+u: Masculine noun "filmmaker" (feminine Filmemacherin).
+e: Sie ist eine bekannte Filmemacherin. | She's a well-known filmmaker.
+e: Der Filmemacher dreht in Berlin. | The filmmaker is shooting in Berlin.
+@ hausgemacht
+u: Adjective "homemade; self-inflicted (problem)".
+e: Die Probleme sind hausgemacht. | The problems are self-inflicted.
+e: Wir servieren hausgemachte Nudeln. | We serve homemade pasta.
+@ bekanntmachung
+u: Feminine noun "announcement, notice (official)".
+e: Die Bekanntmachung erfolgt im Amtsblatt. | The announcement is published in the official gazette.
+e: Lies die Bekanntmachung am Schwarzen Brett. | Read the notice on the noticeboard.
+@ machenschaft
+u: Feminine noun "machination, scheme", nearly always plural and negative.
+e: Seine Machenschaften flogen auf. | His schemes were exposed.
+e: Wir decken kriminelle Machenschaften auf. | We expose criminal schemes.
+@ neu
+u: Adjective "new". "Von neuem / aufs Neue" = again, anew; "etwas Neues" = something new; "Was gibt's Neues?" = what's new?
+e: Was gibt's Neues? | What's new?
+e: Wir fangen von neuem an. | We're starting afresh.
+@ erneuerbar
+u: Adjective "renewable", mostly in "erneuerbare Energien".
+e: Strom aus erneuerbaren Quellen wird billiger. | Electricity from renewable sources is getting cheaper.
+e: Holz ist ein erneuerbarer Rohstoff. | Wood is a renewable raw material.
+@ neulich
+u: Adverb "recently, the other day".
+e: Neulich habe ich einen tollen Film gesehen. | I saw a great film the other day.
+e: Wie ich neulich gesagt habe, ... | As I said the other day, ...
+@ erneut
+u: Adverb/adjective "again, renewed" (formal; = wieder).
+e: Er versuchte es erneut. | He tried again.
+e: Es kam zu erneuten Protesten. | There were renewed protests.
+@ erneuern
+u: Regular verb "to renew, to replace, to renovate".
+e: Ich muss meinen Pass erneuern. | I need to renew my passport.
+e: Die Leitungen wurden erneuert. | The pipes were replaced.
+@ erneuerung
+u: Feminine noun "renewal, renovation, replacement".
+e: Die Partei braucht eine Erneuerung. | The party needs renewal.
+e: Die Erneuerung der Heizung ist teuer. | Replacing the heating is expensive.
+@ neuigkeit
+u: Feminine noun "(piece of) news". Usually plural: Neuigkeiten. For news in the media use Nachrichten.
+e: Gibt es Neuigkeiten? | Is there any news?
+e: Erzähl mir die Neuigkeiten! | Tell me the news!
+@ neugierig
+u: Adjective "curious, nosy" (auf + accusative = curious about).
+e: Ich bin neugierig auf das Ergebnis. | I'm curious about the result.
+e: Die Nachbarn sind sehr neugierig. | The neighbours are very nosy.
+@ neugier
+u: Feminine noun "curiosity" (also Neugierde).
+e: Seine Neugier war geweckt. | His curiosity was aroused.
+e: Die Neugier hat gesiegt. | Curiosity won.
+@ neuerdings
+u: Adverb "recently, lately, of late" (for a new habit).
+e: Er trägt neuerdings eine Brille. | He's been wearing glasses lately.
+e: Neuerdings gibt es hier einen Bioladen. | There's an organic shop here now.
+@ neuerung
+u: Feminine noun "innovation, change".
+e: Die wichtigste Neuerung betrifft die Steuern. | The most important change concerns taxes.
+e: Er steht Neuerungen skeptisch gegenüber. | He's sceptical about innovations.
+@ neuartig
+u: Adjective "novel, new kind of".
+e: Die Firma entwickelt ein neuartiges Medikament. | The company is developing a new kind of medicine.
+e: Das Konzept ist völlig neuartig. | The concept is completely novel.
+@ neubau
+u: Masculine noun "new building; new construction" (plural Neubauten). Opposite: Altbau.
+e: Altbau oder Neubau? | Old building or new build?
+e: Der Neubau der Schule beginnt im Mai. | Construction of the new school begins in May.
+@ gut
+u: Adjective "good", adverb "well": besser, am besten. "Gut gemacht!" = well done!; "Mir geht es gut" = I'm fine; "Alles Gute!" = all the best.
+e: Gut gemacht! | Well done!
+e: Mir geht es gut, danke. | I'm fine, thanks.
+@ zugute
+u: Adverb in "zugutekommen" (+ dative) = to benefit; "jemandem etwas zugutehalten" = to give someone credit for something.
+e: Die Spende kommt den Kindern zugute. | The donation benefits the children.
+e: Man muss ihm zugutehalten, dass er ehrlich war. | You have to give him credit for being honest.
+@ besser
+u: Comparative of gut/wohl: "better". "Besser gesagt" = or rather; "es geht mir besser" = I'm feeling better.
+e: Du solltest besser zu Hause bleiben. | You'd better stay at home.
+e: Er kommt morgen, besser gesagt übermorgen. | He's coming tomorrow, or rather the day after.
+@ besserung
+u: Feminine noun "improvement, recovery". "Gute Besserung!" = get well soon!
+e: Es ist keine Besserung in Sicht. | There's no improvement in sight.
+e: Er gelobt Besserung. | He promises to mend his ways.
+@ best
+u: Superlative of gut: "best" (der beste, am besten). "Am besten" also gives advice: Am besten nimmst du den Bus.
+e: Am besten fragst du ihn selbst. | The best thing is to ask him yourself.
+e: Das ist der beste Kuchen der Welt. | That's the best cake in the world.
+@ bessern
+u: Regular verb "to improve"; mostly reflexive sich bessern (to get better, to mend one's ways).
+e: Seine Laune hat sich gebessert. | His mood has improved.
+e: Ich verspreche, mich zu bessern. | I promise to do better.
+@ verbessern
+u: Regular verb "to improve; to correct"; sich verbessern = to improve (oneself).
+e: Der Lehrer verbessert die Tests. | The teacher corrects the tests.
+e: Er hat sich in Mathe verbessert. | He has improved in maths.
+@ verbesserung
+u: Feminine noun "improvement; correction".
+e: Haben Sie Vorschläge zur Verbesserung? | Do you have suggestions for improvement?
+e: Die Verbesserung des Tests dauert lange. | Correcting the test takes a long time.
+@ gut-noun
+u: Neuter noun "good, asset; estate; goods" (plural Güter). "Hab und Gut" = all one's possessions.
+e: Der Graf lebt auf seinem Gut. | The count lives on his estate.
+e: Die Güter werden per Bahn transportiert. | The goods are transported by rail.
+@ guthaben
+u: Neuter noun "credit (balance)" on an account or prepaid card.
+e: Ich muss mein Guthaben aufladen. | I need to top up my credit.
+e: Das Guthaben wird Ihnen erstattet. | The credit will be refunded to you.
+@ guetig
+u: Adjective "kind, kindly, benevolent" (somewhat old-fashioned).
+e: Sie lächelte gütig. | She smiled kindly.
+e: Er ist ein gütiger Mensch. | He's a kind-hearted person.
+@ guete
+u: Feminine noun "kindness; quality". Exclamation "Du meine Güte!" = goodness me!
+e: Das ist ein Wein von bester Güte. | That's a wine of the finest quality.
+e: Du meine Güte, wie spät ist es? | Goodness me, what time is it?
+@ gueltig
+u: Adjective "valid" (ticket, passport, law).
+e: Das Ticket ist einen Tag gültig. | The ticket is valid for one day.
+e: Die Regel ist immer noch gültig. | The rule still applies.
+@ ungueltig
+u: Adjective "invalid, void".
+e: Das Ticket ist ohne Stempel ungültig. | The ticket is invalid without a stamp.
+e: Seine Stimme wurde für ungültig erklärt. | His vote was declared invalid.
+@ endgueltig
+u: Adjective/adverb "final, definitive; for good".
+e: Er ist endgültig nach Spanien gezogen. | He has moved to Spain for good.
+e: Das Ergebnis ist noch nicht endgültig. | The result isn't final yet.
+@ gleichgueltig
+u: Adjective "indifferent; unimportant" (+ dative: Das ist mir gleichgültig = I don't care).
+e: Er ist mir völlig gleichgültig. | I couldn't care less about him.
+e: Sie reagierte gleichgültig. | She reacted with indifference.
+@ gueltigkeit
+u: Feminine noun "validity". "Seine Gültigkeit verlieren" = to expire.
+e: Der Gutschein verliert Ende des Jahres seine Gültigkeit. | The voucher expires at the end of the year.
+e: Die Gültigkeit des Vertrags ist umstritten. | The validity of the contract is disputed.
+@ wiedergutmachung
+u: Feminine noun "compensation, reparation, amends".
+e: Das Land zahlte Wiedergutmachung. | The country paid reparations.
+e: Als Wiedergutmachung lade ich dich ein. | To make it up to you, I'll treat you.
+@ durch
+u: Preposition with the accusative "through; by (means of, in passive); across". Also "done, cooked through": Das Fleisch ist durch. Separable or inseparable prefix (durchführen, durchsuchen).
+e: Das Haus wurde durch ein Feuer zerstört. | The house was destroyed by a fire.
+e: Ich bin mit dem Buch durch. | I've finished the book.
+@ dadurch
+u: Pronominal adverb "through it; thereby, as a result". "Dadurch, dass ..." = because, by (doing).
+e: Dadurch, dass er half, ging es schneller. | Because he helped, it went faster.
+e: Hier ist ein Tor, wir gehen dadurch. | There's a gate here; we'll go through it.
+@ wodurch
+u: Question word / relative adverb "through what, how, by which".
+e: Wodurch unterscheiden sie sich? | How do they differ?
+e: Er kam zu spät, wodurch wir den Zug verpassten. | He was late, which made us miss the train.
+@ durchs
+u: Contraction of durch + das.
+e: Wir laufen durchs Feld. | We're walking through the field.
+e: Er ist durchs Examen gefallen. | He failed the exam.
+@ hindurch
+u: Adverb "through; throughout" (after the noun, with durch or a time expression).
+e: Das ganze Jahr hindurch war es warm. | It was warm all year round.
+e: Wir gingen durch den Wald hindurch. | We walked right through the forest.
+@ durchaus
+u: Adverb "quite, definitely, absolutely". With nicht: "durchaus nicht" = by no means.
+e: Das kann durchaus passieren. | That may well happen.
+e: Ich bin durchaus Ihrer Meinung. | I quite agree with you.
+@ durchweg
+u: Adverb "without exception, consistently".
+e: Die Gäste waren durchweg zufrieden. | The guests were satisfied without exception.
+e: Das Wetter war durchweg schlecht. | The weather was bad throughout.
+@ zwischendurch
+u: Adverb "in between, in the meantime; now and then".
+e: Ich trinke zwischendurch viel Wasser. | I drink a lot of water in between.
+e: Zwischendurch habe ich telefoniert. | In the meantime I made a call.
+@ durchschnitt
+u: Masculine noun "average". "Im Durchschnitt" = on average; "über/unter dem Durchschnitt" = above/below average.
+e: Er liegt über dem Durchschnitt. | He's above average.
+e: Der Durchschnitt liegt bei 20 Jahren. | The average is 20 years.
+@ durchschnittlich
+u: Adjective/adverb "average; on average".
+e: Der Film war durchschnittlich. | The film was average.
+e: Wir fahren durchschnittlich 100 km pro Woche. | We drive 100 km a week on average.
+@ ueberdurchschnittlich
+u: Adjective/adverb "above average". Opposite: unterdurchschnittlich.
+e: Es war ein überdurchschnittlich warmer Sommer. | It was an above-average warm summer.
+e: Er ist überdurchschnittlich intelligent. | He's of above-average intelligence.
+@ durchfuehren
+u: Separable verb "to carry out, to conduct" (tests, plans, surveys). Typical in formal German.
+e: Wir führen eine Umfrage durch. | We're conducting a survey.
+e: Die Reparatur wurde schnell durchgeführt. | The repair was carried out quickly.
+@ durchfuehrung
+u: Feminine noun "implementation, execution, carrying out".
+e: Für die Durchführung ist Herr Weber zuständig. | Mr Weber is responsible for implementation.
+e: Bei der Durchführung gab es Probleme. | There were problems in carrying it out.
+@ durchsetzen
+u: Separable verb "to push through, to enforce"; sich durchsetzen = to prevail, to assert oneself, to catch on.
+e: Die Regierung will das Gesetz durchsetzen. | The government wants to push the law through.
+e: Das Produkt hat sich nicht durchgesetzt. | The product didn't catch on.
+@ durchmesser
+u: Masculine noun "diameter".
+e: Die Pizza hat 30 Zentimeter Durchmesser. | The pizza is 30 centimetres across.
+e: Wie groß ist der Durchmesser? | How big is the diameter?
+@ durchsuchen
+u: Inseparable verb "to search (thoroughly)" a place or person. Die Durchsuchung = search.
+e: Am Flughafen wurde mein Koffer durchsucht. | My suitcase was searched at the airport.
+e: Ich habe das ganze Haus durchsucht. | I searched the whole house.
+@ durchbruch
+u: Masculine noun "breakthrough; perforation".
+e: Mit diesem Film gelang ihr der Durchbruch. | This film was her breakthrough.
+e: Die Verhandlungen brachten keinen Durchbruch. | The negotiations brought no breakthrough.
+@ durchhalten
+u: Separable verb "to hold out, to stick it out, to persevere".
+e: Ich weiß nicht, wie lange ich das durchhalte. | I don't know how long I can keep this up.
+e: Er hat den Marathon bis zum Ende durchgehalten. | He stuck out the marathon to the end.
+@ durchsichtig
+u: Adjective "transparent, see-through; obvious".
+e: Das Glas ist durchsichtig. | The glass is transparent.
+e: Seine Ausrede war sehr durchsichtig. | His excuse was very transparent.
+@ hier
+u: Adverb "here". "Von hier aus" = from here; "hier und da" = here and there. For movement "here" use hierher.
+e: Hier ist es schön! | It's nice here!
+e: Von hier aus sieht man das Meer. | You can see the sea from here.
+@ hierdurch
+u: Formal adverb "through this, as a result of this, hereby".
+e: Hierdurch sparen wir viel Geld. | This saves us a lot of money.
+e: Hierdurch entstand ein Schaden. | This caused damage.
+@ hierbei
+u: Formal adverb "in this case, in doing so, here".
+e: Hierbei ist Vorsicht geboten. | Caution is needed here.
+e: Hierbei hilft uns ein Experte. | An expert is helping us with this.
+@ hierzu
+u: Formal adverb "for this, about this, in addition".
+e: Hierzu gibt es keine Daten. | There's no data on this.
+e: Hierzu brauchen Sie einen Antrag. | For this you need an application.
+@ hierfuer
+u: Formal adverb "for this".
+e: Hierfür gibt es eine einfache Lösung. | There's a simple solution for this.
+e: Danke hierfür! | Thanks for this!
+@ hiermit
+u: Formal adverb "herewith, hereby; with this". Typical in letters: Hiermit bestätige ich ...
+e: Hiermit bestätige ich den Termin. | I hereby confirm the appointment.
+e: Hiermit ist die Sitzung beendet. | The meeting is now closed.
+@ hierher
+u: Adverb "here (to this place)", for movement. "Bis hierher" = up to here.
+e: Komm sofort hierher! | Come here at once!
+e: Bis hierher war alles klar. | Everything was clear up to this point.
+@ hierzulande
+u: Adverb "in this country, here".
+e: Hierzulande trinkt man viel Bier. | People drink a lot of beer in this country.
+e: Das ist hierzulande nicht üblich. | That's not customary here.
+@ hiervon
+u: Formal adverb "of this, from this".
+e: Hiervon sind alle betroffen. | Everyone is affected by this.
+e: Hiervon nehme ich zwei. | I'll take two of these.

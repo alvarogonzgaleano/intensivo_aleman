@@ -1,0 +1,725 @@
+# Day 39 usage notes
+@ senior
+u: Masculine noun "senior citizen, pensioner" (feminine Seniorin; mostly plural Senioren); also "senior (= the elder)" after names.
+e: Für Senioren gibt es Rabatt. | There's a discount for senior citizens.
+e: Der Senior-Chef arbeitet noch mit. | The senior boss still works in the business.
+@ onkel
+u: Masculine noun "uncle".
+e: Mein Onkel ist der Bruder meiner Mutter. | My uncle is my mother's brother.
+e: Onkel Peter kommt zu Besuch. | Uncle Peter is coming to visit.
+@ affaere
+u: Feminine noun "affair (love affair; scandal)".
+e: Die Affäre kostete den Minister sein Amt. | The affair cost the minister his job.
+e: Sie hat von seiner Affäre erfahren. | She found out about his affair.
+@ fit
+u: Adjective "fit, in shape; (colloquial) good at (in + dative)".
+e: Mit 80 ist sie noch topfit. | At 80 she's still in great shape.
+e: Er ist fit in Mathe. | He's good at maths.
+@ fitness
+u: Feminine noun "fitness"; das Fitnessstudio = gym.
+e: Ich gehe dreimal die Woche ins Fitnessstudio. | I go to the gym three times a week.
+e: Radfahren ist gut für die Fitness. | Cycling is good for your fitness.
+@ symptom
+u: Neuter noun "symptom".
+e: Fieber ist ein typisches Symptom der Grippe. | Fever is a typical flu symptom.
+e: Die Gewalt ist nur ein Symptom des Problems. | The violence is just a symptom of the problem.
+@ krebs
+u: Masculine noun "cancer; crab; Cancer (zodiac)".
+e: Rauchen verursacht Krebs. | Smoking causes cancer.
+e: Am Strand laufen kleine Krebse herum. | Little crabs are running around on the beach.
+@ behindern
+u: Inseparable verb "to obstruct, to hinder, to impede".
+e: Der Lkw behindert die Feuerwehr. | The lorry is obstructing the fire brigade.
+e: Die Verletzung behindert ihn beim Laufen. | The injury hampers him when running.
+@ behinderte
+u: Masculine/feminine noun declined like an adjective "disabled person" (today often "Menschen mit Behinderung").
+e: Der Parkplatz ist für Behinderte reserviert. | The parking space is reserved for disabled people.
+e: Heute sagt man lieber „Menschen mit Behinderung". | Today people prefer to say "people with disabilities".
+@ wund
+u: Adjective "sore, raw, chafed". "Der wunde Punkt" = the sore point.
+e: Da hast du seinen wunden Punkt getroffen. | You've touched a sore point there.
+e: Das Baby ist am Po wund. | The baby has nappy rash.
+@ wunde
+u: Feminine noun "wound, cut". "Salz in die Wunde streuen" = to rub salt into the wound.
+e: Streu nicht noch Salz in die Wunde! | Don't rub salt into the wound!
+e: Die Wunde muss genäht werden. | The wound needs stitches.
+@ verwunden
+u: Inseparable verb "to wound (esp. by weapon)"; verwundet = wounded.
+e: Bei dem Anschlag wurden zehn Menschen verwundet. | Ten people were wounded in the attack.
+e: Er wurde am Bein verwundet. | He was wounded in the leg.
+@ zigarette
+u: Feminine noun "cigarette".
+e: Er hat sich eine Zigarette angezündet. | He lit a cigarette.
+e: Eine Schachtel Zigaretten kostet acht Euro. | A packet of cigarettes costs eight euros.
+@ anwesenheit
+u: Feminine noun "presence; attendance".
+e: In Anwesenheit des Präsidenten wurde das Denkmal enthüllt. | The monument was unveiled in the presence of the president.
+e: Der Lehrer kontrolliert die Anwesenheit. | The teacher takes attendance.
+@ abwesenheit
+u: Feminine noun "absence".
+e: Er wurde in Abwesenheit verurteilt. | He was convicted in absence.
+e: Nach langer Abwesenheit kehrte sie zurück. | After a long absence she returned.
+@ abwesend
+u: Adjective "absent, away; absent-minded".
+e: Drei Schüler sind heute abwesend. | Three pupils are absent today.
+e: Sie lächelte abwesend. | She smiled absent-mindedly.
+@ anwesend
+u: Adjective "present (at a place)"; die Anwesenden = those present.
+e: Bei dem Treffen waren 50 Personen anwesend. | 50 people were present at the meeting.
+e: Die Anwesenden klatschten Beifall. | Those present applauded.
+@ anwesen
+u: Neuter noun "property, estate (large house with land)".
+e: Das Anwesen liegt direkt am See. | The estate is right on the lake.
+e: Der Schauspieler hat ein Anwesen in der Toskana. | The actor has an estate in Tuscany.
+@ huette
+u: Feminine noun "hut, cabin, mountain hut; ironworks".
+e: Auf der Hütte gibt es warmes Essen. | You can get hot food at the mountain hut.
+e: Sie wohnen in einer einfachen Hütte am Strand. | They live in a simple hut on the beach.
+@ treppe
+u: Feminine noun "stairs, staircase" (singular in German: eine Treppe). "Die Treppe hinauf/hinunter" = up/down the stairs.
+e: Er ist die Treppe hinuntergefallen. | He fell down the stairs.
+e: Die Wohnung ist zwei Treppen hoch. | The flat is two floors up.
+@ treppenhaus
+u: Neuter noun "stairwell, staircase".
+e: Im Treppenhaus darf man keine Fahrräder abstellen. | You're not allowed to leave bikes in the stairwell.
+e: Das Licht im Treppenhaus geht automatisch aus. | The light in the stairwell switches off automatically.
+@ pizza
+u: Feminine noun "pizza"; plural Pizzas or Pizzen.
+e: Die Pizza wird in 30 Minuten geliefert. | The pizza will be delivered in 30 minutes.
+e: Ich nehme eine Pizza Margherita. | I'll have a margherita pizza.
+@ gemuese
+u: Neuter noun "vegetables (collective, uncountable)".
+e: Das Gemüse kommt vom Bauern aus der Region. | The vegetables come from a local farmer.
+e: Kinder essen nicht gern Gemüse. | Children don't like eating vegetables.
+@ kaese
+u: Masculine noun "cheese; (colloquial) rubbish, nonsense".
+e: Das ist doch alles Käse! | That's all nonsense!
+e: Zum Wein gibt es Käse und Brot. | There's cheese and bread with the wine.
+@ reif
+u: Adjective "ripe; mature". "Reif für die Insel sein" = to be in need of a holiday.
+e: Ich bin reif für die Insel. | I really need a holiday.
+e: Für sein Alter ist er sehr reif. | He's very mature for his age.
+@ reife
+u: Feminine noun "maturity; ripeness". "Mittlere Reife" = school-leaving certificate after 10th grade.
+e: Sie hat die Mittlere Reife gemacht. | She got her secondary school certificate.
+e: Der Wein braucht Zeit zur Reife. | The wine needs time to mature.
+@ reifen
+u: Regular verb with sein "to ripen, to mature".
+e: Die Tomaten reifen in der Sonne. | The tomatoes are ripening in the sun.
+e: In ihm reifte ein Plan. | A plan took shape in his mind.
+@ salz
+u: Neuter noun "salt".
+e: Es fehlt noch eine Prise Salz. | It still needs a pinch of salt.
+e: Im Winter wird Salz auf die Straßen gestreut. | Salt is spread on the roads in winter.
+@ salzig
+u: Adjective "salty".
+e: Meerwasser ist salzig. | Seawater is salty.
+e: Ich habe Lust auf etwas Salziges. | I fancy something salty.
+@ salzen
+u: Regular verb "to salt" (participle gesalzen = salted; also 'gesalzene Preise' = steep prices).
+e: Das Wasser für die Nudeln muss man salzen. | You have to salt the pasta water.
+e: Die Preise sind ganz schön gesalzen. | The prices are pretty steep.
+@ oftmals
+u: Adverb "often, frequently" (slightly more formal than oft).
+e: Oftmals merkt man Fehler erst später. | Often you only notice mistakes later.
+e: Er war oftmals krank. | He was often ill.
+@ etliche
+u: Pronoun/adjective "quite a few, several, a good many".
+e: Das hat etliche Wochen gedauert. | That took quite a few weeks.
+e: Etliche Gäste gingen früh nach Hause. | A good many guests went home early.
+@ reifen-noun
+u: Masculine noun "tyre, tire; hoop".
+e: Im Winter braucht man Winterreifen. | You need winter tyres in winter.
+e: Der Reifen hat zu wenig Luft. | The tyre doesn't have enough air.
+@ lenken
+u: Regular verb "to steer, to drive; to direct, to guide (attention)".
+e: Er lenkte das Gespräch auf ein anderes Thema. | He steered the conversation onto another topic.
+e: Sie lenkt die Aufmerksamkeit auf sich. | She draws attention to herself.
+@ ablenken
+u: Separable verb "to distract; to divert (von = from)"; sich ablenken = to take one's mind off things.
+e: Er will nur von seinen Fehlern ablenken. | He just wants to divert attention from his mistakes.
+e: Ein Spaziergang lenkt mich ab. | A walk takes my mind off things.
+@ ablenkung
+u: Feminine noun "distraction, diversion".
+e: Das Handy ist eine ständige Ablenkung. | The phone is a constant distraction.
+e: Zur Ablenkung schauen wir einen Film. | We're watching a film as a distraction.
+@ lenkrad
+u: Neuter noun "steering wheel".
+e: Er schlief am Lenkrad ein. | He fell asleep at the wheel.
+e: In England ist das Lenkrad rechts. | In England the steering wheel is on the right.
+@ gelenk
+u: Neuter noun "joint (body, mechanical)".
+e: Bei Kälte schmerzen meine Gelenke. | My joints ache in the cold.
+e: Schwimmen schont die Gelenke. | Swimming is easy on the joints.
+@ handgelenk
+u: Neuter noun "wrist". "Aus dem Handgelenk" = off the cuff.
+e: Sie trägt eine Uhr am Handgelenk. | She wears a watch on her wrist.
+e: Das kann ich nicht aus dem Handgelenk sagen. | I can't tell you that off the cuff.
+@ samen
+u: Masculine noun "seed; semen".
+e: Die Vögel fressen die Samen. | The birds eat the seeds.
+e: Aus einem kleinen Samen wird ein großer Baum. | A big tree grows from a small seed.
+@ gipfel
+u: Masculine noun "summit, peak; summit (meeting)". "Das ist der Gipfel!" = that's the limit!
+e: Das ist doch der Gipfel der Frechheit! | That's the height of cheek!
+e: Die Staatschefs treffen sich zum G7-Gipfel. | The heads of state are meeting for the G7 summit.
+@ katastrophe
+u: Feminine noun "catastrophe, disaster".
+e: Die Party war eine einzige Katastrophe. | The party was a complete disaster.
+e: Das Erdbeben war eine Naturkatastrophe. | The earthquake was a natural disaster.
+@ katastrophal
+u: Adjective/adverb "catastrophic, disastrous".
+e: Die Folgen wären katastrophal. | The consequences would be disastrous.
+e: Das Spiel lief katastrophal für uns. | The match went disastrously for us.
+@ heiss
+u: Adjective "hot; (colloquial) hot, sexy; heated (debate)". "Mir ist heiß" = I'm hot.
+e: Mir ist so heiß! | I'm so hot!
+e: Das Thema wird heiß diskutiert. | The topic is hotly debated.
+@ hitze
+u: Feminine noun "heat; heatwave". "In der Hitze des Gefechts" = in the heat of the moment.
+e: In der Hitze des Gefechts habe ich das vergessen. | I forgot it in the heat of the moment.
+e: Bei dieser Hitze kann ich nicht schlafen. | I can't sleep in this heat.
+@ erhitzen
+u: Inseparable verb "to heat (up)"; sich erhitzen = to get hot, to become heated.
+e: Die Milch langsam erhitzen. | Heat the milk slowly.
+e: An der Frage erhitzen sich die Gemüter. | Tempers flare over the question.
+@ heizen
+u: Regular verb "to heat (a room/house)".
+e: Wir heizen erst ab Oktober. | We don't put the heating on until October.
+e: Das Haus wird mit Holz geheizt. | The house is heated with wood.
+@ heizung
+u: Feminine noun "heating; radiator".
+e: Dreh bitte die Heizung auf! | Please turn the heating up!
+e: Die Socken trocknen auf der Heizung. | The socks are drying on the radiator.
+@ hahn
+u: Masculine noun "cock, rooster; tap, faucet". "Hahn im Korb sein" = to be the only man among women.
+e: Dreh den Hahn zu! | Turn the tap off!
+e: Er ist der Hahn im Korb. | He's the only man in a group of women.
+@ haehnchen
+u: Neuter noun "chicken (meat), roast chicken".
+e: Am Grill gibt es halbe Hähnchen. | They're selling half chickens at the grill.
+e: Das Hähnchen ist noch nicht durch. | The chicken isn't cooked through yet.
+@ wolke
+u: Feminine noun "cloud". "Auf Wolke sieben schweben" = to be on cloud nine.
+e: Seit der Hochzeit schwebt sie auf Wolke sieben. | Since the wedding she's been on cloud nine.
+e: Dunkle Wolken ziehen auf. | Dark clouds are gathering.
+@ bewoelkt
+u: Adjective "cloudy, overcast".
+e: Morgen ist es stark bewölkt. | Tomorrow will be very cloudy.
+e: Der Himmel war den ganzen Tag bewölkt. | The sky was overcast all day.
+@ wolkenkratzer
+u: Masculine noun "skyscraper".
+e: Frankfurt hat die meisten Wolkenkratzer Deutschlands. | Frankfurt has the most skyscrapers in Germany.
+e: Der Wolkenkratzer ist 300 Meter hoch. | The skyscraper is 300 metres tall.
+@ kuh
+u: Feminine noun "cow"; plural Kühe. "Die Kuh vom Eis holen" = to resolve a tricky situation.
+e: Wir müssen die Kuh vom Eis holen. | We need to sort this mess out.
+e: Die Kühe stehen auf der Weide. | The cows are in the pasture.
+@ tauschen
+u: Regular verb "to swap, to exchange, to trade". "Mit jemandem nicht tauschen wollen" = not to want to be in someone's shoes.
+e: Ich möchte nicht mit ihm tauschen. | I wouldn't want to be in his shoes.
+e: Die Kinder tauschen Sticker. | The children are swapping stickers.
+@ tausch
+u: Masculine noun "exchange, swap, trade".
+e: Im Tausch gegen Hilfe bekommt er ein Zimmer. | In exchange for help he gets a room.
+e: Der Tausch hat sich gelohnt. | The swap was worth it.
+@ austausch
+u: Masculine noun "exchange (students, ideas); replacement".
+e: Der Austausch von Daten ist schneller geworden. | Data exchange has become faster.
+e: Der Austausch des Motors ist teuer. | Replacing the engine is expensive.
+@ austauschen
+u: Separable verb "to exchange; to replace"; sich austauschen = to share ideas.
+e: Wir tauschen die alten Fenster aus. | We're replacing the old windows.
+e: Die Eltern tauschen sich in einer Gruppe aus. | The parents share experiences in a group.
+@ vertauschen
+u: Inseparable verb "to mix up, to swap (by mistake); to exchange".
+e: Im Krankenhaus wurden die Babys vertauscht. | The babies were mixed up at the hospital.
+e: Ich habe die Schlüssel vertauscht. | I mixed up the keys.
+@ umtauschen
+u: Separable verb "to exchange (in a shop); to change (currency)".
+e: Ohne Kassenbon können Sie nicht umtauschen. | You can't exchange it without a receipt.
+e: Ich muss noch Euro in Dollar umtauschen. | I still need to change euros into dollars.
+@ boerse
+u: Feminine noun "stock exchange, stock market; (literary) purse".
+e: Die Firma geht an die Börse. | The company is going public.
+e: Er spekuliert an der Börse. | He speculates on the stock market.
+@ gebuehr
+u: Feminine noun "fee, charge". "Über Gebühr" = unduly, excessively.
+e: Für die Karte fällt eine jährliche Gebühr an. | There's an annual fee for the card.
+e: Die Studiengebühren wurden abgeschafft. | Tuition fees were abolished.
+@ gebuehren
+u: Regular verb (formal) "to be due to, to be owed to (+ dative)"; "wie es sich gebührt" = as is proper.
+e: Ihr gebührt der Respekt aller. | She deserves everyone's respect.
+e: Er feierte, wie es sich gebührt. | He celebrated in proper style.
+@ gebuehrenfrei
+u: Adjective "free of charge, toll-free".
+e: Die Hotline ist gebührenfrei. | The hotline is toll-free.
+e: Das Girokonto ist für Studenten gebührenfrei. | The current account is free for students.
+@ ingenieur
+u: Masculine noun "engineer" (feminine Ingenieurin).
+e: Deutsche Ingenieure haben einen guten Ruf. | German engineers have a good reputation.
+e: Sie arbeitet als Ingenieurin bei Siemens. | She works as an engineer at Siemens.
+@ agentur
+u: Feminine noun "agency".
+e: Die Agentur für Arbeit hilft bei der Jobsuche. | The employment agency helps with job hunting.
+e: Wir haben die Reise über eine Agentur gebucht. | We booked the trip through an agency.
+@ agent
+u: Masculine n-noun "agent (secret agent; sports/artist agent)" (feminine Agentin).
+e: Der Agent arbeitete für zwei Geheimdienste. | The agent worked for two intelligence services.
+e: Ihr Agent verhandelt den Vertrag. | Her agent is negotiating the contract.
+@ nachrichtenagentur
+u: Feminine noun "news agency".
+e: Die Nachrichtenagentur dpa berichtete zuerst. | The news agency dpa reported it first.
+e: Laut einer Nachrichtenagentur gibt es zwei Tote. | According to a news agency, two people have died.
+@ werbeagentur
+u: Feminine noun "advertising agency".
+e: Die Werbeagentur entwickelt eine neue Kampagne. | The advertising agency is developing a new campaign.
+e: Sie ist Texterin in einer Werbeagentur. | She's a copywriter at an advertising agency.
+@ bonus
+u: Masculine noun "bonus".
+e: Am Jahresende gibt es einen Bonus. | There's a bonus at the end of the year.
+e: Als Bonus bekommt man eine Gratisprobe. | You get a free sample as a bonus.
+@ umsonst
+u: Adverb "free (of charge); in vain, for nothing".
+e: Die ganze Mühe war umsonst. | All the effort was in vain.
+e: Nichts im Leben ist umsonst. | Nothing in life is free.
+@ stuetzen
+u: Regular verb "to support, to prop up; to base (auf + accusative = on)"; sich stützen auf = to lean on, to rely on.
+e: Die Anklage stützt sich auf Zeugenaussagen. | The charge is based on witness statements.
+e: Die Regierung stützt die Banken. | The government is propping up the banks.
+@ stuetze
+u: Feminine noun "support, prop; (colloquial) unemployment benefit".
+e: Er lebt von Stütze. | He's living on benefits.
+e: Die Großmutter war die Stütze der Familie. | Grandmother was the pillar of the family.
+@ unterstuetzer
+u: Masculine noun "supporter" (feminine Unterstützerin).
+e: Der Kandidat hat viele Unterstützer im Netz. | The candidate has many supporters online.
+e: Die Unterstützer des Projekts spendeten 10.000 Euro. | The project's backers donated 10,000 euros.
+@ master
+u: Masculine noun "master's degree".
+e: Nach dem Bachelor will sie einen Master machen. | After her bachelor's she wants to do a master's.
+e: Er hat einen Master in Informatik. | He has a master's in computer science.
+@ heft
+u: Neuter noun "exercise book; issue (of a magazine); handle". "Das Heft in der Hand haben" = to be in control.
+e: Sie hat das Heft fest in der Hand. | She's firmly in control.
+e: Das neue Heft erscheint am Montag. | The new issue comes out on Monday.
+@ heften
+u: Regular verb "to staple, to tack; to pin, to fix (an + accusative = on)".
+e: Er heftete den Zettel an die Tür. | He pinned the note to the door.
+e: Alle Augen waren auf sie geheftet. | All eyes were fixed on her.
+@ bachelor
+u: Masculine noun "bachelor's degree".
+e: Der Bachelor dauert sechs Semester. | The bachelor's degree takes six semesters.
+e: Mit einem Bachelor findet man schon einen Job. | You can already find a job with a bachelor's.
+@ mathematik
+u: Feminine noun "mathematics" (colloquially Mathe).
+e: Sie studiert Mathematik und Physik. | She studies mathematics and physics.
+e: In Mathe habe ich eine Zwei. | I've got a 2 (B) in maths.
+@ mathematisch
+u: Adjective/adverb "mathematical(ly)".
+e: Er ist mathematisch sehr begabt. | He's very gifted at maths.
+e: Das ist eine mathematische Formel. | That's a mathematical formula.
+@ mathematiker
+u: Masculine noun "mathematician" (feminine Mathematikerin).
+e: Die Mathematikerin löste ein altes Problem. | The mathematician solved an old problem.
+e: Mathematiker sind in der Industrie gefragt. | Mathematicians are in demand in industry.
+@ weigern
+u: Regular verb "sich weigern" = to refuse (+ zu + infinitive).
+e: Das Kind weigert sich, Gemüse zu essen. | The child refuses to eat vegetables.
+e: Der Zeuge weigerte sich auszusagen. | The witness refused to testify.
+@ verweigern
+u: Inseparable verb "to refuse, to deny (+ dative of person)". "Den Gehorsam verweigern" = to disobey.
+e: Man verweigerte ihm das Visum. | He was refused a visa.
+e: Der Hund verweigert das Futter. | The dog is refusing food.
+@ weigerung
+u: Feminine noun "refusal".
+e: Nach ihrer Weigerung wurde sie entlassen. | After her refusal she was dismissed.
+e: Die Weigerung der Regierung stieß auf Kritik. | The government's refusal met with criticism.
+@ geruecht
+u: Neuter noun "rumour". "Gerüchte in die Welt setzen" = to start rumours.
+e: Es geht das Gerücht, dass die Firma schließt. | There's a rumour that the company is closing.
+e: Wer hat dieses Gerücht in die Welt gesetzt? | Who started this rumour?
+@ quatsch
+u: Masculine noun (colloquial) "nonsense, rubbish; fooling around". "Quatsch machen" = to fool around.
+e: Die Kinder machen nur Quatsch. | The children are just fooling around.
+e: Ach Quatsch, das stimmt doch nicht! | Oh rubbish, that's not true!
+@ quatschen
+u: Regular verb (colloquial) "to chat, to natter; to talk nonsense".
+e: Quatsch nicht so viel, hilf mir lieber! | Stop chattering and help me!
+e: Wir haben die ganze Nacht gequatscht. | We chatted all night.
+@ anonym
+u: Adjective/adverb "anonymous(ly)".
+e: Die Spende kam anonym. | The donation was anonymous.
+e: Der Spender möchte anonym bleiben. | The donor wishes to remain anonymous.
+@ anonymitaet
+u: Feminine noun "anonymity".
+e: Im Netz schützt die Anonymität auch Täter. | Online, anonymity also protects offenders.
+e: Die Anonymität der Großstadt gefällt ihm. | He likes the anonymity of the big city.
+@ zeile
+u: Feminine noun "line (of text); row". "Zwischen den Zeilen lesen" = to read between the lines.
+e: Man muss zwischen den Zeilen lesen. | You have to read between the lines.
+e: Schreib mir ein paar Zeilen! | Drop me a line!
+@ intelligent
+u: Adjective "intelligent, clever".
+e: Delfine sind sehr intelligente Tiere. | Dolphins are very intelligent animals.
+e: Das ist eine intelligente Lösung. | That's a clever solution.
+@ intelligenz
+u: Feminine noun "intelligence". "Künstliche Intelligenz (KI)" = artificial intelligence (AI).
+e: KI ist die Abkürzung für künstliche Intelligenz. | KI is the German abbreviation for artificial intelligence.
+e: Ein hoher IQ misst nicht alle Arten von Intelligenz. | A high IQ doesn't measure every kind of intelligence.
+@ treu
+u: Adjective/adverb "loyal, faithful (+ dative = to)". "Sich selbst treu bleiben" = to stay true to oneself.
+e: Sie ist sich selbst treu geblieben. | She stayed true to herself.
+e: Er ist seiner Frau treu. | He's faithful to his wife.
+@ treue
+u: Feminine noun "loyalty, faithfulness, fidelity".
+e: Wir danken Ihnen für Ihre Treue. | Thank you for your loyalty.
+e: Die Fans halten dem Verein die Treue. | The fans remain loyal to the club.
+@ betreuen
+u: Inseparable verb "to look after, to take care of, to supervise".
+e: Die Studenten werden von einer Professorin betreut. | The students are supervised by a professor.
+e: Wer betreut die Kinder am Nachmittag? | Who looks after the children in the afternoon?
+@ betreuung
+u: Feminine noun "care, supervision, support".
+e: Die Kinderbetreuung ist in Deutschland teuer. | Childcare is expensive in Germany.
+e: Die Betreuung im Krankenhaus war hervorragend. | The care at the hospital was excellent.
+@ betreuer
+u: Masculine noun "carer, supervisor, counsellor; coach" (feminine Betreuerin).
+e: Die Betreuer im Ferienlager sind Studenten. | The counsellors at the holiday camp are students.
+e: Seine Betreuerin hilft ihm mit Behördengängen. | His carer helps him with dealing with the authorities.
+@ aggressiv
+u: Adjective/adverb "aggressive(ly)".
+e: Er fährt sehr aggressiv. | He drives very aggressively.
+e: Hitze macht manche Menschen aggressiv. | Heat makes some people aggressive.
+@ aggression
+u: Feminine noun "aggression".
+e: Beim Sport kann man Aggressionen abbauen. | Sport is a good way to work off aggression.
+e: Der Krieg war eine Aggression gegen ein Nachbarland. | The war was an act of aggression against a neighbouring country.
+@ doof
+u: Adjective (colloquial) "stupid, dumb; annoying, rubbish".
+e: Ich finde das Spiel doof. | I think the game is rubbish.
+e: Stell dich nicht so doof an! | Don't be so dense!
+@ locken
+u: Regular verb "to lure, to entice, to attract; to tempt".
+e: Mit Rabatten lockt der Laden Kunden. | The shop attracts customers with discounts.
+e: Das lockt mich nicht. | That doesn't tempt me.
+@ locke
+u: Feminine noun "curl, lock (of hair)".
+e: Er hat blonde Locken. | He has blond curls.
+e: Sie hat sich Locken gemacht. | She curled her hair.
+@ verlockend
+u: Adjective "tempting, enticing".
+e: Der Kuchen sieht verlockend aus. | The cake looks tempting.
+e: Das Angebot klingt verlockend, aber ich bleibe. | The offer sounds tempting, but I'm staying.
+@ kanada
+u: Neuter proper noun "Canada" (no article).
+e: In Kanada spricht man Englisch und Französisch. | They speak English and French in Canada.
+e: Kanada ist das zweitgrößte Land der Welt. | Canada is the second-largest country in the world.
+@ kanadisch
+u: Adjective "Canadian".
+e: Der kanadische Winter ist sehr kalt. | The Canadian winter is very cold.
+e: Wir essen Pfannkuchen mit kanadischem Ahornsirup. | We're eating pancakes with Canadian maple syrup.
+@ senator
+u: Masculine noun "senator; (Berlin, Hamburg, Bremen) state minister" (feminine Senatorin).
+e: Die Senatorin für Bildung stellt ihr Programm vor. | The education senator is presenting her programme.
+e: Jeder US-Bundesstaat hat zwei Senatoren. | Each US state has two senators.
+@ senat
+u: Masculine noun "senate; (city-state) government".
+e: Der Berliner Senat hat neue Regeln beschlossen. | The Berlin Senate has passed new rules.
+e: Im US-Senat fehlt die Mehrheit. | There's no majority in the US Senate.
+@ offizier
+u: Masculine noun "officer (military)".
+e: Er ist Offizier bei der Marine. | He's an officer in the navy.
+e: Die Offiziere planen den Einsatz. | The officers are planning the operation.
+@ fuerst
+u: Masculine n-noun "prince (ruler), sovereign".
+e: Der Fürst von Monaco hat geheiratet. | The Prince of Monaco has got married.
+e: Er lebt wie ein Fürst. | He lives like a king.
+@ fuerstlich
+u: Adjective/adverb "princely; lavish(ly), handsome(ly)".
+e: Sie wurde fürstlich entlohnt. | She was handsomely paid.
+e: Das ist ein fürstliches Gehalt. | That's a princely salary.
+@ fuerstentum
+u: Neuter noun "principality".
+e: Liechtenstein ist ein Fürstentum. | Liechtenstein is a principality.
+e: Das Fürstentum hat nur 40.000 Einwohner. | The principality has only 40,000 inhabitants.
+@ kurfuerst
+u: Masculine n-noun "elector (prince who elected the Holy Roman Emperor)".
+e: Die Kurfürsten wählten den Kaiser. | The electors chose the emperor.
+e: Der Kurfürst von Sachsen residierte in Dresden. | The Elector of Saxony resided in Dresden.
+@ justiz
+u: Feminine noun "justice system, judiciary".
+e: Die Justiz ist überlastet. | The justice system is overloaded.
+e: Er hat sich der Justiz gestellt. | He gave himself up to the authorities.
+@ justizminister
+u: Masculine noun "minister of justice" (feminine Justizministerin).
+e: Die Justizministerin will das Strafrecht reformieren. | The justice minister wants to reform criminal law.
+e: Der Justizminister trat nach dem Skandal zurück. | The justice minister resigned after the scandal.
+@ mexiko
+u: Neuter proper noun "Mexico" (no article).
+e: In Mexiko spricht man Spanisch. | They speak Spanish in Mexico.
+e: Mexiko-Stadt ist riesig. | Mexico City is huge.
+@ mexikanisch
+u: Adjective "Mexican".
+e: Mexikanisches Essen ist oft scharf. | Mexican food is often spicy.
+e: Er hat eine mexikanische Mutter. | He has a Mexican mother.
+@ demonstration
+u: Feminine noun "demonstration (protest); demonstration (showing)".
+e: Die Demonstration verlief friedlich. | The demonstration passed off peacefully.
+e: Das war eine Demonstration der Macht. | That was a show of strength.
+@ demonstrieren
+u: Regular verb "to demonstrate, to protest (für/gegen); to show".
+e: Die Schüler demonstrieren für das Klima. | The pupils are demonstrating for the climate.
+e: Er demonstriert, wie das Gerät funktioniert. | He's demonstrating how the device works.
+@ demonstrant
+u: Masculine n-noun "demonstrator, protester" (feminine Demonstrantin).
+e: Die Polizei setzte Wasserwerfer gegen Demonstranten ein. | The police used water cannon against protesters.
+e: Eine Demonstrantin wurde leicht verletzt. | A protester was slightly injured.
+@ demo
+u: Feminine noun (colloquial) "demo, protest march".
+e: Auf der Demo waren 10.000 Menschen. | There were 10,000 people at the demo.
+e: Am Samstag ist eine Demo gegen Rechts. | There's a demo against the far right on Saturday.
+@ skandal
+u: Masculine noun "scandal".
+e: Der Skandal erschüttert die Regierung. | The scandal is rocking the government.
+e: Diese Preise sind ein Skandal! | These prices are outrageous!
+@ erobern
+u: Inseparable verb "to conquer, to capture; to win (hearts, market)".
+e: Die Band hat die Charts erobert. | The band has conquered the charts.
+e: Er eroberte ihr Herz. | He won her heart.
+@ eroberung
+u: Feminine noun "conquest".
+e: Die Eroberung Amerikas begann 1492. | The conquest of America began in 1492.
+e: Sie ist seine neueste Eroberung. | She's his latest conquest.
+@ afghanistan
+u: Neuter proper noun "Afghanistan" (no article).
+e: Kabul ist die Hauptstadt von Afghanistan. | Kabul is the capital of Afghanistan.
+e: Viele Menschen sind aus Afghanistan geflohen. | Many people have fled Afghanistan.
+@ belgien
+u: Neuter proper noun "Belgium" (no article).
+e: In Belgien spricht man Französisch, Niederländisch und Deutsch. | In Belgium they speak French, Dutch and German.
+e: Brüssel ist die Hauptstadt von Belgien. | Brussels is the capital of Belgium.
+@ belgisch
+u: Adjective "Belgian".
+e: Belgische Pommes sind berühmt. | Belgian fries are famous.
+e: Er spielt für die belgische Nationalmannschaft. | He plays for the Belgian national team.
+@ kommune
+u: Feminine noun "local authority, municipality; commune".
+e: Die Kommunen sind für die Schulen zuständig. | The local authorities are responsible for schools.
+e: In den 60ern lebte er in einer Kommune. | In the 60s he lived in a commune.
+@ kommunal
+u: Adjective "local, municipal". "Kommunalwahl" = local election.
+e: Am Sonntag sind Kommunalwahlen. | There are local elections on Sunday.
+e: Die Bibliothek ist eine kommunale Einrichtung. | The library is a municipal institution.
+@ kommunismus
+u: Masculine noun "communism".
+e: Nach dem Ende des Kommunismus änderte sich viel. | A lot changed after the end of communism.
+e: Marx schrieb über den Kommunismus. | Marx wrote about communism.
+@ kommunistisch
+u: Adjective "communist".
+e: China wird von der Kommunistischen Partei regiert. | China is ruled by the Communist Party.
+e: Er wuchs in einem kommunistischen Land auf. | He grew up in a communist country.
+@ kommunist
+u: Masculine n-noun "communist" (feminine Kommunistin).
+e: Viele Kommunisten wurden von den Nazis verfolgt. | Many communists were persecuted by the Nazis.
+e: Sie war überzeugte Kommunistin. | She was a committed communist.
+@ hit
+u: Masculine noun "hit (song, success)".
+e: Das Lied wurde ein Sommerhit. | The song became a summer hit.
+e: Das neue Café ist der Hit! | The new café is a big hit!
+@ set
+u: Neuter noun "set (tools, matching items); set (film, tennis)".
+e: Am Set herrscht Ruhe. | It's quiet on set.
+e: Das Set besteht aus sechs Weingläsern. | The set consists of six wine glasses.
+@ hobby
+u: Neuter noun "hobby"; plural Hobbys.
+e: Mein Hobby ist Fotografieren. | My hobby is photography.
+e: Er hat sein Hobby zum Beruf gemacht. | He turned his hobby into his job.
+@ pokal
+u: Masculine noun "cup (trophy, competition); goblet".
+e: Der Kapitän hält den Pokal in die Höhe. | The captain holds up the trophy.
+e: Im Pokal sind wir in der zweiten Runde raus. | We were knocked out of the cup in the second round.
+@ golf
+u: Neuter noun "golf (sport)".
+e: Er spielt jeden Sonntag Golf. | He plays golf every Sunday.
+e: Golf ist ein teurer Sport. | Golf is an expensive sport.
+@ golf-noun
+u: Masculine noun "gulf (sea)". Also: der Golf = VW Golf (car).
+e: Der Golfstrom bringt warmes Wasser nach Europa. | The Gulf Stream brings warm water to Europe.
+e: Er fährt einen alten Golf. | He drives an old Golf.
+@ bibel
+u: Feminine noun "Bible".
+e: Die Bibel wurde in viele Sprachen übersetzt. | The Bible has been translated into many languages.
+e: Das Kochbuch ist meine Bibel. | That cookbook is my bible.
+@ comic
+u: Masculine noun "comic (book)".
+e: Er sammelt alte Comics. | He collects old comics.
+e: Der Film basiert auf einem Comic. | The film is based on a comic.
+@ oper
+u: Feminine noun "opera; opera house".
+e: Die Oper dauert vier Stunden. | The opera lasts four hours.
+e: Sie singt an der Oper in Wien. | She sings at the Vienna opera house.
+@ staatsoper
+u: Feminine noun "state opera (house)".
+e: Die Wiener Staatsoper ist weltberühmt. | The Vienna State Opera is world-famous.
+e: Wir haben Karten für die Staatsoper. | We have tickets for the State Opera.
+@ moderieren
+u: Regular verb "to present, to host (TV/radio); to moderate (discussion)".
+e: Er moderiert die Nachrichten. | He presents the news.
+e: Wer moderiert die Diskussion? | Who's moderating the discussion?
+@ moderator
+u: Masculine noun "presenter, host; moderator".
+e: Der Moderator stellt die Fragen. | The host asks the questions.
+e: Er war jahrelang Moderator im Radio. | He was a radio presenter for years.
+@ moderatorin
+u: Feminine noun "(female) presenter, host".
+e: Die Moderatorin führt durch den Abend. | The presenter hosts the evening.
+e: Sie ist eine bekannte Fernsehmoderatorin. | She's a well-known TV presenter.
+@ moderation
+u: Feminine noun "presentation, hosting; moderation".
+e: Durch die Moderation führt ein bekannter Journalist. | A well-known journalist is hosting.
+e: Die Moderation der Debatte war schwierig. | Moderating the debate was difficult.
+@ moderat
+u: Adjective/adverb "moderate(ly)".
+e: Die Gewerkschaft fordert eine moderate Lohnerhöhung. | The union is calling for a moderate pay rise.
+e: Er trinkt nur moderat. | He only drinks in moderation.
+@ sound
+u: Masculine noun (from English) "sound (music style, audio quality)".
+e: Der Sound in der Halle war schlecht. | The sound in the hall was poor.
+e: Die Band hat ihren eigenen Sound gefunden. | The band has found its own sound.
+@ soundtrack
+u: Masculine noun "soundtrack".
+e: Den Soundtrack höre ich ständig. | I listen to the soundtrack all the time.
+e: Hans Zimmer schrieb den Soundtrack. | Hans Zimmer wrote the soundtrack.
+@ grafik
+u: Feminine noun "graphic, graph, chart; graphics; graphic art (print)".
+e: Die Grafik des Spiels ist beeindruckend. | The game's graphics are impressive.
+e: Im Museum hängen Grafiken von Dürer. | Prints by Dürer hang in the museum.
+@ biografie
+u: Feminine noun "biography".
+e: Seine Biografie ist ein Bestseller. | His biography is a bestseller.
+e: Sie hat eine ungewöhnliche Biografie. | She's had an unusual life story.
+@ grafiker
+u: Masculine noun "graphic designer" (feminine Grafikerin).
+e: Die Grafikerin hat das Logo entworfen. | The graphic designer created the logo.
+e: Er sucht einen Job als Grafiker. | He's looking for a job as a graphic designer.
+@ stahl
+u: Masculine noun "steel".
+e: Er hat Nerven aus Stahl. | He has nerves of steel.
+e: Die Stahlindustrie war früher sehr wichtig. | The steel industry used to be very important.
+@ edelstahl
+u: Masculine noun "stainless steel".
+e: Der Topf ist aus Edelstahl. | The pot is made of stainless steel.
+e: Edelstahl rostet nicht. | Stainless steel doesn't rust.
+@ physik
+u: Feminine noun "physics".
+e: Sie hat einen Nobelpreis für Physik bekommen. | She received a Nobel Prize in physics.
+e: Die Gesetze der Physik gelten überall. | The laws of physics apply everywhere.
+@ physikalisch
+u: Adjective/adverb "physical (relating to physics)".
+e: Das ist physikalisch unmöglich. | That's physically impossible.
+e: Wir machen ein physikalisches Experiment. | We're doing a physics experiment.
+@ physiker
+u: Masculine noun "physicist" (feminine Physikerin).
+e: Angela Merkel ist Physikerin. | Angela Merkel is a physicist.
+e: Physiker erforschen das Universum. | Physicists study the universe.
+@ physisch
+u: Adjective/adverb "physical(ly) (body)".
+e: Er ist physisch und psychisch erschöpft. | He's physically and mentally exhausted.
+e: Die physische Präsenz ist wichtig. | Physical presence is important.
+@ phaenomen
+u: Neuter noun "phenomenon".
+e: Polarlichter sind ein faszinierendes Phänomen. | The northern lights are a fascinating phenomenon.
+e: Die Sängerin ist ein Phänomen. | The singer is a phenomenon.
+@ speichern
+u: Regular verb "to save, to store (data, energy)".
+e: Vergiss nicht, regelmäßig zu speichern! | Don't forget to save regularly!
+e: Batterien speichern Solarstrom. | Batteries store solar power.
+@ speicher
+u: Masculine noun "storage, memory (computer); attic, loft; storehouse".
+e: Das Handy hat 128 GB Speicher. | The phone has 128 GB of storage.
+e: Die alten Möbel stehen auf dem Speicher. | The old furniture is in the attic.
+@ speicherung
+u: Feminine noun "storage, saving (data, energy)".
+e: Die Speicherung von Daten ist streng geregelt. | Data storage is strictly regulated.
+e: Die Speicherung von Strom ist noch teuer. | Storing electricity is still expensive.
+@ streamen
+u: Regular verb (from English) "to stream".
+e: Das Konzert wird live gestreamt. | The concert is being streamed live.
+e: Ich streame Musik auf dem Handy. | I stream music on my phone.
+@ streaming
+u: Neuter noun "streaming"; der Streamingdienst = streaming service.
+e: Welchen Streamingdienst nutzt du? | Which streaming service do you use?
+e: Das Streaming hat das Fernsehen verändert. | Streaming has changed television.
+@ datei
+u: Feminine noun "file (computer)".
+e: Die Datei ist zu groß für eine E-Mail. | The file is too big for an email.
+e: Ich kann die Datei nicht öffnen. | I can't open the file.
+@ kabel
+u: Neuter noun "cable, wire, lead".
+e: Hast du ein Kabel für mein Handy? | Have you got a cable for my phone?
+e: Wir haben Fernsehen über Kabel. | We have cable TV.
+@ chaos
+u: Neuter noun "chaos".
+e: Nach dem Sturm herrschte Chaos. | Chaos reigned after the storm.
+e: Der Schnee sorgte für Chaos auf den Straßen. | The snow caused chaos on the roads.
+@ chaotisch
+u: Adjective/adverb "chaotic(ally), disorganised".
+e: Die Organisation war chaotisch. | The organisation was chaotic.
+e: Bei uns geht es manchmal chaotisch zu. | Things are sometimes chaotic at our place.
+@ konstant
+u: Adjective/adverb "constant(ly), steady, consistent".
+e: Sie spielt auf konstant hohem Niveau. | She plays at a consistently high level.
+e: Die Zahl der Mitglieder ist konstant. | The number of members is steady.
+@ sorte
+u: Feminine noun "sort, kind, type; variety, brand".
+e: Diese Sorte Mensch kenne ich. | I know that type of person.
+e: Der Laden hat 30 Sorten Eis. | The shop has 30 flavours of ice cream.
+@ sortieren
+u: Regular verb "to sort, to arrange".
+e: Sortier die Bücher nach Farbe. | Sort the books by colour.
+e: Ich muss meine Gedanken sortieren. | I need to sort out my thoughts.
+@ sortiment
+u: Neuter noun "range (of products), assortment".
+e: Das neue Produkt ist ab sofort im Sortiment. | The new product is now in our range.
+e: Der Laden hat ein großes Sortiment an Weinen. | The shop has a large range of wines.
+@ optimal
+u: Adjective/adverb "optimal, ideal, optimum".
+e: Das ist nicht optimal gelaufen. | That didn't go ideally.
+e: Die Bedingungen sind optimal. | The conditions are ideal.
+@ optimieren
+u: Regular verb "to optimise".
+e: Wir wollen die Abläufe optimieren. | We want to optimise the processes.
+e: Die Webseite wurde für Handys optimiert. | The website has been optimised for phones.
+@ sanft
+u: Adjective/adverb "gentle, gently, soft(ly)".
+e: Sie streichelte sanft die Katze. | She gently stroked the cat.
+e: Der Weg steigt sanft an. | The path rises gently.
+@ edel
+u: Adjective "noble; fine, high-quality, precious" (declined: edle, edler...).
+e: Das war eine edle Geste. | That was a noble gesture.
+e: Der Laden verkauft edle Schokolade. | The shop sells fine chocolate.
+@ edelstein
+u: Masculine noun "precious stone, gem".
+e: Diamanten sind die härtesten Edelsteine. | Diamonds are the hardest gemstones.
+e: Die Krone ist mit Edelsteinen besetzt. | The crown is set with precious stones.
+@ adel
+u: Masculine noun "nobility, aristocracy".
+e: In Deutschland wurde der Adel 1919 abgeschafft. | The nobility was abolished in Germany in 1919.
+e: Er stammt aus altem Adel. | He comes from an old aristocratic family.
+@ voran
+u: Adverb "ahead, forward(s), in front"; mainly as separable prefix (vorankommen, vorangehen).
+e: Mit dem Kopf voran sprang er ins Wasser. | He dived head first into the water.
+e: Immer voran! | Onwards!
+@ vorankommen
+u: Separable irregular verb with sein "to make progress, to get ahead".
+e: Mit der Arbeit komme ich nur langsam voran. | I'm making only slow progress with the work.
+e: Im Stau kommt man kaum voran. | You hardly move in a traffic jam.
+@ vorantreiben
+u: Separable irregular verb "to push ahead with, to drive forward".
+e: Die Regierung will die Digitalisierung vorantreiben. | The government wants to push ahead with digitalisation.
+e: Sie trieb die Forschung entscheidend voran. | She drove the research forward decisively.
+@ vorangehen
+u: Separable irregular verb with sein "to go ahead/first; to progress; to precede".
+e: Die Arbeiten gehen gut voran. | The work is progressing well.
+e: Dem Streit ging ein Missverständnis voran. | The argument was preceded by a misunderstanding.
