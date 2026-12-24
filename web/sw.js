@@ -4,7 +4,7 @@
 const PREFIX = 'gogoethe-';
 const CACHE = `${PREFIX}dev`;
 const FILES = ['./', 'style.css', 'app.js', 'core.js', 'store.js', 'sync.js', 'config.js',
-  'vendor/supabase-2.121.0.js', 'words.json', 'forms.json', 'manifest.webmanifest',
+  'vendor/supabase-2.121.0.js', 'words.json', 'forms.json', 'audio.json', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
@@ -24,6 +24,7 @@ self.addEventListener('activate', (e) => {
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
+  if (url.pathname.includes('/audio/')) return; // las grabaciones ocupan demasiado: las guarda el navegador al oírlas
   const wanted = e.request.mode === 'navigate' ? './' : e.request;
   e.respondWith(caches.open(CACHE)
     .then((c) => c.match(wanted, { ignoreSearch: true }))
