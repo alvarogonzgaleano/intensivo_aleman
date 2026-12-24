@@ -1,0 +1,183 @@
+{
+ "id": "S05",
+ "part": "syntax",
+ "block": "Der einfache Satz",
+ "title": "Die Negation: nicht oder kein",
+ "level": "A1",
+ "rule": "Mit «kein» verneint man ein Nomen ohne Artikel oder mit «ein». Alles andere verneint man mit «nicht». «Nicht» steht vor dem Wort, das man verneint. Verneint man den ganzen Satz, steht «nicht» möglichst weit hinten, aber vor einem Adjektiv, vor einer Präposition und vor dem zweiten Teil des Verbs.",
+ "table": {
+  "head": ["Positiv", "Negativ"],
+  "rows": [
+   ["Ich habe ein Auto.", "Ich habe kein Auto."],
+   ["Ich trinke Kaffee.", "Ich trinke keinen Kaffee."],
+   ["Ich kenne den Mann.", "Ich kenne den Mann nicht."],
+   ["Das ist teuer.", "Das ist nicht teuer."],
+   ["Ich fahre nach Bern.", "Ich fahre nicht nach Bern."],
+   ["Ich stehe früh auf.", "Ich stehe nicht früh auf."]
+  ]
+ },
+ "examples": ["Wir haben heute keine Zeit.", "Der Film gefällt mir nicht.", "Er kommt nicht aus Italien.", "Ich habe das Buch nicht gelesen."],
+ "achtung": [
+  {
+   "wrong": "Ich habe nicht ein Velo.",
+   "right": "Ich habe kein Velo.",
+   "note": "«Nicht» und «ein» werden zusammen zu «kein»."
+  },
+  {
+   "wrong": "Ich nicht verstehe das.",
+   "right": "Ich verstehe das nicht.",
+   "note": "«Nicht» steht nie direkt vor dem konjugierten Verb."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Ich habe kein Geld.", "Ich habe nicht Geld.", "Ich habe wenig Geld."],
+   "wrong": 1,
+   "correction": "Ich habe kein Geld.",
+   "note": "«Geld» steht ohne Artikel. Man braucht «kein»."
+  },
+  {
+   "type": "wrong",
+   "options": ["Er nicht arbeitet heute.", "Er arbeitet heute nicht.", "Heute arbeitet er nicht."],
+   "wrong": 0,
+   "correction": "Er arbeitet heute nicht.",
+   "note": "«Nicht» steht nach dem konjugierten Verb."
+  },
+  {
+   "type": "wrong",
+   "options": ["Das Hotel ist nicht teuer.", "Das Hotel ist kein teuer.", "Das ist kein teures Hotel."],
+   "wrong": 1,
+   "correction": "Das Hotel ist nicht teuer.",
+   "note": "Ein Adjektiv allein verneint man mit «nicht»."
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "nicht",
+     "items": ["Ich verstehe dich.", "Sie wohnt in Basel.", "Der Tee ist heiß."]
+    },
+    {
+     "name": "kein",
+     "items": ["Ich habe Hunger.", "Das ist ein Problem.", "Wir haben Kinder."]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Ich habe ___ Bruder.",
+   "answers": [
+    ["keinen"]
+   ],
+   "options": ["nicht", "kein", "keinen"]
+  },
+  {
+   "type": "gap",
+   "text": "Wir haben ___ Milch mehr.",
+   "answers": [
+    ["keine"]
+   ],
+   "options": ["keine", "nicht", "keinen"]
+  },
+  {
+   "type": "gap",
+   "text": "Das Zimmer ist ___ groß.",
+   "answers": [
+    ["nicht"]
+   ],
+   "options": ["kein", "nicht", "keines"]
+  },
+  {
+   "type": "gap",
+   "text": "Heute fahre ich ___ mit dem Zug.",
+   "answers": [
+    ["nicht"]
+   ],
+   "options": ["keinen", "kein", "nicht"]
+  },
+  {
+   "type": "gap",
+   "text": "Mein Sohn isst ___ Fisch.",
+   "answers": [
+    ["keinen"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Er ist ___ Arzt, er ist Lehrer.",
+   "answers": [
+    ["kein", "nicht"]
+   ]
+  },
+  {
+   "type": "order",
+   "words": ["das Wort", "ich", "nicht", "verstehe"],
+   "end": ".",
+   "answers": ["Ich verstehe das Wort nicht.", "Das Wort verstehe ich nicht."]
+  },
+  {
+   "type": "order",
+   "words": ["nicht", "Heute", "wir", "kochen"],
+   "end": ".",
+   "answers": ["Heute kochen wir nicht.", "Wir kochen heute nicht."]
+  },
+  {
+   "type": "order",
+   "words": ["heute", "Meine Schwester", "keine Zeit", "hat"],
+   "end": ".",
+   "answers": ["Meine Schwester hat heute keine Zeit.", "Heute hat meine Schwester keine Zeit."]
+  },
+  {
+   "type": "order",
+   "words": ["nicht", "Er", "nach Hause", "geht"],
+   "end": ".",
+   "answers": ["Er geht nicht nach Hause."]
+  },
+  {
+   "type": "transform",
+   "text": "Ich habe einen Hund.",
+   "task": "Verneine den Satz.",
+   "answers": ["Ich habe keinen Hund."]
+  },
+  {
+   "type": "transform",
+   "text": "Der Kurs beginnt um acht Uhr.",
+   "task": "Verneine den Satz.",
+   "answers": ["Der Kurs beginnt nicht um acht Uhr."]
+  },
+  {
+   "type": "transform",
+   "text": "Ich kenne diese Stadt.",
+   "task": "Verneine den Satz.",
+   "answers": ["Ich kenne diese Stadt nicht.", "Diese Stadt kenne ich nicht."]
+  },
+  {
+   "type": "transform",
+   "text": "Sie trinkt Bier.",
+   "task": "Verneine den Satz.",
+   "answers": ["Sie trinkt kein Bier."]
+  },
+  {
+   "type": "transform",
+   "text": "Ich habe gut geschlafen.",
+   "task": "Verneine den Satz.",
+   "answers": ["Ich habe nicht gut geschlafen."]
+  },
+  {
+   "type": "translate",
+   "en": "I have no money.",
+   "answers": ["Ich habe kein Geld."]
+  },
+  {
+   "type": "translate",
+   "en": "We are not tired.",
+   "answers": ["Wir sind nicht müde."]
+  },
+  {
+   "type": "translate",
+   "en": "He is not coming today.",
+   "answers": ["Er kommt heute nicht.", "Heute kommt er nicht."]
+  }
+ ]
+}

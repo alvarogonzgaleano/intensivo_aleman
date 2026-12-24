@@ -1,0 +1,181 @@
+{
+ "id": "S22",
+ "part": "syntax",
+ "block": "Nebensätze",
+ "title": "Vorher und nachher: bevor, nachdem, sobald",
+ "level": "B1",
+ "rule": "«Bevor» zeigt, was später passiert. «Nachdem» zeigt, was früher passiert ist. In diesem Nebensatz steht eine frühere Zeitform: Perfekt, wenn im Hauptsatz Präsens steht, und Plusquamperfekt, wenn dort Präteritum oder Perfekt steht. «Sobald» bedeutet: sofort danach.",
+ "table": {
+  "head": ["Konnektor", "Nebensatz", "Hauptsatz"],
+  "rows": [
+   ["bevor", "Bevor ich gehe,", "mache ich das Licht aus."],
+   ["nachdem + Perfekt", "Nachdem ich gegessen habe,", "trinke ich Kaffee."],
+   ["nachdem + Plusquamperfekt", "Nachdem er gegessen hatte,", "ging er schlafen."],
+   ["sobald", "Sobald ich etwas weiß,", "rufe ich dich an."]
+  ]
+ },
+ "examples": ["Wasch dir die Hände, bevor du isst!", "Nachdem der Zug abgefahren war, wurde es still.", "Sobald die Sonne scheint, sitzen alle draußen."],
+ "achtung": [
+  {
+   "wrong": "Nachdem ich aß, ging ich ins Bett.",
+   "right": "Nachdem ich gegessen hatte, ging ich ins Bett.",
+   "note": "Im Satz mit «nachdem» steht eine frühere Zeitform."
+  },
+  {
+   "wrong": "Nach ich gegessen habe, schlafe ich.",
+   "right": "Nachdem ich gegessen habe, schlafe ich.",
+   "note": "«Nach» steht vor einem Nomen, «nachdem» vor einem Satz."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Bevor er schläft, liest er.", "Vor er schläft, liest er.", "Vor dem Schlafen liest er."],
+   "wrong": 1,
+   "correction": "Bevor er schläft, liest er.",
+   "note": "Vor einem Nebensatz braucht man «bevor»."
+  },
+  {
+   "type": "wrong",
+   "options": ["Nachdem sie angekommen war, rief sie an.", "Sie rief an, nachdem sie angekommen war.", "Nachdem sie ankommt, rief sie an."],
+   "wrong": 2,
+   "correction": "Nachdem sie angekommen war, rief sie an.",
+   "note": "Zum Präteritum gehört das Plusquamperfekt."
+  },
+  {
+   "type": "wrong",
+   "options": ["Sobald ich fertig bin, komme ich.", "Sobald ich fertig bin, ich komme.", "Ich komme, sobald ich fertig bin."],
+   "wrong": 1,
+   "correction": "Sobald ich fertig bin, komme ich.",
+   "note": "Nach dem Nebensatz steht das Verb."
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Bevor du losfährst,", "musst du tanken."],
+    ["Nachdem es aufgehört hatte zu regnen,", "gingen wir hinaus."],
+    ["Sobald das Wasser kocht,", "gibst du die Nudeln hinein."],
+    ["Nach dem Essen", "spülen wir das Geschirr."]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "zuerst Hauptsatz",
+     "items": ["Bevor ich gehe, dusche ich.", "Ich frage dich, bevor ich etwas kaufe."]
+    },
+    {
+     "name": "zuerst Nebensatz",
+     "items": ["Nachdem ich geduscht habe, gehe ich.", "Sobald er da ist, essen wir."]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "___ du den Vertrag unterschreibst, lies ihn genau!",
+   "answers": [
+    ["Bevor"]
+   ],
+   "options": ["Nachdem", "Bevor", "Sobald"]
+  },
+  {
+   "type": "gap",
+   "text": "___ wir das Haus verkauft hatten, zogen wir nach Biel.",
+   "answers": [
+    ["Nachdem"]
+   ],
+   "options": ["Nachdem", "Bevor", "Nach"]
+  },
+  {
+   "type": "gap",
+   "text": "Ich schreibe dir, ___ ich angekommen bin.",
+   "answers": [
+    ["sobald"]
+   ],
+   "options": ["bevor", "bis", "sobald"]
+  },
+  {
+   "type": "gap",
+   "text": "___ dem Kurs gehen wir etwas trinken, denn dann haben alle frei.",
+   "answers": [
+    ["Nach"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Nachdem er die Tür ___ ___, setzte er sich.",
+   "verb": "schließen",
+   "tense": "Plusquamperfekt",
+   "answers": [
+    ["geschlossen"],
+    ["hatte"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Nachdem wir ___ ___, waren wir müde.",
+   "verb": "wandern",
+   "tense": "Plusquamperfekt",
+   "answers": [
+    ["gewandert"],
+    ["waren"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Bevor der Film ___, kaufen wir Popcorn.",
+   "verb": "beginnen",
+   "tense": "Präsens",
+   "answers": [
+    ["beginnt"]
+   ]
+  },
+  {
+   "type": "blocks",
+   "words": ["ich", "frühstücke", "Bevor", "gehe,", "zur Arbeit", "ich"],
+   "end": ".",
+   "answers": ["Bevor ich zur Arbeit gehe, frühstücke ich."]
+  },
+  {
+   "type": "blocks",
+   "words": ["Nachdem", "wir", "besucht hatten,", "das Museum", "Kaffee", "tranken", "wir"],
+   "end": ".",
+   "answers": ["Nachdem wir das Museum besucht hatten, tranken wir Kaffee."]
+  },
+  {
+   "type": "blocks",
+   "words": ["Zeit habe,", "dir", "Sobald", "ich", "helfe", "ich"],
+   "end": ".",
+   "answers": ["Sobald ich Zeit habe, helfe ich dir."]
+  },
+  {
+   "type": "transform",
+   "text": "Zuerst putze ich mir die Zähne. Dann gehe ich ins Bett.",
+   "task": "Verbinde mit «bevor».",
+   "answers": ["Bevor ich ins Bett gehe, putze ich mir die Zähne.", "Ich putze mir die Zähne, bevor ich ins Bett gehe."]
+  },
+  {
+   "type": "transform",
+   "text": "Zuerst hatte sie studiert. Dann reiste sie um die Welt.",
+   "task": "Verbinde mit «nachdem».",
+   "answers": ["Nachdem sie studiert hatte, reiste sie um die Welt.", "Sie reiste um die Welt, nachdem sie studiert hatte."]
+  },
+  {
+   "type": "transform",
+   "text": "Vor der Reise lerne ich Italienisch.",
+   "task": "Schreib einen Nebensatz mit «bevor» und «reisen».",
+   "answers": ["Bevor ich reise, lerne ich Italienisch.", "Ich lerne Italienisch, bevor ich reise."]
+  },
+  {
+   "type": "translate",
+   "en": "Before I go to sleep, I read.",
+   "answers": ["Bevor ich schlafen gehe, lese ich.", "Bevor ich schlafe, lese ich.", "Bevor ich einschlafe, lese ich.", "Bevor ich ins Bett gehe, lese ich.", "Ich lese, bevor ich schlafen gehe.", "Ich lese, bevor ich schlafe.", "Ich lese, bevor ich einschlafe.", "Ich lese, bevor ich ins Bett gehe."]
+  },
+  {
+   "type": "translate",
+   "en": "After he had eaten, he went home.",
+   "answers": ["Nachdem er gegessen hatte, ging er nach Hause.", "Nachdem er gegessen hatte, ist er nach Hause gegangen.", "Er ging nach Hause, nachdem er gegessen hatte."]
+  }
+ ]
+}

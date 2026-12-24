@@ -1,0 +1,175 @@
+{
+ "id": "S24",
+ "part": "syntax",
+ "block": "Nebensätze",
+ "title": "Ziele: damit oder um … zu",
+ "level": "B1",
+ "rule": "Beide nennen ein Ziel. «Um … zu» benutzt man, wenn beide Sätze das gleiche Subjekt haben. «Damit» passt immer, und bei verschiedenen Subjekten muss man «damit» benutzen. Nach «um … zu» steht der Infinitiv ohne Subjekt. In diesen Sätzen steht kein «wollen» oder «möchten».",
+ "table": {
+  "head": ["Subjekte", "Beispiel"],
+  "rows": [
+   ["gleich", "Ich spare, um ein Auto zu kaufen."],
+   ["gleich", "Ich spare, damit ich ein Auto kaufen kann."],
+   ["verschieden", "Ich spare, damit mein Sohn studieren kann."]
+  ]
+ },
+ "examples": ["Sie steht früh auf, um joggen zu gehen.", "Sprich lauter, damit dich alle hören!", "Um gesund zu bleiben, isst er viel Obst.", "Er ruft an, um abzusagen."],
+ "achtung": [
+  {
+   "wrong": "Ich lerne, für zu arbeiten in Bern.",
+   "right": "Ich lerne, um in Bern zu arbeiten.",
+   "note": "Es heißt «um … zu». Der Infinitiv steht am Ende."
+  },
+  {
+   "wrong": "Ich erkläre es, um du es verstehst.",
+   "right": "Ich erkläre es, damit du es verstehst.",
+   "note": "Die Subjekte sind verschieden. Man braucht «damit»."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Er spart, um zu reisen.", "Er spart, um reisen.", "Er spart, damit er reisen kann."],
+   "wrong": 1,
+   "correction": "Er spart, um zu reisen.",
+   "note": "Vor dem Infinitiv steht «zu»."
+  },
+  {
+   "type": "wrong",
+   "options": ["Ich mache das Fenster auf, damit frische Luft hereinkommt.", "Ich mache das Fenster auf, um frische Luft hereinzukommen.", "Ich mache das Fenster auf, um zu lüften."],
+   "wrong": 1,
+   "correction": "Ich mache das Fenster auf, damit frische Luft hereinkommt.",
+   "note": "«Ich» und «frische Luft» sind verschiedene Subjekte."
+  },
+  {
+   "type": "wrong",
+   "options": ["Ich gehe einkaufen, um Milch zu kaufen.", "Ich gehe einkaufen, um Milch kaufen zu wollen.", "Ich gehe einkaufen, weil ich Milch brauche."],
+   "wrong": 1,
+   "correction": "Ich gehe einkaufen, um Milch zu kaufen.",
+   "note": "«Um … zu» drückt den Willen schon aus."
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Sie nimmt eine Tablette,", "um besser zu schlafen."],
+    ["Er gibt mir die Adresse,", "damit ich ihn finde."],
+    ["Ich fahre in die Stadt,", "um Schuhe zu kaufen."],
+    ["Wir sind leise,", "damit das Baby nicht aufwacht."]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "um … zu ist möglich",
+     "items": ["Ich trainiere. Ich will gewinnen.", "Er arbeitet viel. Er will Chef werden."]
+    },
+    {
+     "name": "nur damit",
+     "items": ["Ich schreibe es auf. Du sollst es nicht vergessen.", "Sie kocht. Die Kinder sollen warm essen."]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Ich mache Licht, ___ du besser siehst.",
+   "answers": [
+    ["damit"]
+   ],
+   "options": ["um", "damit", "dass"]
+  },
+  {
+   "type": "gap",
+   "text": "Er fliegt nach London, ___ Englisch zu lernen.",
+   "answers": [
+    ["um"]
+   ],
+   "options": ["um", "damit", "für"]
+  },
+  {
+   "type": "gap",
+   "text": "Wir gehen in den Park, um die Enten ___.",
+   "answers": [
+    ["zu füttern"]
+   ],
+   "options": ["füttern", "zu füttern", "füttern zu"]
+  },
+  {
+   "type": "gap",
+   "text": "Sie hat das Licht ausgemacht, um ___. (einschlafen)",
+   "answers": [
+    ["einzuschlafen"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Stell die Milch in den Kühlschrank, ___ sie nicht schlecht wird!",
+   "answers": [
+    ["damit"]
+   ]
+  },
+  {
+   "type": "blocks",
+   "words": ["um", "Ich", "dich", "rufe an,", "einzuladen"],
+   "end": ".",
+   "answers": ["Ich rufe an, um dich einzuladen."]
+  },
+  {
+   "type": "blocks",
+   "words": ["ich", "Schreib langsam,", "alles", "lesen kann", "damit"],
+   "end": "!",
+   "answers": ["Schreib langsam, damit ich alles lesen kann!"]
+  },
+  {
+   "type": "blocks",
+   "words": ["zu", "Um", "Geld", "fahre", "Velo", "ich", "sparen,"],
+   "end": ".",
+   "answers": ["Um Geld zu sparen, fahre ich Velo."]
+  },
+  {
+   "type": "blocks",
+   "words": ["gesund wird", "Er", "bleibt", "damit", "im Bett,", "er"],
+   "end": ".",
+   "answers": ["Er bleibt im Bett, damit er gesund wird."]
+  },
+  {
+   "type": "transform",
+   "text": "Ich lerne Deutsch. Ich will in der Schweiz arbeiten.",
+   "task": "Verbinde mit «um … zu».",
+   "answers": ["Ich lerne Deutsch, um in der Schweiz zu arbeiten.", "Um in der Schweiz zu arbeiten, lerne ich Deutsch."]
+  },
+  {
+   "type": "transform",
+   "text": "Sie kauft ein Velo. Ihr Sohn soll zur Schule fahren können.",
+   "task": "Verbinde mit «damit».",
+   "answers": ["Sie kauft ein Velo, damit ihr Sohn zur Schule fahren kann."]
+  },
+  {
+   "type": "transform",
+   "text": "Er macht einen Kurs, damit er besser kochen kann.",
+   "task": "Schreib den Satz mit «um … zu».",
+   "answers": ["Er macht einen Kurs, um besser kochen zu können.", "Er macht einen Kurs, um besser zu kochen."]
+  },
+  {
+   "type": "transform",
+   "text": "Zum Lesen brauche ich eine Brille.",
+   "task": "Schreib den Satz mit «um … zu».",
+   "answers": ["Um zu lesen, brauche ich eine Brille.", "Ich brauche eine Brille, um zu lesen."]
+  },
+  {
+   "type": "translate",
+   "en": "I am going to the bank to get money.",
+   "answers": ["Ich gehe zur Bank, um Geld zu holen.", "Ich gehe zur Bank, um Geld abzuheben.", "Ich gehe auf die Bank, um Geld zu holen.", "Ich gehe auf die Bank, um Geld abzuheben."]
+  },
+  {
+   "type": "translate",
+   "en": "She speaks slowly so that I understand her.",
+   "answers": ["Sie spricht langsam, damit ich sie verstehe."]
+  },
+  {
+   "type": "translate",
+   "en": "We are saving to buy a house.",
+   "answers": ["Wir sparen, um ein Haus zu kaufen."]
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "T23",
+ "part": "theory",
+ "block": "Adjektive",
+ "title": "Adjektive nach «der»",
+ "level": "A2",
+ "rule": "Vor einem Nomen hat das Adjektiv eine Endung. Nach «der, die, das» gibt es nur zwei Endungen: -e und -en. Im Nominativ Singular steht immer -e, ebenso im Akkusativ feminin und neutral. In allen anderen Fällen steht -en. Das Gleiche gilt nach dieser, jeder, welcher und alle. Nach «sein» hat das Adjektiv keine Endung.",
+ "table": {
+  "head": ["Fall", "maskulin", "feminin", "Neutrum", "Plural"],
+  "rows": [
+   ["Nominativ", "der neue Hut", "die neue Uhr", "das neue Kleid", "die neuen Schuhe"],
+   ["Akkusativ", "den neuen Hut", "die neue Uhr", "das neue Kleid", "die neuen Schuhe"],
+   ["Dativ", "dem neuen Hut", "der neuen Uhr", "dem neuen Kleid", "den neuen Schuhen"],
+   ["Genitiv", "des neuen Huts", "der neuen Uhr", "des neuen Kleids", "der neuen Schuhe"]
+  ]
+ },
+ "examples": ["Der kleine Hund schläft.", "Ich nehme den roten Pullover.", "Wir wohnen in dem alten Haus dort."],
+ "achtung": [
+  {
+   "wrong": "Die schöne Berge",
+   "right": "Die schönen Berge",
+   "note": "Im Plural steht nach «die» immer -en."
+  },
+  {
+   "wrong": "Das Haus ist altes.",
+   "right": "Das Haus ist alt.",
+   "note": "Nach «sein» bleibt das Adjektiv ohne Endung."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "text": "Der ___ Mann ist mein Opa.",
+   "answers": [
+    ["alte"]
+   ],
+   "options": ["alte", "alten", "alter"]
+  },
+  {
+   "type": "gap",
+   "text": "Ich kaufe den ___ Mantel.",
+   "answers": [
+    ["blauen"]
+   ],
+   "options": ["blaue", "blauen", "blauer"]
+  },
+  {
+   "type": "gap",
+   "text": "Die ___ Kinder spielen draußen.",
+   "answers": [
+    ["kleinen"]
+   ],
+   "options": ["kleine", "kleinen", "kleiner"]
+  },
+  {
+   "type": "gap",
+   "text": "Siehst du das ___ Auto? (weiß)",
+   "answers": [
+    ["weiße"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Er spricht mit der ___ Lehrerin. (neu)",
+   "answers": [
+    ["neuen"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Welcher ___ Wein ist aus Spanien? (rot)",
+   "answers": [
+    ["rote"]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "-e",
+     "items": ["die nett… Ärztin (Nominativ)", "das klein… Zimmer (Akkusativ)"]
+    },
+    {
+     "name": "-en",
+     "items": ["den gut… Freund", "mit dem lang… Zug", "die hoh… Berge"]
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "text": "Das Kleid ist grün. Es gefällt mir.",
+   "task": "Mach einen Satz: «Das … gefällt mir.»",
+   "answers": ["Das grüne Kleid gefällt mir."]
+  },
+  {
+   "type": "wrong",
+   "options": ["der große Baum", "die große Bäume", "das große Haus"],
+   "wrong": 1,
+   "correction": "die großen Bäume",
+   "note": "Im Plural steht -en."
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "id": "T39",
+ "part": "theory",
+ "block": "Kleine Wörter, Schreibung und Schweiz",
+ "title": "Feste Verbindungen aus Nomen und Verb",
+ "level": "C1",
+ "rule": "In formellen Texten steht statt eines einfachen Verbs oft ein Nomen mit einem Verb, das wenig eigene Bedeutung hat: eine Entscheidung treffen statt entscheiden. Man muss die Verbindung als Ganzes lernen, mit Artikel und Präposition. Manche Verbindungen haben eine passive Bedeutung: Beachtung finden bedeutet «beachtet werden».",
+ "table": {
+  "head": ["Verbindung", "Einfaches Verb"],
+  "rows": [
+   ["eine Entscheidung treffen", "entscheiden"],
+   ["Kritik üben an + Dativ", "kritisieren"],
+   ["zur Verfügung stehen", "verfügbar sein"],
+   ["in Frage stellen", "bezweifeln"],
+   ["Rücksicht nehmen auf + Akkusativ", "auf jemanden achten"],
+   ["Anerkennung finden", "anerkannt werden"],
+   ["zum Ausdruck bringen", "ausdrücken"],
+   ["einen Antrag stellen", "beantragen"]
+  ]
+ },
+ "examples": ["Der Raum steht Ihnen ab neun Uhr zur Verfügung.", "Die Zeitung übte scharfe Kritik an dem Plan.", "Bitte nehmen Sie Rücksicht auf die Nachbarn."],
+ "achtung": [
+  {
+   "wrong": "eine Entscheidung machen",
+   "right": "eine Entscheidung treffen",
+   "note": "Das Verb ist fest. Man kann es nicht frei wählen."
+  },
+  {
+   "wrong": "Er nahm Rücksicht an mir.",
+   "right": "Er nahm Rücksicht auf mich.",
+   "note": "Auch die Präposition ist fest: Rücksicht nehmen auf."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "match",
+   "pairs": [
+    ["eine Frage", "stellen"],
+    ["eine Entscheidung", "treffen"],
+    ["Abschied", "nehmen"],
+    ["einen Beitrag", "leisten"],
+    ["Kritik", "üben"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Wir müssen heute eine Entscheidung ___.",
+   "answers": [
+    ["treffen"]
+   ],
+   "options": ["machen", "treffen", "nehmen"]
+  },
+  {
+   "type": "gap",
+   "text": "Diese Frage spielt keine ___.",
+   "answers": [
+    ["Rolle"]
+   ],
+   "options": ["Rolle", "Frage", "Kritik"]
+  },
+  {
+   "type": "gap",
+   "text": "Das Gesetz tritt am 1. Januar in ___.",
+   "answers": [
+    ["Kraft"]
+   ],
+   "options": ["Macht", "Kraft", "Stärke"]
+  },
+  {
+   "type": "gap",
+   "text": "Mein Auto steht dir zur ___.",
+   "answers": [
+    ["Verfügung"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Er brachte seine Freude zum ___. (ausdrücken)",
+   "answers": [
+    ["Ausdruck"]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "aktive Bedeutung",
+     "items": ["Kritik üben", "einen Antrag stellen", "Hilfe leisten"]
+    },
+    {
+     "name": "passive Bedeutung",
+     "items": ["Beachtung finden", "Unterstützung bekommen", "zur Anwendung kommen"]
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "text": "Sie beantragte ein Visum.",
+   "task": "Schreib den Satz mit «einen Antrag stellen auf».",
+   "answers": ["Sie stellte einen Antrag auf ein Visum.", "Sie stellte einen Antrag auf Erteilung eines Visums."]
+  },
+  {
+   "type": "transform",
+   "text": "Der Vorschlag wurde von allen akzeptiert.",
+   "task": "Schreib den Satz mit «Zustimmung finden bei».",
+   "answers": ["Der Vorschlag fand bei allen Zustimmung.", "Der Vorschlag fand Zustimmung bei allen."]
+  },
+  {
+   "type": "wrong",
+   "options": ["Bezug nehmen auf", "Einfluss nehmen auf", "eine Frage nehmen auf"],
+   "wrong": 2,
+   "correction": "eine Frage stellen",
+   "note": "Zu «Frage» gehört das Verb «stellen»."
+  }
+ ]
+}

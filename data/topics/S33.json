@@ -1,0 +1,197 @@
+{
+ "id": "S33",
+ "part": "syntax",
+ "block": "Infinitiv und Passiv",
+ "title": "lassen, hören und sehen mit Infinitiv",
+ "level": "B2",
+ "rule": "«Lassen» hat mit einem Infinitiv zwei Bedeutungen: erlauben und nicht selbst machen. Auch «hören» und «sehen» können einen Infinitiv ohne «zu» haben. Im Perfekt steht dann meistens nicht das Partizip, sondern noch ein Infinitiv: Ich habe das Auto reparieren lassen. Im Nebensatz steht «haben» vor den beiden Infinitiven.",
+ "table": {
+  "head": ["Zeit", "Beispiel"],
+  "rows": [
+   ["Präsens", "Ich lasse mir die Haare schneiden."],
+   ["Präteritum", "Ich ließ mir die Haare schneiden."],
+   ["Perfekt", "Ich habe mir die Haare schneiden lassen."],
+   ["Nebensatz", "…, weil ich mir die Haare habe schneiden lassen."],
+   ["ohne Infinitiv", "Ich habe den Schlüssel zu Hause gelassen."]
+  ]
+ },
+ "examples": ["Meine Eltern lassen mich nicht allein reisen.", "Ich habe ihn kommen sehen.", "Lass uns gehen!"],
+ "achtung": [
+  {
+   "wrong": "Ich habe das Auto reparieren gelassen.",
+   "right": "Ich habe das Auto reparieren lassen.",
+   "note": "Mit einem zweiten Verb steht im Perfekt der Infinitiv «lassen»."
+  },
+  {
+   "wrong": "Ich lasse das Auto zu reparieren.",
+   "right": "Ich lasse das Auto reparieren.",
+   "note": "Nach «lassen» steht kein «zu»."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Ich habe sie singen hören.", "Ich habe sie zu singen gehört.", "Ich hörte sie singen."],
+   "wrong": 1,
+   "correction": "Ich habe sie singen hören.",
+   "note": "Nach «hören» steht der Infinitiv ohne «zu»."
+  },
+  {
+   "type": "wrong",
+   "options": ["Er hat sein Handy im Zug gelassen.", "Er hat sein Handy im Zug lassen.", "Er ließ sein Handy im Zug."],
+   "wrong": 1,
+   "correction": "Er hat sein Handy im Zug gelassen.",
+   "note": "Ohne zweites Verb steht das Partizip «gelassen»."
+  },
+  {
+   "type": "wrong",
+   "options": ["Lass mich dir helfen!", "Lass mich dir zu helfen!", "Darf ich dir helfen?"],
+   "wrong": 1,
+   "correction": "Lass mich dir helfen!",
+   "note": "Nach «lassen» steht kein «zu»."
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "erlauben",
+     "items": ["Sie lässt die Kinder fernsehen.", "Lass ihn doch ausreden!"]
+    },
+    {
+     "name": "nicht selbst machen",
+     "items": ["Wir lassen das Dach reparieren.", "Er lässt sich einen Anzug nähen."]
+    },
+    {
+     "name": "zurücklassen",
+     "items": ["Lass das Auto stehen.", "Ich lasse den Hund bei dir."]
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Ich sehe", "den Zug kommen."],
+    ["Er hört", "jemanden rufen."],
+    ["Wir lassen", "die Wohnung streichen."],
+    ["Lass uns", "morgen telefonieren!"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Ich habe mir die Zähne kontrollieren ___.",
+   "answers": [
+    ["lassen"]
+   ],
+   "options": ["gelassen", "lassen", "zu lassen"]
+  },
+  {
+   "type": "gap",
+   "text": "Hast du die Tür offen ___?",
+   "answers": [
+    ["gelassen"]
+   ],
+   "options": ["lassen", "gelassen", "ließ"]
+  },
+  {
+   "type": "gap",
+   "text": "Wir haben das Kind lachen ___.",
+   "answers": [
+    ["hören"]
+   ],
+   "options": ["zu hören", "hörend", "hören"]
+  },
+  {
+   "type": "gap",
+   "text": "Ich lasse ___ einen Kaffee bringen. (für mich)",
+   "answers": [
+    ["mir"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Lass ___ bitte in Ruhe! Ich muss lernen.",
+   "answers": [
+    ["mich"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Der Chef ___ uns heute früher gehen.",
+   "verb": "lassen",
+   "tense": "Präsens",
+   "answers": [
+    ["lässt"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Gestern ___ sie sich vom Bahnhof abholen.",
+   "verb": "lassen",
+   "tense": "Präteritum",
+   "answers": [
+    ["ließ"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Ich ___ ihn nicht weggehen ___.",
+   "verb": "sehen",
+   "tense": "Perfekt",
+   "answers": [
+    ["habe"],
+    ["sehen"]
+   ]
+  },
+  {
+   "type": "order",
+   "words": ["Ich", "lassen", "das Velo", "habe", "reparieren"],
+   "end": ".",
+   "answers": ["Ich habe das Velo reparieren lassen."]
+  },
+  {
+   "type": "order",
+   "words": ["ihre Tochter", "Sie", "ausgehen", "nicht", "lässt"],
+   "end": ".",
+   "answers": ["Sie lässt ihre Tochter nicht ausgehen."]
+  },
+  {
+   "type": "order",
+   "words": ["die Vögel", "du", "singen", "hörst"],
+   "end": "?",
+   "answers": ["Hörst du die Vögel singen?"]
+  },
+  {
+   "type": "transform",
+   "text": "Ein Friseur schneidet mir die Haare.",
+   "task": "Beginne mit «Ich lasse».",
+   "answers": ["Ich lasse mir die Haare schneiden.", "Ich lasse mir die Haare von einem Friseur schneiden."]
+  },
+  {
+   "type": "transform",
+   "text": "Wir lassen die Heizung prüfen.",
+   "task": "Schreib den Satz im Perfekt.",
+   "answers": ["Wir haben die Heizung prüfen lassen."]
+  },
+  {
+   "type": "transform",
+   "text": "Die Mutter erlaubt dem Kind, länger zu spielen.",
+   "task": "Schreib den Satz mit «lassen».",
+   "answers": ["Die Mutter lässt das Kind länger spielen."]
+  },
+  {
+   "type": "translate",
+   "en": "I am having my car repaired.",
+   "answers": ["Ich lasse mein Auto reparieren."]
+  },
+  {
+   "type": "translate",
+   "en": "Let me sleep! (du)",
+   "answers": ["Lass mich schlafen!"]
+  },
+  {
+   "type": "translate",
+   "en": "I heard her laugh.",
+   "answers": ["Ich habe sie lachen hören.", "Ich habe sie lachen gehört.", "Ich hörte sie lachen."]
+  }
+ ]
+}

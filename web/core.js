@@ -241,7 +241,9 @@ export function formIndex(words, forms = {}) {
   const heads = new Map();
   const byRank = [...words].sort((a, b) => (a.rank || 1e6) - (b.rank || 1e6));
   for (const w of byRank) if (!heads.has(w.word)) heads.set(w.word, w.id);
-  return (token) => heads.get(token) || (Object.hasOwn(forms, token) ? forms[token] : null);
+  const find = (token) => heads.get(token) || (Object.hasOwn(forms, token) ? forms[token] : null);
+  // A principio de frase, «Kommst» es «kommst».
+  return (token) => find(token) || find(token.charAt(0).toLocaleLowerCase('de') + token.slice(1));
 }
 
 /**

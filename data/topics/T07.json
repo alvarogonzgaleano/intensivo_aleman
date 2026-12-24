@@ -1,0 +1,105 @@
+{
+ "id": "T07",
+ "part": "theory",
+ "block": "Der Plural",
+ "title": "Besondere Plurale",
+ "level": "B1",
+ "rule": "Einige Nomen aus dem Lateinischen und Griechischen ändern ihre Endung: das Museum, die Museen; das Thema, die Themen. Manche Nomen gibt es nur im Plural: die Eltern, die Leute, die Ferien. Andere haben keinen Plural: das Obst, der Schnee. Einige Nomen haben zwei Plurale mit zwei Bedeutungen: die Bänke zum Sitzen, die Banken für Geld.",
+ "table": {
+  "head": ["Gruppe", "Beispiele"],
+  "rows": [
+   ["-um wird -en", "das Zentrum, die Zentren"],
+   ["-a wird -en", "die Firma, die Firmen"],
+   ["-us wird -en", "der Virus, die Viren"],
+   ["nur Plural", "die Leute, die Kosten, die Möbel"],
+   ["nur Singular", "das Fleisch, die Butter, der Verkehr"],
+   ["zwei Plurale", "die Wörter (einzelne), die Worte (ein Text)"]
+  ]
+ },
+ "examples": ["Die Ferien beginnen am Samstag.", "In dieser Straße gibt es drei Banken und viele Bänke.", "Die Themen im Kurs sind interessant."],
+ "achtung": [
+  {
+   "wrong": "Die Obst ist frisch.",
+   "right": "Das Obst ist frisch.",
+   "note": "«Obst» hat keinen Plural."
+  },
+  {
+   "wrong": "die Themas",
+   "right": "die Themen",
+   "note": "Nomen auf -ma aus dem Griechischen haben meist -men."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "nur Singular",
+     "items": ["Obst", "Milch", "Hunger"]
+    },
+    {
+     "name": "nur Plural",
+     "items": ["Eltern", "Ferien", "Geschwister"]
+    },
+    {
+     "name": "beides",
+     "items": ["Museum", "Firma", "Bank"]
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["das Datum", "die Daten"],
+    ["das Visum", "die Visa"],
+    ["die Praxis", "die Praxen"],
+    ["das Konto", "die Konten"],
+    ["das Lexikon", "die Lexika"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Im Park stehen neue ___ zum Sitzen. (Bank)",
+   "answers": [
+    ["Bänke"]
+   ],
+   "options": ["Banken", "Bänke", "Banks"]
+  },
+  {
+   "type": "gap",
+   "text": "Lern bitte diese zehn ___! (Wort)",
+   "answers": [
+    ["Wörter"]
+   ],
+   "options": ["Worte", "Wörter", "Worten"]
+  },
+  {
+   "type": "gap",
+   "text": "In Zürich gibt es viele ___. (Museum)",
+   "answers": [
+    ["Museen"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Zwei ___ suchen neue Mitarbeiter. (Firma)",
+   "answers": [
+    ["Firmen"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Meine Eltern ___ in Spanien. (wohnen)",
+   "answers": [
+    ["wohnen"]
+   ]
+  },
+  {
+   "type": "wrong",
+   "options": ["Die Leute ist nett.", "Die Möbel sind neu.", "Das Obst ist reif."],
+   "wrong": 0,
+   "correction": "Die Leute sind nett.",
+   "note": "«Leute» gibt es nur im Plural."
+  }
+ ]
+}

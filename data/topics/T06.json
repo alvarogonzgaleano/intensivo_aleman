@@ -1,0 +1,107 @@
+{
+ "id": "T06",
+ "part": "theory",
+ "block": "Der Plural",
+ "title": "Plural auf -er, -s oder ohne Endung",
+ "level": "A2",
+ "rule": "Viele kurze neutrale Nomen haben im Plural -er, und a, o, u werden zu ä, ö, ü: das Buch, die Bücher. Maskuline und neutrale Nomen auf -er, -el, -en, -chen und -lein haben keine Endung, aber manchmal einen Umlaut: der Vater, die Väter. Fremdwörter und Nomen auf -a, -i, -o, -y haben meistens -s: das Auto, die Autos.",
+ "table": {
+  "head": ["Typ", "Singular", "Plural"],
+  "rows": [
+   ["-er", "das Kind", "die Kinder"],
+   ["Umlaut + -er", "das Haus", "die Häuser"],
+   ["ohne Endung", "der Lehrer", "die Lehrer"],
+   ["nur Umlaut", "der Apfel", "die Äpfel"],
+   ["-s", "das Hotel", "die Hotels"]
+  ]
+ },
+ "examples": ["Die Kinder essen Äpfel.", "In den alten Häusern gibt es kleine Fenster.", "Zwei Taxis warten vor den Hotels."],
+ "achtung": [
+  {
+   "wrong": "die Fensters",
+   "right": "die Fenster",
+   "note": "Nomen auf -er haben keine Endung im Plural, auch wenn es im Englischen -s gibt."
+  },
+  {
+   "wrong": "die Manne",
+   "right": "die Männer",
+   "note": "«Der Mann» hat Umlaut und -er, obwohl das Nomen maskulin ist."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "-er",
+     "items": ["Bild", "Kind", "Land"]
+    },
+    {
+     "name": "ohne Endung",
+     "items": ["Zimmer", "Mädchen", "Schlüssel"]
+    },
+    {
+     "name": "-s",
+     "items": ["Auto", "Café", "Baby"]
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["das Buch", "die Bücher"],
+    ["der Garten", "die Gärten"],
+    ["der Mantel", "die Mäntel"],
+    ["das Glas", "die Gläser"],
+    ["das Foto", "die Fotos"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Die Wohnung hat drei ___. (Zimmer)",
+   "answers": [
+    ["Zimmer"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Im Wald stehen viele alte ___. (Haus)",
+   "answers": [
+    ["Häuser"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Meine ___ sind schon groß. (Tochter)",
+   "answers": [
+    ["Töchter"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Kaufst du bitte sechs ___? (Ei)",
+   "answers": [
+    ["Eier"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "In der Straße gibt es zwei ___. (Kino)",
+   "answers": [
+    ["Kinos"]
+   ]
+  },
+  {
+   "type": "wrong",
+   "options": ["die Brüder", "die Computers", "die Vögel"],
+   "wrong": 1,
+   "correction": "die Computer",
+   "note": "Nomen auf -er haben im Plural keine Endung."
+  },
+  {
+   "type": "translate",
+   "en": "The children are looking for their coats.",
+   "answers": ["Die Kinder suchen ihre Mäntel."]
+  }
+ ]
+}

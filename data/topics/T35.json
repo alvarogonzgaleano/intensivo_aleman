@@ -1,0 +1,107 @@
+{
+ "id": "T35",
+ "part": "theory",
+ "block": "Kleine Wörter, Schreibung und Schweiz",
+ "title": "Zahlen, Uhrzeit und Datum",
+ "level": "A1",
+ "rule": "Bei Zahlen von 21 bis 99 sagt man zuerst die zweite Ziffer: 43 ist dreiundvierzig. Zahlen bis zu einer Million schreibt man in einem Wort. «Halb acht» bedeutet 7.30 Uhr. Das Datum hat -te bis neunzehn und -ste ab zwanzig: der dritte Mai, der zwanzigste Mai. Mit «am» heißt es: am dritten Mai.",
+ "table": {
+  "head": ["Schrift", "Sprache"],
+  "rows": [
+   ["21", "einundzwanzig"],
+   ["345", "dreihundertfünfundvierzig"],
+   ["7.15", "Viertel nach sieben"],
+   ["7.30", "halb acht"],
+   ["7.45", "Viertel vor acht"],
+   ["1. 8.", "der erste August, am ersten August"],
+   ["1995", "neunzehnhundertfünfundneunzig"]
+  ]
+ },
+ "examples": ["Es ist halb neun.", "Heute ist der siebte Juni.", "Ich habe am zwölften März Geburtstag."],
+ "achtung": [
+  {
+   "wrong": "Halb acht ist 8.30 Uhr.",
+   "right": "Halb acht ist 7.30 Uhr.",
+   "note": "«Halb acht» heißt: Eine halbe Stunde fehlt noch bis acht."
+  },
+  {
+   "wrong": "Heute ist der dreite Mai.",
+   "right": "Heute ist der dritte Mai.",
+   "note": "Unregelmäßig sind: erste, dritte, siebte, achte."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "match",
+   "pairs": [
+    ["8.30", "halb neun"],
+    ["9.15", "Viertel nach neun"],
+    ["9.30", "halb zehn"],
+    ["8.45", "Viertel vor neun"],
+    ["9.05", "fünf nach neun"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "67 = ___",
+   "answers": [
+    ["siebenundsechzig"]
+   ],
+   "options": ["sechsundsiebzig", "siebenundsechzig", "siebzigsechs"]
+  },
+  {
+   "type": "gap",
+   "text": "Schreib die Zahl als Wort: 16 = ___",
+   "answers": [
+    ["sechzehn"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Schreib die Zahl als Wort: 32 = ___",
+   "answers": [
+    ["zweiunddreißig"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Schreib die Zahl als Wort: 250 = ___",
+   "answers": [
+    ["zweihundertfünfzig", "zweihundertundfünfzig"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Heute ist der ___ Dezember. (24.)",
+   "answers": [
+    ["vierundzwanzigste"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Mein Geburtstag ist am ___ Januar. (1.)",
+   "answers": [
+    ["ersten"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Es ist 14.30 Uhr. Man sagt im Alltag: Es ist halb ___.",
+   "answers": [
+    ["drei"]
+   ]
+  },
+  {
+   "type": "wrong",
+   "options": ["Es ist zehn vor acht.", "Es ist halb acht.", "Es ist acht halb."],
+   "wrong": 2,
+   "correction": "Es ist halb acht.",
+   "note": "«Halb» steht vor der Zahl."
+  },
+  {
+   "type": "translate",
+   "en": "It is half past six.",
+   "answers": ["Es ist halb sieben.", "Es ist sechs Uhr dreißig."]
+  }
+ ]
+}

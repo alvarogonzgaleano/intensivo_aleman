@@ -1,0 +1,106 @@
+{
+ "id": "T11",
+ "part": "theory",
+ "block": "Wortbildung",
+ "title": "Nomen aus Verben und Adjektiven",
+ "level": "B1",
+ "rule": "Aus Verben macht man Nomen mit -ung, mit -er für Personen oder Geräte, ohne Endung (der Beginn) oder mit dem Infinitiv (das Lesen). Aus Adjektiven macht man Nomen mit -heit, -keit und -igkeit oder mit -e und Umlaut: groß, die Größe. Nach -ig, -lich, -isch, -bar und -sam steht immer -keit.",
+ "table": {
+  "head": ["Basis", "Endung", "Nomen"],
+  "rows": [
+   ["einladen", "-ung", "die Einladung"],
+   ["fahren", "-er", "der Fahrer"],
+   ["beginnen", "keine", "der Beginn"],
+   ["essen", "Infinitiv", "das Essen"],
+   ["schön", "-heit", "die Schönheit"],
+   ["höflich", "-keit", "die Höflichkeit"],
+   ["arbeitslos", "-igkeit", "die Arbeitslosigkeit"],
+   ["warm", "-e", "die Wärme"]
+  ]
+ },
+ "examples": ["Die Erklärung war sehr klar.", "Danke für deine Freundlichkeit!", "Die Höhe des Berges ist 4000 Meter."],
+ "achtung": [
+  {
+   "wrong": "die Freundlichheit",
+   "right": "die Freundlichkeit",
+   "note": "Nach -lich steht -keit, nie -heit."
+  },
+  {
+   "wrong": "die Beginnung",
+   "right": "der Beginn",
+   "note": "Nicht jedes Verb bildet ein Nomen auf -ung."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "-heit",
+     "items": ["frei", "gesund", "krank"]
+    },
+    {
+     "name": "-keit",
+     "items": ["möglich", "einsam", "freundlich"]
+    },
+    {
+     "name": "-e",
+     "items": ["groß", "lang", "kalt"]
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["fliegen", "der Flug"],
+    ["helfen", "die Hilfe"],
+    ["fragen", "die Frage"],
+    ["springen", "der Sprung"],
+    ["sprechen", "die Sprache"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Die ___ des Zuges ist um neun Uhr. (abfahren)",
+   "answers": [
+    ["Abfahrt"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Vielen Dank für Ihre ___! (einladen)",
+   "answers": [
+    ["Einladung"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "In der ___ liegt die Kraft. (ruhig)",
+   "answers": [
+    ["Ruhe"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Die ___ des Zimmers ist vier Meter. (lang)",
+   "answers": [
+    ["Länge"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Die ___ dieses Bildes ist bekannt. (schön)",
+   "answers": [
+    ["Schönheit"]
+   ],
+   "options": ["Schönkeit", "Schönheit", "Schönung"]
+  },
+  {
+   "type": "wrong",
+   "options": ["die Dunkelheit", "die Sauberheit", "die Gesundheit"],
+   "wrong": 1,
+   "correction": "die Sauberkeit",
+   "note": "«Sauber» bildet das Nomen mit -keit."
+  }
+ ]
+}

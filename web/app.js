@@ -15,6 +15,7 @@ let words = [];
 let ids = [];
 let byId = new Map();
 let lookup = () => null;
+let wordForms = {};
 const store = new Store(localStorage);
 let sync = new Sync(null, store, () => {});
 
@@ -552,6 +553,21 @@ function onSync() {
   }
 }
 
+/** Temas de Syntax y Theory. Sus términos de gramática se pueden pulsar, pero no entran en la cola. */
+async function loadTopics() {
+  try {
+    const res = await fetch('topics.json');
+    if (!res.ok) throw new Error(`topics.json: ${res.status}`);
+    const { topics: list, grammar } = await res.json();
+    for (const w of grammar.words) byId.set(w.id, w);
+    lookup = core.formIndex([...words, ...grammar.words], { ...grammar.forms, ...wordForms });
+    topics.setTopics(list);
+  } catch (e) {
+    console.error(e);
+    topics.setTopics(null);
+  }
+}
+
 async function start() {
   try {
     const [list, forms, audio] = await Promise.all(['words.json', 'forms.json', 'audio.json'].map(async (url) => {
@@ -560,6 +576,7 @@ async function start() {
       return res.json();
     }));
     words = core.decodeDeck(list);
+    wordForms = forms;
     lookup = core.formIndex(words, forms);
     recordings = new Set(audio);
   } catch (e) {
@@ -570,8 +587,8 @@ async function start() {
   ids = words.map((w) => w.id);
   byId = new Map(words.map((w) => [w.id, w]));
   showMode();
+  loadTopics();
   fetch('verbs.json').then((r) => (r.ok ? r.json() : null)).catch(() => null).then((list) => verbs.setVerbs(list));
-  fetch('topics.json').then((r) => (r.ok ? r.json() : null)).catch(() => null).then((list) => topics.setTopics(list));
 
   try {
     sync = new Sync(await createClient(SUPABASE_URL, SUPABASE_KEY), store, onSync);

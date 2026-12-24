@@ -1,0 +1,105 @@
+{
+ "id": "T13",
+ "part": "theory",
+ "block": "Wortbildung",
+ "title": "Komposita: aus zwei mach eins",
+ "level": "B1",
+ "rule": "Ein Kompositum besteht aus zwei oder mehr Wörtern. Das letzte Wort bestimmt den Artikel, den Plural und die Hauptbedeutung: die Tür und der Schlüssel, der Türschlüssel. Das erste Wort erklärt das zweite und wird betont. Manchmal steht ein Buchstabe dazwischen, oft -s- oder -n-: die Arbeitszeit, der Sonnenschein. Nach -ung, -heit, -keit, -schaft und -ion steht immer -s-.",
+ "table": {
+  "head": ["Teile", "Kompositum"],
+  "rows": [
+   ["Nomen + Nomen", "das Haus, die Tür: die Haustür"],
+   ["Verb + Nomen", "schlafen, das Zimmer: das Schlafzimmer"],
+   ["Adjektiv + Nomen", "rot, der Wein: der Rotwein"],
+   ["mit -s-", "die Zeitung, der Artikel: der Zeitungsartikel"],
+   ["mit -n-", "die Straße, die Lampe: die Straßenlampe"]
+  ]
+ },
+ "examples": ["Der Orangensaft steht auf dem Küchentisch.", "Die Wohnungstür ist offen.", "Kennst du ein gutes Kochbuch?"],
+ "achtung": [
+  {
+   "wrong": "das Haustür",
+   "right": "die Haustür",
+   "note": "Das letzte Wort ist «die Tür». Es bestimmt den Artikel."
+  },
+  {
+   "wrong": "ein Saft Orange",
+   "right": "ein Orangensaft",
+   "note": "Das wichtigste Wort steht am Ende und alles wird ein Wort."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "match",
+   "pairs": [
+    ["ein Schrank für Bücher", "der Bücherschrank"],
+    ["ein Zimmer zum Essen", "das Esszimmer"],
+    ["ein Platz zum Parken", "der Parkplatz"],
+    ["eine Tasche für die Hand", "die Handtasche"],
+    ["Schuhe für den Sport", "die Sportschuhe"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "___ Bahnhofsuhr zeigt zehn.",
+   "answers": [
+    ["Die"]
+   ],
+   "options": ["Der", "Die", "Das"]
+  },
+  {
+   "type": "gap",
+   "text": "Wo ist ___ Wörterbuch?",
+   "answers": [
+    ["das"]
+   ],
+   "options": ["der", "die", "das"]
+  },
+  {
+   "type": "gap",
+   "text": "Der Kaffee ist heiß. Nimm die Kaffee___!",
+   "answers": [
+    ["tasse"]
+   ],
+   "options": ["tasse", "kaffee", "heiß"]
+  },
+  {
+   "type": "gap",
+   "text": "die Versicherung + die Karte = die ___",
+   "answers": [
+    ["Versicherungskarte"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "der Apfel + der Kuchen = der ___",
+   "answers": [
+    ["Apfelkuchen"]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "der",
+     "items": ["Käsekuchen", "Regenschirm", "Kleiderschrank"]
+    },
+    {
+     "name": "die",
+     "items": ["Sonnenbrille", "Kaffeemaschine", "Haltestelle"]
+    },
+    {
+     "name": "das",
+     "items": ["Fahrrad", "Kinderzimmer", "Hallenbad"]
+    }
+   ]
+  },
+  {
+   "type": "wrong",
+   "options": ["die Gesundheitskarte", "die Freiheitstrafe", "die Wohnungstür"],
+   "wrong": 1,
+   "correction": "die Freiheitsstrafe",
+   "note": "Nach -heit steht -s-. Dann beginnt «Strafe» noch einmal mit s."
+  }
+ ]
+}

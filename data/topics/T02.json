@@ -1,0 +1,101 @@
+{
+ "id": "T02",
+ "part": "theory",
+ "block": "Das Genus",
+ "title": "Feminine Nomen erkennen",
+ "level": "A1",
+ "rule": "Feminin (die) sind alle Nomen auf -ung, -heit, -keit, -schaft, -ion, -tät, -ik und -ei und fast alle auf -ur. Auch weibliche Personen und Berufe auf -in sind feminin. Die meisten Nomen auf -e sind feminin, wenn sie keine Person und kein Tier nennen. Zahlen sind als Nomen feminin: die Eins.",
+ "table": {
+  "head": ["Endung", "Beispiele"],
+  "rows": [
+   ["-ung", "die Wohnung, die Zeitung"],
+   ["-heit, -keit", "die Freiheit, die Möglichkeit"],
+   ["-schaft", "die Freundschaft"],
+   ["-ion, -tät", "die Nation, die Universität"],
+   ["-ik, -ur", "die Musik, die Kultur"],
+   ["-ei", "die Bäckerei"],
+   ["-e", "die Lampe, die Straße"]
+  ]
+ },
+ "examples": ["Die Wohnung hat eine kleine Küche.", "Die Gesundheit ist das Wichtigste.", "Meine Ärztin kommt aus der Türkei."],
+ "achtung": [
+  {
+   "wrong": "der Lösung",
+   "right": "die Lösung",
+   "note": "Nomen auf -ung aus einem Verb sind immer feminin."
+  },
+  {
+   "wrong": "die Käse",
+   "right": "der Käse",
+   "note": "Es gibt Ausnahmen auf -e: der Käse, der Name, das Ende, das Auge."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "feminin",
+     "items": ["Bäckerei", "Reise", "Natur", "Krankheit"]
+    },
+    {
+     "name": "nicht feminin",
+     "items": ["Käse", "Name", "Ende"]
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["wohnen", "die Wohnung"],
+    ["frei", "die Freiheit"],
+    ["der Freund", "die Freundschaft"],
+    ["backen", "die Bäckerei"],
+    ["möglich", "die Möglichkeit"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Wo ist ___ Rechnung?",
+   "answers": [
+    ["die"]
+   ],
+   "options": ["der", "die", "das"]
+  },
+  {
+   "type": "gap",
+   "text": "___ Politik interessiert mich nicht.",
+   "answers": [
+    ["Die"]
+   ],
+   "options": ["Der", "Die", "Das"]
+  },
+  {
+   "type": "gap",
+   "text": "Nur ein Wort ist feminin: ___.",
+   "answers": [
+    ["Nation"]
+   ],
+   "options": ["Junge", "Nation", "Auge"]
+  },
+  {
+   "type": "gap",
+   "text": "___ Universität liegt am Fluss.",
+   "answers": [
+    ["Die"]
+   ]
+  },
+  {
+   "type": "wrong",
+   "options": ["die Metzgerei", "die Mannschaft", "die Käse"],
+   "wrong": 2,
+   "correction": "der Käse",
+   "note": "«Käse» ist eine Ausnahme auf -e."
+  },
+  {
+   "type": "translate",
+   "en": "The newspaper is on the table.",
+   "answers": ["Die Zeitung ist auf dem Tisch.", "Die Zeitung liegt auf dem Tisch."]
+  }
+ ]
+}

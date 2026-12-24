@@ -1,0 +1,183 @@
+{
+ "id": "S38",
+ "part": "syntax",
+ "block": "Konjunktiv und gehobener Stil",
+ "title": "Verbalstil und Nominalstil",
+ "level": "C1",
+ "rule": "In wissenschaftlichen und amtlichen Texten ersetzt man Nebensätze oft durch eine Präposition und ein Nomen. Aus dem Verb wird ein Nomen, aus dem Subjekt oder Objekt ein Genitiv: weil die Preise steigen, wegen des Anstiegs der Preise. Ein Pronomen wird zum Possessivartikel, ein Adverb zum Adjektiv. In Gesprächen klingt der Verbalstil natürlicher.",
+ "table": {
+  "head": ["Verbalstil", "Nominalstil"],
+  "rows": [
+   ["weil", "wegen, aufgrund + Genitiv"],
+   ["obwohl", "trotz + Genitiv"],
+   ["nachdem", "nach + Dativ"],
+   ["bevor", "vor + Dativ"],
+   ["während", "während + Genitiv, bei + Dativ"],
+   ["um … zu, damit", "zu + Dativ"],
+   ["indem", "durch + Akkusativ"],
+   ["wenn", "bei + Dativ"]
+  ]
+ },
+ "examples": ["Nach der Landung des Flugzeugs klatschten alle.", "Zur Verbesserung der Luft werden Bäume gepflanzt.", "Trotz seiner schweren Krankheit arbeitete er weiter."],
+ "achtung": [
+  {
+   "wrong": "Wegen die Preise steigen, sparen wir.",
+   "right": "Wegen der steigenden Preise sparen wir.",
+   "note": "Nach «wegen» steht ein Nomen, kein Satz."
+  },
+  {
+   "wrong": "nach dem ankommen des Zuges",
+   "right": "nach der Ankunft des Zuges",
+   "note": "Oft gibt es ein eigenes Nomen: ankommen, die Ankunft."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["trotz des Regens", "trotz es regnet", "obwohl es regnet"],
+   "wrong": 1,
+   "correction": "trotz des Regens",
+   "note": "Vor einem Satz steht «obwohl»."
+  },
+  {
+   "type": "wrong",
+   "options": ["bei schönem Wetter", "wenn das Wetter schön ist", "bei das Wetter schön ist"],
+   "wrong": 2,
+   "correction": "bei schönem Wetter",
+   "note": "Nach «bei» steht ein Nomen im Dativ."
+  },
+  {
+   "type": "wrong",
+   "options": ["vor seiner Abreise", "bevor er abreist", "bevor seiner Abreise"],
+   "wrong": 2,
+   "correction": "vor seiner Abreise",
+   "note": "«Bevor» leitet einen Satz ein, «vor» steht vor einem Nomen."
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["ankommen", "die Ankunft"],
+    ["wachsen", "das Wachstum"],
+    ["beschließen", "der Beschluss"],
+    ["verlieren", "der Verlust"],
+    ["entwickeln", "die Entwicklung"]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "Verbalstil",
+     "items": ["weil er krank ist", "nachdem sie gegessen hatten", "um Zeit zu sparen"]
+    },
+    {
+     "name": "Nominalstil",
+     "items": ["wegen seiner Krankheit", "nach dem Essen", "zur Zeitersparnis"]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "___ seines Alters läuft er noch Marathon.",
+   "answers": [
+    ["Trotz"]
+   ],
+   "options": ["Wegen", "Trotz", "Durch"]
+  },
+  {
+   "type": "gap",
+   "text": "___ regelmäßiges Training wird man stärker.",
+   "answers": [
+    ["Durch"]
+   ],
+   "options": ["Durch", "Bei", "Zu"]
+  },
+  {
+   "type": "gap",
+   "text": "___ dem Beginn der Sitzung gab es Kaffee.",
+   "answers": [
+    ["Vor"]
+   ],
+   "options": ["Bevor", "Vor", "Während"]
+  },
+  {
+   "type": "gap",
+   "text": "Die ___ des Problems dauerte lange. (lösen)",
+   "answers": [
+    ["Lösung"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Nach der ___ des Museums kamen viele Besucher. (eröffnen)",
+   "answers": [
+    ["Eröffnung"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Der ___ des Hauses kostete eine Million. (bauen)",
+   "answers": [
+    ["Bau"]
+   ]
+  },
+  {
+   "type": "blocks",
+   "words": ["des Vertrags", "der Unterzeichnung", "nach"],
+   "end": "",
+   "answers": ["nach der Unterzeichnung des Vertrags"]
+  },
+  {
+   "type": "blocks",
+   "words": ["der Kosten", "wegen", "Anstiegs", "des"],
+   "end": "",
+   "answers": ["wegen des Anstiegs der Kosten"]
+  },
+  {
+   "type": "blocks",
+   "words": ["des Klimas", "zum", "werden", "Maßnahmen", "ergriffen", "Schutz"],
+   "end": ".",
+   "answers": ["Zum Schutz des Klimas werden Maßnahmen ergriffen.", "Maßnahmen werden zum Schutz des Klimas ergriffen."]
+  },
+  {
+   "type": "transform",
+   "text": "weil sie krank ist",
+   "task": "Schreib den Ausdruck mit «wegen».",
+   "answers": ["wegen ihrer Krankheit", "wegen Krankheit"]
+  },
+  {
+   "type": "transform",
+   "text": "nachdem die Gäste angekommen waren",
+   "task": "Schreib den Ausdruck mit «nach».",
+   "answers": ["nach der Ankunft der Gäste", "nach Ankunft der Gäste"]
+  },
+  {
+   "type": "transform",
+   "text": "obwohl es stark regnete",
+   "task": "Schreib den Ausdruck mit «trotz».",
+   "answers": ["trotz des starken Regens", "trotz starken Regens"]
+  },
+  {
+   "type": "transform",
+   "text": "bei Problemen",
+   "task": "Schreib einen Nebensatz mit «wenn» und «es gibt».",
+   "answers": ["wenn es Probleme gibt"]
+  },
+  {
+   "type": "transform",
+   "text": "vor dem Verkauf des Hauses",
+   "task": "Schreib einen Nebensatz mit «bevor» im Passiv Präsens.",
+   "answers": ["bevor das Haus verkauft wird"]
+  },
+  {
+   "type": "translate",
+   "en": "because of the bad weather",
+   "answers": ["wegen des schlechten Wetters", "aufgrund des schlechten Wetters", "wegen dem schlechten Wetter"]
+  },
+  {
+   "type": "translate",
+   "en": "during the meeting",
+   "answers": ["während der Sitzung", "während des Treffens", "während der Besprechung"]
+  }
+ ]
+}

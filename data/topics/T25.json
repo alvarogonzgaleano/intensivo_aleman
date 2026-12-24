@@ -1,0 +1,101 @@
+{
+ "id": "T25",
+ "part": "theory",
+ "block": "Adjektive",
+ "title": "Adjektive ohne Artikel",
+ "level": "B1",
+ "rule": "Steht kein Artikel vor dem Adjektiv, hat das Adjektiv selbst die Endung des Artikels: der Wein, roter Wein; mit dem Wein, mit rotem Wein. Nur im Genitiv maskulin und neutral steht -en: trotz schlechten Wetters. Das gilt auch nach Zahlen, «viele», «einige» und «wenige» im Plural: zwei kleine Kinder.",
+ "table": {
+  "head": ["Fall", "maskulin", "feminin", "Neutrum", "Plural"],
+  "rows": [
+   ["Nominativ", "heißer Tee", "kalte Milch", "frisches Brot", "alte Bücher"],
+   ["Akkusativ", "heißen Tee", "kalte Milch", "frisches Brot", "alte Bücher"],
+   ["Dativ", "heißem Tee", "kalter Milch", "frischem Brot", "alten Büchern"],
+   ["Genitiv", "heißen Tees", "kalter Milch", "frischen Brots", "alter Bücher"]
+  ]
+ },
+ "examples": ["Ich trinke gern schwarzen Kaffee.", "Bei schlechtem Wetter bleiben wir hier.", "Hier gibt es viele kleine Läden."],
+ "achtung": [
+  {
+   "wrong": "mit großen Freude",
+   "right": "mit großer Freude",
+   "note": "Der Artikel wäre «der». Das Adjektiv übernimmt die Endung -er."
+  },
+  {
+   "wrong": "viele netten Leute",
+   "right": "viele nette Leute",
+   "note": "Nach «viele» steht -e, nach «alle» steht -en."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "text": "Ich esse gern ___ Brot.",
+   "answers": [
+    ["frisches"]
+   ],
+   "options": ["frische", "frisches", "frischen"]
+  },
+  {
+   "type": "gap",
+   "text": "Er kocht mit ___ Öl.",
+   "answers": [
+    ["gutem"]
+   ],
+   "options": ["guten", "gutes", "gutem"]
+  },
+  {
+   "type": "gap",
+   "text": "___ Bier schmeckt mir nicht.",
+   "answers": [
+    ["Warmes"]
+   ],
+   "options": ["Warmes", "Warme", "Warmer"]
+  },
+  {
+   "type": "gap",
+   "text": "Sie hat ___ Haare und blaue Augen. (lang)",
+   "answers": [
+    ["lange"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Drei ___ Männer warten draußen. (jung)",
+   "answers": [
+    ["junge"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Ich trinke Tee mit ___ Milch. (kalt)",
+   "answers": [
+    ["kalter"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Alle ___ Schüler haben bestanden. (gut)",
+   "answers": [
+    ["guten"]
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["der Käse", "alter Käse"],
+    ["das Wasser", "kaltes Wasser"],
+    ["die Suppe", "warme Suppe"],
+    ["mit dem Käse", "mit altem Käse"],
+    ["mit der Suppe", "mit warmer Suppe"]
+   ]
+  },
+  {
+   "type": "wrong",
+   "options": ["einige alte Freunde", "zwei alte Freunde", "keine alte Freunde"],
+   "wrong": 2,
+   "correction": "keine alten Freunde",
+   "note": "Nach «keine» im Plural steht -en."
+  }
+ ]
+}

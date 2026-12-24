@@ -1,0 +1,108 @@
+{
+ "id": "T14",
+ "part": "theory",
+ "block": "Wortbildung",
+ "title": "Gegenteile",
+ "level": "B1",
+ "rule": "Viele Gegenteile muss man als Paar lernen: hell und dunkel. Andere bildet man mit einem Präfix oder einer Endung. Un- ist am häufigsten: unmöglich. In Fremdwörtern findet man in-, il-, im- und ir-: illegal, irreal. Bei Nomen bedeuten Miss- und Un- oft etwas Negatives: der Misserfolg, das Unglück. Aus -voll oder -reich wird oft -los oder -arm.",
+ "table": {
+  "head": ["Mittel", "Beispiel"],
+  "rows": [
+   ["anderes Wort", "teuer und billig"],
+   ["un-", "freundlich und unfreundlich"],
+   ["in-, il-, im-, ir-", "legal und illegal"],
+   ["miss-", "der Erfolg und der Misserfolg"],
+   ["-los", "humorvoll und humorlos"],
+   ["nicht-", "der Raucher und der Nichtraucher"]
+  ]
+ },
+ "examples": ["Die Übung ist nicht leicht, sie ist schwierig.", "Er war sehr unhöflich zu uns.", "Parken ist hier illegal."],
+ "achtung": [
+  {
+   "wrong": "ungut Wetter",
+   "right": "schlechtes Wetter",
+   "note": "Hat ein Adjektiv ein eigenes Gegenteil, benutzt man meistens dieses Wort."
+  },
+  {
+   "wrong": "inmöglich",
+   "right": "unmöglich",
+   "note": "Deutsche Adjektive verneint man mit un-."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "match",
+   "pairs": [
+    ["stark", "schwach"],
+    ["früh", "spät"],
+    ["fleißig", "faul"],
+    ["mutig", "ängstlich"],
+    ["leer", "voll"],
+    ["scharf", "mild"]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "un-",
+     "items": ["gesund", "sicher", "bequem", "pünktlich"]
+    },
+    {
+     "name": "anderes Wort",
+     "items": ["breit", "billig", "nass", "tief"]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Das ist nicht legal, das ist ___.",
+   "answers": [
+    ["illegal"]
+   ],
+   "options": ["unlegal", "illegal", "misslegal"]
+  },
+  {
+   "type": "gap",
+   "text": "Er ist nie zufrieden. Er ist immer ___.",
+   "answers": [
+    ["unzufrieden"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Die Suppe ist nicht heiß, sie ist ___.",
+   "answers": [
+    ["kalt"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Der Film war kein Erfolg, er war ein ___.",
+   "answers": [
+    ["Misserfolg"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Das Zimmer ist nicht sauber, es ist ___.",
+   "answers": [
+    ["schmutzig"]
+   ],
+   "options": ["unsauberlich", "schmutzig", "sauberlos"]
+  },
+  {
+   "type": "transform",
+   "text": "Diese Antwort ist richtig.",
+   "task": "Schreib das Gegenteil mit einem anderen Adjektiv.",
+   "answers": ["Diese Antwort ist falsch."]
+  },
+  {
+   "type": "wrong",
+   "options": ["schmal und breit", "hoch und niedrig", "kurz und klein"],
+   "wrong": 2,
+   "correction": "kurz und lang",
+   "note": "Das Gegenteil von «kurz» ist «lang»."
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "T38",
+ "part": "theory",
+ "block": "Kleine Wörter, Schreibung und Schweiz",
+ "title": "Schweizer Hochdeutsch",
+ "level": "B1",
+ "rule": "In der Schweiz schreibt man Hochdeutsch, aber mit einigen eigenen Wörtern und Regeln. Es gibt kein ß, man schreibt immer ss: Strasse, gross. Viele Wörter kommen aus dem Französischen: das Velo, das Billett, das Trottoir. Statt «es gibt» sagt man oft «es hat». In großen Zahlen steht ein Apostroph: 10’000 Franken. Im Alltag spricht man Schweizerdeutsch.",
+ "table": {
+  "head": ["Deutschland", "Schweiz"],
+  "rows": [
+   ["das Fahrrad", "das Velo"],
+   ["die Straßenbahn", "das Tram"],
+   ["das Krankenhaus", "das Spital"],
+   ["der Bürgersteig", "das Trottoir"],
+   ["die Fahrkarte", "das Billett"],
+   ["parken", "parkieren"],
+   ["grillen", "grillieren"],
+   ["der Friseur", "der Coiffeur"],
+   ["das Hähnchen", "das Poulet"],
+   ["der Urlaub", "die Ferien"]
+  ]
+ },
+ "examples": ["Grüezi! Haben Sie ein Billett?", "Im Kühlschrank hat es noch Käse.", "Am Samstag grillieren wir am See."],
+ "achtung": [
+  {
+   "wrong": "Ich mache Urlaub im Juli. (Schweiz)",
+   "right": "Ich habe im Juli Ferien.",
+   "note": "In der Schweiz sagt man für freie Tage meistens «Ferien»."
+  },
+  {
+   "wrong": "die Straße (Schweiz)",
+   "right": "die Strasse",
+   "note": "In der Schweiz schreibt man ss statt ß."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "match",
+   "pairs": [
+    ["das Fahrrad", "das Velo"],
+    ["das Krankenhaus", "das Spital"],
+    ["das Hähnchen", "das Poulet"],
+    ["der Bürgersteig", "das Trottoir"],
+    ["die Fahrkarte", "das Billett"]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "typisch in der Schweiz",
+     "items": ["parkieren", "das Tram", "der Coiffeur"]
+    },
+    {
+     "name": "typisch in Deutschland",
+     "items": ["parken", "die Straßenbahn", "der Friseur"]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Ich bin krank und liege im ___.",
+   "answers": [
+    ["Spital"]
+   ],
+   "options": ["Spital", "Trottoir", "Billett"]
+  },
+  {
+   "type": "gap",
+   "text": "Hier darf man nicht ___. Das Auto muss weg!",
+   "answers": [
+    ["parkieren"]
+   ],
+   "options": ["grillieren", "parkieren", "telefonieren"]
+  },
+  {
+   "type": "gap",
+   "text": "In diesem Dorf ___ es nur einen Laden. (Schweizer Wort für «gibt»)",
+   "answers": [
+    ["hat"]
+   ]
+  },
+  {
+   "type": "transform",
+   "text": "Ich fahre mit dem Fahrrad.",
+   "task": "Schreib den Satz mit dem Schweizer Wort.",
+   "answers": ["Ich fahre mit dem Velo.", "Ich fahre Velo."]
+  },
+  {
+   "type": "transform",
+   "text": "Wo hält die Straßenbahn?",
+   "task": "Schreib den Satz mit dem Schweizer Wort.",
+   "answers": ["Wo hält das Tram?"]
+  },
+  {
+   "type": "wrong",
+   "options": ["Das Haus ist gross.", "Ich heisse Reto.", "Wir eßen um zwölf."],
+   "wrong": 2,
+   "correction": "Wir essen um zwölf.",
+   "note": "«Essen» schreibt man überall mit ss."
+  }
+ ]
+}

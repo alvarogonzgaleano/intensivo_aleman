@@ -1,0 +1,183 @@
+{
+ "id": "S29",
+ "part": "syntax",
+ "block": "Infinitiv und Passiv",
+ "title": "Infinitiv mit und ohne «zu»",
+ "level": "B1",
+ "rule": "Nach Modalverben sowie nach gehen, bleiben, lassen, sehen und hören steht der Infinitiv ohne «zu». Nach vielen anderen Verben, Nomen und Adjektiven steht er mit «zu»: anfangen, versuchen, vergessen, Lust haben, es ist schwer. Bei trennbaren Verben steht «zu» in der Mitte: anzurufen. «Brauchen» mit einer Negation bedeutet «nicht müssen» und hat «zu».",
+ "table": {
+  "head": ["ohne «zu»", "mit «zu»"],
+  "rows": [
+   ["Ich muss arbeiten.", "Ich versuche zu schlafen."],
+   ["Wir gehen schwimmen.", "Es ist schön, dich zu sehen."],
+   ["Bleib bitte sitzen!", "Er hat vergessen, mich anzurufen."],
+   ["Ich höre ihn singen.", "Du brauchst nicht zu kommen."]
+  ]
+ },
+ "examples": ["Hast du Lust, ins Kino zu gehen?", "Sie hat angefangen, Klavier zu spielen.", "Ich kann dich leider nicht abholen.", "Wir haben beschlossen, früher aufzustehen."],
+ "achtung": [
+  {
+   "wrong": "Ich möchte zu schlafen.",
+   "right": "Ich möchte schlafen.",
+   "note": "Nach einem Modalverb steht kein «zu»."
+  },
+  {
+   "wrong": "Er vergisst, mich zu anrufen.",
+   "right": "Er vergisst, mich anzurufen.",
+   "note": "Bei trennbaren Verben steht «zu» zwischen Präfix und Verb."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Ich kann schwimmen.", "Ich kann zu schwimmen.", "Ich lerne schwimmen."],
+   "wrong": 1,
+   "correction": "Ich kann schwimmen.",
+   "note": "Modalverben haben kein «zu»."
+  },
+  {
+   "type": "wrong",
+   "options": ["Es ist verboten, hier zu parken.", "Man darf hier nicht parken.", "Es ist verboten, hier parken."],
+   "wrong": 2,
+   "correction": "Es ist verboten, hier zu parken.",
+   "note": "Nach «es ist verboten» steht «zu»."
+  },
+  {
+   "type": "wrong",
+   "options": ["Du brauchst nicht warten zu müssen.", "Du brauchst nicht zu warten.", "Du musst nicht warten."],
+   "wrong": 0,
+   "correction": "Du brauchst nicht zu warten.",
+   "note": "«Brauchen» ersetzt «müssen». Beide zusammen sind falsch."
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "ohne «zu»",
+     "items": ["Ich will …", "Wir gehen …", "Sie lässt mich …", "Du darfst …"]
+    },
+    {
+     "name": "mit «zu»",
+     "items": ["Ich hoffe, …", "Er hat keine Lust, …", "Sie versucht, …", "Es ist wichtig, …"]
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Hör endlich auf,", "so laut zu singen!"],
+    ["Ich gehe jeden Montag", "schwimmen."],
+    ["Er hat mir versprochen,", "pünktlich zu sein."],
+    ["Du solltest", "mehr schlafen."]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Ich habe keine Zeit, dir ___.",
+   "answers": [
+    ["zu helfen"]
+   ],
+   "options": ["helfen", "zu helfen", "helfen zu"]
+  },
+  {
+   "type": "gap",
+   "text": "Kannst du bitte das Fenster ___?",
+   "answers": [
+    ["zumachen"]
+   ],
+   "options": ["zuzumachen", "zumachen", "zu machen"]
+  },
+  {
+   "type": "gap",
+   "text": "Vergiss nicht, das Licht ___!",
+   "answers": [
+    ["auszumachen"]
+   ],
+   "options": ["zu ausmachen", "ausmachen", "auszumachen"]
+  },
+  {
+   "type": "gap",
+   "text": "Es macht Spaß, neue Leute ___. (kennenlernen)",
+   "answers": [
+    ["kennenzulernen"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Wir bleiben noch ein bisschen ___. (sitzen)",
+   "answers": [
+    ["sitzen"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Sie hat versucht, die Tür ___. (öffnen)",
+   "answers": [
+    ["zu öffnen"]
+   ]
+  },
+  {
+   "type": "order",
+   "words": ["zu", "Es", "dich", "schön,", "ist", "sehen"],
+   "end": ".",
+   "answers": ["Es ist schön, dich zu sehen."]
+  },
+  {
+   "type": "order",
+   "words": ["Ich", "aufzuhören", "habe", "beschlossen,"],
+   "end": ".",
+   "answers": ["Ich habe beschlossen, aufzuhören."]
+  },
+  {
+   "type": "order",
+   "words": ["nicht", "Du", "zu", "brauchst", "kochen"],
+   "end": ".",
+   "answers": ["Du brauchst nicht zu kochen."]
+  },
+  {
+   "type": "order",
+   "words": ["dich", "hören", "singen", "kann", "Ich"],
+   "end": ".",
+   "answers": ["Ich kann dich singen hören."]
+  },
+  {
+   "type": "transform",
+   "text": "Ich will früher aufstehen.",
+   "task": "Beginne mit «Ich versuche, …».",
+   "answers": ["Ich versuche, früher aufzustehen."]
+  },
+  {
+   "type": "transform",
+   "text": "Man darf hier nicht rauchen.",
+   "task": "Beginne mit «Es ist verboten, …».",
+   "answers": ["Es ist verboten, hier zu rauchen."]
+  },
+  {
+   "type": "transform",
+   "text": "Du musst nicht kommen.",
+   "task": "Schreib den Satz mit «brauchen».",
+   "answers": ["Du brauchst nicht zu kommen."]
+  },
+  {
+   "type": "transform",
+   "text": "Ich hoffe, dass ich dich bald wiedersehe.",
+   "task": "Schreib den Satz mit Infinitiv.",
+   "answers": ["Ich hoffe, dich bald wiederzusehen."]
+  },
+  {
+   "type": "translate",
+   "en": "I forgot to buy bread.",
+   "answers": ["Ich habe vergessen, Brot zu kaufen."]
+  },
+  {
+   "type": "translate",
+   "en": "It is not easy to learn German.",
+   "answers": ["Es ist nicht leicht, Deutsch zu lernen.", "Es ist nicht einfach, Deutsch zu lernen."]
+  },
+  {
+   "type": "translate",
+   "en": "We want to go home.",
+   "answers": ["Wir wollen nach Hause gehen.", "Wir wollen nach Hause.", "Wir möchten nach Hause gehen.", "Wir möchten nach Hause."]
+  }
+ ]
+}

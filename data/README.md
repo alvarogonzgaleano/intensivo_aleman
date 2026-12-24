@@ -76,6 +76,9 @@ e: Wir bauen ein Haus. | We're building a house.
 
 Cada archivo de `data/topics/` es un tema, con el número del temario (`S01.json`, `T01.json`). `web/build.sh` los une en `topics.json`, que es lo que lee la app.
 
+`grammar.json` trae los términos de gramática (Nomen, Dativ, Nebensatz…) que no están en `words.json` y formas
+sueltas que faltan en `forms.json`. Se pueden pulsar en los textos, pero no entran en la cola de Vocabulary.
+
 | campo | contenido |
 |---|---|
 | `part`, `level` | `syntax` o `theory`; de `A1` a `C1` |

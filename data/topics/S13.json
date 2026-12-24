@@ -1,0 +1,187 @@
+{
+ "id": "S13",
+ "part": "syntax",
+ "block": "Die Wortstellung",
+ "title": "Das Vorfeld: Was steht auf Position 1?",
+ "level": "B1",
+ "rule": "Das Vorfeld ist der Platz vor dem konjugierten Verb. Dort steht genau ein Satzteil: das Subjekt, eine Angabe, ein Objekt oder ein ganzer Nebensatz. Man stellt oft etwas Bekanntes ins Vorfeld, damit der Satz gut an den Satz davor passt. Ein Objekt im Vorfeld ist besonders betont.",
+ "table": {
+  "head": ["Vorfeld", "Verb", "Mittelfeld"],
+  "rows": [
+   ["Meine Kollegin", "fährt", "morgen nach Bern."],
+   ["Den Chef", "kenne", "ich gut."],
+   ["Mit dem Zug", "bin", "ich noch nie gefahren."],
+   ["Wenn es regnet,", "nehme", "ich den Bus."]
+  ]
+ },
+ "examples": ["Diesen Film habe ich schon gesehen.", "Im Keller steht noch ein altes Velo.", "Dem Kind geht es wieder besser.", "Als er ankam, schliefen alle."],
+ "achtung": [
+  {
+   "wrong": "Gestern im Büro ich war allein.",
+   "right": "Gestern im Büro war ich allein.",
+   "note": "Nach dem Vorfeld kommt sofort das Verb."
+  },
+  {
+   "wrong": "Den Film ich habe gesehen.",
+   "right": "Den Film habe ich gesehen.",
+   "note": "Auch nach einem Objekt im Vorfeld steht das Verb auf Position 2."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Den Mann kenne ich nicht.", "Den Mann ich kenne nicht.", "Ich kenne den Mann nicht."],
+   "wrong": 1,
+   "correction": "Den Mann kenne ich nicht.",
+   "note": "Das Verb steht auf Position 2."
+  },
+  {
+   "type": "wrong",
+   "options": ["Morgen vielleicht komme ich.", "Vielleicht komme ich morgen.", "Morgen komme ich vielleicht."],
+   "wrong": 0,
+   "correction": "Morgen komme ich vielleicht.",
+   "note": "«Morgen» und «vielleicht» sind zwei Satzteile. Nur einer passt ins Vorfeld."
+  },
+  {
+   "type": "wrong",
+   "options": ["Wenn du willst, können wir gehen.", "Wir können gehen, wenn du willst.", "Wenn du willst, wir können gehen."],
+   "wrong": 2,
+   "correction": "Wenn du willst, können wir gehen.",
+   "note": "Der Nebensatz füllt das Vorfeld. Dann kommt das Verb."
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "Subjekt im Vorfeld",
+     "items": ["Der Hund schläft.", "Das Kind spielt im Hof.", "Unser Nachbar hilft uns."]
+    },
+    {
+     "name": "Objekt im Vorfeld",
+     "items": ["Den Hund füttere ich.", "Unserem Nachbarn helfen wir.", "Diese Frage verstehe ich nicht."]
+    },
+    {
+     "name": "Angabe im Vorfeld",
+     "items": ["Hinter dem Haus schläft der Hund.", "Trotz der Hitze arbeiten wir.", "Manchmal hilft er uns."]
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Der Schlüssel ist weg.", "Den habe ich in der Tasche."],
+    ["Kennst du Basel?", "Dort habe ich studiert."],
+    ["Morgen kommt Lea.", "Mit ihr gehen wir essen."],
+    ["Es regnet stark.", "Deshalb bleiben wir hier."]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Diesen Wein ___ in Spanien gekauft.",
+   "answers": [
+    ["haben wir"]
+   ],
+   "options": ["wir haben", "haben wir", "wir"]
+  },
+  {
+   "type": "gap",
+   "text": "Meinem Vater ___ das Buch gut gefallen.",
+   "answers": [
+    ["hat"]
+   ],
+   "options": ["hat", "habe", "er hat"]
+  },
+  {
+   "type": "gap",
+   "text": "Wo ist der Brief? – ___ habe ich schon abgeschickt.",
+   "answers": [
+    ["Den"]
+   ],
+   "options": ["Der", "Den", "Dem"]
+  },
+  {
+   "type": "gap",
+   "text": "___ alten Dame dort habe ich geholfen.",
+   "answers": [
+    ["Der"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Das Geld ___ er noch nicht ___.",
+   "verb": "bezahlen",
+   "tense": "Perfekt",
+   "answers": [
+    ["hat"],
+    ["bezahlt"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Nach Italien ___ wir nächstes Jahr.",
+   "verb": "reisen",
+   "tense": "Präsens",
+   "answers": [
+    ["reisen"]
+   ]
+  },
+  {
+   "type": "blocks",
+   "words": ["ich", "gehört", "habe", "nie", "Dieses Lied"],
+   "end": ".",
+   "answers": ["Dieses Lied habe ich nie gehört.", "Ich habe dieses Lied nie gehört."]
+  },
+  {
+   "type": "blocks",
+   "words": ["zu Hause", "er", "Seit gestern", "ist"],
+   "end": ".",
+   "answers": ["Seit gestern ist er zu Hause.", "Er ist seit gestern zu Hause."]
+  },
+  {
+   "type": "blocks",
+   "words": ["vertraue", "Meiner Ärztin", "ich"],
+   "end": ".",
+   "answers": ["Meiner Ärztin vertraue ich.", "Ich vertraue meiner Ärztin."]
+  },
+  {
+   "type": "blocks",
+   "words": ["ruf", "an", "Wenn", "mich", "du Hilfe brauchst,"],
+   "end": ".",
+   "answers": ["Wenn du Hilfe brauchst, ruf mich an."]
+  },
+  {
+   "type": "transform",
+   "text": "Ich habe diesen Roman nie gelesen.",
+   "task": "Beginne mit «Diesen Roman».",
+   "answers": ["Diesen Roman habe ich nie gelesen."]
+  },
+  {
+   "type": "transform",
+   "text": "Man kann hier gut essen.",
+   "task": "Beginne mit «Hier».",
+   "answers": ["Hier kann man gut essen."]
+  },
+  {
+   "type": "transform",
+   "text": "Ich gebe meiner Tochter das Geld.",
+   "task": "Beginne mit «Meiner Tochter».",
+   "answers": ["Meiner Tochter gebe ich das Geld."]
+  },
+  {
+   "type": "transform",
+   "text": "Wir warten schon lange auf den Sommer.",
+   "task": "Beginne mit «Auf den Sommer».",
+   "answers": ["Auf den Sommer warten wir schon lange."]
+  },
+  {
+   "type": "translate",
+   "en": "I do not know this man. (Diesen …)",
+   "answers": ["Diesen Mann kenne ich nicht."]
+  },
+  {
+   "type": "translate",
+   "en": "In the evening I read a book. (Am …)",
+   "answers": ["Am Abend lese ich ein Buch."]
+  }
+ ]
+}

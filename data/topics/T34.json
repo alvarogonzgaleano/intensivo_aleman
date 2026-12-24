@@ -1,0 +1,112 @@
+{
+ "id": "T34",
+ "part": "theory",
+ "block": "Verben im Gebrauch",
+ "title": "Modalverben: Was bedeuten sie?",
+ "level": "A2",
+ "rule": "Modalverben zeigen, ob etwas möglich, nötig, erlaubt oder gewünscht ist. Vorsicht: «Nicht müssen» bedeutet, dass etwas nicht nötig ist. «Nicht dürfen» bedeutet, dass etwas verboten ist. «Sollen» gibt den Wunsch oder Auftrag einer anderen Person wieder. «Möchte» ist höflicher als «will».",
+ "table": {
+  "head": ["Modalverb", "Bedeutung", "Beispiel"],
+  "rows": [
+   ["können", "Fähigkeit, Möglichkeit", "Ich kann schwimmen."],
+   ["müssen", "nötig", "Ich muss lernen."],
+   ["nicht müssen", "nicht nötig", "Du musst nicht warten."],
+   ["dürfen", "erlaubt", "Hier darf man parken."],
+   ["nicht dürfen", "verboten", "Hier darf man nicht rauchen."],
+   ["sollen", "Auftrag von anderen", "Ich soll Milch kaufen."],
+   ["wollen", "fester Plan", "Ich will Ärztin werden."],
+   ["möchten", "höflicher Wunsch", "Ich möchte einen Tee."]
+  ]
+ },
+ "examples": ["Darf ich hier sitzen?", "Der Arzt sagt, ich soll mehr trinken.", "Du musst nicht kochen, ich habe Pizza bestellt."],
+ "achtung": [
+  {
+   "wrong": "Hier muss man nicht rauchen. Es ist verboten.",
+   "right": "Hier darf man nicht rauchen. Es ist verboten.",
+   "note": "Ein Verbot drückt man mit «nicht dürfen» aus."
+  },
+  {
+   "wrong": "Ich will ein Kaffee, bitte.",
+   "right": "Ich möchte einen Kaffee, bitte.",
+   "note": "Im Restaurant klingt «ich will» unhöflich."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "match",
+   "pairs": [
+    ["Es ist verboten.", "Du darfst nicht."],
+    ["Es ist nicht nötig.", "Du musst nicht."],
+    ["Es ist nötig.", "Du musst."],
+    ["Es ist erlaubt.", "Du darfst."],
+    ["Jemand sagt es dir.", "Du sollst."]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Im Flugzeug ___ man nicht rauchen.",
+   "answers": [
+    ["darf"]
+   ],
+   "options": ["darf", "muss", "soll"]
+  },
+  {
+   "type": "gap",
+   "text": "Morgen ist Sonntag. Ich ___ nicht arbeiten.",
+   "answers": [
+    ["muss"]
+   ],
+   "options": ["darf", "muss", "mag"]
+  },
+  {
+   "type": "gap",
+   "text": "Mama sagt, du ___ dein Zimmer aufräumen.",
+   "answers": [
+    ["sollst"]
+   ],
+   "options": ["willst", "kannst", "sollst"]
+  },
+  {
+   "type": "gap",
+   "text": "Mein Sohn ist erst zwei und ___ schon schwimmen!",
+   "answers": [
+    ["kann"]
+   ],
+   "options": ["kann", "muss", "darf"]
+  },
+  {
+   "type": "gap",
+   "text": "___ ich bitte das Fenster öffnen?",
+   "answers": [
+    ["Darf", "Kann", "Dürfte", "Könnte"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Er ___ kein Fleisch, er isst nur Gemüse.",
+   "verb": "mögen",
+   "tense": "Präsens",
+   "answers": [
+    ["mag"]
+   ]
+  },
+  {
+   "type": "transform",
+   "text": "Es ist nicht nötig, dass du kommst.",
+   "task": "Schreib den Satz mit einem Modalverb.",
+   "answers": ["Du musst nicht kommen."]
+  },
+  {
+   "type": "wrong",
+   "options": ["Ich kann kochen.", "Ich möchte zu kochen.", "Ich will kochen."],
+   "wrong": 1,
+   "correction": "Ich möchte kochen.",
+   "note": "Nach Modalverben steht der Infinitiv ohne «zu»."
+  },
+  {
+   "type": "translate",
+   "en": "You do not have to wait. (du)",
+   "answers": ["Du musst nicht warten.", "Du brauchst nicht zu warten."]
+  }
+ ]
+}

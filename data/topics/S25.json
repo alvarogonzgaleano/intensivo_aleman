@@ -1,0 +1,189 @@
+{
+ "id": "S25",
+ "part": "syntax",
+ "block": "Nebensätze",
+ "title": "Folgen, Mittel und Umstände: sodass, indem, ohne dass",
+ "level": "B2",
+ "rule": "«Sodass» nennt eine Folge. Steht «so» im Hauptsatz vor einem Adjektiv, folgt nur «dass». «Indem» sagt, wie oder mit welchem Mittel man etwas macht. «Dadurch, dass» nennt die Ursache oder das Mittel. «Ohne dass» heißt: Etwas Erwartetes passiert nicht. In allen Nebensätzen steht das Verb am Ende.",
+ "table": {
+  "head": ["Konnektor", "Bedeutung", "Beispiel"],
+  "rows": [
+   ["sodass", "Folge", "Es war dunkel, sodass ich nichts sah."],
+   ["so …, dass", "Folge", "Es war so dunkel, dass ich nichts sah."],
+   ["indem", "Mittel", "Man lernt, indem man übt."],
+   ["dadurch, dass", "Ursache", "Er wurde dadurch bekannt, dass er sang."],
+   ["ohne dass", "fehlender Umstand", "Er ging, ohne dass ich es merkte."]
+  ]
+ },
+ "examples": ["Er half mir, indem er die Kinder abholte.", "Der Lärm war so groß, dass niemand schlafen konnte.", "Das Feuer brach aus, ohne dass es jemand bemerkte."],
+ "achtung": [
+  {
+   "wrong": "Er lief schnell so, dass er gewann.",
+   "right": "Er lief so schnell, dass er gewann.",
+   "note": "«So» steht vor dem Adjektiv oder Adverb."
+  },
+  {
+   "wrong": "Man spart Energie, sodass man das Licht ausmacht.",
+   "right": "Man spart Energie, indem man das Licht ausmacht.",
+   "note": "Das Licht auszumachen ist das Mittel, nicht die Folge."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Es regnete, sodass wir nass wurden.", "Es regnete, indem wir nass wurden.", "Es regnete so stark, dass wir nass wurden."],
+   "wrong": 1,
+   "correction": "Es regnete, sodass wir nass wurden.",
+   "note": "Nass werden ist die Folge."
+  },
+  {
+   "type": "wrong",
+   "options": ["Man bleibt fit, indem man sich bewegt.", "Man bleibt fit, indem bewegt man sich.", "Man bleibt fit, wenn man sich bewegt."],
+   "wrong": 1,
+   "correction": "Man bleibt fit, indem man sich bewegt.",
+   "note": "Nach «indem» steht das Verb am Ende."
+  },
+  {
+   "type": "wrong",
+   "options": ["Sie kam herein, ohne dass ich es hörte.", "Sie kam herein, ohne dass ich es nicht hörte.", "Ich hörte nicht, dass sie hereinkam."],
+   "wrong": 1,
+   "correction": "Sie kam herein, ohne dass ich es hörte.",
+   "note": "«Ohne dass» ist schon negativ."
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Er war so müde,", "dass er im Stehen einschlief."],
+    ["Sie verdient Geld,", "indem sie Bilder verkauft."],
+    ["Der Bus fiel aus,", "sodass ich zu spät kam."],
+    ["Er zog aus,", "ohne dass die Nachbarn es merkten."]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "Folge",
+     "items": ["…, sodass alle lachten", "… so kalt, dass der See zufror"]
+    },
+    {
+     "name": "Mittel",
+     "items": ["…, indem man den Knopf drückt", "… dadurch, dass man viel liest"]
+    },
+    {
+     "name": "fehlender Umstand",
+     "items": ["…, ohne dass jemand half", "…, ohne dass es wehtat"]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Du kannst Geld sparen, ___ du selbst kochst.",
+   "answers": [
+    ["indem"]
+   ],
+   "options": ["sodass", "indem", "ohne dass"]
+  },
+  {
+   "type": "gap",
+   "text": "Der Koffer war ___ schwer, dass ich ihn nicht heben konnte.",
+   "answers": [
+    ["so"]
+   ],
+   "options": ["sehr", "so", "zu"]
+  },
+  {
+   "type": "gap",
+   "text": "Die Straße war gesperrt, ___ wir einen Umweg fahren mussten.",
+   "answers": [
+    ["sodass"]
+   ],
+   "options": ["sodass", "indem", "damit"]
+  },
+  {
+   "type": "gap",
+   "text": "Er hat das Geld genommen, ___ dass sie es wusste.",
+   "answers": [
+    ["ohne"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Er wurde ___ krank, dass er kaum schlief.",
+   "answers": [
+    ["dadurch"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Man öffnet die Datei, indem man zweimal ___.",
+   "verb": "klicken",
+   "tense": "Präsens",
+   "answers": [
+    ["klickt"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Es war so laut, dass wir uns nicht ___ ___.",
+   "verb": "unterhalten können",
+   "tense": "Präteritum",
+   "answers": [
+    ["unterhalten"],
+    ["konnten"]
+   ]
+  },
+  {
+   "type": "blocks",
+   "words": ["so", "war", "Das Buch", "dass", "ich", "weiterlas", "spannend,"],
+   "end": ".",
+   "answers": ["Das Buch war so spannend, dass ich weiterlas."]
+  },
+  {
+   "type": "blocks",
+   "words": ["man", "verbessert", "Man", "viel spricht", "indem", "seine Aussprache,"],
+   "end": ".",
+   "answers": ["Man verbessert seine Aussprache, indem man viel spricht."]
+  },
+  {
+   "type": "blocks",
+   "words": ["ohne dass", "Das Kind", "jemand", "half", "schlief ein,"],
+   "end": ".",
+   "answers": ["Das Kind schlief ein, ohne dass jemand half."]
+  },
+  {
+   "type": "transform",
+   "text": "Es war sehr heiß. Wir blieben im Schatten.",
+   "task": "Verbinde mit «so …, dass».",
+   "answers": ["Es war so heiß, dass wir im Schatten blieben."]
+  },
+  {
+   "type": "transform",
+   "text": "Er weckte mich. Er machte Musik an.",
+   "task": "Sag mit «indem», wie er es machte.",
+   "answers": ["Er weckte mich, indem er Musik anmachte."]
+  },
+  {
+   "type": "transform",
+   "text": "Durch viel Übung wird man besser.",
+   "task": "Schreib einen Nebensatz mit «indem» und «viel üben».",
+   "answers": ["Man wird besser, indem man viel übt.", "Indem man viel übt, wird man besser."]
+  },
+  {
+   "type": "transform",
+   "text": "Sie verließ das Fest. Niemand bemerkte es.",
+   "task": "Verbinde mit «ohne dass».",
+   "answers": ["Sie verließ das Fest, ohne dass es jemand bemerkte.", "Sie verließ das Fest, ohne dass jemand es bemerkte."]
+  },
+  {
+   "type": "translate",
+   "en": "It was so cold that the lake froze.",
+   "answers": ["Es war so kalt, dass der See zufror.", "Es war so kalt, dass der See gefror.", "Es war so kalt, dass der See zugefroren ist.", "Es war so kalt, dass der See gefroren ist."]
+  },
+  {
+   "type": "translate",
+   "en": "You learn a language by speaking it. (Man …, indem)",
+   "answers": ["Man lernt eine Sprache, indem man sie spricht."]
+  }
+ ]
+}

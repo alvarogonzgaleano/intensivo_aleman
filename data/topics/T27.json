@@ -1,0 +1,103 @@
+{
+ "id": "T27",
+ "part": "theory",
+ "block": "Adjektive",
+ "title": "Adjektive mit Präposition",
+ "level": "B1",
+ "rule": "Viele Adjektive haben eine feste Präposition mit einem festen Fall: stolz auf + Akkusativ, zufrieden mit + Dativ. Man lernt sie zusammen. Wie bei den Verben fragt man bei Sachen mit «wo(r)-»: Worauf bist du stolz?",
+ "table": {
+  "head": ["Präposition", "Adjektive"],
+  "rows": [
+   ["auf + Akkusativ", "stolz, neugierig, eifersüchtig, böse"],
+   ["mit + Dativ", "zufrieden, verheiratet, fertig, einverstanden"],
+   ["von + Dativ", "abhängig, begeistert, müde"],
+   ["für + Akkusativ", "verantwortlich, bekannt, dankbar, wichtig"],
+   ["an + Dativ", "interessiert, schuld, reich"],
+   ["zu + Dativ", "nett, bereit, fähig"],
+   ["über + Akkusativ", "froh, traurig, wütend"]
+  ]
+ },
+ "examples": ["Ich bin sehr zufrieden mit meiner Arbeit.", "Die Schweiz ist für ihren Käse bekannt.", "Wer ist an dem Unfall schuld?"],
+ "achtung": [
+  {
+   "wrong": "Ich bin stolz von dir.",
+   "right": "Ich bin stolz auf dich.",
+   "note": "Es heißt «stolz auf» mit Akkusativ."
+  },
+  {
+   "wrong": "Sie ist verheiratet zu einem Arzt.",
+   "right": "Sie ist mit einem Arzt verheiratet.",
+   "note": "Es heißt «verheiratet mit» und Dativ."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "match",
+   "pairs": [
+    ["stolz", "auf"],
+    ["zufrieden", "mit"],
+    ["verantwortlich", "für"],
+    ["interessiert", "an"],
+    ["abhängig", "von"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Bist du mit ___ Hausaufgaben schon fertig?",
+   "answers": [
+    ["den"]
+   ],
+   "options": ["die", "den", "der"]
+  },
+  {
+   "type": "gap",
+   "text": "Er ist sehr nett ___ mir.",
+   "answers": [
+    ["zu"]
+   ],
+   "options": ["für", "mit", "zu"]
+  },
+  {
+   "type": "gap",
+   "text": "Ich bin dir dankbar ___ deine Hilfe.",
+   "answers": [
+    ["für"]
+   ],
+   "options": ["für", "auf", "von"]
+  },
+  {
+   "type": "gap",
+   "text": "Die Kinder sind neugierig ___ die Geschenke.",
+   "answers": [
+    ["auf"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Wir sind begeistert ___ der Stadt.",
+   "answers": [
+    ["von"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "___ bist du so traurig? – Über die Nachricht.",
+   "answers": [
+    ["Worüber"]
+   ]
+  },
+  {
+   "type": "transform",
+   "text": "Ich mag meine neue Wohnung.",
+   "task": "Schreib den Satz mit «zufrieden sein mit».",
+   "answers": ["Ich bin mit meiner neuen Wohnung zufrieden.", "Ich bin zufrieden mit meiner neuen Wohnung."]
+  },
+  {
+   "type": "wrong",
+   "options": ["Sie ist böse auf mich.", "Er ist fertig mit dem Essen.", "Ich bin einverstanden für den Plan."],
+   "wrong": 2,
+   "correction": "Ich bin mit dem Plan einverstanden.",
+   "note": "Es heißt «einverstanden mit»."
+  }
+ ]
+}

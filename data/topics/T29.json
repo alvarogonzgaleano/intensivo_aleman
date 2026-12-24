@@ -1,0 +1,110 @@
+{
+ "id": "T29",
+ "part": "theory",
+ "block": "Präpositionen",
+ "title": "Wechselpräpositionen: wo oder wohin?",
+ "level": "A2",
+ "rule": "Neun Präpositionen haben zwei Fälle: in, an, auf, über, unter, vor, hinter, neben, zwischen. Auf die Frage «wohin?» (Bewegung zu einem Ziel) steht der Akkusativ. Auf die Frage «wo?» (Ort) steht der Dativ. Paare helfen: stellen und stehen, legen und liegen, setzen und sitzen, hängen und hängen.",
+ "table": {
+  "head": ["Wohin? Akkusativ", "Wo? Dativ"],
+  "rows": [
+   ["Ich stelle die Flasche auf den Tisch.", "Die Flasche steht auf dem Tisch."],
+   ["Ich lege das Buch in die Tasche.", "Das Buch liegt in der Tasche."],
+   ["Ich hänge das Bild an die Wand.", "Das Bild hängt an der Wand."],
+   ["Ich setze mich neben dich.", "Ich sitze neben dir."]
+  ]
+ },
+ "examples": ["Wir gehen ins Kino. – Wir sind im Kino.", "Der Hund schläft unter dem Tisch.", "Stell den Stuhl zwischen die Fenster!"],
+ "achtung": [
+  {
+   "wrong": "Ich bin in die Schule.",
+   "right": "Ich bin in der Schule.",
+   "note": "«Sein» nennt einen Ort: wo? Dativ."
+  },
+  {
+   "wrong": "Ich gehe in der Stadt einkaufen und dann im Kino.",
+   "right": "Ich gehe in der Stadt einkaufen und dann ins Kino.",
+   "note": "«Ins Kino» ist ein Ziel: wohin? Akkusativ."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "Wohin?",
+     "items": ["ins Bett", "an den Strand", "auf den Berg"]
+    },
+    {
+     "name": "Wo?",
+     "items": ["im Bett", "am Strand", "auf dem Berg"]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Die Lampe hängt über ___ Tisch.",
+   "answers": [
+    ["dem"]
+   ],
+   "options": ["der", "den", "dem"]
+  },
+  {
+   "type": "gap",
+   "text": "Leg bitte das Handy auf ___ Tisch!",
+   "answers": [
+    ["den"]
+   ],
+   "options": ["der", "den", "dem"]
+  },
+  {
+   "type": "gap",
+   "text": "Ich warte vor ___ Kino.",
+   "answers": [
+    ["dem"]
+   ],
+   "options": ["das", "dem", "den"]
+  },
+  {
+   "type": "gap",
+   "text": "Die Kinder laufen in ___ Garten hinaus. (der Garten)",
+   "answers": [
+    ["den"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Meine Jacke hängt hinter ___ Tür. (die Tür)",
+   "answers": [
+    ["der"]
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Ich stelle", "das Glas auf den Tisch."],
+    ["Das Glas steht", "auf dem Tisch."],
+    ["Ich lege mich", "ins Bett."],
+    ["Ich liege", "im Bett."]
+   ]
+  },
+  {
+   "type": "transform",
+   "text": "Ich lege den Brief auf den Schrank.",
+   "task": "Beginne mit «Der Brief liegt».",
+   "answers": ["Der Brief liegt auf dem Schrank."]
+  },
+  {
+   "type": "wrong",
+   "options": ["Er sitzt neben mir.", "Er setzt sich neben mich.", "Er sitzt neben mich."],
+   "wrong": 2,
+   "correction": "Er sitzt neben mir.",
+   "note": "«Sitzen» nennt einen Ort. Da steht der Dativ."
+  },
+  {
+   "type": "translate",
+   "en": "The cat is under the bed.",
+   "answers": ["Die Katze ist unter dem Bett.", "Die Katze liegt unter dem Bett.", "Die Katze sitzt unter dem Bett."]
+  }
+ ]
+}

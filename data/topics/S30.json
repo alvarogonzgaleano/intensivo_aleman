@@ -1,0 +1,178 @@
+{
+ "id": "S30",
+ "part": "syntax",
+ "block": "Infinitiv und Passiv",
+ "title": "ohne … zu und statt … zu",
+ "level": "B1",
+ "rule": "«Ohne … zu» bedeutet: Etwas passiert nicht, obwohl man es erwartet. «Statt … zu» oder «anstatt … zu» bedeutet: Man tut nicht das eine, sondern etwas anderes. Beide brauchen das gleiche Subjekt wie der Hauptsatz. Bei verschiedenen Subjekten sagt man «ohne dass» oder «statt dass».",
+ "table": {
+  "head": ["Struktur", "Beispiel"],
+  "rows": [
+   ["ohne … zu", "Er ging, ohne sich zu verabschieden."],
+   ["(an)statt … zu", "Statt zu lernen, spielt sie am Handy."],
+   ["ohne dass", "Er ging, ohne dass ich es merkte."]
+  ]
+ },
+ "examples": ["Sie hat das Auto gekauft, ohne es vorher zu testen.", "Anstatt zu kochen, bestellen wir heute Pizza.", "Ohne zu fragen, nahm er sich ein Stück Kuchen."],
+ "achtung": [
+  {
+   "wrong": "Er geht, ohne sagen etwas.",
+   "right": "Er geht, ohne etwas zu sagen.",
+   "note": "Der Infinitiv mit «zu» steht am Ende."
+  },
+  {
+   "wrong": "Statt er arbeitet, schläft er.",
+   "right": "Statt zu arbeiten, schläft er.",
+   "note": "Bei gleichem Subjekt steht «statt … zu» ohne Subjekt."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Sie ging, ohne zu bezahlen.", "Sie ging, ohne bezahlen.", "Sie bezahlte nicht und ging."],
+   "wrong": 1,
+   "correction": "Sie ging, ohne zu bezahlen.",
+   "note": "Nach «ohne» steht der Infinitiv mit «zu»."
+  },
+  {
+   "type": "wrong",
+   "options": ["Statt zu helfen, schaut er nur zu.", "Er hilft nicht, sondern schaut nur zu.", "Ohne zu helfen, er schaut nur zu."],
+   "wrong": 2,
+   "correction": "Statt zu helfen, schaut er nur zu.",
+   "note": "Nach dem Infinitivsatz kommt sofort das Verb."
+  },
+  {
+   "type": "wrong",
+   "options": ["Er kam herein, ohne dass ich ihn hörte.", "Er kam herein, ohne ich ihn zu hören.", "Er kam herein und ich hörte ihn nicht."],
+   "wrong": 1,
+   "correction": "Er kam herein, ohne dass ich ihn hörte.",
+   "note": "Die Subjekte sind verschieden: «ohne dass»."
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Statt mit dem Auto zu fahren,", "geht sie zu Fuß."],
+    ["Er hat das Formular unterschrieben,", "ohne es zu lesen."],
+    ["Statt immer zu klagen,", "solltest du etwas tun."],
+    ["Sie lief durch den Regen,", "ohne nass zu werden."]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "ohne … zu",
+     "items": ["Er liest die Mail nicht und löscht sie.", "Sie isst nichts und geht zur Arbeit."]
+    },
+    {
+     "name": "statt … zu",
+     "items": ["Er kocht nicht, sondern geht essen.", "Sie spart nicht, sondern kauft alles."]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "___ die Treppe zu nehmen, fährt er mit dem Lift.",
+   "answers": [
+    ["Statt", "Anstatt"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Er hat den ganzen Tag gearbeitet, ___ eine Pause zu machen.",
+   "answers": [
+    ["ohne"]
+   ],
+   "options": ["ohne", "statt", "um"]
+  },
+  {
+   "type": "gap",
+   "text": "Sie fährt jedes Jahr nach Italien, ___ mal etwas Neues zu sehen.",
+   "answers": [
+    ["statt"]
+   ],
+   "options": ["um", "ohne", "statt"]
+  },
+  {
+   "type": "gap",
+   "text": "Er verließ das Haus, ohne die Tür ___.",
+   "answers": [
+    ["abzuschließen"]
+   ],
+   "options": ["abschließen", "zu abschließen", "abzuschließen"]
+  },
+  {
+   "type": "gap",
+   "text": "Ich lerne, ___ die Prüfung zu bestehen.",
+   "answers": [
+    ["um"]
+   ],
+   "options": ["um", "ohne", "statt"]
+  },
+  {
+   "type": "gap",
+   "text": "Er lief über die Straße, ohne nach links ___. (sehen)",
+   "answers": [
+    ["zu sehen"]
+   ]
+  },
+  {
+   "type": "blocks",
+   "words": ["ohne", "Er", "zu", "ging,", "danken"],
+   "end": ".",
+   "answers": ["Er ging, ohne zu danken."]
+  },
+  {
+   "type": "blocks",
+   "words": ["Statt", "wir", "fernzusehen,", "lesen"],
+   "end": ".",
+   "answers": ["Statt fernzusehen, lesen wir."]
+  },
+  {
+   "type": "blocks",
+   "words": ["ohne", "hat", "Sie", "einen Fehler", "zu machen", "geschrieben,"],
+   "end": ".",
+   "answers": ["Sie hat geschrieben, ohne einen Fehler zu machen."]
+  },
+  {
+   "type": "blocks",
+   "words": ["Statt", "zu warten,", "ich", "auf den Bus", "zu Fuß", "gehe"],
+   "end": ".",
+   "answers": ["Statt auf den Bus zu warten, gehe ich zu Fuß."]
+  },
+  {
+   "type": "transform",
+   "text": "Er geht an mir vorbei. Er grüßt mich nicht.",
+   "task": "Verbinde mit «ohne … zu».",
+   "answers": ["Er geht an mir vorbei, ohne mich zu grüßen."]
+  },
+  {
+   "type": "transform",
+   "text": "Sie schläft nicht. Sie liest die ganze Nacht.",
+   "task": "Verbinde mit «statt … zu».",
+   "answers": ["Statt zu schlafen, liest sie die ganze Nacht.", "Anstatt zu schlafen, liest sie die ganze Nacht.", "Sie liest die ganze Nacht, statt zu schlafen.", "Sie liest die ganze Nacht, anstatt zu schlafen."]
+  },
+  {
+   "type": "transform",
+   "text": "Wir kaufen kein neues Sofa. Wir reparieren das alte.",
+   "task": "Verbinde mit «statt … zu».",
+   "answers": ["Statt ein neues Sofa zu kaufen, reparieren wir das alte.", "Anstatt ein neues Sofa zu kaufen, reparieren wir das alte.", "Wir reparieren das alte Sofa, statt ein neues zu kaufen.", "Wir reparieren das alte Sofa, anstatt ein neues zu kaufen."]
+  },
+  {
+   "type": "transform",
+   "text": "Er ist abgefahren. Er hat uns nicht informiert.",
+   "task": "Verbinde mit «ohne … zu».",
+   "answers": ["Er ist abgefahren, ohne uns zu informieren."]
+  },
+  {
+   "type": "translate",
+   "en": "He left without saying anything.",
+   "answers": ["Er ging, ohne etwas zu sagen.", "Er ist gegangen, ohne etwas zu sagen.", "Er ging, ohne ein Wort zu sagen.", "Er ging, ohne irgendetwas zu sagen.", "Er ist gegangen, ohne ein Wort zu sagen.", "Er ist gegangen, ohne irgendetwas zu sagen."]
+  },
+  {
+   "type": "translate",
+   "en": "Instead of working, she sleeps.",
+   "answers": ["Statt zu arbeiten, schläft sie.", "Anstatt zu arbeiten, schläft sie.", "Sie schläft, statt zu arbeiten.", "Sie schläft, anstatt zu arbeiten."]
+  }
+ ]
+}

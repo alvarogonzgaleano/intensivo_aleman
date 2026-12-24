@@ -1,0 +1,194 @@
+{
+ "id": "S31",
+ "part": "syntax",
+ "block": "Infinitiv und Passiv",
+ "title": "Das Vorgangspassiv",
+ "level": "B1",
+ "rule": "Im Passiv ist wichtig, was passiert, und nicht, wer es tut. Man bildet es mit «werden» und dem Partizip II. Das Akkusativobjekt aus dem Aktivsatz wird zum Subjekt. Die Person kann mit «von» genannt werden. Im Perfekt heißt es «worden»: Das Haus ist gebaut worden.",
+ "table": {
+  "head": ["Zeit", "Passiv"],
+  "rows": [
+   ["Präsens", "Der Brief wird geschrieben."],
+   ["Präteritum", "Der Brief wurde geschrieben."],
+   ["Perfekt", "Der Brief ist geschrieben worden."],
+   ["mit Modalverb", "Der Brief muss geschrieben werden."]
+  ]
+ },
+ "examples": ["Hier wird ein Spital gebaut.", "Das Bild wurde von einem Kind gemalt.", "In der Schweiz werden vier Sprachen gesprochen.", "Das Fleisch muss gut gekocht werden."],
+ "achtung": [
+  {
+   "wrong": "Das Auto wird von der Mechaniker repariert.",
+   "right": "Das Auto wird vom Mechaniker repariert.",
+   "note": "Nach «von» steht der Dativ."
+  },
+  {
+   "wrong": "Der Brief ist geschrieben geworden.",
+   "right": "Der Brief ist geschrieben worden.",
+   "note": "Im Passiv heißt das Partizip von «werden» nur «worden»."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Das Haus wird verkauft.", "Das Haus wird verkaufen.", "Man verkauft das Haus."],
+   "wrong": 1,
+   "correction": "Das Haus wird verkauft.",
+   "note": "Das Passiv braucht das Partizip II."
+  },
+  {
+   "type": "wrong",
+   "options": ["Die Tür wurde geöffnet.", "Die Tür wird geöffnet.", "Die Tür war geöffnet werden."],
+   "wrong": 2,
+   "correction": "Die Tür wurde geöffnet.",
+   "note": "Das Präteritum bildet man mit «wurde»."
+  },
+  {
+   "type": "wrong",
+   "options": ["Die Rechnung muss bezahlt werden.", "Die Rechnung muss werden bezahlt.", "Man muss die Rechnung bezahlen."],
+   "wrong": 1,
+   "correction": "Die Rechnung muss bezahlt werden.",
+   "note": "«Werden» steht nach dem Partizip."
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "kein Passiv",
+     "items": ["Er wird Arzt.", "Sie wird morgen kommen.", "Der Koch schneidet das Brot."]
+    },
+    {
+     "name": "Passiv",
+     "items": ["Er wird operiert.", "Das Brot wird geschnitten.", "Wir wurden eingeladen."]
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Das Essen", "wird gerade serviert."],
+    ["Die Straßen", "wurden gestern gereinigt."],
+    ["Du", "bist angerufen worden."],
+    ["Ich", "werde oft gefragt."]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Das Museum ___ 1990 eröffnet.",
+   "answers": [
+    ["wurde"]
+   ],
+   "options": ["wurde", "wird", "worden"]
+  },
+  {
+   "type": "gap",
+   "text": "Die Briefe sind schon abgeschickt ___.",
+   "answers": [
+    ["worden"]
+   ],
+   "options": ["geworden", "werden", "worden"]
+  },
+  {
+   "type": "gap",
+   "text": "Der Dieb wurde ___ der Polizei gefasst.",
+   "answers": [
+    ["von"]
+   ],
+   "options": ["von", "mit", "bei"]
+  },
+  {
+   "type": "gap",
+   "text": "Die Wäsche muss noch gebügelt ___.",
+   "answers": [
+    ["werden"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "In diesem Restaurant ___ Spanisch ___.",
+   "verb": "sprechen",
+   "tense": "Passiv Präsens",
+   "answers": [
+    ["wird"],
+    ["gesprochen"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Die Kirche ___ im Jahr 1500 ___.",
+   "verb": "bauen",
+   "tense": "Passiv Präteritum",
+   "answers": [
+    ["wurde"],
+    ["gebaut"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Die Fenster ___ gestern ___ ___.",
+   "verb": "putzen",
+   "tense": "Passiv Perfekt",
+   "answers": [
+    ["sind"],
+    ["geputzt"],
+    ["worden"]
+   ]
+  },
+  {
+   "type": "order",
+   "words": ["wird", "Hier", "gebaut", "eine Schule"],
+   "end": ".",
+   "answers": ["Hier wird eine Schule gebaut.", "Eine Schule wird hier gebaut."]
+  },
+  {
+   "type": "order",
+   "words": ["Der Patient", "werden", "muss", "operiert"],
+   "end": ".",
+   "answers": ["Der Patient muss operiert werden."]
+  },
+  {
+   "type": "order",
+   "words": ["das Auto", "wann", "wird", "repariert"],
+   "end": "?",
+   "answers": ["Wann wird das Auto repariert?"]
+  },
+  {
+   "type": "transform",
+   "text": "Man öffnet das Geschäft um neun.",
+   "task": "Schreib den Satz im Passiv.",
+   "answers": ["Das Geschäft wird um neun geöffnet.", "Um neun wird das Geschäft geöffnet."]
+  },
+  {
+   "type": "transform",
+   "text": "Ein Arzt untersuchte das Kind.",
+   "task": "Schreib den Satz im Passiv mit «von».",
+   "answers": ["Das Kind wurde von einem Arzt untersucht."]
+  },
+  {
+   "type": "transform",
+   "text": "Man muss die Blumen gießen.",
+   "task": "Schreib den Satz im Passiv.",
+   "answers": ["Die Blumen müssen gegossen werden."]
+  },
+  {
+   "type": "transform",
+   "text": "Man hat die Straße gesperrt.",
+   "task": "Schreib den Satz im Passiv Perfekt.",
+   "answers": ["Die Straße ist gesperrt worden."]
+  },
+  {
+   "type": "translate",
+   "en": "The house is being sold.",
+   "answers": ["Das Haus wird gerade verkauft.", "Das Haus wird verkauft."]
+  },
+  {
+   "type": "translate",
+   "en": "The book was written by a woman.",
+   "answers": ["Das Buch wurde von einer Frau geschrieben.", "Das Buch ist von einer Frau geschrieben worden."]
+  },
+  {
+   "type": "translate",
+   "en": "German is spoken here.",
+   "answers": ["Hier wird Deutsch gesprochen."]
+  }
+ ]
+}

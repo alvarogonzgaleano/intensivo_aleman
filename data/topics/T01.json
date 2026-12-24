@@ -1,0 +1,100 @@
+{
+ "id": "T01",
+ "part": "theory",
+ "block": "Das Genus",
+ "title": "Maskuline Nomen erkennen",
+ "level": "A1",
+ "rule": "Maskulin (der) sind Männer und männliche Berufe, Tage, Monate, Jahreszeiten, Himmelsrichtungen und viele Wörter für das Wetter. Maskulin sind auch Nomen auf -ismus, -ling, -ig und -or und die meisten auf -er, wenn sie eine Person oder ein Gerät nennen. Nomen aus einem Verb ohne Endung sind oft maskulin: gehen, der Gang.",
+ "table": {
+  "head": ["Gruppe", "Beispiele"],
+  "rows": [
+   ["Zeit", "der Montag, der Mai, der Winter"],
+   ["Wetter", "der Regen, der Schnee, der Wind"],
+   ["-er", "der Lehrer, der Computer"],
+   ["-ling", "der Schmetterling, der Frühling"],
+   ["-ismus", "der Tourismus"],
+   ["-or", "der Motor"]
+  ]
+ },
+ "examples": ["Der Sommer in Graubünden ist kurz.", "Der Honig ist sehr süß.", "Der Lehrer sucht den Drucker."],
+ "achtung": [
+  {
+   "wrong": "die Regen",
+   "right": "der Regen",
+   "note": "Regen, Schnee, Wind und Nebel sind maskulin."
+  },
+  {
+   "wrong": "der Butter",
+   "right": "die Butter",
+   "note": "Nicht alle Nomen auf -er sind maskulin: die Butter, das Fenster, die Schwester."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "maskulin",
+     "items": ["Mittwoch", "Schnee", "Honig", "Motor"]
+    },
+    {
+     "name": "nicht maskulin",
+     "items": ["Zeitung", "Mädchen", "Freiheit"]
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["ein Tag", "der Dienstag"],
+    ["ein Monat", "der August"],
+    ["ein Beruf", "der Bäcker"],
+    ["das Wetter", "der Nebel"],
+    ["eine Himmelsrichtung", "der Süden"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "___ Frühling beginnt im März.",
+   "answers": [
+    ["Der"]
+   ],
+   "options": ["Der", "Die", "Das"]
+  },
+  {
+   "type": "gap",
+   "text": "Heute ist ___ Himmel ganz blau.",
+   "answers": [
+    ["der"]
+   ],
+   "options": ["der", "die", "das"]
+  },
+  {
+   "type": "gap",
+   "text": "Nur ein Wort ist nicht maskulin: ___.",
+   "answers": [
+    ["Fenster"]
+   ],
+   "options": ["Computer", "Fenster", "Lehrer"]
+  },
+  {
+   "type": "gap",
+   "text": "___ Tourismus ist für die Schweiz wichtig.",
+   "answers": [
+    ["Der"]
+   ]
+  },
+  {
+   "type": "wrong",
+   "options": ["der Teppich", "der Käfig", "der Übung"],
+   "wrong": 2,
+   "correction": "die Übung",
+   "note": "Nomen auf -ung sind feminin."
+  },
+  {
+   "type": "translate",
+   "en": "The wind is cold.",
+   "answers": ["Der Wind ist kalt."]
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "id": "S20",
+ "part": "syntax",
+ "block": "Nebensätze",
+ "title": "Gründe und Gegengründe: weil, da, obwohl",
+ "level": "A2",
+ "rule": "«Weil» und «da» nennen einen Grund. «Da» steht oft am Anfang des Satzes, wenn der Grund schon bekannt ist. «Obwohl» nennt etwas, das eigentlich dagegen spricht. Nach allen drei Wörtern steht das konjugierte Verb am Ende.",
+ "table": {
+  "head": ["Konnektor", "Bedeutung", "Beispiel"],
+  "rows": [
+   ["weil", "Grund", "Ich bleibe hier, weil ich müde bin."],
+   ["da", "bekannter Grund", "Da es regnet, bleiben wir hier."],
+   ["obwohl", "Gegengrund", "Er geht joggen, obwohl es regnet."]
+  ]
+ },
+ "examples": ["Warum lernst du Deutsch? – Weil ich in der Schweiz leben möchte.", "Da heute Sonntag ist, sind die Läden zu.", "Sie trägt keine Jacke, obwohl es kalt ist."],
+ "achtung": [
+  {
+   "wrong": "Ich komme nicht, weil ich habe keine Zeit.",
+   "right": "Ich komme nicht, weil ich keine Zeit habe.",
+   "note": "Nach «weil» steht das Verb am Ende."
+  },
+  {
+   "wrong": "Obwohl er krank ist, er arbeitet.",
+   "right": "Obwohl er krank ist, arbeitet er.",
+   "note": "Der Nebensatz steht auf Position 1. Dann kommt das Verb."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Er isst viel, weil er hat Hunger.", "Er isst viel, weil er Hunger hat.", "Er isst viel, denn er hat Hunger."],
+   "wrong": 0,
+   "correction": "Er isst viel, weil er Hunger hat.",
+   "note": "Nach «weil» steht das Verb am Ende, nach «denn» auf Position 2."
+  },
+  {
+   "type": "wrong",
+   "options": ["Da es spät ist, gehen wir nach Hause.", "Wir gehen nach Hause, da es spät ist.", "Da es spät ist, wir gehen nach Hause."],
+   "wrong": 2,
+   "correction": "Da es spät ist, gehen wir nach Hause.",
+   "note": "Nach dem Nebensatz kommt sofort das Verb."
+  },
+  {
+   "type": "wrong",
+   "options": ["Weil sie krank ist, geht sie zur Arbeit.", "Obwohl sie krank ist, geht sie zur Arbeit.", "Weil sie krank ist, bleibt sie im Bett."],
+   "wrong": 0,
+   "correction": "Obwohl sie krank ist, geht sie zur Arbeit.",
+   "note": "Krank sein ist kein Grund für die Arbeit. Hier passt «obwohl»."
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Ich nehme ein Taxi,", "weil ich es eilig habe."],
+    ["Er schwimmt im See,", "obwohl das Wasser eiskalt ist."],
+    ["Sie trinkt nichts,", "weil sie noch Auto fahren muss."],
+    ["Wir sitzen draußen,", "obwohl es schon dunkel ist."]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "Grund",
+     "items": ["weil ich Geld brauche", "da der Bus nicht fährt", "weil sie Geburtstag hat"]
+    },
+    {
+     "name": "Gegengrund",
+     "items": ["obwohl ich kein Geld habe", "obwohl der Bus Verspätung hat", "obwohl sie Angst hat"]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Ich schlafe schlecht, ___ es im Zimmer so laut ist.",
+   "answers": [
+    ["weil"]
+   ],
+   "options": ["weil", "obwohl", "denn"]
+  },
+  {
+   "type": "gap",
+   "text": "Er kauft das Auto, ___ es sehr teuer ist.",
+   "answers": [
+    ["obwohl"]
+   ],
+   "options": ["weil", "obwohl", "aber"]
+  },
+  {
+   "type": "gap",
+   "text": "___ wir kein Brot mehr haben, gehe ich zum Bäcker.",
+   "answers": [
+    ["Da", "Weil"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Sie ist fröhlich, ___ sie wenig geschlafen hat.",
+   "answers": [
+    ["obwohl"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Ich bin müde, weil ich zu wenig ___ ___.",
+   "verb": "schlafen",
+   "tense": "Perfekt",
+   "answers": [
+    ["geschlafen"],
+    ["habe"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Er kommt nicht mit, weil er heute lange ___ ___.",
+   "verb": "arbeiten müssen",
+   "tense": "Präsens",
+   "answers": [
+    ["arbeiten"],
+    ["muss"]
+   ]
+  },
+  {
+   "type": "blocks",
+   "words": ["spare,", "Ich", "ich", "weil", "reisen", "will"],
+   "end": ".",
+   "answers": ["Ich spare, weil ich reisen will."]
+  },
+  {
+   "type": "blocks",
+   "words": ["gehen", "Obwohl", "wir", "schwimmen", "kalt ist,", "es"],
+   "end": ".",
+   "answers": ["Obwohl es kalt ist, gehen wir schwimmen."]
+  },
+  {
+   "type": "blocks",
+   "words": ["trage", "dunkel ist,", "Da", "ich", "es", "eine Lampe"],
+   "end": ".",
+   "answers": ["Da es dunkel ist, trage ich eine Lampe."]
+  },
+  {
+   "type": "blocks",
+   "words": ["sie", "nicht da,", "Ferien", "Sie", "weil", "hat", "ist"],
+   "end": ".",
+   "answers": ["Sie ist nicht da, weil sie Ferien hat."]
+  },
+  {
+   "type": "transform",
+   "text": "Ich lerne Deutsch. Ich möchte in Bern arbeiten.",
+   "task": "Verbinde die Sätze mit «weil».",
+   "answers": ["Ich lerne Deutsch, weil ich in Bern arbeiten möchte.", "Weil ich in Bern arbeiten möchte, lerne ich Deutsch."]
+  },
+  {
+   "type": "transform",
+   "text": "Es regnet. Wir gehen spazieren.",
+   "task": "Verbinde die Sätze mit «obwohl».",
+   "answers": ["Obwohl es regnet, gehen wir spazieren.", "Wir gehen spazieren, obwohl es regnet."]
+  },
+  {
+   "type": "transform",
+   "text": "Er bleibt zu Hause, denn er ist krank.",
+   "task": "Schreib den Satz mit «weil».",
+   "answers": ["Er bleibt zu Hause, weil er krank ist.", "Weil er krank ist, bleibt er zu Hause."]
+  },
+  {
+   "type": "translate",
+   "en": "I am learning German because I live in Switzerland. (weil)",
+   "answers": ["Ich lerne Deutsch, weil ich in der Schweiz lebe.", "Ich lerne Deutsch, weil ich in der Schweiz wohne.", "Weil ich in der Schweiz lebe, lerne ich Deutsch.", "Weil ich in der Schweiz wohne, lerne ich Deutsch."]
+  },
+  {
+   "type": "translate",
+   "en": "Although it is cold, he is not wearing a jacket.",
+   "answers": ["Obwohl es kalt ist, trägt er keine Jacke.", "Er trägt keine Jacke, obwohl es kalt ist."]
+  },
+  {
+   "type": "translate",
+   "en": "Because she is tired, she is going to bed.",
+   "answers": ["Weil sie müde ist, geht sie ins Bett.", "Da sie müde ist, geht sie ins Bett.", "Sie geht ins Bett, weil sie müde ist."]
+  }
+ ]
+}

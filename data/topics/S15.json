@@ -1,0 +1,170 @@
+{
+ "id": "S15",
+ "part": "syntax",
+ "block": "Hauptsätze verbinden",
+ "title": "und, aber, oder, denn, sondern",
+ "level": "A2",
+ "rule": "Diese fünf Konnektoren verbinden zwei Hauptsätze. Sie stehen auf Position 0: Das Verb im zweiten Satz bleibt auf Position 2. Vor «aber», «denn» und «sondern» steht immer ein Komma. «Sondern» benutzt man nach einer Negation, wenn man etwas korrigiert.",
+ "table": {
+  "head": ["Satz 1", "Position 0", "Position 1", "Verb", "Rest"],
+  "rows": [
+   ["Ich bleibe hier,", "denn", "ich", "bin", "müde."],
+   ["Sie kocht", "und", "er", "deckt", "den Tisch."],
+   ["Er ist nicht Arzt,", "sondern", "er", "ist", "Lehrer."]
+  ]
+ },
+ "examples": ["Kommst du mit oder bleibst du zu Hause?", "Das Zimmer ist klein, aber es ist sehr hell.", "Wir fahren nicht mit dem Auto, sondern mit dem Zug."],
+ "achtung": [
+  {
+   "wrong": "Ich bleibe zu Hause, denn bin ich krank.",
+   "right": "Ich bleibe zu Hause, denn ich bin krank.",
+   "note": "«Denn» steht auf Position 0. Danach kommt Position 1, dann das Verb."
+  },
+  {
+   "wrong": "Er kommt nicht aus Bern, aber aus Basel.",
+   "right": "Er kommt nicht aus Bern, sondern aus Basel.",
+   "note": "Nach «nicht» korrigiert man mit «sondern»."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Ich habe Hunger, aber ich esse nichts.", "Ich habe Hunger, aber esse ich nichts.", "Ich habe Hunger, aber heute esse ich nichts."],
+   "wrong": 1,
+   "correction": "Ich habe Hunger, aber ich esse nichts.",
+   "note": "Nach «aber» kommt zuerst Position 1."
+  },
+  {
+   "type": "wrong",
+   "options": ["Das ist kein Tee, sondern Kaffee.", "Das ist kein Tee, aber Kaffee.", "Das ist nicht Tee, sondern Kaffee."],
+   "wrong": 1,
+   "correction": "Das ist kein Tee, sondern Kaffee.",
+   "note": "Man korrigiert mit «sondern»."
+  },
+  {
+   "type": "wrong",
+   "options": ["Sie lernt viel, denn sie hat eine Prüfung.", "Sie lernt viel, denn sie eine Prüfung hat.", "Sie lernt viel, denn bald hat sie eine Prüfung."],
+   "wrong": 1,
+   "correction": "Sie lernt viel, denn sie hat eine Prüfung.",
+   "note": "Nach «denn» steht ein Hauptsatz."
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Ich gehe ins Bett,", "denn ich bin müde."],
+    ["Möchtest du Tee", "oder trinkst du lieber Kaffee?"],
+    ["Das Auto ist nicht neu,", "sondern zehn Jahre alt."],
+    ["Die Wohnung ist schön,", "aber sie ist zu teuer."]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Ich nehme den Schirm mit, ___ es regnet.",
+   "answers": [
+    ["denn"]
+   ],
+   "options": ["denn", "aber", "oder"]
+  },
+  {
+   "type": "gap",
+   "text": "Fährst du mit dem Bus ___ gehst du zu Fuß?",
+   "answers": [
+    ["oder"]
+   ],
+   "options": ["denn", "sondern", "oder"]
+  },
+  {
+   "type": "gap",
+   "text": "Sie ist nicht meine Schwester, ___ meine Cousine.",
+   "answers": [
+    ["sondern"]
+   ],
+   "options": ["aber", "sondern", "denn"]
+  },
+  {
+   "type": "gap",
+   "text": "Er spricht gut Deutsch, ___ er macht noch Fehler.",
+   "answers": [
+    ["aber"]
+   ],
+   "options": ["aber", "sondern", "oder"]
+  },
+  {
+   "type": "gap",
+   "text": "Mein Mann putzt das Bad ___ ich räume die Küche auf.",
+   "answers": [
+    ["und"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Wir kommen später, ___ der Zug hat Verspätung.",
+   "answers": [
+    ["denn"]
+   ]
+  },
+  {
+   "type": "blocks",
+   "words": ["ist", "Sie", "denn", "nicht da,", "sie", "arbeitet"],
+   "end": ".",
+   "answers": ["Sie ist nicht da, denn sie arbeitet."]
+  },
+  {
+   "type": "blocks",
+   "words": ["aber", "Der Rock", "er", "passt", "ist", "mir nicht", "schön,"],
+   "end": ".",
+   "answers": ["Der Rock ist schön, aber er passt mir nicht."]
+  },
+  {
+   "type": "blocks",
+   "words": ["sondern", "nicht nach Bern,", "fährt", "nach Thun", "Der Zug"],
+   "end": ".",
+   "answers": ["Der Zug fährt nicht nach Bern, sondern nach Thun."]
+  },
+  {
+   "type": "blocks",
+   "words": ["gehst", "Bleibst", "nach Hause", "du", "oder", "hier", "du"],
+   "end": "?",
+   "answers": ["Bleibst du hier oder gehst du nach Hause?"]
+  },
+  {
+   "type": "transform",
+   "text": "Ich esse kein Fleisch. Ich bin Vegetarier.",
+   "task": "Verbinde die Sätze mit «denn».",
+   "answers": ["Ich esse kein Fleisch, denn ich bin Vegetarier."]
+  },
+  {
+   "type": "transform",
+   "text": "Er ist reich. Er ist nicht glücklich.",
+   "task": "Verbinde die Sätze mit «aber».",
+   "answers": ["Er ist reich, aber er ist nicht glücklich.", "Er ist reich, aber nicht glücklich."]
+  },
+  {
+   "type": "transform",
+   "text": "Heute ist nicht Montag. Heute ist Dienstag.",
+   "task": "Verbinde die Sätze mit «sondern».",
+   "answers": ["Heute ist nicht Montag, sondern Dienstag."]
+  },
+  {
+   "type": "transform",
+   "text": "Ich wasche ab. Du trocknest ab.",
+   "task": "Verbinde die Sätze mit «und».",
+   "answers": ["Ich wasche ab und du trocknest ab."]
+  },
+  {
+   "type": "translate",
+   "en": "I am staying at home because I am ill. (denn)",
+   "answers": ["Ich bleibe zu Hause, denn ich bin krank.", "Ich bleibe zuhause, denn ich bin krank.", "Ich bleibe daheim, denn ich bin krank."]
+  },
+  {
+   "type": "translate",
+   "en": "The house is old but beautiful.",
+   "answers": ["Das Haus ist alt, aber schön."]
+  },
+  {
+   "type": "translate",
+   "en": "He does not drink coffee, but tea.",
+   "answers": ["Er trinkt keinen Kaffee, sondern Tee.", "Er trinkt nicht Kaffee, sondern Tee."]
+  }
+ ]
+}

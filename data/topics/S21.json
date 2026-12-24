@@ -1,0 +1,178 @@
+{
+ "id": "S21",
+ "part": "syntax",
+ "block": "Nebensätze",
+ "title": "Zeit im Nebensatz: als, wenn, während, bis, seit",
+ "level": "B1",
+ "rule": "«Als» benutzt man für ein einmaliges Ereignis oder einen Zeitraum in der Vergangenheit. «Wenn» steht für die Gegenwart, die Zukunft und für alles, was sich wiederholt. «Während» verbindet zwei Dinge zur gleichen Zeit. «Bis» nennt das Ende, «seit» oder «seitdem» den Anfang eines Zeitraums.",
+ "table": {
+  "head": ["Konnektor", "Beispiel"],
+  "rows": [
+   ["als", "Als ich klein war, wohnten wir in Lugano."],
+   ["wenn", "(Immer) wenn es schneite, blieben wir zu Hause."],
+   ["während", "Während ich koche, deckt er den Tisch."],
+   ["bis", "Warte hier, bis ich zurückkomme!"],
+   ["seit", "Seit er in Bern lebt, spricht er besser Deutsch."]
+  ]
+ },
+ "examples": ["Wenn du ankommst, ruf mich bitte an.", "Als das Telefon klingelte, schlief ich noch.", "Es dauert lange, bis der Kuchen fertig ist."],
+ "achtung": [
+  {
+   "wrong": "Wenn ich zehn war, bekam ich einen Hund.",
+   "right": "Als ich zehn war, bekam ich einen Hund.",
+   "note": "Das war nur einmal in der Vergangenheit. Man braucht «als»."
+  },
+  {
+   "wrong": "Immer als er kam, brachte er Blumen mit.",
+   "right": "Immer wenn er kam, brachte er Blumen mit.",
+   "note": "Bei Wiederholung steht «wenn»."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Als ich gestern aufwachte, regnete es.", "Wenn ich gestern aufwachte, regnete es.", "Gestern regnete es, als ich aufwachte."],
+   "wrong": 1,
+   "correction": "Als ich gestern aufwachte, regnete es.",
+   "note": "Ein Mal in der Vergangenheit: «als»."
+  },
+  {
+   "type": "wrong",
+   "options": ["Ich warte, bis du fertig bist.", "Ich warte, seit du fertig bist.", "Bis du fertig bist, warte ich."],
+   "wrong": 1,
+   "correction": "Ich warte, bis du fertig bist.",
+   "note": "«Bis» nennt das Ende der Zeit."
+  },
+  {
+   "type": "wrong",
+   "options": ["Seit sie Sport macht, geht es ihr besser.", "Seitdem sie Sport macht, geht es ihr besser.", "Bis sie Sport macht, geht es ihr besser."],
+   "wrong": 2,
+   "correction": "Seit sie Sport macht, geht es ihr besser.",
+   "note": "Der Anfang liegt in der Vergangenheit und es gilt noch jetzt: «seit»."
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Als ich das Licht ausmachte,", "hörte ich ein Geräusch."],
+    ["Wenn ich groß bin,", "werde ich Pilotin."],
+    ["Seit wir ein Kind haben,", "schlafen wir weniger."],
+    ["Bis der Bus kommt,", "lese ich noch ein bisschen."]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "als",
+     "items": ["… sie 2010 heiratete", "… der Krieg begann", "… er zum ersten Mal flog"]
+    },
+    {
+     "name": "wenn",
+     "items": ["… ich morgen Zeit habe", "… im Sommer die Sonne scheint", "… wir uns jedes Jahr trafen"]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "___ meine Großmutter jung war, gab es kein Internet.",
+   "answers": [
+    ["Als"]
+   ],
+   "options": ["Wenn", "Als", "Wann"]
+  },
+  {
+   "type": "gap",
+   "text": "Jedes Mal, ___ ich ihn sehe, lacht er.",
+   "answers": [
+    ["wenn"]
+   ],
+   "options": ["als", "wann", "wenn"]
+  },
+  {
+   "type": "gap",
+   "text": "___ ich dusche, höre ich Radio.",
+   "answers": [
+    ["Während"]
+   ],
+   "options": ["Bis", "Während", "Seit"]
+  },
+  {
+   "type": "gap",
+   "text": "Bleib im Bett, ___ du wieder gesund bist!",
+   "answers": [
+    ["bis"]
+   ],
+   "options": ["bis", "seit", "während"]
+  },
+  {
+   "type": "gap",
+   "text": "___ er nicht mehr raucht, schmeckt ihm das Essen besser.",
+   "answers": [
+    ["Seit", "Seitdem"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Als wir ___, schien die Sonne.",
+   "verb": "ankommen",
+   "tense": "Präteritum",
+   "answers": [
+    ["ankamen"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Während sie ___, spielte das Kind im Garten.",
+   "verb": "schlafen",
+   "tense": "Präteritum",
+   "answers": [
+    ["schlief"]
+   ]
+  },
+  {
+   "type": "blocks",
+   "words": ["ich", "nach Hause", "Als", "das Licht", "kam,", "brannte"],
+   "end": ".",
+   "answers": ["Als ich nach Hause kam, brannte das Licht."]
+  },
+  {
+   "type": "blocks",
+   "words": ["Wenn", "Zeit hast,", "ins Kino", "du", "gehen", "wir"],
+   "end": ".",
+   "answers": ["Wenn du Zeit hast, gehen wir ins Kino."]
+  },
+  {
+   "type": "blocks",
+   "words": ["bis", "warten", "Wir", "der Regen", "aufhört"],
+   "end": ".",
+   "answers": ["Wir warten, bis der Regen aufhört."]
+  },
+  {
+   "type": "transform",
+   "text": "Bei meiner Ankunft war niemand da.",
+   "task": "Schreib einen Nebensatz mit «als» und «ankommen».",
+   "answers": ["Als ich ankam, war niemand da.", "Niemand war da, als ich ankam.", "Es war niemand da, als ich ankam."]
+  },
+  {
+   "type": "transform",
+   "text": "Ich koche. Gleichzeitig hört sie Musik.",
+   "task": "Verbinde die Sätze mit «während».",
+   "answers": ["Während ich koche, hört sie Musik.", "Sie hört Musik, während ich koche.", "Ich koche, während sie Musik hört."]
+  },
+  {
+   "type": "translate",
+   "en": "When I was a child, I lived in Spain.",
+   "answers": ["Als ich ein Kind war, wohnte ich in Spanien.", "Als ich ein Kind war, lebte ich in Spanien.", "Als ich Kind war, wohnte ich in Spanien.", "Als ich Kind war, lebte ich in Spanien.", "Als ich ein Kind war, habe ich in Spanien gewohnt.", "Als ich ein Kind war, habe ich in Spanien gelebt.", "Als ich Kind war, habe ich in Spanien gewohnt.", "Als ich Kind war, habe ich in Spanien gelebt."]
+  },
+  {
+   "type": "translate",
+   "en": "When it rains, I take the bus.",
+   "answers": ["Wenn es regnet, nehme ich den Bus.", "Ich nehme den Bus, wenn es regnet."]
+  },
+  {
+   "type": "translate",
+   "en": "Wait here until I come!",
+   "answers": ["Warte hier, bis ich komme!", "Wartet hier, bis ich komme!", "Warten Sie hier, bis ich komme!"]
+  }
+ ]
+}

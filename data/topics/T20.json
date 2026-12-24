@@ -1,0 +1,96 @@
+{
+ "id": "T20",
+ "part": "theory",
+ "block": "Artikel, Pronomen und Fälle",
+ "title": "dieser, derselbe, derjenige",
+ "level": "B1",
+ "rule": "«Dieser» zeigt auf etwas Bestimmtes und hat die Endungen von «der». Bei «derselbe» und «derjenige» ändern sich beide Teile: Der erste Teil ist wie der Artikel, der zweite wie ein Adjektiv. «Derselbe» meint eine einzige Person oder Sache, «der gleiche» meint oft zwei Dinge, die gleich aussehen. Nach «derjenige» folgt fast immer ein Relativsatz.",
+ "table": {
+  "head": ["Fall", "dieser", "derselbe"],
+  "rows": [
+   ["Nominativ", "dieser, diese, dieses", "derselbe, dieselbe, dasselbe"],
+   ["Akkusativ", "diesen, diese, dieses", "denselben, dieselbe, dasselbe"],
+   ["Dativ", "diesem, dieser, diesem", "demselben, derselben, demselben"],
+   ["Plural", "diese, Dativ: diesen", "dieselben, Dativ: denselben"]
+  ]
+ },
+ "examples": ["Diese Schuhe sind bequem.", "Wir wohnen in demselben Haus.", "Diejenigen, die fertig sind, dürfen gehen."],
+ "achtung": [
+  {
+   "wrong": "der selbe Mann",
+   "right": "derselbe Mann",
+   "note": "«Derselbe» schreibt man in einem Wort."
+  },
+  {
+   "wrong": "Ich kenne dieser Mann.",
+   "right": "Ich kenne diesen Mann.",
+   "note": "«Dieser» hat im Akkusativ maskulin die Endung -en, wie «den»."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "gap",
+   "text": "___ Bild gefällt mir besser als das andere.",
+   "answers": [
+    ["Dieses"]
+   ],
+   "options": ["Dieser", "Diese", "Dieses"]
+  },
+  {
+   "type": "gap",
+   "text": "Mit ___ Zug bin ich noch nie gefahren.",
+   "answers": [
+    ["diesem"]
+   ],
+   "options": ["diesem", "diesen", "dieser"]
+  },
+  {
+   "type": "gap",
+   "text": "Er trägt seit drei Tagen ___ Hemd! Er wechselt es nie.",
+   "answers": [
+    ["dasselbe"]
+   ],
+   "options": ["derselbe", "dasselbe", "denselben"]
+  },
+  {
+   "type": "gap",
+   "text": "Wir haben ___ Lehrerin wie ihr: Frau Huber.",
+   "answers": [
+    ["dieselbe"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "___, der das getan hat, soll sich melden.",
+   "answers": [
+    ["Derjenige"]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "eine einzige Sache",
+     "items": ["Wir sitzen im selben Zug.", "Wir haben dieselbe Mutter."]
+    },
+    {
+     "name": "zwei gleiche Sachen",
+     "items": ["Unsere Handys sind gleich.", "Lea und Tim tragen heute die gleiche Mütze."]
+    }
+   ]
+  },
+  {
+   "type": "transform",
+   "text": "Dieser Mantel ist teuer.",
+   "task": "Beginne mit «Ich kaufe».",
+   "answers": ["Ich kaufe diesen Mantel.", "Ich kaufe diesen teuren Mantel."]
+  },
+  {
+   "type": "wrong",
+   "options": ["am selben Tag", "an demselben Tag", "am demselben Tag"],
+   "wrong": 2,
+   "correction": "an demselben Tag",
+   "note": "Man sagt «am selben» oder «an demselben»."
+  }
+ ]
+}

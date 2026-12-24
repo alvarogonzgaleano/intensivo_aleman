@@ -219,8 +219,8 @@ a.primary { display: inline-grid; place-items: center; text-decoration: none; }
 .sentence { font-size: 23px; line-height: 1.75; }
 .hint { color: var(--muted); }
 .exercise .hint { margin-top: 6px; }
-input.gap:not([type=checkbox]) { display: inline-block; width: 8em; height: 44px; font-size: 20px; }
-.slot { display: inline-block; min-width: 3em; padding: 0 8px; border-bottom: 2px solid var(--muted); text-align: center; font-weight: 650; }
+input.gap:not([type=checkbox]) { display: inline-block; width: 8em; height: 44px; margin: 0 5px; font-size: 20px; }
+.slot { display: inline-block; margin: 0 4px; min-width: 3em; padding: 0 8px; border-bottom: 2px solid var(--muted); text-align: center; font-weight: 650; }
 .slot.correct, .typed.correct, .segment .correct { background: var(--ok-bg); border-color: var(--ok); color: var(--ok); }
 .slot.wrong, .typed.wrong, .segment .wrong { background: var(--bad-bg); border-color: var(--bad); color: var(--bad); }
 .typed { padding: 10px 14px; border-radius: 10px; border: 1.5px solid; font-size: 19px; }
@@ -228,7 +228,7 @@ input.gap:not([type=checkbox]) { display: inline-block; width: 8em; height: 44px
   border-bottom: 2px solid var(--line); }
 .tiles { display: flex; flex-wrap: wrap; gap: 8px; min-height: 48px; }
 .tile { min-height: 48px; padding: 8px 14px; border-radius: 10px; border: 1.5px solid var(--line); background: var(--card); }
-.tile.slot { min-width: 7em; font-weight: inherit; } .tile.empty { border-style: dashed; background: none; }
+.tile.slot { min-width: 7em; font-weight: inherit; } .tile.blank { border-style: dashed; border-color: var(--muted); background: none; opacity: 1; }
 .pairs li, .groups li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 16px;
   padding: 8px 0; border-top: 1px solid var(--line); }
 .pairs b { margin-left: 10px; }

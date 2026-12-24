@@ -1,0 +1,116 @@
+{
+ "id": "T33",
+ "part": "theory",
+ "block": "Verben im Gebrauch",
+ "title": "Perfekt oder Präteritum?",
+ "level": "A2",
+ "rule": "Beide Zeiten erzählen von der Vergangenheit und bedeuten fast das Gleiche. Im Gespräch und in privaten Nachrichten benutzt man meistens das Perfekt. In Romanen, Berichten und Nachrichten steht das Präteritum. Aber «haben», «sein», «es gibt» und die Modalverben stehen auch im Gespräch oft im Präteritum. In der Schweiz und in Süddeutschland benutzt man das Perfekt besonders oft.",
+ "table": {
+  "head": ["Situation", "Zeit", "Beispiel"],
+  "rows": [
+   ["Gespräch", "Perfekt", "Ich habe gestern gekocht."],
+   ["Gespräch mit haben, sein", "Präteritum", "Ich war gestern müde."],
+   ["Gespräch mit Modalverb", "Präteritum", "Ich musste arbeiten."],
+   ["Roman, Märchen", "Präteritum", "Der König ging in den Wald."]
+  ]
+ },
+ "examples": ["Was hast du am Wochenende gemacht? – Ich war in Luzern.", "Es war einmal ein Mädchen, das lebte im Wald.", "Wir wollten kommen, aber wir hatten keine Zeit."],
+ "achtung": [
+  {
+   "wrong": "Ich habe gestern müde gewesen.",
+   "right": "Ich war gestern müde.",
+   "note": "«Sein» bildet das Perfekt mit «sein», und meistens sagt man «war»."
+  },
+  {
+   "wrong": "Ich bin gestern gearbeitet.",
+   "right": "Ich habe gestern gearbeitet.",
+   "note": "«Sein» steht im Perfekt nur bei Bewegung zu einem Ziel, bei einer Veränderung und bei sein und bleiben."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "Perfekt mit «haben»",
+     "items": ["schlafen", "essen", "arbeiten"]
+    },
+    {
+     "name": "Perfekt mit «sein»",
+     "items": ["fahren", "aufwachen", "bleiben"]
+    }
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Wir ___ gestern ins Kino ___.",
+   "verb": "gehen",
+   "tense": "Perfekt",
+   "answers": [
+    ["sind"],
+    ["gegangen"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Was ___ du zum Frühstück ___?",
+   "verb": "essen",
+   "tense": "Perfekt",
+   "answers": [
+    ["hast"],
+    ["gegessen"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Gestern ___ ich keinen Hunger.",
+   "verb": "haben",
+   "tense": "Präteritum",
+   "answers": [
+    ["hatte"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Als Kind ___ ich nie früh ins Bett gehen.",
+   "verb": "wollen",
+   "tense": "Präteritum",
+   "answers": [
+    ["wollte"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Der Prinz ___ auf sein Pferd und ritt davon.",
+   "verb": "steigen",
+   "tense": "Präteritum",
+   "answers": [
+    ["stieg"]
+   ]
+  },
+  {
+   "type": "transform",
+   "text": "Ich lese das Buch.",
+   "task": "Schreib den Satz im Perfekt.",
+   "answers": ["Ich habe das Buch gelesen."]
+  },
+  {
+   "type": "transform",
+   "text": "Wir sind müde.",
+   "task": "Schreib den Satz im Präteritum.",
+   "answers": ["Wir waren müde."]
+  },
+  {
+   "type": "wrong",
+   "options": ["Ich bin zu Hause geblieben.", "Ich habe zu Hause geblieben.", "Ich war zu Hause."],
+   "wrong": 1,
+   "correction": "Ich bin zu Hause geblieben.",
+   "note": "«Bleiben» bildet das Perfekt mit «sein»."
+  },
+  {
+   "type": "translate",
+   "en": "Yesterday I was at the doctor.",
+   "answers": ["Gestern war ich beim Arzt.", "Ich war gestern beim Arzt.", "Gestern war ich bei der Ärztin.", "Ich war gestern bei der Ärztin."]
+  }
+ ]
+}

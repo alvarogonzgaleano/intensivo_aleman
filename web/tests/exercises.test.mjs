@@ -28,11 +28,14 @@ test('todas las soluciones de todos los temas se dan por buenas', () => {
   }
 });
 
-test('la frase escrita admite ss, minúsculas y falta de puntuación, pero no una umlaut olvidada', () => {
+test('la frase escrita admite ss y falta de puntuación, pero no una umlaut ni una mayúscula olvidada', () => {
   const answers = ['Morgen gehe ich zu Fuß nach Zürich.'];
-  assert.deepEqual(ex.checkSentence('morgen gehe ich zu Fuss nach Zürich', answers),
+  assert.deepEqual(ex.checkSentence('Morgen gehe ich zu Fuss nach Zürich', answers),
     { correct: true, solution: answers[0], spelling: false });
-  assert.equal(ex.checkSentence('Morgen gehe ich zu fuss nach zürich.', answers).spelling, true);
+  for (const s of ['Morgen gehe ich zu fuss nach Zürich.', 'morgen gehe ich zu Fuss nach Zürich.']) {
+    assert.deepEqual(ex.checkSentence(s, answers), { correct: false, solution: answers[0], spelling: true });
+  }
+  assert.equal(ex.checkSentence('Das schlafende Kind', ['das schlafende Kind']).correct, true);
   assert.equal(ex.checkSentence('Morgen gehe ich zu Fuß nach Zurich.', answers).correct, false);
   assert.equal(ex.checkSentence('Morgen ich gehe zu Fuß nach Zürich.', answers).correct, false);
 });
@@ -47,6 +50,13 @@ test('huecos: cada uno se corrige aparte', () => {
   assert.deepEqual(ex.check(e, ['haben', 'geesst']), {
     correct: false, solution: 'Gestern haben wir Pizza gegessen.', spelling: false, marks: [true, false],
   });
+});
+
+test('huecos: una mayúscula mal puesta es un fallo y se avisa', () => {
+  const e = { type: 'gap', text: 'Ich kaufe ein ___.', answers: [['Brot']] };
+  const r = ex.check(e, ['brot']);
+  assert.deepEqual([r.correct, r.spelling, r.solution], [false, true, 'Ich kaufe ein Brot.']);
+  assert.equal(ex.check(e, ['Brot']).correct, true);
 });
 
 test('los ejercicios fallados vuelven al final y la nota cuenta la primera respuesta', () => {
@@ -80,4 +90,12 @@ test('se sugiere el primer tema sin superar por nivel', () => {
   ex.finishTopic(deck, 'S05', 100, 'pc');
   assert.equal(ex.suggested(topics, deck), null);
   assert.equal(ex.mixed(topics, deck, 4).length, 4);
+});
+
+test('los términos de gramática y sus formas llevan a una palabra que existe', () => {
+  const read = (f) => JSON.parse(readFileSync(new URL(`../../data/${f}`, import.meta.url)));
+  const grammar = read('grammar.json');
+  const ids = new Set([...read('words.json').words, ...grammar.words].map((w) => w.id));
+  assert.equal(new Set(grammar.words.map((w) => w.id)).size, grammar.words.length);
+  for (const [form, id] of Object.entries(grammar.forms)) assert.ok(ids.has(id), `${form} → ${id}`);
 });

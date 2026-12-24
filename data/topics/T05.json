@@ -1,0 +1,107 @@
+{
+ "id": "T05",
+ "part": "theory",
+ "block": "Der Plural",
+ "title": "Plural auf -(e)n und -e",
+ "level": "A1",
+ "rule": "Die meisten femininen Nomen haben im Plural -en oder -n: die Frau, die Frauen. Nomen auf -in bekommen -nen: die Lehrerin, die Lehrerinnen. Viele maskuline und einige neutrale Nomen haben -e: der Tisch, die Tische. Einsilbige Nomen bekommen dabei oft einen Umlaut: der Stuhl, die Stühle. Der Artikel ist im Plural immer «die».",
+ "table": {
+  "head": ["Typ", "Singular", "Plural"],
+  "rows": [
+   ["-n", "die Lampe", "die Lampen"],
+   ["-en", "die Wohnung", "die Wohnungen"],
+   ["-nen", "die Freundin", "die Freundinnen"],
+   ["-e", "der Tag", "die Tage"],
+   ["Umlaut + -e", "die Hand", "die Hände"]
+  ]
+ },
+ "examples": ["Die Tische und Stühle stehen draußen.", "Zwei Wohnungen sind noch frei.", "Meine Freundinnen wohnen in drei Städten."],
+ "achtung": [
+  {
+   "wrong": "die Wohnunge",
+   "right": "die Wohnungen",
+   "note": "Nomen auf -ung haben immer -en."
+  },
+  {
+   "wrong": "die Lehrerinen",
+   "right": "die Lehrerinnen",
+   "note": "Nach -in schreibt man im Plural nn."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "-(e)n",
+     "items": ["Blume", "Zeitung", "Uhr", "Frau"]
+    },
+    {
+     "name": "-e",
+     "items": ["Tag", "Hund", "Brief", "Schuh"]
+    },
+    {
+     "name": "Umlaut + -e",
+     "items": ["Stuhl", "Hand", "Zug"]
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["die Stadt", "die Städte"],
+    ["der Baum", "die Bäume"],
+    ["die Nacht", "die Nächte"],
+    ["die Straße", "die Straßen"],
+    ["die Ärztin", "die Ärztinnen"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Ich habe zwei ___. (Schwester)",
+   "answers": [
+    ["Schwestern"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Am Bahnhof stehen drei ___. (Zug)",
+   "answers": [
+    ["Züge"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Wir brauchen noch vier ___. (Stuhl)",
+   "answers": [
+    ["Stühle"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Hier arbeiten nur ___. (Polizistin)",
+   "answers": [
+    ["Polizistinnen"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Der Kurs dauert zehn ___. (Tag)",
+   "answers": [
+    ["Tage"]
+   ]
+  },
+  {
+   "type": "wrong",
+   "options": ["zwei Hunde", "zwei Freunden sind da", "zwei Briefe"],
+   "wrong": 1,
+   "correction": "zwei Freunde sind da",
+   "note": "Der Plural von «Freund» ist «Freunde». Nur im Dativ steht -n."
+  },
+  {
+   "type": "translate",
+   "en": "The cities are beautiful.",
+   "answers": ["Die Städte sind schön.", "Die Städte sind wunderschön."]
+  }
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "id": "S34",
+ "part": "syntax",
+ "block": "Konjunktiv und gehobener Stil",
+ "title": "Wünsche und irreale Bedingungen",
+ "level": "B1",
+ "rule": "Mit dem Konjunktiv II spricht man über etwas, das nicht real ist. Bei haben, sein und den Modalverben benutzt man die eigene Form: hätte, wäre, könnte. Bei den meisten anderen Verben sagt man «würde» und Infinitiv. Für die Vergangenheit nimmt man «hätte» oder «wäre» und das Partizip II.",
+ "table": {
+  "head": ["Zeit", "Realität", "Irreal"],
+  "rows": [
+   ["Gegenwart", "Ich habe keine Zeit.", "Wenn ich Zeit hätte, würde ich kommen."],
+   ["Gegenwart", "Er ist nicht hier.", "Wenn er doch hier wäre!"],
+   ["Vergangenheit", "Ich habe es nicht gewusst.", "Wenn ich es gewusst hätte, wäre ich gekommen."]
+  ]
+ },
+ "examples": ["Wenn ich reich wäre, würde ich weniger arbeiten.", "Könnten Sie mir bitte helfen?", "Hätte ich doch einen Hund!", "An deiner Stelle würde ich nichts sagen."],
+ "achtung": [
+  {
+   "wrong": "Wenn ich würde Zeit haben, ich käme.",
+   "right": "Wenn ich Zeit hätte, würde ich kommen.",
+   "note": "Bei «haben» sagt man «hätte». Das Verb steht am Ende."
+  },
+  {
+   "wrong": "Wenn ich das gewusst habe, wäre ich gekommen.",
+   "right": "Wenn ich das gewusst hätte, wäre ich gekommen.",
+   "note": "Auch im Nebensatz steht der Konjunktiv II."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Wenn ich Geld hätte, kaufe ich ein Boot.", "Wenn ich Geld hätte, würde ich ein Boot kaufen.", "Hätte ich Geld, würde ich ein Boot kaufen."],
+   "wrong": 0,
+   "correction": "Wenn ich Geld hätte, würde ich ein Boot kaufen.",
+   "note": "In beiden Teilen steht der Konjunktiv II."
+  },
+  {
+   "type": "wrong",
+   "options": ["Wenn er doch käme!", "Käme er doch!", "Er doch käme!"],
+   "wrong": 2,
+   "correction": "Käme er doch!",
+   "note": "Ohne «wenn» steht das Verb am Anfang."
+  },
+  {
+   "type": "wrong",
+   "options": ["Ich wäre gern mitgekommen.", "Ich hätte gern mitgekommen.", "Ich wäre gern dabei gewesen."],
+   "wrong": 1,
+   "correction": "Ich wäre gern mitgekommen.",
+   "note": "«Kommen» bildet die Vergangenheit mit «sein»."
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Wenn ich fliegen könnte,", "würde ich über die Alpen fliegen."],
+    ["Wenn du mich gefragt hättest,", "hätte ich dir geholfen."],
+    ["Wenn es nicht so kalt wäre,", "würden wir draußen essen."],
+    ["An seiner Stelle", "wäre ich vorsichtiger."]
+   ]
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "Gegenwart",
+     "items": ["Ich würde gern reisen.", "Wenn sie Zeit hätte, …", "Er wäre jetzt gern hier."]
+    },
+    {
+     "name": "Vergangenheit",
+     "items": ["Ich wäre gern gereist.", "Wenn sie Zeit gehabt hätte, …", "Er hätte dir geholfen."]
+    }
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Wenn ich du ___, würde ich zum Arzt gehen.",
+   "answers": [
+    ["wäre"]
+   ],
+   "options": ["bin", "wäre", "würde"]
+  },
+  {
+   "type": "gap",
+   "text": "___ ich doch mehr Zeit!",
+   "answers": [
+    ["Hätte"]
+   ],
+   "options": ["Habe", "Würde", "Hätte"]
+  },
+  {
+   "type": "gap",
+   "text": "Was ___ du mit einer Million Franken machen?",
+   "answers": [
+    ["würdest"]
+   ],
+   "options": ["würdest", "hättest", "wirst"]
+  },
+  {
+   "type": "gap",
+   "text": "___ Sie mir bitte das Salz geben?",
+   "answers": [
+    ["Könnten", "Würden"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Wenn wir früher losgefahren ___, hätten wir den Zug erreicht.",
+   "answers": [
+    ["wären"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Wenn das Wetter schöner ___, gingen wir wandern.",
+   "verb": "sein",
+   "tense": "Konjunktiv II",
+   "answers": [
+    ["wäre"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Wir ___ dich besucht, aber wir hatten keine Zeit.",
+   "verb": "haben",
+   "tense": "Konjunktiv II",
+   "answers": [
+    ["hätten"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Du ___ mehr Wasser trinken.",
+   "verb": "sollen",
+   "tense": "Konjunktiv II",
+   "answers": [
+    ["solltest"]
+   ]
+  },
+  {
+   "type": "order",
+   "words": ["ich", "reisen", "Wenn", "viel", "Geld", "ich", "würde", "hätte,"],
+   "end": ".",
+   "answers": ["Wenn ich Geld hätte, würde ich viel reisen.", "Wenn ich viel Geld hätte, würde ich reisen."]
+  },
+  {
+   "type": "order",
+   "words": ["doch", "Wenn", "wärst", "du", "hier"],
+   "end": "!",
+   "answers": ["Wenn du doch hier wärst!"]
+  },
+  {
+   "type": "order",
+   "words": ["gern", "ich", "hätte", "Kaffee", "einen"],
+   "end": ".",
+   "answers": ["Ich hätte gern einen Kaffee.", "Einen Kaffee hätte ich gern.", "Gern hätte ich einen Kaffee."]
+  },
+  {
+   "type": "transform",
+   "text": "Ich habe kein Auto. Ich fahre nicht ans Meer.",
+   "task": "Schreib eine irreale Bedingung mit «wenn».",
+   "answers": ["Wenn ich ein Auto hätte, würde ich ans Meer fahren.", "Ich würde ans Meer fahren, wenn ich ein Auto hätte.", "Wenn ich ein Auto hätte, führe ich ans Meer."]
+  },
+  {
+   "type": "transform",
+   "text": "Leider ist er nicht hier.",
+   "task": "Schreib einen Wunsch mit «Wenn … doch».",
+   "answers": ["Wenn er doch hier wäre!"]
+  },
+  {
+   "type": "transform",
+   "text": "Ich war krank. Ich bin nicht gekommen.",
+   "task": "Schreib eine irreale Bedingung mit «wenn … nicht».",
+   "answers": ["Wenn ich nicht krank gewesen wäre, wäre ich gekommen.", "Ich wäre gekommen, wenn ich nicht krank gewesen wäre."]
+  },
+  {
+   "type": "translate",
+   "en": "If I had time, I would help you.",
+   "answers": ["Wenn ich Zeit hätte, würde ich dir helfen.", "Wenn ich Zeit hätte, würde ich euch helfen.", "Wenn ich Zeit hätte, würde ich Ihnen helfen.", "Ich würde dir helfen, wenn ich Zeit hätte.", "Ich würde euch helfen, wenn ich Zeit hätte.", "Ich würde Ihnen helfen, wenn ich Zeit hätte."]
+  },
+  {
+   "type": "translate",
+   "en": "I would like to live in Switzerland.",
+   "answers": ["Ich würde gern in der Schweiz leben.", "Ich würde gern in der Schweiz wohnen.", "Ich würde gerne in der Schweiz leben.", "Ich würde gerne in der Schweiz wohnen.", "Ich möchte in der Schweiz leben.", "Ich möchte in der Schweiz wohnen.", "Ich möchte gern in der Schweiz leben.", "Ich möchte gern in der Schweiz wohnen."]
+  },
+  {
+   "type": "translate",
+   "en": "If only I had asked!",
+   "answers": ["Wenn ich doch gefragt hätte!", "Wenn ich nur gefragt hätte!", "Wenn ich doch nur gefragt hätte!", "Hätte ich doch gefragt!", "Hätte ich nur gefragt!", "Hätte ich doch nur gefragt!"]
+  }
+ ]
+}

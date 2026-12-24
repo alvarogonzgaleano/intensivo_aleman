@@ -1,0 +1,176 @@
+{
+ "id": "S18",
+ "part": "syntax",
+ "block": "Nebensätze",
+ "title": "Der dass-Satz",
+ "level": "A2",
+ "rule": "Ein Nebensatz mit «dass» steht oft nach Verben wie sagen, glauben, denken, wissen, hoffen und nach Ausdrücken wie «Es ist schön, …». Im Nebensatz steht das konjugierte Verb am Ende. Vor «dass» steht ein Komma. Steht der Nebensatz vorne, beginnt der Hauptsatz mit dem Verb.",
+ "table": {
+  "head": ["Hauptsatz", "dass", "Subjekt", "Mitte", "Verb"],
+  "rows": [
+   ["Ich glaube,", "dass", "er", "heute", "kommt."],
+   ["Sie sagt,", "dass", "sie", "keine Zeit", "hat."],
+   ["Es ist schön,", "dass", "du", "mich", "besuchen kannst."]
+  ]
+ },
+ "examples": ["Ich hoffe, dass du bald gesund wirst.", "Er weiß, dass der Laden um acht schließt.", "Dass du hier bist, freut mich sehr."],
+ "achtung": [
+  {
+   "wrong": "Ich glaube, dass er kommt heute.",
+   "right": "Ich glaube, dass er heute kommt.",
+   "note": "Das Verb steht ganz am Ende."
+  },
+  {
+   "wrong": "Er sagt, das er müde ist.",
+   "right": "Er sagt, dass er müde ist.",
+   "note": "Der Konnektor heißt «dass» mit ss."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Ich denke, dass du recht hast.", "Ich denke, dass du hast recht.", "Ich denke, du hast recht."],
+   "wrong": 1,
+   "correction": "Ich denke, dass du recht hast.",
+   "note": "Nach «dass» steht das Verb am Ende."
+  },
+  {
+   "type": "wrong",
+   "options": ["Sie sagt, dass sie mitkommt.", "Sie sagt, dass kommt sie mit.", "Sie sagt, sie kommt mit."],
+   "wrong": 1,
+   "correction": "Sie sagt, dass sie mitkommt.",
+   "note": "Ein trennbares Verb steht am Ende in einem Wort."
+  },
+  {
+   "type": "wrong",
+   "options": ["Dass er lügt, ich weiß.", "Dass er lügt, weiß ich.", "Ich weiß, dass er lügt."],
+   "wrong": 0,
+   "correction": "Dass er lügt, weiß ich.",
+   "note": "Nach dem Nebensatz beginnt der Hauptsatz mit dem Verb."
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Es tut mir leid,", "dass ich zu spät komme."],
+    ["Der Arzt sagt,", "dass ich mehr schlafen soll."],
+    ["Ich hoffe,", "dass die Sonne morgen scheint."],
+    ["Schade,", "dass du schon gehen musst."]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Ich weiß, dass er in Zug ___.",
+   "answers": [
+    ["wohnt"]
+   ],
+   "options": ["wohnt", "wohnen", "gewohnt"]
+  },
+  {
+   "type": "gap",
+   "text": "Glaubst du, dass wir den Zug noch ___?",
+   "answers": [
+    ["erreichen"]
+   ],
+   "options": ["erreicht haben", "erreichen", "erreicht"]
+  },
+  {
+   "type": "gap",
+   "text": "Es ist wichtig, ___ du pünktlich bist.",
+   "answers": [
+    ["dass"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Ich hoffe, dass du mich bald ___.",
+   "verb": "anrufen",
+   "tense": "Präsens",
+   "answers": [
+    ["anrufst"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Er sagt, dass er gestern viel ___ ___.",
+   "verb": "arbeiten",
+   "tense": "Perfekt",
+   "answers": [
+    ["gearbeitet"],
+    ["hat"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Wir glauben, dass Anna schon nach Hause ___ ___.",
+   "verb": "gehen",
+   "tense": "Perfekt",
+   "answers": [
+    ["gegangen"],
+    ["ist"]
+   ]
+  },
+  {
+   "type": "blocks",
+   "words": ["dass", "glaube,", "krank", "er", "Ich", "ist"],
+   "end": ".",
+   "answers": ["Ich glaube, dass er krank ist."]
+  },
+  {
+   "type": "blocks",
+   "words": ["dass", "teurer wird", "Es ist möglich,", "alles"],
+   "end": ".",
+   "answers": ["Es ist möglich, dass alles teurer wird."]
+  },
+  {
+   "type": "blocks",
+   "words": ["dass", "hat", "Sie", "einen Hund", "sie", "erzählt,"],
+   "end": ".",
+   "answers": ["Sie erzählt, dass sie einen Hund hat."]
+  },
+  {
+   "type": "blocks",
+   "words": ["gefunden hat", "Ich", "dass", "er", "freue mich,", "Arbeit"],
+   "end": ".",
+   "answers": ["Ich freue mich, dass er Arbeit gefunden hat."]
+  },
+  {
+   "type": "transform",
+   "text": "Der Film ist gut.",
+   "task": "Beginne mit «Ich finde, dass …».",
+   "answers": ["Ich finde, dass der Film gut ist."]
+  },
+  {
+   "type": "transform",
+   "text": "Du musst mehr trinken.",
+   "task": "Beginne mit «Der Arzt sagt, dass …».",
+   "answers": ["Der Arzt sagt, dass du mehr trinken musst."]
+  },
+  {
+   "type": "transform",
+   "text": "Es regnet morgen.",
+   "task": "Beginne mit «Ich glaube, dass …».",
+   "answers": ["Ich glaube, dass es morgen regnet."]
+  },
+  {
+   "type": "transform",
+   "text": "Ich weiß, dass du mich liebst.",
+   "task": "Beginne mit dem Nebensatz.",
+   "answers": ["Dass du mich liebst, weiß ich."]
+  },
+  {
+   "type": "translate",
+   "en": "I think that he is right. (glauben)",
+   "answers": ["Ich glaube, dass er recht hat.", "Ich glaube, dass er Recht hat."]
+  },
+  {
+   "type": "translate",
+   "en": "She says that she has no time.",
+   "answers": ["Sie sagt, dass sie keine Zeit hat."]
+  },
+  {
+   "type": "translate",
+   "en": "I hope that you can come.",
+   "answers": ["Ich hoffe, dass du kommen kannst.", "Ich hoffe, dass ihr kommen könnt.", "Ich hoffe, dass Sie kommen können."]
+  }
+ ]
+}

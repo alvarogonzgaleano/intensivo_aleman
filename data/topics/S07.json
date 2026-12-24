@@ -1,0 +1,192 @@
+{
+ "id": "S07",
+ "part": "syntax",
+ "block": "Das Verb und seine Ergänzungen",
+ "title": "Verben mit Dativ",
+ "level": "A2",
+ "rule": "Einige Verben haben neben dem Subjekt nur eine Person im Dativ: helfen, danken, antworten, gefallen, gehören, passen, schmecken, folgen, glauben, fehlen, wehtun, zuhören. Diese Verben muss man mit dem Dativ lernen. Bei «gefallen», «gehören», «passen», «schmecken» und «fehlen» ist meistens eine Sache das Subjekt.",
+ "table": {
+  "head": ["Nominativ", "Verb", "Dativ"],
+  "rows": [
+   ["Ich", "helfe", "meinem Bruder."],
+   ["Das Haus", "gehört", "meiner Tante."],
+   ["Die Schuhe", "passen", "dem Kind nicht."],
+   ["Die Suppe", "schmeckt", "den Gästen."]
+  ]
+ },
+ "examples": ["Kannst du mir bitte helfen?", "Wir danken Ihnen für die Einladung.", "Dieses Bild gefällt mir sehr.", "Hört ihr der Lehrerin zu?"],
+ "achtung": [
+  {
+   "wrong": "Ich helfe dich.",
+   "right": "Ich helfe dir.",
+   "note": "«Helfen» hat immer den Dativ."
+  },
+  {
+   "wrong": "Ich gefalle das Bild.",
+   "right": "Das Bild gefällt mir.",
+   "note": "Das Bild ist das Subjekt. Die Person steht im Dativ."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Ich danke dich.", "Ich danke dir.", "Danke dir!"],
+   "wrong": 0,
+   "correction": "Ich danke dir.",
+   "note": "«Danken» hat den Dativ."
+  },
+  {
+   "type": "wrong",
+   "options": ["Die Jacke gehört mir.", "Das ist meine Jacke.", "Die Jacke gehört mich."],
+   "wrong": 2,
+   "correction": "Die Jacke gehört mir.",
+   "note": "«Gehören» hat den Dativ."
+  },
+  {
+   "type": "wrong",
+   "options": ["Der Film gefällt ihm.", "Er gefällt den Film.", "Er mag den Film."],
+   "wrong": 1,
+   "correction": "Der Film gefällt ihm.",
+   "note": "Die Sache ist das Subjekt, die Person steht im Dativ."
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "mit Dativ",
+     "items": ["helfen", "danken", "gehören", "antworten"]
+    },
+    {
+     "name": "mit Akkusativ",
+     "items": ["sehen", "kaufen", "fragen", "besuchen"]
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Der Kopf tut", "mir weh."],
+    ["Das Kleid passt", "dir sehr gut."],
+    ["Der Hund folgt", "seinem Herrn."],
+    ["Der Schlüssel gehört", "dem Nachbarn."]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Die Pizza schmeckt ___ gut.",
+   "answers": [
+    ["ihm"]
+   ],
+   "options": ["er", "ihn", "ihm"]
+  },
+  {
+   "type": "gap",
+   "text": "Antworte ___ bitte!",
+   "answers": [
+    ["mir"]
+   ],
+   "options": ["mir", "mich", "ich"]
+  },
+  {
+   "type": "gap",
+   "text": "Das Velo gehört ___ Frau dort.",
+   "answers": [
+    ["der"]
+   ],
+   "options": ["die", "der", "den"]
+  },
+  {
+   "type": "gap",
+   "text": "Wir helfen ___ Kindern bei den Hausaufgaben.",
+   "answers": [
+    ["den"]
+   ],
+   "options": ["die", "der", "den"]
+  },
+  {
+   "type": "gap",
+   "text": "Glaubst du ___ nicht? Ich sage die Wahrheit.",
+   "answers": [
+    ["mir"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Die Schuhe ___ mir leider nicht.",
+   "verb": "passen",
+   "tense": "Präsens",
+   "answers": [
+    ["passen"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Wie ___ dir deine neue Wohnung?",
+   "verb": "gefallen",
+   "tense": "Präsens",
+   "answers": [
+    ["gefällt"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Warum ___ du deiner Mutter nicht?",
+   "verb": "helfen",
+   "tense": "Präsens",
+   "answers": [
+    ["hilfst"]
+   ]
+  },
+  {
+   "type": "order",
+   "words": ["die Suppe", "dir", "schmeckt"],
+   "end": "?",
+   "answers": ["Schmeckt dir die Suppe?", "Schmeckt die Suppe dir?"]
+  },
+  {
+   "type": "order",
+   "words": ["meinem Vater", "Das Auto", "gehört"],
+   "end": ".",
+   "answers": ["Das Auto gehört meinem Vater.", "Meinem Vater gehört das Auto."]
+  },
+  {
+   "type": "order",
+   "words": ["sehr", "uns", "gefällt", "Die Stadt"],
+   "end": ".",
+   "answers": ["Die Stadt gefällt uns sehr.", "Uns gefällt die Stadt sehr."]
+  },
+  {
+   "type": "transform",
+   "text": "Das ist mein Koffer.",
+   "task": "Schreib den Satz mit «gehören».",
+   "answers": ["Der Koffer gehört mir.", "Dieser Koffer gehört mir.", "Das gehört mir."]
+  },
+  {
+   "type": "transform",
+   "text": "Wir mögen das Restaurant.",
+   "task": "Schreib den Satz mit «gefallen».",
+   "answers": ["Das Restaurant gefällt uns.", "Uns gefällt das Restaurant."]
+  },
+  {
+   "type": "transform",
+   "text": "Ich helfe meiner Freundin.",
+   "task": "Ersetze «meiner Freundin» durch ein Pronomen.",
+   "answers": ["Ich helfe ihr."]
+  },
+  {
+   "type": "translate",
+   "en": "Can you help me?",
+   "answers": ["Kannst du mir bitte helfen?", "Kannst du mir helfen?", "Könnt ihr mir bitte helfen?", "Könnt ihr mir helfen?", "Können Sie mir bitte helfen?", "Können Sie mir helfen?"]
+  },
+  {
+   "type": "translate",
+   "en": "The book belongs to my sister.",
+   "answers": ["Das Buch gehört meiner Schwester.", "Meiner Schwester gehört das Buch."]
+  },
+  {
+   "type": "translate",
+   "en": "I like your apartment. (gefallen)",
+   "answers": ["Deine Wohnung gefällt mir.", "Eure Wohnung gefällt mir.", "Ihre Wohnung gefällt mir.", "Mir gefällt deine Wohnung.", "Mir gefällt eure Wohnung.", "Mir gefällt Ihre Wohnung."]
+  }
+ ]
+}
