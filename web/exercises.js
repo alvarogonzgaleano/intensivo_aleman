@@ -12,8 +12,11 @@ const clean = (s) => String(s).normalize('NFC').replace(/ß/g, 'ss').replace(/[�
   .replace(/[.,;:!?¡¿…«»"“”„()–]/g, ' ').replace(/\s+/g, ' ').trim();
 const fold = (s) => clean(s).toLocaleLowerCase('de');
 
-/** Palabras iguales salvo las mayúsculas. La primera no cuenta: la frase se puede empezar en minúscula. */
-const sameCase = (a, b) => clean(a).split(' ').slice(1).join(' ') === clean(b).split(' ').slice(1).join(' ');
+/** Mismas mayúsculas. Se admite empezar con mayúscula una solución que no es una frase entera. */
+const sameCase = (answer, given) => {
+  const [a, g] = [clean(answer), clean(given)];
+  return a === g || a === g.charAt(0).toLocaleLowerCase('de') + g.slice(1);
+};
 
 /** Solución más parecida a lo escrito, para enseñarla junto al error. */
 function closest(given, answers) {
@@ -22,12 +25,12 @@ function closest(given, answers) {
   return answers.reduce((best, a) => (score(a) > score(best) ? a : best));
 }
 
-/** {correct, solution, spelling}: `spelling` avisa de que la frase vale pero falla alguna mayúscula. */
+/** {correct, solution, spelling}: `spelling` avisa de que el único fallo son las mayúsculas. */
 export function checkSentence(given, answers) {
   const hits = answers.filter((a) => fold(a) === fold(given));
   if (!hits.length) return { correct: false, solution: closest(given, answers), spelling: false };
   const exact = hits.find((a) => sameCase(a, given));
-  return { correct: true, solution: exact || hits[0], spelling: !exact };
+  return { correct: Boolean(exact), solution: exact || hits[0], spelling: !exact };
 }
 
 /** Texto con los huecos rellenos por orden. */
@@ -46,22 +49,26 @@ export function check(ex, given) {
   switch (ex.type) {
     case 'order':
     case 'blocks': {
-      const r = checkSentence(given.join(' '), ex.answers);
-      return { ...r, spelling: false };
+      // Las fichas ya vienen escritas: solo cuenta el orden.
+      const text = fold(given.join(' '));
+      const hit = ex.answers.find((a) => fold(a) === text);
+      return { correct: Boolean(hit), solution: hit || closest(text, ex.answers), spelling: false };
     }
     case 'translate':
     case 'transform':
       return checkSentence(given, ex.answers);
     case 'gap':
     case 'conjugate': {
-      const marks = ex.answers.map((ok, i) => ok.some((a) => fold(a) === fold(given[i] ?? '')));
-      const used = ex.answers.map((ok, i) => ok.find((a) => fold(a) === fold(given[i] ?? '')) ?? ok[0]);
-      const correct = marks.every(Boolean);
-      const spelling = correct && !ex.options && used.some((a, i) => {
-        const [x, y] = [clean(a), clean(given[i])];
-        return x !== y && !ex.text.startsWith('___');
-      });
-      return { correct, solution: fillGaps(ex.text, used), spelling, marks };
+      const typed = ex.answers.map((_, i) => given[i] ?? '');
+      const hits = ex.answers.map((ok, i) => ok.find((a) => clean(a) === clean(typed[i])));
+      const marks = hits.map((hit) => hit !== undefined);
+      const loose = ex.answers.map((ok, i) => hits[i] ?? ok.find((a) => fold(a) === fold(typed[i])));
+      return {
+        correct: marks.every(Boolean),
+        solution: fillGaps(ex.text, loose.map((a, i) => a ?? ex.answers[i][0])),
+        spelling: !marks.every(Boolean) && loose.every((a) => a !== undefined),
+        marks,
+      };
     }
     case 'wrong':
       return { correct: given === ex.wrong, solution: ex.correction, spelling: false };

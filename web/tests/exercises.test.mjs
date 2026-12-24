@@ -28,11 +28,14 @@ test('todas las soluciones de todos los temas se dan por buenas', () => {
   }
 });
 
-test('la frase escrita admite ss, minúsculas y falta de puntuación, pero no una umlaut olvidada', () => {
+test('la frase escrita admite ss y falta de puntuación, pero no una umlaut ni una mayúscula olvidada', () => {
   const answers = ['Morgen gehe ich zu Fuß nach Zürich.'];
-  assert.deepEqual(ex.checkSentence('morgen gehe ich zu Fuss nach Zürich', answers),
+  assert.deepEqual(ex.checkSentence('Morgen gehe ich zu Fuss nach Zürich', answers),
     { correct: true, solution: answers[0], spelling: false });
-  assert.equal(ex.checkSentence('Morgen gehe ich zu fuss nach zürich.', answers).spelling, true);
+  for (const s of ['Morgen gehe ich zu fuss nach Zürich.', 'morgen gehe ich zu Fuss nach Zürich.']) {
+    assert.deepEqual(ex.checkSentence(s, answers), { correct: false, solution: answers[0], spelling: true });
+  }
+  assert.equal(ex.checkSentence('Das schlafende Kind', ['das schlafende Kind']).correct, true);
   assert.equal(ex.checkSentence('Morgen gehe ich zu Fuß nach Zurich.', answers).correct, false);
   assert.equal(ex.checkSentence('Morgen ich gehe zu Fuß nach Zürich.', answers).correct, false);
 });
@@ -47,6 +50,13 @@ test('huecos: cada uno se corrige aparte', () => {
   assert.deepEqual(ex.check(e, ['haben', 'geesst']), {
     correct: false, solution: 'Gestern haben wir Pizza gegessen.', spelling: false, marks: [true, false],
   });
+});
+
+test('huecos: una mayúscula mal puesta es un fallo y se avisa', () => {
+  const e = { type: 'gap', text: 'Ich kaufe ein ___.', answers: [['Brot']] };
+  const r = ex.check(e, ['brot']);
+  assert.deepEqual([r.correct, r.spelling, r.solution], [false, true, 'Ich kaufe ein Brot.']);
+  assert.equal(ex.check(e, ['Brot']).correct, true);
 });
 
 test('los ejercicios fallados vuelven al final y la nota cuenta la primera respuesta', () => {

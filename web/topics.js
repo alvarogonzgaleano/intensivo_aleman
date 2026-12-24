@@ -236,7 +236,7 @@ export function createTopics(root, store, { esc, german, speakButton, speak, aud
         <div class="reveal-head"><span class="verdict ${result.correct ? 'ok' : 'bad'}">${result.correct ? 'Richtig' : 'Falsch'}</span>
           ${sentence ? speakButton(sentence) : ''}</div>
         ${result.solution ? `<p class="solution">${german(result.solution)}</p>` : ''}
-        ${result.spelling ? '<p class="spelling">Achte auf die Großschreibung.</p>' : ''}
+        ${result.spelling ? '<p class="spelling">Achte auf die Groß- und Kleinschreibung.</p>' : ''}
         ${ex.note ? `<p>${german(ex.note)}</p>` : ''}
         ${others.length ? `<p class="note">Auch richtig: ${others.map((a) => german(a)).join(' / ')}</p>` : ''}
         ${result.correct ? '' : '<p class="note">Diese Übung kommt am Ende noch einmal.</p>'}
