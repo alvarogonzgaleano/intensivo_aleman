@@ -72,11 +72,64 @@ e: Ich bin um sechs zu Hause. | I'm home at six.
 e: Wir bauen ein Haus. | We're building a house.
 ```
 
+## Temas de Syntax y Theory
+
+Cada archivo de `data/topics/` es un tema, con el número del temario (`S01.json`, `T01.json`). `web/build.sh` los une en `topics.json`, que es lo que lee la app.
+
+| campo | contenido |
+|---|---|
+| `part`, `level` | `syntax` o `theory`; de `A1` a `C1` |
+| `block` | apartado de la lista de temas |
+| `rule` | la regla, en dos o tres frases |
+| `table` | `head` y `rows`, con las mismas columnas |
+| `examples` | frases de ejemplo |
+| `achtung` | errores típicos: `wrong`, `right` y `note` |
+| `exercises` | de 20 a 30 en Syntax y de 5 a 10 en Theory, de fácil a difícil |
+
+Tipos de ejercicio (`type`):
+
+| tipo | qué se hace | campos |
+|---|---|---|
+| `order`, `blocks` | ordenar palabras o bloques | `words` (desordenadas), `end` (signo final), `answers` |
+| `conjugate` | conjugar el verbo dado | `text` con `___`, `verb`, `tense`, `answers` |
+| `wrong` | encontrar la frase incorrecta | `options` (3), `wrong` (posición, desde 0), `correction`, `note` |
+| `translate` | traducir del inglés | `en`, `answers` |
+| `transform` | unir o transformar | `text`, `task`, `answers` |
+| `gap` | rellenar el hueco | `text` con `___`, `answers`, `options` (opcional) |
+| `match` | emparejar mitades | `pairs` |
+| `classify` | clasificar | `groups` (`name`, `items`) |
+
+`answers` es la lista de todas las soluciones válidas. En `gap` y `conjugate` hay una lista por hueco.
+Los textos llevan ß; al escribir también se acepta ss.
+
+`python3 tools/check_topics.py` comprueba el formato. Los textos y ejercicios son de redacción propia: no se copian de ningún libro.
+
+## Verbos
+
+`verbs.json` (generado) trae las formas simples de cada verbo; la app monta con ellas los tiempos compuestos.
+
+* `verbs.txt`: lo anotado a mano: nivel, reflexivos, verbos sin pasiva o sin imperativo, auxiliar, correcciones.
+* `tools/cache/verbs.tsv`: formas principales de Wiktionary. Se regenera con `tools/prepare_verbs.py`.
+* `python3 tools/build_verbs.py` crea `verbs.json`. Hay que ejecutarlo después de `tools/build.py --write`.
+
+| campo | notas |
+|---|---|
+| `id` | el de `words.json`; empieza por `verb_` si el verbo no es tarjeta de Vocabulary |
+| `level` | A1–C1, estimación propia a partir de la frecuencia y de los temas habituales de cada nivel |
+| `sep`, `refl`, `aux` | partícula separable; reflexivo (`a` acusativo, `d` dativo); auxiliares válidos |
+| `third`, `passive`, `imperative` | solo tercera persona; admite pasiva; admite imperativo |
+| `pr`, `pt`, `k1`, `k2`, `im` | Präsens, Präteritum, Konjunktiv I y II, imperativo (du, ihr, Sie) |
+| `p1`, `p2` | participios |
+
+Varias formas válidas van separadas por `|`, la más usual primero.
+
 ## Fuentes y licencias
 
-* Definiciones, frases, traducciones, familias y temas: redactados para este proyecto.
+* Definiciones, frases, traducciones, familias, temas y ejercicios: redactados para este proyecto.
 * Plurales y comprobación de género: [german-nouns](https://github.com/gambolputty/german-nouns)
   (datos de Wiktionary en alemán, **CC BY-SA 4.0**).
+* Conjugación: [german-verbs-database](https://github.com/viorelsfetea/german-verbs-database) y
+  [UniMorph](https://github.com/unimorph/deu), ambos con datos de Wiktionary (**CC BY-SA**).
 * Frecuencias (`rank`): [wordfreq](https://github.com/rspeer/wordfreq) (datos **CC BY-SA 4.0**),
   lematizado con [simplemma](https://github.com/adbar/simplemma) (MIT).
   Para regenerar la caché: `tools/prepare_cache.py`.

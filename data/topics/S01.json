@@ -1,0 +1,182 @@
+{
+ "id": "S01",
+ "part": "syntax",
+ "block": "Der einfache Satz",
+ "title": "Der Aussagesatz",
+ "level": "A1",
+ "rule": "Im Aussagesatz steht das konjugierte Verb immer auf Position 2. Auf Position 1 steht das Subjekt oder ein anderer Satzteil. Steht ein anderer Satzteil auf Position 1, kommt das Subjekt direkt nach dem Verb.",
+ "table": {
+  "head": ["Position 1", "Verb", "Rest"],
+  "rows": [
+   ["Ich", "arbeite", "heute in Bern."],
+   ["Heute", "arbeite", "ich in Bern."],
+   ["In Bern", "arbeite", "ich heute."]
+  ]
+ },
+ "examples": ["Meine Schwester wohnt in Zürich.", "Am Abend koche ich Suppe.", "Jetzt trinken wir Kaffee.", "Das Buch kostet zwölf Franken."],
+ "achtung": [
+  {
+   "wrong": "Heute ich arbeite in Bern.",
+   "right": "Heute arbeite ich in Bern.",
+   "note": "Das Verb bleibt auf Position 2. Das Subjekt kommt danach."
+  },
+  {
+   "wrong": "Bin müde.",
+   "right": "Ich bin müde.",
+   "note": "Im deutschen Satz braucht das Verb ein Subjekt."
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Heute ich arbeite.", "Heute arbeite ich.", "Ich arbeite heute."],
+   "wrong": 0,
+   "correction": "Heute arbeite ich.",
+   "note": "Das Verb steht auf Position 2."
+  },
+  {
+   "type": "wrong",
+   "options": ["Am Montag beginnt der Kurs.", "Der Kurs beginnt am Montag.", "Am Montag der Kurs beginnt."],
+   "wrong": 2,
+   "correction": "Am Montag beginnt der Kurs.",
+   "note": "«Am Montag» ist ein Satzteil. Danach kommt das Verb."
+  },
+  {
+   "type": "wrong",
+   "options": ["Wir wohnen in Basel.", "Wohnen in Basel.", "In Basel wohnen wir."],
+   "wrong": 1,
+   "correction": "Wir wohnen in Basel.",
+   "note": "Das Subjekt «wir» fehlt."
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "Subjekt auf Position 1",
+     "items": ["Der Zug kommt um acht.", "Meine Eltern leben in Spanien.", "Das Kind schläft schon."]
+    },
+    {
+     "name": "Anderer Satzteil auf Position 1",
+     "items": ["Um acht kommt der Zug.", "In Spanien leben meine Eltern.", "Jetzt schläft das Kind."]
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Am Montag", "beginnt der Kurs."],
+    ["Mein Bruder", "arbeitet bei der Post."],
+    ["Ich", "komme aus Spanien."],
+    ["Wir", "lernen zusammen Deutsch."]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Morgen ___ nach Luzern.",
+   "answers": [
+    ["fahren wir"]
+   ],
+   "options": ["fahren wir", "wir fahren", "wir fährt"]
+  },
+  {
+   "type": "gap",
+   "text": "Am Abend ___ ein Buch.",
+   "answers": [
+    ["liest sie"]
+   ],
+   "options": ["sie liest", "liest sie", "liest"]
+  },
+  {
+   "type": "gap",
+   "text": "Im Sommer ___ wir oft im See.",
+   "answers": [
+    ["schwimmen"]
+   ],
+   "options": ["schwimmen", "schwimmt", "schwimme"]
+  },
+  {
+   "type": "conjugate",
+   "text": "Jetzt ___ meine Tochter Klavier.",
+   "verb": "spielen",
+   "tense": "Präsens",
+   "answers": [
+    ["spielt"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Am Wochenende ___ ich gern lange.",
+   "verb": "schlafen",
+   "tense": "Präsens",
+   "answers": [
+    ["schlafe"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Hier ___ du guten Kaffee.",
+   "verb": "bekommen",
+   "tense": "Präsens",
+   "answers": [
+    ["bekommst"]
+   ]
+  },
+  {
+   "type": "order",
+   "words": ["wohne", "in Bern", "ich"],
+   "end": ".",
+   "answers": ["Ich wohne in Bern.", "In Bern wohne ich."]
+  },
+  {
+   "type": "order",
+   "words": ["meine Schwester", "heute", "arbeitet"],
+   "end": ".",
+   "answers": ["Heute arbeitet meine Schwester.", "Meine Schwester arbeitet heute."]
+  },
+  {
+   "type": "order",
+   "words": ["Suppe", "wir", "am Abend", "kochen"],
+   "end": ".",
+   "answers": ["Am Abend kochen wir Suppe.", "Wir kochen am Abend Suppe.", "Suppe kochen wir am Abend.", "Wir kochen Suppe am Abend."]
+  },
+  {
+   "type": "order",
+   "words": ["trinkt", "ein Glas Wasser", "jetzt", "er"],
+   "end": ".",
+   "answers": ["Er trinkt jetzt ein Glas Wasser.", "Jetzt trinkt er ein Glas Wasser.", "Ein Glas Wasser trinkt er jetzt."]
+  },
+  {
+   "type": "transform",
+   "text": "Ich habe morgen keine Zeit.",
+   "task": "Beginne mit «Morgen».",
+   "answers": ["Morgen habe ich keine Zeit."]
+  },
+  {
+   "type": "transform",
+   "text": "Der Bus fährt um neun Uhr.",
+   "task": "Beginne mit «Um neun Uhr».",
+   "answers": ["Um neun Uhr fährt der Bus."]
+  },
+  {
+   "type": "transform",
+   "text": "Es gibt hier viele Berge.",
+   "task": "Beginne mit «Hier».",
+   "answers": ["Hier gibt es viele Berge."]
+  },
+  {
+   "type": "translate",
+   "en": "We live in Zurich.",
+   "answers": ["Wir wohnen in Zürich.", "Wir leben in Zürich.", "In Zürich wohnen wir.", "In Zürich leben wir."]
+  },
+  {
+   "type": "translate",
+   "en": "Today I am working at home.",
+   "answers": ["Heute arbeite ich zu Hause.", "Heute arbeite ich zuhause.", "Ich arbeite heute zu Hause.", "Ich arbeite heute zuhause."]
+  },
+  {
+   "type": "translate",
+   "en": "Tomorrow she is going to Geneva by train.",
+   "answers": ["Morgen fährt sie mit dem Zug nach Genf.", "Sie fährt morgen mit dem Zug nach Genf.", "Morgen fährt sie nach Genf mit dem Zug."]
+  }
+ ]
+}

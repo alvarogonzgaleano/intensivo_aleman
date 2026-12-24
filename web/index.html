@@ -27,10 +27,18 @@
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="3"/><circle cx="8" cy="17" r="3"/></svg>
       </button>
     </div>
+    <nav id="modes" aria-label="Modalidades">
+      <a href="#vocabulary">Vocabulary</a>
+      <a href="#verbs">Verbs</a>
+      <a href="#syntax" class="desktop">Syntax</a>
+      <a href="#theory" class="desktop">Theory</a>
+    </nav>
     <div class="bar" id="goal-bar" role="progressbar" aria-label="Meta de hoy" aria-valuemin="0"><div class="bar-fill" id="goal-fill"></div></div>
   </header>
 
   <main id="main"><p class="empty">Cargando palabras…</p></main>
+  <main id="verbs" hidden></main>
+  <main id="topics" hidden></main>
 
   <footer id="next-bar" hidden><button id="next" class="primary">Siguiente</button></footer>
 
@@ -45,8 +53,10 @@
     <section id="account" hidden></section>
     <section>
       <h3>Práctica</h3>
-      <label class="row"><span>Tarjetas al día</span>
+      <label class="row"><span>Tarjetas de Vocabulary al día</span>
         <input id="goal" type="number" inputmode="numeric" min="1" max="2000" required></label>
+      <label class="row"><span>Fichas de Verbs al día</span>
+        <input id="verbs-goal" type="number" inputmode="numeric" min="1" max="2000"></label>
       <label class="row"><span>Leer la oración en voz alta al responder</span>
         <input id="audio" type="checkbox" class="switch"></label>
       <label class="row"><span>Escribir el artículo y el plural de los sustantivos

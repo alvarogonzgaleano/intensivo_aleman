@@ -10,7 +10,7 @@ create table if not exists public.profiles (
 
 create table if not exists public.card_progress (
   user_id    uuid not null default auth.uid() references auth.users on delete cascade,
-  deck       text not null check (deck in ('vocabulary', 'verbs')),
+  deck       text not null check (deck in ('vocabulary', 'verbs', 'topics')),
   card_id    text not null check (length(card_id) between 1 and 120),
   hits       int not null check (hits >= 0),        -- aciertos seguidos
   space      int not null check (space >= 1),       -- sale primero la de menor space
@@ -24,7 +24,7 @@ create index if not exists card_progress_changes on public.card_progress (user_i
 
 create table if not exists public.daily_progress (
   user_id    uuid not null default auth.uid() references auth.users on delete cascade,
-  deck       text not null check (deck in ('vocabulary', 'verbs')),
+  deck       text not null check (deck in ('vocabulary', 'verbs', 'topics')),
   day        date not null,
   device     text not null check (length(device) between 1 and 60),
   answers    int not null check (answers >= 0),
@@ -33,6 +33,14 @@ create table if not exists public.daily_progress (
   primary key (user_id, deck, day, device)
 );
 create index if not exists daily_progress_changes on public.daily_progress (user_id, updated_at);
+
+-- Las tablas creadas antes de Syntax y Theory solo admitían las dos primeras colas.
+alter table public.card_progress drop constraint if exists card_progress_deck_check;
+alter table public.card_progress add constraint card_progress_deck_check
+  check (deck in ('vocabulary', 'verbs', 'topics'));
+alter table public.daily_progress drop constraint if exists daily_progress_deck_check;
+alter table public.daily_progress add constraint daily_progress_deck_check
+  check (deck in ('vocabulary', 'verbs', 'topics'));
 
 -- Cada usuario solo ve y cambia lo suyo; sin entrar no se ve nada.
 alter table public.profiles       enable row level security;
