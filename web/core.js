@@ -29,11 +29,14 @@ export const isPluralOnly = (w) => w.pos === 'noun' && w.article === 'die' && w.
 // ---------- Cola ----------
 //
 // Es una cola de prioridad: sale la palabra de menor `space` y, si hay empate, la de menor id. El id es el
-// puesto en la lista (1, 2, 3…) y es también el `space` inicial. Al contestar, `space` pasa a ser 1 si se
-// falla y 3 · 2^aciertos si se acierta, como mucho el total de palabras. No cambia hasta la respuesta siguiente.
+// puesto en la lista (1, 2, 3…) y es también el `space` inicial. Al acertar, `space` se cuenta desde el de la
+// palabra que queda la primera: primero + 3 · aciertos². Si pasara del de la última, es último + 1. Al fallar es 1.
 
 export const MISS_SPACE = 1;
-export const hitSpace = (hits, total) => Math.min(3 * 2 ** Math.min(hits, 30), total);
+export const hitSpace = (hits, top, last) => {
+  const space = top + 3 * hits ** 2;
+  return space > last ? last + 1 : space;
+};
 
 export function dayKey(date = new Date()) {
   const p = (n) => String(n).padStart(2, '0');
@@ -54,19 +57,28 @@ export const answeredTotal = (deck) => sumDays(deck, 'answers');
 export const answeredOn = (deck, day) => sumDays(deck, 'answers', day);
 export const newOn = (deck, day) => sumDays(deck, 'fresh', day);
 
+/** `space` de la palabra que está en el puesto `i` (desde 0) de la lista. */
+const spaceOf = (deck, ids, i) => deck.cards[ids[i]]?.space ?? i + 1;
+
 /** Id (texto) de la palabra que toca. `ids` es la lista en orden de estudio. */
 export function nextId(deck, ids) {
   let best = 0;
-  let least = Infinity;
-  for (let i = 0; i < ids.length; i++) {
-    const space = deck.cards[ids[i]]?.space ?? i + 1;
-    if (space < least) { least = space; best = i; }
+  for (let i = 1; i < ids.length; i++) {
+    if (spaceOf(deck, ids, i) < spaceOf(deck, ids, best)) best = i;
   }
   return ids[best];
 }
 
-/** Anota una respuesta y devuelve el nuevo `space` de la palabra. `total` es el número de palabras. */
-export function answer(deck, total, id, correct, device, date = new Date()) {
+/** Anota una respuesta y devuelve el nuevo `space` de la palabra. */
+export function answer(deck, ids, id, correct, device, date = new Date()) {
+  let top = Infinity; // menor y mayor `space` de las demás
+  let last = 0;
+  for (let i = 0; i < ids.length; i++) {
+    if (ids[i] === id) continue;
+    const space = spaceOf(deck, ids, i);
+    top = Math.min(top, space);
+    last = Math.max(last, space);
+  }
   const day = dayKey(date);
   const today = ((deck.days[day] ??= {})[device] ??= { answers: 0, fresh: 0 });
   const c = (deck.cards[id] ??= { hits: 0, space: 0, seen: 0, right: 0, at: 0 });
@@ -74,7 +86,7 @@ export function answer(deck, total, id, correct, device, date = new Date()) {
   today.answers += 1;
   c.seen += 1;
   if (correct) { c.hits += 1; c.right += 1; } else { c.hits = 0; }
-  c.space = correct ? hitSpace(c.hits, total) : MISS_SPACE;
+  c.space = correct ? hitSpace(c.hits, top, last) : MISS_SPACE;
   c.at = Math.max(date.getTime(), c.at + 1);
   return c.space;
 }

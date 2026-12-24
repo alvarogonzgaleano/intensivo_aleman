@@ -107,7 +107,7 @@ function checkWritten() {
 function finish(correct) {
   const { id } = card.word;
   const before = core.answeredOn(deck(), core.dayKey());
-  card.space = core.answer(deck(), ids.length, id, correct, store.device);
+  card.space = core.answer(deck(), ids, id, correct, store.device);
   card.correct = correct;
   card.phase = 'done';
   card.goalReached = before < goal() && before + 1 >= goal();
