@@ -59,12 +59,13 @@ class FakeServer {
   }
 }
 
+const LIST = ['haus', 'baum', ...Array.from({ length: 2345 }, (_, i) => `w${i}`)];
 let n = 0;
 let time = 1_000_000;
 const device = () => { const s = new MemoryStorage(); return new Store(s, () => `aparato-${++n}`); };
 function practise(store, id, ok = true) {
   const date = new Date((time += 1000));
-  core.answer(store.state.decks.vocabulary, id, ok, store.device, date);
+  core.answer(store.state.decks.vocabulary, LIST, id, ok, store.device, date);
   store.touch('vocabulary', id, core.dayKey(date));
 }
 const cards = (store) => store.state.decks.vocabulary.cards;
@@ -87,7 +88,7 @@ test('lo practicado antes de tener usuario se conserva al entrar', async () => {
   assert.equal(phone.state.settings.goals.vocabulary, 80);
   await syncOnce(server.client('ana'), pc);
   assert.deepEqual(cards(pc), cards(phone));
-  assert.equal(core.offsetOf(pc.state.decks.vocabulary), 2);
+  assert.equal(core.answeredTotal(pc.state.decks.vocabulary), 2);
 });
 
 test('sin conexión nada se pierde y se sube después', async () => {

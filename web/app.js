@@ -107,7 +107,7 @@ function checkWritten() {
 function finish(correct) {
   const { id } = card.word;
   const before = core.answeredOn(deck(), core.dayKey());
-  card.space = core.answer(deck(), id, correct, store.device);
+  card.space = core.answer(deck(), ids, id, correct, store.device);
   card.correct = correct;
   card.phase = 'done';
   card.goalReached = before < goal() && before + 1 >= goal();
@@ -187,7 +187,7 @@ function reveal(w) {
       </div>
       ${mistakes.length ? `<p class="mistakes">${mistakes.join('<br>')}</p>` : ''}
       ${w.translations_en.slice(0, 2).map((t) => `<p class="translation" lang="en">${esc(t)}</p>`).join('')}
-      <p class="note">Vuelve en ${card.space === 1 ? '1 tarjeta' : `${card.space} tarjetas`}. Pulsa cualquier palabra alemana para ver su página.</p>
+      <p class="note">${card.space === 1 ? 'Vuelve a salir ahora.' : `Vuelve tras ${card.space - 1} tarjetas.`} Pulsa cualquier palabra alemana para ver su página.</p>
       ${card.goalReached ? '<p class="goal-done">Meta de hoy cumplida. Puedes seguir si quieres.</p>' : ''}
       ${store.failed ? '<p class="mistakes">Este navegador no deja guardar el progreso. Guarda una copia en Ajustes.</p>' : ''}
     </section>`;
@@ -299,7 +299,7 @@ $('open-stats').addEventListener('click', () => {
     ['Palabras empezadas', `${core.startedCount(d)} de ${words.length}`],
     ['Con 3 aciertos seguidos o más', core.countHitsAtLeast(d, 3)],
     ['Con 5 aciertos seguidos o más', core.countHitsAtLeast(d, 5)],
-    ['Tarjetas en total', core.offsetOf(d)],
+    ['Tarjetas en total', core.answeredTotal(d)],
   ];
   $('stats-list').innerHTML = rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('');
   $('stats').showModal();

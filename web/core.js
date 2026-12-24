@@ -28,12 +28,32 @@ export const isPluralOnly = (w) => w.pos === 'noun' && w.article === 'die' && w.
 
 // ---------- Cola ----------
 //
-// `offset` cuenta las tarjetas contestadas. Al contestar, la palabra recibe un `space`: cuántas tarjetas
-// faltan para que vuelva. Se guarda ya sumado al offset (`due`), así no hay que recorrer la lista entera
-// restando. Siempre sale primero la palabra vencida más antigua; si no hay ninguna, la siguiente nueva.
+// Todas las palabras forman una sola cola, que empieza en el orden de la lista. Se pregunta la primera y,
+// según la respuesta, vuelve a entrar en la posición `space`: la 1 al fallar y la 3 · 2^aciertos al acertar,
+// como mucho la última.
+//
+// Para poder unir el progreso de varios aparatos no se guarda la cola entera, sino una clave `pos` por
+// palabra empezada: la cola se ordena por ella. La de una palabra nueva es su puesto en la lista (00001,
+// 00002…) y la de una que se recoloca se intercala entre las de sus vecinas (000013). Es texto y no un
+// número porque los decimales se quedan sin hueco tras unos cientos de tarjetas.
+
+const DIGITS = '0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz';
+
+/** Clave corta estrictamente entre `a` y `b` (a < b; sin `b`, cualquiera mayor que `a`). */
+export function keyBetween(a, b) {
+  let key = '';
+  let bounded = b !== undefined;
+  for (let i = 0; ; i++) {
+    const low = i < a.length ? DIGITS.indexOf(a[i]) : 0;
+    const high = !bounded ? DIGITS.length : i < b.length ? DIGITS.indexOf(b[i]) : 0;
+    if (high - low > 1) return key + DIGITS[low + 1];
+    key += DIGITS[low];
+    if (high > low) bounded = false;
+  }
+}
 
 export const MISS_SPACE = 1;
-export const hitSpace = (hits) => 3 * 2 ** Math.min(Math.max(hits, 1), 30);
+export const hitSpace = (hits, total) => Math.min(3 * 2 ** Math.min(hits, 30), total);
 
 export function dayKey(date = new Date()) {
   const p = (n) => String(n).padStart(2, '0');
@@ -50,36 +70,39 @@ const sumDays = (deck, field, day) => {
   }
   return total;
 };
-export const offsetOf = (deck) => sumDays(deck, 'answers');
+export const answeredTotal = (deck) => sumDays(deck, 'answers');
 export const answeredOn = (deck, day) => sumDays(deck, 'answers', day);
 export const newOn = (deck, day) => sumDays(deck, 'fresh', day);
 
-/** Id de la palabra que toca. `ids` es la lista en orden de estudio. */
-export function nextId(deck, ids) {
-  const offset = offsetOf(deck);
-  let due = null;
-  let soonest = null;
-  let fresh = null;
-  for (const id of ids) {
-    const c = deck.cards[id];
-    if (!c) { fresh ??= id; continue; }
-    if (c.due <= offset && (!due || c.due < deck.cards[due].due)) due = id;
-    if (!soonest || c.due < deck.cards[soonest].due) soonest = id;
-  }
-  return due ?? fresh ?? soonest;
+/** La cola: [{id, pos, at}] de la primera a la última. `ids` es la lista en orden de estudio. */
+export function queueOf(deck, ids) {
+  return ids
+    .map((id, i) => ({ id, pos: deck.cards[id]?.pos ?? String(i + 1).padStart(5, '0'), at: deck.cards[id]?.at ?? 0 }))
+    .sort((a, b) => (a.pos < b.pos ? -1 : a.pos > b.pos ? 1 : a.at - b.at));
 }
 
-/** Anota una respuesta y devuelve cuántas tarjetas faltan para que la palabra vuelva. */
-export function answer(deck, id, correct, device, date = new Date()) {
+/** Id de la palabra que toca. */
+export const nextId = (deck, ids) => queueOf(deck, ids)[0].id;
+
+/** Anota la respuesta a la palabra que toca y la recoloca. Devuelve su nueva posición en la cola. */
+export function answer(deck, ids, id, correct, device, date = new Date()) {
   const day = dayKey(date);
   const today = ((deck.days[day] ??= {})[device] ??= { answers: 0, fresh: 0 });
-  const c = (deck.cards[id] ??= { hits: 0, due: 0, seen: 0, right: 0, at: 0 });
+  const queue = queueOf(deck, ids);
+  const wasFirst = queue[0].id === id;
+  const [own] = queue.splice(queue.findIndex((q) => q.id === id), 1);
+  const c = (deck.cards[id] ??= { hits: 0, pos: own.pos, seen: 0, right: 0, at: 0 });
   if (c.seen === 0) today.fresh += 1;
   today.answers += 1;
   c.seen += 1;
   if (correct) { c.hits += 1; c.right += 1; } else { c.hits = 0; }
-  const space = correct ? hitSpace(c.hits) : MISS_SPACE;
-  c.due = offsetOf(deck) + space;
+
+  const space = correct ? hitSpace(c.hits, ids.length) : MISS_SPACE;
+  if (space > 1 || !wasFirst) {
+    const before = space > 1 ? queue[space - 2].pos : '';
+    // Dos aparatos pueden haber creado la misma clave: se busca la siguiente distinta.
+    c.pos = keyBetween(before, queue.slice(space - 1).find((q) => q.pos > before)?.pos);
+  }
   c.at = Math.max(date.getTime(), c.at + 1);
   return space;
 }
