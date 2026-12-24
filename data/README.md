@@ -72,9 +72,40 @@ e: Ich bin um sechs zu Hause. | I'm home at six.
 e: Wir bauen ein Haus. | We're building a house.
 ```
 
+## Temas de Syntax y Theory
+
+Cada archivo de `data/topics/` es un tema, con el número del temario (`S01.json`, `T01.json`). La app todavía no los usa.
+
+| campo | contenido |
+|---|---|
+| `part`, `level` | `syntax` o `theory`; de `A1` a `C1` |
+| `rule` | la regla, en dos o tres frases |
+| `table` | `head` y `rows`, con las mismas columnas |
+| `examples` | frases de ejemplo |
+| `achtung` | errores típicos: `wrong`, `right` y `note` |
+| `exercises` | de 20 a 30 en Syntax y de 5 a 10 en Theory, de fácil a difícil |
+
+Tipos de ejercicio (`type`):
+
+| tipo | qué se hace | campos |
+|---|---|---|
+| `order`, `blocks` | ordenar palabras o bloques | `words` (desordenadas), `end` (signo final), `answers` |
+| `conjugate` | conjugar el verbo dado | `text` con `___`, `verb`, `tense`, `answers` |
+| `wrong` | encontrar la frase incorrecta | `options` (3), `wrong` (posición, desde 0), `correction`, `note` |
+| `translate` | traducir del inglés | `en`, `answers` |
+| `transform` | unir o transformar | `text`, `task`, `answers` |
+| `gap` | rellenar el hueco | `text` con `___`, `answers`, `options` (opcional) |
+| `match` | emparejar mitades | `pairs` |
+| `classify` | clasificar | `groups` (`name`, `items`) |
+
+`answers` es la lista de todas las soluciones válidas. En `gap` y `conjugate` hay una lista por hueco.
+Los textos llevan ß; al escribir también se acepta ss.
+
+`python3 tools/check_topics.py` comprueba el formato. Los textos y ejercicios son de redacción propia: no se copian de ningún libro.
+
 ## Fuentes y licencias
 
-* Definiciones, frases, traducciones, familias y temas: redactados para este proyecto.
+* Definiciones, frases, traducciones, familias, temas y ejercicios: redactados para este proyecto.
 * Plurales y comprobación de género: [german-nouns](https://github.com/gambolputty/german-nouns)
   (datos de Wiktionary en alemán, **CC BY-SA 4.0**).
 * Frecuencias (`rank`): [wordfreq](https://github.com/rspeer/wordfreq) (datos **CC BY-SA 4.0**),

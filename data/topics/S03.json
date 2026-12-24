@@ -1,0 +1,189 @@
+{
+ "id": "S03",
+ "part": "syntax",
+ "title": "Der Imperativsatz",
+ "level": "A1",
+ "rule": "Im Imperativsatz steht das Verb auf Position 1. Bei «du» nimmt man die Form ohne «-st» und ohne «du»: du kommst, komm! Bei «ihr» bleibt die Form gleich, aber ohne «ihr»: Kommt! Bei «Sie» bleibt das Wort «Sie» stehen: Kommen Sie!",
+ "table": {
+  "head": ["", "du", "ihr", "Sie"],
+  "rows": [
+   ["kommen", "Komm!", "Kommt!", "Kommen Sie!"],
+   ["nehmen", "Nimm!", "Nehmt!", "Nehmen Sie!"],
+   ["fahren", "Fahr!", "Fahrt!", "Fahren Sie!"],
+   ["sein", "Sei!", "Seid!", "Seien Sie!"]
+  ]
+ },
+ "examples": ["Komm bitte schnell!", "Nimm den Bus um acht!", "Wartet hier!", "Sprechen Sie bitte langsam!"],
+ "achtung": [
+  {
+   "wrong": "Warten bitte Sie hier!",
+   "right": "Warten Sie bitte hier!",
+   "note": "«Sie» steht direkt nach dem Verb."
+  },
+  {
+   "wrong": "Fährst langsam!",
+   "right": "Fahr langsam!",
+   "note": "Aus «ä» wird im Imperativ «a»: du fährst, fahr! Aber «i» bleibt: du nimmst, nimm!"
+  }
+ ],
+ "exercises": [
+  {
+   "type": "wrong",
+   "options": ["Kommen Sie bitte!", "Kommen bitte!", "Kommt bitte!"],
+   "wrong": 1,
+   "correction": "Kommen Sie bitte!",
+   "note": "Bei der Höflichkeitsform muss «Sie» stehen."
+  },
+  {
+   "type": "wrong",
+   "options": ["Fähr langsam!", "Fahr langsam!", "Fahrt langsam!"],
+   "wrong": 0,
+   "correction": "Fahr langsam!",
+   "note": "Im Imperativ gibt es bei «fahren» kein «ä»."
+  },
+  {
+   "type": "wrong",
+   "options": ["Nimm den Zug!", "Nehmt den Zug!", "Nehm den Zug!"],
+   "wrong": 2,
+   "correction": "Nimm den Zug!",
+   "note": "du nimmst, also: nimm!"
+  },
+  {
+   "type": "classify",
+   "groups": [
+    {
+     "name": "du",
+     "items": ["Komm!", "Lies!", "Sei ruhig!"]
+    },
+    {
+     "name": "ihr",
+     "items": ["Kommt!", "Lest!", "Seid ruhig!"]
+    },
+    {
+     "name": "Sie",
+     "items": ["Kommen Sie!", "Lesen Sie!", "Seien Sie ruhig!"]
+    }
+   ]
+  },
+  {
+   "type": "match",
+   "pairs": [
+    ["Ich habe Durst.", "Trink ein Glas Wasser!"],
+    ["Ich bin müde.", "Geh ins Bett!"],
+    ["Es regnet.", "Nimm den Schirm!"],
+    ["Mir ist kalt.", "Zieh eine Jacke an!"]
+   ]
+  },
+  {
+   "type": "gap",
+   "text": "Kinder, ___ bitte leise!",
+   "answers": [
+    ["seid"]
+   ],
+   "options": ["sei", "seid", "seien"]
+  },
+  {
+   "type": "gap",
+   "text": "Frau Keller, ___ bitte Platz!",
+   "answers": [
+    ["nehmen Sie"]
+   ],
+   "options": ["nehmen Sie", "nehmt", "nimm"]
+  },
+  {
+   "type": "gap",
+   "text": "Anna, ___ mir bitte!",
+   "answers": [
+    ["hilf"]
+   ],
+   "options": ["helf", "hilf", "hilfst"]
+  },
+  {
+   "type": "conjugate",
+   "text": "Peter, ___ bitte lauter! (du)",
+   "verb": "sprechen",
+   "tense": "Imperativ",
+   "answers": [
+    ["sprich"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "Tim und Lea, ___ bitte die Tür! (ihr)",
+   "verb": "öffnen",
+   "tense": "Imperativ",
+   "answers": [
+    ["öffnet"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "___ das Buch bis Seite zehn! (du)",
+   "verb": "lesen",
+   "tense": "Imperativ",
+   "answers": [
+    ["Lies"]
+   ]
+  },
+  {
+   "type": "conjugate",
+   "text": "___ keine Angst! (du)",
+   "verb": "haben",
+   "tense": "Imperativ",
+   "answers": [
+    ["Hab", "Habe"]
+   ]
+  },
+  {
+   "type": "order",
+   "words": ["bitte", "Sie", "hier", "warten"],
+   "end": "!",
+   "answers": ["Warten Sie bitte hier!", "Warten Sie hier bitte!", "Bitte warten Sie hier!"]
+  },
+  {
+   "type": "order",
+   "words": ["das Fenster", "mach", "zu", "bitte"],
+   "end": "!",
+   "answers": ["Mach bitte das Fenster zu!", "Mach das Fenster bitte zu!", "Bitte mach das Fenster zu!"]
+  },
+  {
+   "type": "order",
+   "words": ["nicht", "zu spät", "kommt"],
+   "end": "!",
+   "answers": ["Kommt nicht zu spät!"]
+  },
+  {
+   "type": "transform",
+   "text": "Du sollst langsam essen.",
+   "task": "Imperativ mit «du»",
+   "answers": ["Iss langsam!"]
+  },
+  {
+   "type": "transform",
+   "text": "Ihr sollt hier bleiben.",
+   "task": "Imperativ mit «ihr»",
+   "answers": ["Bleibt hier!"]
+  },
+  {
+   "type": "transform",
+   "text": "Sie sollen das Formular unterschreiben.",
+   "task": "Imperativ mit «Sie»",
+   "answers": ["Unterschreiben Sie das Formular!"]
+  },
+  {
+   "type": "translate",
+   "en": "Give me the key, please! (du)",
+   "answers": ["Gib mir bitte den Schlüssel!", "Bitte gib mir den Schlüssel!", "Gib mir den Schlüssel, bitte!", "Gib mir den Schlüssel bitte!"]
+  },
+  {
+   "type": "translate",
+   "en": "Wait here! (ihr)",
+   "answers": ["Wartet hier!"]
+  },
+  {
+   "type": "translate",
+   "en": "Please speak slowly! (Sie)",
+   "answers": ["Sprechen Sie bitte langsam!", "Bitte sprechen Sie langsam!", "Sprechen Sie langsam, bitte!", "Sprechen Sie langsam bitte!"]
+  }
+ ]
+}
