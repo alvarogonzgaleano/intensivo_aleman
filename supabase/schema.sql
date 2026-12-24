@@ -13,7 +13,7 @@ create table if not exists public.card_progress (
   deck       text not null check (deck in ('vocabulary', 'verbs')),
   card_id    text not null check (length(card_id) between 1 and 120),
   hits       int not null check (hits >= 0),        -- aciertos seguidos
-  pos        text not null check (length(pos) between 1 and 2000), -- la cola se ordena por esta clave
+  space      int not null check (space >= 1),       -- sale primero la de menor space
   seen       int not null check (seen >= 0),
   correct    int not null check (correct >= 0),
   last_at    bigint not null,                       -- último repaso, en ms
@@ -74,12 +74,12 @@ begin
     update public.profiles set epoch = p_epoch where user_id = uid;
   end if;
 
-  insert into public.card_progress as t (user_id, deck, card_id, hits, pos, seen, correct, last_at)
-  select uid, c.deck, c.card_id, c.hits, c.pos, c.seen, c.correct, c.last_at
+  insert into public.card_progress as t (user_id, deck, card_id, hits, space, seen, correct, last_at)
+  select uid, c.deck, c.card_id, c.hits, c.space, c.seen, c.correct, c.last_at
   from jsonb_to_recordset(p_cards)
-    as c(deck text, card_id text, hits int, pos text, seen int, correct int, last_at bigint)
+    as c(deck text, card_id text, hits int, space int, seen int, correct int, last_at bigint)
   on conflict (user_id, deck, card_id) do update
-    set hits = excluded.hits, pos = excluded.pos, seen = excluded.seen, correct = excluded.correct,
+    set hits = excluded.hits, space = excluded.space, seen = excluded.seen, correct = excluded.correct,
         last_at = excluded.last_at, updated_at = clock_timestamp()
     where excluded.last_at > t.last_at;
 

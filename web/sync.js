@@ -49,7 +49,7 @@ async function pull(client, store) {
   const remote = Object.fromEntries(DECKS.map((d) => [d, newDeckState()]));
   let latest = store.state.cursor ? Date.parse(store.state.cursor) : 0;
   for (const r of cards) {
-    remote[r.deck].cards[r.card_id] = { hits: r.hits, pos: r.pos, seen: r.seen, right: r.correct, at: r.last_at };
+    remote[r.deck].cards[r.card_id] = { hits: r.hits, space: r.space, seen: r.seen, right: r.correct, at: r.last_at };
     latest = Math.max(latest, Date.parse(r.updated_at) - OVERLAP);
   }
   for (const r of days) {
@@ -79,7 +79,7 @@ async function push(client, store) {
     const sent = keys.map((key) => {
       const [deck, card_id] = splitKey(key);
       const c = state.decks[deck].cards[card_id];
-      return c && { deck, card_id, hits: c.hits, pos: c.pos, seen: c.seen, correct: c.right, last_at: c.at };
+      return c && { deck, card_id, hits: c.hits, space: c.space, seen: c.seen, correct: c.right, last_at: c.at };
     });
     const { data: epoch, error } = await client.rpc('push_progress', {
       p_epoch: state.epoch,

@@ -17,11 +17,11 @@ Después de la primera vez funciona sin conexión. Las versiones nuevas se desca
 
 Ves una palabra en inglés y eliges, entre tres oraciones alemanas, la que la contiene. En el ordenador, si aciertas un sustantivo, escribes además su artículo y su plural; si te equivocas ahí, la tarjeta cuenta como fallo. La ß se puede escribir como ss; ä, ö y ü tienen que estar bien. Al responder, la oración suena en voz alta y todas las palabras alemanas se pueden pulsar para abrir su página.
 
-**La cola.** Todas las palabras forman una sola cola, que empieza en el orden de la lista. Se pregunta siempre la primera y, según la respuesta, vuelve a entrar en la posición `space`:
+**La cola.** Es una cola de prioridad: sale la palabra de menor `space` y, si hay empate, la de menor id. El id es su puesto en la lista (1, 2, 3…) y también su `space` inicial. Al contestar:
 
 | Respuesta | `space` |
 |---|---|
-| Fallo | 1: sale otra vez, y los aciertos seguidos (`i`) vuelven a 0 |
+| Fallo | 1, y los aciertos seguidos (`i`) vuelven a 0 |
 | Acierto | `3 · 2^i`: 6, 12, 24, 48, 96…, como mucho el total de palabras |
 
 En el ordenador, las teclas 1, 2 y 3 eligen la oración e Intro pasa a la siguiente.

@@ -44,8 +44,8 @@ const count = (n) => Number.isSafeInteger(n) && n >= 0;
 function validDeck(deck) {
   const out = newDeckState();
   for (const [id, c] of Object.entries(deck?.cards || {})) {
-    if (c && [c.hits, c.seen, c.right, c.at].every(count) && /^[0-9A-Za-z]{1,2000}$/.test(c.pos)) {
-      out.cards[id] = { hits: c.hits, pos: c.pos, seen: c.seen, right: c.right, at: c.at };
+    if (c && [c.hits, c.space, c.seen, c.right, c.at].every(count)) {
+      out.cards[id] = { hits: c.hits, space: c.space, seen: c.seen, right: c.right, at: c.at };
     }
   }
   for (const [day, devices] of Object.entries(deck?.days || {})) {

@@ -7,81 +7,54 @@ const read = (file) => JSON.parse(readFileSync(new URL(`../../data/${file}`, imp
 const word = (w) => ({ highlight: [], translations_en: [], ...w });
 const seeded = (seed = 1) => () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
 
-const LIST = Array.from({ length: 300 }, (_, i) => `w${i}`);
-const order = (deck, ids) => core.queueOf(deck, ids).map((c) => c.id);
+const LIST = Array.from({ length: 300 }, (_, i) => `w${i + 1}`);
 
 /** Contesta tarjetas y devuelve el orden en que salieron. */
 function play(deck, ids, answers) {
   return answers.map((ok) => {
     const id = core.nextId(deck, ids);
-    core.answer(deck, ids, id, ok, 'pc');
+    core.answer(deck, ids.length, id, ok, 'pc');
     return id;
   });
 }
 
-test('acierto: vuelve a la posición 3 · 2^i, como mucho la última', () => {
+test('space: 3 · 2^i al acertar, como mucho el total, y 1 al fallar', () => {
   assert.deepEqual([1, 2, 3, 4, 5].map((i) => core.hitSpace(i, 10_000)), [6, 12, 24, 48, 96]);
   assert.equal(core.hitSpace(20, 10_000), 10_000);
   const deck = core.newDeckState();
-  assert.equal(core.answer(deck, LIST, 'w0', true, 'pc'), 6);
-  assert.deepEqual(order(deck, LIST).slice(0, 7), ['w1', 'w2', 'w3', 'w4', 'w5', 'w0', 'w6']);
-  const few = [...'abc'];
-  const small = core.newDeckState();
-  assert.equal(core.answer(small, few, 'a', true, 'pc'), 3);
-  assert.deepEqual(order(small, few), ['b', 'c', 'a']);
+  assert.equal(core.answer(deck, 300, 'w1', true, 'pc'), 6);
+  assert.equal(core.answer(deck, 300, 'w1', true, 'pc'), 12);
+  assert.equal(core.answer(deck, 300, 'w1', false, 'pc'), 1);
+  assert.equal(core.answer(deck, 300, 'w1', true, 'pc'), 6);
 });
 
-test('fallo: posición 1, sale otra vez, y los aciertos seguidos empiezan de cero', () => {
+test('sale la de menor space y, en empate, la de menor id', () => {
   const deck = core.newDeckState();
-  assert.deepEqual(play(deck, LIST, [true, false, false, true]), ['w0', 'w1', 'w1', 'w1']);
-  assert.equal(deck.cards.w1.hits, 1);
-  assert.equal(order(deck, LIST).indexOf('w1'), 5);
-  core.answer(deck, LIST, 'w2', false, 'pc');
-  assert.equal(deck.cards.w2.hits, 0);
-  assert.equal(core.nextId(deck, LIST), 'w2');
+  // w1…w5 pasan a space 6 y empatan con w6: sale antes w1, que tiene menor id.
+  assert.deepEqual(play(deck, LIST, Array(12).fill(true)),
+    ['w1', 'w2', 'w3', 'w4', 'w5', 'w1', 'w2', 'w3', 'w4', 'w5', 'w6', 'w6']);
+  assert.equal(core.nextId(deck, LIST), 'w7');
 });
 
-test('la cola es la misma que moviendo las palabras en una lista', () => {
-  for (const accuracy of [1, 0.85, 0.5]) {
-    const rand = seeded(7);
-    const deck = core.newDeckState();
-    const list = [...LIST];
-    const hits = {};
-    for (let t = 0; t < 4000; t++) {
-      const id = list.shift();
-      assert.equal(core.nextId(deck, LIST), id, `tarjeta ${t}`);
-      const ok = rand() < accuracy;
-      hits[id] = ok ? (hits[id] || 0) + 1 : 0;
-      list.splice(ok ? Math.min(3 * 2 ** hits[id], LIST.length) - 1 : 0, 0, id);
-      core.answer(deck, LIST, id, ok, 'pc', new Date(1e12 + t));
-    }
-    assert.deepEqual(order(deck, LIST), list);
-  }
-});
-
-test('clave intermedia', () => {
-  for (const [a, b] of [['00001', '00002'], ['00010', '000101'], ['', '00001'], ['0000z', '00010'], ['10202', undefined], ['zz', undefined]]) {
-    const k = core.keyBetween(a, b);
-    assert.ok(a < k && (b === undefined || k < b), `${a} < ${k} < ${b}`);
-  }
-});
-
-test('se puede contestar una palabra que ya no es la primera, y con claves repetidas', () => {
+test('una palabra fallada tiene space 1 y sale otra vez', () => {
   const deck = core.newDeckState();
-  core.answer(deck, LIST, 'w3', false, 'pc');
-  assert.equal(core.nextId(deck, LIST), 'w3');
-  for (const id of ['w1', 'w2']) deck.cards[id] = { hits: 1, pos: '00006', seen: 1, right: 1, at: 1 };
-  assert.equal(core.answer(deck, LIST, 'w3', true, 'pc'), 6);
-  assert.ok(Math.abs(order(deck, LIST).indexOf('w3') - 5) <= 1);
+  assert.deepEqual(play(deck, LIST, [true, false, false, true, true]), ['w1', 'w2', 'w2', 'w2', 'w3']);
+});
+
+test('el space de una palabra no cambia mientras no se contesta', () => {
+  const deck = core.newDeckState();
+  play(deck, LIST, [true]);
+  play(deck, LIST, Array(4).fill(true));
+  assert.equal(deck.cards.w1.space, 6);
 });
 
 test('contadores del día y días seguidos', () => {
   const ids = [...'abc'];
   const deck = core.newDeckState();
   const at = (day, h = 10) => new Date(2026, 11, day, h);
-  core.answer(deck, ids, 'a', false, 'pc', at(20));
-  core.answer(deck, ids, 'a', true, 'pc', at(22));
-  core.answer(deck, ids, 'b', true, 'movil', at(23));
+  core.answer(deck, 3, 'a', false, 'pc', at(20));
+  core.answer(deck, 3, 'a', true, 'pc', at(22));
+  core.answer(deck, 3, 'b', true, 'movil', at(23));
   assert.equal(core.answeredOn(deck, '2026-12-20'), 1);
   assert.equal(core.newOn(deck, '2026-12-22'), 0);
   assert.equal(core.answeredTotal(deck), 3);
@@ -93,12 +66,12 @@ test('contadores del día y días seguidos', () => {
 test('fusión: gana el repaso más reciente y las tarjetas de cada aparato se suman', () => {
   const ids = [...'abcdef'];
   const base = core.newDeckState();
-  core.answer(base, ids, 'a', true, 'pc', new Date(1000));
+  core.answer(base, 3, 'a', true, 'pc', new Date(1000));
   const pc = structuredClone(base);
   const phone = structuredClone(base);
-  core.answer(pc, ids, 'a', true, 'pc', new Date(2000));
-  core.answer(phone, ids, 'a', false, 'movil', new Date(3000));
-  core.answer(phone, ids, 'b', true, 'movil', new Date(4000));
+  core.answer(pc, 3, 'a', true, 'pc', new Date(2000));
+  core.answer(phone, 3, 'a', false, 'movil', new Date(3000));
+  core.answer(phone, 3, 'b', true, 'movil', new Date(4000));
   const one = core.mergeDeck(structuredClone(pc), phone);
   const two = core.mergeDeck(structuredClone(phone), pc);
   assert.deepEqual(one, two);

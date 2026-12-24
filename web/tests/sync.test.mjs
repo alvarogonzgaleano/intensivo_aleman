@@ -59,13 +59,12 @@ class FakeServer {
   }
 }
 
-const LIST = ['haus', 'baum', ...Array.from({ length: 2345 }, (_, i) => `w${i}`)];
 let n = 0;
 let time = 1_000_000;
 const device = () => { const s = new MemoryStorage(); return new Store(s, () => `aparato-${++n}`); };
 function practise(store, id, ok = true) {
   const date = new Date((time += 1000));
-  core.answer(store.state.decks.vocabulary, LIST, id, ok, store.device, date);
+  core.answer(store.state.decks.vocabulary, 10_000, id, ok, store.device, date);
   store.touch('vocabulary', id, core.dayKey(date));
 }
 const cards = (store) => store.state.decks.vocabulary.cards;

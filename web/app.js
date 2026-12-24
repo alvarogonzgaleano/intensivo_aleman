@@ -107,7 +107,7 @@ function checkWritten() {
 function finish(correct) {
   const { id } = card.word;
   const before = core.answeredOn(deck(), core.dayKey());
-  card.space = core.answer(deck(), ids, id, correct, store.device);
+  card.space = core.answer(deck(), ids.length, id, correct, store.device);
   card.correct = correct;
   card.phase = 'done';
   card.goalReached = before < goal() && before + 1 >= goal();
@@ -187,7 +187,7 @@ function reveal(w) {
       </div>
       ${mistakes.length ? `<p class="mistakes">${mistakes.join('<br>')}</p>` : ''}
       ${w.translations_en.slice(0, 2).map((t) => `<p class="translation" lang="en">${esc(t)}</p>`).join('')}
-      <p class="note">${card.space === 1 ? 'Vuelve a salir ahora.' : `Vuelve tras ${card.space - 1} tarjetas.`} Pulsa cualquier palabra alemana para ver su página.</p>
+      <p class="note">Aciertos seguidos: ${deck().cards[w.id]?.hits ?? 0}. Space: ${card.space}. Pulsa cualquier palabra alemana para ver su página.</p>
       ${card.goalReached ? '<p class="goal-done">Meta de hoy cumplida. Puedes seguir si quieres.</p>' : ''}
       ${store.failed ? '<p class="mistakes">Este navegador no deja guardar el progreso. Guarda una copia en Ajustes.</p>' : ''}
     </section>`;
