@@ -72,6 +72,33 @@ create table if not exists public.bank_tests (
 );
 create index if not exists bank_tests_article on public.bank_tests (article_id);
 
+-- Vídeos de TV: sus tests, dictados y respuestas. El vídeo y el subtítulo no se suben.
+create table if not exists public.videos (
+  user_id    uuid not null default auth.uid() references auth.users on delete cascade,
+  id         text not null check (length(id) between 8 and 60),
+  title      text not null check (length(title) <= 500),
+  subs       text not null check (length(subs) <= 32),  -- huella del subtítulo
+  data       jsonb not null check (length(data::text) <= 1000000),
+  created_at bigint not null,               -- en ms
+  changed_at bigint not null,               -- último cambio, en ms
+  deleted    boolean not null default false,
+  updated_at timestamptz not null default clock_timestamp(),
+  primary key (user_id, id)
+);
+create index if not exists videos_changes on public.videos (user_id, updated_at);
+
+-- Tests de TV que ven todos los usuarios del proyecto, sin las respuestas de nadie. Los usa quien tenga el mismo subtítulo.
+create table if not exists public.bank_video_tests (
+  id         text primary key check (length(id) = 32),
+  subs       text not null check (length(subs) = 32),
+  part       int not null check (part between 0 and 100),
+  level      text not null check (level in ('A2', 'B1', 'B2', 'C1')),
+  tests      jsonb not null check (length(tests::text) <= 200000),
+  shared_by  uuid default auth.uid() references auth.users on delete set null,
+  created_at timestamptz not null default clock_timestamp()
+);
+create index if not exists bank_video_tests_subs on public.bank_video_tests (subs);
+
 -- Las tablas creadas antes de Syntax y Theory o de Speaking no admitían sus colas.
 alter table public.card_progress drop constraint if exists card_progress_deck_check;
 alter table public.card_progress add constraint card_progress_deck_check
@@ -87,11 +114,14 @@ alter table public.daily_progress enable row level security;
 alter table public.articles       enable row level security;
 alter table public.bank_articles  enable row level security;
 alter table public.bank_tests     enable row level security;
+alter table public.videos         enable row level security;
+alter table public.bank_video_tests enable row level security;
 
 drop policy if exists "solo lo suyo" on public.profiles;
 drop policy if exists "solo lo suyo" on public.card_progress;
 drop policy if exists "solo lo suyo" on public.daily_progress;
 drop policy if exists "solo lo suyo" on public.articles;
+drop policy if exists "solo lo suyo" on public.videos;
 create policy "solo lo suyo" on public.profiles for all to authenticated
   using (user_id = (select auth.uid())) with check (user_id = (select auth.uid()));
 create policy "solo lo suyo" on public.card_progress for all to authenticated
@@ -100,10 +130,12 @@ create policy "solo lo suyo" on public.daily_progress for all to authenticated
   using (user_id = (select auth.uid())) with check (user_id = (select auth.uid()));
 create policy "solo lo suyo" on public.articles for all to authenticated
   using (user_id = (select auth.uid())) with check (user_id = (select auth.uid()));
+create policy "solo lo suyo" on public.videos for all to authenticated
+  using (user_id = (select auth.uid())) with check (user_id = (select auth.uid()));
 
 -- El banco lo leen todos los usuarios; cada uno solo añade y retira lo suyo, y nadie cambia lo compartido.
 do $$ declare t text; begin
-  foreach t in array array['bank_articles', 'bank_tests'] loop
+  foreach t in array array['bank_articles', 'bank_tests', 'bank_video_tests'] loop
     execute format('drop policy if exists "leer el banco" on public.%I', t);
     execute format('drop policy if exists "compartir" on public.%I', t);
     execute format('drop policy if exists "retirar lo suyo" on public.%I', t);
@@ -112,12 +144,12 @@ do $$ declare t text; begin
     execute format('create policy "retirar lo suyo" on public.%I for delete to authenticated using (shared_by = (select auth.uid()))', t);
   end loop;
 end $$;
-revoke all on public.bank_articles, public.bank_tests from anon, authenticated;
-grant select, insert, delete on public.bank_articles, public.bank_tests to authenticated;
+revoke all on public.bank_articles, public.bank_tests, public.bank_video_tests from anon, authenticated;
+grant select, insert, delete on public.bank_articles, public.bank_tests, public.bank_video_tests to authenticated;
 
-revoke all on public.profiles, public.card_progress, public.daily_progress, public.articles from anon;
+revoke all on public.profiles, public.card_progress, public.daily_progress, public.articles, public.videos from anon;
 grant select, insert, update, delete
-  on public.profiles, public.card_progress, public.daily_progress, public.articles to authenticated;
+  on public.profiles, public.card_progress, public.daily_progress, public.articles, public.videos to authenticated;
 
 -- Sube los cambios de un aparato en una sola operación. De cada tarjeta queda el repaso más reciente.
 -- Devuelve la época vigente: si es posterior a la del aparato, no se guarda nada y tiene que descargar.
@@ -138,6 +170,7 @@ begin
     delete from public.card_progress where user_id = uid;
     delete from public.daily_progress where user_id = uid;
     delete from public.articles where user_id = uid;
+    delete from public.videos where user_id = uid;
     update public.profiles set epoch = p_epoch where user_id = uid;
   end if;
 
@@ -194,3 +227,29 @@ end $$;
 
 revoke execute on function public.push_articles(bigint, jsonb) from public, anon;
 grant execute on function public.push_articles(bigint, jsonb) to authenticated;
+
+-- Lo mismo para los vídeos de TV.
+create or replace function public.push_videos(p_epoch bigint, p_rows jsonb) returns bigint
+language plpgsql security invoker set search_path = '' as $$
+declare
+  uid uuid := auth.uid();
+  current_epoch bigint;
+begin
+  if uid is null then raise exception 'not signed in' using errcode = '42501'; end if;
+  insert into public.profiles (user_id, epoch) values (uid, p_epoch) on conflict (user_id) do nothing;
+  select epoch into current_epoch from public.profiles where user_id = uid for update;
+  if current_epoch <> p_epoch then return current_epoch; end if;
+
+  insert into public.videos as t (user_id, id, title, subs, data, created_at, changed_at, deleted)
+  select uid, v.id, v.title, v.subs, v.data, v.created_at, v.changed_at, v.deleted
+  from jsonb_to_recordset(p_rows)
+    as v(id text, title text, subs text, data jsonb, created_at bigint, changed_at bigint, deleted boolean)
+  on conflict (user_id, id) do update
+    set title = excluded.title, subs = excluded.subs, data = excluded.data,
+        changed_at = excluded.changed_at, deleted = excluded.deleted, updated_at = clock_timestamp()
+    where excluded.changed_at > t.changed_at;
+  return p_epoch;
+end $$;
+
+revoke execute on function public.push_videos(bigint, jsonb) from public, anon;
+grant execute on function public.push_videos(bigint, jsonb) to authenticated;

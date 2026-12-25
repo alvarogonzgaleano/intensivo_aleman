@@ -198,3 +198,15 @@ test('página de la palabra: ejemplos y familia', () => {
   assert.equal(new Set(page.examples.map((e) => e.de)).size, page.examples.length);
   assert.ok(page.family.length > 3 && page.family.every((w) => w.root === 'fahren'));
 });
+
+test('une los verbos separados y las formas que no están en la tabla', () => {
+  const read = (f) => JSON.parse(readFileSync(new URL(`../../data/${f}`, import.meta.url)));
+  const { words } = read('words.json');
+  const lookup = core.formIndex(words, read('forms.json'), read('verbs.json').verbs);
+  const linked = (text) => Object.fromEntries(core.textParts(text, lookup).filter((p) => p.id).map((p) => [p.text, words.find((w) => w.id === p.id).word]));
+  assert.equal(linked('Er ruft mich morgen an.').ruft, 'anrufen');
+  assert.equal(linked('Steig endlich ein!').Steig, 'einsteigen');
+  assert.equal(linked('Er geht an die Tür.').geht, 'gehen');
+  assert.equal(linked('Das hat sie gesagt.').gesagt, 'sagen');
+  assert.equal(linked('In den Strassen ist es ruhig.').Strassen, 'Straße');
+});

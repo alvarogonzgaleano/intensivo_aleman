@@ -4,7 +4,7 @@ App web para aprender alemán. Uso personal, sin ánimo de lucro. Se usa en el o
 
 **https://alvarogonzgaleano.github.io/intensivo_aleman/**
 
-En el móvil tiene **Vocabulary** (10.202 palabras ordenadas por frecuencia y agrupadas por familias, 84 de ellas propias del alemán estándar de Suiza), **Verbs** y **Articles**; en el ordenador, además, **Syntax** y **Theory**.
+En el móvil tiene **Vocabulary** (10.202 palabras ordenadas por frecuencia y agrupadas por familias, 84 de ellas propias del alemán estándar de Suiza), **Verbs** y **Articles**; en el ordenador, además, **Syntax**, **Theory** y **TV**.
 
 ## Instalarla
 
@@ -52,13 +52,29 @@ Los artículos y sus respuestas se guardan en el aparato y en la nube, donde sol
 
 **Banco común.** Los artículos con enlace y sus preguntas, sin las respuestas, los pueden usar gratis los demás usuarios del mismo proyecto de Supabase; un texto pegado solo se comparte si se pide. Al pegar un enlace que ya está guardado, la app lo ofrece antes de gastar nada. Borrar un artículo propio, o todo el progreso, no lo quita del banco: lo retira quien lo compartió, desde el artículo. Es para uso personal, así que los registros de Supabase tienen que seguir cerrados.
 
+## Cómo funciona TV
+
+Se abre un vídeo del ordenador con su subtítulo alemán. Cada 5 minutos, más o menos, la película se para al final de una escena y sale un test de 4 opciones; cada 5 tests hay un dictado de una frase ya oída. Las palabras del subtítulo que están en la lista se pueden pulsar: el vídeo se para, se abre la página de la palabra y al cerrarla sigue.
+
+- **Archivos.** Un `.mp4` (H.264 y AAC) y su `.srt` o `.vtt`. Ninguno de los dos se sube ni se guarda en la nube. Un `.mkv` se convierte con [ffmpeg](https://ffmpeg.org/download.html), que saca también el subtítulo que lleve dentro:
+
+  ```
+  ffmpeg -i peli.mkv -map 0:v:0 -map 0:a:0 -c:v copy -c:a aac peli.mp4 -map 0:s:0 peli.srt
+  ```
+
+- **Tests.** Los crea Claude Sonnet 5.6 a partir del subtítulo, con la misma clave y el mismo límite que Articles, por tramos de media hora según se avanza: se calculan unos 0,2 $ por una película de 90 minutos. La app descarta los que preguntan por algo que aún no se ha dicho.
+- **Dictados.** No usan IA. La frase se oye con 6 segundos más a cada lado y sin imagen, se escribe lo que falta en medio y la app marca las diferencias; quien escribe decide si vale. Si el subtítulo no coincide con el audio, el dictado se anula y sale otro.
+- **Repetir** los fallos es gratis y no cambia los aciertos de Progreso. TV no toca las colas de Vocabulary ni de Verbs.
+
+El título, los tests, las respuestas y el minuto se guardan en el aparato y en la nube. Los tests, sin las respuestas, los usa gratis cualquier usuario del mismo proyecto de Supabase que abra el mismo subtítulo. Chrome y Edge recuerdan dónde está el vídeo; en los demás navegadores hay que elegirlo otra vez para seguir.
+
 ## Progreso y sincronización
 
 El progreso se guarda en el aparato después de cada respuesta. Con un usuario de Supabase se sincroniza además con los otros aparatos: de cada palabra vale el repaso más reciente, y lo practicado antes de entrar se conserva. En Ajustes se puede guardar una copia en un archivo; al cargarla se suma al progreso actual. Con la sesión cerrada, borrar el progreso vacía solo ese aparato; con la sesión abierta borra también la nube y los demás aparatos.
 
 Para conectar un proyecto de Supabase:
 
-1. Ejecuta [`supabase/schema.sql`](supabase/schema.sql) en el **SQL Editor**.
+1. Ejecuta [`supabase/schema.sql`](supabase/schema.sql) en el **SQL Editor**. Hay que volver a ejecutarlo cuando cambia; no borra nada.
 2. En **Authentication**, desactiva los registros nuevos y crea a mano los usuarios, ya confirmados.
 3. Pon la URL y la clave *publishable* en [`web/config.js`](web/config.js). La clave secreta no se usa y no debe estar en el repositorio.
 
@@ -82,6 +98,11 @@ web/            la app (JavaScript sin dependencias ni compilación)
   articles-extract.js  saca el artículo de una página web
   articles-store.js  artículos guardados y sincronizados
   articles-ui.js  pantallas de Articles
+  ai-form.js    clave, límite y nivel, para Articles y TV
+  tv.js         subtítulos, cortes, tests y dictados de TV, sin interfaz
+  tv-ai.js      tests con Claude a partir del subtítulo
+  tv-store.js   vídeos guardados, subtítulos de este aparato y tests compartidos
+  tv-ui.js      pantallas de TV
   build.sh      prepara la web en _site/
 data/           lista de palabras (formato y edición en data/README.md)
 tools/          generan data/words.json, data/forms.json y data/verbs.json
