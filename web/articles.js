@@ -132,7 +132,16 @@ export function newArticle({ title, source, url, text }, now = Date.now(), id = 
   return { id, title: title.slice(0, 300), source: source.slice(0, 200), url, text, rounds: [], created: now, at: now, deleted: false };
 }
 
-export const lastRound = (a) => a.rounds.at(-1) || null;
+const TRACKING = /^(utm_|fbclid|gclid|at_|wt_|xtor)/i;
+function bareUrl(text) {
+  const url = new URL(text);
+  for (const name of [...url.searchParams.keys()]) if (TRACKING.test(name)) url.searchParams.delete(name);
+  return `${url.hostname.replace(/^www\./, '')}${url.pathname.replace(/\/$/, '')}${url.search}`;
+}
+/** El mismo enlace, sin contar lo que añaden al compartir. */
+export const sameUrl = (a, b) => Boolean(a && b) && bareUrl(a) === bareUrl(b);
+
+export const untouched = (r) => r.answers.every((a) => a === null);
 export const finished = (r) => r.answers.every((a) => a !== null);
 export const score = (r) => r.questions.filter((q, i) => r.answers[i] === q.answer).length;
 export const missed = (r) => r.questions.flatMap((q, i) => (r.answers[i] === q.answer ? [] : [i]));

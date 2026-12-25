@@ -283,7 +283,10 @@ input.gap:not([type=checkbox]) { display: inline-block; width: 8em; height: 44px
 #article-text { font-size: 18px; line-height: 1.65; }
 #article-text p { margin-top: 14px; }
 mark { padding: 2px 0; border-radius: 3px; background: color-mix(in srgb, var(--accent) 38%, transparent); color: inherit; }
-.article-end { margin-top: 32px; }
+#article-end { display: flex; flex-wrap: wrap; gap: 4px 24px; margin-top: 32px; }
+.tests { list-style: none; padding: 0; margin-bottom: 0; }
+.tests li { display: flex; align-items: center; gap: 12px; padding: 8px 0; border-top: 1px solid var(--line); }
+.block > .note + ul { margin-top: 8px; }
 #pane > * + *, #pane .creating > * + *, #article-more > * + * { margin-top: 14px; }
 #pane .options, #pane .panel { margin-top: 16px; }
 .pane-title { font-size: 20px; font-weight: 650; }

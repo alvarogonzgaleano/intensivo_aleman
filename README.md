@@ -46,9 +46,11 @@ Se pega el enlace de un artículo alemán, o su texto, se comprueba que está co
 - **Coste.** Las preguntas usan Claude Sonnet 5.6 y se pagan con una clave propia de [Claude Console](https://platform.claude.com/settings/keys), unos 0,05 $ por artículo. La clave se guarda solo en cada aparato: no se sincroniza ni va en la copia de seguridad. La app calcula el gasto del mes de ese aparato y deja de llamar a Claude antes de pasar el límite que se ponga.
 - **Comprobación.** La app descarta las preguntas cuya cita no está en el artículo o que tienen opciones repetidas, y las pide otra vez una sola vez.
 - **Artículos largos.** Los que pasan de 4.000 palabras se dividen en partes.
-- **Repetir los fallos** es gratis y no cambia los aciertos de Progreso. Articles no toca las colas de Vocabulary ni de Verbs.
+- **Repetir** un test o solo sus fallos es gratis y no cambia los aciertos de Progreso. Articles no toca las colas de Vocabulary ni de Verbs.
 
 Los artículos y sus respuestas se guardan en el aparato y en la nube, donde solo los ve su usuario.
+
+**Banco común.** Los artículos con enlace y sus preguntas, sin las respuestas, los pueden usar gratis los demás usuarios del mismo proyecto de Supabase; un texto pegado solo se comparte si se pide. Al pegar un enlace que ya está guardado, la app lo ofrece antes de gastar nada. Borrar un artículo propio, o todo el progreso, no lo quita del banco: lo retira quien lo compartió, desde el artículo. Es para uso personal, así que los registros de Supabase tienen que seguir cerrados.
 
 ## Cómo funciona Speaking
 
@@ -82,6 +84,7 @@ web/            la app (JavaScript sin dependencias ni compilación)
   verbs-ui.js   pantallas de Verbs
   articles.js   revistas, texto y citas de Articles, sin interfaz
   articles-ai.js  preguntas con Claude y límite de gasto
+  articles-bank.js  banco común de artículos y tests
   articles-extract.js  saca el artículo de una página web
   articles-store.js  artículos guardados y sincronizados
   articles-ui.js  pantallas de Articles
