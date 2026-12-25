@@ -1,0 +1,28 @@
+name: App iOS
+
+# Va aparte de CI y solo se ejecuta si cambia la app de iOS: necesita una máquina
+# Mac de GitHub y, si no hay ninguna libre en 15 minutos, la ejecución falla.
+on:
+  pull_request:
+    paths:
+      - 'IntensivoAleman/**'
+      - 'IntensivoAleman.xcodeproj/**'
+  push:
+    branches: [main]
+    paths:
+      - 'IntensivoAleman/**'
+      - 'IntensivoAleman.xcodeproj/**'
+  workflow_dispatch:
+
+jobs:
+  ios-build:
+    name: Compilar la app iOS (simulador)
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - run: xcodebuild -version
+      - run: |
+          xcodebuild -project IntensivoAleman.xcodeproj -scheme IntensivoAleman \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO build | tail -n 40
+          test ${PIPESTATUS[0]} -eq 0
