@@ -1,6 +1,7 @@
 // Progreso guardado en este aparato (localStorage). Sin interfaz ni red.
 
 import { newDeckState, mergeDeck } from './core.js';
+import { LEVELS } from './articles.js';
 
 const PREFIX = 'gogoethe-progress-v1:';
 const DEVICE_KEY = 'gogoethe-device';
@@ -8,11 +9,12 @@ const OWNER_KEY = 'gogoethe-owner';
 export const LOCAL = 'local'; // progreso anterior a entrar con un usuario
 export const DECKS = ['vocabulary', 'verbs', 'topics', 'speaking']; // topics: temas de Syntax y Theory
 
-/** `goals` lleva la meta diaria de cada cola y, en `tenses`, los tiempos activos de Verbs (ver buildQueue). */
+/** `goals` lleva la meta diaria de cada cola y, en `tenses`, los tiempos activos de Verbs (ver buildQueue); `level` es el nivel de las preguntas de Articles. */
 const newSettings = (settings) => ({
   goals: {
     ...Object.fromEntries(DECKS.map((d) => [d, Number(settings?.goals?.[d]) || null])),
     tenses: Object.fromEntries(Object.entries(settings?.goals?.tenses || {}).filter(([, n]) => Number.isSafeInteger(n))),
+    level: LEVELS.includes(settings?.goals?.level) ? settings.goals.level : null,
   },
   at: Number(settings?.at) || 0,
 });
@@ -21,6 +23,7 @@ const newSettings = (settings) => ({
  * epoch: cambia al borrar todo el progreso; lo de una época anterior ya no cuenta.
  * wipe: se borró aquí con la sesión abierta y falta subirlo. Sin esta marca nunca se borra la nube.
  * dirty: lo que aún no se ha subido. cursor: hasta dónde se ha descargado.
+ * wipedAt: cuándo se borró todo aquí; los artículos escritos antes ya no cuentan. articlesCursor: como cursor.
  * refetch: la app ha estrenado una cola y hay que volver a descargarlo todo, porque antes se saltaba sus filas.
  */
 export function newState(epoch = 0) {
@@ -32,6 +35,8 @@ export function newState(epoch = 0) {
     dirty: { cards: {}, days: {}, settings: false },
     wipe: false,
     cursor: null,
+    wipedAt: 0,
+    articlesCursor: null,
   };
 }
 
@@ -45,6 +50,8 @@ export function parseState(data) {
   if (data.dirty) s.dirty = { ...s.dirty, ...data.dirty };
   s.wipe = data.wipe === true;
   s.cursor = data.cursor || null;
+  s.wipedAt = Number(data.wipedAt) || 0;
+  s.articlesCursor = data.articlesCursor || null;
   return s;
 }
 
@@ -160,6 +167,9 @@ export class Store {
 
   setGoal(deck, goal, now) { this.changeGoals({ [deck]: goal }, now); }
 
+  /** Nivel de las preguntas de Articles. */
+  setLevel(level, now) { this.changeGoals({ level }, now); }
+
   /** Tiempos activos de Verbs: { praesens: 1, perfekt: 40 }. */
   setTenses(tenses, now) { this.changeGoals({ tenses }, now); }
 
@@ -194,12 +204,13 @@ export class Store {
     this.state.cursor = cursor; // sin él parecería un aparato nuevo y volvería a descargarlo todo
     this.state.dirty.settings = true;
     this.state.wipe = true;
+    this.state.wipedAt = now;
     this.save();
   }
 
-  exportJson() {
+  exportJson(articles = []) {
     const { version, epoch, decks, settings } = this.state;
-    return JSON.stringify({ app: 'gogoethe', version, epoch, decks, settings });
+    return JSON.stringify({ app: 'gogoethe', version, epoch, decks, settings, articles });
   }
 
   importJson(text) {

@@ -6,20 +6,20 @@ import { DECKS, newState } from './store.js';
 
 const PAGE = 1000;       // máximo de filas por petición en Supabase
 const CHUNK = 500;       // tarjetas por subida
-const OVERLAP = 60_000;  // se vuelve a pedir el último minuto, por si dos subidas se cruzaron
+export const OVERLAP = 60_000;  // se vuelve a pedir el último minuto, por si dos subidas se cruzaron
 
 const splitKey = (key) => { const i = key.indexOf('/'); return [key.slice(0, i), key.slice(i + 1)]; };
 
-async function fetchAll(client, table, since, order) {
+export async function fetchAll(client, table, since, order, page = PAGE) {
   const rows = [];
-  for (let from = 0; ; from += PAGE) {
+  for (let from = 0; ; from += page) {
     let q = client.from(table).select('*');
     if (since) q = q.gte('updated_at', since);
     for (const column of order) q = q.order(column);
-    const { data, error } = await q.range(from, from + PAGE - 1);
+    const { data, error } = await q.range(from, from + page - 1);
     if (error) throw error;
     rows.push(...data);
-    if (data.length < PAGE) return rows;
+    if (data.length < page) return rows;
   }
 }
 
@@ -39,10 +39,12 @@ async function pull(client, store) {
       state.epoch = profile.epoch;                 // primera vez con este usuario: se suma lo local
     } else if (profile.epoch > state.epoch) {
       store.state = newState(profile.epoch);       // otro aparato borró todo el progreso
+      store.state.wipedAt = Date.now();
     } else if (profile.epoch < state.epoch) {
       if (state.wipe) return;                      // borrado con la sesión abierta y aún sin subir
       state.epoch = profile.epoch;                 // borrado solo local: se recupera lo de la nube
       state.cursor = null;
+      state.articlesCursor = null;
     }
     if (profile.settings_at > store.state.settings.at) {
       store.state.settings = { goals: { ...profile.goals }, at: profile.settings_at };
@@ -146,9 +148,10 @@ export async function syncOnce(client, store) {
  * status: 'off' | 'signed-out' | 'syncing' | 'ok' | 'offline' | 'error'
  */
 export class Sync {
-  constructor(client, store, onChange) {
+  constructor(client, store, onChange, articles = null) {
     this.client = client;
     this.store = store;
+    this.articles = articles;
     this.onChange = onChange;
     this.user = null;
     this.status = client ? 'signed-out' : 'off';
@@ -218,6 +221,7 @@ export class Sync {
       this.set('syncing');
       try {
         await syncOnce(this.client, this.store);
+        await this.articles?.sync(this.client);
         if (this.user) this.set('ok');
       } catch (e) {
         const offline = /fetch|network|load failed/i.test(e?.message || '');

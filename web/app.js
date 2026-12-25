@@ -5,6 +5,9 @@ import { SUPABASE_URL, SUPABASE_KEY } from './config.js';
 import { createTopics } from './topics.js';
 import { createVerbs } from './verbs-ui.js';
 import { createSpeaking } from './speaking-ui.js';
+import { createArticles } from './articles-ui.js';
+import { Articles, IdbBackend } from './articles-store.js';
+import { Budget } from './articles-ai.js';
 
 const DECK = 'vocabulary';
 const PREFS_KEY = 'gogoethe-prefs';
@@ -18,6 +21,7 @@ let byId = new Map();
 let lookup = () => null;
 let wordForms = {};
 const store = new Store(localStorage);
+const articles = new Articles(store, new IdbBackend());
 let sync = new Sync(null, store, () => {});
 
 const deck = () => store.state.decks[DECK];
@@ -389,7 +393,7 @@ $('open-stats').addEventListener('click', () => {
     </section>
     <section>
       <h3>Otras modalidades</h3>
-      ${list([...verbs.stats(), ...topics.stats(), ...speakingMode.stats()])}
+      ${list([...verbs.stats(), ...topics.stats(), ...articlesMode.stats(), ...speakingMode.stats()])}
     </section>`;
   $('stats').showModal();
   $('stats').scrollTop = 0;
@@ -451,10 +455,12 @@ function openSettings() {
   $('audio').checked = prefs.audio;
   $('write').checked = prefs.write;
   $('backup-note').textContent = '';
+  articlesMode.settings($('articles-settings'));
   renderAccount();
   $('settings').showModal();
 }
 $('open-settings').addEventListener('click', openSettings);
+$('settings').addEventListener('close', () => articlesMode.settingsClosed());
 $('goal').addEventListener('change', () => { if (!setGoal(Number($('goal').value))) $('goal').value = goal() || ''; });
 $('verbs-goal').addEventListener('change', () => {
   if (!verbs.setGoal(Number($('verbs-goal').value))) $('verbs-goal').value = store.state.settings.goals.verbs || '';
@@ -466,7 +472,7 @@ $('audio').addEventListener('change', (e) => {
 $('write').addEventListener('change', (e) => setPref('write', e.target.checked));
 $('export').addEventListener('click', () => {
   const a = document.createElement('a');
-  a.href = URL.createObjectURL(new Blob([store.exportJson()], { type: 'application/json' }));
+  a.href = URL.createObjectURL(new Blob([store.exportJson(articles.exportRows())], { type: 'application/json' }));
   a.download = `gogoethe-${core.dayKey()}.json`;
   document.body.append(a);
   a.click();
@@ -477,9 +483,12 @@ $('import').addEventListener('change', async (e) => {
   const file = e.target.files[0];
   e.target.value = '';
   if (!file) return;
-  const ok = store.importJson(await file.text());
+  const text = await file.text();
+  const ok = store.importJson(text);
   $('backup-note').textContent = ok ? 'Copia cargada y sumada a tu progreso.' : 'Ese archivo no es una copia de GoGoethe.';
   if (!ok) return;
+  await articles.merge([JSON.parse(text).articles ?? []].flat(), true);
+  articlesMode.refresh();
   sync.schedule(0);
   if (card?.phase === 'choose') card = null;
   render();
@@ -491,7 +500,13 @@ $('reset').addEventListener('click', () => {
   const question = sync.user ? '¿Borrar todo tu progreso, también en la nube y en tus otros aparatos? No se puede deshacer.'
     : '¿Borrar el progreso de este aparato? No se puede deshacer.';
   if (!confirm(question)) return;
-  if (sync.user) store.resetEverywhere(); else store.clearDevice();
+  if (sync.user) {
+    store.resetEverywhere();
+    articles.load().then(articlesMode.refresh);
+  } else {
+    articles.forget(store.owner).then(articlesMode.refresh);
+    store.clearDevice();
+  }
   sync.schedule(0);
   $('settings').close();
   card = null;
@@ -518,13 +533,32 @@ const speakingMode = createSpeaking($('speaking'), store, {
   esc, german, speakButton, speak, silence, audioOn: () => prefs.audio,
   saved(name, id, day) { store.touch(name, id, day); sync.schedule(); },
 });
+const articlesMode = createArticles($('articles'), store, articles, new Budget(localStorage), {
+  esc, german, fetchPage,
+  signedIn: () => Boolean(sync.user),
+  changed() { sync.schedule(); },
+});
 const MODES = {
   vocabulary: { main: 'main', open: render },
   verbs: { main: 'verbs', open: () => verbs.open(location.hash) },
   syntax: { main: 'topics', open: () => topics.open(location.hash) },
   theory: { main: 'topics', open: () => topics.open(location.hash) },
+  articles: { main: 'articles', open: () => articlesMode.open(location.hash) },
   speaking: { main: 'speaking', open: () => speakingMode.open() },
 };
+
+/** Página de un enlace, leída por la función de Supabase. Los errores llevan `code` (ver articles-ui.js). */
+async function fetchPage(url) {
+  const fail = (code) => { throw Object.assign(new Error(code), { code }); };
+  if (!sync.user) fail('signed_out');
+  if (!navigator.onLine) fail('offline');
+  const { data, error } = await sync.client.functions.invoke('fetch-article', { body: { url } });
+  if (!error) return data;
+  const res = error.context;
+  if (!(res instanceof Response)) return fail('missing'); // sin la función, el navegador ni siquiera deja ver la respuesta
+  const { error: code } = await res.json().catch(() => ({}));
+  return fail(typeof code === 'string' ? code : res.status === 404 ? 'missing' : res.status === 401 ? 'jwt' : 'blocked');
+}
 
 function showMode() {
   const name = location.hash.slice(1).split('/')[0];
@@ -551,9 +585,11 @@ function onSync() {
   if (!words.length) return;
   topics.refresh();
   verbs.refresh();
+  articlesMode.refresh();
   if (store.owner !== shownOwner || store.state.epoch !== shownEpoch) {
     shownOwner = store.owner;
     shownEpoch = store.state.epoch;
+    articles.load().then(articlesMode.refresh);
     if (card?.phase !== 'write') card = null;
   }
   if (!goal()) { if (card || !$('welcome')) render(); }
@@ -600,11 +636,12 @@ async function start() {
   byId = new Map(words.map((w) => [w.id, w]));
   speakingMode.setWords(words);
   showMode();
+  articles.load().then(articlesMode.refresh);
   loadTopics();
   fetch('verbs.json').then((r) => (r.ok ? r.json() : null)).catch(() => null).then((list) => verbs.setVerbs(list));
 
   try {
-    sync = new Sync(await createClient(SUPABASE_URL, SUPABASE_KEY), store, onSync);
+    sync = new Sync(await createClient(SUPABASE_URL, SUPABASE_KEY), store, onSync, articles);
     await sync.start();
   } catch (e) {
     console.error('Supabase:', e);

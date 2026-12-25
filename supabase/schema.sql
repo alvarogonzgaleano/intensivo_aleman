@@ -34,6 +34,23 @@ create table if not exists public.daily_progress (
 );
 create index if not exists daily_progress_changes on public.daily_progress (user_id, updated_at);
 
+-- Artículos de Articles: su texto, las preguntas y las respuestas.
+create table if not exists public.articles (
+  user_id    uuid not null default auth.uid() references auth.users on delete cascade,
+  id         text not null check (length(id) between 8 and 60),
+  title      text not null check (length(title) <= 500),
+  source     text not null check (length(source) <= 200),
+  url        text not null check (length(url) <= 2000),
+  body       text not null check (length(body) <= 200000),
+  rounds     jsonb not null default '[]',   -- preguntas, soluciones y respuestas
+  created_at bigint not null,               -- en ms
+  changed_at bigint not null,               -- último cambio, en ms
+  deleted    boolean not null default false,
+  updated_at timestamptz not null default clock_timestamp(),
+  primary key (user_id, id)
+);
+create index if not exists articles_changes on public.articles (user_id, updated_at);
+
 -- Las tablas creadas antes de Syntax y Theory o de Speaking no admitían sus colas.
 alter table public.card_progress drop constraint if exists card_progress_deck_check;
 alter table public.card_progress add constraint card_progress_deck_check
@@ -46,20 +63,24 @@ alter table public.daily_progress add constraint daily_progress_deck_check
 alter table public.profiles       enable row level security;
 alter table public.card_progress  enable row level security;
 alter table public.daily_progress enable row level security;
+alter table public.articles       enable row level security;
 
 drop policy if exists "solo lo suyo" on public.profiles;
 drop policy if exists "solo lo suyo" on public.card_progress;
 drop policy if exists "solo lo suyo" on public.daily_progress;
+drop policy if exists "solo lo suyo" on public.articles;
 create policy "solo lo suyo" on public.profiles for all to authenticated
   using (user_id = (select auth.uid())) with check (user_id = (select auth.uid()));
 create policy "solo lo suyo" on public.card_progress for all to authenticated
   using (user_id = (select auth.uid())) with check (user_id = (select auth.uid()));
 create policy "solo lo suyo" on public.daily_progress for all to authenticated
   using (user_id = (select auth.uid())) with check (user_id = (select auth.uid()));
+create policy "solo lo suyo" on public.articles for all to authenticated
+  using (user_id = (select auth.uid())) with check (user_id = (select auth.uid()));
 
-revoke all on public.profiles, public.card_progress, public.daily_progress from anon;
+revoke all on public.profiles, public.card_progress, public.daily_progress, public.articles from anon;
 grant select, insert, update, delete
-  on public.profiles, public.card_progress, public.daily_progress to authenticated;
+  on public.profiles, public.card_progress, public.daily_progress, public.articles to authenticated;
 
 -- Sube los cambios de un aparato en una sola operación. De cada tarjeta queda el repaso más reciente.
 -- Devuelve la época vigente: si es posterior a la del aparato, no se guarda nada y tiene que descargar.
@@ -79,6 +100,7 @@ begin
   if p_epoch > current_epoch then
     delete from public.card_progress where user_id = uid;
     delete from public.daily_progress where user_id = uid;
+    delete from public.articles where user_id = uid;
     update public.profiles set epoch = p_epoch where user_id = uid;
   end if;
 
@@ -109,3 +131,29 @@ end $$;
 
 revoke execute on function public.push_progress(bigint, jsonb, jsonb, jsonb) from public, anon;
 grant execute on function public.push_progress(bigint, jsonb, jsonb, jsonb) to authenticated;
+
+-- Lo mismo para los artículos: de cada uno queda el cambio más reciente. No guarda nada si la época no es la vigente.
+create or replace function public.push_articles(p_epoch bigint, p_rows jsonb) returns bigint
+language plpgsql security invoker set search_path = '' as $$
+declare
+  uid uuid := auth.uid();
+  current_epoch bigint;
+begin
+  if uid is null then raise exception 'not signed in' using errcode = '42501'; end if;
+  insert into public.profiles (user_id, epoch) values (uid, p_epoch) on conflict (user_id) do nothing;
+  select epoch into current_epoch from public.profiles where user_id = uid for update;
+  if current_epoch <> p_epoch then return current_epoch; end if;
+
+  insert into public.articles as t (user_id, id, title, source, url, body, rounds, created_at, changed_at, deleted)
+  select uid, a.id, a.title, a.source, a.url, a.body, a.rounds, a.created_at, a.changed_at, a.deleted
+  from jsonb_to_recordset(p_rows)
+    as a(id text, title text, source text, url text, body text, rounds jsonb, created_at bigint, changed_at bigint, deleted boolean)
+  on conflict (user_id, id) do update
+    set title = excluded.title, source = excluded.source, url = excluded.url, body = excluded.body, rounds = excluded.rounds,
+        changed_at = excluded.changed_at, deleted = excluded.deleted, updated_at = clock_timestamp()
+    where excluded.changed_at > t.changed_at;
+  return p_epoch;
+end $$;
+
+revoke execute on function public.push_articles(bigint, jsonb) from public, anon;
+grant execute on function public.push_articles(bigint, jsonb) to authenticated;

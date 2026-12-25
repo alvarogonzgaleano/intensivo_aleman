@@ -4,61 +4,7 @@ import * as core from '../core.js';
 import { Store, LOCAL, parseState } from '../store.js';
 import { syncOnce } from '../sync.js';
 import { finishTopic } from '../exercises.js';
-
-class MemoryStorage {
-  constructor() { this.map = new Map(); }
-  getItem(k) { return this.map.get(k) ?? null; }
-  setItem(k, v) { this.map.set(k, String(v)); }
-  removeItem(k) { this.map.delete(k); }
-}
-
-/** Imita lo que usa la app de Supabase, con las mismas reglas que supabase/schema.sql. */
-class FakeServer {
-  constructor() { this.users = {}; this.clock = Date.now(); this.maxRows = 1000; }
-
-  user(id) { return (this.users[id] ??= { profile: null, cards: new Map(), days: new Map() }); }
-
-  client(id) {
-    const server = this;
-    const now = () => new Date((server.clock += 1)).toISOString();
-    return {
-      from(table) {
-        const u = server.user(id);
-        let rows = { profiles: u.profile ? [u.profile] : [], card_progress: [...u.cards.values()],
-          daily_progress: [...u.days.values()] }[table].map((r) => ({ ...r }));
-        const q = {
-          select: () => q,
-          gte: (c, v) => { rows = rows.filter((r) => r[c] >= v); return q; },
-          order: () => q,
-          maybeSingle: async () => ({ data: rows[0] || null, error: null }),
-          range: async (a, b) => ({ data: rows.slice(a, Math.min(b + 1, a + server.maxRows)), error: null }),
-        };
-        return q;
-      },
-      async rpc(name, { p_epoch, p_cards, p_days, p_settings }) {
-        assert.equal(name, 'push_progress');
-        if (server.down) return { data: null, error: new Error('Failed to fetch') };
-        const u = server.user(id);
-        u.profile ??= { epoch: p_epoch, goals: {}, settings_at: 0 };
-        if (p_epoch < u.profile.epoch) return { data: u.profile.epoch, error: null };
-        if (p_epoch > u.profile.epoch) { u.cards.clear(); u.days.clear(); u.profile.epoch = p_epoch; }
-        for (const c of p_cards) {
-          const k = `${c.deck}/${c.card_id}`;
-          if (!u.cards.has(k) || c.last_at > u.cards.get(k).last_at) u.cards.set(k, { ...c, updated_at: now() });
-        }
-        for (const d of p_days) {
-          const k = `${d.deck}/${d.day}/${d.device}`;
-          const old = u.days.get(k) || { answers: 0, fresh: 0 };
-          u.days.set(k, { ...d, answers: Math.max(d.answers, old.answers), fresh: Math.max(d.fresh, old.fresh), updated_at: now() });
-        }
-        if (p_settings && p_settings.at > u.profile.settings_at) {
-          Object.assign(u.profile, { goals: p_settings.goals, settings_at: p_settings.at });
-        }
-        return { data: p_epoch, error: null };
-      },
-    };
-  }
-}
+import { FakeServer, MemoryStorage } from './fake-server.mjs';
 
 const LIST = ['haus', 'baum', ...Array.from({ length: 2345 }, (_, i) => `w${i}`)];
 let n = 0;
