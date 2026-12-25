@@ -4,7 +4,7 @@ App web para aprender alemán. Uso personal, sin ánimo de lucro. Se usa en el o
 
 **https://alvarogonzgaleano.github.io/intensivo_aleman/**
 
-En el móvil tiene **Vocabulary** (10.202 palabras ordenadas por frecuencia y agrupadas por familias, 84 de ellas propias del alemán estándar de Suiza), **Verbs** y **Articles**; en el ordenador, además, **Syntax**, **Theory** y **Speaking**.
+En el móvil tiene **Vocabulary** (10.202 palabras ordenadas por frecuencia y agrupadas por familias, 84 de ellas propias del alemán estándar de Suiza), **Verbs** y **Articles**; en el ordenador, además, **Syntax** y **Theory**.
 
 ## Instalarla
 
@@ -52,12 +52,6 @@ Los artículos y sus respuestas se guardan en el aparato y en la nube, donde sol
 
 **Banco común.** Los artículos con enlace y sus preguntas, sin las respuestas, los pueden usar gratis los demás usuarios del mismo proyecto de Supabase; un texto pegado solo se comparte si se pide. Al pegar un enlace que ya está guardado, la app lo ofrece antes de gastar nada. Borrar un artículo propio, o todo el progreso, no lo quita del banco: lo retira quien lo compartió, desde el artículo. Es para uso personal, así que los registros de Supabase tienen que seguir cerrados.
 
-## Cómo funciona Speaking
-
-Está en el ordenador. Se oye una de las oraciones de Vocabulary, se repite en voz alta y se marcan las palabras que el navegador no ha reconocido. Se puede repetir hasta que salga entera, que cuenta como acierto; si se pasa a la siguiente sin conseguirlo, cuenta como fallo y vuelve unas frases después. Tiene su propio orden y no cambia las colas de Vocabulary ni de Verbs.
-
-El reconocimiento es el del navegador, gratis y sin IA de pago. Funciona en Google Chrome y Safari; Firefox no lo tiene, y Chromium, Brave y otros parecidos no suelen traerlo aunque digan que sí. La app sigue escuchando hasta que sale la frase, hay un silencio después de hablar o se pulsa el botón. Según el navegador, la voz se envía a su servicio en internet para pasarla a texto. Tiende a adivinar lo que se quería decir: detecta palabras que no se entienden, pero no pule el acento.
-
 ## Progreso y sincronización
 
 El progreso se guarda en el aparato después de cada respuesta. Con un usuario de Supabase se sincroniza además con los otros aparatos: de cada palabra vale el repaso más reciente, y lo practicado antes de entrar se conserva. En Ajustes se puede guardar una copia en un archivo; al cargarla se suma al progreso actual. Con la sesión cerrada, borrar el progreso vacía solo ese aparato; con la sesión abierta borra también la nube y los demás aparatos.
@@ -88,8 +82,6 @@ web/            la app (JavaScript sin dependencias ni compilación)
   articles-extract.js  saca el artículo de una página web
   articles-store.js  artículos guardados y sincronizados
   articles-ui.js  pantallas de Articles
-  speaking.js   frases y comparación con lo que se ha oído, sin interfaz
-  speaking-ui.js  pantalla de Speaking
   build.sh      prepara la web en _site/
 data/           lista de palabras (formato y edición en data/README.md)
 tools/          generan data/words.json, data/forms.json y data/verbs.json
@@ -100,6 +92,8 @@ IntensivoAleman/, Tests/   app nativa de iOS anterior, sustituida por la web
 `cd web && npm test` ejecuta las pruebas. Para verla en local: `web/build.sh && python3 -m http.server -d _site`.
 
 Cada cambio en `main` se publica en GitHub Pages (`.github/workflows/pages.yml`).
+
+**Speaking**, retirado a propósito el 25-12-2026: se oía una frase, se repetía y se marcaban las palabras no reconocidas. Volverá más adelante. El código está en el commit `a6a34cbb` (`web/speaking.js`, `web/speaking-ui.js` y `web/tests/speaking.test.mjs`; PR 14 y 15). La cola `speaking` sigue en `web/store.js` y en `supabase/schema.sql` para no perder lo practicado.
 
 ## Licencia
 

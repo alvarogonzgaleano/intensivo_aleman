@@ -7,7 +7,7 @@ const PREFIX = 'gogoethe-progress-v1:';
 const DEVICE_KEY = 'gogoethe-device';
 const OWNER_KEY = 'gogoethe-owner';
 export const LOCAL = 'local'; // progreso anterior a entrar con un usuario
-export const DECKS = ['vocabulary', 'verbs', 'topics', 'speaking']; // topics: temas de Syntax y Theory
+export const DECKS = ['vocabulary', 'verbs', 'topics', 'speaking']; // topics: temas de Syntax y Theory; speaking: retirado de la web, se guarda lo practicado
 
 /** `goals` lleva la meta diaria de cada cola y, en `tenses`, los tiempos activos de Verbs (ver buildQueue); `level` es el nivel de las preguntas de Articles. */
 const newSettings = (settings) => ({
