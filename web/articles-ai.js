@@ -3,7 +3,7 @@
 import { QUESTIONS, findQuote } from './articles.js';
 
 export const MODEL = 'claude-sonnet-5-6';
-const PRICE = { input: 2e-6, output: 10e-6 }; // dólares por token
+export const PRICE = { input: 2e-6, output: 10e-6 }; // dólares por token
 const MAX_TOKENS = 16_000;
 const USUAL_OUTPUT = 4500;
 const KEY = 'gogoethe-ai';
@@ -34,7 +34,7 @@ export const SCHEMA = {
   additionalProperties: false,
 };
 
-const DIFFICULTY = {
+export const DIFFICULTY = {
   A2: 'Short, direct questions about facts stated in the text. Main clauses and very common words only.',
   B1: 'Questions about main ideas, reasons and consequences. Simple subordinate clauses and everyday vocabulary.',
   B2: 'Questions about relations between ideas, nuance and what can be concluded from the text. Paraphrase instead of repeating its words.',
@@ -141,9 +141,11 @@ function explain(e, sdk) {
 
 export const loadSdk = async () => (await import('./vendor/anthropic-1.25.0.js')).Anthropic;
 
-/** Una llamada. Apunta su coste también cuando la respuesta no sirve. */
-async function ask(client, budget, article, level, count, previous, onProgress) {
-  const expected = estimate(article.text);
+/**
+ * Una llamada que contesta con un JSON del esquema `schema`, o null si la respuesta no sirve. Apunta su coste también
+ * entonces. `mark` es un texto que sale una vez por pregunta, para saber cuántas van.
+ */
+export async function askClaude(client, budget, { system, prompt, schema, expected, mark, onProgress = () => {} }) {
   if (!budget.allows(expected)) throw new AiError('limit');
   if (!budget.add(0)) throw new AiError('storage'); // sin poder apuntar el gasto no hay límite que valga
   let started = false;
@@ -154,12 +156,12 @@ async function ask(client, budget, article, level, count, previous, onProgress) 
       max_tokens: MAX_TOKENS,
       betas: ['server-side-fallback-2026-07-01'],
       fallbacks: 'default', // si un filtro rechaza por error una noticia, contesta otro modelo
-      system: SYSTEM,
-      messages: [{ role: 'user', content: buildPrompt(article, level, count, previous) }],
-      output_config: { effort: 'medium', format: { type: 'json_schema', schema: SCHEMA } },
+      system,
+      messages: [{ role: 'user', content: prompt }],
+      output_config: { effort: 'medium', format: { type: 'json_schema', schema } },
     });
     stream.on('streamEvent', (event) => { if (event.type === 'message_start') started = true; });
-    stream.on('text', (_, soFar) => onProgress((soFar.match(/"quote"/g) || []).length));
+    stream.on('text', (_, soFar) => onProgress(soFar.split(mark).length - 1));
     message = await stream.finalMessage();
   } catch (e) {
     if (started) budget.add(expected); // se cortó a medias: se cobra algo, pero no se sabe cuánto
@@ -167,43 +169,53 @@ async function ask(client, budget, article, level, count, previous, onProgress) 
   }
   budget.add(costOf(message.usage));
   if (message.stop_reason === 'refusal') throw new AiError('refused');
-  if (message.stop_reason !== 'end_turn') return [];
+  if (message.stop_reason !== 'end_turn') return null;
   try {
-    return JSON.parse(message.content.findLast((b) => b.type === 'text').text).questions;
-  } catch { return []; }
+    return JSON.parse(message.content.findLast((b) => b.type === 'text').text);
+  } catch { return null; }
+}
+
+/** Ejecuta `work(cliente)` y convierte cualquier fallo en un AiError con su motivo. */
+export async function withClaude(budget, work, sdk = null) {
+  let Sdk = sdk;
+  if (!Sdk) {
+    try { Sdk = await loadSdk(); } catch (e) { throw new AiError('offline', e.message); }
+  }
+  try {
+    return await work(new Sdk({ apiKey: budget.key, dangerouslyAllowBrowser: true }));
+  } catch (e) {
+    throw explain(e, Sdk);
+  }
 }
 
 /**
  * Crea las preguntas de un artículo. Las que no valen se piden otra vez, una sola vez.
  * `previous` son las preguntas ya hechas de ese artículo.
  */
-export async function createQuestions({ article, level, previous = [], budget, onProgress = () => {}, sdk = null }) {
-  let Sdk = sdk;
-  if (!Sdk) {
-    try { Sdk = await loadSdk(); } catch (e) { throw new AiError('offline', e.message); }
-  }
-  const client = new Sdk({ apiKey: budget.key, dangerouslyAllowBrowser: true });
-  const good = [];
-  try {
+export function createQuestions({ article, level, previous = [], budget, onProgress = () => {}, sdk = null }) {
+  return withClaude(budget, async (client) => {
+    const good = [];
     for (let attempt = 0; attempt < 2 && good.length < QUESTIONS; attempt++) {
       const have = good.length;
+      const asked = [...previous, ...good.map((q) => q.question)];
       let list;
       try {
-        list = await ask(client, budget, article, level, QUESTIONS - have,
-          [...previous, ...good.map((q) => q.question)], (n) => onProgress(Math.min(QUESTIONS, have + n)));
+        const answer = await askClaude(client, budget, {
+          system: SYSTEM, prompt: buildPrompt(article, level, QUESTIONS - have, asked), schema: SCHEMA, expected: estimate(article.text),
+          mark: '"quote"', onProgress: (n) => onProgress(Math.min(QUESTIONS, have + n)),
+        });
+        list = answer?.questions;
       } catch (e) {
         if (have >= QUESTIONS / 2) break; // mejor las que hay que perder lo pagado
         throw e;
       }
-      const seen = new Set([...previous, ...good.map((q) => q.question)].map(same));
+      const seen = new Set(asked.map(same));
       for (const q of usableQuestions(list, article.text)) {
         if (good.length < QUESTIONS && !seen.has(same(q.question))) good.push(q);
         seen.add(same(q.question));
       }
     }
-  } catch (e) {
-    throw explain(e, Sdk);
-  }
-  if (good.length < QUESTIONS / 2) throw new AiError('failed', 'too few usable questions');
-  return good;
+    if (good.length < QUESTIONS / 2) throw new AiError('failed', 'too few usable questions');
+    return good;
+  }, sdk);
 }

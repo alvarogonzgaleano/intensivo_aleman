@@ -9,7 +9,7 @@ const OWNER_KEY = 'gogoethe-owner';
 export const LOCAL = 'local'; // progreso anterior a entrar con un usuario
 export const DECKS = ['vocabulary', 'verbs', 'topics', 'speaking']; // topics: temas de Syntax y Theory; speaking: retirado de la web, se guarda lo practicado
 
-/** `goals` lleva la meta diaria de cada cola y, en `tenses`, los tiempos activos de Verbs (ver buildQueue); `level` es el nivel de las preguntas de Articles. */
+/** `goals` lleva la meta diaria de cada cola y, en `tenses`, los tiempos activos de Verbs (ver buildQueue); `level` es el nivel de las preguntas de Articles y TV. */
 const newSettings = (settings) => ({
   goals: {
     ...Object.fromEntries(DECKS.map((d) => [d, Number(settings?.goals?.[d]) || null])),
@@ -23,7 +23,8 @@ const newSettings = (settings) => ({
  * epoch: cambia al borrar todo el progreso; lo de una época anterior ya no cuenta.
  * wipe: se borró aquí con la sesión abierta y falta subirlo. Sin esta marca nunca se borra la nube.
  * dirty: lo que aún no se ha subido. cursor: hasta dónde se ha descargado.
- * wipedAt: cuándo se borró todo aquí; los artículos escritos antes ya no cuentan. articlesCursor: como cursor.
+ * wipedAt: cuándo se borró todo aquí; los artículos y vídeos escritos antes ya no cuentan. articlesCursor y
+ * videosCursor: como cursor.
  * refetch: la app ha estrenado una cola y hay que volver a descargarlo todo, porque antes se saltaba sus filas.
  */
 export function newState(epoch = 0) {
@@ -37,6 +38,7 @@ export function newState(epoch = 0) {
     cursor: null,
     wipedAt: 0,
     articlesCursor: null,
+    videosCursor: null,
   };
 }
 
@@ -52,6 +54,7 @@ export function parseState(data) {
   s.cursor = data.cursor || null;
   s.wipedAt = Number(data.wipedAt) || 0;
   s.articlesCursor = data.articlesCursor || null;
+  s.videosCursor = data.videosCursor || null;
   return s;
 }
 
@@ -167,7 +170,7 @@ export class Store {
 
   setGoal(deck, goal, now) { this.changeGoals({ [deck]: goal }, now); }
 
-  /** Nivel de las preguntas de Articles. */
+  /** Nivel de las preguntas de Articles y TV. */
   setLevel(level, now) { this.changeGoals({ level }, now); }
 
   /** Tiempos activos de Verbs: { praesens: 1, perfekt: 40 }. */
@@ -208,9 +211,9 @@ export class Store {
     this.save();
   }
 
-  exportJson(articles = []) {
+  exportJson(articles = [], videos = []) {
     const { version, epoch, decks, settings } = this.state;
-    return JSON.stringify({ app: 'gogoethe', version, epoch, decks, settings, articles });
+    return JSON.stringify({ app: 'gogoethe', version, epoch, decks, settings, articles, videos });
   }
 
   importJson(text) {

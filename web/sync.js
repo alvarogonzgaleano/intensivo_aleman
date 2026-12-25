@@ -45,6 +45,7 @@ async function pull(client, store) {
       state.epoch = profile.epoch;                 // borrado solo local: se recupera lo de la nube
       state.cursor = null;
       state.articlesCursor = null;
+      state.videosCursor = null;
     }
     if (profile.settings_at > store.state.settings.at) {
       store.state.settings = { goals: { ...profile.goals }, at: profile.settings_at };
@@ -144,15 +145,15 @@ export async function syncOnce(client, store) {
 }
 
 /**
- * Sincronización de la app. `onChange` avisa de que el progreso o el estado han cambiado.
+ * Sincronización de la app. `onChange` avisa de que el progreso o el estado han cambiado. `saved` son las parejas
+ * [lo guardado, su banco común] de Articles y de TV.
  * status: 'off' | 'signed-out' | 'syncing' | 'ok' | 'offline' | 'error'
  */
 export class Sync {
-  constructor(client, store, onChange, articles = null, bank = null) {
+  constructor(client, store, onChange, saved = []) {
     this.client = client;
     this.store = store;
-    this.articles = articles;
-    this.bank = bank;
+    this.saved = saved;
     this.onChange = onChange;
     this.user = null;
     this.status = client ? 'signed-out' : 'off';
@@ -181,7 +182,7 @@ export class Sync {
       this.sync();
     } else {
       clearTimeout(this.timer);
-      this.bank?.clear();
+      for (const [, bank] of this.saved) bank.clear();
       this.set('signed-out');
     }
   }
@@ -223,8 +224,10 @@ export class Sync {
       this.set('syncing');
       try {
         await syncOnce(this.client, this.store);
-        await this.articles?.sync(this.client);
-        if (await this.bank?.sync(this.client)) await this.articles.sync(this.client);
+        for (const [rows, bank] of this.saved) {
+          await rows.sync(this.client);
+          if (await bank.sync(this.client)) await rows.sync(this.client);
+        }
         if (this.user) this.set('ok');
       } catch (e) {
         const offline = /fetch|network|load failed/i.test(e?.message || '');

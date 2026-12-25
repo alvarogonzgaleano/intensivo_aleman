@@ -236,14 +236,77 @@ export const audioFile = (text) => `audio/${audioKey(text)}.mp3`;
 
 const TOKEN = /[\p{L}]+(?:-[\p{L}]+)*/gu;
 
-/** Función que busca la palabra de la lista a la que pertenece una forma: ging → gehen. */
-export function formIndex(words, forms = {}) {
+/**
+ * Formas que no salen en los textos de la lista y por eso faltan en forms.json: conjugaciones, plurales y
+ * terminaciones de los adjetivos. `pairs` une un verbo separado: «an ruft» → anrufen.
+ */
+function derivedForms(words, verbs) {
+  const forms = new Map();
+  const pairs = new Map();
+  const heads = new Map();
+  const add = (form, id) => { if (form && !forms.has(form)) forms.set(form, id); };
+  for (const w of words) {
+    if (!heads.has(w.word)) heads.set(w.word, w.id);
+    if (w.pos !== 'noun') continue;
+    for (const p of [w.plural, ...(w.plural_alt || [])].filter(Boolean)) { add(p, w.id); if (!/[ns]$/.test(p)) add(`${p}n`, w.id); }
+    if (w.article !== 'die') { add(`${w.word}s`, w.id); add(`${w.word}es`, w.id); }
+  }
+  for (const v of verbs) {
+    const id = heads.get(v.verb);
+    if (!id) continue;
+    const prefix = (v.sep || '').replace(' ', '');
+    for (const form of [v.pr, v.pt, v.k1, v.k2, v.im || []].flat().flatMap((f) => f.split('|'))) {
+      add(prefix + form, id);
+      if (prefix && !pairs.has(`${prefix} ${form}`)) pairs.set(`${prefix} ${form}`, id);
+    }
+    for (const form of [...v.p2.split('|'), v.p1]) add(form, id);
+    if (prefix) add(`${prefix}zu${v.verb.slice(prefix.length)}`, id);
+  }
+  for (const w of words) {
+    if (w.pos !== 'adj') continue;
+    const stem = w.word.replace(/e$/, '');
+    for (const step of ['', 'er', /[dtsßxz]$/.test(stem) ? 'est' : 'st']) for (const end of ['e', 'en', 'em', 'er', 'es']) add(stem + step + end, w.id);
+    add(`${stem}er`, w.id);
+  }
+  return { forms, pairs };
+}
+
+/**
+ * Función que busca la palabra de la lista a la que pertenece una forma: ging → gehen. Con `verbs`
+ * (data/verbs.json) reconoce además las conjugaciones que no salen en los textos de la lista.
+ * `pair(forma, partícula)` busca un verbo separado: ruft + an → anrufen.
+ */
+export function formIndex(words, forms = {}, verbs = []) {
   const heads = new Map();
   const byRank = [...words].sort((a, b) => (a.rank || 1e6) - (b.rank || 1e6));
   for (const w of byRank) if (!heads.has(w.word)) heads.set(w.word, w.id);
+  const derived = verbs.length ? derivedForms(byRank, verbs) : { forms: new Map(), pairs: new Map() };
+  const small = (token) => token.charAt(0).toLocaleLowerCase('de') + token.slice(1);
   const find = (token) => heads.get(token) || (Object.hasOwn(forms, token) ? forms[token] : null);
-  // A principio de frase, «Kommst» es «kommst».
-  return (token) => find(token) || find(token.charAt(0).toLocaleLowerCase('de') + token.slice(1));
+  // A principio de frase, «Kommst» es «kommst». Con la ortografía suiza, «Strasse» es «Straße».
+  const known = (token) => find(token) || find(small(token)) || derived.forms.get(token) || derived.forms.get(small(token)) || null;
+  const lookup = (token) => known(token) || (token.includes('ss') ? known(token.replace('ss', 'ß')) : null);
+  lookup.pair = (form, particle) => derived.pairs.get(`${particle} ${form}`) || derived.pairs.get(`${particle} ${small(form)}`) || null;
+  return lookup;
+}
+
+// Una partícula separada cierra su frase: «Er ruft seine Mutter an.», «Komm rein und setz dich».
+const CLAUSE_END = /^\s*(?:$|[.,;:!?…"“”»«)–]|-\s|(?:und|oder|aber|denn)\b)/;
+const CLAUSE_BREAK = /[.,;:!?…–]/;
+
+/** Verbos separados de una frase: posición de cada una de sus dos partes → id. */
+function separated(sentence, tokens, pair) {
+  const found = new Map();
+  if (!pair) return found;
+  tokens.forEach((m, j) => {
+    if (!CLAUSE_END.test(sentence.slice(m.index + m[0].length))) return;
+    for (let i = j - 1; i >= 0; i--) {
+      if (CLAUSE_BREAK.test(sentence.slice(tokens[i].index + tokens[i][0].length, tokens[i + 1].index))) return;
+      const id = pair(tokens[i][0], m[0]);
+      if (id) { found.set(tokens[i].index, id).set(m.index, id); return; }
+    }
+  });
+  return found;
 }
 
 /**
@@ -265,10 +328,12 @@ export function textParts(sentence, lookup, word = null) {
     }
   }
   const pieces = marked.map(([a, b]) => ({ a, b, id: word.id, bold: true }));
-  for (const m of sentence.matchAll(TOKEN)) {
+  const tokens = [...sentence.matchAll(TOKEN)];
+  const split = separated(sentence, tokens, lookup.pair);
+  for (const m of tokens) {
     const a = m.index;
     const b = a + m[0].length;
-    const id = lookup(m[0]);
+    const id = split.get(a) || lookup(m[0]);
     if (id && !marked.some(([x, y]) => a < y && x < b)) pieces.push({ a, b, id, bold: false });
   }
   pieces.sort((x, y) => x.a - y.a);

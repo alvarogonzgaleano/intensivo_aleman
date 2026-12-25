@@ -2,9 +2,9 @@
 
 import * as logic from './articles.js';
 import { AiError, createQuestions, estimate, looksLikeKey } from './articles-ai.js';
+import { AI_ERRORS, KEYS_URL, budgetFields, budgetSetup, costNote, dollars, levelButtons, markLevel, saveBudget } from './ai-form.js';
 import { extractArticle } from './articles-extract.js';
 
-const KEYS_URL = 'https://platform.claude.com/settings/keys';
 const FETCH_ERRORS = {
   signed_out: 'Para abrir enlaces, entra con tu usuario en Ajustes.',
   offline: 'Sin conexión no se puede abrir un enlace.',
@@ -16,18 +16,6 @@ const FETCH_ERRORS = {
   empty: 'En esa página no se encuentra el texto de un artículo. Puede ser una portada o estar detrás de un muro de pago.',
   blocked: 'Esa página no se ha podido leer.',
 };
-const AI_ERRORS = {
-  key: 'La clave no es válida o no tiene permiso. Revísala en Ajustes.',
-  credit: 'Tu cuenta de Claude no tiene saldo.',
-  busy: 'Claude está saturado. Vuelve a intentarlo en un momento.',
-  offline: 'No hay conexión con Claude. Vuelve a intentarlo.',
-  limit: 'Con estas preguntas pasarías tu límite de este mes. Puedes subirlo en Ajustes.',
-  refused: 'Claude no ha querido hacer preguntas sobre este artículo.',
-  storage: 'Este navegador no deja guardar el gasto, así que no se puede respetar tu límite.',
-  failed: 'Las preguntas no han salido bien. Vuelve a intentarlo.',
-};
-
-const dollars = (n) => `${n.toLocaleString('es', { minimumFractionDigits: 2, maximumFractionDigits: 2 })} $`;
 const number = (n) => n.toLocaleString('es', { useGrouping: 'always' });
 const percent = (part, total) => `${Math.round((part / total) * 100)} %`;
 
@@ -199,35 +187,17 @@ export function createArticles(root, store, articles, bank, budget, ui) {
     const cost = estimate(text);
     return `
       <div class="creator">
-        <div class="level-choice"><span>Nivel de las preguntas</span>${levelButtons()}</div>
-        ${budget.ready ? '' : `<div class="panel">
-          <p>Las preguntas las crea Claude y se pagan con tu cuenta. <a href="${KEYS_URL}" target="_blank" rel="noopener">Crea una clave</a> y pégala aquí. Se queda en este aparato.</p>
-          ${budgetFields()}
-        </div>`}
+        <div class="level-choice"><span>Nivel de las preguntas</span>${levelButtons(level())}</div>
+        ${budgetSetup(budget, esc)}
         <button class="primary wide">${label}</button>
-        <p class="note">Unos ${dollars(cost)}. ${budget.limit ? `Este mes llevas ${dollars(budget.spent())} de ${dollars(budget.limit)} en este aparato.` : ''}</p>
+        <p class="note">${costNote(budget, cost)}</p>
         ${saveOnly ? '<button type="submit" class="link" name="only" formnovalidate>Guardar y leer sin preguntas</button>' : ''}
         <p class="mistakes" role="alert"></p>
       </div>`;
   }
 
-  const levelButtons = () => `<span class="segment">${logic.LEVELS.map((l) => `<button type="button" data-level="${l}" aria-pressed="${l === level()}" class="${l === level() ? 'on' : ''}">${l}</button>`).join('')}</span>`;
-  const budgetFields = () => `
-    <label class="field">Clave de Claude<input name="key" type="password" autocomplete="off" spellcheck="false" placeholder="sk-ant-…" value="${esc(budget.key)}"></label>
-    <label class="field">Límite de gasto al mes, en dólares<input name="limit" type="number" inputmode="decimal" min="0.5" max="500" step="0.5" value="${budget.limit ?? 5}"></label>`;
-
-  /** Guarda la clave y el límite del formulario. Devuelve lo que falla, o ''. */
-  function saveBudget(form) {
-    if (!form.elements.key) return '';
-    const key = form.elements.key.value.trim();
-    const limit = Number(form.elements.limit.value);
-    if (!looksLikeKey(key)) return 'Pega la clave completa. Empieza por «sk-ant-».';
-    if (!(limit > 0)) return 'Pon un límite de gasto.';
-    return budget.write({ key, limit }) ? '' : 'Este navegador no deja guardar la clave.';
-  }
-
   async function saveDraft(form, questions) {
-    const problem = questions ? saveBudget(form) : '';
+    const problem = questions ? saveBudget(budget, form) : '';
     if (problem) { form.querySelector('[role=alert]').textContent = problem; return; }
     const { parts, part, url, source } = draft;
     const name = form.elements.title.value.trim() || draft.title;
@@ -524,7 +494,7 @@ export function createArticles(root, store, articles, bank, budget, ui) {
   function setLevel(value, box) {
     store.setLevel(value);
     ui.changed();
-    for (const b of box.children) { b.classList.toggle('on', b.dataset.level === value); b.setAttribute('aria-pressed', b.dataset.level === value); }
+    markLevel(box, value);
   }
 
   root.addEventListener('input', (e) => {
@@ -539,7 +509,7 @@ export function createArticles(root, store, articles, bank, budget, ui) {
     if (form.id === 'article-add') add(form.elements.input.value, e.submitter?.name === 'again');
     if (form.id === 'article-save') saveDraft(form, e.submitter?.name !== 'only');
     if (form.id === 'article-more') {
-      const problem = saveBudget(form);
+      const problem = saveBudget(budget, form);
       if (problem) form.querySelector('.creator [role=alert]').textContent = problem;
       else generate(view.id);
     }
@@ -582,9 +552,9 @@ export function createArticles(root, store, articles, bank, budget, ui) {
       }
     },
     settings(box) {
-      box.innerHTML = `<h3>Articles</h3>
-        <div class="row"><span>Nivel de las preguntas</span>${levelButtons()}</div>
-        ${budgetFields()}
+      box.innerHTML = `<h3>Articles y TV</h3>
+        <div class="row"><span>Nivel de las preguntas</span>${levelButtons(level())}</div>
+        ${budgetFields(budget, esc)}
         <p class="mistakes" role="alert"></p>
         <p class="note">Este mes: ${dollars(budget.spent())} (estimado). La clave, el límite y el gasto son de este aparato. <a href="${KEYS_URL}" target="_blank" rel="noopener">Crear una clave</a></p>`;
       box.onclick = (e) => { const b = e.target.closest('[data-level]'); if (b) setLevel(b.dataset.level, b.parentElement); };

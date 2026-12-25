@@ -7,7 +7,7 @@
 import { newArticle, parseArticle } from './articles.js';
 import { fetchAll } from './sync.js';
 
-async function hash(value) {
+export async function hash(value) {
   const bytes = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(value));
   return [...new Uint8Array(bytes)].slice(0, 16).map((b) => b.toString(16).padStart(2, '0')).join('');
 }
