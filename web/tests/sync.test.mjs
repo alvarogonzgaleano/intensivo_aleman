@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import * as core from '../core.js';
-import { Store, LOCAL } from '../store.js';
+import { Store, LOCAL, parseState } from '../store.js';
 import { syncOnce } from '../sync.js';
 import { finishTopic } from '../exercises.js';
 
@@ -284,4 +284,25 @@ test('si la base de datos aún no admite los temas, lo demás se sincroniza y el
   await syncOnce(client, store);
   assert.equal(server.user('ana').cards.get('topics/S01').hits, 90);
   assert.deepEqual(store.state.dirty.cards, {});
+});
+
+test('un aparato que estrena una cola descarga lo que su versión anterior se saltó', async () => {
+  const server = new FakeServer();
+  const [pc, phone] = [device(), device()];
+  for (const s of [pc, phone]) s.switchOwner('ana');
+  practise(pc, 'haus');
+  await syncOnce(server.client('ana'), pc);
+  core.answer(pc.state.decks.speaking, ['haus'], 'haus', true, pc.device);
+  pc.touch('speaking', 'haus', core.dayKey());
+  await syncOnce(server.client('ana'), pc);
+
+  // El otro aparato, con la versión sin Speaking, ya ha descargado hasta después de esas filas.
+  phone.state.cursor = new Date(Date.now() + 3600_000).toISOString();
+  const saved = JSON.parse(JSON.stringify(phone.state));
+  delete saved.decks.speaking;
+  phone.state = parseState(saved);
+  assert.equal(phone.state.refetch, true);
+  await syncOnce(server.client('ana'), phone);
+  assert.equal(phone.state.decks.speaking.cards.haus.hits, 1);
+  assert.equal(parseState(JSON.parse(JSON.stringify(phone.state))).refetch, undefined);
 });

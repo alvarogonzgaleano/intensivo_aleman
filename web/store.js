@@ -6,7 +6,7 @@ const PREFIX = 'gogoethe-progress-v1:';
 const DEVICE_KEY = 'gogoethe-device';
 const OWNER_KEY = 'gogoethe-owner';
 export const LOCAL = 'local'; // progreso anterior a entrar con un usuario
-export const DECKS = ['vocabulary', 'verbs', 'topics']; // topics: temas de Syntax y Theory
+export const DECKS = ['vocabulary', 'verbs', 'topics', 'speaking']; // topics: temas de Syntax y Theory
 
 /** `goals` lleva la meta diaria de cada cola y, en `tenses`, los tiempos activos de Verbs (ver buildQueue). */
 const newSettings = (settings) => ({
@@ -21,6 +21,7 @@ const newSettings = (settings) => ({
  * epoch: cambia al borrar todo el progreso; lo de una época anterior ya no cuenta.
  * wipe: se borró aquí con la sesión abierta y falta subirlo. Sin esta marca nunca se borra la nube.
  * dirty: lo que aún no se ha subido. cursor: hasta dónde se ha descargado.
+ * refetch: la app ha estrenado una cola y hay que volver a descargarlo todo, porque antes se saltaba sus filas.
  */
 export function newState(epoch = 0) {
   return {
@@ -38,6 +39,7 @@ export function newState(epoch = 0) {
 export function parseState(data) {
   if (!data || data.version !== 1 || typeof data.decks !== 'object' || !data.decks) return null;
   const s = newState(Number(data.epoch) || 0);
+  if (data.refetch || DECKS.some((d) => !data.decks[d])) s.refetch = true;
   for (const d of DECKS) mergeDeck(s.decks[d], validDeck(data.decks[d]));
   s.settings = newSettings(data.settings);
   if (data.dirty) s.dirty = { ...s.dirty, ...data.dirty };

@@ -39,6 +39,12 @@ Cada ficha es un verbo en un tiempo y se escriben todas sus personas. Hay 1.851 
 - Se aceptan todas las variantes correctas (*stünde / stände*, *habe gestanden / bin gestanden*) y ss en lugar de ß.
 - La cola sigue la misma regla que Vocabulary. Al activar un tiempo, sus fichas entran a la altura de la que toca en ese momento y se van alternando con las demás.
 
+## Cómo funciona Speaking
+
+Está en el ordenador. Se oye una de las oraciones de Vocabulary, se repite en voz alta y se marcan las palabras que el navegador no ha reconocido. Se puede repetir hasta que salga entera, que cuenta como acierto; si se pasa a la siguiente sin conseguirlo, cuenta como fallo y vuelve unas frases después. Tiene su propio orden y no cambia las colas de Vocabulary ni de Verbs.
+
+El reconocimiento es el del navegador, gratis y sin IA de pago. Funciona en Chrome y Safari; Firefox no lo tiene. Según el navegador, la voz se envía a su servicio en internet para pasarla a texto. Tiende a adivinar lo que se quería decir: detecta palabras que no se entienden, pero no pule el acento.
+
 ## Progreso y sincronización
 
 El progreso se guarda en el aparato después de cada respuesta. Con un usuario de Supabase se sincroniza además con los otros aparatos: de cada palabra vale el repaso más reciente, y lo practicado antes de entrar se conserva. En Ajustes se puede guardar una copia en un archivo; al cargarla se suma al progreso actual. Con la sesión cerrada, borrar el progreso vacía solo ese aparato; con la sesión abierta borra también la nube y los demás aparatos.
@@ -61,6 +67,8 @@ web/            la app (JavaScript sin dependencias ni compilación)
   app.js        pantallas
   verbs.js      tiempos, conjugación y cola de Verbs, sin interfaz
   verbs-ui.js   pantallas de Verbs
+  speaking.js   frases y comparación con lo que se ha oído, sin interfaz
+  speaking-ui.js  pantalla de Speaking
   build.sh      prepara la web en _site/
 data/           lista de palabras (formato y edición en data/README.md)
 tools/          generan data/words.json, data/forms.json y data/verbs.json
