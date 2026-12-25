@@ -19,6 +19,7 @@ const newSettings = (settings) => ({
 
 /**
  * epoch: cambia al borrar todo el progreso; lo de una época anterior ya no cuenta.
+ * wipe: se borró aquí con la sesión abierta y falta subirlo. Sin esta marca nunca se borra la nube.
  * dirty: lo que aún no se ha subido. cursor: hasta dónde se ha descargado.
  * refetch: la app ha estrenado una cola y hay que volver a descargarlo todo, porque antes se saltaba sus filas.
  */
@@ -29,6 +30,7 @@ export function newState(epoch = 0) {
     decks: Object.fromEntries(DECKS.map((d) => [d, newDeckState()])),
     settings: newSettings(),
     dirty: { cards: {}, days: {}, settings: false },
+    wipe: false,
     cursor: null,
   };
 }
@@ -41,6 +43,7 @@ export function parseState(data) {
   for (const d of DECKS) mergeDeck(s.decks[d], validDeck(data.decks[d]));
   s.settings = newSettings(data.settings);
   if (data.dirty) s.dirty = { ...s.dirty, ...data.dirty };
+  s.wipe = data.wipe === true;
   s.cursor = data.cursor || null;
   return s;
 }
@@ -79,6 +82,15 @@ export function absorb(state, other) {
   for (const d of DECKS) mergeDeck(state.decks[d], other.decks[d]);
   if (other.settings.at > state.settings.at) state.settings = { ...other.settings };
   markAllDirty(state);
+  return state;
+}
+
+/**
+ * Prepara lo practicado sin usuario para sumarlo al de un usuario: solo añade palabras que la nube no tenga.
+ * Con la fecha mínima, cualquier repaso ya guardado del usuario vale más (`at` solo se usa para fusionar).
+ */
+function asOldest(state) {
+  for (const d of DECKS) for (const c of Object.values(state.decks[d].cards)) c.at = 1;
   return state;
 }
 
@@ -131,7 +143,7 @@ export class Store {
     if (this.owner === userId) return;
     const previous = this.owner === LOCAL ? this.state : null;
     const next = this.load(userId) || newState();
-    if (previous) absorb(next, previous);
+    if (previous) absorb(next, asOldest(parseState(previous)));
     this.owner = userId;
     this.state = next;
     this.save();
@@ -157,13 +169,31 @@ export class Store {
     this.save();
   }
 
-  /** Borra todo el progreso, también en los demás aparatos cuando sincronicen. */
-  reset(now = Date.now()) {
+  /**
+   * Vacía solo este aparato, que deja de estar unido a un usuario: lo guardado en la nube no cambia y se
+   * vuelve a descargar al entrar.
+   */
+  clearDevice(now = Date.now()) {
+    const { settings, epoch } = this.state;
+    const previous = this.owner;
+    this.owner = LOCAL;
+    this.state = newState(Math.max(now, epoch + 1)); // la época avisa a otras pestañas; al entrar no cuenta
+    // Las metas de un usuario se quedan a la vista, pero no sustituyen a las de quien entre después.
+    this.state.settings = previous === LOCAL ? settings : { ...settings, at: 0 };
+    this.save();
+    if (previous === LOCAL) return;
+    this.write(OWNER_KEY, LOCAL);
+    try { this.storage.removeItem(PREFIX + previous); } catch { /* al entrar se fusiona con la nube */ }
+  }
+
+  /** Borra todo el progreso del usuario: en la nube y, cuando sincronicen, en los demás aparatos. */
+  resetEverywhere(now = Date.now()) {
     const { settings, cursor, epoch } = this.state;
     this.state = newState(Math.max(now, epoch + 1));
     this.state.settings = settings;
     this.state.cursor = cursor; // sin él parecería un aparato nuevo y volvería a descargarlo todo
     this.state.dirty.settings = true;
+    this.state.wipe = true;
     this.save();
   }
 

@@ -47,7 +47,7 @@ El reconocimiento es el del navegador, gratis y sin IA de pago. Funciona en Chro
 
 ## Progreso y sincronización
 
-El progreso se guarda en el aparato después de cada respuesta. Con un usuario de Supabase se sincroniza además con los otros aparatos: de cada palabra vale el repaso más reciente, y lo practicado antes de entrar se conserva. En Ajustes se puede guardar una copia en un archivo; al cargarla se suma al progreso actual.
+El progreso se guarda en el aparato después de cada respuesta. Con un usuario de Supabase se sincroniza además con los otros aparatos: de cada palabra vale el repaso más reciente, y lo practicado antes de entrar se conserva. En Ajustes se puede guardar una copia en un archivo; al cargarla se suma al progreso actual. Con la sesión cerrada, borrar el progreso vacía solo ese aparato; con la sesión abierta borra también la nube y los demás aparatos.
 
 Para conectar un proyecto de Supabase:
 

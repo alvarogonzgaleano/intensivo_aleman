@@ -403,6 +403,7 @@ const SYNC_TEXT = {
 };
 
 function renderAccount() {
+  $('reset').textContent = sync.user ? 'Borrar todo mi progreso' : 'Borrar el progreso de este aparato';
   const box = $('account');
   box.hidden = sync.status === 'off';
   if (box.hidden) return;
@@ -486,9 +487,11 @@ $('import').addEventListener('change', async (e) => {
   speakingMode.restart();
 });
 $('reset').addEventListener('click', () => {
-  const everywhere = sync.user ? ' en todos tus aparatos' : '';
-  if (!confirm(`¿Borrar todo el progreso${everywhere}? No se puede deshacer.`)) return;
-  store.reset();
+  // Sin sesión solo se vacía este aparato: no se toca la nube de ninguna cuenta, tampoco la última que entró.
+  const question = sync.user ? '¿Borrar todo tu progreso, también en la nube y en tus otros aparatos? No se puede deshacer.'
+    : '¿Borrar el progreso de este aparato? No se puede deshacer.';
+  if (!confirm(question)) return;
+  if (sync.user) store.resetEverywhere(); else store.clearDevice();
   sync.schedule(0);
   $('settings').close();
   card = null;

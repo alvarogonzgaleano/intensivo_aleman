@@ -107,6 +107,107 @@ test('sin conexión nada se pierde y se sube después', async () => {
   assert.deepEqual(reopened.state.dirty, { cards: {}, days: {}, settings: false });
 });
 
+test('borrar solo en el aparato con la sesión cerrada no toca la nube', async () => {
+  const server = new FakeServer();
+  const phone = device();
+  phone.switchOwner('ana');
+  practise(phone, 'haus');
+  await syncOnce(server.client('ana'), phone);
+
+  phone.clearDevice(); // tras cerrar sesión
+  assert.deepEqual(cards(phone), {});
+  const reopened = new Store(phone.storage);
+  assert.equal(reopened.owner, LOCAL);
+  practise(reopened, 'baum');
+  reopened.switchOwner('ana');
+  await syncOnce(server.client('ana'), reopened);
+  assert.deepEqual(Object.keys(cards(reopened)).sort(), ['baum', 'haus']);
+  assert.equal(server.user('ana').cards.size, 2);
+});
+
+test('practicar sin sesión tras borrar el aparato no rebaja lo que la nube ya sabe', async () => {
+  const server = new FakeServer();
+  const phone = device();
+  phone.switchOwner('ana');
+  phone.setGoal('vocabulary', 80, 10);
+  for (let i = 0; i < 4; i++) practise(phone, 'haus');
+  await syncOnce(server.client('ana'), phone);
+  const saved = { ...cards(phone).haus };
+  phone.clearDevice();
+  practise(phone, 'haus', false);
+  practise(phone, 'baum');
+  phone.switchOwner('ana');
+  await syncOnce(server.client('ana'), phone);
+  assert.deepEqual(cards(phone).haus, saved);
+  assert.equal(server.user('ana').cards.get('vocabulary/haus').hits, 4);
+  assert.ok(server.user('ana').cards.has('vocabulary/baum'));
+});
+
+test('las metas de un usuario no pasan a otro que entre después de borrar el aparato', async () => {
+  const server = new FakeServer();
+  const [phone, other] = [device(), device()];
+  other.switchOwner('luis');
+  other.setGoal('vocabulary', 20, 10);
+  await syncOnce(server.client('luis'), other);
+  phone.switchOwner('ana');
+  phone.setGoal('vocabulary', 80, 999);
+  phone.clearDevice();
+  phone.switchOwner('luis');
+  await syncOnce(server.client('luis'), phone);
+  assert.equal(server.user('luis').profile.goals.vocabulary, 20);
+  assert.equal(phone.state.settings.goals.vocabulary, 20);
+});
+
+test('un borrado hecho sin sesión en la versión anterior no borra la nube', async () => {
+  const server = new FakeServer();
+  const phone = device();
+  phone.switchOwner('ana');
+  practise(phone, 'haus');
+  await syncOnce(server.client('ana'), phone);
+  phone.resetEverywhere();
+  delete phone.state.wipe; // así lo guardaba la versión anterior
+  phone.save();
+  const reopened = new Store(phone.storage);
+  await syncOnce(server.client('ana'), reopened);
+  assert.deepEqual(Object.keys(cards(reopened)), ['haus']);
+  assert.equal(server.user('ana').cards.size, 1);
+});
+
+test('un borrado con la sesión abierta y sin conexión se aplica al volver, y solo una vez', async () => {
+  const server = new FakeServer();
+  const pc = device();
+  pc.switchOwner('ana');
+  practise(pc, 'haus');
+  await syncOnce(server.client('ana'), pc);
+  pc.resetEverywhere();
+  server.down = true;
+  await assert.rejects(syncOnce(server.client('ana'), pc));
+  server.down = false;
+  const reopened = new Store(pc.storage);
+  assert.equal(reopened.state.wipe, true);
+  await syncOnce(server.client('ana'), reopened);
+  assert.equal(server.user('ana').cards.size, 0);
+  assert.equal(reopened.state.wipe, false);
+});
+
+test('una copia guardada sin conexión en otro aparato recupera lo borrado en la nube', async () => {
+  const server = new FakeServer();
+  const [pc, phone] = [device(), device()];
+  for (const s of [pc, phone]) s.switchOwner('ana');
+  practise(pc, 'haus');
+  await syncOnce(server.client('ana'), pc);
+  await syncOnce(server.client('ana'), phone);
+  phone.resetEverywhere();
+  await syncOnce(server.client('ana'), phone);
+  const copy = pc.exportJson();
+  await syncOnce(server.client('ana'), pc);
+  assert.deepEqual(cards(pc), {});
+  pc.importJson(copy);
+  await syncOnce(server.client('ana'), pc);
+  await syncOnce(server.client('ana'), phone);
+  assert.deepEqual(Object.keys(cards(phone)), ['haus']);
+});
+
 test('más de 1000 tarjetas: se suben y se bajan todas', async () => {
   const server = new FakeServer();
   const pc = device();
@@ -127,7 +228,7 @@ test('borrar todo llega a los demás aparatos, y no al revés', async () => {
   await syncOnce(server.client('ana'), pc);
   await syncOnce(server.client('ana'), phone);
   practise(phone, 'baum');
-  pc.reset();
+  pc.resetEverywhere();
   await syncOnce(server.client('ana'), pc);
   assert.equal(server.user('ana').cards.size, 0);
   await syncOnce(server.client('ana'), phone);
@@ -153,7 +254,7 @@ test('copia en archivo: ida y vuelta, también después de borrar', () => {
   const pc = device();
   practise(pc, 'haus');
   const copy = pc.exportJson();
-  pc.reset();
+  pc.clearDevice();
   practise(pc, 'baum');
   assert.equal(pc.importJson(copy), true);
   assert.deepEqual(Object.keys(cards(pc)).sort(), ['baum', 'haus']);
