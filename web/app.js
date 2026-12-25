@@ -4,7 +4,6 @@ import { Sync, createClient } from './sync.js';
 import { SUPABASE_URL, SUPABASE_KEY } from './config.js';
 import { createTopics } from './topics.js';
 import { createVerbs } from './verbs-ui.js';
-import { createSpeaking } from './speaking-ui.js';
 import { createArticles } from './articles-ui.js';
 import { Articles, IdbBackend } from './articles-store.js';
 import { Bank } from './articles-bank.js';
@@ -395,7 +394,7 @@ $('open-stats').addEventListener('click', () => {
     </section>
     <section>
       <h3>Otras modalidades</h3>
-      ${list([...verbs.stats(), ...topics.stats(), ...articlesMode.stats(), ...speakingMode.stats()])}
+      ${list([...verbs.stats(), ...topics.stats(), ...articlesMode.stats()])}
     </section>`;
   $('stats').showModal();
   $('stats').scrollTop = 0;
@@ -495,7 +494,6 @@ $('import').addEventListener('change', async (e) => {
   if (card?.phase === 'choose') card = null;
   render();
   verbs.restart();
-  speakingMode.restart();
 });
 $('reset').addEventListener('click', () => {
   // Sin sesión solo se vacía este aparato: no se toca la nube de ninguna cuenta, tampoco la última que entró.
@@ -514,7 +512,6 @@ $('reset').addEventListener('click', () => {
   card = null;
   render();
   verbs.restart();
-  speakingMode.restart();
 });
 
 // ---------- Modalidades ----------
@@ -531,10 +528,6 @@ const verbs = createVerbs($('verbs'), store, {
   changed() { sync.schedule(1000); renderHeader(); },
   header: renderHeader, login: openSettings, signedOut: () => sync.status === 'signed-out',
 });
-const speakingMode = createSpeaking($('speaking'), store, {
-  esc, german, speakButton, speak, silence, audioOn: () => prefs.audio,
-  saved(name, id, day) { store.touch(name, id, day); sync.schedule(); },
-});
 const articlesMode = createArticles($('articles'), store, articles, bank, new Budget(localStorage), {
   esc, german, fetchPage,
   signedIn: () => Boolean(sync.user),
@@ -546,7 +539,6 @@ const MODES = {
   syntax: { main: 'topics', open: () => topics.open(location.hash) },
   theory: { main: 'topics', open: () => topics.open(location.hash) },
   articles: { main: 'articles', open: () => articlesMode.open(location.hash) },
-  speaking: { main: 'speaking', open: () => speakingMode.open() },
 };
 
 /** Página de un enlace, leída por la función de Supabase. Los errores llevan `code` (ver articles-ui.js). */
@@ -570,7 +562,6 @@ function showMode() {
     if (a.hash === `#${current}`) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   }
   silence();
-  speakingMode.close();
   audioProblem('');
   if (!words.length) return;
   render();
@@ -636,7 +627,6 @@ async function start() {
   }
   ids = words.map((w) => w.id);
   byId = new Map(words.map((w) => [w.id, w]));
-  speakingMode.setWords(words);
   showMode();
   articles.load().then(articlesMode.refresh);
   loadTopics();
