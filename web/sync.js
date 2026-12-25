@@ -28,7 +28,7 @@ async function pull(client, store) {
   const owner = store.owner;
   const { data: profile, error } = await client.from('profiles').select('*').maybeSingle();
   if (error) throw error;
-  const since = profile && store.state.epoch === profile.epoch ? store.state.cursor : null;
+  const since = profile && !store.state.refetch && store.state.epoch === profile.epoch ? store.state.cursor : null;
   const cards = await fetchAll(client, 'card_progress', since, ['updated_at', 'deck', 'card_id']);
   const days = await fetchAll(client, 'daily_progress', since, ['updated_at', 'deck', 'day', 'device']);
   if (store.owner !== owner) return;
@@ -60,21 +60,26 @@ async function pull(client, store) {
   }
   for (const d of DECKS) mergeDeck(store.state.decks[d], remote[d]);
   store.state.cursor = new Date(latest).toISOString();
+  delete store.state.refetch;
   store.save();
 }
 
+const LATER_DECKS = ['topics', 'speaking']; // no estaban en la primera versión de supabase/schema.sql
+
 /**
- * Sube lo pendiente. Los temas van aparte: si la base de datos aún no los admite (falta volver a ejecutar
- * supabase/schema.sql), siguen pendientes y las demás colas se sincronizan igual.
+ * Sube lo pendiente. Las colas posteriores van aparte: si la base de datos aún no admite una (falta volver a
+ * ejecutar supabase/schema.sql), sigue pendiente y las demás se sincronizan igual.
  */
 async function push(client, store) {
-  if (!(await pushDecks(client, store, DECKS.filter((d) => d !== 'topics'), true))) return false;
-  try {
-    return await pushDecks(client, store, ['topics'], false);
-  } catch (e) {
-    if (e?.code !== '23514') throw e; // «check constraint»: cola desconocida
-    return true;
+  if (!(await pushDecks(client, store, DECKS.filter((d) => !LATER_DECKS.includes(d)), true))) return false;
+  for (const deck of LATER_DECKS) {
+    try {
+      if (!(await pushDecks(client, store, [deck], false))) return false;
+    } catch (e) {
+      if (e?.code !== '23514') throw e; // «check constraint»: cola desconocida
+    }
   }
+  return true;
 }
 
 /** Sube unas colas. Lo que cambie mientras tanto sigue pendiente. Devuelve false si hay que descargar. */

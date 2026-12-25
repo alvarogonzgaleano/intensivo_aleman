@@ -4,6 +4,7 @@ import { Sync, createClient } from './sync.js';
 import { SUPABASE_URL, SUPABASE_KEY } from './config.js';
 import { createTopics } from './topics.js';
 import { createVerbs } from './verbs-ui.js';
+import { createSpeaking } from './speaking-ui.js';
 
 const DECK = 'vocabulary';
 const PREFS_KEY = 'gogoethe-prefs';
@@ -388,7 +389,7 @@ $('open-stats').addEventListener('click', () => {
     </section>
     <section>
       <h3>Otras modalidades</h3>
-      ${list([...verbs.stats(), ...topics.stats()])}
+      ${list([...verbs.stats(), ...topics.stats(), ...speakingMode.stats()])}
     </section>`;
   $('stats').showModal();
   $('stats').scrollTop = 0;
@@ -482,6 +483,7 @@ $('import').addEventListener('change', async (e) => {
   if (card?.phase === 'choose') card = null;
   render();
   verbs.restart();
+  speakingMode.restart();
 });
 $('reset').addEventListener('click', () => {
   const everywhere = sync.user ? ' en todos tus aparatos' : '';
@@ -492,6 +494,7 @@ $('reset').addEventListener('click', () => {
   card = null;
   render();
   verbs.restart();
+  speakingMode.restart();
 });
 
 // ---------- Modalidades ----------
@@ -508,11 +511,16 @@ const verbs = createVerbs($('verbs'), store, {
   changed() { sync.schedule(1000); renderHeader(); },
   header: renderHeader, login: openSettings, signedOut: () => sync.status === 'signed-out',
 });
+const speakingMode = createSpeaking($('speaking'), store, {
+  esc, german, speakButton, speak, silence, audioOn: () => prefs.audio,
+  saved(name, id, day) { store.touch(name, id, day); sync.schedule(); },
+});
 const MODES = {
   vocabulary: { main: 'main', open: render },
   verbs: { main: 'verbs', open: () => verbs.open(location.hash) },
   syntax: { main: 'topics', open: () => topics.open(location.hash) },
   theory: { main: 'topics', open: () => topics.open(location.hash) },
+  speaking: { main: 'speaking', open: () => speakingMode.open() },
 };
 
 function showMode() {
@@ -523,6 +531,7 @@ function showMode() {
     if (a.hash === `#${current}`) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   }
   silence();
+  speakingMode.close();
   audioProblem('');
   if (!words.length) return;
   render();
@@ -586,6 +595,7 @@ async function start() {
   }
   ids = words.map((w) => w.id);
   byId = new Map(words.map((w) => [w.id, w]));
+  speakingMode.setWords(words);
   showMode();
   loadTopics();
   fetch('verbs.json').then((r) => (r.ok ? r.json() : null)).catch(() => null).then((list) => verbs.setVerbs(list));

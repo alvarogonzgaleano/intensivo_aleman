@@ -33,7 +33,7 @@ small { font-size: 14px; color: var(--muted); }
 #modes a { padding: 8px 10px 9px; color: var(--muted); text-decoration: none; font-size: 15px; font-weight: 600;
   border-bottom: 3px solid transparent; }
 #modes a[aria-current] { color: var(--text); border-color: var(--accent); }
-/* Syntax y Theory son solo para el ordenador */
+/* Syntax, Theory y Speaking son solo para el ordenador */
 @media (max-width: 700px) { #modes .desktop { display: none; } #modes:not(:has(a:not(.desktop) ~ a:not(.desktop))) { display: none; } }
 .bar { height: 4px; background: var(--line); }
 .bar-fill { height: 100%; width: 0; background: var(--accent); transition: width .25s; }
@@ -240,4 +240,15 @@ input.gap:not([type=checkbox]) { display: inline-block; width: 8em; height: 44px
 .spelling { font-weight: 650; }
 .wide { display: block; width: 100%; }
 .end h1 { font-size: 26px; }
+/* Speaking */
+.phrase { font-size: clamp(24px, 5.5vw, 32px); line-height: 1.5; text-wrap: balance; }
+.phrase .speak { margin-left: 6px; vertical-align: middle; }
+.phrase-en { margin-top: 6px; color: var(--muted); }
+.unheard { padding: 1px 4px; border-radius: 6px; background: var(--bad-bg); color: var(--bad); box-shadow: inset 0 -2px var(--bad); }
+.mic-row { display: grid; place-items: center; }
+#mic { display: inline-flex; align-items: center; gap: 10px; height: 56px; padding: 0 28px; border-radius: 28px; }
+#mic svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+#mic.listening { background: var(--bad); color: var(--card); }
+.speaking-end { display: flex; align-items: center; justify-content: space-between; margin: 24px 0 16px; }
+.speaking-end .button-link { background: none; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
