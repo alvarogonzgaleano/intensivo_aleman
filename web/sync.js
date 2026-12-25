@@ -10,10 +10,10 @@ export const OVERLAP = 60_000;  // se vuelve a pedir el último minuto, por si d
 
 const splitKey = (key) => { const i = key.indexOf('/'); return [key.slice(0, i), key.slice(i + 1)]; };
 
-export async function fetchAll(client, table, since, order, page = PAGE) {
+export async function fetchAll(client, table, since, order, page = PAGE, columns = '*') {
   const rows = [];
   for (let from = 0; ; from += page) {
-    let q = client.from(table).select('*');
+    let q = client.from(table).select(columns);
     if (since) q = q.gte('updated_at', since);
     for (const column of order) q = q.order(column);
     const { data, error } = await q.range(from, from + page - 1);
@@ -148,10 +148,11 @@ export async function syncOnce(client, store) {
  * status: 'off' | 'signed-out' | 'syncing' | 'ok' | 'offline' | 'error'
  */
 export class Sync {
-  constructor(client, store, onChange, articles = null) {
+  constructor(client, store, onChange, articles = null, bank = null) {
     this.client = client;
     this.store = store;
     this.articles = articles;
+    this.bank = bank;
     this.onChange = onChange;
     this.user = null;
     this.status = client ? 'signed-out' : 'off';
@@ -180,6 +181,7 @@ export class Sync {
       this.sync();
     } else {
       clearTimeout(this.timer);
+      this.bank?.clear();
       this.set('signed-out');
     }
   }
@@ -222,6 +224,7 @@ export class Sync {
       try {
         await syncOnce(this.client, this.store);
         await this.articles?.sync(this.client);
+        if (await this.bank?.sync(this.client)) await this.articles.sync(this.client);
         if (this.user) this.set('ok');
       } catch (e) {
         const offline = /fetch|network|load failed/i.test(e?.message || '');

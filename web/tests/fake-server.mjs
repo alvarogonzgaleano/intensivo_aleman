@@ -9,15 +9,41 @@ export class MemoryStorage {
 
 /** Imita lo que usa la app de Supabase, con las mismas reglas que supabase/schema.sql. */
 export class FakeServer {
-  constructor() { this.users = {}; this.clock = Date.now(); this.maxRows = 1000; }
+  constructor() { this.users = {}; this.clock = Date.now(); this.maxRows = 1000; this.bank = { bank_articles: new Map(), bank_tests: new Map() }; }
 
   user(id) { return (this.users[id] ??= { profile: null, cards: new Map(), days: new Map(), articles: new Map() }); }
+
+  /** Tablas del banco común: todos leen, y cada uno solo añade y borra lo suyo. */
+  bankTable(table, user, now) {
+    const rows = this.bank[table];
+    const error = this.withoutBank ? { code: 'PGRST205' } : null;
+    const read = (r) => structuredClone({ ...r, bank_tests: [...this.bank.bank_tests.values()].filter((t) => t.article_id === r.id) });
+    const removable = (ids) => ids.filter((id) => rows.get(id)?.shared_by === user);
+    const erase = async (ids) => {
+      if (table === 'bank_articles' && removable(ids).some((id) => read(rows.get(id)).bank_tests.length)) return { error: { code: '23503' } };
+      for (const id of removable(ids)) rows.delete(id);
+      return { error };
+    };
+    const q = {
+      select: () => q,
+      order: () => q,
+      eq: (_, id) => ({ maybeSingle: async () => ({ data: rows.has(id) ? read(rows.get(id)) : null, error }) }),
+      range: async () => ({ data: error ? null : [...rows.values()].map(read), error }),
+      upsert: async (list) => {
+        if (!error) for (const r of list) if (!rows.has(r.id)) rows.set(r.id, { ...structuredClone(r), shared_by: user, created_at: now() });
+        return { data: null, error };
+      },
+      delete: () => ({ eq: (_, id) => erase([id]), in: (_, ids) => erase(ids) }),
+    };
+    return q;
+  }
 
   client(id) {
     const server = this;
     const now = () => new Date((server.clock += 1)).toISOString();
     return {
       from(table) {
+        if (server.bank[table]) return server.bankTable(table, id, now);
         const u = server.user(id);
         let rows = { profiles: u.profile ? [u.profile] : [], card_progress: [...u.cards.values()],
           daily_progress: [...u.days.values()], articles: [...u.articles.values()] }[table].map((r) => ({ ...r }));

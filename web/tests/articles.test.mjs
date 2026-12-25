@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import * as logic from '../articles.js';
 import { AiError, Budget, SCHEMA, costOf, createQuestions, estimate, monthKey, usableQuestions } from '../articles-ai.js';
 import { Articles, MemoryBackend } from '../articles-store.js';
+import { Bank, pendingRounds } from '../articles-bank.js';
 import { Store, LOCAL } from '../store.js';
 import { syncOnce } from '../sync.js';
 import { decode, handle, publicUrl } from '../../supabase/functions/fetch-article/index.js';
@@ -187,9 +188,15 @@ test('al llegar al límite no se llama a Claude', async () => {
 
 const device = () => {
   const store = new Store(new MemoryStorage());
-  return { store, articles: new Articles(store, new MemoryBackend()) };
+  const articles = new Articles(store, new MemoryBackend());
+  return { store, articles, bank: new Bank(store, articles) };
 };
-const sync = async (server, id, d) => { const c = server.client(id); await syncOnce(c, d.store); await d.articles.sync(c); };
+const sync = async (server, id, d) => {
+  const c = server.client(id);
+  await syncOnce(c, d.store);
+  await d.articles.sync(c);
+  if (await d.bank.sync(c)) await d.articles.sync(c);
+};
 const sample = (id = 'articulo-1', now = Date.now() - 1000) => logic.newArticle({ title: 'Quartier', source: 'SRF', url: 'https://www.srf.ch/a', text: TEXT }, now, id);
 const withRound = (a) => { a.rounds = [{ level: 'B1', questions: usableQuestions([raw(1), raw(2)], TEXT), answers: [null, null] }]; return a; };
 
@@ -304,6 +311,95 @@ test('la copia en archivo lleva los artículos y descarta lo que no lo es', asyn
   assert.equal('owner' in articles[0], false);
   await other.articles.merge([...articles, { id: 'mal' }, { ...articles[0], id: 'articulo-9', url: 'javascript:alert(1)' }], true);
   assert.deepEqual(other.articles.list().map((a) => a.id), ['articulo-1']);
+});
+
+// ---------- Banco común ----------
+
+const pair = () => {
+  const [ana, luis] = [device(), device()];
+  ana.store.switchOwner('ana');
+  luis.store.switchOwner('luis');
+  return [ana, luis];
+};
+
+test('reconoce el mismo enlace aunque lleve añadidos', () => {
+  assert.equal(logic.sameUrl('https://www.srf.ch/a/?utm_source=x#top', 'https://srf.ch/a'), true);
+  assert.equal(logic.sameUrl('https://srf.ch/a?id=1', 'https://srf.ch/a?id=2'), false);
+  assert.equal(logic.sameUrl('', ''), false);
+});
+
+test('un artículo con enlace llega al otro usuario sin las respuestas', async () => {
+  const server = new FakeServer();
+  const [ana, luis] = pair();
+  const a = withRound(sample());
+  a.rounds[0].answers = [0, 1];
+  await ana.articles.save(a);
+  await sync(server, 'ana', ana);
+  assert.equal(JSON.stringify([...server.bank.bank_tests.values(), ...server.bank.bank_articles.values()]).includes('answers'), false);
+  assert.equal(ana.bank.list().length, 0);
+
+  await sync(server, 'luis', luis);
+  const [entry] = luis.bank.list();
+  const copy = await luis.bank.take(entry.id);
+  assert.equal(copy.text, TEXT);
+  assert.deepEqual(copy.rounds[0].answers, [null, null]);
+  assert.equal(luis.bank.list().length, 0);
+  await sync(server, 'luis', luis);
+  assert.equal(server.bank.bank_tests.size, 1);
+  assert.deepEqual(ana.articles.get('articulo-1').rounds[0].answers, [0, 1]);
+});
+
+test('un test nuevo del mismo artículo se suma al que ya se tiene', async () => {
+  const server = new FakeServer();
+  const [ana, luis] = pair();
+  await ana.articles.save(withRound(sample()));
+  await sync(server, 'ana', ana);
+  await sync(server, 'luis', luis);
+  const copy = await luis.bank.take(luis.bank.list()[0].id);
+  copy.rounds.push({ level: 'C1', questions: usableQuestions([raw(7)], TEXT), answers: [null] });
+  await luis.articles.save(copy);
+  await sync(server, 'luis', luis);
+  await sync(server, 'ana', ana);
+  const [entry] = ana.bank.list();
+  assert.deepEqual(entry.tests.map((t) => t.level), ['C1']);
+  await ana.bank.take(entry.id);
+  assert.deepEqual(ana.articles.list().map((a) => a.rounds.length), [2]);
+
+  // Ana solo puede retirar lo suyo: el test de Luis y el artículo siguen.
+  await ana.bank.withdraw(ana.articles.list()[0]);
+  assert.deepEqual([...server.bank.bank_tests.values()].map((t) => t.shared_by), ['luis']);
+  assert.equal(server.bank.bank_articles.size, 1);
+});
+
+test('un texto pegado solo se comparte si se pide, y lo retirado no vuelve solo', async () => {
+  const server = new FakeServer();
+  const [ana] = pair();
+  const a = withRound(sample());
+  a.url = '';
+  await ana.articles.save(a);
+  await sync(server, 'ana', ana);
+  assert.equal(server.bank.bank_articles.size, 0);
+  a.rounds[0].share = true;
+  await ana.articles.save(ana.articles.get(a.id) && Object.assign(ana.articles.get(a.id), { rounds: a.rounds }));
+  await sync(server, 'ana', ana);
+  assert.equal(server.bank.bank_articles.size, 1);
+  await ana.bank.withdraw(ana.articles.get(a.id));
+  await sync(server, 'ana', ana);
+  assert.equal(server.bank.bank_articles.size, 0);
+  assert.deepEqual(pendingRounds(ana.articles.get(a.id)), []);
+});
+
+test('si falta la tabla del banco, lo demás se sincroniza y se comparte después', async () => {
+  const server = new FakeServer();
+  server.withoutBank = true;
+  const [ana] = pair();
+  await ana.articles.save(withRound(sample()));
+  await sync(server, 'ana', ana);
+  assert.equal(ana.bank.missing, true);
+  assert.equal(server.user('ana').articles.size, 1);
+  server.withoutBank = false;
+  await sync(server, 'ana', ana);
+  assert.equal(server.bank.bank_tests.size, 1);
 });
 
 // ---------- Función que lee los enlaces ----------

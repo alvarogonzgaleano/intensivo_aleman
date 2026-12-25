@@ -7,6 +7,7 @@ import { createVerbs } from './verbs-ui.js';
 import { createSpeaking } from './speaking-ui.js';
 import { createArticles } from './articles-ui.js';
 import { Articles, IdbBackend } from './articles-store.js';
+import { Bank } from './articles-bank.js';
 import { Budget } from './articles-ai.js';
 
 const DECK = 'vocabulary';
@@ -22,6 +23,7 @@ let lookup = () => null;
 let wordForms = {};
 const store = new Store(localStorage);
 const articles = new Articles(store, new IdbBackend());
+const bank = new Bank(store, articles);
 let sync = new Sync(null, store, () => {});
 
 const deck = () => store.state.decks[DECK];
@@ -533,10 +535,10 @@ const speakingMode = createSpeaking($('speaking'), store, {
   esc, german, speakButton, speak, silence, audioOn: () => prefs.audio,
   saved(name, id, day) { store.touch(name, id, day); sync.schedule(); },
 });
-const articlesMode = createArticles($('articles'), store, articles, new Budget(localStorage), {
+const articlesMode = createArticles($('articles'), store, articles, bank, new Budget(localStorage), {
   esc, german, fetchPage,
   signedIn: () => Boolean(sync.user),
-  changed() { sync.schedule(); },
+  changed(ms) { sync.schedule(ms); },
 });
 const MODES = {
   vocabulary: { main: 'main', open: render },
@@ -641,7 +643,7 @@ async function start() {
   fetch('verbs.json').then((r) => (r.ok ? r.json() : null)).catch(() => null).then((list) => verbs.setVerbs(list));
 
   try {
-    sync = new Sync(await createClient(SUPABASE_URL, SUPABASE_KEY), store, onSync, articles);
+    sync = new Sync(await createClient(SUPABASE_URL, SUPABASE_KEY), store, onSync, articles, bank);
     await sync.start();
   } catch (e) {
     console.error('Supabase:', e);

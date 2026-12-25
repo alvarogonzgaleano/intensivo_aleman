@@ -35,12 +35,12 @@ const percent = (part, total) => `${Math.round((part / total) * 100)} %`;
  * `ui` trae lo que comparte la app: esc, german, changed (hay algo que sincronizar), signedIn y fetchPage(url), que
  * devuelve {url, html} o lanza un error con `code`.
  */
-export function createArticles(root, store, articles, budget, ui) {
+export function createArticles(root, store, articles, bank, budget, ui) {
   const { esc, german } = ui;
   let theme = null;                                     // tema elegido en el banco de revistas
-  let home = { value: '', message: '', busy: false, url: '' }; // url: enlace que no se pudo leer
+  let home = { value: '', message: '', busy: false, url: '', found: null }; // url: enlace que no se pudo leer; found: el mismo, ya guardado
   let draft = null;                                     // {title, source, url, parts, part}
-  let view = null;                                      // artículo abierto: {id, round, index, practice, tab}
+  let view = null;                                      // artículo abierto: {id, tab, round, index, practice, last} (ver startRound)
   let job = null;                                       // preguntas creándose: {id, level, count}
   let failure = null;                                   // {id, code}
   let shown = '';                                       // qué pantalla hay pintada
@@ -59,6 +59,8 @@ export function createArticles(root, store, articles, budget, ui) {
         <label class="field">Enlace de un artículo en alemán, o su texto
           <textarea name="input" rows="3" required ${home.busy ? 'disabled' : ''}>${esc(home.value)}</textarea></label>
         ${home.message ? `<p class="mistakes" role="alert">${esc(home.message)}${home.url ? ` Abre <a href="${esc(home.url)}" target="_blank" rel="noopener">el artículo</a>, copia el texto y pégalo aquí.` : ''}</p>` : ''}
+        ${home.found ? `<div role="status"><p>${home.found.mine ? 'Ya tienes este artículo' : 'Este artículo ya está en el banco'}: <a href="${home.found.href}" lang="de">${esc(home.found.title)}</a></p>
+          <button class="link" name="again">Leer la página otra vez</button></div>` : ''}
         <div class="form-end"><button class="primary" ${home.busy ? 'disabled' : ''}>${home.busy ? 'Leyendo la página…' : 'Continuar'}</button></div>
       </form>
       <section class="block">
@@ -69,6 +71,7 @@ export function createArticles(root, store, articles, budget, ui) {
           <p class="note">Se abre en otra pestaña. Elige un artículo, copia su enlace y pégalo arriba.</p>` : ''}
       </section>
       ${savedList()}
+      ${bankList()}
       ${notes()}`;
   }
 
@@ -78,26 +81,63 @@ export function createArticles(root, store, articles, budget, ui) {
     return `<section class="block">
       <h2>Tus artículos</h2>
       <ul>${list.map((a) => {
-    const round = logic.lastRound(a);
-    const state = job?.id === a.id ? 'Creando preguntas…' : !round ? 'Sin preguntas'
-      : logic.finished(round) ? `${logic.score(round)} de ${round.questions.length}` : 'A medias';
+    const { rounds } = a;
+    const done = rounds.findLast(logic.finished);
+    const state = job?.id === a.id ? 'Creando preguntas…' : !rounds.length ? 'Sin preguntas'
+      : rounds.some((r) => !logic.finished(r) && !logic.untouched(r)) ? 'A medias'
+        : done ? `${logic.score(done)} de ${done.questions.length}` : 'Sin hacer';
     return `<li><a href="#articles/${esc(a.id)}">
           <span class="topic-title"><span lang="de">${esc(a.title)}</span><small>${esc(a.source)}</small></span>
-          ${round ? `<span class="level">${round.level}</span>` : ''}<span class="topic-state">${state}</span></a></li>`;
+          ${levels(rounds)}<span class="topic-state">${state}</span></a></li>`;
   }).join('')}</ul></section>`;
+  }
+
+  const levels = (tests) => logic.LEVELS.filter((l) => tests.some((t) => t.level === l)).map((l) => `<span class="level">${l}</span>`).join('');
+
+  function bankList() {
+    const list = bank.list();
+    if (!list.length) return '';
+    return `<section class="block">
+      <h2>Banco común</h2>
+      <p class="note">Artículos con preguntas ya hechas. Usarlos es gratis.</p>
+      <ul>${list.map((e) => `<li><a href="#articles/banco/${esc(e.id)}">
+        <span class="topic-title"><span lang="de">${esc(e.title)}</span><small>${esc(e.source)}</small></span>
+        ${levels(e.tests)}<span class="topic-state">${e.tests.length === 1 ? '1 test' : `${e.tests.length} tests`}</span></a></li>`).join('')}</ul></section>`;
+  }
+
+  /** Abre un artículo del banco: lo copia a los propios. */
+  async function openShared(id) {
+    shown = 'loading';
+    root.innerHTML = '<p class="empty">Abriendo el artículo…</p>';
+    const { hash } = location;
+    let taken = null;
+    try { taken = await bank.take(id); } catch (e) { console.error(e); }
+    if (location.hash !== hash) return;
+    if (taken) ui.changed();
+    else home = { ...home, message: 'No se ha podido abrir ese artículo del banco. Comprueba la conexión.', url: '', found: null };
+    location.replace(taken ? `#articles/${taken.id}` : '#articles');
   }
 
   const notes = () => [
     articles.failed && 'Este navegador no conserva los artículos al cerrar la app.',
+    bank.missing && !articles.cloudMissing && 'El banco común aún no funciona: falta volver a ejecutar supabase/schema.sql en Supabase.',
     articles.cloudMissing && 'Los artículos aún no se guardan en la nube: falta volver a ejecutar supabase/schema.sql en Supabase.',
   ].filter(Boolean).map((t) => `<p class="note block">${t}</p>`).join('');
 
-  async function add(input) {
+  /** El artículo de un enlace, si ya es del usuario o está en el banco. */
+  function findSaved(url) {
+    const mine = articles.list().find((a) => logic.sameUrl(a.url, url));
+    if (mine) return { mine: true, title: mine.title, href: `#articles/${mine.id}` };
+    const shared = bank.list().find((e) => logic.sameUrl(e.url, url));
+    return shared ? { mine: false, title: shared.title, href: `#articles/banco/${shared.id}` } : null;
+  }
+
+  async function add(input, again) {
     const url = logic.pastedUrl(input);
     if (!url) {
       const text = logic.cleanText(input);
       if (logic.wordCount(text) < logic.MIN_WORDS) {
-        home = { ...home, value: input, message: `Eso no es un enlace y es muy corto para ser un artículo. Pega al menos ${logic.MIN_WORDS} palabras.`, url: '' };
+        home = { ...home, value: input, message: `Eso no es un enlace y es muy corto para ser un artículo. Pega al menos ${logic.MIN_WORDS} palabras.`, url: '', found: null };
         renderHome();
         return;
       }
@@ -108,8 +148,10 @@ export function createArticles(root, store, articles, budget, ui) {
       review({ title, text: titled ? lines.slice(1).join('\n\n') : text, url: home.url });
       return;
     }
-    home = { value: input, message: '', busy: true, url: '' };
+    const found = again ? null : findSaved(url);
+    home = { value: input, message: '', busy: !found, url: '', found };
     renderHome();
+    if (found) return;
     try {
       const page = await ui.fetchPage(url);
       const { title, text } = await extractArticle(page.html);
@@ -118,7 +160,7 @@ export function createArticles(root, store, articles, budget, ui) {
       review({ title, text, url: page.url });
     } catch (e) {
       if (!FETCH_ERRORS[e.code]) console.error(e);
-      home = { value: '', message: FETCH_ERRORS[e.code] || FETCH_ERRORS.blocked, busy: false, url: e.code === 'bad_url' ? '' : url };
+      home = { value: '', message: FETCH_ERRORS[e.code] || FETCH_ERRORS.blocked, busy: false, url: e.code === 'bad_url' ? '' : url, found: null };
       if (shown === 'home') renderHome();
     }
   }
@@ -127,7 +169,7 @@ export function createArticles(root, store, articles, budget, ui) {
 
   function review({ title, text, url }) {
     draft = { title: title || 'Artikel', url, source: url ? logic.sourceName(url) : 'Texto pegado', parts: logic.splitText(text), part: 0 };
-    home = { value: '', message: '', busy: false, url: '' };
+    home = { value: '', message: '', busy: false, url: '', found: null };
     // Si mientras se leía la página se ha ido a otra pantalla, el texto espera en el inicio de Articles.
     if (shown === 'home' && !root.hidden) location.hash = '#articles/new';
   }
@@ -136,12 +178,10 @@ export function createArticles(root, store, articles, budget, ui) {
     shown = 'draft';
     const { parts, part, url, source } = draft;
     const text = parts[part];
-    const saved = url && articles.list().find((a) => a.url === url);
     root.innerHTML = `
       <a class="back" href="#articles">Articles</a>
       <form id="article-save" class="draft">
         <h1 class="page-title">¿Está completo el texto?</h1>
-        ${saved ? `<p>Ya tienes guardado este artículo: <a href="#articles/${esc(saved.id)}" lang="de">${esc(saved.title)}</a></p>` : ''}
         <label class="field">Título<input name="title" type="text" lang="de" maxlength="300" required value="${esc(draft.title)}"></label>
         ${parts.length > 1 ? `<div class="part-choice"><p>Es muy largo, así que está dividido en partes. Elige una:</p>
           <div class="segment">${parts.map((_, i) => `<button type="button" data-part="${i}" aria-pressed="${i === part}" class="${i === part ? 'on' : ''}">Parte ${i + 1}</button>`).join('')}</div></div>` : ''}
@@ -220,7 +260,7 @@ export function createArticles(root, store, articles, budget, ui) {
         current.rounds = [...current.rounds, { level: mine.level, questions, answers: questions.map(() => null) }];
         await articles.save(current);
         ui.changed();
-        if (view?.id === id) startRound();
+        if (view?.id === id) openRound(current.rounds.length - 1);
       }
     } catch (e) {
       if (!(e instanceof AiError) || e.code === 'failed') console.error(e);
@@ -235,14 +275,27 @@ export function createArticles(root, store, articles, budget, ui) {
   // ---------- Lectura ----------
 
   const article = () => articles.get(view.id);
-  const round = () => logic.lastRound(article());
+  const round = () => article().rounds[view.round];
   const desktop = matchMedia('(min-width: 900px)');
 
-  /** Va a la primera pregunta sin contestar de la última ronda; si no queda ninguna, al resultado. */
+  // view.round: test que se está haciendo; null si se ve la lista de tests. view.index: su pregunta.
+  // view.practice: repetición, {list: [preguntas], answers: {}}. No se guarda ni cuenta en Progreso.
+  // view.last: resultado de lo último que se ha terminado, {right, total, practice}.
+
+  /** Sigue con el test que esté a medias, o empieza el único que haya. Si no, muestra la lista. */
   function startRound() {
-    const r = round();
-    const next = r ? r.answers.indexOf(null) : -1;
-    Object.assign(view, { rounds: article().rounds.length, index: next === -1 ? null : next, practice: null });
+    const { rounds } = article();
+    const half = rounds.findLastIndex((r) => !logic.finished(r) && !logic.untouched(r));
+    openRound(half !== -1 ? half : rounds.length === 1 && logic.untouched(rounds[0]) ? 0 : null);
+  }
+
+  function openRound(i) {
+    const next = i === null ? -1 : article().rounds[i].answers.indexOf(null);
+    Object.assign(view, { count: article().rounds.length, round: next === -1 ? null : i, index: next === -1 ? null : next, practice: null });
+  }
+
+  function practise(i, list) {
+    Object.assign(view, { round: i, index: 0, practice: { list, answers: {} } });
   }
 
   function renderArticle(id) {
@@ -251,6 +304,7 @@ export function createArticles(root, store, articles, budget, ui) {
       startRound();
     }
     shown = 'article';
+    if (home.found) home = { value: '', message: '', busy: false, url: '', found: null };
     const a = article();
     root.innerHTML = `
       <a class="back" href="#articles">Articles</a>
@@ -262,13 +316,25 @@ export function createArticles(root, store, articles, budget, ui) {
           <h1>${german(a.title)}</h1>
           <p class="note">${a.url ? `<a href="${esc(a.url)}" target="_blank" rel="noopener">${esc(a.source)}</a>` : `<span lang="es">${esc(a.source)}</span>`}</p>
           <div id="article-text"></div>
-          <p class="article-end" lang="es"><button type="button" class="link" data-remove>Borrar artículo</button></p>
+          <p id="article-end" lang="es"></p>
         </article>
         <section id="pane" aria-label="Preguntas"></section>
       </div>`;
     renderText();
+    renderEnd();
     renderTab();
     renderPane();
+  }
+
+  function renderEnd() {
+    const a = article();
+    const online = ui.signedIn() && !bank.missing;
+    const canShare = online && a.rounds.length && (a.rounds.some((r) => r.bank === '') || (!a.url && !a.rounds.some((r) => r.share || r.bank)));
+    const mine = online && bank.sharedByMe(a).length;
+    $('#article-end').innerHTML = `
+      ${canShare ? '<button type="button" class="link" data-share>Compartir en el banco común</button>' : ''}
+      ${mine ? '<button type="button" class="link" data-withdraw>Retirar del banco común</button>' : ''}
+      <button type="button" class="link" data-remove>Borrar artículo</button>`;
   }
 
   function renderTab() {
@@ -299,26 +365,24 @@ export function createArticles(root, store, articles, budget, ui) {
     $('mark')?.scrollIntoView({ behavior: calm ? 'auto' : 'smooth', block: 'center' });
   }
 
-  // practice: repaso de los fallos, {list: [índices], answers: {}}. No se guarda ni cuenta en Progreso.
   const questionIndex = () => (view.practice ? view.practice.list[view.index] : view.index);
   const currentQuestion = () => round().questions[questionIndex()];
   function currentAnswer() {
-    if (view.index === null || !round()) return null;
+    if (view.index === null) return null;
     return (view.practice ? view.practice.answers[questionIndex()] : round().answers[view.index]) ?? null;
   }
 
   function renderPane() {
     if (shown !== 'article' || !$('#pane')) return;
     const pane = $('#pane');
-    const r = round();
     if (job?.id === view.id) {
       pane.innerHTML = `<div class="creating" role="status"><p class="pane-title">Creando preguntas… ${job.count} de ${logic.QUESTIONS}</p>
         <div class="bar"><div class="bar-fill" style="width:${(job.count / logic.QUESTIONS) * 100}%"></div></div>
         <p class="note">Tarda alrededor de un minuto. Ve leyendo, pero no cierres la app.</p></div>`;
-    } else if (!r) {
+    } else if (!article().rounds.length) {
       pane.innerHTML = `${failed()}<form id="article-more"><p class="pane-title">Este artículo aún no tiene preguntas.</p>${creator(article().text, { saveOnly: false })}</form>`;
     } else if (view.index === null) {
-      pane.innerHTML = result(r);
+      pane.innerHTML = overview();
     } else {
       pane.innerHTML = question();
     }
@@ -349,13 +413,22 @@ export function createArticles(root, store, articles, budget, ui) {
     </div>`;
   }
 
-  function result(r) {
-    const right = logic.score(r);
-    const wrong = logic.missed(r);
+  /** Resultado de lo último que se ha hecho, y todos los tests del artículo. */
+  function overview() {
+    const { rounds } = article();
+    const recent = rounds.findLastIndex(logic.finished);
+    const wrong = recent === -1 ? [] : logic.missed(rounds[recent]);
+    const { last } = view;
+    const title = last ? `${last.practice ? 'Esta vez has' : 'Has'} acertado ${last.right} de ${last.total}` : 'Tests de este artículo';
     return `
-      <p class="pane-title">Has acertado ${right} de ${r.questions.length}</p>
-      <p class="note">Preguntas de nivel ${r.level}.</p>
-      ${wrong.length ? `<button type="button" class="${view.repeated ? 'button-link' : 'primary'} wide" data-practice>Repetir ${wrong.length === 1 ? 'el fallo' : `los ${wrong.length} fallos`}</button>` : ''}
+      <p class="pane-title">${title}</p>
+      ${wrong.length ? `<button type="button" class="${last?.practice ? 'button-link' : 'primary'} wide" data-missed="${recent}">Repetir ${wrong.length === 1 ? 'el fallo' : `los ${wrong.length} fallos`}</button>` : ''}
+      <ul class="tests">${rounds.map((r, i) => {
+    const done = logic.finished(r);
+    return `<li><span class="topic-title">Test ${i + 1} <span class="level">${r.level}</span><small>${done ? `${logic.score(r)} de ${r.questions.length}` : logic.untouched(r) ? 'Sin hacer' : 'A medias'}</small></span>
+          <button type="button" class="button-link" ${done ? 'data-repeat' : 'data-start'}="${i}" aria-label="${done ? 'Repetir' : 'Hacer'} el test ${i + 1}">${done ? 'Repetir' : logic.untouched(r) ? 'Empezar' : 'Seguir'}</button></li>`;
+  }).join('')}</ul>
+      <p class="note">Repetir es gratis y no cambia tus aciertos en Progreso.</p>
       <details ${failure?.id === view.id ? 'open' : ''}><summary>Otras ${logic.QUESTIONS} preguntas</summary>
         ${failed()}<form id="article-more">${creator(article().text, { saveOnly: false })}</form></details>`;
   }
@@ -366,7 +439,7 @@ export function createArticles(root, store, articles, budget, ui) {
       view.practice.answers[questionIndex()] = i;
     } else {
       const a = article();
-      logic.lastRound(a).answers[view.index] = i;
+      a.rounds[view.round].answers[view.index] = i;
       articles.save(a);
       ui.changed();
     }
@@ -379,12 +452,17 @@ export function createArticles(root, store, articles, budget, ui) {
   const showQuoteBeside = () => { const { tab } = view; showQuote(); view.tab = tab; renderTab(); };
 
   function advance() {
-    if (view.practice) {
-      view.index = view.index + 1 < view.practice.list.length ? view.index + 1 : null;
-      if (view.index === null) { view.practice = null; view.repeated = true; }
+    const { practice, round: i } = view;
+    if (practice && view.index + 1 < practice.list.length) {
+      view.index += 1;
+    } else if (practice) {
+      const right = practice.list.filter((n) => practice.answers[n] === round().questions[n].answer).length;
+      view.last = { right, total: practice.list.length, practice: true };
+      openRound(null);
     } else {
-      startRound();
-      view.repeated = false;
+      const r = round();
+      openRound(i);
+      if (view.round === null) view.last = { right: logic.score(r), total: r.questions.length, practice: false };
     }
     renderPane();
     renderText();
@@ -402,6 +480,21 @@ export function createArticles(root, store, articles, budget, ui) {
     location.replace('#articles');
   }
 
+  /** Lo sube la próxima sincronización. */
+  async function share() {
+    const a = article();
+    a.rounds = a.rounds.map(({ bank: id, ...r }) => (id ? { ...r, bank: id } : { ...r, share: true }));
+    await articles.save(a);
+    ui.changed(0);
+    renderEnd();
+  }
+
+  async function withdraw(button) {
+    button.disabled = true;
+    try { await bank.withdraw(article()); ui.changed(); } catch (e) { console.error(e); button.textContent = 'No se ha podido retirar. Volver a intentarlo'; button.disabled = false; return; }
+    if (view && shown === 'article') renderEnd();
+  }
+
   // ---------- Acciones ----------
 
   root.addEventListener('click', (e) => {
@@ -415,7 +508,16 @@ export function createArticles(root, store, articles, budget, ui) {
     if (d.answer) choose(Number(d.answer));
     if ('continue' in d) advance();
     if ('quote' in d) showQuote();
-    if ('practice' in d) { Object.assign(view, { practice: { list: logic.missed(round()), answers: {} }, index: 0 }); renderPane(); renderText(); }
+    if (d.missed || d.repeat || d.start) {
+      const i = Number(d.missed ?? d.repeat ?? d.start);
+      const r = article().rounds[i];
+      if (d.start) openRound(i); else practise(i, d.missed ? logic.missed(r) : r.questions.map((_, n) => n));
+      renderPane();
+      renderText();
+      if (!desktop.matches) scrollTo(0, 0);
+    }
+    if ('share' in d) share();
+    if ('withdraw' in d) withdraw(t);
     if ('remove' in d) remove();
   });
 
@@ -427,14 +529,14 @@ export function createArticles(root, store, articles, budget, ui) {
 
   root.addEventListener('input', (e) => {
     if (!e.target.matches('#article-add textarea')) return;
-    home.message = '';
-    $('#article-add .mistakes')?.remove();
+    Object.assign(home, { message: '', found: null });
+    for (const el of root.querySelectorAll('#article-add :is(.mistakes, [role=status])')) el.remove();
   });
 
   root.addEventListener('submit', (e) => {
     e.preventDefault();
     const form = e.target;
-    if (form.id === 'article-add') add(form.elements.input.value);
+    if (form.id === 'article-add') add(form.elements.input.value, e.submitter?.name === 'again');
     if (form.id === 'article-save') saveDraft(form, e.submitter?.name !== 'only');
     if (form.id === 'article-more') {
       const problem = saveBudget(form);
@@ -451,8 +553,10 @@ export function createArticles(root, store, articles, budget, ui) {
   });
 
   function open(hash) {
-    const id = hash.split('/')[1];
-    if (id === 'new' && draft) renderDraft();
+    const [, id, shared] = hash.split('/');
+    if (id === 'banco' && shared) {
+      if (bank.client) openShared(shared); else { shown = 'loading'; root.innerHTML = '<p class="empty">Entra con tu usuario en Ajustes para ver el banco común.</p>'; }
+    } else if (id === 'new' && draft) renderDraft();
     else if (id && articles.get(id)) { if (view?.id !== id) scrollTo(0, 0); renderArticle(id); return; }
     else if (id && id !== 'new' && !articles.loaded) { shown = 'loading'; root.innerHTML = '<p class="empty">Cargando…</p>'; return; }
     else if (id) { location.replace('#articles'); return; }
@@ -467,12 +571,14 @@ export function createArticles(root, store, articles, budget, ui) {
       if (view && !articles.get(view.id)) view = null;
       if (root.hidden) return;
       if (shown === 'home') { if (!home.busy && document.activeElement !== $('textarea')) { home.value = $('textarea').value; renderHome(); } }
-      else if (shown === 'loading') open(location.hash);
+      else if (shown === 'loading') { if (!location.hash.startsWith('#articles/banco/') || $('.empty')?.textContent.startsWith('Entra')) open(location.hash); }
       else if (shown === 'article') {
         if (!view) { location.replace('#articles'); return; }
         // Contestado en otro aparato: se sigue desde allí, sin mover la pregunta que se está viendo.
-        const moved = article().rounds.length !== view.rounds || (view.index !== null && !view.practice && round().answers[view.index] !== null && !$('[data-continue]'));
-        if (moved && !job) { startRound(); renderPane(); renderText(); }
+        if (!$('[data-withdraw]:disabled')) renderEnd();
+        if (job || view.practice || $('[data-continue]')) return;
+        const moved = view.index === null ? article().rounds.length !== view.count : round().answers[view.index] !== null;
+        if (moved) { startRound(); renderPane(); renderText(); }
       }
     },
     settings(box) {
