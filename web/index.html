@@ -75,6 +75,20 @@
     <button class="primary" data-close>Cerrar</button>
   </dialog>
 
+  <dialog id="wipe" aria-labelledby="wipe-title">
+    <h2 id="wipe-title">Borrar todo mi progreso</h2>
+    <section>
+      <p>Se borrará en la nube y en todos tus aparatos. No se puede deshacer: solo podrás recuperarlo si guardas antes una copia.</p>
+    </section>
+    <section><button type="button" id="wipe-export" class="danger">Guardar copia</button></section>
+    <form id="wipe-form">
+      <label class="field">Para confirmar, escribe BORRAR
+        <input id="wipe-word" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false"></label>
+      <button id="wipe-confirm" class="danger" disabled>Borrar en todos mis aparatos</button>
+    </form>
+    <button class="primary" data-close>Cancelar</button>
+  </dialog>
+
   <dialog id="word" class="word-page" lang="en" aria-label="Word">
     <div class="word-bar">
       <button id="word-back" class="icon-btn" aria-label="Volver a la palabra anterior">

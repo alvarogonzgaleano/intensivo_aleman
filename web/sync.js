@@ -40,7 +40,9 @@ async function pull(client, store) {
     } else if (profile.epoch > state.epoch) {
       store.state = newState(profile.epoch);       // otro aparato borró todo el progreso
     } else if (profile.epoch < state.epoch) {
-      return;                                      // el borrado se hizo aquí y aún no se ha subido
+      if (state.wipe) return;                      // borrado confirmado aquí y aún sin subir
+      state.epoch = profile.epoch;                 // borrado solo local: se recupera lo de la nube
+      state.cursor = null;
     }
     if (profile.settings_at > store.state.settings.at) {
       store.state.settings = { goals: { ...profile.goals }, at: profile.settings_at };
@@ -119,6 +121,7 @@ async function pushDecks(client, store, decks, withSettings) {
         if (same) delete state.dirty.days[key];
       }
       if (withSettings && (!settings || state.settings.at === settings.at)) state.dirty.settings = false;
+      if (withSettings) state.wipe = false;
     }
     store.save();
   }

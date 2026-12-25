@@ -402,6 +402,7 @@ const SYNC_TEXT = {
 };
 
 function renderAccount() {
+  $('reset').textContent = sync.user ? 'Borrar todo mi progreso, también en la nube' : 'Borrar el progreso de este aparato';
   const box = $('account');
   box.hidden = sync.status === 'off';
   if (box.hidden) return;
@@ -462,7 +463,7 @@ $('audio').addEventListener('change', (e) => {
   if (!e.target.checked) silence();
 });
 $('write').addEventListener('change', (e) => setPref('write', e.target.checked));
-$('export').addEventListener('click', () => {
+function saveCopy() {
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([store.exportJson()], { type: 'application/json' }));
   a.download = `gogoethe-${core.dayKey()}.json`;
@@ -470,7 +471,9 @@ $('export').addEventListener('click', () => {
   a.click();
   a.remove();
   setTimeout(() => URL.revokeObjectURL(a.href), 60_000);
-});
+}
+$('export').addEventListener('click', saveCopy);
+$('wipe-export').addEventListener('click', saveCopy);
 $('import').addEventListener('change', async (e) => {
   const file = e.target.files[0];
   e.target.value = '';
@@ -484,15 +487,35 @@ $('import').addEventListener('change', async (e) => {
   verbs.restart();
 });
 $('reset').addEventListener('click', () => {
-  const everywhere = sync.user ? ' en todos tus aparatos' : '';
-  if (!confirm(`¿Borrar todo el progreso${everywhere}? No se puede deshacer.`)) return;
-  store.reset();
+  if (sync.user) { // borrar la nube tiene su propia confirmación
+    $('wipe-word').value = '';
+    $('wipe-confirm').disabled = true;
+    $('wipe').showModal();
+    return;
+  }
+  const cloud = sync.status === 'off' ? 'No se puede deshacer.'
+    : 'Lo que tengas guardado en la nube no se borra y volverá al entrar con tu correo. Lo que no se haya sincronizado se perderá.';
+  if (!confirm(`¿Borrar el progreso de este aparato? ${cloud}`)) return;
+  store.clearDevice();
+  afterReset();
+});
+$('wipe-word').addEventListener('input', (e) => {
+  $('wipe-confirm').disabled = e.target.value.trim().toUpperCase() !== 'BORRAR';
+});
+$('wipe-form').addEventListener('submit', (e) => {
+  e.preventDefault();
+  $('wipe').close();
+  if (!sync.user) return; // la sesión se cerró mientras tanto
+  store.resetEverywhere();
   sync.schedule(0);
+  afterReset();
+});
+function afterReset() {
   $('settings').close();
   card = null;
   render();
   verbs.restart();
-});
+}
 
 // ---------- Modalidades ----------
 //

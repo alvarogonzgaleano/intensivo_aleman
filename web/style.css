@@ -137,6 +137,8 @@ dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
 #backup-note:not(:empty), .buttons { margin-top: 8px; }
 .danger { width: 100%; color: var(--bad); }
 #login { display: grid; gap: 12px; }
+#wipe-form { display: grid; gap: 12px; margin-top: 20px; }
+.danger:disabled { opacity: .45; }
 
 .word-page { width: min(600px, 100vw); height: min(100dvh, 820px); max-height: none; max-width: none; padding: 0; }
 @media (max-width: 600px) { .word-page { height: 100dvh; margin: 0; border-radius: 0; } }
