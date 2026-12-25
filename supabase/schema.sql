@@ -63,12 +63,8 @@ grant select, insert, update, delete
 
 -- Sube los cambios de un aparato en una sola operación. De cada tarjeta queda el repaso más reciente.
 -- Devuelve la época vigente: si es posterior a la del aparato, no se guarda nada y tiene que descargar.
--- Solo borra con p_wipe, que la app envía cuando el borrado se ha confirmado aparte. Una época mayor sin
--- p_wipe (versión anterior de la app) no cambia nada.
-drop function if exists public.push_progress(bigint, jsonb, jsonb, jsonb);
 create or replace function public.push_progress(
-  p_epoch bigint, p_cards jsonb default '[]', p_days jsonb default '[]', p_settings jsonb default null,
-  p_wipe boolean default false
+  p_epoch bigint, p_cards jsonb default '[]', p_days jsonb default '[]', p_settings jsonb default null
 ) returns bigint
 language plpgsql security invoker set search_path = '' as $$
 declare
@@ -81,7 +77,6 @@ begin
   select epoch into current_epoch from public.profiles where user_id = uid for update;
   if p_epoch < current_epoch then return current_epoch; end if;
   if p_epoch > current_epoch then
-    if p_wipe is not true then return current_epoch; end if;
     delete from public.card_progress where user_id = uid;
     delete from public.daily_progress where user_id = uid;
     update public.profiles set epoch = p_epoch where user_id = uid;
@@ -112,5 +107,5 @@ begin
   return p_epoch;
 end $$;
 
-revoke execute on function public.push_progress(bigint, jsonb, jsonb, jsonb, boolean) from public, anon;
-grant execute on function public.push_progress(bigint, jsonb, jsonb, jsonb, boolean) to authenticated;
+revoke execute on function public.push_progress(bigint, jsonb, jsonb, jsonb) from public, anon;
+grant execute on function public.push_progress(bigint, jsonb, jsonb, jsonb) to authenticated;

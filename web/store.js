@@ -19,7 +19,7 @@ const newSettings = (settings) => ({
 
 /**
  * epoch: cambia al borrar todo el progreso; lo de una época anterior ya no cuenta.
- * wipe: el borrado en todos los aparatos se confirmó aquí y falta subirlo. Sin esta marca nunca se borra la nube.
+ * wipe: se borró aquí con la sesión abierta y falta subirlo. Sin esta marca nunca se borra la nube.
  * dirty: lo que aún no se ha subido. cursor: hasta dónde se ha descargado.
  */
 export function newState(epoch = 0) {

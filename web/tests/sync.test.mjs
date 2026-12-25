@@ -35,13 +35,12 @@ class FakeServer {
         };
         return q;
       },
-      async rpc(name, { p_epoch, p_cards, p_days, p_settings, p_wipe = false }) {
+      async rpc(name, { p_epoch, p_cards, p_days, p_settings }) {
         assert.equal(name, 'push_progress');
         if (server.down) return { data: null, error: new Error('Failed to fetch') };
         const u = server.user(id);
         u.profile ??= { epoch: p_epoch, goals: {}, settings_at: 0 };
         if (p_epoch < u.profile.epoch) return { data: u.profile.epoch, error: null };
-        if (p_epoch > u.profile.epoch && !p_wipe) return { data: u.profile.epoch, error: null };
         if (p_epoch > u.profile.epoch) { u.cards.clear(); u.days.clear(); u.profile.epoch = p_epoch; }
         for (const c of p_cards) {
           const k = `${c.deck}/${c.card_id}`;
@@ -159,24 +158,7 @@ test('las metas de un usuario no pasan a otro que entre después de borrar el ap
   assert.equal(phone.state.settings.goals.vocabulary, 20);
 });
 
-test('un borrado confirmado también funciona si falta actualizar la base de datos', async () => {
-  const server = new FakeServer();
-  const pc = device();
-  pc.switchOwner('ana');
-  practise(pc, 'haus');
-  await syncOnce(server.client('ana'), pc);
-  pc.resetEverywhere();
-  const client = server.client('ana');
-  const old = { ...client, async rpc(name, args) {
-    if ('p_wipe' in args) return { data: null, error: { code: 'PGRST202' } };
-    return client.rpc(name, { ...args, p_wipe: true }); // la función anterior borraba con solo subir la época
-  } };
-  await syncOnce(old, pc);
-  assert.equal(server.user('ana').cards.size, 0);
-  assert.equal(pc.state.wipe, false);
-});
-
-test('un borrado pendiente sin confirmar, de una versión anterior, no borra la nube', async () => {
+test('un borrado hecho sin sesión en la versión anterior no borra la nube', async () => {
   const server = new FakeServer();
   const phone = device();
   phone.switchOwner('ana');
@@ -191,7 +173,7 @@ test('un borrado pendiente sin confirmar, de una versión anterior, no borra la 
   assert.equal(server.user('ana').cards.size, 1);
 });
 
-test('un borrado confirmado sin conexión se aplica al volver, y solo una vez', async () => {
+test('un borrado con la sesión abierta y sin conexión se aplica al volver, y solo una vez', async () => {
   const server = new FakeServer();
   const pc = device();
   pc.switchOwner('ana');
