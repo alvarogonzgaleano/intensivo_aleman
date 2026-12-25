@@ -4,7 +4,7 @@ App web para aprender alemán. Uso personal, sin ánimo de lucro. Se usa en el o
 
 **https://alvarogonzgaleano.github.io/intensivo_aleman/**
 
-De momento tiene la modalidad **Vocabulary**: 10.202 palabras ordenadas por frecuencia y agrupadas por familias, 84 de ellas propias del alemán estándar de Suiza.
+En el móvil tiene **Vocabulary** (10.202 palabras ordenadas por frecuencia y agrupadas por familias, 84 de ellas propias del alemán estándar de Suiza), **Verbs** y **Articles**; en el ordenador, además, **Syntax**, **Theory** y **Speaking**.
 
 ## Instalarla
 
@@ -39,6 +39,17 @@ Cada ficha es un verbo en un tiempo y se escriben todas sus personas. Hay 1.851 
 - Se aceptan todas las variantes correctas (*stünde / stände*, *habe gestanden / bin gestanden*) y ss en lugar de ß.
 - La cola sigue la misma regla que Vocabulary. Al activar un tiempo, sus fichas entran a la altura de la que toca en ese momento y se van alternando con las demás.
 
+## Cómo funciona Articles
+
+Se pega el enlace de un artículo alemán, o su texto, se comprueba que está completo y Claude crea 8 preguntas de comprensión del nivel elegido, de A2 a C1. Mientras tanto se puede ir leyendo. Las preguntas y las explicaciones están en alemán, y en todo el texto se pueden pulsar las palabras de la lista. Al contestar se marca en el artículo la frase que da la respuesta. Hay un banco de revistas gratuitas por temas.
+
+- **Coste.** Las preguntas usan Claude Sonnet 5.6 y se pagan con una clave propia de [Claude Console](https://platform.claude.com/settings/keys), unos 0,05 $ por artículo. La clave se guarda solo en cada aparato: no se sincroniza ni va en la copia de seguridad. La app calcula el gasto del mes de ese aparato y deja de llamar a Claude antes de pasar el límite que se ponga.
+- **Comprobación.** La app descarta las preguntas cuya cita no está en el artículo o que tienen opciones repetidas, y las pide otra vez una sola vez.
+- **Artículos largos.** Los que pasan de 4.000 palabras se dividen en partes.
+- **Repetir los fallos** es gratis y no cambia los aciertos de Progreso. Articles no toca las colas de Vocabulary ni de Verbs.
+
+Los artículos y sus respuestas se guardan en el aparato y en la nube, donde solo los ve su usuario.
+
 ## Cómo funciona Speaking
 
 Está en el ordenador. Se oye una de las oraciones de Vocabulary, se repite en voz alta y se marcan las palabras que el navegador no ha reconocido. Se puede repetir hasta que salga entera, que cuenta como acierto; si se pasa a la siguiente sin conseguirlo, cuenta como fallo y vuelve unas frases después. Tiene su propio orden y no cambia las colas de Vocabulary ni de Verbs.
@@ -55,7 +66,9 @@ Para conectar un proyecto de Supabase:
 2. En **Authentication**, desactiva los registros nuevos y crea a mano los usuarios, ya confirmados.
 3. Pon la URL y la clave *publishable* en [`web/config.js`](web/config.js). La clave secreta no se usa y no debe estar en el repositorio.
 
-Sin esos dos valores la app funciona igual, pero sin usuarios.
+4. Para abrir enlaces en Articles, crea en **Edge Functions** una función llamada `fetch-article` con el contenido de [`supabase/functions/fetch-article/index.js`](supabase/functions/fetch-article/index.js) y desactiva **Verify JWT** en sus ajustes: la función ya comprueba por su cuenta que hay una sesión abierta. Sin ella, Articles funciona pegando el texto.
+
+Sin URL ni clave la app funciona igual, pero sin usuarios.
 
 ## Para desarrolladores
 
@@ -67,12 +80,17 @@ web/            la app (JavaScript sin dependencias ni compilación)
   app.js        pantallas
   verbs.js      tiempos, conjugación y cola de Verbs, sin interfaz
   verbs-ui.js   pantallas de Verbs
+  articles.js   revistas, texto y citas de Articles, sin interfaz
+  articles-ai.js  preguntas con Claude y límite de gasto
+  articles-extract.js  saca el artículo de una página web
+  articles-store.js  artículos guardados y sincronizados
+  articles-ui.js  pantallas de Articles
   speaking.js   frases y comparación con lo que se ha oído, sin interfaz
   speaking-ui.js  pantalla de Speaking
   build.sh      prepara la web en _site/
 data/           lista de palabras (formato y edición en data/README.md)
 tools/          generan data/words.json, data/forms.json y data/verbs.json
-supabase/       tablas, permisos y función de sincronización
+supabase/       tablas, permisos, sincronización y la función que lee los enlaces de Articles
 IntensivoAleman/, Tests/   app nativa de iOS anterior, sustituida por la web
 ```
 
