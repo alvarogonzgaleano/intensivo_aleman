@@ -100,12 +100,17 @@ async function pushDecks(client, store, decks, withSettings) {
       const c = state.decks[deck].cards[card_id];
       return c && { deck, card_id, hits: c.hits, space: c.space, seen: c.seen, correct: c.right, last_at: c.at };
     });
-    const { data: epoch, error } = await client.rpc('push_progress', {
+    const args = {
       p_epoch: state.epoch,
       p_cards: sent.filter(Boolean),
       p_days: i === 0 ? days : [],
       p_settings: i === 0 ? settings : null,
-    });
+    };
+    // La base de datos solo borra si se le pide aquí; subir una época mayor no basta.
+    let { data: epoch, error } = await client.rpc('push_progress', state.wipe ? { ...args, p_wipe: true } : args);
+    if (state.wipe && error?.code === 'PGRST202') { // falta volver a ejecutar supabase/schema.sql
+      ({ data: epoch, error } = await client.rpc('push_progress', args));
+    }
     if (error) throw error;
     if (store.owner !== owner || store.state !== state) return false;
     if (epoch !== state.epoch) return false;

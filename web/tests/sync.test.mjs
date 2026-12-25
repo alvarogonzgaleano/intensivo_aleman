@@ -35,12 +35,13 @@ class FakeServer {
         };
         return q;
       },
-      async rpc(name, { p_epoch, p_cards, p_days, p_settings }) {
+      async rpc(name, { p_epoch, p_cards, p_days, p_settings, p_wipe = false }) {
         assert.equal(name, 'push_progress');
         if (server.down) return { data: null, error: new Error('Failed to fetch') };
         const u = server.user(id);
         u.profile ??= { epoch: p_epoch, goals: {}, settings_at: 0 };
         if (p_epoch < u.profile.epoch) return { data: u.profile.epoch, error: null };
+        if (p_epoch > u.profile.epoch && !p_wipe) return { data: u.profile.epoch, error: null };
         if (p_epoch > u.profile.epoch) { u.cards.clear(); u.days.clear(); u.profile.epoch = p_epoch; }
         for (const c of p_cards) {
           const k = `${c.deck}/${c.card_id}`;
@@ -123,6 +124,56 @@ test('borrar solo en el aparato con la sesión cerrada no toca la nube', async (
   await syncOnce(server.client('ana'), reopened);
   assert.deepEqual(Object.keys(cards(reopened)).sort(), ['baum', 'haus']);
   assert.equal(server.user('ana').cards.size, 2);
+});
+
+test('practicar sin sesión tras borrar el aparato no rebaja lo que la nube ya sabe', async () => {
+  const server = new FakeServer();
+  const phone = device();
+  phone.switchOwner('ana');
+  phone.setGoal('vocabulary', 80, 10);
+  for (let i = 0; i < 4; i++) practise(phone, 'haus');
+  await syncOnce(server.client('ana'), phone);
+  const saved = { ...cards(phone).haus };
+  phone.clearDevice();
+  practise(phone, 'haus', false);
+  practise(phone, 'baum');
+  phone.switchOwner('ana');
+  await syncOnce(server.client('ana'), phone);
+  assert.deepEqual(cards(phone).haus, saved);
+  assert.equal(server.user('ana').cards.get('vocabulary/haus').hits, 4);
+  assert.ok(server.user('ana').cards.has('vocabulary/baum'));
+});
+
+test('las metas de un usuario no pasan a otro que entre después de borrar el aparato', async () => {
+  const server = new FakeServer();
+  const [phone, other] = [device(), device()];
+  other.switchOwner('luis');
+  other.setGoal('vocabulary', 20, 10);
+  await syncOnce(server.client('luis'), other);
+  phone.switchOwner('ana');
+  phone.setGoal('vocabulary', 80, 999);
+  phone.clearDevice();
+  phone.switchOwner('luis');
+  await syncOnce(server.client('luis'), phone);
+  assert.equal(server.user('luis').profile.goals.vocabulary, 20);
+  assert.equal(phone.state.settings.goals.vocabulary, 20);
+});
+
+test('un borrado confirmado también funciona si falta actualizar la base de datos', async () => {
+  const server = new FakeServer();
+  const pc = device();
+  pc.switchOwner('ana');
+  practise(pc, 'haus');
+  await syncOnce(server.client('ana'), pc);
+  pc.resetEverywhere();
+  const client = server.client('ana');
+  const old = { ...client, async rpc(name, args) {
+    if ('p_wipe' in args) return { data: null, error: { code: 'PGRST202' } };
+    return client.rpc(name, { ...args, p_wipe: true }); // la función anterior borraba con solo subir la época
+  } };
+  await syncOnce(old, pc);
+  assert.equal(server.user('ana').cards.size, 0);
+  assert.equal(pc.state.wipe, false);
 });
 
 test('un borrado pendiente sin confirmar, de una versión anterior, no borra la nube', async () => {

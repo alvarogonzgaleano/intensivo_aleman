@@ -83,6 +83,15 @@ export function absorb(state, other) {
   return state;
 }
 
+/**
+ * Prepara lo practicado sin usuario para sumarlo al de un usuario: solo añade palabras que la nube no tenga.
+ * Con la fecha mínima, cualquier repaso ya guardado del usuario vale más (`at` solo se usa para fusionar).
+ */
+function asOldest(state) {
+  for (const d of DECKS) for (const c of Object.values(state.decks[d].cards)) c.at = 1;
+  return state;
+}
+
 export class Store {
   constructor(storage, newId = () => crypto.randomUUID()) {
     this.storage = storage;
@@ -132,7 +141,7 @@ export class Store {
     if (this.owner === userId) return;
     const previous = this.owner === LOCAL ? this.state : null;
     const next = this.load(userId) || newState();
-    if (previous) absorb(next, previous);
+    if (previous) absorb(next, asOldest(parseState(previous)));
     this.owner = userId;
     this.state = next;
     this.save();
@@ -167,7 +176,8 @@ export class Store {
     const previous = this.owner;
     this.owner = LOCAL;
     this.state = newState(Math.max(now, epoch + 1)); // la época avisa a otras pestañas; al entrar no cuenta
-    this.state.settings = settings;
+    // Las metas de un usuario se quedan a la vista, pero no sustituyen a las de quien entre después.
+    this.state.settings = previous === LOCAL ? settings : { ...settings, at: 0 };
     this.save();
     if (previous === LOCAL) return;
     this.write(OWNER_KEY, LOCAL);
