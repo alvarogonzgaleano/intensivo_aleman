@@ -43,7 +43,7 @@ Cada ficha es un verbo en un tiempo y se escriben todas sus personas. Hay 1.851 
 
 Está en el ordenador. Se oye una de las oraciones de Vocabulary, se repite en voz alta y se marcan las palabras que el navegador no ha reconocido. Se puede repetir hasta que salga entera, que cuenta como acierto; si se pasa a la siguiente sin conseguirlo, cuenta como fallo y vuelve unas frases después. Tiene su propio orden y no cambia las colas de Vocabulary ni de Verbs.
 
-El reconocimiento es el del navegador, gratis y sin IA de pago. Funciona en Chrome y Safari; Firefox no lo tiene. Según el navegador, la voz se envía a su servicio en internet para pasarla a texto. Tiende a adivinar lo que se quería decir: detecta palabras que no se entienden, pero no pule el acento.
+El reconocimiento es el del navegador, gratis y sin IA de pago. Funciona en Google Chrome y Safari; Firefox no lo tiene, y Chromium, Brave y otros parecidos no suelen traerlo aunque digan que sí. La app sigue escuchando hasta que sale la frase, hay un silencio después de hablar o se pulsa el botón. Según el navegador, la voz se envía a su servicio en internet para pasarla a texto. Tiende a adivinar lo que se quería decir: detecta palabras que no se entienden, pero no pule el acento.
 
 ## Progreso y sincronización
 
